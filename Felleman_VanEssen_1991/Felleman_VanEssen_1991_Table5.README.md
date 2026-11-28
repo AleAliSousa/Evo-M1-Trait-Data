@@ -71,19 +71,29 @@ literature support for a pathway is needed.
 
 ## Data role
 **Primary** — the paper's own reported pathway-level connectivity data, transcribed from the
-publisher's typeset PDF.
+publisher-hosted PDF page images.
 
 ## Reference-panel retry (2026-11-28)
 
 The four facing reference pages (PDF pp. 19, 21, 23, 25; printed pp. 18, 20, 22, 24) were inspected again. The local PDF text layer misreads citation codes (for example, `FDKOV, '88` as `FDKOV, W` and `UD, '86a` as `UD, '66a`). An OCR draft was kept outside the repository and was not promoted to a snapshot. Institutional copies from NYU and Georgia Tech have the same ABBYY text layer as the local PDF. The six reference columns and reference key require direct source-image transcription; no unverified OCR values were inserted into the active snapshot.
 
-## Two local PDF copies (2026-11-28)
+## Single retained PDF (2026-11-28)
 
-`Felleman_VanEssen_1991.pdf` (2.8 MB) and `Felleman-1991-Distributed hierarchical process.pdf` (14 MB) both contain 47 pages and near-identical 300-dpi page images. The smaller copy uses JBIG2 image compression and has a cleaner OCR layer on PDF page 19, but its text layer is empty on reference pages 21, 23, and 25. The larger copy uses CCITT image compression and has OCR text on all four reference pages. The larger copy was retained because it provides information absent from the smaller one. Both copies remain source aids; extracted citation codes require comparison with the page images.
+`Felleman-1991-Distributed hierarchical process.pdf` is now the sole local PDF.
+It is the owner's fresh `1-1-1.pdf` download from the publisher, renamed to the
+existing source filename (SHA-256
+`d390101b688e70a8ab86db75980f544270f9cdd4476296d5352afcc3a7ec2ebe`).
+Its 47 decoded 300-dpi page images match those in
+the older local publisher copy and in the new `1-1-1-AcrobatOCR.pdf` on every
+page. The publisher copy has a searchable ABBYY text layer on all 47 pages.
 
-`Felleman_VanEssen_1991_hybrid_best_OCR.pdf` is a 47-page working copy
-assembled on 2026-11-28. PDF page 19 comes from the smaller copy; all other
-pages come from the larger copy. The page count is 47, and `pdftotext -layout`
-output was verified identical to the selected original page for every page.
-This combines the useful existing text layers; it does not rerun OCR or
-validate the citation codes. The two original PDFs remain in this folder.
+Acrobat's new OCR added text but worsened the reference-panel citation codes
+and row layout: for example, it read `FBV, '87` as `FBV, '81` on PDF p. 21 and
+split many codes across lines. The older 2.8 MB JBIG2 copy had somewhat
+cleaner OCR on p. 19, but no extracted text on reference pp. 21, 23, or 25;
+its page images were not the exact publisher CCITT images. A prior hybrid used
+that one page and the publisher copy elsewhere. Because the visual source is
+the authority and none of the OCR layers is reliable enough to transcribe the
+six reference columns unaided, the hybrid and all redundant PDFs were removed.
+The reference columns still require direct comparison with the retained page
+images; no citation codes were changed in the snapshot.

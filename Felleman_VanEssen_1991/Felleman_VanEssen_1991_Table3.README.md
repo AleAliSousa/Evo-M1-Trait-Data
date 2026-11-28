@@ -14,7 +14,7 @@ a genuine feature of the printed table, preserved as-is.
 ## Why this build took two passes
 The registry's own recommendation for this item flagged it as "all symbols... the snapshot
 should keep the symbols, but then the next step needs to be converted into a readable data
-type." A first attempt worked from a scanned photocopy PDF (`Felleman_VanEssen_1991.pdf`) and
+type." A first attempt worked from a 2.8 MB scanned photocopy PDF (since removed after source-copy consolidation) and
 tried to localize each of the matrix's 1,120 cells by detecting the table's printed gridlines
 in the rendered bitmap. That failed: the gridlines in that scan are thin, inconsistently
 printed, and not evenly spaced (confirmed by cross-validating gridline-based cell boundaries
@@ -22,9 +22,9 @@ against independent pixel-classification of cell contents — the two methods di
 roughly half of a test row). No cell-boundary detection method tried recovered the true grid
 reliably from that file.
 
-The owner then supplied a second, much larger file, `Felleman-1991-Distributed hierarchical
-process.pdf` (15.1 MB, an Oxford Academic typeset PDF of the full article rather than a
-scanned photocopy of just this paper). Its rendered bitmap has the same inherent gridline
+The owner then supplied a larger publisher-hosted file, `Felleman-1991-Distributed hierarchical
+process.pdf` (15.1 MB, 47-page article scan with a searchable text layer). A fresh publisher
+download with the same page images replaced that file on 2026-11-28. Its rendered bitmap has the same inherent gridline
 faintness as the original scan (the 1991 foldout table itself has thin internal rules — this
 is a property of the print, not of scan quality), so pixel-based gridline detection still
 failed on it. **The decisive difference is that this PDF carries a real embedded text layer**:

@@ -54,26 +54,37 @@ component_names <- c(
 ## for the exact printed layout, since the source PDF's text layer drops these
 ## numeric columns and the values were re-verified against a page-image render) ----
 specimens <- tribble(
-  ~species,        ~species_sci,                      ~specimen_type,                      ~body_weight_g, ~brain_weight_g, ~total_brain_volume_mm3,
-  "Cynocephalus",  "Cynocephalus variegatus",          "individual",                        810,            6.2,             5781.1,
-  "Iomys",         "Iomys horsfieldii",                "individual",                        119,            2.2,             2094.6,
-  "Glaucomys",     "Glaucomys sabrinus",               "individual (immature)",             49.5,           0.938,           899.3
+  ~species,        ~species_sci,                      ~specimen_type,                      ~body_weight_g, ~brain_weight_g,
+  "Cynocephalus",  "Cynocephalus variegatus",          "individual",                        810,            6.2,
+  "Iomys",         "Iomys horsfieldii",                "individual",                        119,            2.2,
+  "Glaucomys",     "Glaucomys sabrinus",               "individual (immature)",             49.5,           0.938
 )
 
-component_data <- tribble(
-  ~brain_component_code, ~Cynocephalus_pct, ~Cynocephalus_vol, ~Iomys_pct, ~Iomys_vol, ~Glaucomys_pct, ~Glaucomys_vol, ~Pteropodids_pct, ~Pteropodids_vol_range,
-  "BO",  2.25, 130.5,  2.08, 43.5,  2.70, 24.2,  4.15, "31-206",
-  "N",  37.65,2175.2, 33.68,705.3, 35.10,315.8, 34.70,"223-2385",
-  "RH", 10.33, 599.0,  6.44,135.0,  7.97, 71.7,  7.18, "64-376",
-  "S",   0.77,  44.5,  1.11, 23.2,  0.95,  8.5,  1.48, "15-69",
-  "D",  11.17, 645.5, 10.59,221.9, 11.53,103.7,  9.45, "79-514",
-  "St",  4.20, 242.4,  6.13,128.4,  5.51, 49.5,  6.13, "38-392",
-  "H",   5.79, 335.1,  7.88,165.1,  7.57, 68.0,  6.72, "81-287",
-  "M",   6.19, 357.8,  6.96,145.7,  4.99, 44.9,  5.43, "47-238",
-  "C",  11.02, 636.8, 13.70,287.1, 11.71,105.4, 13.60,"117-710",
-  "O",   7.21, 416.5,  9.79,205.1,  9.42, 84.7,  7.60, "78-325",
-  "Sz",  3.42, 198.0,  1.64, 34.2,  2.55, 22.9,  3.56, "25-186"
+# Read the five printed columns directly: a percentage row followed by its
+# parenthesized absolute-volume row for each brain component.
+grid <- read.csv(snapshot_path, header = FALSE, fill = TRUE, check.names = FALSE,
+                 colClasses = "character", na.strings = NULL, stringsAsFactors = FALSE)
+stopifnot(nrow(grid) == 28L, ncol(grid) == 5L,
+          startsWith(grid[[1]][1], "TABLE 1."))
+component_rows <- which(grid[[1]] %in% names(component_names))
+stopifnot(length(component_rows) == 11L,
+          identical(grid[[1]][component_rows], names(component_names)))
+unwrap <- function(x) gsub("[()]", "", x)
+component_data <- tibble(
+  brain_component_code = grid[[1]][component_rows],
+  Cynocephalus_pct = as.numeric(grid[[2]][component_rows]),
+  Cynocephalus_vol = as.numeric(unwrap(grid[[2]][component_rows + 1L])),
+  Iomys_pct = as.numeric(grid[[3]][component_rows]),
+  Iomys_vol = as.numeric(unwrap(grid[[3]][component_rows + 1L])),
+  Glaucomys_pct = as.numeric(grid[[4]][component_rows]),
+  Glaucomys_vol = as.numeric(unwrap(grid[[4]][component_rows + 1L])),
+  Pteropodids_pct = as.numeric(grid[[5]][component_rows]),
+  Pteropodids_vol_range = chartr("–", "-", unwrap(grid[[5]][component_rows + 1L]))
 )
+total_row <- which(grid[[1]] == "Total")
+stopifnot(length(total_row) == 1L)
+specimens$total_brain_volume_mm3 <- as.numeric(unwrap(as.character(unlist(grid[total_row, 2:4]))))
+pteropodid_total_range <- chartr("–", "-", unwrap(grid[[5]][total_row]))
 
 ## ---- reshape to long: one row per species x component ----
 long_individual <- specimens %>%
@@ -102,7 +113,7 @@ long_pteropodids <- component_data %>%
     body_weight_g = NA_real_, brain_weight_g = NA_real_,
     brain_component_code, brain_component_name = component_names[brain_component_code],
     pct_of_total_brain = Pteropodids_pct, volume_mm3 = NA_real_,
-    volume_mm3_min, volume_mm3_max, total_brain_volume_mm3 = "822-5701"
+    volume_mm3_min, volume_mm3_max, total_brain_volume_mm3 = pteropodid_total_range
   )
 
 result <- bind_rows(long_individual, long_pteropodids)

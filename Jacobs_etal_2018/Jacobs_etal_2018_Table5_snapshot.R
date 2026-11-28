@@ -35,6 +35,7 @@ paper_dir <- dirname(.sp)
 item_name <- sub("_snapshot$", "", tools::file_path_sans_ext(basename(.sp)))   # Jacobs_etal_2018_Table5
 
 suppressPackageStartupMessages(library(openxlsx))
+source(file.path(dirname(paper_dir), "_helpers", "repair_empty_drawing_rels.R"))
 
 ## Each block below is the printed sheet exactly as it is written out: one line
 ## per worksheet row, cells separated by "|", an empty field where the page (or
@@ -59,6 +60,7 @@ write_sheet <- function(txt, sheet, filename, dims, bold_rows, wrap_rows, widths
   ## the widths the openpyxl version wrote.
   if (length(widths)) setColWidths(wb, sheet, cols = seq_along(widths), widths = widths - 0.71)
   saveWorkbook(wb, file.path(paper_dir, filename), overwrite = TRUE)
+  repair_empty_drawing_rels(file.path(paper_dir, filename))
   message(sprintf("%s [%s]: %d rows x %d cols", filename, sheet, dims[1], dims[2]))
 }
 

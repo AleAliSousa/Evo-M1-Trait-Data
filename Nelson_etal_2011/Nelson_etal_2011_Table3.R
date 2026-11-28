@@ -11,8 +11,12 @@
 folder <- dirname(.sp);item_name <- tools::file_path_sans_ext(basename(.sp));base <- dirname(folder)
 snap <- utils::read.csv(file.path(folder,paste0(item_name,'_snapshot.csv')),
                         header=FALSE,colClasses='character',na.strings='',check.names=FALSE,fileEncoding='UTF-8')
-stopifnot(nrow(snap)==19L,ncol(snap)==5L,snap[1,1]=='Table 3',snap[2,2]=='Subject',snap[19,1]=='Note.')
-d <- snap[3:18,,drop=FALSE];stopifnot(nrow(d)==16L,!anyDuplicated(d[[2]]))
+stopifnot(nrow(snap)==21L,ncol(snap)==4L,startsWith(snap[1,1],'Table 3.'),
+          snap[2,1]=='Subject',startsWith(snap[21,1],'Note.'))
+case_rows <- which(grepl('^ZH[0-9]+$',snap[[1]]))
+sex <- ifelse(case_rows < which(snap[[1]]=='Females'),'Male','Female')
+d <- data.frame(sex,snap[case_rows,,drop=FALSE],check.names=FALSE)
+stopifnot(nrow(d)==16L,!anyDuplicated(d[[2]]))
 key <- utils::read.csv(file.path(base,'_keys','General','species_key.csv'),stringsAsFactors=FALSE,fileEncoding='UTF-8')
 key <- key[key$source_publication=='Nelson_etal_2011',]
 idx <- match('rhesus monkey infants',key$variant_name);stopifnot(length(idx)==1L,!is.na(idx))

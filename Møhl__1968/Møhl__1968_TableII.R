@@ -41,9 +41,24 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE,
-                  colClasses = "character", encoding = "UTF-8")
-stopifnot(nrow(snap) == 20)
+grid <- read.csv(snapshot_csv, header = FALSE, fill = TRUE,
+                 stringsAsFactors = FALSE, check.names = FALSE,
+                 colClasses = "character", encoding = "UTF-8")
+stopifnot(ncol(grid) == 5L, grid[[1]][1] == "TABLE II")
+section_rows <- which(grid[[1]] %in% c("Water", "Air"))
+stopifnot(length(section_rows) == 2L)
+snap <- do.call(rbind, lapply(seq_along(section_rows), function(j) {
+  first <- section_rows[j] + 3L
+  last <- if (j < length(section_rows)) section_rows[j + 1L] - 1L else nrow(grid)
+  x <- grid[first:last, , drop = FALSE]
+  names(x) <- c("Frequency (kc/s)", "Threshold (db)",
+                "Standard deviation (db)", "Number of Catch Trials",
+                "% Correct Catch Trials")
+  x$Medium <- grid[[1]][section_rows[j]]
+  x$Reference <- if (x$Medium[1] == "Water") "re 1 uBar" else "re 2x10^-4 uBar"
+  x
+}))
+stopifnot(nrow(snap) == 20L)
 
 ## 3. CLEAN -----------------------------------------------------------
 ## Parenthesized values in the source table (e.g. "(-16)", "(33)") mark

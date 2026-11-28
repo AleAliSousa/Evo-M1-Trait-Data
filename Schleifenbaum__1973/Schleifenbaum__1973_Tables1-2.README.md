@@ -41,3 +41,6 @@ body/brain values for wolf 10 are retained and flagged, not discarded.
 - merge wiring is deferred until the developmental-age policy is explicit:
   neonatal and juvenile brains must not be silently pooled with adult species
   means.
+
+## Source layout audit (2026-11-28)
+Printed Table 1 has five columns and a gap between the Großpudel and Wölfe cohorts; it has no repeated species-group column. The snapshot and its generator now keep that layout. The group assignment is in `reference_tables/Schleifenbaum__1973_Table1_group_map.csv` and is joined by printed Nr. in the R reader. Table 2 retains its printed measurement-by-individual orientation. Running `Rscript Schleifenbaum__1973/Schleifenbaum__1973_Tables1-2_snapshot.R` then `Rscript Schleifenbaum__1973/Schleifenbaum__1973_Tables1-2.R` regenerates the unchanged 33-individual analysis CSV.

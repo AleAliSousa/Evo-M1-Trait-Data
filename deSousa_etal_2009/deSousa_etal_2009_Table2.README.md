@@ -21,3 +21,6 @@ left as a future item if raw per-species V1/V2/VP GLI values are wanted for `__m
 
 ## Source
 `desousa_etal_2009_AdvanceAccess.pdf`, Table 2.
+
+## Source layout audit (2026-11-28)
+The snapshot now includes the printed Table 2 caption and header. Y labels appear only on the first row of each group, with blank continuation cells as printed. The R reader fills those labels after reading the grid. `Rscript deSousa_etal_2009/deSousa_etal_2009_Table2.R` regenerates the unchanged 8-row analysis CSV.

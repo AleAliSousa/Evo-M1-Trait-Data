@@ -15,6 +15,8 @@ Source inspection: assistant checked; no human visual sign-off claimed.
 
 Rebuild: `Rscript Norlen_etal_2019/Norlén_etal_2019_Table1.R`.
 
+Layout audit (2026-11-28): compared Table 1 on printed p. 35 of the original PDF in the restricted source library. The snapshot retains its seven printed columns, taxonomic section rows, species order, and blank cells. No layout edit was needed. The source PDF stays in the restricted library. This assistant check is separate from human visual signoff.
+
 
 Build: frozen source → analysis CSV → registry-coded public TSV. Numeric source cells, intervals, censoring, missingness and printed species labels are retained.
 

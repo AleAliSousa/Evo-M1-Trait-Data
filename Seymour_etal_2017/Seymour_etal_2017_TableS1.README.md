@@ -47,3 +47,7 @@ audit is wanted later.
 Fossil-hominin blood-flow morphometrics (metabolic lineage). Set the `Data role` flag in
 `__ReadMe.xlsx`; fossil single-specimen estimates are typically not merged into the
 comparative species means.
+
+## Snapshot package repair (2026-11-28)
+
+The source-shaped 73 × 11 worksheet grid was already present, but the XLSX package declared only A1 and linked to a nonexistent drawing. The snapshot generator now repairs those package fields after writing. Every cell matched the pre-repair workbook, and `Rscript Seymour_etal_2017/Seymour_etal_2017_TableS1.R` reproduced the analysis CSV byte for byte. This package check is not human source signoff.

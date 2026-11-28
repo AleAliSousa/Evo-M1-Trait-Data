@@ -15,3 +15,11 @@ Rscript --vanilla Nelson_etal_2011/Nelson_etal_2011_Table3.R
 ```
 
 The script reads only its frozen snapshot, writes the 48-row local CSV and DOI-coded public TSV, and uses `__ReadMeAddON.xlsx` while the main registry is occupied. Checks require 16 unique subjects, numeric LI within −1 to 1, and three retained task series. The table has no independent printed total to recompute. It is not figure-derived, so a replot is not applicable.
+
+## Layout audit, 2026-11-28
+
+The former snapshot repeated sex in a separate first column for every
+subject. Printed Table 3 has four columns and `Males`/`Females` group rows.
+The snapshot now keeps those rows and the printed note. The R reader assigns
+sex for analysis. Run `Rscript Nelson_etal_2011/Nelson_etal_2011_Table3.R`;
+the analysis CSV SHA-256 remained `a4a46205108b5730d3f6f5ad5bf28b79b4682e0ef4701f11505404257f709b0d`.

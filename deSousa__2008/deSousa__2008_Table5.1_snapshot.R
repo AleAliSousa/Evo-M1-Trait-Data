@@ -108,5 +108,7 @@ addStyle(wb, out_sheet, createStyle(textDecoration = "bold", wrapText = TRUE),
 setColWidths(wb, out_sheet, cols = 1:13,
              widths = c(24, 8, 6, 9, 17, 11, 10, 10, 7, 11, 11, 11, 12) - 0.71)
 saveWorkbook(wb, file.path(paper_dir, out_file), overwrite = TRUE)
+source(file.path(dirname(paper_dir), "_helpers", "repair_empty_drawing_rels.R"))
+repair_empty_drawing_rels(file.path(paper_dir, out_file), dimension = "M35")
 message(sprintf("%s [%s]: %d rows x %d cols (%d specimen rows)",
                 out_file, out_sheet, nrow(sheet), ncol(sheet), nrow(grid)))

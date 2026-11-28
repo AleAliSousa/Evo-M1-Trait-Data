@@ -1,5 +1,13 @@
 # Salvesen_etal_2015_Table1
 
+## Snapshot packaging check (2026-11-28)
+
+The 13 × 7 printed grid was already present, but the XLSX declared only A1
+and linked to a nonexistent drawing. The snapshot script now repairs those
+package fields after extraction. All cells match the pre-repair workbook.
+`Rscript Salvesen_etal_2015/Salvesen_etal_2015_Table1.R` reproduced the
+six-row analysis CSV byte for byte (SHA-256 `3285c956630fa8bff73180851d21656b98ff8e77eb7727bd516f72eca73b93cf`).
+
 **Item name** `Salvesen_etal_2015_Table1` · **Item number** `Table 1` · **Item encoded** *not yet registered* — paste
 `Salvesen_etal_2015_Table1_registry_row.xlsx` into `__ReadMe.xlsx` Sheet1, run `_tools/file_list.R`, then re-run the build to
 write the public TSV (the build prints `not yet registered - TSV skipped` until then).

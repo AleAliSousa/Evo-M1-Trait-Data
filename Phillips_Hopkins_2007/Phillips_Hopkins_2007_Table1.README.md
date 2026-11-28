@@ -19,3 +19,5 @@ Rscript --vanilla Phillips_Hopkins_2007/Phillips_Hopkins_2007_Table1.R
 ```
 
 The reader uses only its own frozen snapshot for measurements, writes the 27-row analysis CSV and DOI-coded public TSV, and looks up its registry identity in `__ReadMeAddON.xlsx` while `__ReadMe.xlsx` is occupied. It checks source row count, group boundaries, subject uniqueness, numeric fields, and MHI range. The table prints no independent total for a within-table arithmetic check. This is a table item, so figure replotting does not apply.
+
+Source-layout check (2026-11-28): the owner added the correct 2007 article PDF, `Phillips-2007-Exploring the relationship betwe.pdf`. Printed p. 2336 (PDF page 4) confirms the 16 chimpanzee and 11 capuchin rows and six-column source layout. The frozen grid now includes the printed Table 1 caption and exact header wording, including `Whole cerebellar volume (cm3)` rather than the earlier normalized `cc`. Running `Rscript --vanilla Phillips_Hopkins_2007/Phillips_Hopkins_2007_Table1.R` reproduced the prior 27-row analysis CSV byte for byte. The separate 2012 PDF is a different paper.

@@ -1,5 +1,14 @@
 # Karlsen_etal_2014_Table1
 
+**Snapshot repair, 2026-11-27:** the stored workbook had only a title cell and
+dangling drawing relationships. The existing PDF-text extraction script
+regenerated its documented 18 × 8 source grid; the drawing links were removed.
+`Rscript Karlsen_etal_2014/Karlsen_etal_2014_Table1.R` rebuilt the 12-row
+analysis CSV byte-identically (SHA-256
+`472e5f9957dd5e11fa937ac5671e6f9009b75a97a42881c1ddfcbc6841a6be25`).
+The two previously documented printed-mean mismatches remain. Independent
+human source signoff is separate.
+
 **Item name** `Karlsen_etal_2014_Table1` · **Item number** `Table 1` · **Item encoded** *not yet registered* — paste
 `Karlsen_etal_2014_Table1_registry_row.xlsx` into `__ReadMe.xlsx` Sheet1, run `_tools/file_list.R`, then re-run the build to
 write the public TSV (the build prints `not yet registered - TSV skipped` until then).

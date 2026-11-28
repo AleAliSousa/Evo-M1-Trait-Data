@@ -39,3 +39,12 @@ and cortical region remain explicit and must never be averaged away.
 - future compilation should treat this as region- and method-specific Golgi
   morphology, alongside but not pooled with Jacobs stereology or whole-cortex
   cell counts.
+
+## Layout audit, 2026-11-28
+
+The former snapshot split each printed `mean ± SEM` cell into two columns
+and repeated species and region on every neuron row. The snapshot now keeps
+the ten printed columns, species/region group rows, indented neuron rows,
+and the printed missing-value marks. `Rscript Nguyen_etal_2019/Nguyen_etal_2019_Table2.R`
+parses the means and SEMs and fills group labels for analysis. The analysis
+CSV SHA-256 remained `98899ee601f87d66f15804388ead2aa930e27a8c43bcda3946d5c779e6b99eef`.

@@ -141,3 +141,6 @@ out4[[length(out4) + 1]] <- c(fn2, rep("", 7))
 snap4 <- do.call(rbind, out4)
 stopifnot(nrow(snap4) == 50L, ncol(snap4) == 8L)
 freeze_xlsx(snap4, paste0(item_name, "_snapshot.xlsx"), "Table4")
+source(file.path(dirname(folder), "_helpers", "repair_empty_drawing_rels.R"))
+repair_empty_drawing_rels(file.path(folder, paste0(item_name, "_snapshot.xlsx")),
+                          dimension = "H50")

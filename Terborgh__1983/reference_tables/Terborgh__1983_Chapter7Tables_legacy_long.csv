@@ -96,11 +96,11 @@ source_order,table_number,source_print_page,species_as_printed,sample_as_printed
 95,7.3,142,Saguinus imperator,August,space_used,ha,30,primary_study_summary,Area within envelope of extreme points
 96,7.3,142,Saguinus imperator,April,space_used,ha,16,primary_study_summary,Area within envelope of extreme points
 97,7.3,142,Saguinus imperator,July,space_used,ha,15,primary_study_summary,Area within envelope of extreme points
-98,7.3,142,Saguinus imperator,Cumulative,space_used,ha,"30,21",primary_study_summary,Cumulative total; attached footnote glyph not resolved
+98,7.3,142,Saguinus imperator,Cumulative,space_used,ha,"30,21",primary_study_summary,"Paired territory areas for August 1975 and April–July 1977, respectively (footnote d)"
 99,7.3,142,Saguinus fuscicollis,November,space_used,ha,7,primary_study_summary,Area within envelope of extreme points
 100,7.3,142,Saguinus fuscicollis,April,space_used,ha,17,primary_study_summary,Area within envelope of extreme points
 101,7.3,142,Saguinus fuscicollis,July,space_used,ha,15,primary_study_summary,Area within envelope of extreme points
-102,7.3,142,Saguinus fuscicollis,Cumulative,space_used,ha,"30,24",primary_study_summary,Cumulative total; attached footnote glyph not resolved
+102,7.3,142,Saguinus fuscicollis,Cumulative,space_used,ha,"30,24",primary_study_summary,"Paired territory areas for August 1975 and April–July 1977, respectively (footnote d)"
 103,7.4,146,Cebus apella,maximum fruit abundance (November–January),area_covered,ha,34,primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.
 104,7.4,146,Cebus albifrons,maximum fruit abundance (November–January),area_covered,ha,52,primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.
 105,7.4,146,Cebus apella,minimum fruit abundance (June),area_covered,ha,73 (2.1),primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.
@@ -108,7 +108,7 @@ source_order,table_number,source_print_page,species_as_printed,sample_as_printed
 107,7.4,146,Cebus apella,maximum fruit abundance (November–January),fruit_trees_used,trees,225,primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.
 108,7.4,146,Cebus albifrons,maximum fruit abundance (November–January),fruit_trees_used,trees,190,primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.
 109,7.4,146,Cebus apella,minimum fruit abundance (June),fruit_trees_used,trees,50 (0.2),primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.
-110,7.4,146,Cebus albifrons,minimum fruit abundance (June),fruit_trees_used,trees,190 (1.1),primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.
+110,7.4,146,Cebus albifrons,minimum fruit abundance (June),fruit_trees_used,trees,19 (0.1),primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.
 111,7.4,146,Cebus apella,maximum fruit abundance (November–January),feeding_time_per_day,min/day,115,primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.
 112,7.4,146,Cebus albifrons,maximum fruit abundance (November–January),feeding_time_per_day,min/day,86,primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.
 113,7.4,146,Cebus apella,minimum fruit abundance (June),feeding_time_per_day,min/day,45 (0.4),primary_study_summary,Parenthesized value is source ratio to corresponding maximum-abundance period; fruit trees exclude palms.

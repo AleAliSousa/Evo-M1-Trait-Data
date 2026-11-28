@@ -28,3 +28,6 @@ Lewitus cites this paper dataset-wide. Comparable quantities: `brain_weight_g`, 
 
 ## Tables not built
 - Table I (correlations of indices with E and P; 3 groups) and Table II (correlations of indices with TS, HRt, HRi): summary statistics, not species-level data. Fig. 1 scatterplots: not tabular. Used here only as validation checks.
+
+## Source layout audit (2026-11-28)
+The printed Appendix places primate group and superfamily names on separate heading rows above a six-column species grid. The snapshot now follows that layout; the R reader carries the headings into 47 species rows. `Rscript Sawaguchi__1988/Sawaguchi__1988_Appendix.R` regenerates the unchanged analysis CSV. The source page was inspected as an image because its text layer is incomplete.

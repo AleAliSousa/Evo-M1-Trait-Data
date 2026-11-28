@@ -25,15 +25,15 @@
   "item_encoded": "10.1159%2F000006581_Table1",
   "species_col": 1,
   "keep_rows": [
-    1,
-    2,
-    3,
     4,
     5,
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11,
+    12
   ],
   "expected_rows": 9,
   "columns": [
@@ -120,5 +120,5 @@
     }
   ],
   "source_sha256": "0bbc0ce343b336c45564d2e786a56f7d1f14bf996eeeaba4eb7d98eb6bcf5cdd",
-  "snapshot_sha256": "dea828c79ec20ef38609fc3e657fed6e68bb176754001d33b6ff8017083da444"
+  "snapshot_sha256": "792ab6522491521435bb542a33508cd5c519ab73cb264b1fd9b789b071f8b75e"
 }

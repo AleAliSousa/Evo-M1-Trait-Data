@@ -17,8 +17,12 @@ base <- dirname(folder)
 source_name <- basename(folder)
 num <- function(x) suppressWarnings(as.numeric(x))
 check <- function(id,obs,printed,tol,basis,note="Published values retained; no correction.") data.frame(check_id=id,basis=basis,observed=obs,printed=printed,difference=obs-printed,tolerance=tol,status=ifelse(is.na(obs-printed),"not_evaluable",ifelse(abs(obs-printed)<=tol+1e-10,"pass","mismatch")),note=note)
-raw <- read.csv(file.path(folder,paste0(item_name,"_snapshot.csv")),header=FALSE,colClasses="character",check.names=FALSE,na.strings="",fill=TRUE)
-x <- raw[4:16,]
+raw <- read.csv(file.path(folder,paste0(item_name,"_snapshot.csv")),header=FALSE,
+                colClasses="character",check.names=FALSE,na.strings="",fill=TRUE,
+                blank.lines.skip=FALSE)
+left_page <- raw[4:16,1:8,drop=FALSE]
+right_page <- raw[21:33,1:6,drop=FALSE]
+x <- cbind(left_page,right_page)
 final.dataframe <- do.call(rbind,lapply(1:4,function(j) {
  vcol <- c(5,6,9,10)[j];sicol <- c(7,8,11,12)[j];refcol <- if(j<=2) 3 else 4
  data.frame(species=if(j<=2) "Tupaia glis" else "Callithrix jacchus",specimen_id=c("T1","T2","M1","M2")[j],structure=x[[1]],standardized_volume_mm3=num(x[[vcol]]),size_index=num(x[[sicol]]),hypothetical_hedgehog_reference_mm3=num(x[[refcol]]),printed_hedgehog_mean_mm3=num(x[[2]]),printed_species_mean_SI=num(x[[if(j<=2) 13 else 14]]),hemisphere_scope="not explicitly resolved",normalization_source_key="Stephan1981",specimen_source_key="CurrentStudy",source=source_name)

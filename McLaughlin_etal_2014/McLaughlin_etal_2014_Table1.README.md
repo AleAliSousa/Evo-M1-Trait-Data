@@ -113,3 +113,11 @@ The table prints no species. The caption names the subjects "Children", and `spe
 Not yet recorded. A human still needs to lay the snapshot beside the page and read a few rows **across**,
 including some from the middle of the table, then record `DDMMYYYY_initials` in the
 `Human visual check of snapshot` column of `__ReadMe.xlsx`.
+
+## Snapshot package repair, 2026-11-28
+
+The active XLSX had only a title cell and dangling drawing links. The existing
+source-grid script rebuilt the printed 16×7 layout; the shared workbook repair
+removes empty drawing relationships so spreadsheet readers can open it. Run
+`Rscript McLaughlin_etal_2014/McLaughlin_etal_2014_Table1_snapshot.R` and `Rscript McLaughlin_etal_2014/McLaughlin_etal_2014_Table1.R`.
+The analysis CSV SHA-256 remained `20113cdd86ad30037dae8c41ddedd7a0826c389628c1997c850a3b2b49a0202b`.

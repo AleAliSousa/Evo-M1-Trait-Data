@@ -58,3 +58,6 @@ this pass. See `__merging_GLI/README__merging.md` for the full record.
 
 Pipeline: Source -> Snapshot OK -> Data readable OK -> Species note OK -> Online database (pending
 registry insertion)
+
+## Source layout audit (2026-11-28)
+The snapshot now includes the printed caption and header tiers. Species labels appear only on the first layer row of each group; continuation cells remain blank as printed. The R reader skips the caption/header and groups the three layer rows. No values or downstream schema changed. Run: `Rscript Semendeferi_etal_2001_TABLE3.R`.

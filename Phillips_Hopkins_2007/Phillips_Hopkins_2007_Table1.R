@@ -11,9 +11,9 @@
 folder <- dirname(.sp); item_name <- tools::file_path_sans_ext(basename(.sp)); base <- dirname(folder)
 snap <- utils::read.csv(file.path(folder,paste0(item_name,'_snapshot.csv')),
                         header=FALSE,colClasses='character',na.strings='',check.names=FALSE,fileEncoding='UTF-8')
-stopifnot(nrow(snap)==30L,ncol(snap)==6L,snap[1,1]=='Subject',
-          snap[2,1]=='Chimpanzees',snap[19,1]=='Capuchins')
-source_rows <- c(3:18,20:30)
+stopifnot(nrow(snap)==32L,ncol(snap)==6L,snap[1,1]=='Table 1',
+          snap[3,2]=='MHI',snap[4,1]=='Chimpanzees',snap[21,1]=='Capuchins')
+source_rows <- c(5:20,22:32)
 d <- snap[source_rows,,drop=FALSE]
 stopifnot(nrow(d)==27L,!anyDuplicated(d[[1]]),all(d[[3]] %in% c('R','NR')))
 group <- c(rep('Chimpanzees',16),rep('Capuchins',11))

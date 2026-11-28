@@ -35,6 +35,7 @@ paper_dir <- dirname(.sp)
 item_name <- sub("_snapshot$", "", tools::file_path_sans_ext(basename(.sp)))   # Jacobs_etal_2018_Table3
 
 suppressPackageStartupMessages(library(openxlsx))
+source(file.path(dirname(paper_dir), "_helpers", "repair_empty_drawing_rels.R"))
 
 ## Each block below is the printed sheet exactly as it is written out: one line
 ## per worksheet row, cells separated by "|", an empty field where the page (or
@@ -45,6 +46,18 @@ write_sheet <- function(txt, sheet, filename, dims, bold_rows, wrap_rows, widths
                              function(x) { length(x) <- dims[2]; x }))
   g[!is.na(g) & g == ""] <- NA_character_
   stopifnot(nrow(g) == dims[1], ncol(g) == dims[2])
+  # The printed species cell has common name and binomial on two lines.
+  # The legacy text block stores those strings separately for readability;
+  # join them in the frozen grid so the source column positions are retained.
+  if (sheet == "Table3") {
+    data_rows <- c(5:15, 17:25)
+    stopifnot(all(!is.na(g[data_rows, 1]) & !is.na(g[data_rows, 2])))
+    g[data_rows, 1] <- paste(g[data_rows, 1], g[data_rows, 2], sep = "\n")
+    g[3, 1] <- "Species"
+    g <- g[, -2, drop = FALSE]
+    widths <- widths[-2]
+    dims[2] <- dims[2] - 1L
+  }
   wb <- createWorkbook()
   addWorksheet(wb, sheet)
   writeData(wb, sheet, as.data.frame(g, stringsAsFactors = FALSE),
@@ -59,6 +72,7 @@ write_sheet <- function(txt, sheet, filename, dims, bold_rows, wrap_rows, widths
   ## the widths the openpyxl version wrote.
   if (length(widths)) setColWidths(wb, sheet, cols = seq_along(widths), widths = widths - 0.71)
   saveWorkbook(wb, file.path(paper_dir, filename), overwrite = TRUE)
+  repair_empty_drawing_rels(file.path(paper_dir, filename))
   message(sprintf("%s [%s]: %d rows x %d cols", filename, sheet, dims[1], dims[2]))
 }
 

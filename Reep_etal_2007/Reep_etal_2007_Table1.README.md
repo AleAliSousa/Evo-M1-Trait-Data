@@ -57,3 +57,15 @@ all 319 cells matched. Two source comma-placement anomalies were normalized as
 thousands separators: Olingo isocortex `90,30.72` -> 9,030.72 and Florida manatee
 diencephalon `1,2847.68` -> 12,847.68.
 
+
+## Layout audit, 2026-11-28
+
+The former workbook added separate Order, Family, common-name, binomial,
+and specimen columns to the printed 11-volume grid. The restored sheet has
+one label column (common name and specimen number above the binomial),
+separate order and family heading rows, and the 11 adjacent printed
+measurement columns. The R reader extracts these identities and fills
+group headings for analysis. Run `Rscript Reep_etal_2007/Reep_etal_2007_Table1.R`.
+All 29 identities and 319 measurements are numerically unchanged. Fourteen
+output number strings changed only by floating-point representation, with a
+maximum difference of `1.46e-11`.

@@ -22,7 +22,7 @@
   "caption": "Table5",
   "locator": "Table 5, printed p.362",
   "species_constant": "Pan troglodytes",
-  "notes": "30 subject rows. Section headings transcribed into columns; displayed group means are summaries of these subjects, not extra subjects. T=touch, R=rub. Prior SR group is not the outcome of this mark test. Image checked to correct the text-layer artifacts in Kirk, Baccus and Wendy.",
+  "notes": "Snapshot preserves printed header tiers, section headings, outcome headings and four displayed M rows. Reader derives prior SR group and mark-test result from headings and selects 30 subject rows; printed means remain in the snapshot as summaries.",
   "custom_columns": [
     {
       "index": 1,
@@ -118,38 +118,7 @@
   "snapshot": "Povinelli_etal_1993_Table5_snapshot.csv",
   "item_encoded": "10.1037%2F0735-7036.107.4.347_Table5",
   "species_col": 1,
-  "keep_rows": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30
-  ],
+  "keep_rows": [],
   "expected_rows": 30,
   "columns": [
     {
@@ -244,5 +213,5 @@
     }
   ],
   "source_sha256": "495701a21a4f3515b2ff4ee3e722f4e64ddf15901314e4d36383e1bbd1dc067e",
-  "snapshot_sha256": "1a1dd8e4ae7aa9385d45fd1b06d2dc101c9fe5037c1c10979a93a64717c36665"
+  "snapshot_sha256": "1aececef6bc9d3427eeaaa5e039beeadeafe2120d46bb4556c1efc2267b32d48"
 }

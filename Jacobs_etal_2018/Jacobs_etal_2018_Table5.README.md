@@ -33,8 +33,10 @@ as a flag rather than as an invented zero-valued row.
 | Primate gigantopyramidal mean soma size | **987 µm²** | 987 µm² |
 
 The two n = 1 rows (clouded leopard Deep, ring-tailed lemur Deep) carry `NA` in every `_sd` column,
-not `0`. **Re-run `Jacobs_etal_2018_Table5.R` in RStudio** to confirm it reproduces the committed
-files — they were written by an offline mirror of the script (no R in the authoring environment).
+not `0`. `Rscript Jacobs_etal_2018/Jacobs_etal_2018_Table5_snapshot.R` and
+`Rscript Jacobs_etal_2018/Jacobs_etal_2018_Table5.R` were run on 2026-11-27;
+the 53-row analysis CSV remained byte-identical (SHA-256
+`29b4878f327b5c30d318676d775b8fa03aa215bf208c4dd46e3704c547f64fcd`).
 
 ## Source
 

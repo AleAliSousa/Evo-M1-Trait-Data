@@ -80,3 +80,6 @@ titled "TABLE 5. Total numbers of neurons and neuronal density (per mm3) in area
 looks like a paste/labelling slip (its title says Table 5 but Item number says TABLE 4). Not
 corrected here (registry edits are the owner's); flagging for the owner to fix the Item number on
 the neuron-density row.
+
+## Source layout audit (2026-11-28)
+The snapshot now includes the printed caption and header tiers. Species labels appear only on the first layer row of each group; continuation cells remain blank as printed. The R reader skips the caption/header and groups the three layer rows. No values or downstream schema changed. Run: `Rscript Semendeferi_etal_1998_TABLE4.R`.

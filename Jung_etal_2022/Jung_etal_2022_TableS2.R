@@ -33,15 +33,37 @@ snapshot_file <- file.path(folder, paste0(item_name, "_snapshot.xlsx"))
 output_file   <- file.path(folder, paste0(item_name, ".csv"))
 
 stopifnot(file.exists(snapshot_file))
-x <- readxl::read_excel(snapshot_file, sheet = "TableS2", skip = 2)
-
-names(x) <- c(
-  "species_as_published", "species", "body_mass_g", "body_mass_ref",
-  "orientation_pinwheel_density", "orientation_pinwheel_density_ref",
-  "orientation_column_spacing", "orientation_column_spacing_ref"
-)
-
-x[] <- lapply(x, function(z) if (is.character(z)) trimws(z) else z)
+grid <- readxl::read_excel(snapshot_file, sheet = "TableS2", skip = 1,
+                           col_types = "text")
+stopifnot(ncol(grid) == 4L, nrow(grid) == 9L,
+          identical(names(grid), c("Species", "Bodyweight (g)",
+                                   "Average pinwheel Density (ρ)",
+                                   "Column Spacing (Λ)")))
+map <- read.csv(file.path(folder, "reference_tables",
+                          "Jung_etal_2022_TableS2_species_map.csv"),
+                stringsAsFactors = FALSE)
+ix <- match(grid[[1]], map$species_as_published)
+stopifnot(!anyNA(ix), !anyDuplicated(map$species_as_published))
+split_cell <- function(values) {
+  parts <- regmatches(values, regexec(
+    "^([0-9]+(?:\\.[0-9]+)?)(?:g)?(?: \\(([^)]*)\\))?$", values))
+  stopifnot(all(lengths(parts) >= 2L))
+  number <- as.numeric(vapply(parts, `[[`, "", 2L))
+  ref <- vapply(parts, function(z) if (length(z) >= 3L) z[3] else "", "")
+  ref[!nzchar(ref)] <- NA_character_
+  list(number = number, ref = ref)
+}
+mass <- split_cell(grid[[2]])
+density <- split_cell(grid[[3]])
+spacing <- split_cell(grid[[4]])
+x <- data.frame(
+  species_as_published = grid[[1]], species = map$species[ix],
+  body_mass_g = mass$number, body_mass_ref = mass$ref,
+  orientation_pinwheel_density = density$number,
+  orientation_pinwheel_density_ref = density$ref,
+  orientation_column_spacing = spacing$number,
+  orientation_column_spacing_ref = spacing$ref,
+  stringsAsFactors = FALSE)
 write.csv(x, output_file, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 message("Wrote: ", output_file)
 

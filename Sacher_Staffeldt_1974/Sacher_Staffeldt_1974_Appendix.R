@@ -33,9 +33,28 @@ base        <- local({                                   # repo root; NA if run 
 setwd(folder)
 
 ## ---- read the frozen snapshot (verbatim headers) ----
-snap <- read.csv(snapshot_csv,
+grid <- read.csv(snapshot_csv, header = FALSE, skip = 2, fill = TRUE,
                  check.names = FALSE, stringsAsFactors = FALSE,
-                 na.strings = c("", "NA", "n.a.", "-", "--"))
+                 colClasses = "character", na.strings = NULL)
+names(grid) <- c("Species", "Gest. time", "Litter size", "Neonatal brain weight",
+                 "Neonatal body weight", "Adult brain weight", "Adult body weight",
+                 "Advancement brain", "Advancement body", "Reference numbers")
+group_now <- placenta_now <- NA_character_
+records <- list()
+for (i in seq_len(nrow(grid))) {
+  row <- grid[i,,drop = FALSE]
+  if (all(!nzchar(unlist(row[2:10])))) {
+    heading <- row$Species
+    group_now <- sub(" \\(.*$", "", heading)
+    placenta_now <- if (grepl(" \\(", heading)) sub("^.* \\((.*)\\)$", "\\1", heading) else NA_character_
+  } else {
+    records[[length(records)+1L]] <- data.frame(`Taxon group` = group_now,
+                                                `Placental type` = placenta_now,
+                                                row, check.names = FALSE)
+  }
+}
+snap <- do.call(rbind, records)
+stopifnot(nrow(snap) == 105L)
 
 num <- function(x) suppressWarnings(as.numeric(gsub(",", "", trimws(as.character(x)))))
 

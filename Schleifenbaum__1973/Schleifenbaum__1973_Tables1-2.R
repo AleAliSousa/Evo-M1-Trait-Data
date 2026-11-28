@@ -20,7 +20,13 @@ root_dir <- local({
 })
 
 table1 <- read.csv(file.path(paper_dir, "Schleifenbaum__1973_Table1_snapshot.csv"),
-                   check.names = FALSE, colClasses = "character", stringsAsFactors = FALSE)
+                   skip = 1, check.names = FALSE, colClasses = "character", stringsAsFactors = FALSE)
+names(table1) <- c("Nr_printed", "sex_printed", "age_printed", "NKG_g_printed", "HG_g_printed")
+table1 <- table1[nzchar(table1$Nr_printed),,drop = FALSE]
+group_map <- read.csv(file.path(paper_dir, "reference_tables", "Schleifenbaum__1973_Table1_group_map.csv"),
+                      colClasses = "character", stringsAsFactors = FALSE)
+table1$species_group_printed <- group_map$species_group[match(table1$Nr_printed, group_map$Nr_printed)]
+stopifnot(!anyNA(table1$species_group_printed))
 table2 <- read.csv(file.path(paper_dir, "Schleifenbaum__1973_Table2_snapshot.csv"),
                    check.names = FALSE, colClasses = "character", stringsAsFactors = FALSE)
 stopifnot(nrow(table1) == 33L, nrow(table2) == 16L)

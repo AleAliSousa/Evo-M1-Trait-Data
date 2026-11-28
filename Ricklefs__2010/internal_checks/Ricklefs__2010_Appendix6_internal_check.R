@@ -40,8 +40,10 @@ a4        <- file.path(item_dir, paste0(folder, "_Appendix4_snapshot.csv")) # si
 check_csv <- file.path(check_dir, paste0(item_name, "_internal_check.csv"))
 
 # ---- 1. Read the two frozen snapshots (all character, as printed) ----
-snap <- read.csv(frozen, check.names = FALSE, colClasses = "character", na.strings = character(0), encoding = "UTF-8")
-a4s  <- read.csv(a4,     check.names = FALSE, colClasses = "character", encoding = "UTF-8")
+source(file.path(root, "_helpers", "sectioned_source_grid.R"))
+sections <- c("Mammals", "Birds", "Reptiles and amphibians")
+snap <- read_sectioned_source_grid(frozen, sections, 425L)
+a4s  <- read_sectioned_source_grid(a4, sections, 487L)
 if (nrow(snap) != 425L) stop("expected 425 printed rows, got ", nrow(snap), call. = FALSE)
 
 # ---- 2. Check: every species here has Weibull parameters in Appendix 4 (same analysis set) ----

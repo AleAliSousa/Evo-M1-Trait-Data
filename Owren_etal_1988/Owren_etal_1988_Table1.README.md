@@ -29,7 +29,7 @@ Printed tables -> snapshot -> analysis csv -> public TSV.
 
 | file | role |
 |---|---|
-| `Owren_etal_1988_Table1_snapshot.csv` | frozen source, printed layout (Table 1 rows + Table 3 rows, tagged by `Table` column) |
+| `Owren_etal_1988_Table1_snapshot.csv` | source-shaped Table 1 and Table 3 grids, with frequency rows and adjacent species blocks |
 | `Owren_etal_1988_Table1.R` | reads the snapshot, writes CSV + public TSV |
 | `Owren_etal_1988_Table1.csv` | tidy analysis rows |
 | `reference_tables/Owren_etal_1988_Table1_definitions.csv` | data dictionary |
@@ -63,3 +63,17 @@ a number), flagged in `note`.
   including tricky range strings like `-6--2` (i.e., -6 to -2 dB) and
   `-5-8` (i.e., -5 to 8 dB), which the R script parses explicitly rather
   than by a naive single-hyphen split.
+
+## Snapshot layout audit
+
+Compared with the two printed grids on PDF pp. 102–103. The earlier snapshot
+had one row per species and frequency, which is the analysis layout. The
+corrected snapshot retains Table 1's four adjacent species blocks (M, SD,
+range), Table 3's three adjacent blocks (M, SD, range, n), their captions,
+and the Table 1 footnote. The R script expands these grids to long form.
+The former long snapshot also included a human row at 32.000 kHz with n=0
+and a “not tested” note, although the source prints blank human cells there.
+That invented row is now omitted from the output. All 93 printed data rows
+otherwise agree with the prior output after ignoring row IDs. Regenerate with
+`Rscript Owren_etal_1988/Owren_etal_1988_Table1.R` from the repository root.
+This is a layout and transcription check, not human visual signoff.

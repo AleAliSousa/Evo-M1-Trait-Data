@@ -63,7 +63,7 @@
     43,
     44,
     45,
-    46
+    48
   ],
   "expected_rows": 42,
   "columns": [
@@ -132,5 +132,5 @@
     }
   ],
   "source_sha256": "968302a300bac953762cac3563e3d8c8a2d4ff0f954d51679e92eb51f67a90be",
-  "snapshot_sha256": "0ad8b6248c4e8bbb020bb83662a02c8300fd5702e01b8257033e85c80e429eea"
+  "snapshot_sha256": "7ef5706dadc696208463e9971df05f4de5dd25b6ac06cf542ff9a19e60636ae0"
 }

@@ -135,3 +135,6 @@ snap1 <- rbind(
   c(paste0("^a ", fnB), rep("", 6)))
 stopifnot(nrow(snap1) == 13L, ncol(snap1) == 7L)
 freeze_xlsx(snap1, paste0(item_name, "_snapshot.xlsx"), "Table1")
+source(file.path(dirname(folder), "_helpers", "repair_empty_drawing_rels.R"))
+repair_empty_drawing_rels(file.path(folder, paste0(item_name, "_snapshot.xlsx")),
+                          dimension = "G13")

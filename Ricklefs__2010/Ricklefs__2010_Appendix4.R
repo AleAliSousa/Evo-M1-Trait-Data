@@ -40,7 +40,9 @@ frozen    <- file.path(item_dir, paste0(item_name, "_snapshot.csv"))
 pdf_file  <- file.path(item_dir, "sapp.pdf")
 
 # ---- 1. Read the frozen snapshot (all character, as printed) ----
-snap <- read.csv(frozen, check.names = FALSE, colClasses = "character", na.strings = character(0), encoding = "UTF-8")
+source(file.path(root, "_helpers", "sectioned_source_grid.R"))
+snap <- read_sectioned_source_grid(frozen,
+  c("Mammals", "Birds", "Reptiles and amphibians"), 487L)
 if (nrow(snap) != 487L) stop("expected 487 printed rows, got ", nrow(snap), call. = FALSE)
 
 # ---- 2. Clean ----

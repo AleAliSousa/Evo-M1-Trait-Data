@@ -7,15 +7,9 @@
 ## doi:10.1037/0735-7036.102.2.99
 ##
 ## Source is a born-digital PDF with a clean, directly extractable text
-## layer; Table 1 (p. 102, frequencies up to 32.0 kHz, all 4 subject
-## groups) and Table 3 (p. 103, frequencies above 32.0 kHz, monkey
-## subjects only) were transcribed directly and cross-checked against a
-## 200-dpi page render, because both tables report the SAME experiment's
-## audiogram (Table 3 is simply the high-frequency extension of Table 1
-## for the 3 monkey species, after humans and one macaque/de Brazza's
-## individual dropped out of responding), so they are combined here into
-## one tidy long-format dataset rather than built as two separate
-## registry items.
+## layer. The snapshot preserves the two printed grids (Table 1, p. 102;
+## Table 3, p. 103) with frequency rows and adjacent species blocks.
+## This reader expands them into a combined long-format dataset.
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -45,9 +39,10 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE,
-                  colClasses = "character", encoding = "UTF-8")
-stopifnot(nrow(snap) == 94)
+grid <- read.csv(snapshot_csv, header = FALSE, stringsAsFactors = FALSE,
+                 check.names = FALSE, colClasses = "character", fill = TRUE,
+                 encoding = "UTF-8", na.strings = character())
+stopifnot(ncol(grid) == 13L, nrow(grid) == 35L)
 
 ## 3. CLEAN -----------------------------------------------------------
 common_name_lut <- c(
@@ -56,6 +51,45 @@ common_name_lut <- c(
   "Macaca fuscata"          = "Japanese macaque",
   "Homo sapiens"            = "Human"
 )
+
+species_order <- names(common_name_lut)
+table_markers <- which(grid[[1]] %in% c("Table 1", "Table 3"))
+stopifnot(length(table_markers) == 2L)
+frequency_rows <- which(grepl("^[0-9]+\\.[0-9]+$", grid[[1]]))
+stopifnot(length(frequency_rows) == 25L)
+
+expanded <- list()
+for (i in frequency_rows) {
+  table_name <- if (i < table_markers[2]) "Table1" else "Table3"
+  n_species <- if (table_name == "Table1") 4L else 3L
+  for (j in seq_len(n_species)) {
+    offset <- if (table_name == "Table1") 1L + (j - 1L) * 3L else 1L + (j - 1L) * 4L
+    values <- as.character(unlist(grid[i, (offset + 1L):(offset + 3L)], use.names = FALSE))
+    if (all(is.na(values) | !nzchar(values))) next # Table 1, 32 kHz: no human cells printed
+    n <- if (table_name == "Table3") {
+      as.integer(grid[i, offset + 4L])
+    } else if (j < 4L) {
+      c(3L, 5L, 5L)[j]
+    } else if (grid[i, 1] == "16.000") 2L else if (grid[i, 1] == "22.625") 1L else 4L
+    note <- if (table_name == "Table1" && j == 4L && grid[i, 1] == "16.000") {
+      "Based on two humans"
+    } else if (table_name == "Table1" && j == 4L && grid[i, 1] == "22.625") {
+      "Based on one human"
+    } else if (table_name == "Table3" && n == 1L) {
+      "single subject; no SD/range printed"
+    } else if (table_name == "Table3" && n == 0L) {
+      "no subjects responded at loudest signal producible (~72 dB SPL); printed as >72"
+    } else ""
+    expanded[[length(expanded) + 1L]] <- data.frame(
+      Table = table_name, `Frequency (kHz)` = grid[i, 1], Species = species_order[j],
+      n = n, `M (dB)` = sub("[ab]$", "", values[1]),
+      `SD (dB)` = sub("[ab]$", "", values[2]),
+      `Range (dB)` = sub("[ab]$", "", values[3]), `Range note` = note,
+      check.names = FALSE, stringsAsFactors = FALSE)
+  }
+}
+snap <- dplyr::bind_rows(expanded)
+stopifnot(nrow(snap) == 93L)
 
 ## Ranges are printed like "57-67" or, for negative bounds, "-6--2" / "-5-8".
 ## Split on the first "-" that is not the leading sign of the range itself.

@@ -28,3 +28,6 @@ To reproduce the Mink comparison, run
 builders. Table II's printed means give spinal/brain ratios of **187/211 =
 0.886** for winter frogs and **188/204 = 0.922** for spring frogs. Both support
 Mink's approximate 90% description; neither is a direct *Rana pipiens* rate.
+
+## Source layout audit (2026-11-28)
+The snapshot now includes the printed Table II title, oxygen-unit line and tissue-group header tier above its existing source-order data grid. The R reader skips those source header rows. `Rscript Rosenberg__1935/Rosenberg__1935_TableII.R` regenerates the unchanged analysis CSV. The scanned header typography is approximated by text; no new values were inferred.

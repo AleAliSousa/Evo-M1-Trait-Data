@@ -20,7 +20,7 @@
   "unit": "mixed",
   "caption": "Table1",
   "locator": "Table 1, printed p.61",
-  "notes": "Volumes mL → mm3. PCH measured for this study; FM/PF from previous work. Left/right kept separate. Table contains 25 rows although Methods states 29 individuals; no missing individuals invented.",
+  "notes": "Volumes mL → mm3. PCH measured for this study; FM/PF from previous work. Left/right kept separate. Table contains 25 rows although Methods states 29 individuals; no missing individuals invented. Printed wrapped species labels are retained in their own source rows and joined by the R reader.",
   "custom_columns": [
     {
       "index": 1,
@@ -109,31 +109,31 @@
   "item_encoded": "10.1111%2Fnyas.12047_Table1",
   "species_col": 1,
   "keep_rows": [
-    1,
-    2,
-    3,
     4,
     5,
     6,
     7,
     8,
-    9,
     10,
     11,
-    12,
     13,
     14,
     15,
     16,
-    17,
     18,
-    19,
     20,
-    21,
-    22,
     23,
-    24,
-    25
+    25,
+    26,
+    28,
+    29,
+    31,
+    33,
+    35,
+    38,
+    41,
+    43,
+    46
   ],
   "expected_rows": 25,
   "columns": [
@@ -220,5 +220,6 @@
     }
   ],
   "source_sha256": "119a78531116761deaef378f4625c550d92ee76ea191706e8a5ab18dfd02eed0",
-  "snapshot_sha256": "e5251d66503d3e603cf62215ad787b87869938a58942c803df440c2e7d0d091e"
+  "snapshot_sha256": "3bdcd18ea4bea1be62000cb9935b7374ce2708f3827ac4f8eb8a80084bc45e31",
+  "append_following_species_lines": true
 }

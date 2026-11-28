@@ -46,7 +46,7 @@ csv_path  <- file.path(item_dir, paste0(item_name, ".csv"))
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 
 ## ---- 1. Read the frozen printed grid ----
-grid <- utils::read.csv(frozen, header = FALSE, colClasses = "character", check.names = FALSE,
+grid <- utils::read.csv(frozen, header = FALSE, skip = 1, colClasses = "character", check.names = FALSE,
                         na.strings = character(0), encoding = "UTF-8")
 if (ncol(grid) != 13L || nrow(grid) != 6L)
   stop("expected the 6 x 13 printed grid, got ", nrow(grid), " x ", ncol(grid), call. = FALSE)

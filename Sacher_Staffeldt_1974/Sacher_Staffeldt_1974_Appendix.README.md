@@ -21,3 +21,6 @@ PDF `Sacher_Staffeldt_1974.pdf` (copied from the owner's EndNote library, record
 - Gestation is "active fetal development" (delayed implantation excluded).
 - Neonatal weights: 39 species were weighed by the authors (refs 3, 4, 13, 26, 31) — primary for those rows; the rest are literature.
 - Printed spellings (e.g. *Alouatta paliatta*) are kept as printed; harmonise downstream.
+
+## Source layout audit (2026-11-28)
+The printed Appendix uses order/suborder headings, with placental type in parentheses after each heading. The snapshot now has those heading rows and the ten printed data columns, rather than repeated `Taxon group` and `Placental type` data columns. The R reader carries headings into the 105 analysis rows. `Rscript Sacher_Staffeldt_1974/Sacher_Staffeldt_1974_Appendix.R` regenerates the unchanged analysis CSV. The group headings were read from the scanned PDF; typography is approximated as text.

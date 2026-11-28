@@ -60,3 +60,13 @@ been tested multiple times by different research groups and methods.
 
 ## Units
 kHz (all frequency columns).
+
+## Layout audit, 2026-11-28
+
+The former snapshot split the two printed ranges into four columns, moved
+footnote marks to a separate column, and repeated species on continuation
+rows. The snapshot now has the six printed columns, range cells, inline
+footnote marks, continuation blanks and closing notes. The R reader splits
+ranges and footnotes for analysis. Run
+`Rscript Mooney_etal_2012/Mooney_etal_2012_Table4.1.R`; the analysis CSV
+SHA-256 remained `138ef89798833268e6bf08e96d071fb74bf4b42ca7a15701dc81989e2064c433`.

@@ -14,9 +14,9 @@ wild-population fits. They are **not in AnAge**, the Amniote database, PanTHERIA
 project's only cross-vertebrate table of ageing rates.
 
 ## Files
-- `Ricklefs__2010_Appendix4_snapshot.csv`: **frozen snapshot**. Sections are stacked in printed order with a
-  `section` column, the headers are as printed (ω is a Greek glyph with no text-layer character and is written "ω"),
-  and values are as printed.
+- `Ricklefs__2010_Appendix4_snapshot.csv`: **frozen snapshot**. Sections are stacked in printed order as
+  separate source grids with their own heading and column row. The R reader adds the `section` analysis column.
+  The headers retain ω (the Greek glyph lacks a text-layer character), and values are as printed.
 - `Ricklefs__2010_Appendix4.R`: the build. It writes:
   - `Ricklefs__2010_Appendix4.csv`: analysis CSV, 487 rows;
   - `__Public/comparative-data/10.1073%2Fpnas.1005862107_Appendix4.tsv`: public TSV;
@@ -37,6 +37,10 @@ project's only cross-vertebrate table of ageing rates.
 
 ## Reader / provenance
 The values were read from the SI text layer by the extract script, run by an AI assistant on 2026-10-23.
+The 2026-11-28 layout audit replaced the former union-column snapshot with the
+three source grids. Running `Rscript Ricklefs__2010/Ricklefs__2010_Appendix4_snapshot.R`
+and then `Rscript Ricklefs__2010/Ricklefs__2010_Appendix4.R` reproduced the
+487-row analysis CSV byte for byte (SHA-256 `91007867e9656b6044e84a22b6ab9f1b3854fe950bcbc637f2de621c06d660b2`).
 - The row count was checked against an independent count of data lines in the plain-text layer: 487 = 487.
 - The values were checked arithmetically with the ω check below.
 - **The RA side-by-side check against SI pp. 5–17 is pending.**

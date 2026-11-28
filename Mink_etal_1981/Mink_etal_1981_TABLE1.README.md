@@ -228,3 +228,11 @@ Generated from `reference_tables/Mink_etal_1981_errata.csv` by `_tools/dataset_b
 
 5 recorded, 5 open (proposed), 0 confirmed, 0 withdrawn.
 <!-- errata:end -->
+
+## Snapshot package repair, 2026-11-28
+
+The active XLSX had only a title cell and dangling drawing links. The existing
+source-grid script rebuilt the printed 72×13 layout; the shared workbook repair
+removes empty drawing relationships so spreadsheet readers can open it. Run
+`Rscript Mink_etal_1981/Mink_etal_1981_TABLE1_snapshot.R` and `Rscript Mink_etal_1981/Mink_etal_1981_TABLE1.R`.
+The analysis CSV SHA-256 remained `3c9079f8839d52b700ae2c6960fe21904737c9ee3b008a98fff59fe1bf82ac50`.

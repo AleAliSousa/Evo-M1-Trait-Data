@@ -61,3 +61,6 @@ Rosenberg observation. Do not substitute Rosenberg's raw tissue values for
 Mink's modeled rate or count them as independent *R. pipiens* data.
 
 Table II provides a second check; see `Rosenberg__1935_TableII.README.md`.
+
+## Source layout audit (2026-11-28)
+The snapshot now includes the printed Table I title, oxygen-unit line and tissue-group header tier above its existing source-order data grid. The R reader skips those source header rows. `Rscript Rosenberg__1935/Rosenberg__1935_TableI.R` regenerates the unchanged analysis CSV. The scanned header typography is approximated by text; no new values were inferred.

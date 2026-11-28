@@ -17,8 +17,9 @@ inherited can be compared with the current build (`deMagalhães_etal_2024`, Buil
 AnAge download.
 
 ## Files
-- `Ricklefs__2010_Appendix6_snapshot.csv`: **frozen snapshot**. The three sections are stacked in printed order with a
-  `section` column. Each section's headers are as printed; a header that two sections share is one column.
+- `Ricklefs__2010_Appendix6_snapshot.csv`: **frozen snapshot**. The three sections are stacked in printed order
+  as separate source grids with their own headings and column rows. The R reader joins the section-specific
+  columns and adds the `section` analysis column.
 - `Ricklefs__2010_Appendix6.R`: the build. It writes:
   - `Ricklefs__2010_Appendix6.csv`: analysis CSV, 425 rows, one column per quantity across sections;
   - `__Public/comparative-data/10.1073%2Fpnas.1005862107_Appendix6.tsv`: public TSV;
@@ -41,6 +42,10 @@ AnAge download.
 
 ## Reader / provenance
 The values were read from the SI text layer by the extract script, run by an AI assistant on 2026-10-23.
+The 2026-11-28 layout audit replaced the former union-column snapshot with the
+three source grids. Running `Rscript Ricklefs__2010/Ricklefs__2010_Appendix6_snapshot.R`
+and then `Rscript Ricklefs__2010/Ricklefs__2010_Appendix6.R` reproduced the
+425-row analysis CSV byte for byte (SHA-256 `5d4e7051b6e9f822cc3b592e3d3c6927f4fa90882ebef0a71df4800295e50a36`).
 - The row count was checked against an independent count of data lines: 425 = 425.
 - 410 of 425 printed binomials are identical to one in Appendix 4. The others differ by Appendix 4 misspellings.
 - **The RA side-by-side check against SI pp. 19–29 is pending.**

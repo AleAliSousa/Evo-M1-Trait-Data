@@ -37,12 +37,12 @@ species' visual peripheries.
 
 ## Source → snapshot → CSV
 
-- **Source:** `pb050091supp.pdf` (the paper's electronic supplement), in this folder — a
-  born-digital PDF; text extraction was clean and every value was cross-checked against a 200 dpi
-  page-image render (page 3 of 3). The main paper PDF (`Kaskan-2005-Peripheral variability and
+- **Source:** `pb050091supp.pdf` (the paper's electronic supplement), in this folder. Appendix B
+  Table 2 on page 3 is an image table, so its layout was checked against the rendered page rather
+  than the PDF text layer. The main paper PDF (`Kaskan-2005-Peripheral variability and
   central.pdf`) contains no additional tabulated data usable here.
-- **Snapshot:** `Kaskan_etal_2005_TableS2_snapshot.csv` — journal-faithful layout including the
-  printed per-species mean and standard-deviation rows.
+- **Snapshot:** `Kaskan_etal_2005_TableS2_snapshot.csv` — the four printed columns, species
+  blocks, blank separators, case labels, mean/standard-deviation rows and display spacing.
 - **Analysis CSV:** `Kaskan_etal_2005_TableS2.csv` — long format, **individual specimens only**
   (mean/SD rows excluded, since they are simple descriptive statistics of the rows already
   present); adds two derived columns not printed in the source, `cone_density_per_mm2` and
@@ -53,4 +53,14 @@ species' visual peripheries.
 Every species' printed mean and standard deviation for all three columns (retinal area, cone
 count, rod count) were independently recomputed from the individual case values and matched the
 printed summary statistics exactly (checked by script, all 5 species × 3 columns × 2 statistics =
-30 values, zero discrepancies).
+30 values, zero discrepancies). The current R builder reads all 19 case rows
+directly from the snapshot; its density columns are computed there. The former
+builder had hardcoded the 19 case measurements.
+
+Layout correction 2026-11-27: the former five-column snapshot repeated species
+and added a separate case column, changing the printed grid. The four-column
+source sketch was restored from the page image. Running
+`Rscript Kaskan_etal_2005/Kaskan_etal_2005_TableS2.R` rebuilt the 19-row CSV
+byte-identically (SHA-256
+`0edcecd0591e615ffcd8c8d29511e6b56323db71edd851f5e2aed156b7402678`).
+This is assistant layout checking, not independent human signoff.

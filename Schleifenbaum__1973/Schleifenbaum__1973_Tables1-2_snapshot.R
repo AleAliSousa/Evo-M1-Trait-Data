@@ -65,7 +65,19 @@ table2 <- read.delim(text = table2_txt, sep = "|", check.names = FALSE,
                      colClasses = "character", stringsAsFactors = FALSE)
 stopifnot(nrow(table1) == 33L, nrow(table2) == 16L)
 
-write.csv(table1, file.path(paper_dir, "Schleifenbaum__1973_Table1_snapshot.csv"),
+table1_grid <- rbind(
+  c("Tabelle 1. Material Großpudel und Wölfe", rep("", 4)),
+  c("Nr.", "Geschlecht", "Alter", "NKG (g)", "HG (g)"),
+  as.matrix(table1[1:18, c("Nr_printed", "sex_printed", "age_printed", "NKG_g_printed", "HG_g_printed")]),
+  rep("", 5),
+  as.matrix(table1[19:33, c("Nr_printed", "sex_printed", "age_printed", "NKG_g_printed", "HG_g_printed")])
+)
+write.table(table1_grid, file.path(paper_dir, "Schleifenbaum__1973_Table1_snapshot.csv"),
+            sep = ",", row.names = FALSE, col.names = FALSE, na = "")
+group_map <- table1[c("Nr_printed", "species_group_printed")]
+names(group_map) <- c("Nr_printed", "species_group")
+dir.create(file.path(paper_dir, "reference_tables"), showWarnings = FALSE)
+write.csv(group_map, file.path(paper_dir, "reference_tables", "Schleifenbaum__1973_Table1_group_map.csv"),
           row.names = FALSE, na = "")
 write.csv(table2, file.path(paper_dir, "Schleifenbaum__1973_Table2_snapshot.csv"),
           row.names = FALSE, na = "")

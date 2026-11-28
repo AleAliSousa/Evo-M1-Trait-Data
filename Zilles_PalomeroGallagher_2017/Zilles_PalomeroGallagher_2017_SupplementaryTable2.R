@@ -46,14 +46,25 @@ public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 library(readxl)
 
 ## 2. READ FROZEN SNAPSHOT (positional; duplicate "(SD)"/"CV" headers as printed) ----------------
-snap <- utils::read.csv(snapshot_csv, header = FALSE, skip = 1, colClasses = "character",
-                 check.names = FALSE, encoding = "UTF-8", na.strings = character(0))
-names(snap) <- c("page", "receptor_block", "receptor_as_printed", "Region",
-                 "supra_mean", "supra_sd", "supra_cv",
-                 "gran_mean",  "gran_sd",  "gran_cv",
+grid <- utils::read.csv(snapshot_csv, header = FALSE, colClasses = "character",
+                        check.names = FALSE, encoding = "UTF-8", na.strings = character(0),
+                        fill = TRUE, blank.lines.skip = FALSE)
+visual_map <- utils::read.csv(file.path(folder, "reference_tables",
+                                      paste0(item_name, "_visual_map.csv")),
+                              colClasses = "character", na.strings = character(0))
+snap <- grid[as.integer(visual_map$grid_row),,drop = FALSE]
+names(snap) <- c("Region", "supra_mean", "supra_sd", "supra_cv",
+                 "gran_mean", "gran_sd", "gran_cv",
                  "infra_mean", "infra_sd", "infra_cv",
-                 "all_mean",   "all_sd",   "all_cv",
-                 "highlight")
+                 "all_mean", "all_sd", "all_cv")
+snap$page <- visual_map$page
+snap$receptor_block <- visual_map$receptor_block
+heading <- vapply(seq_len(15), function(b) {
+  first <- which(visual_map$receptor_block == b)[1]
+  grid[[1]][as.integer(visual_map$grid_row[first]) - 2L]
+}, character(1))
+snap$receptor_as_printed <- heading[as.integer(visual_map$receptor_block)]
+snap$highlight <- visual_map$highlight
 stopifnot(nrow(snap) == 15 * 44)
 
 ## 3. REFORMAT snapshot -> analysis data ------------------------------------

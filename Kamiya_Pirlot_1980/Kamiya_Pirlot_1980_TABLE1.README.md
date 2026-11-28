@@ -1,8 +1,8 @@
 # Kamiya_Pirlot_1980_TABLE1
 
-## Status: 3 snapshot cells corrected 2026-10-13, NOT FINISHED (human check and public TSV pending)
+## Status: source layout restored; N progression index resolved from three places in the article
 
-This README replaced a 4-line stub on 2026-10-13. On the same day 3 snapshot cells were corrected to the printed values (see QA) and the analysis CSV was regenerated. The R script, definitions and registry row were not changed. The public TSV has **not** been updated yet. No registry invariant is claimed passed.
+This README replaced a 4-line stub on 2026-10-13. On the same day 3 snapshot cells were corrected against the scanned page (see QA). On 2026-11-27 the printed table layout was restored. On 2026-11-28 the N progression index was resolved against Table 1, the text, and Table 3 in the same article; the R reader and public TSV were rebuilt.
 
 ## Source → snapshot
 
@@ -10,12 +10,12 @@ Kamiya, T., & Pirlot, P. (1980). Brain organization in *Platanista gangetica*. *
 
 Locus: **TABLE 1, "Volumes and progression in the brain of P. gangetica"**, printed p. 107 (PDF page 4 of the folder PDF).
 
-The folder PDF has an unusual name, `kamiya_pirlot_1980_114NeverExisted.pdf`. [TO CHECK: what "114NeverExisted" refers to; possibly an earlier page or volume reference that turned out to be wrong.] The file holds:
+The folder PDF is named `kamiya_pirlot_1980_114NeverExisted.pdf` to record that printed p. 114 never existed. The owner reports that the British Library checked this. The scan moves directly from printed p. 113 to p. 115 (PDF pages 10–11), so p. 114 is a publication-pagination gap, not a missing scan page. The PDF contains the correct 1980 article. It holds:
 - a British Library document-supply cover sheet (PDF page 1);
 - the full article as **image-only scans with no usable text layer** (PDF pages 2–13; printed pp. 105–116, including Tables 1–3 and the Abbreviations);
 - section and plate figures (later pages), where OCR picked up only scattered diagram labels.
 
-The existing definitions file says the PDF is "a poor/garbled scan of brain-section diagram labels, not the article text". **That is not accurate.** The article text, the Abbreviations paragraph (p. 106) and Table 1 are present and legible as images; only the OCR text layer is missing. The component definitions marked `UNCONFIRMED` there are confirmed by the paper's Abbreviations paragraph:
+The article text, the Abbreviations paragraph (p. 106) and Table 1 are present and legible as images; only the OCR text layer is missing. The component definitions are confirmed by the paper's Abbreviations paragraph and recorded in the definitions file:
 - N = neocortex;
 - Rh = rhinencephalon or paleocortex (P);
 - S = septum;
@@ -26,11 +26,9 @@ The existing definitions file says the PDF is "a poor/garbled scan of brain-sect
 - C = cerebellum, including pontine fibres;
 - O = medulla oblongata.
 
-[TO CHECK: update the definitions file accordingly. Not done here because that file was out of scope.]
-
 Source format: scanned journal pages, legible as images, with no OCR layer for the article pages.
 
-`Kamiya_Pirlot_1980_TABLE1_snapshot.csv` has 9 component rows and 3 value columns: volume (mm³), percent of total brain, progression index. The printed sum row (158,164.90 mm³ / 100.00) and the printed "Total brain 170 g with body-weight 17.5 kg … 842" line are not stored as rows; they are recorded here. [TO CHECK: the person who transcribed the snapshot, and the date, are not recorded.]
+`Kamiya_Pirlot_1980_TABLE1_snapshot.csv` has the printed four-column grid: caption, original headings, nine component rows, the unlabelled sum row (158,164.90 mm³ / 100.00), and the "Total brain 170 g with body-weight 17.5 kg … 842" line. R selects the nine component rows and parses printed thousands commas. The N progression index is `3,903`: Table 1 on p. 107, the text on p. 109, and Table 3 on p. 109 all agree. The older 1980 copy in the `Kamiya_Pirlot_1988` folder also gives `3,903` and records the owner's 15 October 2026 visual confirmation. The earlier `3,909` was a scan-reading error, not an independently evidenced published correction.
 
 ## Snapshot → data readable
 
@@ -41,7 +39,7 @@ Run `Kamiya_Pirlot_1980_TABLE1.R` in a clean R session. It:
 4. writes `Kamiya_Pirlot_1980_TABLE1.csv`;
 5. writes `<Item encoded>.tsv` (registry: `SRWRI%3A32%3A105-126_TABLE1`) to `__Public/comparative-data/` if the registry lookup succeeds.
 
-The R script does not transform any values.
+The R script selects printed component rows and converts display punctuation to numeric values; it does not change measurements.
 
 Method ("Material and techniques", p. 105): one *Platanista gangetica* (Indus river dolphin) from the Indus River, Pakistan. It measured 106.5 cm, weighed 17.5 kg and was assumed to be about one year old; its brain weighed 170 g. Preparation:
 1. brain fixed in 1/6 formalin;
@@ -70,16 +68,12 @@ On 2026-10-13 an AI assistant (not a human) compared the 27 snapshot values with
 |---|---|---|---|---|
 | Rh | volume_mm3 | 3,599.59 | 3596.59 | 3599.59 |
 | D | volume_mm3 | 9,893.12 | 9898.12 | 9893.12 |
-| N | progression_index | 3,909 | 3903 | 3909 |
+| N | progression_index | 3,903 | 3903 | 3903 |
 
-The arithmetic supports the two volume corrections. The corrected volumes sum to 158,164.81, against the printed total of 158,164.90; the old values summed to 158,166.81. The D percentage (6.25) also fits 9,893.12 (6.255%) better than 9,898.12 (6.258%). No arithmetic check is possible for the progression index: 3,909 vs 3,903 rests on the image reading alone, and the 9/3 digits are close on this scan. **[TO CHECK: a human should confirm all three digits against p. 107.]**
+The arithmetic supports the two volume corrections. The corrected volumes sum to 158,164.81, against the printed total of 158,164.90; the old values summed to 158,166.81. The D percentage (6.25) also fits 9,893.12 (6.255%) better than 9,898.12 (6.258%). The progression index is non-additive; its resolution comes from the independent repeats in the same paper. The printed component volumes remain 0.09 mm³ short of their printed sum, an unresolved source arithmetic discrepancy left as printed.
 
-`Kamiya_Pirlot_1980_TABLE1.csv` was regenerated with the same transformation as the R script (snapshot + `source`, R `write.csv` formatting). R itself was not run; the formatter reproduces the previous CSV exactly from the previous snapshot.
+The duplicate 1980 reader formerly stored in `Kamiya_Pirlot_1988/` contained useful source-table checks. They are now in this folder's active R reader: it checks the nine component volumes and percentages against the printed sum and each displayed percentage against the printed volume. On 2026-11-28, 10 of 11 checks passed; the volume sum alone differed by −0.09 mm³, more than rounding of nine two-decimal cells can explain. The source gives no basis for changing a component or the printed total, so both remain as printed. The duplicate snapshot and CSV were byte-identical to this folder's corrected versions; the misplaced duplicate files were removed after merging this QA and the owner's `3,903` confirmation.
 
-Expected analysis rows: **9**. Definitions: `reference_tables/Kamiya_Pirlot_1980_TABLE1_definitions.csv` (its UNCONFIRMED notes are now answered by the Abbreviations paragraph; see above). Registry public TSV: `SRWRI%3A32%3A105-126_TABLE1.tsv`, which still holds the 3 old values.
+`Rscript --vanilla Kamiya_Pirlot_1980/Kamiya_Pirlot_1980_TABLE1.R` ran on 2026-11-28. The nine-row analysis CSV and public TSV now carry `3903` for N.
 
-Pending:
-- human confirmation of the 3 digits;
-- **re-run `Kamiya_Pirlot_1980_TABLE1.R`** in R to rewrite the public TSV;
-- update the definitions' UNCONFIRMED notes;
-- clean R build/validate.
+Expected analysis rows: **9**. Definitions: `reference_tables/Kamiya_Pirlot_1980_TABLE1_definitions.csv`. Registry public TSV: `SRWRI%3A32%3A105-126_TABLE1.tsv`, regenerated from this R reader. Independent full-table human signoff remains separate.

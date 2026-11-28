@@ -15,8 +15,35 @@ repo_base <- normalizePath(file.path(folder, ".."))
 source(file.path(repo_base, "_helpers", "cortical_layers_source_common.R"))
 
 item_name <- "Jacobs_etal_2016_Table1"
-raw <- read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
-                stringsAsFactors = FALSE, check.names = FALSE, na.strings = "")
+grid <- read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
+                 header = FALSE, stringsAsFactors = FALSE, na.strings = "",
+                 check.names = FALSE)
+# The source has species panels and regions side by side. Gather those cells
+# here, preserving the former analysis order (region, then layer).
+read_panel <- function(header_row, species, regions) {
+  stopifnot(identical(grid[header_row, 1], species))
+  stopifnot(identical(as.character(unlist(grid[header_row, 2:(length(regions) + 1)])), regions))
+  layers <- as.character(grid[(header_row + 1):(header_row + 7), 1])
+  stopifnot(identical(layers, c(paste("Layer", c("I", "II", "III", "IV", "V", "VI")),
+                                 "Gray/white matter junction")))
+  do.call(rbind, lapply(seq_along(regions), function(j) {
+    values <- as.character(grid[(header_row + 1):(header_row + 7), j + 1])
+    absent <- values == "–"
+    parts <- strsplit(gsub(",", "", values), " ± ", fixed = TRUE)
+    mean <- vapply(parts, function(x) if (length(x) == 2) x[1] else NA_character_, "")
+    sd <- vapply(parts, function(x) if (length(x) == 2) x[2] else NA_character_, "")
+    data.frame(species_printed = species, region_printed = regions[j],
+               layer_printed = layers, mean_um_printed = as.numeric(mean),
+               sd_um_printed = as.numeric(sd),
+               presence_printed = ifelse(absent, "absent (-)",
+                                         ifelse(layers == "Gray/white matter junction",
+                                                "not applicable", "present")),
+               stringsAsFactors = FALSE)
+  }))
+}
+raw <- rbind(read_panel(2, "Newborn giraffe", c("Motor cortex", "Visual cortex")),
+             read_panel(10, "Newborn elephant",
+                        c("Frontal cortex", "Motor cortex", "Occipital cortex")))
 
 is_giraffe <- raw$species_printed == "Newborn giraffe"
 Species <- character(nrow(raw))

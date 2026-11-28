@@ -31,3 +31,6 @@ left block from `pdftotext -layout` (journal p. 30). Frozen in
 this**) + public TSV. Built offline 2026-08-31 (Python mirror) — re-run the .R in RStudio.
 
 Pipeline: Source ✅ → Snapshot ✅ → Data readable ✅ → Registry stage ⬜ → R rerun ⬜ → Merge ⬜
+
+## Source layout audit (2026-11-28)
+The paper prints Table 1 across pages 30 and 31. The snapshot now has separate `Table1_page30` (14 columns) and `Table1_page31` (8 columns) sheets in printed row order. Literature reference superscripts are appended within their source cells. The R reader aligns the page blocks by row and parses the superscripts. `Rscript Sherwood_etal_2003/Sherwood_etal_2003_Table1.R` regenerates the unchanged 25-taxon analysis CSV.

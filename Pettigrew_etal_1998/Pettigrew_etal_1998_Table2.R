@@ -36,9 +36,23 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE,
-                  colClasses = "character", encoding = "UTF-8")
-stopifnot(nrow(snap) == 13)
+grid <- read.csv(snapshot_csv, header = FALSE, fill = TRUE,
+                 stringsAsFactors = FALSE, check.names = FALSE,
+                 colClasses = "character", encoding = "UTF-8", na.strings = NULL)
+stopifnot(nrow(grid) == 17L, ncol(grid) == 4L,
+          startsWith(grid[[1]][1], "Table 2."))
+group <- ""
+records <- list()
+for (i in 3:nrow(grid)) {
+  if (grepl("^species with ", grid[[1]][i])) group <- grid[[1]][i]
+  else records[[length(records) + 1L]] <- c(group,
+    as.character(unlist(grid[i, ], use.names = FALSE)))
+}
+snap <- as.data.frame(do.call(rbind, records), stringsAsFactors = FALSE)
+names(snap) <- c("Species group", "Species",
+  "Linear magnification factor (mm cortex/deg)",
+  "Acuity from ganglion cell density (cycles/deg)", "Ratio (cycles/mm)")
+stopifnot(nrow(snap) == 13L)
 
 binomial_map <- c(
   "human" = "Homo sapiens", "marmoset" = "Callithrix jacchus",
@@ -50,7 +64,7 @@ binomial_map <- c(
 )
 
 ## 3. CLEAN -----------------------------------------------------------
-num <- function(x) suppressWarnings(as.numeric(x))
+num <- function(x) suppressWarnings(as.numeric(sub("^ca[.] ", "", x)))
 final.dataframe <- tibble(
   species_row = seq_len(nrow(snap)),
   common_name = snap$Species,

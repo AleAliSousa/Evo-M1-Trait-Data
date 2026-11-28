@@ -1,5 +1,5 @@
 ## Pirlot__1981_TABLEII
-## Input : faithful manual TABLEII_snapshot.xlsx (three printed panels)
+## Input : TABLEII_snapshot.xlsx (three printed page sheets)
 ## Output: Pirlot__1981_TABLEII.csv and DOI-coded public TSV from __ReadMe.xlsx
 options(scipen=999)
 .sp <- local({
@@ -19,8 +19,19 @@ options(scipen=999)
 })
 folder <- dirname(.sp); item_name <- tools::file_path_sans_ext(basename(.sp)); setwd(folder)
 base <- local({ d <- folder; while(dirname(d)!=d && !file.exists(file.path(d,"__ReadMe.xlsx"))) d <- dirname(d); if(file.exists(file.path(d,"__ReadMe.xlsx"))) d else NA_character_ })
-snap <- readxl::read_excel(paste0(item_name,"_snapshot.xlsx"), sheet="Sheet1",
- range="A1:AJ25", col_names=FALSE, col_types="text", .name_repair="minimal", trim_ws=FALSE)
+snapshot_file <- paste0(item_name,"_snapshot.xlsx")
+read_panel <- function(sheet, range, width) {
+ x <- readxl::read_excel(snapshot_file, sheet=sheet, range=range,
+  col_names=FALSE, col_types="text", .name_repair="minimal", trim_ws=FALSE)
+ stopifnot(nrow(x)==25L, ncol(x)==width)
+ as.matrix(x)
+}
+page1 <- read_panel("Printed p234", "A1:Q25", 17L)
+page2 <- read_panel("Printed p235", "A1:M25", 13L)
+page3 <- read_panel("Printed p236", "A1:D25", 4L)
+## Assemble the page panels for positional parsing in this reader only.
+snap <- as.data.frame(cbind(page1, NA_character_, page2, NA_character_, page3),
+ stringsAsFactors=FALSE)
 stopifnot(nrow(snap)==25L, ncol(snap)==36L, snap[[1]][1]=="TABLE II",
  grepl("volumes in cubic mm for 12 brain components", snap[[1]][2], fixed=TRUE))
 component <- c("BO","N","RH","PY","S","Di","STR","Hi","M","C","O","Sz")

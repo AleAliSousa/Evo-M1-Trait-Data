@@ -44,7 +44,25 @@ volume_cols <- pos[6:16]
 num <- function(x) parse_number(as.character(x), na = c("", "-", "NA", "n.a."))
 
 raw <- read_excel(snapshot_xlsx, sheet = "Table1", col_names = FALSE, col_types = "text")
-dat <- raw[-c(1, 2), seq_along(pos), drop = FALSE]
+stopifnot(ncol(raw) == 12L, startsWith(raw[[1]][1], "Table 1."))
+order <- family <- ""
+records <- list()
+for (i in 3:nrow(raw)) {
+  label <- raw[[1]][i]
+  if (is.na(label) || !nzchar(label)) next
+  if (startsWith(label, "Order ")) { order <- sub("^Order ", "", label); family <- ""; next }
+  if (startsWith(label, "Family ")) { family <- sub("^Family ", "", label); next }
+  if (is.na(raw[[2]][i]) || !nzchar(raw[[2]][i])) next
+  lines <- strsplit(label, "\n", fixed = TRUE)[[1]]
+  stopifnot(length(lines) == 2L, nzchar(order), nzchar(family))
+  parts <- stringr::str_match(lines[1], "^(.*) ([0-9]{2}-[0-9]+)$")
+  stopifnot(!anyNA(parts))
+  species <- sub("^\\(", "", sub("\\)$", "", lines[2]))
+  records[[length(records) + 1L]] <- c(order, family, parts[2], species,
+                                       parts[3], as.character(unlist(raw[i, 2:12], use.names = FALSE)))
+}
+dat <- as.data.frame(do.call(rbind, records), stringsAsFactors = FALSE)
+stopifnot(nrow(dat) == 29L, ncol(dat) == 16L)
 names(dat) <- pos
 
 clean <- dat %>%

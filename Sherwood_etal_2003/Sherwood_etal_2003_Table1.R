@@ -30,8 +30,31 @@ base <- local({ d <- folder
 setwd(folder)
 library(readxl)
 
-raw <- as.data.frame(read_excel(file.path(folder, paste0(item_name, "_snapshot.xlsx")),
-                                sheet = "Table1"))
+snap <- file.path(folder, paste0(item_name, "_snapshot.xlsx"))
+left <- as.data.frame(read_excel(snap, sheet = "Table1_page30", skip = 3,
+                                 n_max = 25, col_names = FALSE, col_types = "text"))
+right <- as.data.frame(read_excel(snap, sheet = "Table1_page31", skip = 1,
+                                  n_max = 25, col_names = FALSE, col_types = "text"))
+stopifnot(nrow(left) == 25L, nrow(right) == 25L)
+split_marker <- function(x) {
+  x[is.na(x) | x == "–"] <- NA_character_
+  marker <- sub("^.*?([⁰¹²³⁴⁵⁶⁷⁸⁹]+)$", "\\1", x, perl = TRUE)
+  has_marker <- !is.na(x) & grepl("[⁰¹²³⁴⁵⁶⁷⁸⁹]$", x)
+  ref <- ifelse(has_marker, chartr("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789", marker), NA_character_)
+  val <- sub("[⁰¹²³⁴⁵⁶⁷⁸⁹]+$", "", x, perl = TRUE)
+  list(value = val, ref = ref)
+}
+parts <- lapply(right, split_marker)
+raw <- data.frame(left,
+                  parts[[1]]$value, parts[[1]]$ref,
+                  parts[[2]]$value, parts[[2]]$ref,
+                  parts[[3]]$value, parts[[3]]$ref,
+                  parts[[4]]$value,
+                  parts[[5]]$value, parts[[5]]$ref,
+                  parts[[6]]$value, parts[[6]]$ref,
+                  parts[[7]]$value, parts[[7]]$ref,
+                  parts[[8]]$value, check.names = FALSE)
+names(raw)[1:2] <- c("Taxon", "n")
 stopifnot(nrow(raw) == 25)
 refs <- c("1"="Stephan et al. [1981]","2"="Baron et al. [1996]","3"="Zilles and Rehkämper [1988]",
           "4"="Harvey et al. [1987]","5"="personal observation (n=2)","6"="Fleagle [1999]",

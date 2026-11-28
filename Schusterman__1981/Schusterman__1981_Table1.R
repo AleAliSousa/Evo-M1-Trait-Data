@@ -61,8 +61,30 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE,
-                  colClasses = "character", encoding = "UTF-8")
+grid <- read.csv(snapshot_csv, header = FALSE, skip = 4, fill = TRUE,
+                 blank.lines.skip = FALSE, stringsAsFactors = FALSE,
+                 check.names = FALSE, colClasses = "character", encoding = "UTF-8")
+grid <- grid[seq_len(match("Critical Ratios (dB)", grid[[1]]) - 1L),,drop = FALSE]
+group_now <- NA_character_
+records <- list()
+for (i in seq_len(nrow(grid))) {
+  row <- grid[i,,drop = FALSE]
+  if (is.na(row[[2]]) || !nzchar(row[[2]])) {
+    if (row[[1]] %in% c("Otariids", "Phocids")) group_now <- row[[1]]
+  } else {
+    species <- sub("ᵇ$", "", row[[1]])
+    records[[length(records)+1L]] <- data.frame(
+      Group = group_now, Species = species,
+      `Number of Subjects Tested` = row[[2]],
+      `Best Range of Sound Detection Thresholds (kHz)` = row[[3]],
+      `Best Range of Sound Detection Thresholds (dB re 1 uBar)` = row[[4]],
+      `Approximate High-Frequency Cut-Off (kHz)` = row[[5]],
+      Source = row[[6]],
+      Notes = if (species == "Gray seal") "Evoked potential audiogram (not behavioral)" else "",
+      check.names = FALSE)
+  }
+}
+snap <- do.call(rbind, records)
 stopifnot(nrow(snap) == 6)
 
 ## 3. CLEAN -----------------------------------------------------------

@@ -1,31 +1,36 @@
-Electronic Appendix B. Table 2. Retinal area and numbers of rods and cones in five species of New World primates: Callithrix jacchus, Saguinus m. niger, Aotus sp, Saimiri ustius and Cebus apella.
-species,case,retinal_area_mm2,total_number_of_cones,total_number_of_rods
-Callithrix jacchus,case 1,184,3587937,9786595
-Callithrix jacchus,case 2,224,3881809,11553809
-Callithrix jacchus,mean,204,3734873,10670202
-Callithrix jacchus,standard deviation,28,207799,1249609
-Saguinus m. niger,case 1,258,4097219,11055429
-Saguinus m. niger,case 2,245,3392568,11085930
-Saguinus m. niger,case 3,196,3610437,10972849
-Saguinus m. niger,case 4,193,3876553,11427574
-Saguinus m. niger,mean,223,3744194,11135446
-Saguinus m. niger,standard deviation,33,307505,200525
-Aotus sp.,case 1,635,2389765,158777328
-Aotus sp.,case 2,557,2205835,122513951
-Aotus sp.,mean,596,2297800,140645640
-Aotus sp.,standard deviation,55,130058,25642080
-Saimiri ustius,case 1,293,3605376,35345904
-Saimiri ustius,case 2,365,3519988,38511202
-Saimiri ustius,case 3,408,2941289,28269440
-Saimiri ustius,case 4,341,3486604,32326612
-Saimiri ustius,mean,352,3388314,33613290
-Saimiri ustius,standard deviation,48,302184,4366683
-Cebus apella,case 1,454,3853230,45121826
-Cebus apella,case 2,455,3798460,55060093
-Cebus apella,case 3,575,4486339,47458781
-Cebus apella,case 4,541,4295170,48856446
-Cebus apella,case 5,576,5268207,57015172
-Cebus apella,case 6,637,5364746,61331721
-Cebus apella,case 7,468,4592541,48144647
-Cebus apella,mean,529,4522670,51855527
-Cebus apella,standard deviation,72,618534,5973953
+Electronic Appendix B,,,
+"Table 2. Retinal area and numbers of rods and cones in five species of New World primates: Callithrix jacchus, Saguinus m. niger, Aotus sp., Saimiri ustius and Cebus apella.",,,
+species,retinal area (mm²),total number of cones,total number of rods
+Callithrix jacchus,184,3 587 937,9 786 595
+case 2,224,3 881 809,11 553 809
+mean,204,3 734 873,10 670 202
+standard deviation,28,207 799,1 249 609
+,,,
+Saguinus m. niger,258,4 097 219,11 055 429
+case 2,245,3 392 568,11 085 930
+case 3,196,3 610 437,10 972 849
+case 4,193,3 876 553,11 427 574
+mean,223,3 744 194,11 135 446
+standard deviation,33,307 505,200 525
+,,,
+Aotus sp.,635,2 389 765,158 777 328
+case 2,557,2 205 835,122 513 951
+mean,596,2 297 800,140 645 640
+standard deviation,55,130 058,25 642 080
+,,,
+Saimiri ustius,293,3 605 376,35 345 904
+case 2,365,3 519 988,38 511 202
+case 3,408,2 941 289,28 269 440
+case 4,341,3 486 604,32 326 612
+mean,352,3 388 314,33 613 290
+standard deviation,48,302 184,4 366 683
+,,,
+Cebus apella,454,3 853 230,45 121 826
+case 2,455,3 798 460,55 060 093
+case 3,575,4 486 339,47 458 781
+case 4,541,4 295 170,48 856 446
+case 5,576,5 268 207,57 015 172
+case 6,637,5 364 746,61 331 721
+case 7,468,4 592 541,48 144 647
+mean,529,4 522 670,51 855 527
+standard deviation,72,618 534,5 973 953

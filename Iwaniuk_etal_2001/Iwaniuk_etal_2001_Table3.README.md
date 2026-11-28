@@ -23,3 +23,7 @@ against the paper before combining with brain/neocortex data from other tables.
 
 Pipeline: Source → Snapshot ✅ → Data readable ✅ → Species note ✅ → Online database ✅
 (`10.1037%2F0735-7036.115.1.29_Table3.tsv` in `__Public/comparative-data/`)
+
+## Source-layout context repair (2026-11-28)
+
+Restored the printed Table 3 caption above the six-column grid. The R reader skips the caption rows and the 58-row analysis CSV is SHA-identical. Run `Rscript --vanilla Iwaniuk_etal_2001/Iwaniuk_etal_2001_Table3.R` from the repository root. This is an assistant source check, separate from human signoff.

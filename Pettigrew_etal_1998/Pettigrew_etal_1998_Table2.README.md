@@ -48,3 +48,12 @@ not separately registered here).
 ## Units
 mm cortex per degree (magnification), cycles per degree (acuity), cycles per
 mm (ratio).
+
+## Layout audit, 2026-11-28
+
+The former snapshot repeated pathway group as a fifth column on every row.
+The restored four-column table has the two printed pathway headings as
+separate rows and retains `ca. 1` for the cat magnification factor. The R
+reader assigns group and parses the approximate numeric value. Run
+`Rscript Pettigrew_etal_1998/Pettigrew_etal_1998_Table2.R`; the analysis
+CSV SHA-256 remained `e3b0aa66a514e7c1d98e5e2dbfefc14cd55cf33941d8d136e1b0f6ec5930218f`.

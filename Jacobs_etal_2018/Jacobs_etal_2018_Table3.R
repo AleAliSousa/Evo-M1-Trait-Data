@@ -113,7 +113,7 @@ for (j in names(snap)) snap[[j]] <- chr(snap[[j]])
 
 ## 5. RESHAPE ------------------------------------------------------
 # Column layout, from the printed two-tier header:
-#   V1 Species (common)  V2 Species_binomial  V3 body mass kg  V4 brain mass g
+#   V1 Species (common and binomial on two lines)  V2 body mass kg  V3 brain mass g
 #   V5-7   pyramidal length  n / Mean+-SD / Range     V8-10  gigantopyramidal length
 #   V11-13 pyramidal area    n / Mean+-SD / Range     V14-16 gigantopyramidal area
 #   V17-19 pyramidal volume  n / Mean+-SD / Range     V20-22 gigantopyramidal volume
@@ -126,6 +126,8 @@ for (i in seq_len(nrow(snap))) {
   r <- unlist(snap[i, ], use.names = FALSE)
   if (grepl("^a ", r[1])) next                                   # footnote row
   if (nzchar(r[1]) && !nzchar(r[2]) && !nzchar(r[3])) { clade <- r[1]; next }  # grade row
+  species_lines <- strsplit(r[1], "\n", fixed = TRUE)[[1]]
+  if (length(species_lines) == 2L) r <- c(species_lines, r[-1])
   if (!nzchar(r[1]) || !nzchar(r[3])) next                       # blank/spacer
   for (ncl in names(BLOCK)) {
     row <- data.frame(

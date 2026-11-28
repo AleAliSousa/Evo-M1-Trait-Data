@@ -99,3 +99,7 @@ Values are rounded back to printed precision after conversion.
 ## Observation level
 **One row per specimen.** Note that several columns are species means substituted for
 a missing individual value (footnotes a, c, d, f) — see `footnote_ref`.
+
+## Snapshot package repair (2026-11-28)
+
+The source-shaped 20 × 13 worksheet grid was already present, but the XLSX package declared only A1 and linked to a nonexistent drawing. The snapshot generator now repairs those package fields after writing. Every cell matched the pre-repair workbook, and `Rscript deSousa__2008/deSousa__2008_Table4.1.R` reproduced the analysis CSV byte for byte. This package check is not human source signoff.

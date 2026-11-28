@@ -1,5 +1,27 @@
 # Table and matrix snapshot layout audit
 
+## Open source-context work (2026-11-28)
+
+The eight Baron et al. 1996 table snapshots previously missing printed
+abbreviation and note definitions now include those blocks; their eight R
+readers reproduce the prior analysis CSVs. Six smaller caption/context
+omissions were also corrected: Iwaniuk et al. 1999 Table 1, Iwaniuk et al.
+2001 Tables 1, 3, and 4, Wiafe 2019 Table 3, and Phillips et al. 2007 Table 2.
+The item readers and the Phillips snapshot generator ran, with analysis CSVs
+unchanged by SHA-256.
+
+The Baron 1987 and 1988 printed index values were subsequently transcribed
+from enlarged local scan pages: 623 cells in 1987 and 380 in 1988. Legible OCR
+cells were used as a cross-check only, and disagreements were resolved from
+the images. Both R readers reproduced byte-identical analysis CSVs. Felleman
+and Van Essen 1991 Table 5 still lacks the six facing-page reference columns.
+An OCR draft from its text layer
+contained incorrect citation codes and was kept outside the repository, rather
+than promoted to a snapshot. Campbell and Tobler 1984 Table 1 subsequently had
+all seven repeated page-continuation heading blocks restored; its analysis CSV
+is unchanged. The Felleman reference panel is active work, not source-layout
+signoff.
+
 Started 2026-11-27. Scope: files named `*_snapshot.{csv,tsv,xlsx,xls,docx,doc}`
 whose names do not identify figures or prose. The initial inventory contains
 1,039 files in 495 paper folders (696 CSV, 267 XLSX, 61 TSV, 7 DOCX, 6 XLS,
@@ -33,8 +55,8 @@ means unreviewed, not conforming.
 | `Stephan_etal_1984_Table1` | `Stephan_etal_1984.pdf`, Table 1 on PDF pp. 2–3 | Restored the two-page, eleven-column printed matrix, all 89 species rows, group headings, and footnote markers; OCR-assisted context transcription remains for human review | All 53 used CGL values and sample sizes checked; 53-row analysis CSV unchanged cell for cell |
 | `Lyamin_etal_2008_Table2` | Snapshot and R already preserved printed orientation from 2026-09-17 | Corrected stale README claiming the snapshot was transposed | No data rebuild needed |
 | `Frahm_etal_1984_Table2` | `frahm_etal_1984.pdf`, Table 2 on PDF p. 4 | Restored tiered headers, source taxonomic sections, 44 species, nine mean rows with their n columns, and footnote; reader selects rows by item lookup | 44-row analysis CSV rebuilt; one corrected value, *Tupaia glis* ASG:CGL 13.1 → 18.1, from the printed table |
-| `Baron_etal_1987_Table1` | `baron_etal_1987_VI_scan.pdf`, Tables 1–2 on PDF pp. 2–3 | Split merged snapshot into two printed-layout sheets and placed volume and index blocks in printed positions; index values remain untranscribed | 89-row analysis CSV unchanged cell for cell |
-| `Baron_etal_1988_Table1` | `baron_etal_1988_scan.pdf`, Tables 1–2 on PDF pp. 4–5 | Split sorted snapshot into two source-order sheets, restored VM before VI, group breaks, index block positions, and locomotory codes; index values remain untranscribed | 76-row analysis CSV unchanged cell for cell |
+| `Baron_etal_1987_Table1` | `baron_etal_1987_VI_scan.pdf`, Tables 1–2 on PDF pp. 2–3 | Split merged snapshot into two printed-layout sheets; subsequently transcribed all 623 printed index values | 89-row analysis CSV unchanged cell for cell |
+| `Baron_etal_1988_Table1` | `baron_etal_1988_scan.pdf`, Tables 1–2 on PDF pp. 4–5 | Split sorted snapshot into source-order sheets, restored VM-before-VI order, group breaks and locomotory codes; subsequently transcribed all 380 index values | 76-row analysis CSV unchanged cell for cell |
 | `deSousa_etal_2010_Table1` | `deSousa_etal_2010.pdf`, Table 1 on PDF p. 3 | Existing nine-column source layout confirmed; repaired two dangling XLSX drawing relationships without changing cell contents | Both sheets identical cell for cell with pre-repair workbook; R reader ran without output differences |
 | `Baron_etal_1983_Table1` | `baron_etal_1983.pdf`, Table 1 on PDF pp. 3–5 | Existing eight-column layout, species/group order, means, and notes confirmed | No data rebuild needed |
 | `Frahm_etal_1982_Table2` | `frahm_stephan_1982.pdf`, Table 2 on PDF p. 6 | Existing species row and seven-column order, group breaks, numbered header, and note confirmed | No data rebuild needed |
@@ -66,10 +88,9 @@ The OCR-assisted context cells in Stephan 1984 need human visual review; its
 analysis CGL cells and row selection were checked programmatically and against
 the rendered source pages.
 
-Baron 1987 and 1988 now conform in spatial layout, but their printed index
-values remain an explicit transcription backlog. The reconstructed volume cells
-were carried from the former snapshots; source-by-source value verification is
-separate from this layout audit.
+Baron 1987 and 1988 now preserve both the printed spatial layout and index
+values. The reconstructed volume cells were carried from the former snapshots;
+source-by-source volume verification is separate from this layout audit.
 
 ## Audit method for the remainder
 
@@ -563,3 +584,90 @@ separate from snapshot layout.
 **The requested 100-candidate batch is now resolved for assistant snapshot
 layout checking.** Project-wide, 189 active snapshots remain pending source
 comparison. Independent human source signoff remains separate.
+
+## Next 100 table/matrix snapshots (2026-11-28)
+
+The frozen candidate list is `table_snapshot_layout_next100_batch.csv` (Jacobs
+2015 Table 3 through Ribeiro 2013 Table 1). All 100 were audited to the
+extent supported by available sources: **54** already preserve source spatial
+layout, **33** were corrected, **2** are figure/text rather than table or
+matrix snapshots, and **11** await original-source comparison. The inventory
+and triage sheet hold item-specific evidence and next actions. Project-wide,
+100 active snapshots now remain pending source comparison. This is assistant
+layout work, not the independent human source check.
+
+The corrected items include Jacobs, Johnson, Jung, Kamiya–Pirlot, Karlsen,
+Kaskan, Kastak–Schusterman, Krompecher–Lipak, Krubitzer–Kaas, Kruska,
+Latimer, Mace, McLaughlin, Mink, Mooney, Morrogh-Bernard, Møhl, Nelson,
+Nguyen, O'Kusky–Colonnier, Owren, Pettigrew, Pirlot–Kamiya, Pirlot 1981,
+and Reep. The changes put printed species/parameter blocks, group headings,
+range columns, footnotes, and page panels back in their source positions;
+R readers perform the flattening or joining. Item READMEs give the rebuild
+commands and checks. Pirlot 1981 Table II's three page panels now occupy
+separate worksheets: all 550 nonempty source cells match the old workbook at
+the corresponding page coordinates, and its analysis CSV hash is unchanged.
+Latimer 1942 Panel A now has adjacent male/female columns, and its 24-row
+analysis CSV is byte-identical after rebuilding. Owren Tables 1 and 3 now
+have printed frequency rows and species blocks; all 93 actually printed
+analysis rows match prior values, while one invented empty human 32-kHz row
+was removed. Krompecher–Lipak Table 2 gained one formerly omitted source row
+and corrected obvious OCR/row-association errors from the page image.
+Reep's 319 numeric cells and identities agree with prior output; 14 number
+strings differ only below 1.5e-11 due to floating-point serialization.
+
+The 11 pending items are Karlsen–Pakkenberg 2011 author workbooks (2),
+Kowiański 1999 Tables 1–2, Lewitus 2012b author XLS snapshots (3),
+Norlén 2019 Table 1, Phillips–Hopkins 2007 Table 1, Povinelli 1993 Table 5,
+and Redin-Hurtado 2023 Table 1. Their original workbooks or source pages are
+absent from the paper folders. The three Lewitus XLS files have identical
+six-sheet cell grids but different file hashes from the single author-source
+hash in their manifest; compare the original workbook before asserting exact
+source identity. Povinelli Table 5's snapshot has analysis-style group
+columns, so its printed headings and means need reconstruction when the page
+is available. No unsupported layout correction was made for these items.
+
+`git diff --check` passed. Readers for the newly corrected Owren, Latimer and
+Pirlot 1981 items ran successfully; other corrected readers and their output
+comparisons are documented in their item READMEs. The local Kverkova DOCX,
+Lewitus 2012a embedded ODF, Lukas digital table, Morgan workbook, and
+Mackes author copies supported source-layout checks in this batch.
+
+## 2026-11-28: next 100 structural audit
+
+Frozen batch: `____TODO/table_snapshot_layout_next100plus_batch.csv` (100 entries: 89 remaining inventory candidates after Ribeiro plus 11 table-named/context snapshots found outside the old inventory). Outcome: 51 source-layout grids retained, 20 source-layout corrections, 9 workbook package repairs with cells unchanged, 13 non-table/text/API constructions excluded from this audit, and 7 awaiting original sources. All 100 have a disposition in `table_snapshot_layout_inventory.csv`; the first 89 are also in `table_snapshot_layout_next89_batch.csv`.
+
+Corrections in this batch: Ricklefs Appendices 4/6 (three differently headed source sections); Rosenberg Tables I/II (printed caption and tissue tiers); Ruf & Geiser Table 1 (class/order heading rows); Sacher & Staffeldt Appendix (order/placenta heading rows); Sawaguchi Appendix (group/superfamily heading rows); Schleifenbaum Table 1 (five printed columns and cohort gap); Schusterman 1981 Table 1 (two source grids and group headings); Semendeferi 1998 Table 4 and 2001 Table 3 (blank species continuation cells); Sherwood 2003 Table 1 (separate printed page blocks); Sherwood 2004 unpublished-via-DeCasien (full source MOESM3 workbook, two rows selected in R); Sherwood 2009 Table 3 (caption); Smith & Jungers Table 5 (seven printed columns and family headings, parser locators in sidecar); Stensaas Tables 1–4 (four source grids); West & Schwerdtfeger Table III (two printed page blocks); Young 2013a Table 1 (published mean ± SD cells); Zilles & Palomero-Gallagher Supplementary Table 2 (13 printed columns, receptor heading rows, color/page in sidecar); de Sousa 2009 Table 2 (blank Y continuation cells). R readers were run, and their analysis CSVs are unchanged. The Zilles PDF extraction script was updated but could not be rerun because its `neuro-atlas` Python environment was unavailable; the frozen prior extraction was rearranged positionally and the R reader was verified.
+
+Nine XLSX files (Salvesen Tables 1/4; Seymour Table S1; Varnäs Table 1; de Sousa 2008 Suppl. Table 5.2 and Tables 4.1/5.1/5.6; de Sousa 2009 Table 1) had false A1 dimensions and dangling drawing relations. Repaired packages open normally; every source cell and reader output was compared with the pre-repair copy.
+
+The seven new original-source requests are Ridgway 1990 Table 1; Simmen & Hladik 1998 Table 1; Smaers 2011b Table 2; Smaers 2013 Table 1; Soria 2021 reported trait data; Suddendorf & Collier-Baker 2009 Table 1; Terborgh 1983 Chapter 7 tables. They join the 11 prior pending originals, for 18 project-wide unresolved source comparisons. Do not mark these source checked without their original table files. Independent human source signoff remains separate from this structural audit.
+
+## 2026-11-28: requested next 200, source recovery pass
+
+The refreshed filename search found no further unlisted active table/matrix snapshots. The unlisted snapshots are figure or text extractions, outside this layout audit. Two Stephan 1970 files named `snapshot_DRAFT.csv` are obsolete analysis-shaped drafts: the R reader uses their source-layout replacements, which were already checked. Both drafts are now explicitly classified as superseded in the inventory. Therefore a new 200-item table batch could not be assembled. Instead, five of the 18 pending source comparisons were resolved using original files already held locally:
+
+- Ridgway 1990 Table 1: original paper exists in its folder as uppercase `.PDF`; the six-column source grid and geographic groups match the snapshot. `Rscript Ridgway__1990/Ridgway__1990_Table1.R` produced 35 rows.
+- Norlén 2019 Table 1: original PDF in the restricted source library; seven columns, taxonomic sections, order, and blanks match. No edit needed.
+- Povinelli 1993 Table 5: original PDF in the restricted source library; restored the caption, printed column tiers, three centered self-recognition section headings, Passed/Not passed rows, four `M` summary rows, and note. The initial comparison used the PDF text layer; subsequent rendered-page inspection corrected the section-heading placement. The R reader now derives the group and result columns and selects the 30 subject rows. `Rscript Povinelli_etal_1993/Povinelli_etal_1993_Table5.R` rebuilt them; all non-`source_row` fields match the previous CSV.
+- Redin-Hurtado 2023 Table 1: original PDF in the restricted source library; restored the repeated header on the continued page. `Rscript RedinHurtado_etal_2023/RedinHurtado_etal_2023_Table1.R` produced 42 rows, with all non-`source_row` fields unchanged.
+- Suddendorf & Collier-Baker 2009 Table 1: original PDF in the restricted source library; restored the three column-group header tiers. `Rscript Suddendorf_CollierBaker_2009/Suddendorf_CollierBaker_2009_Table1.R` produced 18 rows, with all non-`source_row` fields unchanged.
+
+All four restricted-library PDFs match the source SHA-256 recorded in their item build JSON. Original PDFs remain in the restricted library. The Smaers & Soligo 2013 PDF under `_SOURCE_DISPOSITION` is a different paper from Smaers et al. 2013 (DOI 10.1111/nyas.12047), so the latter remains pending. **Thirteen original-source comparisons remain:** Karlsen–Pakkenberg 2011 author workbooks (2), Kowiański 1999 Tables 1–2, Lewitus 2012b author XLS snapshots (3), Phillips–Hopkins 2007 Table 1, Simmen & Hladik 1998 Table 1, Smaers 2011b Table 2, Smaers 2013 Table 1, Soria 2021 reported trait data, and Terborgh 1983 Chapter 7 tables. Independent human source signoff remains separate.
+
+## 2026-11-28: added originals and Terborgh page copies
+
+Newly added local originals resolved Kowiański Tables 1–2, Lewitus 2012b Tables 2/S2/S3, Simmen & Hladik Table 1, Smaers 2011b Table 2, and Smaers 2013 Table 1. Kowiański, Simmen, and both Smaers snapshots had printed header tiers, family/provenance rows, or wrapped species lines restored. Their R readers rebuilt the same numeric values; Smaers 2013 now has 19 complete printed species labels in place of truncated ones. The Lewitus original workbook has a different binary hash but exactly the same six-sheet cell grid as each frozen snapshot, including blank cells; all three analysis CSVs are byte-identical after rerunning. Phillips & Hopkins 2007 Table 1 was already checked against the primary PMC HTML table per its item README; the newly added Phillips 2012 PDF is a different paper.
+
+The owner supplied Terborgh printed pp. 131, 137, 142, 146 and 151 in `Terborgh__1983/pages/`. Five new source-layout snapshots now replace the old analysis-shaped long snapshot. The R reader reads the five source grids and creates 150 long analysis records; Table 7.5's 16 Old World secondary rows stay visible in its snapshot and are excluded from Terborgh's analysis. Printed p. 146 corrected one cell from `190 (1.1)` to `19 (0.1)`. Printed p. 142 footnote d resolves `30,21` and `30,24` as paired territory areas for August 1975 and April–July 1977; the R output now has separate numeric fields for both values. Printed p. 151's `Ref.` column attributes New World rows to “This study” and Old World rows to Clutton-Brock and Harvey 1977a. Bibliography p. 240 starts with 1977b, so p. 239 would be needed for the complete 1977a citation. The five table pages suffice for layout and footnote interpretation; additional narrative pages are optional for deeper methods analysis.
+
+Three comparisons remain in the inventory: two Karlsen–Pakkenberg author workbooks, explicitly deferred by the user, and Soria's original `trait_data_reported.csv`. The Soria article PDF was added, but it does not contain the published data grid; obtain the original Figshare CSV for an exact comparison. Independent human signoff remains separate.
+
+### Later additions on 2026-11-28
+
+The owner subsequently added the correct Phillips & Hopkins 2007 PDF and Soria's original `trait_data_reported.csv`. Phillips Table 1 now includes its printed caption and exact header wording; the analysis CSV is byte-identical after rebuilding. The Soria source and frozen snapshot are byte-identical across 6,263 rows and 60 columns. The former snapshot contained 50 pre-existing `family` edits; these were moved to an explicit sidecar and applied by the R reader, preserving the prior analysis CSV byte for byte. Their taxonomy was not re-audited. Only the two user-deferred Karlsen–Pakkenberg author workbooks remain pending source comparison.
+
+The owner also added Terborgh bibliography p. 243. It gives the full Janson 1975 thesis reference. Table 7.1 footnote a attributes the population density measurements to Janson's strip census, and footnote f identifies the parenthesized *Saguinus* values as a 1974 census. The Terborgh reader now labels those values and their density-based derivatives as secondary or derived and records Janson as the upstream source. Table 7.5's Old World rows cite Clutton-Brock and Harvey 1977a; printed p. 239 likely contains the full entry and remains useful for metadata, although the rows are excluded from analysis. Exact matching of field samples against other publications requires troop, census, and period details beyond these table pages, preferably from the underlying primary census or relevant chapter methods.
+
+### Karlsen & Pakkenberg author-source resolution, 2026-11-28
+
+The owner added the original author email and its two `.xls` attachments to the restricted project's `unpublished_data/____Unpublished__Karlsen_Pakkenberg_2011/correspondance files/`. The email confirms A=control, B=Down syndrome, one-hemisphere counts requiring multiplication by two, control recounts, and lost minor Down-brain corrections. Each original attachment and its sanitized repository `.xlsx` snapshot have identical sheet names and order (22 sheets), dimensions, occupied-cell coordinates, blanks, labels, and numeric values. The control workbook has 35,483 occupied cells and the DS workbook 31,668. Readxl returned some numerically equivalent floating-point strings in different notation; tolerance-based numeric comparison found zero substantive differences. The group-means R reader rebuilt its 10-row CSV byte for byte. Both inventory entries are now source-layout checked; no source comparison remains pending. The prior one-item/two-snapshot naming decision is separate and remains as recorded in the item README. Original attachments and private correspondence stay in the restricted folder.

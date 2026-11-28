@@ -20,3 +20,5 @@ Build: frozen source → analysis CSV → registry-coded public TSV. Numeric sou
 Source inspection: assistant checked; no human visual sign-off claimed.
 
 Rebuild: `Rscript Smaers_etal_2011_b/Smaers_etal_2011_b_Table2.R`.
+
+Layout audit (2026-11-28): compared the added local original `Smaers-2011-Modeling the evolution of cortico-.pdf`, printed p. 186. Restored the caption, the three data-provenance column blocks, and leaf header above the source specimen rows. The R reader still selects 19 records with unchanged analysis values.

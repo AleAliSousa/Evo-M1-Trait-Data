@@ -63,3 +63,7 @@ folder-consistent names by `build_group_sizes.py`, and moved to Trash.
 (`Gallup__1977`, `Karbowski__2007`, `Wirz__1950`). Wiafe 2019 is single-author, so this folder
 arguably should be `Wiafe__2019`. It is unregistered and has no public TSV, so renaming is cheapest
 now — but the rename also touches `source_publication` in the species key, so it is left to you.
+
+## Source-layout context repair (2026-11-28)
+
+Restored the printed Table 3 caption above the sector headings. The R reader skips it; the 16-row analysis CSV is SHA-identical. Run `Rscript --vanilla Wiafe__2019/Wiafe__2019_Table3.R` from the repository root. This is an assistant source check, separate from human signoff.

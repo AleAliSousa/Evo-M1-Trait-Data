@@ -12,7 +12,12 @@ base <- local({
 })
 setwd(folder)
 
-x <- readr::read_csv("deSousa_etal_2009_Table2_snapshot.csv", show_col_types = FALSE)
+x <- readr::read_csv("deSousa_etal_2009_Table2_snapshot.csv", skip = 3,
+                     col_names = c("Y", "X", "n", "R2", "p", "Slope",
+                                   "Slope_lower95CI", "Slope_upper95CI", "Intercept",
+                                   "Intercept_lower95CI", "Intercept_upper95CI"),
+                     show_col_types = FALSE)
+for (i in seq_len(nrow(x))) if (is.na(x$Y[i]) && i > 1L) x$Y[i] <- x$Y[i-1L]
 x$source_location <- "Table 2, RMA regressions of V1, V2, and VP GLI values on brain and visual system variables"
 x$data_role <- "primary"
 readr::write_csv(x, "deSousa_etal_2009_Table2.csv", na = "")

@@ -98,3 +98,6 @@ verbatim: `F. Lachiver cited in Kayser (1961)` and `Moyle in Reardon (1999)`.
 
 Add the row to `__ReadMe.xlsx` (`Item name = Ruf_Geiser_2015_Table1` plus the derived `Item
 encoded`) and run the `.R`, which writes `__Public/comparative-data/<Item encoded>.tsv`.
+
+## Source layout audit (2026-11-28)
+The paper prints AVES/MAMMALIA and orders as heading rows under the Taxon column. The snapshot now keeps those headings and the 11 printed columns; the R reader carries heading values into 214 analysis rows. `Rscript Ruf_Geiser_2015/Ruf_Geiser_2015_Table1.R` regenerates the unchanged analysis CSV.

@@ -21,3 +21,7 @@ PDF (paywalled); Table 1 entered by hand into `Iwaniuk_etal_2001_Table1_snapshot
 
 Pipeline: Source → Snapshot ✅ → Data readable ✅ → Online database ✅
 (`10.1037%2F0735-7036.115.1.29_Table1.tsv` in `__Public/comparative-data/`)
+
+## Source-layout context repair (2026-11-28)
+
+Restored the printed Table 1 caption above the three-column grid. The R reader skips the caption rows and the 15-row analysis CSV is SHA-identical. Run `Rscript --vanilla Iwaniuk_etal_2001/Iwaniuk_etal_2001_Table1.R` from the repository root. This is an assistant source check, separate from human signoff.

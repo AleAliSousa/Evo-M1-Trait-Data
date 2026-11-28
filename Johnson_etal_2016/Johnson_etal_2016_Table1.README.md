@@ -15,7 +15,7 @@ EndNote database was checked and found not to contain the record or attachment. 
 
 ## Build
 
-- Frozen source: `Johnson_etal_2016_Table1_snapshot.csv`, visually checked against Table 1 on PDF page 5.
+- Frozen source: `Johnson_etal_2016_Table1_snapshot.csv`, a seven-column sketch of Table 1 on PDF page 5. Each printed layer row retains the adjacent ST/CL columns under the three cortex headings, with mean ± SD in one cell. The R builder gathers those columns and splits mean/SD.
 - Builder: `Johnson_etal_2016_Table1.R`.
 - Output: 42 long rows for prefrontal, primary motor and primary visual cortex in both felids.
 - Sampling: mean +/- SD across 10 sampling locations in each region.
@@ -29,3 +29,10 @@ is explicitly absent in both species.
 All printed values and SDs were checked against the rendered table. Layer sums and printed totals are
 reported separately in merge QA because independently rounded means differ by as much as 10 um in
 some non-M1 regions.
+
+Layout correction 2026-11-27: the former six-column long snapshot repeated
+species and region labels. The printed matrix and closing note were restored;
+`Rscript Johnson_etal_2016/Johnson_etal_2016_Table1.R` rebuilt the 42-row
+analysis CSV byte-identically (SHA-256
+`72a9a16209d7e5c1a3d7763543b850319fd09d7ac1bbfa208c4435a1a3eb0a07`).
+This assistant layout check is separate from human source signoff.

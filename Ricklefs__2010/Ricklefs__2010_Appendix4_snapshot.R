@@ -5,8 +5,7 @@
 #   Ricklefs__2010_Appendix4_snapshot.csv  APPENDIX 4, Weibull mortality parameters (SI pp. 5-17)
 #   Ricklefs__2010_Appendix6_snapshot.csv  APPENDIX 6, life-history variables from AnAge (SI pp. 19-29)
 # Each appendix prints three sections (Mammals / Birds / Reptiles and amphibians) with different columns;
-# a snapshot stacks them in printed order with a `section` column, column headers as printed in that
-# section (a header shared by two sections is one column). Values are written exactly as printed
+# the snapshot stacks each section with its own heading and column row. Values are written exactly as printed.
 # ("." = no value, as printed; a cell with nothing printed stays empty).
 # No values live in this script. A row printing all of its section's numeric columns (missing values
 # print as ".") is read in printed order; a row with a cell left empty is placed by x position against
@@ -111,7 +110,11 @@ for (it in names(spec)) {   # one item: Appendix4
   snap <- extract(sp)
   snap_file <- file.path(item_dir, paste0(folder, "_", it, "_snapshot.csv"))
   tmp <- tempfile(fileext = ".csv")
-  write.csv(snap, tmp, row.names = FALSE, na = "", fileEncoding = "UTF-8")
+  source(file.path(dirname(item_dir), "_helpers", "sectioned_source_grid.R"))
+  grid <- sectioned_source_grid(snap, sp$sections,
+    "APPENDIX 4. Parameters of Weibull functions fitted to survivorship")
+  write.table(grid, tmp, sep = ",", quote = TRUE, row.names = FALSE,
+              col.names = FALSE, na = "", fileEncoding = "UTF-8")
   if (file.exists(snap_file) && !identical(unname(tools::md5sum(tmp)), unname(tools::md5sum(snap_file))))
     stop("existing snapshot differs from a fresh extraction -- not overwriting ", basename(snap_file), call. = FALSE)
   invisible(file.copy(tmp, snap_file, overwrite = TRUE))

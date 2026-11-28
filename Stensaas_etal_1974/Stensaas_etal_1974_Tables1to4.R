@@ -3,7 +3,21 @@ stopifnot(length(args)==1L)
 folder <- dirname(normalizePath(sub('^--file=','',args[1])))
 root <- dirname(folder)
 item <- 'Stensaas_etal_1974_Tables1to4'
-s <- read.csv(file.path(folder,paste0(item,'_snapshot.csv')),stringsAsFactors=FALSE,check.names=FALSE,colClasses='character')
+grid <- read.csv(file.path(folder,paste0(item,'_snapshot.csv')),header=FALSE,
+                 stringsAsFactors=FALSE,check.names=FALSE,colClasses='character',
+                 fill=TRUE,blank.lines.skip=FALSE,na.strings=NULL)
+meta <- read.csv(file.path(folder,'reference_tables',paste0(item,'_row_metadata.csv')),
+                 stringsAsFactors=FALSE,colClasses='character',na.strings=NULL)
+cells <- grid[as.integer(meta$grid_row),,drop=FALSE]
+s <- meta
+s$entry_as_printed <- cells[[1]]
+s$average_area_as_printed <- cells[[2]]
+s$average_percent_as_printed <- ifelse(s$table_number=='1','',cells[[3]])
+s$low_area_as_printed <- ifelse(s$table_number=='1',cells[[3]],cells[[4]])
+s$low_percent_as_printed <- ifelse(s$table_number=='1','',cells[[5]])
+s$high_area_as_printed <- ifelse(s$table_number=='1',cells[[4]],cells[[6]])
+s$high_percent_as_printed <- ifelse(s$table_number=='1','',cells[[7]])
+s$n_hemispheres_as_printed <- ifelse(s$table_number=='1',cells[[5]],s$n_hemispheres_from_paper_text)
 stopifnot(nrow(s)==21L,identical(as.integer(s$source_order),1:21),
           identical(names(table(s$table_number)),c('1','2','3','4')),
           identical(as.integer(table(s$table_number)),c(8L,3L,5L,5L)))

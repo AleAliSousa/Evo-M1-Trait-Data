@@ -186,3 +186,5 @@ if (file.exists(snapshot_file)) {
   message(item_name, ": wrote ", basename(snapshot_file), " (",
           nrow(grid), " rows x ", NCOL, " cols; 42 printed animal rows)")
 }
+source(file.path(dirname(folder), "_helpers", "repair_empty_drawing_rels.R"))
+repair_empty_drawing_rels(snapshot_file)

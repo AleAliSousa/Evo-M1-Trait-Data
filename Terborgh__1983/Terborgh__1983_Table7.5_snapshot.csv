@@ -1,0 +1,27 @@
+source_col_1,source_col_2,source_col_3,source_col_4,source_col_5,source_col_6,source_col_7,source_col_8,source_col_9,source_col_10
+"Table 7.5. Body weight, home range area, group size, population density, biomass, and percentage composition of diet of some New and Old World forest primates.",,,,,,,,,
+,,,,,,Percentage of diet,,,
+Species,Adult body weight (kg),Home range area (ha),Mean group size,Population per km2,Biomass (kg per km2),"Leaves, flowers","Fruits, seeds",Prey,Ref.
+NEW WORLD SPECIES,,,,,,,,,
+Cebus apella,3.0,80,10,40,105,0,24,76,This study
+Cebus albifrons,2.8,≥150,15,35,85,0,36,64,
+Saimiri sciureus,0.8,>250,35,60,50,0,18,82,
+Saguinus spp.,0.35,30,4,28,10,0,42,58,
+OLD WORLD SPECIES,,,,,,,,,
+Cercopithecus mitis,4.5,14,14,42,190,35,38,11,Clutton-Brock and Harvey 1977a
+Cercopithecus cephus,3.5,35,10,25,88,8,79,10,
+Cercopithecus nictitans,5.4,67,20,30,160,29,61,8,
+Cercopithecus pogonias,3.7,78,15,23,85,2,84,14,
+Miopithecus talapoin,1.2,120,70,40,48,4,52,43,
+Cercocebus albigena,7.7,410,15,3,21,8,61,24,
+Macaca fascicularis,5.0,32,23,50,250,21,52,23,
+Macaca nemestrina,8.5,200,35,20,170,23,72,2,
+Macaca sinica,4.6,38,13,100,460,12,85,2,
+Colobus badius,8.7,67,41,185,1600,87,8,0,
+Colobus guereza,9.8,15,11,104,1000,84,14,0,
+Presbytis melanophos,6.1,21,9,74,450,46,53,0,
+Presbytis obscurus,6.1,29,10,31,190,55,46,0,
+Presbytis senex,8.2,12,8,150,1200,72,28,0,
+Hylobates lar,5.5,54,4,5,26,31,59,10,
+Symphalangus synd.,10.7,23,4,4,45,49,42,8,
+"a Dietary proportions are based on time spent, not weight or volume of food eaten.",,,,,,,,,

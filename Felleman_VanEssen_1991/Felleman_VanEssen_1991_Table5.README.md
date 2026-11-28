@@ -47,7 +47,7 @@ layer and were used as a row-alignment check).
   diagram, given only when the pair's hierarchical relationship is established.
 
 ## Known limitation — not built
-The printed table also carries two reference columns (13–15 "Output References", 16–18 "Input
+The printed table also carries six reference columns (13–15 "Output References", 16–18 "Input
 References") on facing pages, giving a literature-citation code per pathway (e.g. "LH, '84" =
 Livingstone & Hubel, 1984a) plus a short reference key at the foot of the last data page. These
 bibliographic citation columns were **not transcribed in this build** — this item covers the
@@ -72,3 +72,18 @@ literature support for a pathway is needed.
 ## Data role
 **Primary** — the paper's own reported pathway-level connectivity data, transcribed from the
 publisher's typeset PDF.
+
+## Reference-panel retry (2026-11-28)
+
+The four facing reference pages (PDF pp. 19, 21, 23, 25; printed pp. 18, 20, 22, 24) were inspected again. The local PDF text layer misreads citation codes (for example, `FDKOV, '88` as `FDKOV, W` and `UD, '86a` as `UD, '66a`). An OCR draft was kept outside the repository and was not promoted to a snapshot. Institutional copies from NYU and Georgia Tech have the same ABBYY text layer as the local PDF. The six reference columns and reference key require direct source-image transcription; no unverified OCR values were inserted into the active snapshot.
+
+## Two local PDF copies (2026-11-28)
+
+`Felleman_VanEssen_1991.pdf` (2.8 MB) and `Felleman-1991-Distributed hierarchical process.pdf` (14 MB) both contain 47 pages and near-identical 300-dpi page images. The smaller copy uses JBIG2 image compression and has a cleaner OCR layer on PDF page 19, but its text layer is empty on reference pages 21, 23, and 25. The larger copy uses CCITT image compression and has OCR text on all four reference pages. The larger copy was retained because it provides information absent from the smaller one. Both copies remain source aids; extracted citation codes require comparison with the page images.
+
+`Felleman_VanEssen_1991_hybrid_best_OCR.pdf` is a 47-page working copy
+assembled on 2026-11-28. PDF page 19 comes from the smaller copy; all other
+pages come from the larger copy. The page count is 47, and `pdftotext -layout`
+output was verified identical to the selected original page for every page.
+This combines the useful existing text layers; it does not rerun OCR or
+validate the citation codes. The two original PDFs remain in this folder.

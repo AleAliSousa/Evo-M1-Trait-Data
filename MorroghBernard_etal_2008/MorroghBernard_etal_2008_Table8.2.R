@@ -16,7 +16,22 @@ folder <- dirname(base)
 item_name <- tools::file_path_sans_ext(basename(base))
 repo <- dirname(folder)
 num <- function(x) suppressWarnings(as.numeric(trimws(as.character(x))))
-raw <- read_csv(file.path(folder,paste0(item_name,"_snapshot.csv")),col_types=cols(.default=col_character()),na=character(),trim_ws=FALSE,name_repair="minimal",show_col_types=FALSE)
+grid <- read.csv(file.path(folder,paste0(item_name,"_snapshot.csv")),
+                 header=FALSE,fill=TRUE,check.names=FALSE,colClasses="character",
+                 na.strings=NULL,stringsAsFactors=FALSE)
+stopifnot(ncol(grid)==7L,startsWith(grid[[1]][1],"Table 8.2."))
+site <- ""
+records <- list()
+for (i in 3:nrow(grid)) {
+  label <- grid[[1]][i]
+  if (startsWith(label,"  ")) {
+    records[[length(records)+1L]] <- c(site,trimws(label),
+      as.character(unlist(grid[i,2:7],use.names=FALSE)))
+  } else if (nzchar(label)) site <- label
+}
+raw <- as.data.frame(do.call(rbind,records),stringsAsFactors=FALSE)
+names(raw) <- c("Site","Statistic","Fruits","Flowers","Leaves","Bark","Invertebrates","Other")
+stopifnot(nrow(raw)==36L)
 final.dataframe <- as.data.frame(raw,stringsAsFactors=FALSE)
 final.dataframe$Source_row <- seq_len(nrow(raw))+1L
 scalar <- function(v) {ok <- grepl("^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$",trimws(v));ifelse(ok,suppressWarnings(as.numeric(v)),NA_real_)}

@@ -34,32 +34,43 @@ suppressPackageStartupMessages({
 folder    <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))              # = "Kaskan_etal_2005_TableS2"
 
-result <- tribble(
-  ~species,              ~case_number, ~retinal_area_mm2, ~total_number_of_cones, ~total_number_of_rods,
-  "Callithrix jacchus",  1, 184, 3587937,   9786595,
-  "Callithrix jacchus",  2, 224, 3881809,  11553809,
-  "Saguinus m. niger",   1, 258, 4097219,  11055429,
-  "Saguinus m. niger",   2, 245, 3392568,  11085930,
-  "Saguinus m. niger",   3, 196, 3610437,  10972849,
-  "Saguinus m. niger",   4, 193, 3876553,  11427574,
-  "Aotus sp.",           1, 635, 2389765, 158777328,
-  "Aotus sp.",           2, 557, 2205835, 122513951,
-  "Saimiri ustius",      1, 293, 3605376,  35345904,
-  "Saimiri ustius",      2, 365, 3519988,  38511202,
-  "Saimiri ustius",      3, 408, 2941289,  28269440,
-  "Saimiri ustius",      4, 341, 3486604,  32326612,
-  "Cebus apella",        1, 454, 3853230,  45121826,
-  "Cebus apella",        2, 455, 3798460,  55060093,
-  "Cebus apella",        3, 575, 4486339,  47458781,
-  "Cebus apella",        4, 541, 4295170,  48856446,
-  "Cebus apella",        5, 576, 5268207,  57015172,
-  "Cebus apella",        6, 637, 5364746,  61331721,
-  "Cebus apella",        7, 468, 4592541,  48144647
-) %>%
+# The supplement prints four columns. Species names replace "case 1" on the
+# first row of each block; R carries them down and removes printed summaries.
+grid <- read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
+                 header = FALSE, colClasses = "character",
+                 na.strings = character(), check.names = FALSE)
+stopifnot(identical(dim(grid), c(36L, 4L)),
+          identical(as.character(grid[3, ]),
+                    c("species", "retinal area (mm²)",
+                      "total number of cones", "total number of rods")))
+num <- function(x) {
+  y <- gsub("[ ,]", "", x)
+  stopifnot(grepl("^[0-9]+$", y))
+  as.numeric(y)
+}
+records <- list(); current_species <- NA_character_
+for (i in 4:nrow(grid)) {
+  label <- trimws(grid[i, 1])
+  if (!nzchar(label) || label %in% c("mean", "standard deviation")) next
+  if (grepl("^case [0-9]+$", label)) {
+    case_number <- as.integer(sub("case ", "", label, fixed = TRUE))
+  } else {
+    current_species <- label
+    case_number <- 1L
+  }
+  records[[length(records) + 1L]] <- data.frame(
+    species = current_species, case_number = case_number,
+    retinal_area_mm2 = num(grid[i, 2]),
+    total_number_of_cones = num(grid[i, 3]),
+    total_number_of_rods = num(grid[i, 4]),
+    stringsAsFactors = FALSE)
+}
+result <- dplyr::bind_rows(records) %>%
   mutate(
     cone_density_per_mm2 = round(total_number_of_cones / retinal_area_mm2, 2),
-    rod_density_per_mm2  = round(total_number_of_rods  / retinal_area_mm2, 2)
+    rod_density_per_mm2  = round(total_number_of_rods / retinal_area_mm2, 2)
   )
+stopifnot(nrow(result) == 19L, length(unique(result$species)) == 5L)
 
 ## ---- checks: recomputed per-species mean/SD must match the printed snapshot summary rows ----
 summary_check <- result %>%

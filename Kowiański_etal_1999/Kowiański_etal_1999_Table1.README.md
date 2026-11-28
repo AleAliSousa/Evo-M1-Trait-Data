@@ -11,3 +11,5 @@ Build: frozen source → analysis CSV → registry-coded public TSV. Numeric sou
 Source inspection: assistant checked; no human visual sign-off claimed.
 
 Rebuild: `Rscript Kowiański_etal_1999/Kowiański_etal_1999_Table1.R`.
+
+Layout audit (2026-11-28): compared the added local original `Kowianski-1999-Comparative anatomy.pdf`, printed p. 48. Restored the caption, hemisphere/cortex/claustrum header tiers and fixed-brain footnote in their source positions. The nine species rows and all numeric cells are unchanged after `Rscript Kowiański_etal_1999/Kowiański_etal_1999_Table1.R`.

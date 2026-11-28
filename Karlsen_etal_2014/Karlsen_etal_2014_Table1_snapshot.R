@@ -37,6 +37,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder <- dirname(.sp); setwd(folder)
+source(file.path(dirname(folder), "_helpers", "repair_empty_drawing_rels.R"))
 paper  <- "Karlsen_etal_2014"
 item_name <- sub("_snapshot$", "", tools::file_path_sans_ext(basename(.sp)))  # = item name (this script is <Item>_snapshot.R)
 pdf_file <- "Karlsen-2014-A stereological study of the medi.pdf"
@@ -73,6 +74,7 @@ freeze_xlsx <- function(m, file, sheet) {
     wb <- openxlsx::createWorkbook(); openxlsx::addWorksheet(wb, sheet)
     openxlsx::writeData(wb, sheet, as.data.frame(m, stringsAsFactors = FALSE), colNames = FALSE)
     openxlsx::saveWorkbook(wb, alt, overwrite = TRUE)
+    repair_empty_drawing_rels(alt)
     stop(basename(file), " differs from the new extraction; wrote ", basename(alt),
          ". Compare by hand; the frozen copy was NOT changed.", call. = FALSE)
   }
@@ -80,6 +82,7 @@ freeze_xlsx <- function(m, file, sheet) {
   openxlsx::writeData(wb, sheet, as.data.frame(m, stringsAsFactors = FALSE), colNames = FALSE)
   openxlsx::setColWidths(wb, sheet, cols = seq_len(ncol(m)), widths = "auto")
   openxlsx::saveWorkbook(wb, file, overwrite = FALSE)
+  repair_empty_drawing_rels(file)
   message(basename(file), ": frozen snapshot written (", nrow(m), " x ", ncol(m), ")")
   invisible(TRUE)
 }

@@ -52,3 +52,13 @@ recomputing them, but are not exposed as their own `__ReadMe.xlsx` Item.
 The paper does not print an explicit unit for the Table 1 volumes. mm³ is used here, consistent with
 every other Stephan/Pirlot-lineage volumetric table already in this registry (e.g. `Stephan_Pirlot_1970`,
 `Kamiya_Pirlot_1980`), which share the same measurement method (Stephan 1967) and always report in mm³.
+
+## Layout audit, 2026-11-28
+
+The former snapshot split each source percentage and parenthesized volume
+into two columns for each taxon. The restored grid follows the five printed
+columns and two-row component blocks, including the seven-species pteropodid
+comparison and footnotes. The R reader now parses all 44 component records
+from that grid; its former hardcoded component measurements were removed.
+Run `Rscript Pirlot_Kamiya_1982/Pirlot_Kamiya_1982_Table1.R`; the analysis
+CSV SHA-256 remained `88b568be3bf90bc5a3f40139366c9dd29d9a240aef95b87c6c1d7b5a7085b8ad`.

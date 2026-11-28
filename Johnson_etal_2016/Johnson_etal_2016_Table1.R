@@ -15,8 +15,33 @@ repo_base <- normalizePath(file.path(folder, ".."))
 source(file.path(repo_base, "_helpers", "cortical_layers_source_common.R"))
 
 item_name <- "Johnson_etal_2016_Table1"
-raw <- read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
-                stringsAsFactors = FALSE, check.names = FALSE, na.strings = "")
+grid <- read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
+                 header = FALSE, stringsAsFactors = FALSE, check.names = FALSE,
+                 na.strings = "")
+stopifnot(nrow(grid) == 11L, ncol(grid) == 7L,
+          identical(as.character(grid[3, 2:7]), rep(c("ST", "CL"), 3)))
+# Printed rows are layers; each region has adjacent tiger/leopard columns.
+# Gather regions and species here for the analysis table.
+regions <- c("Prefrontal cortex", "Primary motor cortex", "Primary visual cortex")
+species <- c("Siberian tiger", "Clouded leopard")
+layers <- as.character(grid[4:10, 1])
+stopifnot(identical(layers, c(paste("Layer", c("I", "II", "III", "IV", "V", "VI")),
+                               "Total")))
+raw <- do.call(rbind, lapply(seq_along(regions), function(j) {
+  do.call(rbind, lapply(seq_along(species), function(k) {
+    values <- as.character(grid[4:10, 1L + 2L * (j - 1L) + k])
+    absent <- values == "–"
+    parts <- strsplit(gsub(",", "", values), " ± ", fixed = TRUE)
+    mean <- vapply(parts, function(x) if (length(x) == 2L) x[1] else NA_character_, "")
+    sd <- vapply(parts, function(x) if (length(x) == 2L) x[2] else NA_character_, "")
+    data.frame(species_printed = species[k], region_printed = regions[j],
+               layer_printed = layers, mean_um_printed = as.numeric(mean),
+               sd_um_printed = as.numeric(sd),
+               presence_printed = ifelse(absent, "absent (-)",
+                                         ifelse(layers == "Total", "not applicable", "present")),
+               stringsAsFactors = FALSE)
+  }))
+}))
 
 is_tiger <- raw$species_printed == "Siberian tiger"
 Species <- character(nrow(raw))

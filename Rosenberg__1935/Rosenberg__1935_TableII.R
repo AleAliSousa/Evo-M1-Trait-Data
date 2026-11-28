@@ -7,6 +7,7 @@ folder <- dirname(normalizePath(sub('^--file=', '', arg[1])))
 root <- dirname(folder)
 item <- 'Rosenberg__1935_TableII'
 snap <- read.csv(file.path(folder,paste0(item,'_snapshot.csv')),
+                 skip=3,
                  check.names=FALSE, stringsAsFactors=FALSE, fileEncoding='UTF-8')
 stopifnot(nrow(snap)==7L, ncol(snap)==9L,
           identical(snap$row_as_published,c(as.character(1:6),'Moyenne')))

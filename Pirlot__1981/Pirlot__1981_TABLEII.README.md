@@ -2,7 +2,7 @@
 
 ## Status: XLSX reader repair, NOT FINISHED
 
-The bounded reader repair of 2026-10-14 switches the input to the existing manual XLSX snapshot and makes the single owner-authorized correction and number checks explicit in R. The manual XLSX, analysis CSV, public TSV, registry, keys and merges are unchanged by this preparation. Clean-R audit/build/validate and human visual curation remain pending; no registry invariant is claimed passed.
+The reader makes the single owner-authorized correction and number checks explicit in R. Human visual curation remains pending.
 
 ## Source → snapshot
 
@@ -12,14 +12,14 @@ Locus: **TABLE II**, printed pp. 234–236 (PDF pages 6–8 of `pirlot_1981.pdf`
 
 Source format: library-supplied scan with an Adobe Paper Capture OCR text layer. The table pages are legible as images, but the OCR text layer is unreliable for numbers.
 
-The reader uses the existing manual `Pirlot__1981_TABLEII_snapshot.xlsx`, Sheet1, not the normalized CSV snapshot. The XLSX is left unchanged: all three printed parts, species and higher-group header rows, 12 component rows, the printed `66.0` medulla value, total-brain line and RH + PY line remain the raw evidence. The reader transposes only the analysis view. Excel snapshot supplied/manually arranged by Alexandra de Sousa, received 2026-10-14; original transcription date not separately known; no full human-cell-review certification inferred.
+The reader uses `Pirlot__1981_TABLEII_snapshot.xlsx`, with one sheet per printed page panel (pp. 234–236). The earlier manual workbook placed all three panels side by side on Sheet1; the layout audit moved them to separate sheets without changing any source cells. Species and higher-group headers, 12 component rows, the printed `66.0` medulla value, total-brain line and RH + PY line remain the raw evidence. The reader joins the page panels and transposes only in R. Excel snapshot supplied/manually arranged by Alexandra de Sousa, received 2026-10-14; original transcription date not separately known; no full human-cell-review certification inferred.
 
 The physical contract is species row 9; components rows 10–21 in printed order; total row 24 (blank label); RH + PY row 25 (multiline label and brace). Species columns are C:Q, U:AE and AI:AJ; component-label columns are A, S and AG. The item-scoped parser accepts only the printed `BO`/`Bo` and `Hi`/`HI`/`H` label variants; it does not normalize taxa or reinterpret higher-group headers.
 
 ## Snapshot → data readable
 
 Run `Pirlot__1981_TABLEII.R` in a clean R session. It:
-1. reads Sheet1 `A1:AJ25` positionally as text, validates all three panel headers/component sequences, and strictly parses 336 nonmissing component values plus both printed summary lines;
+1. reads the three printed-page sheets positionally as text, joins them in R, validates all panel headers/component sequences, and strictly parses 336 nonmissing component values plus both printed summary lines;
 2. requires 28 unique nonblank taxon labels in panel order and preserves the original 12 component columns/units;
 3. computes raw component totals and RH + PY, comparing exact integer tenths (the source's one-decimal precision), without suppressing missing values or using adaptive tolerances;
 4. requires the unique exact `Didelphis marsupialis` row, raw O = 66.0, raw total 5985.0 and other-11 sum 5919.0; computes 6485.0 − 5919.0 = 566.0, asserts that candidate, and applies only the owner's approved `O_mm3` correction;
@@ -49,7 +49,7 @@ Data role: **primary** (the author's own volumetric measurements).
 
 Expected arithmetic: 24 of 28 raw component totals match the printed total; after the one approved correction, 25 match and the three unresolved mismatches above remain. All 28 RH + PY sums match. These checks are implemented inside the R reader, not supplied as hardcoded measurement arrays.
 
-R/Rscript is unavailable in the preparation environment: no R parse, execution, canonical build/validate or human visual curation is claimed. The authoritative discrepancy record is `reference_tables/Pirlot__1981_errata.csv`; its generated README/definitions renderings are pending a real R run. The factual notes here are not manually fabricated generated errata blocks.
+The layout revision was run with `Rscript Pirlot__1981/Pirlot__1981_TABLEII.R` from the repository root. The analysis CSV SHA-256 remained `25c6e7c5406835e587a9bf45c999270385d7f7dbe429c1416635fd69619e5337`. The existing warnings for Caluromys, Schoinobates, and Vombatus printed-total mismatches remain. The authoritative discrepancy record is `reference_tables/Pirlot__1981_errata.csv`; this layout check is not human visual signoff.
 
 Expected analysis rows: **28**. Definitions: `reference_tables/Pirlot__1981_TABLEII_definitions.csv`. Registry public TSV: `PMID%3A7280305_TABLEII.tsv`.
 

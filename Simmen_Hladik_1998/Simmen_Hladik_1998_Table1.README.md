@@ -20,3 +20,5 @@ Build: frozen source → analysis CSV → registry-coded public TSV. Numeric sou
 Source inspection: assistant checked; no human visual sign-off claimed.
 
 Rebuild: `Rscript Simmen_Hladik_1998/Simmen_Hladik_1998_Table1.R`.
+
+Layout audit (2026-11-28): compared the added local original `Simmen-1998-Sweet and bitter taste discriminat.pdf`, printed p. 130. Restored the caption, printed column header, nine family section rows and the weight footnote. The R reader skips section rows and still produces 38 unchanged analysis records.

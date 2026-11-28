@@ -23,3 +23,6 @@ Generated from `reference_tables/West_Schwerdtfeger_1985_errata.csv` by `_tools/
 
 1 recorded, 0 open (proposed), 1 confirmed, 0 withdrawn.
 <!-- errata:end -->
+
+## Source layout audit (2026-11-28)
+The scanned article prints Table III across pp. 100–101, with eight columns on the first page and six continued columns on the second. The snapshot now stacks the page grids instead of joining them into a 14-column analysis table. The R reader aligns the 13 printed rows across pages. `Rscript West_Schwerdtfeger_1985/West_Schwerdtfeger_1985_TableIII.R` regenerates the unchanged 52-row analysis CSV; pre-existing printed arithmetic discrepancies remain flagged by its check.

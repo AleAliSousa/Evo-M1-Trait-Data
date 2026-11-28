@@ -40,8 +40,26 @@ library(readxl)
 #   TBDmean = mean torpor bout duration (h)
 #   IBE     = interbout euthermia duration (h)
 #   LAT     = latitude of mid species range (° N positive, S negative)
-df_snapshot <- read.csv(snapshot_csv, stringsAsFactors = FALSE,
-                        check.names = FALSE, encoding = "UTF-8")
+grid <- read.csv(snapshot_csv, header = FALSE, skip = 2, fill = TRUE,
+                 colClasses = "character", stringsAsFactors = FALSE,
+                 check.names = FALSE, encoding = "UTF-8", na.strings = NULL)
+names(grid) <- c("Taxon", "T", "BM", "Tb min", "TMRmin", "TMRrel",
+                 "TBDmax", "TBDmean", "IBE", "LAT", "References")
+class_now <- order_now <- NA_character_
+records <- list()
+for (i in seq_len(nrow(grid))) {
+  row <- grid[i,,drop = FALSE]
+  if (!nzchar(row$T)) {
+    if (row$Taxon %in% c("AVES", "MAMMALIA")) class_now <- row$Taxon
+    else order_now <- row$Taxon
+  } else {
+    stopifnot(!is.na(class_now), !is.na(order_now))
+    records[[length(records)+1L]] <- data.frame(Class = class_now, Order = order_now,
+                                                row, check.names = FALSE)
+  }
+}
+df_snapshot <- do.call(rbind, records)
+stopifnot(nrow(df_snapshot) == 214L)
 
 ## 3. STANDARDISE --> FINAL TABLE ----------------------------------
 # The em-dash '—' is used throughout the printed table for "not reported".

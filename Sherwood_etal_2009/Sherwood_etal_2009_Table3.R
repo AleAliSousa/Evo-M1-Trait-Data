@@ -33,6 +33,7 @@ setwd(folder)
 
 ## ---- read the frozen snapshot (verbatim headers) ----
 snap <- read.csv(snapshot_csv,
+                 skip = 1,
                  check.names = FALSE, stringsAsFactors = FALSE, colClasses = "character",
                  na.strings = c("", "NA"))
 

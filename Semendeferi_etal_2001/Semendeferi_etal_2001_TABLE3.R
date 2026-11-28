@@ -14,7 +14,9 @@ setwd(folder)
 
 ## snapshot: printed Table 3 "Grey-level index in area 10" (mean +/- SD, overall and by
 ## layer group), one right hemisphere per species, transcribed from semendeferi_etal_2001.pdf
-raw <- readr::read_csv("Semendeferi_etal_2001_TABLE3_snapshot.csv", show_col_types = FALSE)
+raw <- readr::read_csv("Semendeferi_etal_2001_TABLE3_snapshot.csv",
+                       skip = 3, col_names = c('Species', 'Cortical_Mean', 'StDev', 'Layers', 'Layer_Mean', 'Layer_StDev'),
+                       show_col_types = FALSE)
 
 species_map <- c(Human="Homo sapiens", Chimpanzee="Pan troglodytes", Bonobo="Pan paniscus",
                   Gorilla="Gorilla gorilla", Orangutan="Pongo pygmaeus", Gibbon="Hylobates lar",

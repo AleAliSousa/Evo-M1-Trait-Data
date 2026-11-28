@@ -25,3 +25,16 @@ The PDF's OCR layer omits the whole body-length column on pp.10–11 and misread
 ## Build and review record
 
 Built by Codex on 2026-10-29. Source table pages were rendered and visually inspected by the assistant; OCR corrections were checked against those images. R was run in a clean session and the CSV/public TSV were independently reconciled to the snapshot. No human reviewer initials are claimed. A metadata-update workbook is supplied for the existing registry row; the shared registry was not overwritten. No primary merge or app deployment was run.
+
+## Layout audit, 2026-11-28
+
+The former nine-column snapshot repeated order and family on every species
+row and added source-row and PDF-page fields. The snapshot now has the five
+printed columns with separate order and family headings.
+`Rscript Mace_etal_1981/Mace_etal_1981_TableI.R` reconstructs these group
+labels for analysis; a separate `reference_tables/Mace_etal_1981_TableI_page_map.csv`
+retains the PDF-page provenance. The 278 numeric and printed-name rows
+reproduced exactly. Rerunning currently changes eight `Species`/`species_basis`
+entries because the shared taxonomic key has since changed. The existing
+analysis CSV and public TSV were retained; this taxonomy drift is separate
+from the snapshot-layout correction.

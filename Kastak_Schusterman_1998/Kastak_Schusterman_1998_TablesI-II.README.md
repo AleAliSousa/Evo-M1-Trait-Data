@@ -26,7 +26,7 @@ Printed Table I + Table II -> snapshot -> analysis csv -> public TSV.
 
 | file | role |
 |---|---|
-| `Kastak_Schusterman_1998_TablesI-II_snapshot.csv` | frozen source, printed table layout (medium, frequency, subject, species, threshold, FA%) |
+| `Kastak_Schusterman_1998_TablesI-II_snapshot.csv` | printed Table I and II grids stacked in page order, with frequency and Threshold/FA rows against adjacent subject columns |
 | `Kastak_Schusterman_1998_TablesI-II.R` | reads the snapshot, writes CSV + public TSV |
 | `Kastak_Schusterman_1998_TablesI-II.csv` | tidy analysis rows |
 | `reference_tables/Kastak_Schusterman_1998_TablesI-II_definitions.csv` | data dictionary |
@@ -50,3 +50,13 @@ Aerial thresholds are dB re 20 uPa; underwater thresholds are dB re 1 uPa
 (kept as separate reference pressures, not converted to a common scale, to
 match how the paper itself reports and later compares them). False-alarm
 rate is percent of catch trials.
+
+## Layout audit, 2026-11-28
+
+The former snapshot had already expanded the two source grids into 50 long
+observation rows. The snapshot now keeps the printed subject columns, paired
+Threshold/FA rows, table captions, and unmeasured blank cells. The R reader
+expands those rows and assigns species and medium. Run
+`Rscript Kastak_Schusterman_1998/Kastak_Schusterman_1998_TablesI-II.R`
+from the repository root. The analysis CSV SHA-256 stayed
+`7cf7e36feafad43aa7fdf5351de34e095c08e5995f4cf36d0d1e96e2b27d4e79`.

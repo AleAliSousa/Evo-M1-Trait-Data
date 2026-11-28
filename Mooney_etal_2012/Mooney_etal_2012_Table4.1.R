@@ -36,9 +36,33 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE,
-                  colClasses = "character", encoding = "UTF-8")
-stopifnot(nrow(snap) == 31)
+grid <- read.csv(snapshot_csv, header = FALSE, fill = TRUE,
+                 stringsAsFactors = FALSE, check.names = FALSE,
+                 colClasses = "character", encoding = "UTF-8", na.strings = NULL)
+stopifnot(nrow(grid) == 37L, ncol(grid) == 6L,
+          startsWith(grid[[1]][1], "Table 4.1."))
+printed <- grid[3:33, , drop = FALSE]
+species <- printed[[1]]
+for (i in seq_along(species)) if (i > 1L && !nzchar(species[i])) species[i] <- species[i - 1L]
+split_range <- function(z) {
+  parts <- strsplit(z, "–", fixed = TRUE)[[1]]
+  stopifnot(length(parts) == 2L)
+  parts
+}
+hearing <- lapply(printed[[3]], function(z) split_range(sub("c$", "", z)))
+best <- lapply(printed[[4]], function(z) if (z == "Unclear") c("", "") else split_range(sub("a$", "", z)))
+footnote <- ifelse(grepl("b$", printed[[2]]), "b",
+                   ifelse(grepl("c$", printed[[3]]), "c",
+                          ifelse(grepl("a$", printed[[4]]), "a",
+                                 ifelse(printed[[4]] == "Unclear", "unclear", ""))))
+snap <- data.frame(Species = species, n = sub("b$", "", printed[[2]]),
+                   `Hearing range low (kHz)` = vapply(hearing, `[`, character(1), 1L),
+                   `Hearing range high (kHz)` = vapply(hearing, `[`, character(1), 2L),
+                   `Best sensitivity low (kHz)` = vapply(best, `[`, character(1), 1L),
+                   `Best sensitivity high (kHz)` = vapply(best, `[`, character(1), 2L),
+                   Footnote = footnote, Method = printed[[5]], Reference = printed[[6]],
+                   check.names = FALSE, stringsAsFactors = FALSE)
+stopifnot(nrow(snap) == 31L)
 
 binomial_map <- c(
   "T. truncatus" = "Tursiops truncatus", "P. phocoena" = "Phocoena phocoena",

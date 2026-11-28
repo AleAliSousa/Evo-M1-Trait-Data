@@ -1,4 +1,6 @@
-subject_demographics,species_as_published,icing_check,limb_mark,head_mark,icing_from_mirror,experimenter_mirror,icing_from_head,sticker_from_head,sticker_from_foot
+source_col_1,source_col_2,source_col_3,source_col_4,source_col_5,source_col_6,source_col_7,source_col_8,source_col_9,source_col_10
+,,pre-test controls,,,mark test,post-test controls,,,
+subject,species,icing check,limb mark,head mark,removed icing from mirror,E emphasized in mirror,removed icing from head,removed sticker from head,removed sticker from foot
 "Phillip M, 34, PZ",Nomascus leucogenys,pass,pass,fail,yes,—,no,—,—
 "Kayak M, 13, PZ",Nomascus leucogenys,pass,pass,fail,yes,fail,no,—,—
 "Arjuna (1) M, 6, PZ",Hylobates moloch,pass,pass,fail,no,—,—,—,—

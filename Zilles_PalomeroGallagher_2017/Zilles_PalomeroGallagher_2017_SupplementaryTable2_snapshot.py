@@ -9,12 +9,12 @@ blocks (one per receptor, in printed order) x 44 cortical areas; per area and st
 
 Why Python/pdfplumber and not R/pdftools: the caption carries meaning through highlighting
 ("Primary sensory areas are highlighted in yellow, the primary motor cortex in grey").  pdfplumber
-exposes the fill rectangles behind each row, so the highlight colour can be frozen into the
-snapshot as printed (column `highlight`); pdftools exposes only text.  Values are taken from the
+exposes the fill rectangles behind each row, so the highlight colour is kept in a separate
+visual row map without adding a column to the printed grid.  Values are taken from the
 text layer with anchored regular expressions — no table value is typed in this script.
 
-House rules: the snapshot keeps the printed layout (one row per printed area row, receptor label as
-printed, `(SD)` kept in parentheses, `--` kept as printed, row/column order unchanged).  The
+House rules: the snapshot keeps the printed layout (receptor heading rows, one row per printed
+area row, `(SD)` kept in parentheses, `--` kept as printed, row/column order unchanged).  The
 companion <Item>.R reads this file and never writes it.  The script refuses to overwrite a
 differing frozen copy unless run with --force (then explain the change in the README).
 
@@ -26,6 +26,7 @@ HERE      = os.path.dirname(os.path.abspath(__file__))
 item_name = os.path.splitext(os.path.basename(__file__))[0].removesuffix("_snapshot")
 pdf_path  = os.path.join(HERE, "supplementary_downloads", "Table_2.pdf")
 out_csv   = os.path.join(HERE, item_name + "_snapshot.csv")
+map_csv   = os.path.join(HERE, "reference_tables", item_name + "_visual_map.csv")
 
 import pdfplumber
 
@@ -87,26 +88,47 @@ for r in rows:
 first = areas_per_block[1]
 assert len(first) == 44 and all(v == first for v in areas_per_block.values()), "area order differs between blocks"
 
-header = ["page", "receptor_block", "receptor (as printed)", "Region",
-          "supragranular", "(SD)", "CV",
-          "granular", "(SD)", "CV",
-          "infragranular", "(SD)", "CV",
-          "all layers", "(SD)", "CV",
-          "highlight"]
+header = ["Region", "supragranular", "(SD)", "CV", "granular", "(SD)", "CV",
+          "infragranular", "(SD)", "CV", "all layers", "(SD)", "CV"]
+caption_rows = [
+    "Supplementary Table 2:",
+    "Receptor densities in the supragranular, granular and infragranular strata as well as averaged over all layers in the 44 cortical areas.",
+    "Primary sensory areas are highlighted in yellow, the primary motor cortex in grey.",
+    "Mean densities (fmol/mg protein), standard deviation (SD), variation coefficients (VC).",
+]
+grid = [[line] + [""] * 12 for line in caption_rows]
+visual_map = []
+previous_block = None
+for row in rows:
+    page, block, receptor, *values, highlight = row
+    if block != previous_block:
+        grid.append([receptor] + [""] * 12)
+        grid.append(header)
+        previous_block = block
+    grid.append(values)
+    visual_map.append([len(grid), page, block, highlight])
 buf = io.StringIO()
 w = csv.writer(buf, lineterminator="\n")
-w.writerow(header)
-w.writerows(rows)
+w.writerows(grid)
 new = buf.getvalue()
+map_buf = io.StringIO()
+map_writer = csv.writer(map_buf, lineterminator="\n")
+map_writer.writerow(["grid_row", "page", "receptor_block", "highlight"])
+map_writer.writerows(visual_map)
+new_map = map_buf.getvalue()
 
 if os.path.exists(out_csv) and "--force" not in sys.argv:
     old = open(out_csv, encoding="utf-8").read()
-    if old != new:
+    old_map = open(map_csv, encoding="utf-8").read() if os.path.exists(map_csv) else ""
+    if old != new or old_map != new_map:
         sys.exit(f"Frozen snapshot differs from the fresh extraction: {out_csv}\n"
                  "Not overwritten. Re-run with --force only after checking the PDF and noting the change in the README.")
     print("Snapshot unchanged:", os.path.basename(out_csv))
 else:
     with open(out_csv, "w", encoding="utf-8", newline="") as fh:
         fh.write(new)
+    os.makedirs(os.path.dirname(map_csv), exist_ok=True)
+    with open(map_csv, "w", encoding="utf-8", newline="") as fh:
+        fh.write(new_map)
     print("Wrote", len(rows), "rows ->", os.path.basename(out_csv))
 print("Caption as printed:", " ".join(caption))

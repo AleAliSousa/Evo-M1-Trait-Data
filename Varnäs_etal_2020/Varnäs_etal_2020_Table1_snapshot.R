@@ -135,3 +135,5 @@ if (file.exists(snap_file)) {
   saveWorkbook(wb, snap_file)
   message(snap_file, ": frozen snapshot written (", nrow(snap), " rows x 7 cols)")
 }
+source(file.path(dirname(folder), "_helpers", "repair_empty_drawing_rels.R"))
+repair_empty_drawing_rels(snap_file, dimension = "G18")

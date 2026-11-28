@@ -21,3 +21,7 @@ The source is born-digital: the snapshot script captures the table programmatica
 - **Blanks are data.** MHI and Dextral Group are blank, as printed, for Sabro, Shiro, M21-02, M57-04 and M58-04 — the 5 animals that were not in the 2007 behavioural sample. The build carries them as missing with a Note, never as zero.
 - **Cross-paper agreement.** Ages and MHIs for the 13 shared animals agree exactly with Phillips_Sherwood_2007_Table1 (asserted in the build). Species is printed *Cebus apella* and resolved to *Sapajus apella*, printed form kept in `Species (printed)`.
 - Several values print without a leading zero (".525"); the snapshot keeps the printed form and the build normalises to numeric. The snapshot was captured programmatically and checked against an independent extraction of the same XML; human visual signoff remains pending in the registry. No merge is performed by this build.
+
+## Source-layout context repair (2026-11-28)
+
+Restored the JATS Table 2 caption above the 13-column grid. The snapshot generator checks both caption and cells, and the R reader skips the caption. The 18-row analysis CSV is SHA-identical. Run `Rscript --vanilla Phillips_etal_2007/Phillips_etal_2007_Table2.R` from the repository root. This is an assistant source check, separate from human signoff.

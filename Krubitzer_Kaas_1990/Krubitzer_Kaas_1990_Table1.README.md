@@ -57,3 +57,14 @@ Bottom line: building this adds a **new, non-overlapping measure**; the only thi
 Finlay→K&K provenance link if a cortical-area merge is built.
 
 Pipeline: Source → Snapshot ✅ → Data readable ✅ → Species inference flagged ✅ → Online database ✅
+
+## Layout audit, 2026-11-28
+
+The former snapshot repeated the species group in a separate column on every
+case row. Printed Table 1 instead has a `Case number` column, nine adjacent
+measurement columns, and a centered group heading before each block. The
+snapshot now follows those positions, retaining the printed Mean % and Std
+Dev rows. The R reader fills the group label for analysis and selects case
+rows. Run `Rscript Krubitzer_Kaas_1990/Krubitzer_Kaas_1990_Table1.R`; the
+analysis CSV SHA-256 remained
+`447e5b1129f57cc4a8a68bb6bb9dc45923affb64a282d5a2c3b34907dd9217fd`.

@@ -30,7 +30,7 @@ setwd(paste0(base, "/"))
 #2. Table 4
 ##1. Read direct from xl
 folder_path <- paste0(folder, "/")
-tabledirectxl <- read_excel(paste0(folder_path,"Iwaniuk_etal_2001_Table4_snapshot.xlsx"))
+tabledirectxl <- read_excel(paste0(folder_path,"Iwaniuk_etal_2001_Table4_snapshot.xlsx"), skip = 2, n_max = 64)
 
 ##2. Update Species Names
 tabledirectxl[which(tabledirectxl$Species == "C. capucinus"), "Species"] <- "Cebus capucinus"

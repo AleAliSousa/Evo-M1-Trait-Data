@@ -118,8 +118,6 @@
   "item_encoded": "10.1098%2Frspb.2008.1754_Table1",
   "species_col": 1,
   "keep_rows": [
-    1,
-    2,
     3,
     4,
     5,
@@ -135,7 +133,9 @@
     15,
     16,
     17,
-    18
+    18,
+    19,
+    20
   ],
   "expected_rows": 18,
   "columns": [
@@ -231,5 +231,5 @@
     }
   ],
   "source_sha256": "a2332a6d6a8776ccc129e15f148094e39427f40657728c45d3e7005b8203e009",
-  "snapshot_sha256": "c76fa65f79c877958ec335c2d06a19b382ac9cfcdf63f5f06e4bd1b02e40f50a"
+  "snapshot_sha256": "5f89bf07377dd11d136f7ac25fe450a56a8858efebc4bd188dcc84551cf0a7d9"
 }

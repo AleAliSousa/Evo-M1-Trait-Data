@@ -33,8 +33,26 @@ base        <- local({                                   # repo root; NA if run 
 setwd(folder)
 
 ## ---- read the frozen snapshot (verbatim headers) ----
-snap <- read.csv(snapshot_csv, check.names = FALSE, stringsAsFactors = FALSE,
-                 na.strings = c("", "NA"))
+grid <- read.csv(snapshot_csv, header = FALSE, skip = 2, fill = TRUE,
+                 check.names = FALSE, stringsAsFactors = FALSE,
+                 colClasses = "character", na.strings = NULL)
+names(grid) <- c("Species", "TS", "HRt ha", "HRi ha", "P g", "E g")
+group_now <- super_now <- NA_character_
+records <- list()
+for (i in seq_len(nrow(grid))) {
+  row <- grid[i,,drop = FALSE]
+  if (all(!nzchar(unlist(row[2:6])))) {
+    if (row$Species %in% c("Prosimians", "New World monkeys", "Old World monkeys"))
+      group_now <- row$Species
+    else super_now <- row$Species
+  } else {
+    records[[length(records)+1L]] <- data.frame(Group = group_now,
+                                                Superfamily = super_now,
+                                                row, check.names = FALSE)
+  }
+}
+snap <- do.call(rbind, records)
+stopifnot(nrow(snap) == 47L)
 num <- function(x) suppressWarnings(as.numeric(gsub(",", "", trimws(as.character(x)))))
 
 TS  <- num(snap[["TS"]]);  HRt <- num(snap[["HRt ha"]]); HRi <- num(snap[["HRi ha"]])

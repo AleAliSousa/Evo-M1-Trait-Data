@@ -30,8 +30,34 @@ base      <- local({
 setwd(folder)
 library(readxl)
 
-raw <- as.data.frame(read_excel("Young_etal_2013_a_Table1_snapshot.xlsx", sheet = "reformatted"))
-raw <- raw[!is.na(raw$Species), ]
+printed <- as.data.frame(read_excel("Young_etal_2013_a_Table1_snapshot.xlsx",
+                                    sheet = "published Table 1", skip = 5,
+                                    n_max = 7, col_names = FALSE, col_types = "text"))
+source_label <- gsub("\u00a0", " ", printed[[1]], fixed = TRUE)
+source_label <- trimws(sub("\\s*\\(n\\s*=.*$", "", source_label))
+species_map <- read.csv("reference_tables/Young_etal_2013_a_Table1_species_map.csv",
+                        stringsAsFactors = FALSE, check.names = FALSE, na.strings = "")
+species_map$species_note <- trimws(species_map$species_note)
+matched <- match(source_label, species_map$source_label)
+stopifnot(nrow(printed) == 7L, !anyNA(matched))
+raw <- data.frame(Species = species_map$Species[matched],
+                  `Species published` = species_map$species_as_published[matched],
+                  `Species note` = species_map$species_note[matched],
+                  `n cortical hemispheres` = as.integer(sub("^.*\\(n\\s*=\\s*([0-9]+)\\).*$", "\\1",
+                                                         gsub("\u00a0", " ", printed[[1]], fixed = TRUE))),
+                  check.names = FALSE)
+measure_names <- c("M1 Mass (g)", "M1 Percent total mass", "M1 Area (mm2)",
+                   "M1 Percent total area", "M1 Cell density (millions) Cells/g",
+                   "M1 Cell density (millions) Cells/mm2", "Percent neurons in M1 (%)",
+                   "Neuron density (millions) Neurons/g", "Neuron density (millions) Neurons/mm2",
+                   "Percent neuron difference from total average (%)")
+for (j in seq_along(measure_names)) {
+  cell <- gsub("−", "-", printed[[j+1L]], fixed = TRUE)
+  pieces <- strsplit(ifelse(is.na(cell), "", cell), " ± ", fixed = TRUE)
+  raw[[measure_names[j]]] <- vapply(pieces, function(z) if (nzchar(z[1])) z[1] else NA_character_, "")
+  raw[[paste0(measure_names[j], " SD")]] <- vapply(pieces, function(z)
+    if (length(z) > 1L) paste0(" ± ", z[2]) else NA_character_, "")
+}
 
 ## helpers: values printed "N/A" -> NA; SD printed " ± 0.02" -> 0.02
 num <- function(x) suppressWarnings(as.numeric(ifelse(trimws(x) %in% c("", "N/A", "NA"), NA, x)))

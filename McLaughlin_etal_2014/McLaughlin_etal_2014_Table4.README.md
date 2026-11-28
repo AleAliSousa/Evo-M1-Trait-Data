@@ -117,3 +117,11 @@ Generated from `reference_tables/McLaughlin_etal_2014_errata.csv` by `_tools/dat
 
 1 recorded, 1 open (proposed), 0 confirmed, 0 withdrawn.
 <!-- errata:end -->
+
+## Snapshot package repair, 2026-11-28
+
+The active XLSX had only a title cell and dangling drawing links. The existing
+source-grid script rebuilt the printed 13×7 layout; the shared workbook repair
+removes empty drawing relationships so spreadsheet readers can open it. Run
+`Rscript McLaughlin_etal_2014/McLaughlin_etal_2014_Table4_snapshot.R` and `Rscript McLaughlin_etal_2014/McLaughlin_etal_2014_Table4.R`.
+The analysis CSV SHA-256 remained `48c816383ba9cc9defa2afaa08425a56e1af1d600a0836868b6f83a71500d12b`.

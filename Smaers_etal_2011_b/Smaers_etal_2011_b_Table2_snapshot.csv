@@ -1,4 +1,7 @@
-individual_as_published,N,FR,NF,Cereb,CC,SC,FL,Brain,Str,Hipp,Piri,Medulla
+source_col_1,source_col_2,source_col_3,source_col_4,source_col_5,source_col_6,source_col_7,source_col_8,source_col_9,source_col_10,source_col_11,source_col_12,source_col_13
+"Table 2. Volumetric data (mm3) from work by Smaers et al., from structures delineated in this study, and from unpublished individual-specific records underlying Stephan et al.",,,,,,,,,,,,
+Individual (collection reference #),Smaers et al. (2010),,,,Current study,,,Stephan (unpublished),,,,
+,N,FR,NF,Cereb,CC,SC,FL,Brain,Str.,Hipp.,Piri.,Medulla
 Homo sapiens,"1,055,281","419,121","636,160","139,075","109,817","11,094",,"1,418,919","31,707","11,370","9,984","10,635"
 "(1,044)",,,,,,,,,,,,
 Pan troglodytes,"321,677","117,753","203,924","42,516","30,088","5,023",,"444,981","13,939","4,301","3,130","6,621"

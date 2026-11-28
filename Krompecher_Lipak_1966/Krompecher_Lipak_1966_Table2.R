@@ -18,7 +18,28 @@ base      <- local({
 })
 setwd(folder)
 
-x <- readr::read_csv("Krompecher_Lipak_1966_Table2_snapshot.csv", show_col_types = FALSE)
+grid <- read.csv("Krompecher_Lipak_1966_Table2_snapshot.csv", header = FALSE,
+                 colClasses = "character", check.names = FALSE, fill = TRUE,
+                 stringsAsFactors = FALSE)
+stopifnot(ncol(grid) == 6L, startsWith(grid[[1]][1], "TABLE 2."),
+          grid[[1]][2] == "Name", nrow(grid) == 43L)
+source_rows <- grid[4:42, , drop = FALSE]
+names(source_rows) <- c("species_as_printed", "source_author", "body_weight_g",
+                        "brain_weight_g", "spinal_cord_weight_g", "brain_spinal_cord_ratio")
+# The second specimen rows under Rabbit Race X and Race III have an empty name
+# cell in print; repeat that label only in the analysis output.
+source_rows$species_as_printed[source_rows$species_as_printed == ""] <- NA_character_
+source_rows$species_as_printed <- tidyr::fill(
+  source_rows, species_as_printed, .direction = "down")$species_as_printed
+for (field in c("body_weight_g", "brain_weight_g", "spinal_cord_weight_g",
+                "brain_spinal_cord_ratio")) {
+  values <- gsub(",", "", source_rows[[field]], fixed = TRUE)
+  values[values %in% c("", "—", "-")] <- NA_character_
+  source_rows[[field]] <- as.numeric(values)
+}
+x <- tibble::as_tibble(source_rows)
+x$source_location <- "Table 2, p. 117"
+x$data_role <- ifelse(x$source_author == "Krompecher", "primary", "secondary")
 readr::write_csv(x, "Krompecher_Lipak_1966_Table2.csv", na = "")
 message(item_name, ": ", nrow(x), " rows written")
 

@@ -77,3 +77,7 @@ mm³ and are left unconverted. Correction factors are dimensionless.
 
 ## Observation level
 **One row per specimen.**
+
+## Snapshot package repair (2026-11-28)
+
+The source-shaped 12 × 11 worksheet grid was already present, but the XLSX package declared only A1 and linked to a nonexistent drawing. The snapshot generator now repairs those package fields after writing. Every cell matched the pre-repair workbook, and `Rscript deSousa__2008/deSousa__2008_Suppl.Table5.2.R` reproduced the analysis CSV byte for byte. This package check is not human source signoff.

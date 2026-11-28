@@ -14,6 +14,8 @@ Source inspection: assistant checked; no human visual sign-off claimed.
 
 Rebuild: `Rscript Povinelli_etal_1993/Povinelli_etal_1993_Table5.R`.
 
+Layout audit (2026-11-28): compared Table 5 on printed p. 362 of the original PDF in the restricted source library. An initial comparison used `pdftotext -layout`; a subsequent rendered-page inspection confirmed the grid and prompted positioning the centered section headings in the middle columns. The snapshot retains the caption, printed column tiers, positive/negative/ambiguous self-recognition sections, Passed/Not passed rows, four displayed `M` summary rows, and the note. The R reader derives the two grouping fields from those rows and selects the 30 subjects. Subject values match the previous output; only `source_row` changed to point into the restored grid. The source PDF stays in the restricted library. This assistant check is separate from human visual signoff.
+
 
 Build: frozen source → analysis CSV → registry-coded public TSV. Numeric source cells, intervals, censoring, missingness and printed species labels are retained.
 

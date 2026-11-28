@@ -23,8 +23,32 @@ tsv_dir <- file.path(base,"__Public","comparative-data")
 source(file.path(base,"_keys","resolve_species.R"))
 num <- function(x) suppressWarnings(as.numeric(gsub("[ ,]","",x)))
 
-snap <- read.csv(file.path(folder,paste0(item_name,"_snapshot.csv")),check.names=FALSE,stringsAsFactors=FALSE,colClasses="character",fileEncoding="UTF-8-BOM",na.strings=NULL)
-stopifnot(nrow(snap)==278L)
+grid <- read.csv(file.path(folder,paste0(item_name,"_snapshot.csv")),
+                 check.names=FALSE,stringsAsFactors=FALSE,colClasses="character",
+                 header=FALSE,fill=TRUE,fileEncoding="UTF-8-BOM",na.strings=NULL)
+stopifnot(ncol(grid)==5L,startsWith(grid[[1]][1],"TABLE I."),grid[[1]][2]=="1*")
+order <- family <- ""
+records <- list()
+for (j in 3:nrow(grid)) {
+  cells <- as.character(unlist(grid[j,],use.names=FALSE))
+  if (!nzchar(cells[2]) && !nzchar(cells[5])) {
+    if (toupper(cells[1]) %in% c("RODENTIA","INSECTIVORA","LAGOMORPHA")) {
+      order <- tools::toTitleCase(tolower(cells[1])); family <- ""
+    } else family <- cells[1]
+  } else {
+    stopifnot(nzchar(order),nzchar(family),nzchar(cells[5]))
+    records[[length(records)+1L]] <- c(order,family,cells)
+  }
+}
+snap <- as.data.frame(do.call(rbind,records),stringsAsFactors=FALSE)
+names(snap) <- c("order_as_printed","family_as_printed","species_as_printed",
+                 "ecology_as_printed","body_weight_g_as_printed",
+                 "body_length_mm_as_printed","brain_weight_g_as_printed")
+snap$source_row <- as.character(seq_len(nrow(snap)))
+page_map <- read.csv(file.path(folder,"reference_tables",paste0(item_name,"_page_map.csv")),
+                     colClasses="character")
+snap$source_pdf_page <- page_map$source_pdf_page[match(snap$source_row,page_map$source_row)]
+stopifnot(nrow(snap)==278L,!anyNA(snap$source_pdf_page))
 rs <- resolve_species(snap$species_as_printed,source_publication=basename(folder))
 final.dataframe <- data.frame(Species=rs$accepted_name,species_as_published=snap$species_as_printed,
  source_row=as.integer(snap$source_row),source_pdf_page=as.integer(snap$source_pdf_page),

@@ -23,3 +23,5 @@ Generated from `reference_tables/Lewitus_etal_2012_b_errata.csv` by `_tools/data
 
 3 recorded, 0 open (proposed), 3 confirmed, 0 withdrawn.
 <!-- errata:end -->
+
+Layout audit (2026-11-28): the newly added `evo_1601_sm_suppmats1.xls` was compared with this snapshot across all six worksheets. Sheet order, dimensions and every cell including blanks match exactly; file hashes differ. See `reference_tables/Lewitus_etal_2012_b_author_workbook_comparison.md`. No snapshot edit was needed.

@@ -7,10 +7,14 @@ folder <- dirname(script)
 base <- dirname(folder)
 item <- sub("\\.R$", "", basename(script))
 snapshot <- file.path(folder, paste0(item, "_snapshot.csv"))
-raw <- read.csv(snapshot, colClasses = "character", check.names = FALSE,
-                na.strings = character(), stringsAsFactors = FALSE)
-stopifnot(identical(names(raw), c("component", "Helarctos", "Ailuropoda", "Ursus")),
-          identical(raw$component, c("BO", "N", "RH", "S", "D", "ST", "H", "M", "C", "O")))
+grid <- read.csv(snapshot, header = FALSE, colClasses = "character",
+                 check.names = FALSE, na.strings = character(),
+                 stringsAsFactors = FALSE)
+stopifnot(identical(dim(grid), c(12L, 4L)),
+          identical(unname(as.character(grid[2, 2:4])), c("Helarctos", "Ailuropoda", "Ursus")))
+raw <- grid[3:12, , drop = FALSE]
+names(raw) <- c("component", "Helarctos", "Ailuropoda", "Ursus")
+stopifnot(identical(raw$component, c("BO", "N", "RH", "S", "D", "ST", "H", "M", "C", "O")))
 for (name in c("Helarctos", "Ailuropoda", "Ursus")) {
   stopifnot(all(grepl("^[0-9]+$", raw[[name]])))
   raw[[name]] <- as.integer(raw[[name]])

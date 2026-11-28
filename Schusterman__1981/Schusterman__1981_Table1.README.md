@@ -66,3 +66,6 @@ underlying primary study tested.
 - `high_freq_cutoff_low_kHz` / `high_freq_cutoff_high_kHz`: the
   approximate high-frequency hearing cutoff, in kHz, as printed (a single
   value like "60" is stored as low=high=60).
+
+## Source layout audit (2026-11-28)
+The snapshot now includes the title, two-tier headers, Otariids/Phocids heading rows, the six audiogram rows, the second Critical Ratios grid, and printed footnotes. The R reader takes the first grid, derives group labels from heading rows, and regenerates the unchanged six-row analysis CSV. Run `Rscript Schusterman__1981/Schusterman__1981_Table1.R`.

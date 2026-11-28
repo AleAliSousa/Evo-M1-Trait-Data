@@ -16,8 +16,8 @@ brains**: 7 camelids, 17 pigs (wild, domestic, feral) and 16 rats
   (`Kruska-1980-Domestikationsbeding.pdf`, supplied by Michael Proulx
   2026-11-18); the paper is paywalled at Wiley and has no open copy.
 - **Snapshot:** `Kruska__1980_Tabelle1_snapshot.csv` — the table
-  transcribed exactly as printed (two-block layout flattened in
-  printed order, German decimal commas kept), frozen **before** any
+  transcribed with the two printed four-column blocks side by side,
+  German decimal commas kept, frozen **before** any
   cleaning. Transcribed by Buddy (AI assistant) on 2026-11-18 from the
   whole-paper extraction in `extracted_tables/`, whose values were
   verified cell by cell against rendered page images.
@@ -29,6 +29,11 @@ brains**: 7 camelids, 17 pigs (wild, domestic, feral) and 16 rats
   accepted names). It writes `Kruska__1980_Tabelle1.csv` (40 rows) and
   the public TSV, and runs clean under Rscript, reproducing the
   committed CSV/TSV exactly.
+
+Layout audit 2026-11-28: restored the side-by-side arrangement from the
+local scan. `Rscript Kruska__1980/Kruska__1980_Tabelle1.R` now stacks the
+left and right blocks for analysis. The analysis CSV SHA-256 remained
+`dca97c4e0b853f0433eafde363dbb67c00de1c16353155f7434e08c63a0e15eb`.
 - **Definitions:** `reference_tables/Kruska__1980_Tabelle1_definitions.csv`.
 - **Online database:** public TSV
   `10.1111%2Fj.1439-0469.1980.tb00738.x_Tabelle1.tsv` in

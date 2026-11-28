@@ -69,3 +69,6 @@ multiple baboons. Young prints no age, sex, accession, or case number, so the re
 as independent by default.
 
 Pipeline: Source → Snapshot ✅ → Data readable ✅ → Species note ✅ → Online database ✅
+
+## Source layout audit (2026-11-28)
+The snapshot now copies the source workbook’s `published Table 1` grid (11 columns, printed mean ± SD cells, caption and header tiers). The species normalization and printed-label notes are in `reference_tables/Young_etal_2013_a_Table1_species_map.csv`; the R reader splits means and SDs. `Rscript Young_etal_2013_a/Young_etal_2013_a_Table1.R` regenerates the unchanged 7-row analysis CSV.

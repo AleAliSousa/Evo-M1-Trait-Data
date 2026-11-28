@@ -14,6 +14,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PDF = HERE / "Smith-1997-Body mass in compara.pdf"
 OUT = HERE / "Smith_Jungers_1997_Table5_snapshot.csv"
+MAP = HERE / "reference_tables" / "Smith_Jungers_1997_Table5_row_map.csv"
 TOKEN = re.compile(r"(?:[<>])?~?\d+(?:[·.]\d+)?(?:\(\?\)|\?)?|\?")
 SPECIES = re.compile(r"^[A-Z][a-z]+(?:\s+\([A-Z][a-z]+\))?\s+[a-z]+(?:\s|$)")
 FAMILY = re.compile(r"^[A-Z][A-Za-z]+idae$")
@@ -86,11 +87,42 @@ def main():
     assert len(rows) == 317, len(rows)
     assert len({row["species_as_published"] for row in rows}) == 249
     print("parsed", len(rows), "rows and", len({row["species_as_published"] for row in rows}), "species labels")
+    grid, locators = [], []
+    previous_page = previous_family = None
+    for row in rows:
+        page = row["source_pdf_page"]
+        if page != previous_page:
+            grid.extend([
+                ["Table 5. Body mass of extant primates" +
+                 (" (continued)" if previous_page else "")] + [""] * 6,
+                ["", "Sample size", "", "Body mass, kg", "", "", ""],
+                ["Species", "M", "F", "M", "F", "Comments", "References"],
+            ])
+            previous_page = page
+        if row["family_as_published"] != previous_family:
+            grid.append([row["family_as_published"]] + [""] * 6)
+            previous_family = row["family_as_published"]
+        line = row["raw_source_line"]
+        grid.append([
+            row["species_label_printed_this_row"],
+            row["male_sample_size_as_printed"], row["female_sample_size_as_printed"],
+            row["male_body_mass_kg_as_printed"], row["female_body_mass_kg_as_printed"],
+            line[72:118].strip(), line[118:].strip(),
+        ])
+        locators.append({key: row[key] for key in
+                         ("source_row", "source_pdf_page", "source_line_on_page",
+                          "raw_source_line", "parser_overflow_tokens")})
+        locators[-1]["grid_row"] = len(grid)
     with OUT.open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        csv.writer(stream, lineterminator="\n").writerows(grid)
+    MAP.parent.mkdir(exist_ok=True)
+    with MAP.open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=("source_row", "grid_row", "source_pdf_page",
+                                                     "source_line_on_page", "raw_source_line",
+                                                     "parser_overflow_tokens"))
         writer.writeheader()
-        writer.writerows(rows)
-    print(f"{len(rows)} source-layout rows -> {OUT.name}; merge and source-row review remain separate")
+        writer.writerows(locators)
+    print(f"{len(rows)} printed data rows -> {OUT.name}; locators -> {MAP.name}")
 
 
 if __name__ == "__main__":

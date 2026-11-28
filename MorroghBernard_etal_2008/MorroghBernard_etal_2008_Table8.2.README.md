@@ -16,3 +16,12 @@ trimester ranges in all cases. Three studies have combined flowers with other ca
 Reader: `MorroghBernard_etal_2008_Table8.2.R`. Numeric fields are derived explicitly; raw source cells remain available. Source_row links the analysis back to the snapshot. Published contextual information, if needed, is kept separately in reference_tables/MorroghBernard_etal_2008_Table8.2_context.csv and joined by Source_row. No taxa are inferred from genus-only examples. Source-specific records must not be pooled as independent observations with reused compilations.
 
 Build uses Item name and Item encoded from the registry. During owner registration use DATASET_REGISTRY=ManyPrimates__2022/ManyPrimates_all_items_build_registry.xlsx. Routine registry insertion remains the owner's step. Public TSV is written only under __Public/comparative-data.
+
+## Layout audit, 2026-11-28
+
+The former snapshot repeated `Site` on every diet statistic row and split
+`Site and range` into two columns. The restored seven-column table has each
+site as a group row, then its printed Mean and range rows. The R reader fills
+site labels and expands food categories for analysis. Run
+`Rscript MorroghBernard_etal_2008/MorroghBernard_etal_2008_Table8.2.R`;
+the analysis CSV SHA-256 remained `47687c740e899a591235ed7c7fd4f329d29f52402cee9904a6ead77bfd355b0c`.

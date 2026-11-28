@@ -36,9 +36,36 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE,
-                  colClasses = "character", encoding = "UTF-8")
-stopifnot(nrow(snap) == 50)  # 21 aerial (Table I) + 29 underwater (Table II) rows
+grid <- read.csv(snapshot_csv, header = FALSE, fill = TRUE,
+                 stringsAsFactors = FALSE, check.names = FALSE,
+                 colClasses = "character", encoding = "UTF-8")
+stopifnot(ncol(grid) == 6L)
+
+# The two printed tables have frequency rows and adjacent subject columns.
+# Expand their Threshold/FA row pairs here, in printed order.
+extract_section <- function(caption, medium, subject_cols) {
+  first <- which(startsWith(grid[[1]], caption))
+  stopifnot(length(first) == 1L)
+  hdr <- first + 1L
+  subjects <- as.character(unlist(grid[hdr, subject_cols], use.names = FALSE))
+  stopifnot(all(nzchar(subjects)))
+  next_caption <- which(startsWith(grid[[1]], "TABLE ") & seq_len(nrow(grid)) > first)
+  last <- if (length(next_caption)) next_caption[1] - 1L else nrow(grid)
+  threshold_rows <- which(grid[[2]] == "Threshold" & seq_len(nrow(grid)) > hdr &
+                          seq_len(nrow(grid)) <= last)
+  do.call(rbind, lapply(threshold_rows, function(i) {
+    stopifnot(grid[[2]][i + 1L] == "FA")
+    data.frame(Medium = medium, `Frequency (Hz)` = grid[[1]][i],
+               Subject = subjects,
+               `Threshold (dB)` = as.character(unlist(grid[i, subject_cols], use.names = FALSE)),
+               `False alarms (%)` = as.character(unlist(grid[i + 1L, subject_cols], use.names = FALSE)),
+               check.names = FALSE, stringsAsFactors = FALSE)
+  }))
+}
+snap <- rbind(extract_section("TABLE I.", "Aerial", 3:5),
+              extract_section("TABLE II.", "Underwater", 3:6))
+snap <- snap[nzchar(snap$`Threshold (dB)`), , drop = FALSE]
+stopifnot(nrow(snap) == 50L)
 
 ## 3. CLEAN -----------------------------------------------------------
 common_names <- c(

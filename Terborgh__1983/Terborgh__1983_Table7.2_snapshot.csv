@@ -1,0 +1,23 @@
+source_col_1,source_col_2,source_col_3,source_col_4,source_col_5
+Table 7.2. Daily travel distances of Cocha Cashu primates.,,,,
+Species,Sample,No. complete days,Mean distance per day (M),Std. dev.
+Cebus apella,August,7,"2,620",780
+Cebus apella,October,18,"2,230",420
+Cebus apella,January,14,"1,630",500
+Cebus apella,June,17,"1,820",480
+Cebus apella,Mean [b],,"2,070",540
+Cebus albifrons,November,14,"2,170",400
+Cebus albifrons,March,9,"1,820",400
+Cebus albifrons,June,13,"1,460",760
+Cebus albifrons,Mean [b],,"1,820",520
+Saimiri sciureus,August,6,"1,630",230
+Saguinus imperator,April,8,"1,090",210
+Saguinus imperator,July,3,"1,540",620
+Saguinus imperator,Mean [b],,"1,420",350
+Saguinus fuscicollis,November,7,"1,160",390
+Saguinus fuscicollis,April,8,"1,220",450
+Saguinus fuscicollis,July,4,"1,290",270
+Saguinus fuscicollis,Mean [b],,"1,220",370
+Callicebus moloch,May,4,960,210
+a Number of days in the sample in which the monkeys were not lost.,,,,
+b Mean of sample values.,,,,

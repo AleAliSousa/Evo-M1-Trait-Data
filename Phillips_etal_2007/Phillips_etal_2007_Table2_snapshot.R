@@ -59,6 +59,8 @@ wraps <- xml2::xml_find_all(doc, "//*[local-name()='table-wrap']")
 labs <- vapply(wraps, function(w)
   clean(xml2::xml_find_first(w, "./*[local-name()='label']")), character(1))
 tw <- wraps[[which(labs == "Table 2")]]
+caption <- clean(xml2::xml_find_first(tw, "./*[local-name()='caption']"))
+caption_row <- paste("Table 2.", caption)
 tbl <- xml2::xml_find_first(tw, "./*[local-name()='table']")
 rows <- xml2::xml_find_all(tbl, ".//*[local-name()='tr']")
 grid <- do.call(rbind, lapply(rows, function(tr) {
@@ -84,12 +86,18 @@ stopifnot(identical(snap$`Overall CC`[1], "1.86"),
 
 out_path <- file.path(folder, paste0(base, "_snapshot.csv"))
 if (file.exists(out_path)) {
-  old <- utils::read.csv(out_path, check.names = FALSE, colClasses = "character")
-  if (!identical(as.matrix(old), as.matrix(snap)))
+  first <- utils::read.csv(out_path, header = FALSE, nrows = 1,
+                           colClasses = "character", check.names = FALSE)
+  old <- utils::read.csv(out_path, skip = 1, check.names = FALSE,
+                         colClasses = "character")
+  if (!identical(first[[1]][1], caption_row) ||
+      !identical(as.matrix(old), as.matrix(snap)))
     stop("Frozen snapshot exists and differs from a fresh capture: ", out_path)
   cat("Snapshot already frozen and identical: ", out_path, "\n", sep = "")
 } else {
-  utils::write.csv(snap, out_path, row.names = FALSE, na = "",
-                   fileEncoding = "UTF-8")
+  grid <- rbind(c(caption_row, rep("", ncol(snap) - 1L)),
+                names(snap), as.matrix(snap))
+  utils::write.table(grid, out_path, row.names = FALSE, col.names = FALSE,
+                     sep = ",", quote = TRUE, na = "", fileEncoding = "UTF-8")
   cat("Wrote ", out_path, ": ", nrow(snap), " rows (verbatim).\n", sep = "")
 }

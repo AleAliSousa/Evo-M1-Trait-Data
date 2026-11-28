@@ -42,6 +42,19 @@ output_file   <- paste0(item_name, ".csv")
 raw <- read_csv(snapshot_file, show_col_types = FALSE, progress = FALSE)
 stopifnot(ncol(raw) == 60L, all(c("order","family","genus","species","iucn2020_binomial") %in% names(raw)))
 
+# Keep the digital-native source snapshot intact. Apply the 50 family-cell edits
+# already present in the former snapshot during analysis, with their source cells
+# recorded explicitly so they can be reviewed without changing the source grid.
+family_edits <- read_csv(file.path("reference_tables", paste0(item_name, "_family_edits.csv")),
+                         show_col_types = FALSE, progress = FALSE)
+stopifnot(nrow(family_edits) == 50L,
+          all(c("source_csv_line", "iucn2020_binomial", "published_family", "analysis_family") %in% names(family_edits)))
+edit_rows <- family_edits$source_csv_line - 1L
+stopifnot(all(edit_rows >= 1L & edit_rows <= nrow(raw)), !anyDuplicated(edit_rows),
+          identical(raw$iucn2020_binomial[edit_rows], family_edits$iucn2020_binomial),
+          identical(raw$family[edit_rows], family_edits$published_family))
+raw$family[edit_rows] <- family_edits$analysis_family
+
 # 'species' in the source is the specific epithet only; full binomial is iucn2020_binomial.
 # Column names kept as published; 'species' -> 'species_epithet', iucn2020_binomial -> 'species'.
 final.dataframe <- raw %>%

@@ -12,9 +12,37 @@ base <- local({
 })
 setwd(folder)
 
-## ---- read frozen snapshot: the ONE printed table (Table I, Panel A, p. 43) covering brain
-## divisions, spinal cord, and body weight/length for 162 male + 159 female adult dogs ----
-x <- readr::read_csv("Latimer__1942_TABLEI_snapshot.csv", show_col_types = FALSE)
+## ---- read source-shaped Panel A: adjacent male/female blocks, p. 43 ----
+grid <- read.csv("Latimer__1942_TABLEI_snapshot.csv", header=FALSE,
+                 colClasses="character", fill=TRUE, na.strings=character(),
+                 check.names=FALSE, stringsAsFactors=FALSE)
+stopifnot(ncol(grid)==6L, nrow(grid)==18L,
+          grid[1,1]=="TABLE I", grid[5,1]=="A. Weights and linear measurements",
+          grid[3,2]=="162 male dogs", grid[3,4]=="159 female dogs")
+source_rows <- grid[6:18,,drop=FALSE]
+source_rows <- source_rows[nzchar(source_rows[[1]]),,drop=FALSE]
+stopifnot(nrow(source_rows)==12L)
+split_pair <- function(value) {
+ parts <- strsplit(value, " ± ", fixed=TRUE)[[1]]
+ if(length(parts)!=2L || anyNA(suppressWarnings(as.numeric(parts))))
+  stop("Invalid printed mean ± SE pair: ",value,call.=FALSE)
+ as.numeric(parts)
+}
+parse_sex <- function(sex,mean_col,cv_col,n) {
+ out <- lapply(seq_len(nrow(source_rows)), function(i) {
+  label <- source_rows[i,1]
+  unit <- if(label=="Body weight (kilos)") "kg" else if(grepl("\\(cm\\)$",label)) "cm" else "g"
+  structure <- sub(" \\(cm\\)$| \\(kilos\\)$","",label)
+  avg <- split_pair(source_rows[i,mean_col]); cv <- split_pair(source_rows[i,cv_col])
+  data.frame(structure_as_published=structure,
+             measure=if(unit=="cm") "length" else "mass",
+             unit_as_published=unit,sex=sex,n=n,
+             value_mean=avg[1],value_se=avg[2],
+             cv_pct=cv[1],cv_se_pct=cv[2],stringsAsFactors=FALSE)
+ })
+ do.call(rbind,out)
+}
+x <- rbind(parse_sex("male",2L,3L,162L),parse_sex("female",4L,5L,159L))
 
 ## ---- species harmonisation via the Stephan-collection key (Latimer1942 token) ----
 key <- readr::read_csv(file.path(base, "_keys", "Stephan", "species_key.csv"), show_col_types = FALSE)

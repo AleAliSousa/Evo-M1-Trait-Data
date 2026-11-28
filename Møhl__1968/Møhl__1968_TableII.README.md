@@ -26,10 +26,17 @@ built in this project).
 ## Pipeline
 Printed table -> snapshot -> analysis csv -> public TSV.
 
+Layout audit 2026-11-28: removed the analysis-only `Medium` and `Reference`
+columns from the frozen snapshot. Table II now has the two printed sections,
+each with its threshold reference in the header and the same five measurement
+columns. `Rscript Møhl__1968/Møhl__1968_TableII.R` assigns medium and reference
+after reading the snapshot; the analysis CSV SHA-256 remained
+`1fcb40c858bd78803806248a2a932cd8785c115c712802eeb845586d23b5ea2b`.
+
 | file | role |
 |---|---|
-| `Mohl__1968_Table2_snapshot.csv` | frozen source, printed layout (separate Water/Air blocks) |
-| `Mohl__1968_Table2.R` | reads the snapshot, writes CSV + public TSV |
+| `Møhl__1968_TableII_snapshot.csv` | frozen source, printed five-column Water and Air blocks |
+| `Møhl__1968_TableII.R` | reads the snapshot, writes CSV + public TSV |
 | `Mohl__1968_Table2.csv` | tidy analysis rows |
 | `reference_tables/Mohl__1968_Table2_definitions.csv` | data dictionary |
 

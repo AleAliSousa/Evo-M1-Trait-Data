@@ -6,8 +6,10 @@ Snapshot layout audit (2026-11-27): Compared the eight-page printed Table 1
 with its source row/page context lookup. Restored the printed class and subgroup
 section rows and a separate grouped heading tier in the 10-column snapshot.
 The R reader skips the headings/section rows and preserves the existing 169
-source data rows. Page continuation headings are omitted from the CSV grid;
+source data rows. Seven page-continuation heading blocks are now restored in the CSV grid;
 the context lookup retains each original PDF and printed page. Ran
 `Rscript Campbell_Tobler_1984/Campbell_Tobler_1984_Table1.R`; the 171-row
 analysis CSV retained SHA-256
 70d4ea5c3a9056b74d68db57f6a46446c09098c4189cc8efa786e688acaa1521.
+
+Continuation repair (2026-11-28): the repeated (Continued), grouped heading, and column heading rows from printed pp. 285–291 were inserted at their page transitions. R skips those headings and retains the 169 source data rows. `Source_row` remains the prior data-row ordinal used by the context lookup; it is not a physical CSV line number after printed section and heading rows. `Rscript --vanilla Campbell_Tobler_1984/Campbell_Tobler_1984_Table1.R` produced a SHA-identical analysis CSV. Assistant source check only.

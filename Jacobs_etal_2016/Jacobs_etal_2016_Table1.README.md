@@ -15,7 +15,7 @@ EndNote database was checked and found not to contain the record or attachment. 
 
 ## Build
 
-- Frozen source: `Jacobs_etal_2016_Table1_snapshot.csv`, visually checked against Table 1 on PDF page 4.
+- Frozen source: `Jacobs_etal_2016_Table1_snapshot.csv`, a four-column sketch of the two stacked printed panels in Table 1 on PDF page 4. The giraffe's motor/visual and elephant's frontal/motor/occipital values remain side by side with the printed layer rows and mean ± SD in each cell. The R builder gathers region columns and splits mean/SD.
 - Builder: `Jacobs_etal_2016_Table1.R`.
 - Output: 35 long rows covering newborn giraffe M1/V1 and newborn elephant frontal/M1/occipital cortex.
 - Granularity: one specimen per species, summarized across 10 sampling locations per region.
@@ -28,3 +28,10 @@ stillborn elephant must not be pooled with adult values without an age model.
 
 All Table 1 values and SDs were checked against the rendered page. Some independently averaged and
 rounded layer means differ from the printed total by 1 um; the merge QA file retains those differences.
+
+Layout correction 2026-11-27: the former six-column long snapshot repeated
+species and region labels for every measurement. The printed panel layout was
+restored, and `Rscript Jacobs_etal_2016/Jacobs_etal_2016_Table1.R` rebuilt the
+35-row analysis CSV byte-identically (SHA-256
+`b67b820e70a3f758df6add3a0b319f4f8447909b822d022e158c8ce71d91b06f`).
+This assistant layout check is separate from human source signoff.

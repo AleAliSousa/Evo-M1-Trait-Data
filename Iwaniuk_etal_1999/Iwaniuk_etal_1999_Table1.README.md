@@ -40,3 +40,7 @@ Measure: behavioural (digital dexterity) + corticospinal tract + ecology.
 
 Pipeline: Source → Snapshot ✅ → Data readable ✅ → Species note ✅ → Online database ✅
 (`10.1016%2Fs0166-4328(98)00151-x_Table1.tsv` in `__Public/comparative-data/`)
+
+## Source-layout context repair (2026-11-28)
+
+Restored the printed Table 1 caption and footnote below the 25 source rows. The R reader skips the two caption rows and limits its read to 25 data rows; the analysis CSV is SHA-identical. Run `Rscript --vanilla Iwaniuk_etal_1999/Iwaniuk_etal_1999_Table1.R` from the repository root. This is an assistant source check, separate from human signoff.

@@ -19,9 +19,37 @@ root_dir <- local({
   if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
 })
 
-snapshot <- read.csv(file.path(paper_dir, paste0(item_name, "_snapshot.csv")),
-                     check.names = FALSE, stringsAsFactors = FALSE, na.strings = "")
-stopifnot(nrow(snapshot) == 49L)
+grid <- read.csv(file.path(paper_dir, paste0(item_name, "_snapshot.csv")),
+                 header = FALSE, check.names = FALSE, stringsAsFactors = FALSE,
+                 colClasses = "character", fill = TRUE, na.strings = NULL)
+stopifnot(ncol(grid) == 10L, startsWith(grid[[1]][1], "TABLE 2."))
+metric_names <- c("Vol", "TDL", "MSL", "DSC", "DSN", "DSD", "Soma_size", "Soma_depth")
+parse_cell <- function(z) {
+  z <- trimws(z)
+  if (z %in% c("", "–", "-")) return(c(NA_real_, NA_real_))
+  parts <- strsplit(z, " ± ", fixed = TRUE)[[1]]
+  numbers <- as.numeric(gsub(",", "", parts, fixed = TRUE))
+  c(numbers[1], if (length(numbers) == 2L) numbers[2] else NA_real_)
+}
+species <- region <- NA_character_
+records <- list()
+for (i in 3:nrow(grid)) {
+  label <- grid[[1]][i]
+  if (grepl("^    ", label)) {
+    values <- unlist(lapply(as.character(unlist(grid[i, 3:10], use.names = FALSE)),
+                            parse_cell), use.names = FALSE)
+    records[[length(records) + 1L]] <- c(species, region,
+      sub("b$", "", trimws(label)), grid[[2]][i], values)
+  } else if (grepl("^  ", label)) region <- trimws(label)
+  else if (nzchar(trimws(label))) {
+    species <- sub("a$", "", trimws(label)); region <- NA_character_
+  }
+}
+snapshot <- as.data.frame(do.call(rbind, records), stringsAsFactors = FALSE)
+names(snapshot) <- c("species_printed", "region_printed", "neuron_type_printed", "n",
+                     as.vector(rbind(paste0(metric_names, "_mean"), paste0(metric_names, "_SEM"))))
+for (field in names(snapshot)[4:ncol(snapshot)]) snapshot[[field]] <- as.numeric(snapshot[[field]])
+stopifnot(nrow(snapshot) == 49L, !anyNA(snapshot[, 1:4]))
 
 scientific_printed <- c(
   "African lion" = "Panthera leo leo",

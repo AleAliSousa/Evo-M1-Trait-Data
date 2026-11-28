@@ -1,5 +1,11 @@
 # Handoff: simple replots for previously extracted figures
 
+The broader source-to-snapshot figure audit is specified in
+`figure_snapshot_audit_handoff.md`. Keep its source comparison status separate
+from the replot shape check tracked here. A 2026-11-28 filename scan found 112
+figure-named snapshot candidates, 20 with same-stem replot script and PNG;
+these are discovery counts, not reviewed-item totals.
+
 Requested by AAdS on 2026-11-20. Status: **open backfill; three-item pilot complete**;
 Itoh Figure 2 is the worked example. The request is to leave a small, readable R script in each paper
 folder so the extracted data can be plotted again and their shape checked easily.

@@ -18,6 +18,19 @@ Data readable (USE THIS)
   Reads both Summ sheets, multiplies cell numbers by 2 for bilateral totals, leaves densities/ratios
   unchanged, and writes group means for five neocortical regions (Control n=6; DS n=4).
 
+Source comparison (2026-11-28)
+  The owner supplied the two original .xls attachments and the author correspondence in the
+  restricted project's `correspondance files` folder. The correspondence identifies A as control,
+  B as Down syndrome, and all counting results as one hemisphere; it also notes control recounts
+  and lost minor Down-brain corrections. The attachment sheet names and order match each repository
+  .xlsx snapshot exactly (22 sheets each). Source and snapshot dimensions, occupied-cell coordinates,
+  labels, blanks, and values match on every sheet: 35,483 occupied control cells and 31,668 DS cells.
+  Apparent textual differences were only equivalent floating-point representations in the .xls
+  and .xlsx formats; there were no substantive cell differences. These are sanitized copies, not
+  byte-identical files. `Rscript --vanilla 'Karlsen_Pakkenberg_2011/Karlsen_Pakkenberg_2011_authordata(groupmeans).R'`
+  regenerated the 10-row analysis CSV byte for byte. The private correspondence and original
+  attachments remain in the restricted folder.
+
 Online database
   __Public/comparative-data/10.1093%2Fcercor%2Fbhr033_authordata(groupmeans).tsv
 

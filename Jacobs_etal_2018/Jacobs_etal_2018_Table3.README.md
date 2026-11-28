@@ -43,8 +43,10 @@ likely `201.1`. Carried as printed.
   cells, not a parse error.)
 - `Cebuella pygmaea` is the only printed binomial remapped (→ `Callithrix pygmaea`, the house
   accepted name), via a `Jacobs2018` row in `_keys/Stephan/species_key.csv`.
-- **Re-run `Jacobs_etal_2018_Table3.R` in RStudio** to confirm it reproduces the committed files —
-  they were written by an offline mirror of the script (no R in the authoring environment).
+- `Rscript Jacobs_etal_2018/Jacobs_etal_2018_Table3_snapshot.R` and
+  `Rscript Jacobs_etal_2018/Jacobs_etal_2018_Table3.R` were run on 2026-11-27.
+  The 40-row analysis CSV remained byte-identical (SHA-256
+  `bc2d74eed16db4c491190b23a7fe11cad9fdf285ea59fd84d062156614e8d497`).
 
 ## Source
 
@@ -83,10 +85,10 @@ Plus per-species **body mass (kg)** and **brain mass (g)**. Areas were computed 
 
 - Values are carried **exactly as printed**, including `Mean ± SD` in one cell and ranges with the
   printed en dash. Nothing was recomputed or corrected.
-- **Documented deviation:** the printed Species cell holds the common name on line 1 and the italic
-  binomial on line 2. That one cell is split into `Species` / `Species_binomial` so the file is
-  machine-readable; both printed strings survive verbatim (invariant 3). Printed clade rows
-  (`Carnivores`, `Primates`) and printed row order are kept.
+- The printed Species cell holds the common name on line 1 and the binomial
+  on line 2. Both now occupy one snapshot cell; R separates them for the
+  analysis table. Printed clade rows (`Carnivores`, `Primates`) and row order
+  are kept.
 - **Print typos in the published table — carried verbatim, do NOT silently fix in the snapshot.**
   Fix them in the `.R` with a comment, so the correction is visible:
 

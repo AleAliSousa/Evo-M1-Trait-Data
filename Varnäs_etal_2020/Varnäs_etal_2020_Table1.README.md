@@ -121,3 +121,7 @@ pastes `Varnäs_etal_2020_Table1_registry_row.xlsx` into `__ReadMe.xlsx` and run
 ## Errata
 
 None recorded. There is no `reference_tables/Varnäs_etal_2020_errata.csv`.
+
+## Snapshot package repair (2026-11-28)
+
+The source-shaped 18 × 7 worksheet grid was already present, but the XLSX package declared only A1 and linked to a nonexistent drawing. The snapshot generator now repairs those package fields after writing. Every cell matched the pre-repair workbook, and `Rscript Varnäs_etal_2020/Varnäs_etal_2020_Table1.R` reproduced the analysis CSV byte for byte. This package check is not human source signoff.

@@ -106,3 +106,6 @@ re-run the build script and inspect `table_checks[table_checks$status == "mismat
 
 Pipeline: Source → Snapshot ✅ (generated, 2026-11-15) → Data readable ✅ → definitions ✅ → README ✅ →
 public TSV ✅ (item was already registered) · single-species human reference (M1 = area 4, grey rows).
+
+## Source layout audit (2026-11-28)
+The snapshot now has the printed 13-column grid with a receptor heading and repeated column header for each of 15 blocks, plus the caption. Page number, receptor-block index, and PDF highlight color are kept in `reference_tables/Zilles_PalomeroGallagher_2017_SupplementaryTable2_visual_map.csv` because color cannot be represented in CSV cells. The R reader rebuilds the long analysis table from this grid and map; running `Rscript Zilles_PalomeroGallagher_2017/Zilles_PalomeroGallagher_2017_SupplementaryTable2.R` regenerates the unchanged 2,640-row CSV. The source extraction script was updated to emit this layout, but could not be run in this session because its `neuro-atlas` environment was not writable/available; the frozen cells were rearranged positionally from its prior output and the reader was run successfully.

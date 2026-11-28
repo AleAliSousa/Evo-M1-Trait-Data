@@ -13,8 +13,8 @@
 ## feral forms), one row per specimen.
 ##
 ## Frozen source: Kruska__1980_Tabelle1_snapshot.csv in this folder --
-## the table transcribed exactly as printed (two-block layout read in
-## printed order, German decimal commas, specimen codes and species
+## the table transcribed exactly as printed (two side-by-side blocks,
+## German decimal commas, specimen codes and species
 ## names as printed), BEFORE any cleaning. Transcribed by Buddy
 ## (AI assistant) on 2026-11-18 from the journal scan held in this folder
 ## (Kruska-1980-Domestikationsbeding.pdf, supplied by Michael Proulx) and
@@ -92,10 +92,16 @@ resolve_species <- function(printed) {
 }
 
 ## ---- read the frozen snapshot (as printed; positional, everything text) ----
-snap <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
-                 colClasses = "character", header = TRUE,
+grid <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
+                 colClasses = "character", header = FALSE, fill = TRUE,
                  stringsAsFactors = FALSE, encoding = "UTF-8")
-stopifnot(nrow(snap) == 40L, ncol(snap) == 4L)
+stopifnot(nrow(grid) == 22L, ncol(grid) == 8L,
+          startsWith(grid[[1]][1], "Tabelle 1."), grid[[1]][2] == "AK")
+left <- grid[3:22, 1:4, drop = FALSE]
+right <- grid[3:22, 5:8, drop = FALSE]
+names(right) <- names(left)
+snap <- rbind(left, right)
+stopifnot(nrow(snap) == 40L)
 names(snap) <- c("specimen_code", "species_printed", "weight_g", "shrinkage_pct")
 
 ## ---- clean (all cleaning happens here, never in the snapshot) --------------

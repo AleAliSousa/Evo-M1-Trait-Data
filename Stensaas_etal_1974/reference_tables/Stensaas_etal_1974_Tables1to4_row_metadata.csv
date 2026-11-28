@@ -1,0 +1,22 @@
+grid_row,table_number,source_pdf_page,source_print_page,source_order,source_study,source_role,area_unit_as_printed,source_note,n_hemispheres_from_paper_text
+4,1,4,750,1,Brodmann 1918,cited_comparison,cm2/hemisphere,,
+5,1,4,750,2,Economo 1925,cited_comparison,cm2/hemisphere,* shrinkage coefficient 1.2 recommended,
+6,1,4,750,3,Filimonoff 1932,cited_comparison,cm2/hemisphere,* shrinkage coefficient 1.2 recommended,
+7,1,4,750,4,Polyak 1957,cited_comparison,cm2/hemisphere,"† average may represent one or two hemispheres, probably one",
+8,1,4,750,5,Popoff 1927,cited_comparison,cm2/hemisphere,,
+9,1,4,750,6,Popoff cited by Filimonoff,cited_comparison,cm2/hemisphere,‡ cited by Filimonoff; year not known,
+10,1,4,750,7,Putnam 1926,cited_comparison,cm2/hemisphere,* shrinkage coefficient 1.2 recommended,
+11,1,4,750,8,Stensaas et al. 1974,primary_study_summary,cm2/hemisphere,Table 1 minimum differs from Tables 2 and 4 minimum 1284 mm2,
+21,2,4,750,9,Stensaas et al. 1974,primary_study_summary,mm2,Low/high area and percent need not come from the same hemisphere,52
+22,2,4,750,10,Stensaas et al. 1974,primary_study_summary,mm2,Low/high area and percent need not come from the same hemisphere,52
+23,2,4,750,11,Stensaas et al. 1974,primary_study_summary,mm2,Table 2 minimum differs from Table 1 minimum 15.23 cm2,52
+31,3,5,751,12,Stensaas et al. 1974,primary_study_summary,mm2,Low/high area and percent need not come from the same hemisphere,52
+32,3,5,751,13,Stensaas et al. 1974,primary_study_summary,mm2,Low/high area and percent need not come from the same hemisphere,52
+33,3,5,751,14,Stensaas et al. 1974,primary_study_summary,mm2,Low/high area and percent need not come from the same hemisphere,52
+34,3,5,751,15,Stensaas et al. 1974,primary_study_summary,mm2,Low/high area and percent need not come from the same hemisphere,52
+35,3,5,751,16,Stensaas et al. 1974,primary_study_summary,mm2,Table 3 total average percent 31 versus Table 2 33 and Table 4 32; preserve source,52
+43,4,7,753,17,Stensaas et al. 1974,primary_study_summary,mm2,Low/high area and percent need not come from the same hemisphere,52
+44,4,7,753,18,Stensaas et al. 1974,primary_study_summary,mm2,Low/high area and percent need not come from the same hemisphere,52
+45,4,7,753,19,Stensaas et al. 1974,primary_study_summary,mm2,Low/high area and percent need not come from the same hemisphere,52
+46,4,7,753,20,Stensaas et al. 1974,primary_study_summary,mm2,Table 4 total average percent 32 versus Table 2 33 and Table 3 31; preserve source,52
+47,4,7,753,21,Stensaas et al. 1974,primary_study_summary,mm2,Table 4 minimum differs from Table 1 minimum 15.23 cm2,52

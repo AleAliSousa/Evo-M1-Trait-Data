@@ -46,9 +46,22 @@ so the two reference tables bind.
 only. Λ is in mm; ρ is pinwheels per hypercolumn area (dimensionless count).
 
 ## Files
-- `Jung_etal_2022_TableS2_snapshot.xlsx` — frozen source (sheet `TableS2`)
+- `Jung_etal_2022_TableS2_snapshot.xlsx` — frozen four-column source table (sheet `TableS2`)
 - `Jung_etal_2022_TableS2.R` — build script (snapshot → analysis CSV → public TSV)
 - `Jung_etal_2022_TableS2.csv` — analysis CSV, 9 rows × 8 columns
+- `reference_tables/Jung_etal_2022_TableS2_species_map.csv` — scientific-name lookup used by R; these names are not printed in Table S2
 - `reference_tables/Jung_etal_2022_TableS2_definitions.csv` — column definitions
 - `reference_tables/Jung_etal_2022_TableS2_references.csv` — printed key → full citation
 - `__Public/comparative-data/10.1126%2Fsciadv.abn0954_TableS2.tsv` — public TSV
+
+## Snapshot layout check (2026-11-27)
+
+The former eight-column workbook had split each printed value from its
+parenthesized citation and added an unprinted scientific-name column. The
+snapshot now follows the supplement's four columns, with each value and
+citation in one cell and nine species in source order. R splits numeric values
+and references and joins the scientific-name lookup. Running
+`Rscript Jung_etal_2022/Jung_etal_2022_TableS2.R` rebuilt the analysis CSV
+byte-identically (SHA-256
+`0e0952badcc760385a65c16d45491c8c41c467d2fa5036e03c433f08bf245df1`).
+This is an assistant layout check, separate from human source signoff.

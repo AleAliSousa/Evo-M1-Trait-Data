@@ -28,7 +28,15 @@ base      <- local({
 })
 setwd(folder)
 
-raw <- read.csv("Krubitzer_Kaas_1990_Table1_snapshot.csv", check.names = FALSE, stringsAsFactors = FALSE)
+grid <- read.csv("Krubitzer_Kaas_1990_Table1_snapshot.csv", header = FALSE,
+                 check.names = FALSE, stringsAsFactors = FALSE, fill = TRUE)
+stopifnot(ncol(grid) == 10L, startsWith(grid[[1]][1], "Table 1."))
+names(grid) <- as.character(unlist(grid[2, ], use.names = FALSE))
+raw <- grid[-(1:2), , drop = FALSE]
+group_rows <- raw$`Case number` %in% c("Squirrel monkey", "Owl monkey", "Marmoset", "Galago")
+raw$`Species group` <- NA_character_
+raw$`Species group`[group_rows] <- raw$`Case number`[group_rows]
+raw$`Species group` <- tidyr::fill(raw, `Species group`, .direction = "down")$`Species group`
 
 ## keep per-CASE rows only; drop the printed Mean %/Std Dev summary rows (derived, recomputable)
 is_case <- grepl("^[0-9]+$", trimws(raw[["Case number"]]))

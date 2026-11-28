@@ -95,3 +95,6 @@ e Encephalization quotient (EQ) after Martin (1981) and Ruff et al. (1997).|||||
 f Species mean data from Stephan and Frahm 1981.||||||||||||"
 write_sheet(txt_Table1, "Table1", "deSousa_etal_2009_Table1_snapshot.xlsx", c(21L, 13L),
             bold_rows = c(1), wrap_rows = c(3, 4, 5), widths = c(22.0, 10.0, 10.0, 10.0, 10.0, 13.0, 13.0, 13.0, 13.0, 13.0, 13.0, 13.0, 13.0))
+source(file.path(dirname(paper_dir), "_helpers", "repair_empty_drawing_rels.R"))
+repair_empty_drawing_rels(file.path(paper_dir, "deSousa_etal_2009_Table1_snapshot.xlsx"),
+                          dimension = "M21")

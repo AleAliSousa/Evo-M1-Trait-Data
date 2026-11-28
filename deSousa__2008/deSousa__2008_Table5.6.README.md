@@ -76,3 +76,7 @@ rounded to the printed two decimals to remove parsing noise.
 
 ## Observation level
 **One row per species** (printed species means).
+
+## Snapshot package repair (2026-11-28)
+
+The source-shaped 12 × 12 worksheet grid was already present, but the XLSX package declared only A1 and linked to a nonexistent drawing. The snapshot generator now repairs those package fields after writing. Every cell matched the pre-repair workbook, and `Rscript deSousa__2008/deSousa__2008_Table5.6.R` reproduced the analysis CSV byte for byte. This package check is not human source signoff.

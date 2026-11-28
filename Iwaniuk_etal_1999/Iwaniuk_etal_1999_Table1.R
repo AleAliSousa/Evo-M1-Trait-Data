@@ -33,7 +33,8 @@ setwd(paste0(base, "/"))
 #1. Read direct from xl
 folder_path <- paste0(folder, "/")
 tabledirectxl <-
-  read_excel(paste0(folder_path, "Iwaniuk_etal_1999_Table1_snapshot.xlsx"))
+  read_excel(paste0(folder_path, "Iwaniuk_etal_1999_Table1_snapshot.xlsx"),
+             skip = 2, n_max = 25)
 
 #2. Change header name of column 1 and 2
 colnames(tabledirectxl)[1] <- "Species Generic Name"

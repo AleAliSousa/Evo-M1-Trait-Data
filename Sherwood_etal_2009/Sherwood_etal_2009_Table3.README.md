@@ -19,3 +19,6 @@ Per-specimen percentages of neurons with each immunohistochemical marker (CB, CR
 
 ## Tables not built
 See `README.md` (Tables 2, 4, 5).
+
+## Source layout audit (2026-11-28)
+The snapshot's seven columns and specimen order match printed Table 3 on PDF page 20. Its printed caption is now included above the grid. `Rscript Sherwood_etal_2009/Sherwood_etal_2009_Table3.R` skips the caption and regenerates the unchanged analysis CSV. The page was inspected as an image because the table text layer was incomplete.

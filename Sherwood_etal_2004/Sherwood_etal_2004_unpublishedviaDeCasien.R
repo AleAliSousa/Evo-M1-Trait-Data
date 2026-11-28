@@ -69,8 +69,19 @@ snapshot_file <- paste0(item_name, "_snapshot.xlsx")
 output_file   <- paste0(item_name, ".csv")
 if (!file.exists(snapshot_file)) stop("Snapshot file not found: ", snapshot_file, call. = FALSE)
 
-## ---- 1. read the extracted unpublished individuals ---------------------------
-df <- readxl::read_excel(snapshot_file)
+## ---- 1. read source-shaped MOESM3 and select curated unpublished rows ---------
+source_grid <- readxl::read_excel(snapshot_file, sheet = "Brain Region Data (mm3)")
+row_map <- read.csv(file.path("reference_tables",paste0(item_name,"_row_map.csv")),
+                    stringsAsFactors = FALSE)
+selected <- source_grid[row_map$xlsx_row - 1L,,drop = FALSE]
+stopifnot(nrow(selected) == 2L, all(selected$References == 64),
+          all(selected$Taxon == gsub(" ", "_", row_map$species)))
+df <- data.frame(species = row_map$species,
+                 species_as_published = selected$Taxon,
+                 moesm3_row = row_map$xlsx_row - 2L,
+                 N = selected$N,
+                 brain_volume_mm3 = selected$BV,
+                 thalamus_mm3 = selected$Thalamus)
 
 ## ---- 2. tidy -----------------------------------------------------------------
 num_cols <- c("brain_volume_mm3","thalamus_mm3")

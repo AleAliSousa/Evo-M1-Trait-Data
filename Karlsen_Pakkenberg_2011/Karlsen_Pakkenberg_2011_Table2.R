@@ -15,9 +15,18 @@
 folder <- dirname(.sp); setwd(folder); options(scipen = 999, stringsAsFactors = FALSE)
 suppressMessages(library(readxl))
 
-raw <- as.data.frame(read_excel("Karlsen_Pakkenberg_2011_Table2_snapshot.xlsx", sheet = "Table 2",
-                                skip = 3, .name_repair = "minimal"), check.names = FALSE)
-raw <- raw[raw$Group %in% c("Control", "DS"), , drop = FALSE]
+grid <- as.data.frame(read_excel("Karlsen_Pakkenberg_2011_Table2_snapshot.xlsx",
+                                sheet = "Table 2", col_names = FALSE,
+                                col_types = "text", .name_repair = "minimal"),
+                      check.names = FALSE)
+stopifnot(identical(dim(grid), c(23L, 11L)))
+raw <- grid[5:22, , drop = FALSE]
+names(raw) <- c("Region", "Group", "Volume", "Volume_CV", "Volume_2p",
+                "Surface", "Surface_CV", "Surface_2p",
+                "Thickness", "Thickness_CV", "Thickness_2p")
+stopifnot(all(raw$Group %in% c("Control", "DS")))
+# In print, the region is labelled on the Control row and blank on the DS row.
+for (i in seq_len(nrow(raw))) if (is.na(raw$Region[i])) raw$Region[i] <- raw$Region[i - 1L]
 num <- function(x) suppressWarnings(as.numeric(as.character(x)))
 d <- data.frame(
   Region = trimws(raw$Region), Group = trimws(raw$Group),

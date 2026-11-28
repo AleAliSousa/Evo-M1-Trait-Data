@@ -42,9 +42,11 @@ size indices and are intentionally excluded.
 The snapshot now follows printed Table 32 across PDF pp. 138–145,
 with the caption, source-order species and taxonomic headings, repeated
 page headers, and page breaks. `is_header`, `source_pdf_page`, and
-`species_row` are derived by `_read_baron_multpage.R`. The abbreviation
-definitions at the bottom of the last page are represented by their heading
-only. `Rscript --vanilla Baron_etal_1996_Table32.R` reproduced the prior
+`species_row` are derived by `_read_baron_multpage.R`. The printed abbreviation and note definitions are now transcribed in the
+first-page note block of the frozen grid. `Rscript --vanilla Baron_etal_1996_Table32.R` reproduced the prior
 272-row analysis CSV cell for cell; `Rscript --vanilla
 Baron_etal_1996_Table32_snapshot.R` passed the source-grid regression.
 This is an assistant layout check, not human visual signoff.
+
+
+Update 2026-11-28: the first-page source note block was completed from the book PDF. `Rscript --vanilla Baron_etal_1996/Baron_etal_1996_Table32.R` rebuilt the analysis CSV byte for byte.

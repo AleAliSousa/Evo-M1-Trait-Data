@@ -31,7 +31,7 @@ setwd(paste0(base, "/"))
 
 ## 1. Read direct from xl
 folder_path <- paste0(folder, "/")
-tabledirectxl <- read_excel(paste0(folder_path,"Iwaniuk_etal_2001_Table1_snapshot.xlsx"))
+tabledirectxl <- read_excel(paste0(folder_path,"Iwaniuk_etal_2001_Table1_snapshot.xlsx"), skip = 2, n_max = 15)
 
 #3. Save
 

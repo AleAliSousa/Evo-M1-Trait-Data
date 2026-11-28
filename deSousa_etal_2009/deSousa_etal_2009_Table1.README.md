@@ -72,3 +72,7 @@ The value is **kept as printed** in both the snapshot and the CSV, and flagged h
 
 ## Note
 Two further differences from 2010 Table 1 are rounding, not disagreement, and are carried as printed: brain mass 58 g vs 57.6 g (mf2) and 360 g vs 359.5 g (ptb). Tables 2–4 of this paper are derived statistics and are deliberately not built. If the merge is ever changed to prefer this table's mm³ precision over 2010's rounded cm³ for the nine shared specimens, that is a `__merging_volumes` decision (conflict-resolution rule 1, "revised value") and needs the usual regression re-check — it is **not** done by this build.
+
+## Snapshot package repair (2026-11-28)
+
+The source-shaped 21 × 13 worksheet grid was already present, but the XLSX package declared only A1 and linked to a nonexistent drawing. The snapshot generator now repairs those package fields after writing. Every cell matched the pre-repair workbook, and `Rscript deSousa_etal_2009/deSousa_etal_2009_Table1.R` reproduced the analysis CSV byte for byte. This package check is not human source signoff.

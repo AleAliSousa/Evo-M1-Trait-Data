@@ -42,7 +42,7 @@ while (!file.exists(file.path(root, "__ReadMe.xlsx")) && dirname(root) != root)
 if (!file.exists(file.path(root, "__ReadMe.xlsx"))) stop("Repository root not found")
 
 snap <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
-                        check.names = FALSE, colClasses = "character")
+                        skip = 1, check.names = FALSE, colClasses = "character")
 stopifnot(nrow(snap) == 18L)
 num <- function(x) as.numeric(gsub("−", "-", x, fixed = TRUE))
 age <- num(snap$Age)

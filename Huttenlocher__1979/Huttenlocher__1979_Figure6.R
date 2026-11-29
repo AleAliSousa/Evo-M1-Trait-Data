@@ -61,6 +61,8 @@ resolve_basis <- function(x) key$basis[match(tolower(trimws(x)), tolower(trimws(
 ## 2. LOAD (frozen snapshot -- the digitisation as captured) -----------------
 snap <- read.csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
 stopifnot(nrow(snap) == 10)
+# Source ordinate calibration from the seven printed ticks (1400 to 200 g).
+cap_to_mass_mg <- function(px_y) (-2.2589632630452927 * px_y + 5522.201346877394) * 1000
 
 ## 3. CLEAN -------------------------------------------------------------
 final.dataframe <- snap %>%
@@ -75,6 +77,8 @@ final.dataframe <- snap %>%
             age_years = suppressWarnings(as.numeric(age_years_from_abscissa)),
             age_in_axis_break, abscissa_segment,
             Brain_mass.mg = value_in_figure_units * 1000.0,
+            lower_SD_endpoint.mg = cap_to_mass_mg(lower_sd_cap_px_y),
+            upper_SD_endpoint.mg = cap_to_mass_mg(upper_sd_cap_px_y),
             value_origin = "digitised_from_figure",
             value_precision = "+/- 10 g (digitisation); age piecewise from a broken abscissa",
             data_role = "primary")

@@ -14,6 +14,10 @@ plot(x, y, type = 'n', xlim = c(-.1, 5.25), ylim = c(0, 12), axes = FALSE,
      xlab = '', ylab = expression('Neuronal density / mm'^3~'('*10^4*')'),
      main = 'Huttenlocher 1979, Figure 4')
 points(x, y, pch = ifelse(d$plot_symbol == 'filled_circle', 16, 1), cex = 1.2)
+has_sd <- is.finite(d$lower_SD_endpoint.neurons_mm3) & is.finite(d$upper_SD_endpoint.neurons_mm3)
+arrows(x[has_sd], d$lower_SD_endpoint.neurons_mm3[has_sd] / 1e4,
+       x[has_sd], d$upper_SD_endpoint.neurons_mm3[has_sd] / 1e4,
+       angle = 90, code = 3, length = 0.06)
 axis(2, las = 1)
 axis(1, at = c(0, .5, 1, 2, 2.7, 3.7, 4.4, 5),
      labels = c('NB', '0.5', '1', '2', '5', '10', 'Adult', 'Aged'))

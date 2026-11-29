@@ -1,5 +1,14 @@
 # Handoff: simple replots for previously extracted figures
 
+## 2026-11-28 cross-figure checks
+
+Additional reproducible numerical diagnostics were added for Titova Figures 1–3 and Heffner 1985/2003 figure groups, with results and commands in their item READMEs and `figure_snapshot_audit_handoff.md`. No replot or extracted measurement changed. The Figure 5 `Aj` marker in Heffner 2003 remains offset from the printed Results and needs independent source review; a replot alone cannot settle it. All human visual signoffs remain pending.
+
+## 2026-11-28 uncertainty continuation
+
+The total remains 63 applicable replot pairs. Four existing pairs were rerun with newly extracted source whiskers: Hutsler Figure 6 and Huttenlocher Figures 4–6. Hutsler has 18 upper endpoints of unspecified type; Huttenlocher has two ±1 SD cap pairs per figure. The source pixel records, item readers, public TSVs, PNGs, commands and remaining scope limits are in the item folders. Human visual signoff remains pending. The new `figure_uncertainty_audit_ledger.csv` classifies the source uncertainty status and next action for all 63 numeric items. Clipperton-Allen Figure 1 was also rerun with only its source-visible upper SEM whiskers; its 12 SEM magnitudes were already present in the item CSV. Four items retain source uncertainty that cannot yet be fully recovered at the available resolution or encoding (BallesterosYáñez 3A, Chugani 2A/2B–D, Wu 21).
+
+
 ## 2026-11-28 Barks/Kochiyama whisker follow-up
 
 The total remains 63 applicable replot script/PNG pairs. Five existing pairs

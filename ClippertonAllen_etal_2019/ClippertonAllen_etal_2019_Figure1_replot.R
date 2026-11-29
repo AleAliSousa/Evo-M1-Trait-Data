@@ -16,6 +16,8 @@ for (g in groups) {
  plot(NA,xlim=c(0.5,2.5),ylim=c(ymin,ymax),xlab="",ylab="Volume (mm3)",xaxt="n",main=paste(z$source_panel[1],z$age[1],z$Structure_as_published[1]))
  axis(1,at=1:2,labels=z$genotype,las=2)
  rect(1:2-0.3,ymin,1:2+0.3,z$Volume.mm3,col=c("white","black"),border="black")
- arrows(1:2,z$Volume.mm3-z$SEM_approx.mm3,1:2,z$Volume.mm3+z$SEM_approx.mm3,angle=90,code=3,length=0.05)
+ upper <- z$Volume.mm3 + z$SEM_approx.mm3
+ segments(1:2, z$Volume.mm3, 1:2, upper)
+ segments(1:2-0.08, upper, 1:2+0.08, upper)
 }
 dev.off()

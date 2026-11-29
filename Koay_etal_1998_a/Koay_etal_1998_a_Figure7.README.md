@@ -61,3 +61,5 @@ The Bath team digitised this figure in 2021 (`hearing data.xlsx`, sheet "Koay 19
 
 - The compilation's *published* audiogram-limit values route to the individual papers in `…_references.csv` (Route-A candidates), not to this item; use the primary source first and the digitised value only as a fallback.
 - `species_key.csv` token: `Koay_etal_1998` (collection key rows are keyed by folder name).
+
+**2026-11-28 cross-item check:** Run `python3 Koay_etal_1998_a/reference_tables/Koay_etal_1998_a_Figures6_7_crosscheck.py` from the repository root. The same high-frequency limit is Figure 6's y coordinate and Figure 7's x coordinate. For 57 shared numeric figure labels, independent digitizations differ by a median absolute 0.85% and maximum absolute 3.05%. Figure-specific missing/extra labels are excluded. This supports source identity and axis calibration at the current digitization precision; it is not human signoff or a reason to overwrite either reading.

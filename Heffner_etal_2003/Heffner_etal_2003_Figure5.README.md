@@ -91,3 +91,7 @@ as primary by `Heffner_etal_2003_ResultsText`.
 ## Figure audit replot (2026-11-28)
 
 Run from the repository root: `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure5_replot.R`. The script reads `Heffner_etal_2003_Figure5.csv` directly and writes `Heffner_etal_2003_Figure5_replot.png` beside it. Assistant inspection against the original source (PDF page 7): 62 extracted markers follow the source log-log descending cloud. Open circles, filled circles and open triangles are retained; source labels and regression line are omitted. Review all marker identities, coordinates and possible overlap against source. **Human visual signoff: pending.**
+
+## Figure 4 / Results check (2026-11-28)
+
+Run `python3 Heffner_etal_2003/reference_tables/check_figures4_5_against_results.py` from the repository root; it writes `reference_tables/Heffner_etal_2003_Figures4_5_results_crosscheck.csv`. The *Artibeus jamaicensis* Figure 4 curve crosses 60 dB at 2.830 and 130.796 kHz, agreeing with printed 2.8 and 131 kHz; its 96 µs label matches Results text. The labeled `Aj` Figure 5 marker gives 137.02 kHz and 92.39 µs, differing from the printed 131 kHz and 96 µs by +4.60% and −3.76%. The existing digitisation-check overlay places `Aj` on the source's filled marker. This is an open cross-panel precision/placement issue, not evidence to overwrite the plotted coordinate with prose. Independently reconcile the source marker and scale; human source/snapshot signoff remains pending.

@@ -1,0 +1,6 @@
+species,measure,source,comparison,observed,reference,observed_minus_reference,difference_pct_of_reference,interpretation
+Artibeus jamaicensis,low_60dB_khz,Figure 4 curve,Results text,2.83,2.8,0.03,1.07,approximate digitised coordinate vs printed result
+Artibeus jamaicensis,high_60dB_khz,Figure 4 curve,Results text,130.796,131.0,-0.204,-0.16,approximate digitised coordinate vs printed result
+Artibeus jamaicensis,high_60dB_khz,Figure 5 marker,Results text,137.02,131.0,6.02,4.6,approximate digitised coordinate vs printed result
+Artibeus jamaicensis,functional_interaural_distance_us,Figure 5 marker,Results text,92.39,96.0,-3.61,-3.76,approximate digitised coordinate vs printed result
+Artibeus jamaicensis,functional_interaural_distance_us,Figure 4 label,Results text,96.0,96.0,0.0,0.0,printed label agreement

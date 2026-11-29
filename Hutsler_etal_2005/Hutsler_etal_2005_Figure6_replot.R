@@ -1,4 +1,5 @@
-# Nine source bars per panel; source SEM whiskers were not extracted.
+# Nine source bars per panel with source upper whisker endpoints. Figure 6
+# does not identify the whisker statistic; keep its type unspecified.
 args <- commandArgs(trailingOnly = FALSE)
 script <- sub('^--file=', '', args[grep('^--file=', args)][1])
 folder <- dirname(normalizePath(script))
@@ -15,11 +16,19 @@ make_matrix <- function(col) {
 }
 png(file.path(folder, paste0(item, '_replot.png')), width = 1100, height = 900, res = 150)
 par(mfrow = c(2, 1), mar = c(4, 5, 2, 1))
-barplot(make_matrix('absolute_thickness_um'), beside = TRUE, ylim = c(0, 1600),
-        col = c('gray35', 'gray65', 'white'), border = 'black',
-        ylab = 'Absolute thickness (µm)', main = 'A  Supragranular II/III')
+mean_a <- make_matrix('absolute_thickness_um')
+cap_a <- make_matrix('upper_whisker_endpoint_um')
+mid_a <- barplot(mean_a, beside = TRUE, ylim = c(0, 1600),
+                 col = c('gray35', 'gray65', 'white'), border = 'black',
+                 ylab = 'Absolute thickness (µm)', main = 'A  Supragranular II/III')
+segments(mid_a, mean_a, mid_a, cap_a)
+segments(mid_a - 0.08, cap_a, mid_a + 0.08, cap_a)
 legend('topright', legend = regions, fill = c('gray35', 'gray65', 'white'), bty = 'n', cex = 0.8)
-barplot(make_matrix('proportional_thickness') * 100, beside = TRUE, ylim = c(0, 60),
-        col = c('gray35', 'gray65', 'white'), border = 'black',
-        ylab = 'Proportional thickness (%)', main = 'B  Supragranular II/III')
+mean_b <- make_matrix('proportional_thickness') * 100
+cap_b <- make_matrix('upper_whisker_endpoint_proportion') * 100
+mid_b <- barplot(mean_b, beside = TRUE, ylim = c(0, 60),
+                 col = c('gray35', 'gray65', 'white'), border = 'black',
+                 ylab = 'Proportional thickness (%)', main = 'B  Supragranular II/III')
+segments(mid_b, mean_b, mid_b, cap_b)
+segments(mid_b - 0.08, cap_b, mid_b + 0.08, cap_b)
 dev.off()

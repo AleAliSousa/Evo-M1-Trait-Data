@@ -21,3 +21,7 @@ The script reads only `ClippertonAllen_etal_2019_Figure1_snapshot.csv` for measu
 Replot command: Rscript ClippertonAllen_etal_2019_Figure1_replot.R. The PNG was generated and compared with the source shape by AI. It preserves source age, genotype, tissue, panel-specific axis scales and SEM. It uses separate subpanels rather than the source broken axes and dual axis; individual mouse points are omitted because they were not extracted. Human visual signoff pending.
 
 No cross-paper merge is performed by this item build. Condition labels and source measurement scopes must be respected before any merge.
+
+**2026-11-28 uncertainty presentation follow-up:** The source Figure 1A/B bars show upper whiskers only; its caption identifies mean ± SEM. The existing item `SEM_approx.mm3` values are unchanged. Reran `Rscript --vanilla ClippertonAllen_etal_2019/ClippertonAllen_etal_2019_Figure1_replot.R` with visible upper whiskers only and compared all six pairs to PDF p. 4. This is an assistant shape check; exact bar/cap calibration and human signoff remain pending.
+
+**Within-figure check:** Run `python3 ClippertonAllen_etal_2019/reference_tables/ClippertonAllen_etal_2019_Figure1_crosscheck.py`. For each age/genotype, Figure 1A total brain exceeds Figure 1B gray plus white matter by 0.93–1.94% of total. This supports panel consistency at the digitization scale; gray plus white need not exhaust total brain, so exact equality is not imposed. No measurements were adjusted.

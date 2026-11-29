@@ -34,6 +34,10 @@ absolute <- (raw$panel_A_axis_0_y_px - raw$panel_A_bar_top_y_px) /
   (raw$panel_A_axis_0_y_px - raw$panel_A_axis_1600_y_px) * 1600
 proportion <- (raw$panel_B_axis_0_y_px - raw$panel_B_bar_top_y_px) /
   (raw$panel_B_axis_0_y_px - raw$panel_B_axis_60_y_px) * 0.60
+upper_absolute <- (raw$panel_A_axis_0_y_px - raw$panel_A_upper_whisker_y_px) /
+  (raw$panel_A_axis_0_y_px - raw$panel_A_axis_1600_y_px) * 1600
+upper_proportion <- (raw$panel_B_axis_0_y_px - raw$panel_B_upper_whisker_y_px) /
+  (raw$panel_B_axis_0_y_px - raw$panel_B_axis_60_y_px) * 0.60
 
 n_by_order <- c(Primate = 5L, Carnivore = 3L, Rodent = 5L)
 reported_sensory_um <- c(Primate = 867.9, Carnivore = 567.1, Rodent = 438.2)
@@ -47,7 +51,10 @@ final.dataframe <- data.frame(
   layer_or_compartment = "supragranular layers II/III",
   n_species = unname(n_by_order[raw$order_printed]),
   absolute_thickness_um = round(absolute / 5) * 5,
+  upper_whisker_endpoint_um = round(upper_absolute / 5) * 5,
   proportional_thickness = round(proportion, 3),
+  upper_whisker_endpoint_proportion = round(upper_proportion, 3),
+  whisker_type = "upper only; type not specified for Figure 6",
   digitization_uncertainty_um = 10,
   digitization_uncertainty_proportion = 0.005,
   reported_sensory_absolute_um = ifelse(is_sensory, unname(reported_sensory_um[raw$order_printed]), NA_real_),
@@ -65,6 +72,8 @@ final.dataframe$digitized_minus_reported_sensory_proportion <-
 stopifnot(nrow(final.dataframe) == 9L)
 stopifnot(sum(final.dataframe$n_species[raw$region_printed == "Motor"]) == 13L)
 stopifnot(all(final.dataframe$proportional_thickness > 0 & final.dataframe$proportional_thickness < 1))
+stopifnot(all(final.dataframe$upper_whisker_endpoint_um >= final.dataframe$absolute_thickness_um - 5))
+stopifnot(all(final.dataframe$upper_whisker_endpoint_proportion >= final.dataframe$proportional_thickness - 0.002))
 message("Figure 6 sensory digitization vs narrative (um): ",
         paste(final.dataframe$order_printed[is_sensory],
               round(final.dataframe$digitized_minus_reported_sensory_um[is_sensory], 1), collapse = "; "))

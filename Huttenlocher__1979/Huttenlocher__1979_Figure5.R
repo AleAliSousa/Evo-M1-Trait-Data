@@ -63,6 +63,8 @@ resolve_basis <- function(x) key$basis[match(tolower(trimws(x)), tolower(trimws(
 ## 2. LOAD (frozen snapshot -- the digitisation as captured) -----------------
 snap <- read.csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
 stopifnot(nrow(snap) == 10)
+# Source ordinate calibration from the five printed ticks (10 to 2 in 10^4).
+cap_to_count <- function(px_y) (-0.026281163554484187 * px_y + 18.336378172474866) * 10000
 
 ## 3. CLEAN -------------------------------------------------------------
 final.dataframe <- snap %>%
@@ -77,6 +79,8 @@ final.dataframe <- snap %>%
             age_years = suppressWarnings(as.numeric(age_years_from_abscissa)),
             age_in_axis_break, abscissa_segment,
             Synapses_per_neuron.count = value_in_figure_units * 10000.0,
+            lower_SD_endpoint.count = cap_to_count(lower_sd_cap_px_y),
+            upper_SD_endpoint.count = cap_to_count(upper_sd_cap_px_y),
             value_origin = "digitised_from_figure",
             value_precision = "+/- 0.05 x 10^4 synapses/neuron (digitisation); age piecewise from a broken abscissa",
             data_role = "primary")

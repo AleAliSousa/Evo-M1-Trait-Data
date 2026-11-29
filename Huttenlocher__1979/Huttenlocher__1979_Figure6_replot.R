@@ -13,6 +13,10 @@ par(mar = c(6, 5, 3, 2))
 plot(x, y, pch = 1, xlim = c(-.1, 5.25), ylim = c(0, 1500), axes = FALSE,
      xlab = '', ylab = 'Brain weight (g)',
      main = 'Huttenlocher 1979, Figure 6')
+has_sd <- is.finite(d$lower_SD_endpoint.mg) & is.finite(d$upper_SD_endpoint.mg)
+arrows(x[has_sd], d$lower_SD_endpoint.mg[has_sd] / 1000,
+       x[has_sd], d$upper_SD_endpoint.mg[has_sd] / 1000,
+       angle = 90, code = 3, length = 0.06)
 axis(2, las = 1)
 axis(1, at = c(0, .5, 1, 2, 2.7, 3.7, 4.4, 5),
      labels = c('NB', '0.5', '1', '2', '5', '10', 'Adult', 'Aged'))

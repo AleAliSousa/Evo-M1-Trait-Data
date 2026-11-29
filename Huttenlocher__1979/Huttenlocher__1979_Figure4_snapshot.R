@@ -275,6 +275,11 @@ for (kind in names(C$series)) {
 }
 M <- do.call(rbind, rows)
 M <- M[order(M$figure, M$plot_symbol, M$px_x), ]
+## Manually read ±1 SD cap rows on the two grouped source points.
+M$upper_sd_cap_px_y <- ifelse(M$plot_symbol == "open_circle" & M$age_column == "Adult", 711.5,
+                              ifelse(M$plot_symbol == "open_circle" & M$age_column == "Aged (74-90)", 708.5, ""))
+M$lower_sd_cap_px_y <- ifelse(M$plot_symbol == "open_circle" & M$age_column == "Adult", 725.5,
+                              ifelse(M$plot_symbol == "open_circle" & M$age_column == "Aged (74-90)", 726.5, ""))
 vc <- table(factor(M$plot_symbol, levels = unique(M$plot_symbol)))
 vc <- vc[order(-as.integer(vc))]
 hdr <- sprintf(paste0("# Huttenlocher__1979 %s constructed snapshot -- pixel digitisation of the ",

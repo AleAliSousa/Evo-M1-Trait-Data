@@ -1,0 +1,4 @@
+figure,study_rows,pooled_rows,study_order_matches_figure1,study_weight_sum_pct,weight_sum_within_printed_rounding,effects_outside_printed_CI,weighted_mean_of_printed_study_effects,printed_pooled_effect,weighted_minus_printed
+1,8,1,True,100.01,True,0,-0.6640,-0.66,-0.0040
+2,8,1,True,100.01,True,0,-0.7470,-0.74,-0.0070
+3,8,1,True,99.99,True,0,0.9786,0.98,-0.0014

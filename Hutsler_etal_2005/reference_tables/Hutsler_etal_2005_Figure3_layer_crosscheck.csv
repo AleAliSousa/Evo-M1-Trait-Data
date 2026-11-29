@@ -1,0 +1,29 @@
+species_sci,layer,absolute_over_total,source_proportion,difference_percentage_points
+Homo sapiens,supragranular_II_III,0.5106,0.513,-0.24
+Homo sapiens,infragranular_V_VI,0.3275,0.33,-0.25
+Gorilla gorilla,supragranular_II_III,0.4921,0.496,-0.39
+Gorilla gorilla,infragranular_V_VI,0.3386,0.338,0.06
+Pan troglodytes,supragranular_II_III,0.5046,0.5,0.46
+Pan troglodytes,infragranular_V_VI,0.338,0.338,-0.0
+Macaca mulatta,supragranular_II_III,0.4587,0.454,0.47
+Macaca mulatta,infragranular_V_VI,0.4037,0.401,0.27
+Saimiri sciureus,supragranular_II_III,0.506,0.492,1.4
+Saimiri sciureus,infragranular_V_VI,0.3614,0.363,-0.16
+Canis lupus familiaris,supragranular_II_III,0.373,0.361,1.2
+Canis lupus familiaris,infragranular_V_VI,0.4378,0.439,-0.12
+Mustela putorius furo,supragranular_II_III,0.4188,0.408,1.08
+Mustela putorius furo,infragranular_V_VI,0.4,0.408,-0.8
+Felis catus,supragranular_II_III,0.4085,0.395,1.35
+Felis catus,infragranular_V_VI,0.3537,0.363,-0.93
+Marmota monax,supragranular_II_III,0.2738,0.273,0.08
+Marmota monax,infragranular_V_VI,0.5714,0.574,-0.26
+Erethizon dorsatum,supragranular_II_III,0.2214,0.227,-0.56
+Erethizon dorsatum,infragranular_V_VI,0.6107,0.616,-0.53
+Hydrochoerus hydrochaeris,supragranular_II_III,0.3161,0.298,1.81
+Hydrochoerus hydrochaeris,infragranular_V_VI,0.6114,0.622,-1.06
+Rattus norvegicus,supragranular_II_III,0.3289,0.311,1.79
+Rattus norvegicus,infragranular_V_VI,0.5066,0.506,0.06
+Cavia porcellus,supragranular_II_III,0.2654,0.261,0.44
+Cavia porcellus,infragranular_V_VI,0.5309,0.536,-0.51
+Mus musculus,supragranular_II_III,0.3204,0.298,2.24
+Mus musculus,infragranular_V_VI,0.4854,0.502,-1.66

@@ -59,3 +59,5 @@ Check rows citing "Koay et al 1998" for the two figure traits, 94 rows:
 - Figure 7 (low-frequency vs high-frequency limits, incl. the beluga) was also digitised by the Bath team (same extract sheet, separate block) — a natural second item (`Figure 7` registry row) when wanted.
 - The compilation's *published* audiogram-limit values route to the individual Heffner-lab papers in the caption key (Route-A candidates), not to this item.
 - `species_key.csv` token: `Koay1998`.
+
+**2026-11-28 cross-item check:** Run `python3 Koay_etal_1998_a/reference_tables/Koay_etal_1998_a_Figures6_7_crosscheck.py` from the repository root. The same high-frequency limit is Figure 6's y coordinate and Figure 7's x coordinate. For 57 shared numeric figure labels, independent digitizations differ by a median absolute 0.85% and maximum absolute 3.05%. Figure-specific missing/extra labels are excluded. This supports source identity and axis calibration at the current digitization precision; it is not human signoff or a reason to overwrite either reading.

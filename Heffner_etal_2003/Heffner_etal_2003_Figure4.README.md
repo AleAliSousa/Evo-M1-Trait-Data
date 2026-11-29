@@ -79,3 +79,5 @@ reproduced from Koay et al. (2002, 2003) (`secondary`).
 
 <!-- errata:begin -->
 <!-- errata:end -->
+
+The reproducible 2026-11-28 Figure 4 / Figure 5 / Results comparison is in `reference_tables/check_figures4_5_against_results.py` and its same-stem CSV. Figure 4's 60-dB crossings and 96 µs label agree with the printed result; Figure 5's `Aj` marker remains offset as documented in the Figure 5 README. This diagnostic does not replace human visual signoff.

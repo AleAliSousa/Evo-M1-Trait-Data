@@ -1,0 +1,3 @@
+species,measure,figure6_digitised_khz,results_text_khz,figure_minus_text_khz,difference_pct_of_text,interpretation
+Mustela nivalis,audible_freq_low_60dB_khz,0.0547,0.051,0.0037,7.25,approximate plot marker vs printed result; no exact-equality requirement
+Mustela nivalis,audible_freq_high_60dB_khz,59.42,60.5,-1.08,-1.79,approximate plot marker vs printed result; no exact-equality requirement

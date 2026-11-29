@@ -78,3 +78,5 @@ the same species.
 ## Figure audit replot (2026-11-28)
 
 Run from the repository root: `Rscript --vanilla Heffner_etal_2014/Heffner_etal_2014_Figure9_replot.R`. The script reads `Heffner_etal_2014_Figure9.csv` directly and writes `Heffner_etal_2014_Figure9_replot.png` beside it. Assistant inspection against the original source (PDF page 9): The vertical log scale, side assignments and 38 species labels are retained. Some closely spaced labels overlap in this simplified replot. Reconcile scale tick/leader positions and overlapping source labels. **Human visual signoff: pending.**
+
+**2026-11-28 cross-item check:** Run `python3 Heffner_etal_2014/reference_tables/Heffner_etal_2014_Figures9_10_crosscheck.py` from the repository root. The repeated localization threshold agrees across 21 exact shared species labels to a median absolute 0.42% and maximum absolute 4.08% (least weasel), consistent with independent leader-line digitizations. The figures include additional nonshared species. No values were averaged or replaced; human visual signoff remains pending.

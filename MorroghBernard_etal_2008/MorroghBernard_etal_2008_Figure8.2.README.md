@@ -16,3 +16,5 @@ Build uses Item name and Item encoded from the registry. During owner registrati
 
 
 Table arithmetic audit: 36 checks; 0 printed mismatches retained. Checks do not alter source cells. Full diagnostics are in the restricted ManyPrimates_20261021 QA directory.
+
+**2026-11-28 uncertainty/internal check:** Assistant inspected the source on PDF p. 7; no error bars are plotted. Run `python3 MorroghBernard_etal_2008/reference_tables/MorroghBernard_etal_2008_Figure_stack_crosscheck.py` to check the extracted stacks. Figure 8.1 has nine site stacks totaling 720 minutes within 0.1 minute; Figure 8.2 has 36 site/month stacks totaling 100% within 0.1 percentage point. This checks stack closure, not exact component boundaries or cross-figure equality (the denominators differ). Human visual signoff remains pending.

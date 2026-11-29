@@ -13,6 +13,10 @@ par(mar = c(6, 5, 3, 2))
 plot(x, y, pch = 2, xlim = c(-.1, 5.25), ylim = c(0, 11), axes = FALSE,
      xlab = '', ylab = expression('Synapses / neuron'~'('*10^4*')'),
      main = 'Huttenlocher 1979, Figure 5')
+has_sd <- is.finite(d$lower_SD_endpoint.count) & is.finite(d$upper_SD_endpoint.count)
+arrows(x[has_sd], d$lower_SD_endpoint.count[has_sd] / 1e4,
+       x[has_sd], d$upper_SD_endpoint.count[has_sd] / 1e4,
+       angle = 90, code = 3, length = 0.06)
 axis(2, las = 1)
 axis(1, at = c(0, .5, 1, 2, 2.7, 3.7, 4.4, 5),
      labels = c('NB', '0.5', '1', '2', '5', '10', 'Adult', 'Aged'))

@@ -65,3 +65,7 @@ Mapped in `__merging_supplementary/supplementary_sources.csv` (dataset **Supplem
 - `V1_L4A_Cat301_pattern_Preuss2002Fig11 (category)`
 
 Rows were written by a Python mirror of `supplementary_compiled.R` (R NOT RUN); definitions are in `__merging_supplementary/supplementary_label_definitions.csv`. The deployed app reads GitHub, so the change shows after the R steps and a push.
+
+## Non-replot second pass
+
+Second assistant image pass (2026-11-28): rendered original PDF pp. 684–685. The 13 terminal letter-code strings, main clade labels and branch annotations in the 52-row snapshot appear consistent with Figure 11. The photo marks and inferred character states need a high-resolution panel-by-panel review. This is not human visual signoff.

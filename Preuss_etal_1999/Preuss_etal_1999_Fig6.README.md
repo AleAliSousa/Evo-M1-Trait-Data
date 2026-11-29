@@ -56,3 +56,7 @@ The export workbook is left untouched in this folder.
 ## In the app (5 Nov 2026)
 
 Listed in the app's source-table browser (`__ShinyApp/data/source_manifest.csv`). Its states are not separate app labels: the Preuss 1999 labels come from the Main Text and Fig. 2 items, which carry the same observations; Fig. 1 is a literature model and Fig. 6 a tree interpretation.
+
+## Non-replot second pass
+
+Second assistant image pass (2026-11-28): rendered original PDF p. 11605. Seven terminal labels, the two printed question marks, the ancestor label, and the branch-change/meshwork labels agree with the 16-row snapshot at this scope. Human image-level state and branch signoff remains pending.

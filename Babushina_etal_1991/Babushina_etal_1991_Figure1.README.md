@@ -162,3 +162,7 @@ and visually compared its PNG with Figure 1 on printed p.911 / PDF p.4. The
 are represented; no new discrepancy was identified in this shape check. The
 existing precision limitations and missing ~30-kHz point noted above remain.
 This is AI review, not human visual signoff.
+
+## Additional assistant check
+
+Internal arithmetic screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` checks the 12 log-frequency/Hz pairs (maximum 0.24% difference) and the water pressure reference conversion (exact +100 dB). This checks the reader transformations, not source marker centers. Human visual signoff remains pending.

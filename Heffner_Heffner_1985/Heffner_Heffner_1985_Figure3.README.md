@@ -5,3 +5,7 @@ Original source: `Heffner_Heffner_1985/Heffner_Heffner_1985.pdf`. Item data: `He
 ## Figure audit replot (2026-11-28)
 
 Run from the repository root: `Rscript --vanilla Heffner_Heffner_1985/Heffner_Heffner_1985_Figure3_replot.R`. The script reads `Heffner_Heffner_1985_Figure3.csv` directly and writes `Heffner_Heffner_1985_Figure3_replot.png` beside it. Assistant inspection against the original source (PDF page 5): The A, B, mean and background-noise series follow the source U-shaped audiogram on its log-frequency axis. Printed test frequencies are used where positive; background-noise rows use their digitized frequency column, including rows whose printed-frequency placeholder is zero. The source letter glyphs and connecting mean line are simplified to colored points. Individual letter/mean/noise coordinates and source glyph overlaps need direct reconciliation. **Human visual signoff: pending.**
+
+## Additional assistant check
+
+Internal curve screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` compares the independently digitized mean glyph with the arithmetic mean of A/B at 14 frequencies. The largest difference is 2.7 dB at 64 kHz; inspect those source glyph centers before changing any value. This does not replace human signoff.

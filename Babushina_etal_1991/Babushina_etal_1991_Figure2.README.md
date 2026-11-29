@@ -173,3 +173,7 @@ proposal: `Babushina_etal_1991_Figure2_registry_row.xlsx`.
 Run `Rscript --vanilla Babushina_etal_1991/Babushina_etal_1991_Figure2_replot.R` from the repository root. The base-R script reads `Babushina_etal_1991_Figure2.csv` directly and saves `Babushina_etal_1991_Figure2_replot.png` beside it. The PNG shows the 11 curve-1 filled-circle points on the source log10-kHz x coordinate and inner dB SPL scale (0–80). The outer dB re 1 µbar scale, other species, and drawn smooth line are omitted; no error bars were printed.
 
 Assistant compared the source on printed p. 911/PDF p. 4 and the existing labelled digitisation overlay with the snapshot and new PNG. Point order, curve identity, descending threshold then high-frequency rise, axes, and first/middle/last markers agree at the documented reading precision. No snapshot or analysis values changed. Human visual signoff remains pending.
+
+## Additional assistant check
+
+Internal arithmetic screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` checks 11 log-frequency/Hz pairs (maximum 0.27%) and the air pressure reference offset (within 0.38 dB at plotted precision). Figure 3 uses intensity units and cannot be directly equated without the acoustic reference/impedance assumptions. Human visual signoff remains pending.

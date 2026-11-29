@@ -12,7 +12,7 @@ name**, then `log brain volume`, `log # areas`). Frozen/archival — all cleanin
 
 ## Data readable
 `Changizi__2001_Figure3.R` → `Changizi__2001_Figure3.csv` (**use this**). It unlogs the two axes
-(`10^log`, truncated — the log-derived digits aren't significant) and adds a binomial **`Species`**
+(`10^log`: brain volume truncated to avoid false precision; discrete area count rounded to the nearest integer) and adds a binomial **`Species`**
 column. Columns are defined in `reference_tables/Changizi__2001_Figure3_definitions.csv`.
 
 ## Species note (DONE)
@@ -40,3 +40,7 @@ Pipeline: Source → Snapshot ✅ → Data readable ✅ → Species note ✅ →
 The caption prints 11 plotted animal coordinates and one hypothetical human value, `(6.13, 1.70)`, introduced in prose as an added point that would change the slope. The human value is faithfully retained in the snapshot and item CSV, but the original plotted panel stops at x = 5.5 and does not show it. The separate replot therefore displays the 11 source markers and leaves the hypothetical human off panel.
 
 Run `Rscript --vanilla Changizi__2001/Changizi__2001_Figure3_replot.R` from the repository root to read the item CSV and save `Changizi__2001_Figure3_replot.png`. The assistant checked the caption values, marker positions, log10 axes and 11-point shape against PDF p. 5. The published regression line is omitted; text labels in the replot can overlap at close points. Human visual signoff remains pending.
+
+## Internal inverse-log check (2026-11-28)
+
+The printed `log_n_areas` values are rounded log10 counts. The previous reader used `trunc(10^log_n_areas)`, which biased four counts downward (star-nosed mole 3 instead of 4, quoll 10 instead of 11, marmoset 21 instead of 22, cat 23 instead of 24). It now rounds the recovered discrete count. The frozen caption snapshot and printed log values were not changed; the item CSV and public TSV were rebuilt, and the existing replot was rerun. Brain-volume back-transforms retain their documented approximate truncation. Human source/snapshot signoff remains pending.

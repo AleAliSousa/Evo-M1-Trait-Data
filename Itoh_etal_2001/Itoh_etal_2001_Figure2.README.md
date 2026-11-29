@@ -57,3 +57,7 @@ labels are readable. This is an AI review, not human signoff.
 Run Itoh_etal_2001_Figure2_snapshot.R only to reproduce the frozen capture; run Itoh_etal_2001_Figure2.R to regenerate the local CSV and DOI-coded public TSV. Item encoded is looked up by Item name in __ReadMe.xlsx, falling back to __ReadMeAddON.xlsx while registration is pending. The prepared registry-row workbook preserves the owner-provided citation, item number and original title, and leaves formula-owned E-L blank for owner paste. Human visual signoff and main-registry paste are pending.
 
 The CSV is a primary experimental item. Young and mutant arms must not be silently added to an adult baseline mean. The present request builds the item and uses WT for an age-matched anatomical comparison; it does not rerun the global adult metabolic-rate merge.
+
+## Additional assistant check
+
+Internal annotation check (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` recomputes the 19 alpha-group reductions from digitized WT and alpha-group bar means. The maximum difference from the figure’s printed integer percentages is 1.15 percentage points, within approximate bar-reading precision. Source-to-snapshot and human signoff remain separate.

@@ -1,0 +1,16 @@
+items,check,n_compared,max_absolute_difference,difference_unit,result,caveat
+Babushina_etal_1991_Figure1,frequency_Hz vs plotted log10(kHz),12,0.2385,%,pass (<0.5%),Rounded log-axis and Hz values; this does not compare separate plots.
+Babushina_etal_1991_Figure1,water pressure reference conversion,12,0.0,dB,pass,1 µbar versus 1 µPa differs by 100 dB in pressure level.
+Babushina_etal_1991_Figure2,frequency_Hz vs plotted log10(kHz),11,0.27,%,pass (<0.5%),Rounded log-axis and Hz values; this does not compare separate plots.
+Babushina_etal_1991_Figure2,air dB SPL vs dB re 1 µbar,11,0.3794,dB,pass (<0.5 dB),Both readings are rounded plotted coordinates; Figure 3 intensity needs a separate acoustic-impedance conversion.
+Babushina_etal_1991_Figure3,frequency_Hz vs plotted log10(kHz),24,0.3047,%,pass (<0.5%),Rounded log-axis and Hz values; this does not compare separate plots.
+Changizi__2001_Figure3,count inverse log after reader correction,12,0.0039,log10,pass (<0.01),Counts are rounded from two-decimal printed logs; original integer counts are not independently printed.
+Heffner_Heffner_1985_Figure3,mean curve vs mean of A/B digitized thresholds,14,2.7,dB,review: 64 kHz,Three independently digitized glyphs can differ from the source's drawn mean; 64-kHz point is largest. No value changed.
+Heffner_etal_2014_Figure3,three-animal mean and range vs individual thresholds,14,0.0033,dB,pass (<0.02 dB),Transformation consistency only; source glyph assignments still need visual review.
+Itoh_etal_2001_Figure2,alpha-group change vs printed percent annotation,19,1.1491,percentage points,pass within plotted precision,Printed integer percentages and approximate bar tops need not agree exactly.
+Wu_etal_2000_Figure21,SEM length plus mean vs upper endpoint,17,0.0,µA,pass,Does not recover three still-unread tiny M1 source caps.
+Braitenberg_Schüz_1998_Figure62,bar pixel calibration vs digitized count,68,0.0551,neurons/bin,pass (<0.1),Checks transformation only; not independent bar-top placement.
+Braitenberg_Schüz_1998_Figure62,rounded count vs digitized count,68,1,neurons/bin,3 half-integer boundary rows,The displayed one-decimal digitized count hides precision used to make the integer count; this is not evidence of a source error.
+Sheridan_etal_2012_Figure1,mean within ±SEM caps and cap symmetry,3,0.5479,cc,pass,0 out-of-bounds means; small asymmetry is expected from manual pixel calibration.
+Sheridan_etal_2012_Figure2,mean within ±SEM caps and cap symmetry,3,0.3704,cc,pass,0 out-of-bounds means; small asymmetry is expected from manual pixel calibration.
+Westergaard_Hyatt_1994_Figure1;Figure2,behavior order and sample size across panels,6,0,mismatch flag,pass,Frequency and duration outcomes are different measures; their heights and significance are not expected to match.

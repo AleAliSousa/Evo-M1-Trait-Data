@@ -54,3 +54,7 @@ Body weight kg → g; currents mA; sizes µm; thickness mm. Categorical findings
 
 ## Table checks
 Not applicable (no table).
+
+## Non-replot second pass
+
+Second assistant image pass (2026-11-28): rendered original PDF p. 227 Figure 2. The source legend expands B, E, Ey, F, L1, L2, N, S, Sg and T as recorded in snapshot row 11. Seven OCR-limited passages and each movement-code location on the motor map remain for direct image review. Human signoff remains pending.

@@ -17,3 +17,7 @@ figure/Table 1. Pixel placement is approximate, so these are not author-tabulate
 means. No human visual signoff is claimed. Clinical arms must remain distinct.
 Main-registry registration and public TSV remain pending; see the proposed
 registry-row workbook of the same item name.
+
+## Additional assistant check
+
+Internal endpoint screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` confirms all three means are bracketed by extracted ±SEM caps (maximum cap asymmetry 0.37 cc). Independent source pixel calibration and human signoff remain pending.

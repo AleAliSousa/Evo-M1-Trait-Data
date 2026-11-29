@@ -81,3 +81,7 @@ Generated from `reference_tables/Heffner_etal_2014_errata.csv` by `_tools/datase
 
 1 recorded, 1 open (proposed), 0 confirmed, 0 withdrawn.
 <!-- errata:end -->
+
+## Additional assistant check
+
+Internal arithmetic screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` verifies the recorded three-animal means and ranges at 14 frequencies against the individual thresholds; the maximum difference is 0.0033 dB. This tests the derived fields, not independent source glyph placement. Human visual signoff remains pending.

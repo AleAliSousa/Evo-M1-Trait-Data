@@ -135,3 +135,7 @@ proposal: `Babushina_etal_1991_Figure3_registry_row.xlsx`.
 Run `Rscript --vanilla Babushina_etal_1991/Babushina_etal_1991_Figure3_replot.R` from the repository root. The base-R script reads `Babushina_etal_1991_Figure3.csv` directly and saves `Babushina_etal_1991_Figure3_replot.png`. It plots 13 filled water markers and 11 open air markers on the printed log10-kHz and dB re 1 µW/cm² axes. The source's drawn curves are omitted; no error bars were printed.
 
 Assistant compared Figure 3 on printed p. 912/PDF p. 5, the existing digitisation overlay, snapshot, and new PNG. Medium/marker assignments, source order, first/middle/last and extreme points, axes and broad trough shapes agree at the documented reading precision. No snapshot or analysis values changed. Human visual signoff remains pending.
+
+## Additional assistant check
+
+Internal arithmetic screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` checks 24 log-frequency/Hz pairs (maximum 0.31%). Figures 1/2 report pressure levels while Figure 3 reports intensity, so their thresholds are not a direct numeric equality. Human visual signoff remains pending.

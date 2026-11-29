@@ -1,5 +1,9 @@
 # Handoff: simple replots for previously extracted figures
 
+## 2026-11-28 internal-audit continuation
+
+All 63 numeric replot items were screened for independent arithmetic or cross-item checks in `figure_internal_check_opportunity_ledger.csv`. Changizi Figure 3's derived integer cortical-area counts were corrected in its reader, CSV and public TSV; its existing replot was rerun and inspected from the unchanged printed log coordinates. The total remains 63 same-stem script/PNG pairs. The numerical and non-replot second-pass results are summarized in `figure_snapshot_audit_handoff.md`; human visual signoff remains separate and pending.
+
 ## 2026-11-28 cross-figure checks
 
 Additional reproducible numerical diagnostics were added for Titova Figures 1–3 and Heffner 1985/2003 figure groups, with results and commands in their item READMEs and `figure_snapshot_audit_handoff.md`. No replot or extracted measurement changed. The Figure 5 `Aj` marker in Heffner 2003 remains offset from the printed Results and needs independent source review; a replot alone cannot settle it. All human visual signoffs remain pending.

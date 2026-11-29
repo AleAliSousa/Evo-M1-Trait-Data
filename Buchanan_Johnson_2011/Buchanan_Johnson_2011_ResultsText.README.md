@@ -29,3 +29,7 @@ The five coded traits vary among the specimens with explicit states. They are ne
 ## Verification
 
 The 26 Figure 2–8 names/panels were checked against rendered PDF pages; source-coded states were checked against the text layer and relevant figure captions. No numerical values were digitized or inferred from image scale bars. The PDF retains a published correction deleting the final sentence of the harbor-seal Figure 7G caption; that deleted claim was not coded.
+
+## Non-replot second pass
+
+Second-pass inventory correction (2026-11-28): both the frozen snapshot and item CSV contain 26 species rows. The figure ledger previously said 27 and has been corrected. Panel-by-panel qualitative state reconciliation against Figures 2–8 and the Results text remains open; no source state was changed. Human visual signoff remains pending.

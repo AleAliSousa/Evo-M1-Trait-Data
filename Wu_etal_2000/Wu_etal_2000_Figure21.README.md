@@ -19,3 +19,7 @@ Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21_replot.R
 ```
 
 The first command reproduced the frozen snapshot identically on 2026-11-23. The second wrote the 20-row local CSV and DOI-coded public TSV. The standalone base-R replot reads only the analysis CSV and writes `Wu_etal_2000_Figure21_replot.png` beside it. Codex inspected the replot against the preserved source crop on 2026-11-23: area order, five movement-category identities, relative bar heights, linear threshold scale and legible upper SEM endpoints match the source shape. The replot simplifies the source hatching and group spacing; it omits the three unreadable M1 SEM whiskers and the neighboring Figure 22. This is an AI visual check, not human signoff, which remains pending.
+
+## Additional assistant check
+
+Internal endpoint screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` confirms mean + SEM = extracted upper endpoint for all 17 available caps. Three tiny M1 source caps remain unread; this arithmetic cannot recover them. Human visual signoff remains pending.

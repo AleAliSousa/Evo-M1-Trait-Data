@@ -29,11 +29,11 @@ setwd(folder)
 raw <- read.csv("Changizi__2001_Figure3_snapshot.csv", check.names = FALSE, stringsAsFactors = FALSE)
 common_name <- trimws(raw[[1]])                          # first column = common name
 
-## ---- unlog the two log10 axes (as in the caption); truncate to integers (log-derived, not significant) ----
+## ---- unlog the two log10 axes (as in the caption) ----
 log_brain <- as.numeric(raw[[2]])                       # col 2 = log10 brain volume
 log_areas <- as.numeric(raw[[3]])                       # col 3 = log10 # areas
 brain_volume_mm3 <- trunc(10^log_brain)
-n_areas          <- trunc(10^log_areas)
+n_areas          <- round(10^log_areas)  # discrete count; truncation biases rounded caption values downward
 
 ## ---- add binomial Species from the reviewable mapping (no inline hardcoding) ----
 map <- read.csv(file.path(folder, "common_name_to_species.csv"), stringsAsFactors = FALSE)

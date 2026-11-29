@@ -43,3 +43,7 @@ dexterity/manipulation papers.
 
 Pipeline: Source → Snapshot ✅ → Data readable ✅ → Species note ✅ → Online database ☐ (run the R
 script with the full repo mounted to write the DOI-named TSV to `__Public/comparative-data/`)
+
+## Non-replot second pass
+
+Second assistant image pass (2026-11-28): rendered original PDF p. 509 and read the frozen XLSX without modifying it. All 67 snapshot scientific names were located in Table 1 text (63 contiguous names; four names wrapped across lines). The seven black-diamond species listed above agree with visible diamonds. A 220-dpi scan of the cladogram found no conspicuous feature-color mismatch among the labeled tips, but the per-species color assignments have not been logged row by row and the source paper’s N=65 versus 67-row bookkeeping remains unresolved. An uncolored tip must not automatically be interpreted as lacking a vocal feature. Human visual signoff remains pending.

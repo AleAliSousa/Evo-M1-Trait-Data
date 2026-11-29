@@ -1,0 +1,8 @@
+args <- commandArgs(trailingOnly = FALSE)
+script <- sub('^--file=', '', grep('^--file=', args, value = TRUE)[1])
+dir <- dirname(normalizePath(script))
+d <- read.csv(file.path(dir, 'Heffner_etal_1994_c_Figure7.csv'), stringsAsFactors = FALSE)
+png(file.path(dir, 'Heffner_etal_1994_c_Figure7_replot.png'), width = 1300, height = 820, res = 125)
+plot(d$interaural_distance_us,d$localization_threshold_deg,log='xy',pch=NA,xlab='Interaural distance (microseconds)',ylab='Localization threshold (degrees)',main='Heffner et al. 1994, Fig. 7 left panel')
+text(d$interaural_distance_us,d$localization_threshold_deg,labels=d$species_code_as_published,cex=.8)
+dev.off()

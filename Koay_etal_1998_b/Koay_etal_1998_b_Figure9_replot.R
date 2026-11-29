@@ -1,0 +1,10 @@
+args <- commandArgs(trailingOnly = FALSE)
+script <- sub('^--file=', '', grep('^--file=', args, value = TRUE)[1])
+dir <- dirname(normalizePath(script))
+d <- read.csv(file.path(dir, 'Koay_etal_1998_b_Figure9.csv'), stringsAsFactors = FALSE)
+png(file.path(dir, 'Koay_etal_1998_b_Figure9_replot.png'), width = 1300, height = 820, res = 125)
+p <- ifelse(d$point_drawn_as=='disc',16,NA)
+plot(d$width_of_field_of_best_vision_deg,d$sound_localization_threshold_deg,log='xy',pch=p,xlab='Width of field of best vision (degrees)',ylab='Sound-localization threshold (degrees)',main='Koay et al. 1998, Fig. 9')
+z <- d$point_drawn_as=='numeral'
+text(d$width_of_field_of_best_vision_deg[z],d$sound_localization_threshold_deg[z],labels=d$caption_key_label[z],cex=.65)
+dev.off()

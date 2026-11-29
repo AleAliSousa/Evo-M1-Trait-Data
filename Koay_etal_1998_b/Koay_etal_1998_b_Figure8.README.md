@@ -54,3 +54,7 @@ Registered as **secondary**, and that is right for 29 of the 30 rows: the captio
 ## Note for the database
 
 For the 12 species shared with `Heffner_etal_1994_c_Table1`, prefer that item: it prints the values and their per-species sources. This figure's value is a fallback and the only source here for the other 18.
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Koay_etal_1998_b/Koay_etal_1998_b_Figure8_replot.R`. The script reads `Koay_etal_1998_b_Figure8.csv` directly and writes `Koay_etal_1998_b_Figure8_replot.png` beside it. Assistant inspection against the original source (PDF page 9): The horizontal log scale and 30 labels above/below it follow source order; long-stimulus rows use dashed ticks. Source angled leaders and exact label placement are simplified. Review scale calibration, shared ticks and source leader assignments. **Human visual signoff: pending.**

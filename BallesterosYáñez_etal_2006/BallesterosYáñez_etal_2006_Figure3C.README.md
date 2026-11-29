@@ -25,3 +25,9 @@ Independent Python rebuild/check passed; R execution pending. This is not FINISH
 Independent Python rebuild from frozen CSV passed row/column preservation, numeric-source parsing, analysis CSV/public TSV agreement, 10-column definitions, full output-column coverage and item-scoped reference-key joins where applicable. Numeric QA reports and working publication renderings stay in session scratch, never in a public comparison folder. There is no pre-existing TSV for this item in the supplied public inventory, so no cross-source comparison was invented. Exact source verification applies to text, Table1 and Figure3C labels; Figures3A/B remain approximate digitizations with the limitations above.
 
 Rscript is not installed in this environment; repository audit → dry-run → build → validate and clean-session R/Python agreement have **not** been executed. These are outstanding, not implied by the Python check. No registry workbook, collection key or merge was edited; proposed descriptive registry updates and species-key rows are supplied separately to the owner. Secondary rows must not enter a primary-data merge.
+
+## Figure replot and audit (2026-11-28; assistant check)
+
+Run `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3C_replot.R` from the repository root. The standalone base-R script reads the item CSV and saves the adjacent `_replot.png`. It displays the six printed totals as M2, S2, V2L/TeA groups with 3-D dark and 2-D white bars; division by 1000 is solely for the source's plotted axis units. Numeric labels remain the unscaled printed counts. No uncertainty bars are printed.
+
+Assistant checked all six snapshot labels against source Figure 3C on printed p. 406/PDF p. 4 and compared the replot. Values, category/dimension assignments and order match. No values changed. Human visual signoff remains pending.

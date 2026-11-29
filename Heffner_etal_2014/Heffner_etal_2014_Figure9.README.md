@@ -74,3 +74,7 @@ the same species.
 
 <!-- errata:begin -->
 <!-- errata:end -->
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Heffner_etal_2014/Heffner_etal_2014_Figure9_replot.R`. The script reads `Heffner_etal_2014_Figure9.csv` directly and writes `Heffner_etal_2014_Figure9_replot.png` beside it. Assistant inspection against the original source (PDF page 9): The vertical log scale, side assignments and 38 species labels are retained. Some closely spaced labels overlap in this simplified replot. Reconcile scale tick/leader positions and overlapping source labels. **Human visual signoff: pending.**

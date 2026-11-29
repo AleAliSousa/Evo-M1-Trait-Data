@@ -8,6 +8,10 @@ Burkart, J. M., Allon, O., Amici, F., Fichtel, C., Finkenwirth, C., Heschl, A., 
 
 Frozen source PDFs accompany this item. Constructed figure snapshot with calibration and coordinates. Extracted by Codex on 2026-10-26; AI comparison against the source completed; human RA verification pending.
 
+## Replot check (2026-11-28)
+
+Run `Rscript --vanilla Burkart_etal_2014/Burkart_etal_2014_Figure1_replot.R` from the repository root. The script reads the 15-species item CSV directly and saves `Burkart_etal_2014_Figure1_replot.png`. The assistant compared the linear 0–4 care axis, 0–100% prosociality axis, species positions and broad shape with PDF p. 3. The published regression lines are omitted; crowded labels overlap in the replot. Independent point-coordinate review and human visual signoff remain pending.
+
 ## Data readable
 
 The R reader reads the frozen snapshot, performs documented transformations, and writes 15 rows to CSV and DOI-coded TSV.

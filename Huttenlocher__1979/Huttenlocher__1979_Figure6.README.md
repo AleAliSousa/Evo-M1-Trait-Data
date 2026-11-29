@@ -70,3 +70,7 @@ Methods state human), resolved to *Homo sapiens* through `_keys/General/species_
 
 <!-- errata:begin -->
 <!-- errata:end -->
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Huttenlocher__1979/Huttenlocher__1979_Figure6_replot.R`. The script reads `Huttenlocher__1979_Figure6.csv` directly and writes `Huttenlocher__1979_Figure6_replot.png` beside it. Assistant inspection against source Figure 6 (PDF page 9): 10 open circles on the source broken age axis, early rise and adult plateau agree in shape. The published fitted curve and ±1 S.D. caps are omitted because endpoints are absent from the item table. The axis segments are drawn at separate display positions, preserving source order and within-segment scale; distances across breaks are presentation-only. Exact point/endpoint reconciliation remains pending. **Human visual signoff: pending.**

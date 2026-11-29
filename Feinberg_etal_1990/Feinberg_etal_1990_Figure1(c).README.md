@@ -1,5 +1,7 @@
 # Feinberg et al. (1990) — Figure 1(c) (digitised), cerebral metabolic rate
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla 'Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c)_replot.R'` from the repository root. It reads the item CSV and saves the adjacent `_replot.png`. The assistant compared the printed 0–35-year linear age axis, µmol/min/100 g axis and extracted open-circle pattern with PDF p. 4 (printed p. 152). The published fitted curve and one unresolved overlapping marker are omitted. Human visual signoff remains pending.
+
 Feinberg, I., Thode, H. C., Jr., Chugani, H. T., & March, J. D. (1990). *Gamma distribution model
 describes maturational curves for delta wave amplitude, cortical metabolic rate and synaptic density.*
 Journal of Theoretical Biology, 142, 149–161. https://doi.org/10.1016/S0022-5193(05)80218-8

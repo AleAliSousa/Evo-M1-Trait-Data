@@ -38,10 +38,16 @@ clean <- data.frame(
   NT_rel = as_num(raw$NT_rel),
   EH_rel = as_num(raw$EH_rel),
   MH_rel = as_num(raw$MH_rel),
+  NT_upper_1SD_rel = as_num(raw$NT_upper_1SD_rel),
+  EH_upper_1SD_rel = as_num(raw$EH_upper_1SD_rel),
+  MH_upper_1SD_rel = as_num(raw$MH_upper_1SD_rel),
   source = "Kochiyama_etal_2018",
   note = "Figure 3A; figure-digitized (+/-0.02); ICV-size-adjusted",
   stringsAsFactors = FALSE)
-stopifnot(nrow(clean) == 13L, !anyNA(clean$Structure), !anyNA(clean$Subregion))
+stopifnot(nrow(clean) == 13L, !anyNA(clean$Structure), !anyNA(clean$Subregion),
+          all(clean$NT_upper_1SD_rel >= clean$NT_rel),
+          all(clean$EH_upper_1SD_rel >= clean$EH_rel),
+          all(clean$MH_upper_1SD_rel >= clean$MH_rel))
 write.csv(clean, paste0(item_name, ".csv"), row.names = FALSE)
 write.table(clean, "10.1038%2Fs41598-018-24331-0_Figure3A.tsv", sep = "\t", row.names = FALSE, quote = FALSE)
 message(item_name, ": ", nrow(clean), " rows")

@@ -104,3 +104,7 @@ Generated from `reference_tables/Heffner_etal_1994_c_errata.csv` by `_tools/data
 
 1 recorded, 1 open (proposed), 0 confirmed, 0 withdrawn.
 <!-- errata:end -->
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Heffner_etal_1994_c/Heffner_etal_1994_c_Figure7_replot.R`. The script reads `Heffner_etal_1994_c_Figure7.csv` directly and writes `Heffner_etal_1994_c_Figure7_replot.png` beside it. Assistant inspection against the original source (PDF page 8): 29 species-code markers reproduce the left-panel log-log pattern; the right residual panel and published regression are outside this item. Review code-centroid positions and source label collisions individually. **Human visual signoff: pending.**

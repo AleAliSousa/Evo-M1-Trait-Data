@@ -65,3 +65,7 @@ The compilation cites this paper exactly once — Cottontail high-frequency limi
 - Figures 4 (histogram of low-frequency limits) and 5 (distribution of localization thresholds) are distributions, not per-species scatter; Fig. 5 could yield localization thresholds if wanted, but with the same no-reference problem.
 - For *Sylvilagus floridanus* a merge should take the **text** values (300 Hz, 56 kHz, 7.5 octaves, MAA 27.6°), not the Fig. 3 marker.
 - `species_key.csv` token: `HeffnerEtAl2020`.
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3_replot.R`. The script reads `Heffner_etal_2020_Figure3.csv` directly and writes `Heffner_etal_2020_Figure3_replot.png` beside it. Assistant inspection against the original source (PDF page 6): 79 extracted markers reproduce the broad log-log cloud and special rabbit, bat, subterranean and aquatic symbols. The source regression and point labels are omitted. Review individual vector-marker matches and caption groups. **Human visual signoff: pending.**

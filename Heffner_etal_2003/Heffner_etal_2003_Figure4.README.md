@@ -1,5 +1,7 @@
 # Heffner et al. (2003) — Figure 4 (digitised), three phyllostomid audiograms
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure4_replot.R` from the repository root. It reads the item CSV and saves `Heffner_etal_2003_Figure4_replot.png`. The assistant compared all three source line shapes, log frequency axis, 60-dB guide and curve identities with PDF p. 5 (printed p. 117). Printed leader arrows and line weights are simplified; no unextracted points or error bars are invented. Individual vertex reconciliation and human visual signoff remain pending.
+
 Heffner, R. S., Koay, G., & Heffner, H. E. (2003). *Hearing in American leaf-nosed bats. III:
 Artibeus jamaicensis.* Hearing Research 184, 113–122.
 https://doi.org/10.1016/s0378-5955(03)00233-8

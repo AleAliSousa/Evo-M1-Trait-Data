@@ -1,5 +1,7 @@
 # Heffner_etal_2013_Figure2
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla Heffner_etal_2013/Heffner_etal_2013_Figure2_replot.R` from the repository root. It reads the 38-row item CSV and saves `Heffner_etal_2013_Figure2_replot.png`. The assistant checked the pure-tone and noise-band shapes, log frequency axis, 60-dB guide and source series order against PDF p. 4 (printed p. 45). Source leader labels are replaced by a legend. The saved vector extraction overlay is separate evidence; human visual signoff remains pending.
+
 ## Source
 Heffner, R. S., Koay, G., & Heffner, H. E. (2013). Hearing in American leaf-nosed bats. IV: the Common vampire bat, *Desmodus rotundus*. *Hearing Research*, 296, 42-50. doi:10.1016/j.heares.2012.09.011. Public copy: `Heffner_etal_2013/Heffner_etal_2013.pdf` (born-digital).
 

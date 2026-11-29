@@ -1,5 +1,7 @@
 # Feinberg et al. (1990) — Figure 1(a) (digitised), synaptic density
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla 'Feinberg_etal_1990/Feinberg_etal_1990_Figure1(a)_replot.R'` from the repository root. It reads the 12-row item CSV and saves the adjacent `_replot.png`. The assistant compared the printed 0–35-year linear age axis, ×10⁸ synapses/mm³ axis and 12 open-circle positions with PDF p. 4 (printed p. 152). The published fitted curve is omitted. Human visual signoff remains pending.
+
 Feinberg, I., Thode, H. C., Jr., Chugani, H. T., & March, J. D. (1990). *Gamma distribution model
 describes maturational curves for delta wave amplitude, cortical metabolic rate and synaptic density.*
 Journal of Theoretical Biology, 142, 149–161. https://doi.org/10.1016/S0022-5193(05)80218-8

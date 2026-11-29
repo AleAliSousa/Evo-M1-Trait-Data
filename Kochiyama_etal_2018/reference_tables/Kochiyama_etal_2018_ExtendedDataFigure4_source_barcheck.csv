@@ -1,0 +1,40 @@
+region,group,source_image,cap_x_px,cap_y_px_stitched,axis_top_px,axis_bottom_px,axis_top_value,axis_bottom_value,source_upper_1SD_rel,snapshot_mean_rel
+Fr SM,NT,supplement PDF p5 two embedded 220-ppi strips,116,108,51,253,1.2,0.8,1.09,1.0
+Fr SM,EH,supplement PDF p5 two embedded 220-ppi strips,179,94,51,253,1.2,0.8,1.11,1.03
+Fr SM,MH,supplement PDF p5 two embedded 220-ppi strips,242,106,51,253,1.2,0.8,1.09,1.0
+Fr I,NT,supplement PDF p5 two embedded 220-ppi strips,366,106,51,253,1.2,0.8,1.09,1.0
+Fr I,EH,supplement PDF p5 two embedded 220-ppi strips,429,113,51,253,1.2,0.8,1.08,0.99
+Fr I,MH,supplement PDF p5 two embedded 220-ppi strips,493,121,51,253,1.2,0.8,1.06,1.0
+Fr O,NT,supplement PDF p5 two embedded 220-ppi strips,617,121,51,253,1.2,0.8,1.06,1.0
+Fr O,EH,supplement PDF p5 two embedded 220-ppi strips,680,106,51,253,1.2,0.8,1.09,1.03
+Fr O,MH,supplement PDF p5 two embedded 220-ppi strips,743,119,51,253,1.2,0.8,1.07,1.0
+Sm,NT,supplement PDF p5 two embedded 220-ppi strips,868,104,51,253,1.2,0.8,1.1,0.99
+Sm,EH,supplement PDF p5 two embedded 220-ppi strips,931,115,51,253,1.2,0.8,1.07,0.97
+Sm,MH,supplement PDF p5 two embedded 220-ppi strips,994,99,51,253,1.2,0.8,1.1,1.0
+Pa SI,NT,supplement PDF p5 two embedded 220-ppi strips,1119,120,51,253,1.2,0.8,1.06,0.97
+Pa SI,EH,supplement PDF p5 two embedded 220-ppi strips,1182,116,51,253,1.2,0.8,1.07,0.97
+Pa SI,MH,supplement PDF p5 two embedded 220-ppi strips,1245,104,51,253,1.2,0.8,1.1,1.0
+Pa TP,NT,supplement PDF p5 two embedded 220-ppi strips,116,386,332,533,1.2,0.8,1.09,1.02
+Pa TP,EH,supplement PDF p5 two embedded 220-ppi strips,179,403,332,533,1.2,0.8,1.06,0.98
+Pa TP,MH,supplement PDF p5 two embedded 220-ppi strips,242,391,332,533,1.2,0.8,1.08,1.0
+Te SM,NT,supplement PDF p5 two embedded 220-ppi strips,366,382,332,533,1.2,0.8,1.1,1.05
+Te SM,EH,supplement PDF p5 two embedded 220-ppi strips,429,410,332,533,1.2,0.8,1.04,0.99
+Te SM,MH,supplement PDF p5 two embedded 220-ppi strips,493,396,332,533,1.2,0.8,1.07,1.0
+Te I,NT,supplement PDF p5 two embedded 220-ppi strips,617,394,332,533,1.2,0.8,1.08,1.03
+Te I,EH,supplement PDF p5 two embedded 220-ppi strips,680,401,332,533,1.2,0.8,1.06,1.0
+Te I,MH,supplement PDF p5 two embedded 220-ppi strips,743,399,332,533,1.2,0.8,1.07,1.0
+Oc SM,NT,supplement PDF p5 two embedded 220-ppi strips,868,379,332,533,1.2,0.9,1.13,1.06
+Oc SM,EH,supplement PDF p5 two embedded 220-ppi strips,931,382,332,533,1.2,0.9,1.13,1.06
+Oc SM,MH,supplement PDF p5 two embedded 220-ppi strips,994,421,332,533,1.2,0.9,1.07,1.0
+Oc I,NT,supplement PDF p5 two embedded 220-ppi strips,1119,380,332,533,1.2,0.8,1.1,1.02
+Oc I,EH,supplement PDF p5 two embedded 220-ppi strips,1182,368,332,533,1.2,0.8,1.13,1.06
+Oc I,MH,supplement PDF p5 two embedded 220-ppi strips,1245,392,332,533,1.2,0.8,1.08,1.0
+Ce V,NT,supplement PDF p5 two embedded 220-ppi strips,116,664,615,817,1.1,0.8,1.03,0.95
+Ce V,EH,supplement PDF p5 two embedded 220-ppi strips,179,623,615,817,1.1,0.8,1.09,1.0
+Ce V,MH,supplement PDF p5 two embedded 220-ppi strips,242,624,615,817,1.1,0.8,1.09,1.0
+Ce A,NT,supplement PDF p5 two embedded 220-ppi strips,366,651,615,817,1.1,0.8,1.05,0.97
+Ce A,EH,supplement PDF p5 two embedded 220-ppi strips,429,640,615,817,1.1,0.8,1.06,0.99
+Ce A,MH,supplement PDF p5 two embedded 220-ppi strips,493,630,615,817,1.1,0.8,1.08,1.0
+Ce P,NT,supplement PDF p5 two embedded 220-ppi strips,617,693,615,817,1.1,0.8,0.98,0.93
+Ce P,EH,supplement PDF p5 two embedded 220-ppi strips,680,660,615,817,1.1,0.8,1.03,0.98
+Ce P,MH,supplement PDF p5 two embedded 220-ppi strips,743,639,615,817,1.1,0.8,1.06,1.0

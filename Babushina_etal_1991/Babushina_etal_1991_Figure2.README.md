@@ -167,3 +167,9 @@ Run clean with `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript --vanilla Babushina_
 Cited curves of other species are listed (roadmap only, not digitised) in `reference_tables/Babushina_etal_1991_Figure2_references.csv`.
 Data dictionary: `reference_tables/Babushina_etal_1991_Figure2_definitions.csv`. Registry update
 proposal: `Babushina_etal_1991_Figure2_registry_row.xlsx`.
+
+## Figure snapshot audit and replot (2026-11-28; assistant check)
+
+Run `Rscript --vanilla Babushina_etal_1991/Babushina_etal_1991_Figure2_replot.R` from the repository root. The base-R script reads `Babushina_etal_1991_Figure2.csv` directly and saves `Babushina_etal_1991_Figure2_replot.png` beside it. The PNG shows the 11 curve-1 filled-circle points on the source log10-kHz x coordinate and inner dB SPL scale (0–80). The outer dB re 1 µbar scale, other species, and drawn smooth line are omitted; no error bars were printed.
+
+Assistant compared the source on printed p. 911/PDF p. 4 and the existing labelled digitisation overlay with the snapshot and new PNG. Point order, curve identity, descending threshold then high-frequency rise, axes, and first/middle/last markers agree at the documented reading precision. No snapshot or analysis values changed. Human visual signoff remains pending.

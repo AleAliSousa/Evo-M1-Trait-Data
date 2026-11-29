@@ -16,7 +16,9 @@ local({
   d <- d[match(c("Gorilla beringei", "Gorilla gorilla"), d$Species), ]
   # Raw cm3 columns are in source order; exclude derived mm3 aggregates.
   columns <- grep("_cm3$", names(d), value = TRUE)
+  columns <- columns[!grepl("_plus1SD_upper_cm3$", columns)]
   heights <- as.matrix(d[, columns])
+  upper <- as.matrix(d[, sub("_cm3$", "_plus1SD_upper_cm3", columns)])
   labels <- gsub("_", " ", sub("_cm3$", "", columns))
   labels <- sub("Claustrum", "Claustrum area", labels)
 
@@ -25,13 +27,15 @@ local({
   on.exit(dev.off())
   par(mar = c(12, 5, 5, 1))
   colours <- c("grey65", "black")
-  barplot(heights, beside = TRUE, space = c(0, 0.6), col = colours,
+  mids <- barplot(heights, beside = TRUE, space = c(0, 0.6), col = colours,
           border = "black", names.arg = labels, las = 2, cex.names = 0.75,
           ylim = c(0, 45), yaxs = "i", yaxt = "n",
           ylab = expression("Mean volume (" * cm^3 * ")"),
           main = "Barks et al. (2014), Figure 4A - absolute volumes, all subjects")
+  arrows(as.vector(mids), as.vector(heights), as.vector(mids), as.vector(upper),
+         angle = 90, code = 2, length = 0.025, lwd = 1)
   axis(2, at = seq(0, 45, 5), las = 1)
   legend("topright", legend = d$Species, fill = colours, bty = "n")
-  mtext("Approximate eye-digitized means; source +1 SD bars were not extracted. Panel A only.",
+  mtext("Approximate source bar tops and upper +1 SD endpoints; panel A only.",
         side = 3, line = 0.5, cex = 0.8)
 })

@@ -88,3 +88,7 @@ The anatomical sources are public `Stephan_etal_1981_TableV.csv` and
 reads the original Word table structurally: **121 study rows, nine blank
 individual counts**. The paper's prose says 122 task-by-species
 combinations; that discrepancy is retained, not repaired by adding a row.
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Shultz_Dunbar_2010/Shultz_Dunbar_2010_Figure1_replot.R`. The script reads `Shultz_Dunbar_2010_Figure1.csv` directly and writes `Shultz_Dunbar_2010_Figure1_replot.png` beside it. Assistant inspection against the original source (PDF page 7): All 63 resolved markers reproduce the source log10 hippocampus/Ability cloud with task-specific plot symbols. The printed regression line is omitted. Review pixel-centre calibration and overlapping task symbols; source taxon identities remain provisional. **Human visual signoff: pending.**

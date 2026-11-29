@@ -57,3 +57,7 @@ Public TSV: `__Public/comparative-data/10.1016%2Fs0378-5955(98)00037-9_Figure9.t
 ## Data role
 
 Registered **secondary**, which holds for the 23 keyed species. The big brown bat point is this paper's own, so the item is strictly **both**; the proposed registry row says so and `data_role` carries it per row. Note also that the caption cites a source only for the localization thresholds — **the width-of-field-of-best-vision values are plotted with no source given at all**, so for those 23 species this figure is their only trace in the paper.
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Koay_etal_1998_b/Koay_etal_1998_b_Figure9_replot.R`. The script reads `Koay_etal_1998_b_Figure9.csv` directly and writes `Koay_etal_1998_b_Figure9_replot.png` beside it. Assistant inspection against the original source (PDF page 10): The 24 numeral/disc markers follow the source log-log relationship; published regression line and source text labels are omitted. Review each numbered marker and the special bat disc against source. **Human visual signoff: pending.**

@@ -45,3 +45,7 @@ figure does not say which cortical area or specimen a point is; only species is 
 ## Species
 Legend labels kept (`species_as_published` = mouse/rat/cat/monkey); binomials from Table S1 via
 `_keys/General/species_key.csv` (Mus sp., Rattus sp., Felis catus, Macaca mulatta).
+
+## Replot check (2026-11-28)
+
+Run `Rscript --vanilla Carlo_Stevens_2013/Carlo_Stevens_2013_Figure2_replot.R` from the repository root. It reads the 24-row item CSV directly and writes `Carlo_Stevens_2013_Figure2_replot.png`. The assistant compared the three panels, four marker identities, linear 0–3 mm and 0–200-thousand axes, and the shared x positions with PDF p. 2. The point clouds follow the source. Published regression lines are omitted, and overlapping/occluded symbols remain approximate. Independent source-to-snapshot point reconciliation and human visual signoff remain pending.

@@ -89,3 +89,7 @@ Generated from `reference_tables/Huttenlocher__1979_errata.csv` by `_tools/datas
 
 1 recorded, 1 open (proposed), 0 confirmed, 0 withdrawn.
 <!-- errata:end -->
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Huttenlocher__1979/Huttenlocher__1979_Figure4_replot.R`. The script reads `Huttenlocher__1979_Figure4.csv` directly and writes `Huttenlocher__1979_Figure4_replot.png` beside it. Assistant inspection against source Figure 4 (PDF page 6): 14 open/filled circles and their two source identities, rapid neonatal decline, adult columns, and broken age axis agree in shape. The source connecting curve and ±1 S.D. caps are omitted because endpoints are absent from the item table. The axis segments are drawn at separate display positions, preserving source order and within-segment scale; distances across breaks are presentation-only. Exact point/endpoint reconciliation remains pending. **Human visual signoff: pending.**

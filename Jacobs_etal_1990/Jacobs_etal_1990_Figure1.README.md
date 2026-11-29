@@ -8,6 +8,10 @@ Jacobs, L. F., Gaulin, S. J. C., Sherry, D. F., & Hoffman, G. E. (1990). Evoluti
 
 Frozen source PDFs accompany this item. Constructed figure snapshot with calibration and coordinates. Extracted by Codex on 2026-10-26; AI comparison against the source completed; human RA verification pending.
 
+## Replot check (2026-11-28)
+
+Run `Rscript --vanilla Jacobs_etal_1990/Jacobs_etal_1990_Figure1_replot.R` from the repository root. It reads the four-row item CSV and saves `Jacobs_etal_1990_Figure1_replot.png`. The assistant checked the Meadow/Pine × absolute/relative panels, Male/Female order, printed y scales and extracted SE caps against PDF p. 3. The source's relative-axis label is retained as printed without interpreting its ×100 notation. Human visual signoff remains pending.
+
 ## Data readable
 
 The R reader reads the frozen snapshot, performs documented transformations, and writes 4 rows to CSV and DOI-coded TSV.

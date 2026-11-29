@@ -87,3 +87,7 @@ as primary by `Heffner_etal_2003_ResultsText`.
 
 <!-- errata:begin -->
 <!-- errata:end -->
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure5_replot.R`. The script reads `Heffner_etal_2003_Figure5.csv` directly and writes `Heffner_etal_2003_Figure5_replot.png` beside it. Assistant inspection against the original source (PDF page 7): 62 extracted markers follow the source log-log descending cloud. Open circles, filled circles and open triangles are retained; source labels and regression line are omitted. Review all marker identities, coordinates and possible overlap against source. **Human visual signoff: pending.**

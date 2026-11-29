@@ -1,10 +1,45 @@
 # Handoff: simple replots for previously extracted figures
 
+## 2026-11-28 Barks/Kochiyama whisker follow-up
+
+The total remains 63 applicable replot script/PNG pairs. Five existing pairs
+were updated and rerun: Barks Figures 4A/5A, Kochiyama Figure 3A/3B, and
+Kochiyama Extended Data Figure 4. Each now reads plotted upper SD endpoints
+from its item CSV. Barks source captions specify +1 SD; the Kochiyama captions
+identify SD, and their source plots show upper whiskers only. The Kochiyama
+supplementary `Oc SM` panel uses a 0.9–1.2 axis; its replot now matches.
+Commands, source calibration and omissions are in the item READMEs. Human
+visual signoff remains pending.
+
+## 2026-11-28 continuation
+
+The figure audit ledger now contains 63 run and inspected same-stem replot
+scripts and PNGs (21 after the first batch, 42 added in the 125-row
+continuation). This covers all 63 currently classified live numeric plot or
+author-supplied figure-data items in the ledger. The 62 other ledger rows have
+item-specific reasons that a numeric replot does not apply. New scripts read
+their adjacent item CSVs directly. Huttenlocher Figures 3–6 retain their
+piecewise age axes; Heffner 2014 Figures 9–11 retain vertical scale bars;
+Kochiyama Extended Data Figure 4 retains 13 panels. Hutsler Figure 3 has a
+deliberately partial replot because its item table has total, II/III and V/VI
+measures but not all five source layers. These scope limits, omitted source
+curves/SD whiskers, commands and assistant source-shape reviews are recorded
+in each item README and the audit ledger. Human source signoff remains pending
+for all items.
+
+## Historical discovery baseline (superseded by the continuation above)
+
 The broader source-to-snapshot figure audit is specified in
 `figure_snapshot_audit_handoff.md`. Keep its source comparison status separate
 from the replot shape check tracked here. A 2026-11-28 filename scan found 112
 figure-named snapshot candidates, 20 with same-stem replot script and PNG;
 these are discovery counts, not reviewed-item totals.
+
+2026-11-28 update: the figure audit ledger now lists 125 snapshot discovery
+rows, with 21 same-stem replot scripts and PNGs after adding Barks Figure 5A.
+The seven-item first priority batch is logged separately in
+`figure_snapshot_audit_ledger.csv`; replot review and source comparison have
+distinct fields there. The older 112/20 scan remains the pre-batch baseline.
 
 Requested by AAdS on 2026-11-20. Status: **open backfill; three-item pilot complete**;
 Itoh Figure 2 is the worked example. The request is to leave a small, readable R script in each paper
@@ -80,7 +115,8 @@ Re-check disk state before working: other sessions may be adding papers.
 | Itoh_etal_2001_Figure2 | Complete replot | `Itoh_etal_2001/Itoh_etal_2001_Figure2_replot.R`; human source signoff remains pending. |
 | Babushina_etal_1991_Figure1 | Pilot replot complete | `Babushina_etal_1991/Babushina_etal_1991_Figure1_replot.R`; 12 extracted curve-1 points; source log10-kHz axis retained; source smooth curve and other species not extracted. No new shape discrepancy. |
 | Bartlett__2003_Figure5 | Pilot replot complete | `Bartlett__2003/Bartlett__2003_Figure5_replot.R`; 12 monthly stacks, Groom below Play, February–January. No new shape discrepancy. |
-| Barks_etal_2014_Fig4A | Pilot replot complete; source review open | `Barks_etal_2014/Barks_etal_2014_Fig4A_replot.R`; 52 bars, all subjects, raw cm³ only. Source +1 SD bars not extracted. Small frontal-GM species contrasts appear reversed; independently re-digitise the four frontal-GM bars and verify species/hemisphere assignments (see paper README). |
+| Barks_etal_2014_Fig4A | Replot rerun; targeted correction complete | `Barks_etal_2014/Barks_etal_2014_Fig4A_replot.R`; four frontal-GM assignments corrected after 300-dpi source comparison on 2026-11-28. Full 52-bar check and human signoff remain open (see paper README and audit ledger). |
+| Barks_etal_2014_Fig5A | Replot complete; source review partial | `Barks_etal_2014/Barks_etal_2014_Fig5A_replot.R`; run and inspected 2026-11-28 against adult-only source panel A. Exact bar tops and human signoff remain open. |
 | Chang_etal_2015_Figure2 | Excluded from numeric shape pilot | README and CSV contain seven categorical pass/fail outcomes constructed from prose; bar heights were not extracted. Do not invent numeric heights to mimic the source. Any future numeric figure extraction is separate work. |
 | Koay_etal_1998_a_Figure6 | Complete replot | `Koay_etal_1998_a/Koay_etal_1998_a_Figure6_replot.R`; 67 numeric points on log axes, source shape checked; two nonnumeric rows omitted, published fit omitted. Human signoff pending. |
 | Koay_etal_1998_a_Figure7 | Complete replot | `Koay_etal_1998_a/Koay_etal_1998_a_Figure7_replot.R`; 58 points on log axes, source shape checked; published fits and shading omitted. Human signoff pending. |

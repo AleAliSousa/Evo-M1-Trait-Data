@@ -47,3 +47,7 @@ Primary: the first publication of Greilich's unpublished thesis data (book refer
 ## Still to do
 
 Human visual check of the digitization.
+
+## Replot check (2026-11-28)
+
+From the repository root, run `Rscript --vanilla Braitenberg_Schüz_1998/Braitenberg_Schüz_1998_Figure62_replot.R`. The standalone script reads the extracted 68-row item CSV and saves `Braitenberg_Schüz_1998_Figure62_replot.png` beside it. The assistant inspected the replot against PDF p. 131: the 0.2–7.0 mm bar sequence, main peak at 2.0–2.1 mm, smaller peak near 3.6 mm and thin tail agree in shape. The source's scan texture and only labelled 100-neuron tick are simplified. This shape check does not complete the independent bar-top audit or human visual signoff.

@@ -33,10 +33,12 @@ clean <- data.frame(
   Group = unname(group_map[rep(raw$Group, each = 2)]),
   Hemisphere = rep(c("Left", "Right"), times = nrow(raw)),
   Volume_cc = as_num(c(rbind(raw$Left_cc, raw$Right_cc))),
+  Upper_1SD_cc = as_num(c(rbind(raw$Left_upper_1SD_cc, raw$Right_upper_1SD_cc))),
   source = "Kochiyama_etal_2018",
   note = "Figure 3B; figure-digitized cerebellar volume estimate",
   stringsAsFactors = FALSE)
-stopifnot(nrow(clean) == 12L, !anyNA(clean$Structure), !anyNA(clean$Subregion), !anyNA(clean$Group))
+stopifnot(nrow(clean) == 12L, !anyNA(clean$Structure), !anyNA(clean$Subregion), !anyNA(clean$Group),
+          all(clean$Upper_1SD_cc >= clean$Volume_cc))
 
 ## Taxon assignment for the printed group codes (NT/EH/MH are group hypotheses):
 ## binomial, basis and taxon type from reference_tables/<item>_taxa.csv.

@@ -1,5 +1,7 @@
 # Chugani et al. (1987) — Figure 2B–D (digitised), lCMRGlc vs age
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R` from the repository root. It reads the item CSV and saves `Chugani_etal_1987_Figure2B-D_replot.png`. The assistant checked the B/C/D panel identities, nine regional symbol series, 0–72 µmol/min/100 g axis, age pattern and separate adult category against PDF pp. 6–7 (printed pp. 492–493). Adult SEM symbol-size encoding and unresolved source markers are omitted; no uncertainty was invented. Human visual signoff remains pending.
+
 Chugani, H. T., Phelps, M. E., & Mazziotta, J. C. (1987). *Positron emission tomography study of
 human brain functional development.* Annals of Neurology, 22(4), 487-497.
 https://doi.org/10.1002/ana.410220408

@@ -34,3 +34,9 @@ All resolved names except *Tachyglossus aculeatus* are already in `_keys/species
 (this table is not part of any merge, so the reference was not modified).
 
 Pipeline: Source → Snapshot ✅ → Data readable ✅ → Species note ✅ → Online database ✅
+
+## Figure scope and replot check (2026-11-28)
+
+The caption prints 11 plotted animal coordinates and one hypothetical human value, `(6.13, 1.70)`, introduced in prose as an added point that would change the slope. The human value is faithfully retained in the snapshot and item CSV, but the original plotted panel stops at x = 5.5 and does not show it. The separate replot therefore displays the 11 source markers and leaves the hypothetical human off panel.
+
+Run `Rscript --vanilla Changizi__2001/Changizi__2001_Figure3_replot.R` from the repository root to read the item CSV and save `Changizi__2001_Figure3_replot.png`. The assistant checked the caption values, marker positions, log10 axes and 11-point shape against PDF p. 5. The published regression line is omitted; text labels in the replot can overlap at close points. Human visual signoff remains pending.

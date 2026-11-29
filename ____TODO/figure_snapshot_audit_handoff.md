@@ -1,11 +1,105 @@
 # Handoff: extend the source/snapshot audit to figures
 
-Status on 2026-11-28: **figure snapshot audit not yet started as a systematic
-project-wide pass**. The table/matrix audit is documented in
+## 2026-11-28 Barks/Kochiyama follow-up
+
+Barks Figures 4A and 5A now contain all 52 source upper +1 SD cap readings per
+panel and rerun replots. A 200-ppi source-image pass corrected one additional
+4A mean (western temporal GM left) and 33 adult-only 5A means, then rebuilt
+their item CSVs/public TSVs and derived aggregates. Tiny raster bars remain
+approximate and still need independent human review. The old Barks README
+claim that every aggregate agreed with the later DeCasien data within ±1.8%
+was corrected: DeCasien has 33 individual records, not the same complete
+cohorts as the Barks figures. A reproducible cross-item CSV checks their
+available means and confirms all 33 specimen whole-brain values against Barks
+Table 1 within 0.05 cc. No merge was rerun.
+
+Kochiyama Figure 3A and 3B now include 39 and 12 upper SD caps extracted from
+the main PDF vectors; Extended Data Figure 4 includes 39 upper caps from its
+220-ppi raster. Their item readers, public outputs and replots were updated.
+The `Oc SM` supplementary replot axis lower bound was corrected to 0.9.
+Cross-item checks show the 13 main-figure MH SD lengths agree with caption CVs
+within 0.0005 relative units, Figure 3B cerebellar L+R ratios agree with
+Figure 3A within 0.0059, and supplementary means differ from Figure 3A by at
+most 0.02. Human visual signoff remains pending for all 125 rows.
+
+Current ledger source-comparison counts are **59 complete at extracted scope**,
+**53 partial**, and **13 excluded/other workflow**. The numeric replot count
+remains 63; this follow-up updated five existing replots.
+
+## 2026-11-28 continuation: 125-row batch
+
+The ledger now classifies all 125 discovery rows and contains 63 same-stem
+`_replot.R`/PNG pairs, covering every currently classified live numeric figure
+item (including the deposited-data Baldoni item and three printed forest
+plots). This continuation added 42 pairs after the 21-pair first batch; each
+new script was run from the item CSV and its PNG inspected against the original
+source at the documented scope. The 62 rows without a replot are explicitly
+classified as printed text/endpoints, legends, qualitative/diagram material,
+contour summaries, a cladogram, or inactive/table exclusions. The ledger holds
+the per-item command, source locator, omissions and next action. There are no
+remaining provisional `live figure-derived` classifications.
+
+Assistant source comparison was **complete at the extracted scope for 58 rows**,
+**partial for 54**, with **13 excluded or assigned to the separate table
+workflow**. These are distinct from replot runs. All **125 human visual
+signoffs remain pending**. In particular, a broad shape
+match on dense plots does not close marker-by-marker calibration or label
+reconciliation; the ledger records those actions. The `candidate on disk`
+source label now remains only for the 13 excluded/other-workflow rows. Seven
+previously missing local papers were found as online primary sources; their
+printed outcomes were checked without adding PDFs to the repository, and the
+source links are in the ledger.
+
+Two targeted source-to-snapshot corrections have been made across the two
+batches: Barks Figure 4A (four frontal-GM assignments, prior batch) and
+Kochiyama Figure 3B (11 of 12 cerebellar bar means, this continuation). The
+active item readers regenerated the affected CSV/public TSV outputs; their
+README and ledger entries describe the data differences. The inactive
+Kochiyama Figure 3 composite is preserved as a historical duplicate and is
+explicitly distinguished from the corrected active 3A/3B snapshots.
+
+Next work at that stage was the 54 partial source checks, especially independent coordinate
+or endpoint reconciliation on dense numeric figures, plus the 13 excluded
+rows in their existing table/author-data workflows as appropriate. Keep the human
+signoff column untouched until a human compares the source and snapshot.
+
+## Historical discovery baseline (superseded by the continuation above)
+
+Initial status on 2026-11-28: **figure snapshot audit had not yet started as a
+systematic project-wide pass**. The table/matrix audit is documented in
 `table_snapshot_layout_handoff.md`; it deliberately excluded figure and prose
 snapshots. Existing figure replots are a separate, partly completed backfill in
 `figure_replots_handoff.md`. Do not carry table audit statuses or human visual
 signoff over to figures.
+
+## Progress on 2026-11-28
+
+The discovery ledger is now `figure_snapshot_audit_ledger.csv`, rebuilt with
+`python3 ____TODO/build_figure_snapshot_audit_ledger.py`. It combines the 112
+figure-named snapshot candidates with 13 additional registry-identified
+snapshots, for 125 rows. Classification remains provisional outside the first
+batch: 12 rows are flagged as figure-adjacent or author-supplied tables, 14 as
+caption/legend text, two as figure diagrams/annotations, and 90 as
+figure-derived numeric candidates (seven reviewed in the first batch). Two
+are qualitative, one mixes figure and prose values, and four need source
+classification. No duplicate/archived snapshot was identified by this scan.
+A source-file candidate is on disk for 117 rows; eight require
+a wider source search. These are discovery counts, not completed comparisons.
+
+First priority batch: Barks Figures 4A/5A, Itoh Figure 2, Babushina Figure 1,
+Bartlett Figure 5, and Koay Figures 6/7. The Barks Figure 4A frontal-GM
+species/hemisphere reversal was confirmed on the source and corrected at the
+existing eye-reading precision. Its item CSV and public TSV were regenerated,
+and the differences are recorded in the ledger and item README. The companion
+Figure 5A now has a run and inspected replot. Itoh, Babushina and Bartlett have
+assistant comparisons at their extracted scope; Koay and Barks Figure 5A retain
+point-level source checks. All seven human visual signoffs remain pending.
+
+The ledger has separate columns for classification, source availability and
+locator, source/snapshot comparison, replot review, correction, output diff,
+human signoff, and next action. The rebuild script retains those review fields
+when discovery is refreshed. Do not read a `candidate on disk` source label or
+`live figure-derived (provisional)` class as a confirmed source match.
 
 ## Objective and boundary
 

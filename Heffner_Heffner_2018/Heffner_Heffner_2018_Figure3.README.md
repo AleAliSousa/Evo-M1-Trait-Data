@@ -1,5 +1,7 @@
 # Heffner & Heffner (2018) — Figure 3
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla Heffner_Heffner_2018/Heffner_Heffner_2018_Figure3_replot.R` from the repository root. It reads the 22-row item CSV and saves `Heffner_Heffner_2018_Figure3_replot.png`. The assistant checked the log-log axes, isolated human point, large-field cluster and overall marker shape against PDF p. 5. The source fit line is omitted; close text labels overlap in this simple replot. The separate printed-text versus chinchilla-point ambiguity remains as documented below. Human visual signoff is pending.
+
 Heffner, H. E., & Heffner, R. S. (2018). The evolution of mammalian hearing. *AIP Conference Proceedings*, 1965(1), 130001. https://doi.org/10.1063/1.5038516
 
 **Item:** `Heffner_Heffner_2018_Figure3` · **Item encoded:** `10.1063%2F1.5038516_Figure3` · **Public TSV:** `__Public/comparative-data/10.1063%2F1.5038516_Figure3.tsv`

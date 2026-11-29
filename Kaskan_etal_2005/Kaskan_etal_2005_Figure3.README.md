@@ -1,5 +1,7 @@
 # Kaskan et al. 2005 — Figure 3 (digitized), visual cortical scaling in nocturnal/diurnal species
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla Kaskan_etal_2005/Kaskan_etal_2005_Figure3_replot.R` from the repository root. It reads the extracted item CSV and writes `Kaskan_etal_2005_Figure3_replot.png`. The assistant compared both log-value panels, nocturnal/diurnal symbols, axis directions and point-cloud shape with PDF p. 5. Published regression lines and source text arrows are omitted. Source-to-snapshot identities and dense individual markers remain for independent checking; human visual signoff is pending.
+
 Kaskan PM, Franco ECS, Yamada ES, Silveira LCL, Darlington RB, Finlay BL (2005). *Peripheral
 variability and central constancy in mammalian visual system evolution.* Proc R Soc Lond B
 272:91–100. doi:10.1098/rspb.2004.2925.

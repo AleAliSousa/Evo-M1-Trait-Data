@@ -129,3 +129,9 @@ Run clean with `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript --vanilla Babushina_
 
 Data dictionary: `reference_tables/Babushina_etal_1991_Figure3_definitions.csv`. Registry update
 proposal: `Babushina_etal_1991_Figure3_registry_row.xlsx`.
+
+## Figure snapshot audit and replot (2026-11-28; assistant check)
+
+Run `Rscript --vanilla Babushina_etal_1991/Babushina_etal_1991_Figure3_replot.R` from the repository root. The base-R script reads `Babushina_etal_1991_Figure3.csv` directly and saves `Babushina_etal_1991_Figure3_replot.png`. It plots 13 filled water markers and 11 open air markers on the printed log10-kHz and dB re 1 µW/cm² axes. The source's drawn curves are omitted; no error bars were printed.
+
+Assistant compared Figure 3 on printed p. 912/PDF p. 5, the existing digitisation overlay, snapshot, and new PNG. Medium/marker assignments, source order, first/middle/last and extreme points, axes and broad trough shapes agree at the documented reading precision. No snapshot or analysis values changed. Human visual signoff remains pending.

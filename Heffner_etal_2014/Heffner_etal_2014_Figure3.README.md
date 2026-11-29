@@ -1,5 +1,7 @@
 # Heffner et al. (2014) — Figure 3 (digitised), alpaca audiogram
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla Heffner_etal_2014/Heffner_etal_2014_Figure3_replot.R` from the repository root. It reads the item CSV and saves `Heffner_etal_2014_Figure3_replot.png`. The assistant checked the A/B/C letter series, source mean curve, log frequency axis and 0/60-dB guides against PDF p. 6 (printed p. 782). Letter offsets are simplified. The source's 20-versus-22.5-kHz tick ambiguity is retained as documented below; no value was altered to resolve it. Human visual signoff remains pending.
+
 Heffner, R. S., Koay, G., & Heffner, H. E. (2014). *Hearing in alpacas (Vicugna pacos):
 Audiogram, localization acuity, and use of binaural locus cues.* J. Acoust. Soc. Am.
 135, 778–788. https://doi.org/10.1121/1.4861344

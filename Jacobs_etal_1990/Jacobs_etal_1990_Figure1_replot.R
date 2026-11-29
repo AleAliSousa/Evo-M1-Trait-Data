@@ -1,0 +1,28 @@
+# Four source panels: two vole species crossed with absolute/relative volume.
+args <- commandArgs(trailingOnly = FALSE)
+script <- sub('^--file=', '', args[grep('^--file=', args)][1])
+folder <- dirname(normalizePath(script))
+item <- 'Jacobs_etal_1990_Figure1'
+d <- read.csv(file.path(folder, paste0(item, '.csv')), check.names = FALSE)
+png(file.path(folder, paste0(item, '_replot.png')), width = 1000, height = 1000, res = 150)
+par(mfrow = c(2, 2), mar = c(4, 4, 2, 1))
+species <- c('Meadow Vole', 'Pine Vole')
+for (s in species) for (measure in c('absolute', 'relative')) {
+  x <- d[d$figure_species_label == s, ]
+  x <- x[match(c('Male', 'Female'), x$sex), ]
+  if (measure == 'absolute') {
+    y <- x$hippocampus_volume_estimate_mm3
+    se <- x$hippocampus_volume_SE_estimate_mm3
+    lim <- c(20, 40); lab <- 'Hippocampal volume (mm³)'
+  } else {
+    y <- x$relative_axis_mean_estimate
+    se <- x$relative_axis_SE_estimate
+    lim <- c(0.04, 0.06); lab <- 'Relative volume (printed axis ×100)'
+  }
+  plot(1:2, y, xlim = c(0.5, 2.5), ylim = lim, xaxt = 'n', pch = 19,
+       xlab = '', ylab = lab, main = paste(s, measure))
+  axis(1, at = 1:2, labels = c('Male', 'Female'))
+  lines(1:2, y)
+  arrows(1:2, y - se, 1:2, y + se, angle = 90, code = 3, length = 0.06)
+}
+dev.off()

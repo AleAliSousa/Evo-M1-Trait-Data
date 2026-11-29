@@ -41,6 +41,8 @@ Three independent derivations of NT/EH relative volume (MH = 1.0 by construction
 - `NT_rel`: Neanderthal relative volume.
 - `EH_rel`: early Homo sapiens relative volume.
 - `MH_rel`: modern Homo sapiens relative volume, fixed to 1.0.
+- `NT_upper_1SD_rel`, `EH_upper_1SD_rel`, `MH_upper_1SD_rel`: plotted
+  upper whisker cap positions; source caption identifies SD.
 - `source`: source paper key.
 - `note`: extraction note.
 
@@ -53,6 +55,7 @@ Three independent derivations of NT/EH relative volume (MH = 1.0 by construction
 - `Group`: expanded group label.
 - `Hemisphere`: Left or Right.
 - `Volume_cc`: digitized volume in cubic centimeters.
+- `Upper_1SD_cc`: plotted upper whisker cap in cubic centimeters.
 - `source`: source paper key.
 - `note`: extraction note.
 

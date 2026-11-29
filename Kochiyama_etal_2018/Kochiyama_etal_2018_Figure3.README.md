@@ -1,5 +1,7 @@
 # Kochiyama_etal_2018_Figure3
 
+**Audit correction (2026-11-28):** This README's older file table is stale. `Kochiyama_etal_2018_Figure3_snapshot.csv` is an inactive composite of the plotted Figure 3A and 3B digitizations, not the legend transcription. Its A rows equal `Kochiyama_etal_2018_Figure3A_snapshot.csv` and its B rows equal `Kochiyama_etal_2018_Figure3B_snapshot.csv`; no `Figure3.R` or `Figure3.csv` exists. The active plotted items are Figure3A and Figure3B. The printed legend is stored separately as `Kochiyama_etal_2018_Figure3legend_snapshot.csv` and built by `Kochiyama_etal_2018_Figure3legend.R`. Source comparison and replots should use those live items; this composite is excluded from the figure audit denominator. Human visual signoff remains pending.
+
 ## Source
 
 PDF: `Kochiyama-2018-Reconstructing the Neanderthal.pdf`

@@ -103,3 +103,7 @@ Generated from `reference_tables/Heffner_etal_2014_errata.csv` by `_tools/datase
 
 1 recorded, 1 open (proposed), 0 confirmed, 0 withdrawn.
 <!-- errata:end -->
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Heffner_etal_2014/Heffner_etal_2014_Figures10-11_replot.R`. The script reads `Heffner_etal_2014_Figures10-11.csv` directly and writes `Heffner_etal_2014_Figures10-11_replot.png` beside it. Assistant inspection against the original source (PDF page 10–11): The two vertical panels retain the source Figure 10 linear 0–35 degree scale and Figure 11 log interaural-distance scale, with both-cue names left and one-cue names right. Close names overlap in the simplified display. Reconcile species labels and both scale positions, including shared ticks. **Human visual signoff: pending.**

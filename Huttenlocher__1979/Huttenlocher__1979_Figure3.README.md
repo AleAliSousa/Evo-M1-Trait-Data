@@ -81,3 +81,7 @@ Methods state human), resolved to *Homo sapiens* through `_keys/General/species_
 
 <!-- errata:begin -->
 <!-- errata:end -->
+
+## Figure audit replot (2026-11-28)
+
+Run from the repository root: `Rscript --vanilla Huttenlocher__1979/Huttenlocher__1979_Figure3_replot.R`. The script reads `Huttenlocher__1979_Figure3.csv` directly and writes `Huttenlocher__1979_Figure3_replot.png` beside it. Assistant inspection against source Figure 3 (PDF page 5): 22 filled circles on the three-segment broken age axis; the childhood peak and older-age decline agree with the source. The source hand-drawn trend is omitted. No numerical uncertainty endpoints were extracted. The axis segments are drawn at separate display positions, preserving source order and within-segment scale; distances across breaks are presentation-only. Exact point/endpoint reconciliation remains pending. **Human visual signoff: pending.**

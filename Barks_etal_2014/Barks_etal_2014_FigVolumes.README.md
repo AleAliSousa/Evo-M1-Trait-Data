@@ -10,6 +10,8 @@ files capture those bar values so they can be compared to the DeCasien-compiled 
 
 Each has one row per species (*Gorilla beringei*, *Gorilla gorilla*) with:
 - the 26 raw bars in cm³ (`<Region>_<Hemisphere>_cm3`), exactly as plotted; plus
+- 26 matched upper +1 SD cap coordinates (`*_plus1SD_upper_cm3`), extracted in
+  the follow-up source-image pass; plus
 - whole-structure aggregates in mm³ (cm³ × 1000) matching the DeCasien/`viaDeCasien` columns:
   `Cerebellum` = CerebellumHem_L + _R + Vermis; `Neocortex_GMWM` = Σ(Frontal/Temporal/ParOcc GM+WM,
   L+R); `Neocortex_GM` = Σ(those GM only, L+R); `Striatum`/`Hippocampus`/`Amygdala`/`Insula` = L+R;
@@ -21,12 +23,26 @@ roughly **±1 cm³** on the large bars and proportionally more on the small ones
 ~1 cm³). They are approximations, not measured data. For publication-grade numbers, re-extract with a
 plot digitizer (e.g. WebPlotDigitizer) on the high-resolution figure and replace these.
 
-## Validation
-Fig 4A aggregates reproduce the DeCasien-compiled `Barks_etal_2014_viaDeCasien` values within
-**±1.8%** for every structure (Cerebellum +0.8/−0.8%, Neocortex GM+WM −1.1/−1.8%, Striatum +0.5/−0.2%,
-Hippocampus +1.0/−0.7%, Amygdala +0.2/−1.0%, Insula −0.6/+0.3%). This confirms (a) the digitization is
-sound and (b) DeCasien's Barks values = Fig 4A (all subjects), summed across hemispheres. Fig 5A
-(adults only) is provided as the alternative subject set; it has no `viaDeCasien` counterpart.
+## Cross-item validation (updated 2026-11-28)
+
+Run `python3 Barks_etal_2014/Barks_etal_2014_internal_check.py` from the repository root.
+The 28 structure comparisons are in `Barks_etal_2014_internal_check.csv`.
+All 33 `viaDeCasien` individual whole-brain volumes match the corresponding Barks
+Table 1 specimen within 0.05 cm³ after mm³-to-cm³ conversion. This checks the
+specimen crosswalk, not the regional-figure digitization. The later DeCasien &
+Higham 2019 supplement contains 14 mountain and 16 western individual regional
+records, versus 15 and 18 in Barks Figure 4A. Figure 5A includes seven mountain
+adults and the 18 western gorillas; seven of the 14 recovered mountain records
+meet the paper's adult criterion. Therefore the supplement's means are a useful
+internal comparison, not an exact equality constraint on either figure.
+
+The old ±1.8%-for-every-structure claim was incorrect. After the current source
+corrections, Figure 4A aggregate differences from available `viaDeCasien` means
+range from −1.3% to +1.0% for mountain gorillas and −5.2% to +5.4% for western
+gorillas; Figure 5A ranges from −1.3% to +15.5% and −7.7% to +13.9%, respectively.
+The largest percentages involve small amygdala/insula volumes, where a single
+source-image pixel or an omitted specimen matters relatively more. No figure
+value was adjusted to match the later supplement.
 
 ## Wired into the merge (2026-06-30)
 **Fig 4A is now the merge source for Barks's regional volumes**, replacing `Barks_etal_2014_viaDeCasien`.
@@ -56,23 +72,89 @@ all-subject cohort; derived `_mm3` aggregates are excluded. Column labels are
 lightly reformatted, and `Claustrum` is displayed as `Claustrum area` to match
 the source's anatomical wording without changing the table.
 
-Panel B proportional volumes and significance marks are omitted. The source
-caption identifies the upper error bars as +1 SD, but those endpoints are not
-in the extracted table, so they are explicitly omitted rather than reconstructed.
-Figure 5A (adults only) is outside this pilot item.
+Panel B proportional volumes and significance marks are omitted. This pilot
+originally omitted +1 SD endpoints; the follow-up below adds them to both
+Figure 4A and Figure 5A. Figure 5A (adults only) was outside the pilot.
 
 Codex ran the script in clean R sessions with `Rscript --vanilla` and `source()`
 and visually compared its PNG with Figure 4A on PDF p.7. All categories and the
 broad regional pattern are present, with readable labels. This is AI review,
 not human visual signoff or a validation of exact digitised values.
 
-**Open source-review flag:** in the source image, frontal GM left appears
-slightly higher for G. gorilla than G. beringei, and frontal GM right shows the
-opposite. The CSV has left = 31 versus 30.5 cm³ and right = 30 versus 31 cm³
-(G. beringei versus G. gorilla), reversing those small within-pair contrasts.
-These differences are of the order of the documented eye-reading precision;
-this visual check does not establish corrected values. Next action: inspect
-and independently re-digitise the four frontal-GM bar tops and verify species
-and hemisphere assignments against the high-resolution source. Keep the broader
-re-digitisation recommendation above active. No measurements, snapshots,
-aggregates, or merge inputs were changed for this replot.
+## Figure snapshot audit (2026-11-28; assistant check)
+
+Figure 4A on printed/PDF p. 7 was independently checked at 300 dpi against the
+caption and the four frontal-GM bar tops. The caption identifies the light bars
+as *G. beringei* and the dark bars as *G. gorilla*; categories are left then
+right hemisphere. Reading the tops against the linear 0–45 cm³ axis confirms
+left: light about 30.5, dark about 31; right: light about 31, dark about 30.
+The frozen snapshot had these four species/hemisphere assignments reversed.
+The values remain approximate eye readings at the existing 0.5 cm³ precision.
+
+The four raw cells were corrected in `Barks_etal_2014_Fig4A_snapshot.csv`.
+The matching neocortex GM and GM+WM sums were updated by ±500 mm³ so each
+still equals the sum of its raw bars. No other snapshot values changed. Ran:
+
+```sh
+Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig4A.R
+Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig4A_replot.R
+```
+
+Compared with saved pre-edit outputs, the regenerated item CSV and DOI-coded
+public TSV differ only in `Frontal_GM_L_cm3`, `Frontal_GM_R_cm3`,
+`Neocortex_GM_mm3`, and `Neocortex_GMWM_mm3` for each species. *G. beringei*
+neocortex GM and GM+WM increased 500 mm³ each; *G. gorilla* decreased 500 mm³
+each. The PNG now shows the same pairwise direction as the source. Figure 4B,
+significance marks, and +1 SD endpoints remain outside the extraction/replot.
+The follow-up below checks all 52 bar positions from the source image. This
+targeted correction was not human visual signoff.
+
+### Figure 5A adult-cohort replot
+
+Ran `Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig5A_replot.R`.
+The standalone base-R script reads `Barks_etal_2014_Fig5A.csv` and saves
+`Barks_etal_2014_Fig5A_replot.png`. Assistant comparison with Figure 5A on
+printed/PDF p. 8 found the adult-cohort category order, light/dark species
+series, broad bar heights, and linear 0–45 cm³ axis consistent. The replot
+omitted Figure 5B proportional volumes, significance marks, and the source's
++1 SD endpoints at that stage. The updated replot below adds the endpoints.
+This initial shape review was not human visual signoff.
+
+## Follow-up source bar audit and replots (2026-11-28; assistant check)
+
+The PDF embeds Figures 4 and 5 as 200-ppi grayscale images. The assistant
+inspected the original image objects and calibrated the 0–45 cm³ axes, then
+recorded all 52 bar tops and 52 upper whisker caps per panel. Evidence with
+source bar order, species, pixel positions, prior and applied means, and upper
+endpoints is in `reference_tables/Barks_etal_2014_Fig4A_source_barcheck.csv`
+and `reference_tables/Barks_etal_2014_Fig5A_source_barcheck.csv`. The caption
+defines each upper endpoint as mean +1 SD. Values remain approximate: large
+bars/caps are rounded to 0.5 cm³, small bars/caps to 0.1 cm³. The small bars
+are especially sensitive to raster pixels and require human review.
+
+Figure 5A's prior replot showed clear misplaced means. The source-image pass
+changed 33 of its 52 means, including western frontal WM left 24→21.5,
+mountain frontal WM right 21.5→24, and mountain parietal/occipital GM right
+33.5→30 cm³. Its eight aggregate columns were recomputed from the raw bars.
+Figure 4A retained its prior frontal-GM correction and changed one additional
+clear bar, western temporal GM left 15→14 cm³; western neocortex GM and GM+WM
+aggregates consequently decreased 1,000 mm³. The snapshots now include a
+same-bar `_plus1SD_upper_cm3` column for each raw bar. These are upper cap
+coordinates, not an invented symmetric interval or a second dataset.
+
+Ran from the repository root:
+
+```sh
+Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig4A.R
+Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig5A.R
+Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig4A_replot.R
+Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig5A_replot.R
+python3 Barks_etal_2014/Barks_etal_2014_internal_check.py
+```
+
+The regenerated item CSVs and public TSVs carry the revised means and upper
+caps; the standalone replots read the item CSVs and show only upper +1 SD
+whiskers. Their bar order, series direction and error-cap pattern were checked
+against PDF pp. 7–8. Proportional panels B and significance symbols remain
+omitted. Assistant source checks and internal arithmetic are recorded here;
+human visual signoff remains pending.

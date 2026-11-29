@@ -1,5 +1,7 @@
 # Koay, Bitter, Heffner & Heffner (2002) — Figure 3
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla Koay_etal_2002/Koay_etal_2002_Figure3_replot.R` from the repository root. It reads the extracted item CSV and saves `Koay_etal_2002_Figure3_replot.png`. The assistant compared the thick behavioral curve, thin inferior-colliculus marker series, log frequency axis and high-frequency rise against PDF p. 6 (printed p. 101). Behavioral curve vertices remain inferred line positions, not printed symbols. Source leader text is replaced by a legend; human visual signoff remains pending.
+
 **Source paper.** Koay, G., Bitter, K. S., Heffner, H. E., & Heffner, R. S. (2002). Hearing in American leaf-nosed bats. I: *Phyllostomus hastatus*. *Hearing Research*, 171, 96–102. https://doi.org/10.1016/s0378-5955(02)00458-6
 
 **The item is a figure, not a table.** Figure 3 (journal p. 101) carries **two series on one pair of axes**: the paper's own **behavioural audiogram** of *Phyllostomus hastatus* (mean 50 % detection thresholds, drawn as a thick line) and **multi-unit inferior-colliculus thresholds** (thin line with markers). Neither series is tabulated in the paper.

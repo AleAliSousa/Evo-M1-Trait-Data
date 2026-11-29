@@ -1,5 +1,7 @@
 # Wenstrup (1984) — Figure 8
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla Wenstrup__1984/Wenstrup__1984_Figure8_replot.R` from the repository root. It reads the 64-row item CSV and saves `Wenstrup__1984_Figure8_replot.png`. The assistant compared the three stacked audiograms, shared logarithmic frequency scale, separate Eptesicus dashed open-circle curve and high-frequency dips against PDF p. 10 (printed p. 99). Horizontal echolocation-band bars and source panel lettering are omitted; many solid-line vertices are inferred rather than resolved dots. Human visual signoff remains pending.
+
 **Source paper.** Wenstrup, J. J. (1984). Auditory sensitivity in the fish-catching bat, *Noctilio leporinus*. *Journal of Comparative Physiology A*, 155, 91–101. https://doi.org/10.1007/BF00610934
 
 **The item is a figure, not a table.** Figure 8 (journal p. 99) stacks **three behavioural audiograms** on one shared logarithmic frequency axis: *Rhinolophus ferrumequinum*, *Eptesicus fuscus* and *Noctilio leporinus*. None of the three is tabulated in the paper. The **caption names no sources**; the attributions below come from the Results text on the same page ("Behavioral audiograms of other bats").

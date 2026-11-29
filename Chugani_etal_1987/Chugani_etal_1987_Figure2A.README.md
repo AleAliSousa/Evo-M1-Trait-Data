@@ -1,5 +1,7 @@
 # Chugani et al. (1987) — Figure 2A (digitised), lCMRGlc vs age
 
+**Replot check (2026-11-28):** Run `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A_replot.R` from the repository root. It reads the item CSV and saves `Chugani_etal_1987_Figure2A_replot.png`. The assistant compared panel A's four cortical symbol series, 0–72 µmol/min/100 g axis, childhood peak and separate adult category with PDF p. 6 (printed p. 492). The source encodes adult SEM by symbol size; marker sizes were not extracted, so the replot uses uniform symbols. Unresolved/overlapped source markers and human visual signoff remain open.
+
 Chugani, H. T., Phelps, M. E., & Mazziotta, J. C. (1987). *Positron emission tomography study of
 human brain functional development.* Annals of Neurology, 22(4), 487-497.
 https://doi.org/10.1002/ana.410220408

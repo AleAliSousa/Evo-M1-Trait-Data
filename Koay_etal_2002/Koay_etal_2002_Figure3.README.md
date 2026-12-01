@@ -35,3 +35,11 @@ The registry has this item as **primary**, which is right for the behavioural se
 | `reference_tables/…_definitions.csv` | data dictionary (10-col schema) |
 
 Public TSV: `__Public/comparative-data/10.1016%2Fs0378-5955(02)00458-6_Figure3.tsv`.
+
+## Source audit continuation (2026-11-30; Koay_etal_2002_Figure3)
+
+Inspected all26 source-coordinate positions on native image:14 inferred behavioral vertices and12 inferior-colliculus markers. Curve identity, log frequency and all dB ticks/60-dB guide agree at extracted precision.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

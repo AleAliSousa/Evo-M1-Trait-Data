@@ -17,7 +17,7 @@ for(i in seq_len(nrow(d))){
   rect(x-.075,0,x+.075,d$mean_threshold_uA_approx[i],col=colors[d$series_order[i]],border='black')
   if(!is.na(d$upper_sem_endpoint_uA_approx[i])){
     segments(x,d$mean_threshold_uA_approx[i],x,d$upper_sem_endpoint_uA_approx[i])
-    segments(x-.035,d$upper_sem_endpoint_uA_approx[i],x+.035,d$upper_sem_endpoint_uA_approx[i])
+    # Source error bars are uncapped vertical stems.
   }
 }
 legend('topright',legend=c('forelimb','trunk','hindlimb','eye movement','combined movements'),

@@ -1,0 +1,19 @@
+{
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/4246958/bin/pnas.1323099111.sapp.pdf",
+  "retrieved_date": "2026-11-30",
+  "method": "official PMC browser asset after user authorized access check; new navigation delivered PDF without interactive CAPTCHA",
+  "bytes": 296709,
+  "sha256": "4ba285da20f78ad316d6c88961927641bafe615d585b3bc653daaf821a0a51b9",
+  "pdf_pages": 15,
+  "figure_pdf_page": 3,
+  "child_visible_glyphs": {
+    "b": 28,
+    "c": 19
+  },
+  "scope": "Independent later-paper reference; not added to registry or substituted into 1987 item data; count is visible glyphs, not asserted regional sample size",
+  "human_visual_signoff": "pending",
+  "native_image_sha256": {
+    "S1-001.png": "2a6feac6453522ad8496501ef7966480c1f64c495b7fb5c801fe14af5be627a7",
+    "S1-002.png": "04c8919beaf11ed332b63b138af9c304990c19ffa16c2aa238d93f8fe2820f0d"
+  }
+}

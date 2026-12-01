@@ -1,5 +1,101 @@
 # Heffner_etal_2007_Figure6
 
+## B/C and thesis source follow-up (2026-12-01; current)
+
+Retrieved primary NLM catalog 8916568 summary via E-utilities. It confirms the serial starts with the 7th1984 meeting and carries ISSN0742-3152, but gives no item-level1992 holdings or groundhog abstract body. Preserved the metadata response, keeping bibliographic identity distinct from volume access.
+
+No historical 90.2-degree retinal-width statement recovered. The abstract 146/printed-page51 inference remains an acquisition locator, not numerical verification. The separate 2026 primary 90.5-degree result remains separate.
+
+No scientific value changed; the specific1992 abstract/retinal-annotation route remains active.
+
+Remaining: Primary numerical provenance of historical groundhog 90.2 degrees remains unverified. The recovered online 1992 entries contain no abstract bodies.
+
+Next: Seek1992 ARO abstract 146, likely printed page51 (inference from neighboring matched CV entries), and inspect whether it states retinal width. Library/author scan still required; retain90.2 as unverified and 2026 90.5 separately. Human signoff pending. **Human scientific/visual signoffs remain pending.**
+
+Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
+
+## Unmatched-point and source follow-up (2026-12-01; current)
+
+Queried HathiTrust by OCLC10319377 (HTTP200, no item/record returned) and corrected OpenLibrary oclc query (HTTP200, no record). Internet Archive’s exact association-name metadata query returned six unrelated records; title:otolaryngology/year1992 returned15 clinical-journal items rather than the ARO book. A broader midwinter query had242 hits with only50 returned and is not an exhaustive no-match. These are bounded discovery results, not proof that the1992 volume is unavailable.
+
+No1992 Conesa abstract body or historical retinal-width statement was retrieved. The143/50 and146/51 locator inference and the1991 hearing-abstract distinction remain intact.
+
+No90.2-degree value changed; no newer90.5-degree observation substituted. Added catalog/archive response evidence.
+
+Remaining: Primary numerical provenance of historical groundhog 90.2 degrees remains unverified. The recovered online 1992 entries contain no abstract bodies.
+
+Next: Seek1992 ARO abstract146, likely printed page51 (inference from neighboring matched CV entries), and inspect whether it states retinal width. Library/author scan still required; retain90.2 as unverified and2026 90.5 separately. Human signoff pending. **Human scientific and visual signoffs remain pending.**
+
+See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
+
+## PET supplement and source follow-up (2026-11-30; current)
+
+Cross-checked the two authors’ official Toledo CVs. The same1992 chinchilla abstract is cited as50 in Rickye’s CV and143 in Henry’s; the groundhog entry is51 in Rickye’s CV versus146 in the2007 bibliography. This supports an abstract-number versus printed-page explanation, but the1992 groundhog abstract body remains unavailable.
+
+Inspected the actual local Conesa et al. 1991 scan: abstract 83, printed page 24, PDF page 2. This is a hearing/audiogram abstract, with no retinal field-width statement; it is a different item from the 1992 localization abstract. The 2007 vector Figure 6 explicitly keys numeral 7 to groundhog; corrected the reader’s old claim that the plot points are unlabelled. The 2007 caption’s auditory citation alone does not establish primary provenance of its visual-width coordinate.
+
+Recorded the dual-CV locator inference; no retinal-width value changed. Historical90.2 degrees remains unverified.
+
+Remaining: Primary numerical provenance of historical groundhog 90.2 degrees remains unverified. The recovered online 1992 entries contain no abstract bodies.
+
+Next: Seek1992 ARO abstract146, likely printed page51 (inference from neighboring matched CV entries), and inspect whether it states retinal width. Library/author scan still required; retain90.2 as unverified and2026 90.5 separately. Human signoff pending. **All human signoffs remain pending.**
+
+Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
+
+## ARO trail and further source leads (2026-11-30; latest pass)
+
+Followed the old ARO archive beyond the current WordPress index. Wayback preserved two 1992 entries (035 and 470), both explicitly metadata-only with abstract bodies unavailable before 1994. The candidate 146 page, 051/51 variants and year index were not recovered; two CDX requests timed out and were not treated as no-matches. NLM catalog record 8916568 identifies the serial (ISSN 0742-3152; OCLC 10319377) and its former AbstractArchives site. Browser navigation confirmed that legacy site is no longer configured.
+
+Inspected the actual local Conesa et al. 1991 scan: abstract 83, printed page 24, PDF page 2. This is a hearing/audiogram abstract, with no retinal field-width statement; it is a different item from the 1992 localization abstract. The 2007 vector Figure 6 explicitly keys numeral 7 to groundhog; corrected the reader’s old claim that the plot points are unlabelled. The 2007 caption’s auditory citation alone does not establish primary provenance of its visual-width coordinate.
+
+No scientific value changed. Historical 90.2 degrees stays unverified/secondary, and 2026 Table 2’s 90.5 degrees remains a separate observation. Deposited a source-trail evidence table and archive-limit metadata.
+
+Remaining: Primary numerical provenance of historical groundhog 90.2 degrees remains unverified. The recovered online 1992 entries contain no abstract bodies.
+
+Next: Acquire a scan from the 1992 15th ARO Midwinter abstract book, using the Conesa/Koay/R. S. Heffner title and both locators (146 in the 2007 reference; page 51 in the author CV). Use NLM serial 8916568 / OCLC 10319377 / ISSN 0742-3152 for library discovery; specific 1992 volume holdings are not yet confirmed. Check whether the abstract actually gives retinal width. If it reports localization only, pursue original retinal annotations or a hydrated Bath compilation. Do not repeat the metadata-only archive as if it contains the abstract. **Human visual signoff remains pending.**
+
+Evidence: `reference_tables/Heffner_etal_2007_Figure6_ARO_source_trail.csv` and `_ARO_archive_limit_evidence.json`. The private 1991 library scan was inspected in place and not redistributed. The reader header now describes the keyed figure correctly; outputs are unchanged.
+
+Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
+
+## Six-gap source follow-up (2026-11-30; latest pass)
+
+Traced the 2007 reference to Conesa, Koay & R. S. Heffner (1992), Sound localization in a large rodent, Marmota monax, ARO volume 15, locator 146. The author CV independently lists the same title at page 51; 146 may be an abstract number, but this was not verified. The current ARO archive page links back to 2003; its media search for 1992 returned an empty list. Neither result proves the 1992 book is unavailable elsewhere.
+
+Confirmed both candidate original Bath workbooks carry the dataless flag. The second (Meeting 23 July) also failed with TimeoutError/Errno 60 during a bounded read; no workbook contents were available. File Provider help exposed no materialize command. Rechecked the separate 2026 primary Table 2 value 90.5 degrees; no historical 90.2 statement found.
+
+Historical 90.2 degrees retained explicitly unverified and secondary. No numeric replacement, species change or source-year reassignment.
+
+Remaining: The original primary numeric provenance of the historical groundhog 90.2-degree width remains unverified.
+
+Next source: Inspect the 1992 ARO abstract book, volume 15, candidate abstract 146 / page 51, and/or a hydrated Bath compilation annotation. Confirm whether it reports retinal width, rather than localization alone. Keep the 2026 90.5-degree result separate. **Human visual signoff remains pending.**
+
+Archive trail: [2007 paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC2141540/), [author CV](https://www.utoledo.edu/al/psychology/pdfs/CV_RHeffner.pdf), [current ARO archive](https://aro.org/meetings/past-midwinter-meetings/). The CV is locator evidence only. The two locators may be abstract-number versus page conventions; the abstract itself must be inspected before assigning a retinal width.
+
+Search log and six-case results: `____TODO/figure_remaining6_source_attempts_2026-11-30.csv` and `____TODO/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
+
+## Remaining-eleven source correction pass (2026-11-30)
+
+Rechecked exact groundhog90.2 provenance searches and the located2026 primary90.5° table. Candidate original Bath workbooks were located, but the first cloud file timed out while reading; this is unavailable evidence, not a database no-match or a corrupt-workbook finding. No primary pre-2007 numeric statement for90.2 was recovered, and the newer value was not substituted.
+
+Remaining evidence gap: Historical groundhog90.2° provenance remains unverified. The2026 primary90.5° value belongs to a different publication; the cloud provenance workbook was unavailable in this session.
+
+Inspect a hydrated original compilation/source annotation or a primary pre-2007 record. Keep90.2 explicitly unverified/secondary; do not silently relabel2026 data as2007. Human visual signoff pending.
+
+Earlier capture/review history follows; this pass supersedes conflicting old counts, copying assumptions and methods.
+
+## Further source search and correction (2026-11-30)
+
+Located chinchilla144deg in original1994 Results p252, correcting the 1992b trail. Artibeus34deg (2001a p418) and Rousettus27deg (1999 p301) are also verified. Updated source notes in item CSV/TSV. Downloaded/rendered 2026 primary Table2 (DOI10.1007/s00359-026-01841-1, PDF12): groundhog90.5deg. Kept carried90.2 unchanged with discrepancy explicit.
+
+Remaining: Groundhog90.2deg provenance remains unverified; newly located primary2026Table2 gives90.5deg and cannot establish the older 2007 compilation value.
+
+Find a pre-2007 source-linked groundhog width or author annotation; decide the historical90.2 provenance independently of newer90.5. Keep secondary/discrepancy flags; human signoff pending.
+
+Output changes: `reference_tables/Heffner_etal_2007_Figure6_followup_output_diff.csv`. Command: `Rscript --vanilla Heffner_etal_2007/Heffner_etal_2007_Figure6.R`. This categorical/printed-endpoint item has no coordinate replot. No merge was run.
+
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
+
 ## Source
 Heffner, R. S., Koay, G., & Heffner, H. E. (2007). Sound-localization
 acuity and its relation to vision in large and small fruit-eating bats: I.
@@ -79,3 +175,11 @@ Degrees of horizontal visual angle.
   A follow-up pass could track down the original Marmota monax and
   Rousettus aegyptiacus FBV-width source papers to confirm those two values
   independently.
+
+## Source audit continuation (2026-11-30; Heffner_etal_2007_Figure6)
+
+The two own-paper widths remain 51/110°. Found Artibeus 34° in the original 2001a PDF p.8 (printed418) and Rousettus 27° in the original 1999 PDF p.5 (printed301). Chinchilla144° and groundhog90.2° still lack independently located primary numeric statements.
+
+Still unresolved: Two carried-forward comparison widths (chinchilla144°, groundhog90.2°) remain unverified primary values; this2007paper does not print them. Locate the original chinchilla/groundhog retinal-width measurements or a source-linked numeric table; keep these two rows explicitly secondary/unverified. Human visual signoff pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

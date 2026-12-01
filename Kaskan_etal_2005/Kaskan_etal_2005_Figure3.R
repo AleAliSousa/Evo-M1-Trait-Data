@@ -7,8 +7,8 @@
 ##
 ## Figure 3 (printed p. 94) is the only place the paper publishes
 ## species-level V1 and total-visual-cortex areas: as plotted points. The
-## values of this item are therefore DIGITISED COORDINATES, carrying an
-## estimated +-0.05-0.1 log10-unit uncertainty, and the capture resolved
+## values are DIGITISED COORDINATES,
+## calibrated from reviewed original PDF vector objects; the capture contains
 ## fewer points than the paper's stated 20 nocturnal + 8 diurnal + 2
 ## monotremata per panel (see the README). They are not printed values.
 ##
@@ -47,8 +47,8 @@ suppressPackageStartupMessages({ library(readxl) })
 ## 2. LOAD THE FROZEN CAPTURE ---------------------------------------
 snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE,
                  colClasses = "character", na.strings = NULL, encoding = "UTF-8")
-stopifnot(nrow(snap) == 46L,
-          identical(names(snap),
+stopifnot(nrow(snap) == 56L,
+          identical(names(snap)[seq_len(9)],
                     c("panel","panel_y_axis_label_printed","marker_shape","legend_group_printed",
                       "arrow_label_printed","identification_basis","label_annotation",
                       "x_log_total_neocortex","y_log_value")))
@@ -101,6 +101,8 @@ final.dataframe <- data.frame(
   species_or_label    = species_or_label,
   log_total_neocortex = snap$x_log_total_neocortex,   # kept as captured strings
   log_y_value         = snap$y_log_value,
+  source_marker_id = snap$source_marker_id,
+  source_page_x_pt = as.numeric(snap$page_x), source_page_y_pt = as.numeric(snap$page_y),
   stringsAsFactors = FALSE, check.names = FALSE)
 
 ## 5. CHECKS (sec 7a) -------------------------------------------------
@@ -121,7 +123,7 @@ table_checks <- data.frame(
   observed  = as.numeric(counts$n),
   printed   = as.numeric(stated[counts$group]),
   tolerance = 0,
-  note      = "a shortfall is expected: overlapping markers could not be separated at this image resolution",
+  note      = "source PDF contains 17/19 distinct filled-square glyphs in panels a/b versus 20 stated; fill/stroke pairs counted once; no hidden observation invented",
   stringsAsFactors = FALSE)
 table_checks$difference <- table_checks$observed - table_checks$printed
 table_checks$status <- ifelse(table_checks$difference == 0, "pass",
@@ -134,8 +136,8 @@ xmatch <- do.call(rbind, lapply(unique(snap$arrow_label_printed[labelled]), func
   data.frame(check_id = paste0("cross_panel_x_", gsub("[^A-Za-z]", "", lab)),
              basis = paste0("panel a and panel b share the x-axis, so ", lab,
                             " must sit at the same log total neocortex in both"),
-             observed = xa, printed = xb, tolerance = 0.1,
-             note = "tolerance is the digitisation uncertainty stated in the README (+-0.05-0.1 log10 units)",
+             observed = xa, printed = xb, tolerance = 0.03,
+             note = "within 0.03 log units across the two separately laid out source panels",
              stringsAsFactors = FALSE)
 }))
 xmatch$difference <- xmatch$observed - xmatch$printed

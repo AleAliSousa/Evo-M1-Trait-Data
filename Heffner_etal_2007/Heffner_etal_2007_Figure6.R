@@ -1,35 +1,19 @@
 ## Heffner_etal_2007_Figure6.R -- snapshot -> analysis CSV + public TSV
 ##
-## Heffner, R. S., Koay, G., & Heffner, H. E. (2007). Sound-localization
-## acuity and its relation to vision in large and small fruit-eating bats: I.
-## Echolocating species, Phyllostomus hastatus and Carollia perspicillata.
-## Hearing Research 234:1-9. doi:10.1016/j.heares.2007.06.001
-##
-## Fig. 6 (p. 7) is a scatterplot of sound-localization threshold vs. width
-## of the field of best vision (FBV) for the five bat species studied to date
-## plus many other mammals, all shown as unlabeled points on a log-log plot.
-## Per house rules (prefer text/table over digitizing a figure), this paper's
-## own Discussion/Results text (checked first, as instructed) explicitly
-## states the FBV width, in degrees, for its own two NEW species only:
-##   - Phyllostomus hastatus: "The width of the field of best vision for this
-##     species ... is 51." (p. 5-6)
-##   - Carollia perspicillata: "... a region 110 wide." (p. 6)
-## These two rows are PRIMARY data (this paper's own retinal measurement) and
-## were not digitized.
-##
-## The remaining four species that SensoryData_compiled also attributes to
-## this registry item (Artibeus jamaicensis 34 deg, Chinchilla laniger 144
-## deg, Marmota monax 90.2 deg, Rousettus aegyptiacus 27 deg) are NOT stated
-## numerically anywhere in this paper's text -- they appear only as unlabeled
-## comparison points in the Fig. 6 scatterplot, carried over from other
-## papers (Artibeus: Heffner et al., 2001a; Chinchilla: Heffner and Heffner,
-## 1992b; the exact source papers for Marmota monax and Rousettus aegyptiacus
-## FBV width are not identified anywhere in this PDF's text or reference
-## list). These four values were NOT independently re-derived or digitized
-## from the scatterplot for this build; they are carried forward from
-## SensoryData_compiled's existing compilation (already trusted elsewhere in
-## this registry) for continuity, and are marked "secondary" / not
-## text-verified. See README for full discussion.
+## Figure6, PDF7, plots number-/letter-keyed species labels on log-log axes.
+## The caption explicitly identifies glyph7 as groundhog (Marmota monax).
+## The item records field-of-best-vision widths only, not localization y values.
+## Own-paper Results print Ph 51 and Cp 110 degrees (primary observations).
+## Comparison widths Aj 34, chinchilla 144 and Ra 27 have separately checked
+## primary numeric sources, recorded in the frozen Source column; they remain
+## secondary observations in this 2007 item.
+## Groundhog 90.2 is retained from the earlier compilation, still unverified as
+## a primary numerical retinal-width statement. The caption cites Conesa et al.
+## (1992), ARO 15:146; the author CV gives locator 51. Surviving online 1992
+## entries lack abstract bodies; a different local 1991 hearing abstract does
+## not supply retinal width. See reference_tables/*_ARO_source_trail.csv.
+## The separate 2026 primary 90.5-degree observation is not substituted here.
+## Human visual signoff remains pending.
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({

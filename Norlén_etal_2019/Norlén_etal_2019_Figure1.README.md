@@ -7,3 +7,19 @@ Norlén et al. 2019, PDF p. 4 / printed p. 32, Figure 1. The five panels show su
 Ran `Rscript --vanilla Norlén_etal_2019/Norlén_etal_2019_Figure1.R` and `Rscript --vanilla Norlén_etal_2019/Norlén_etal_2019_Figure1_replot.R` on 2026-11-26. The separate replot reads the item CSV and preserves panel order, the three printed symbols, log x scale, percent y scale, and criterion lines. The generated PNG was inspected side by side with the source: the main curves, peaks, and thresholds follow the printed shape; some close/overlapping points remain approximate. The caption says mean ± SD, but the source panels show three individual chimpanzee traces without discernible SD whiskers (also checked against the native 600-dpi page image); no numeric SD endpoints are plotted or invented. Replot inspection is an internal shape check, not human visual signoff.
 
 **2026-11-28 source-uncertainty clarification:** PDF p. 4 contains three symbol-coded animal traces per sugar. The caption's mean ± SD wording does not supply per-point SD values, and the figure itself has no separately drawn SD bars. The source/image distinction is recorded in the uncertainty audit ledger; no snapshot or item values changed. Human visual signoff remains pending.
+
+## Source-coordinate audit (2026-11-30)
+
+Compared all 92 former frozen positions with a fresh 1,489-pixel-wide source-page render and individual point crops. The former Maltose/circle/order 4 row (x=1129, y=792) has no source ink within a 16-pixel neighborhood and lies above the rising connecting line. The next recorded circle (x=1163, y=793) already represents the visible high circle. Removed the unsupported row; later circle orders were reduced by one. The snapshot and reader now contain 91 points. Other approximate coordinates were retained; clipped/overlapping symbol centers remain subject to source resolution. The source caption's SD wording still supplies no separately resolvable SD endpoints.
+
+Ran `Rscript --vanilla Norlén_etal_2019/Norlén_etal_2019_Figure1.R` and `Rscript --vanilla Norlén_etal_2019/Norlén_etal_2019_Figure1_replot.R`, and inspected the new PNG against all five source panels. The unsupported approximately 60.3-mM / 78.6% Maltose observation is absent; the other scientific values are unchanged. Subsequent `source_order` and the two circle `point_order` fields shift accordingly. The replot retains all three series and the log concentration/linear preference axes; source SD is not invented. No merge was run. Human signoff remains pending.
+
+Read-only source check: `python3 ____TODO/check_figure_source_geometry.py`. Full output diff: `reference_tables/Norlén_etal_2019_Figure1_source_audit_output_diff.csv`.
+
+## Source audit continuation (2026-11-30; Norlén_etal_2019_Figure1)
+
+Inspected former92 source positions and all five panels. Removed the unsupported Maltose circle at1129,792;91 positions remain. Original log concentration, percent preference, three symbols and source criterion lines retained. Caption SD wording has no separable source SD caps.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

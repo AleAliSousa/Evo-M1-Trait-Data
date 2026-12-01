@@ -1,0 +1,300 @@
+observation,column,before,after
+A_P29_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P29_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P29_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P05_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P05_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P05_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P10_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P10_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P10_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P08_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P08_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P08_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P06_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P06_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P06_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P11_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P11_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P11_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P25_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P25_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P25_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P26_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P26_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P26_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P26_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P26_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P26_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P23_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P23_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P23_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P24_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P24_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P24_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P06_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P06_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P06_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P27_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P27_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P27_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P15_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P15_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P15_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P21_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P21_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P21_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P14_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P14_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P14_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P28_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P28_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P28_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P27_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P27_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P27_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P12_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P12_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P12_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P20_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P20_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P20_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P26_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P26_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P26_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P22_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P22_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P22_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P11_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P11_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P11_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P24_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P24_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P24_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P07_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P07_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P07_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P12_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P12_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P12_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P03_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P03_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P03_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P09_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P09_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P09_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P16_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P16_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P16_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P20_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P20_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P20_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P03_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P03_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P03_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P04_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P04_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P04_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P28_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P28_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P28_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P09_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P09_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P09_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P17_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P17_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P17_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P29_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P29_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P29_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P10_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P10_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P10_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P18_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P18_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P18_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_Adult_Occptl,source_patient_identity_status,,published group summary
+A_Adult_Occptl,subject_assignment_basis,,published adult group; caption-linked Table2
+A_P14_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P14_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P14_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P15_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P15_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P15_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P20_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P20_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P20_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P04_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P04_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P04_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P08_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P08_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P08_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P27_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P27_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P27_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P20_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P20_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P20_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P27_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P27_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P27_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P16_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P16_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P16_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P22_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P22_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P22_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P19_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P19_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P19_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P05_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P05_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P05_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P04_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P04_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P04_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P13_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P13_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P13_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P17_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P17_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P17_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P03_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P03_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P03_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P06_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P06_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P06_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P18_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P18_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P18_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P29_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P29_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P29_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P26_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P26_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P26_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P23_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P23_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P23_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P24_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P24_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P24_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P07_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P07_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P07_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P07_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P07_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P07_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P10_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P10_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P10_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P05_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P05_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P05_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P22_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P22_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P22_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_Adult_Tmprlc,source_patient_identity_status,,published group summary
+A_Adult_Tmprlc,subject_assignment_basis,,published adult group; caption-linked Table2
+A_P21_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P21_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P21_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P13_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P13_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P13_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P14_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P14_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P14_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P14_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P14_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P14_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P16_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P16_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P16_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P08_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P08_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P08_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P11_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P11_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P11_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P25_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P25_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P25_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P23_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P23_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P23_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_Adult_Prtlcr,source_patient_identity_status,,published group summary
+A_Adult_Prtlcr,subject_assignment_basis,,published adult group; caption-linked Table2
+A_P24_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P24_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P24_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P05_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P05_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P05_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P12_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P12_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P12_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P10_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P10_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P10_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P03_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P03_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P03_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P23_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P23_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P23_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_Adult_Frntlc,source_patient_identity_status,,published group summary
+A_Adult_Frntlc,subject_assignment_basis,,published adult group; caption-linked Table2
+A_P19_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P19_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P19_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P19_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P19_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P19_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P11_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P11_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P11_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P02_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P02_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P02_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P22_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P22_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P22_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P15_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P15_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P15_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P04_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P04_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P04_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P08_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P08_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P08_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P28_Occptl,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P28_Occptl,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P28_Occptl,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P12_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P12_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P12_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P15_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P15_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P15_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P28_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P28_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P28_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P25_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P25_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P25_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P13_Prtlcr,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P13_Prtlcr,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P13_Prtlcr,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P18_Frntlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P18_Frntlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P18_Frntlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P19_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P19_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P19_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label
+A_P18_Tmprlc,observation_level,individual patient (Table 1),individual plotted measurement; patient identity not source-labelled
+A_P18_Tmprlc,source_patient_identity_status,,individual identity unresolved; do not join regions by synthetic subject_slot
+A_P18_Tmprlc,subject_assignment_basis,,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label

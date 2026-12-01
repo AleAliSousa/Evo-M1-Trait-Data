@@ -1,0 +1,11 @@
+observation,column,before,after
+18,digitization_note,panel B marker found by local monkey-template search (overlaps regression lines),panel B marker found by local monkey-template search (overlaps regression lines); independently checked visible diamond vertices against native tick calibration; retained value supported within digitization precision
+6,digitization_note,marker occluded in panel(s) B;C: coordinates of the concentric visible marker used,Overlapping circle and diamond centers independently read from visible arcs/opposite vertices; earlier copied coordinates superseded. See native_center_audit.csv; human signoff pending.
+6,glia_neuron_ratio,0.449,0.466
+6,glia_per_mm2,42200,42900
+6,neurons_per_mm2,94000,92100
+6,occluded_in,B;C,
+20,digitization_note,panel B marker found by local monkey-template search (overlaps regression lines),panel B marker found by local monkey-template search (overlaps regression lines); independently checked visible diamond vertices against native tick calibration; retained value supported within digitization precision
+7,cells_per_mm2,135300,136800
+7,digitization_note,marker occluded in panel(s) A: coordinates of the concentric visible marker used,Overlapping circle and diamond centers independently read from visible arcs/opposite vertices; earlier copied coordinates superseded. See native_center_audit.csv; human signoff pending.
+7,occluded_in,A,

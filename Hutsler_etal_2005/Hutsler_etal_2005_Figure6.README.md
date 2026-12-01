@@ -11,3 +11,11 @@ bar heights reconcile as supragranular II/III. The printed caption is internally
 interpretation and warning are explicit columns. Digitization bounds are ±10 µm and ±0.005; source upper whisker endpoints are separate columns. The smallest caps overlap bar edges or grid lines and remain approximate at the source bitmap resolution.
 
 These are the paper's closest M1-compatible data, but they are **not species-level M1 values**.
+
+## Source audit continuation (2026-11-30; Hutsler_etal_2005_Figure6)
+
+Native-source overlays inspected all18 bar tops and18 upper-whisker endpoints, both scales, source hatch/grey/white identities and group order. Tiny caps remain approximate; no whisker statistic is assigned beyond the source.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

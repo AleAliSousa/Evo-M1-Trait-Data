@@ -1,0 +1,17 @@
+old_point_id,new_point_id,field,before,after
+D_P22_Brnstm,D_P21_Brnstm,point_id,D_P22_Brnstm,D_P21_Brnstm
+D_P22_Brnstm,D_P21_Brnstm,subject_slot,P22,P21
+D_P22_Brnstm,D_P21_Brnstm,age_as_printed,8.5 years,8.4 years
+D_P22_Brnstm,D_P21_Brnstm,age_years,8.5,8.4
+D_P22_Crbllr,D_P21_Crbllr,point_id,D_P22_Crbllr,D_P21_Crbllr
+D_P22_Crbllr,D_P21_Crbllr,subject_slot,P22,P21
+D_P22_Crbllr,D_P21_Crbllr,age_as_printed,8.5 years,8.4 years
+D_P22_Crbllr,D_P21_Crbllr,age_years,8.5,8.4
+D_P23_Crbllr,D_P22_Crbllr,point_id,D_P23_Crbllr,D_P22_Crbllr
+D_P23_Crbllr,D_P22_Crbllr,subject_slot,P23,P22
+D_P23_Crbllr,D_P22_Crbllr,age_as_printed,8.6 years,8.5 years
+D_P23_Crbllr,D_P22_Crbllr,age_years,8.6,8.5
+D_P23_Brnstm,D_P23_Crbllr,point_id,D_P23_Brnstm,D_P23_Crbllr
+D_P23_Brnstm,D_P23_Crbllr,structure_as_printed,Brainstem,Cerebellar cortex
+D_P23_Brnstm,D_P23_Crbllr,plot_symbol,circle,square
+D_P23_Brnstm,D_P23_Crbllr,ncc_score,0.624,

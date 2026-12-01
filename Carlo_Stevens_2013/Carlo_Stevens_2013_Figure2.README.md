@@ -1,5 +1,27 @@
 # Carlo_Stevens_2013_Figure2
 
+## Remaining-eleven source correction pass (2026-11-30)
+
+Independent native arc/vertex readings show the overlapping circle and diamond have offset centres. Corrected copied A for mouse7 (135.3→136.8 thousand), B for monkey6 (94.0→92.1), and C for monkey6 (42.2→42.9). Confirmed both regression-line-covered B diamonds from their visible vertices. Preserved24 rows and original thickness estimates; no forced A=B+C adjustment. Removed diagnostic regression refits from normal build.
+
+Assistant comparison complete at approximate0.5-thousand/0.005mm reading precision. Species are source marker identities; specimen/area identities are not supplied. Human signoff pending.
+
+Commands from the repository root: `Rscript --vanilla Carlo_Stevens_2013/Carlo_Stevens_2013_Figure2.R`; `Rscript --vanilla Carlo_Stevens_2013/Carlo_Stevens_2013_Figure2_replot.R`. The replot reads only the item CSV. Output changes: `reference_tables/Carlo_Stevens_2013_Figure2_remaining11_output_diff.csv`; earlier capture: `reference_tables/Carlo_Stevens_2013_Figure2_pre_remaining11_capture.csv`. No merge was run.
+
+The existing local supplement `pnas.201221398si.pdf` was also inspected: its one page provides histology and specimen metadata, with no raw point table. The current A minus B minus C residual is at most 0.6 thousand; this is a check, not a forced adjustment.
+
+Earlier capture/review history follows; this pass supersedes conflicting old counts, copying assumptions and methods.
+
+## Further source search and correction (2026-11-30)
+
+PMC Figure2 retrieved at756x1582, lower than native2043x4275. EndNote PDF is byte-identical to local. PMC/PNAS supplement attempts returned HTML/error rather than a usable PDF. Concentric/line-covered points remain source occlusions; no substituted count.
+
+Remaining: Concentric mouse/monkey near1.12mm and two panelB monkey glyphs under regression lines remain inseparable in available source.
+
+Obtain original figure artwork or source count/thickness table with explicit species/area mapping. Do not use a lower-resolution PMC rendition or cross-paper substitution. Human signoff pending.
+
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
+
 ## Source
 Carlo, C. N., & Stevens, C. F. (2013). Structural uniformity of neocortex, revisited.
 *PNAS*, 110(4), 1488–1493. https://doi.org/10.1073/pnas.1221398110 — Fig. 2 (p. 1489): number of
@@ -49,3 +71,11 @@ Legend labels kept (`species_as_published` = mouse/rat/cat/monkey); binomials fr
 ## Replot check (2026-11-28)
 
 Run `Rscript --vanilla Carlo_Stevens_2013/Carlo_Stevens_2013_Figure2_replot.R` from the repository root. It reads the 24-row item CSV directly and writes `Carlo_Stevens_2013_Figure2_replot.png`. The assistant compared the three panels, four marker identities, linear 0–3 mm and 0–200-thousand axes, and the shared x positions with PDF p. 2. The point clouds follow the source. Published regression lines are omitted, and overlapping/occluded symbols remain approximate. Independent source-to-snapshot point reconciliation and human visual signoff remain pending.
+
+## Source audit continuation (2026-11-30; Carlo_Stevens_2013_Figure2)
+
+Rechecked all three source panels, four glyph identities, shared cortical-thickness axis and A/B/C roles. The concentric mouse/monkey near 1.12 mm and two regression-line-obscured B monkeys remain source-limited; no separation invented.
+
+Still unresolved: Concentric mouse/monkey near1.12mm and two panelB monkey glyphs under regression lines cannot be independently separated in this raster. Obtain author coordinates/higher-resolution source or explicitly reviewed separate glyph-center readings for these occluded observations. Human visual signoff pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

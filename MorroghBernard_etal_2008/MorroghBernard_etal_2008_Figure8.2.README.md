@@ -18,3 +18,11 @@ Build uses Item name and Item encoded from the registry. During owner registrati
 Table arithmetic audit: 36 checks; 0 printed mismatches retained. Checks do not alter source cells. Full diagnostics are in the restricted ManyPrimates_20261021 QA directory.
 
 **2026-11-28 uncertainty/internal check:** Assistant inspected the source on PDF p. 7; no error bars are plotted. Run `python3 MorroghBernard_etal_2008/reference_tables/MorroghBernard_etal_2008_Figure_stack_crosscheck.py` to check the extracted stacks. Figure 8.1 has nine site stacks totaling 720 minutes within 0.1 minute; Figure 8.2 has 36 site/month stacks totaling 100% within 0.1 percentage point. This checks stack closure, not exact component boundaries or cross-figure equality (the denominators differ). Human visual signoff remains pending.
+
+## Source audit continuation (2026-11-30; MorroghBernard_etal_2008_Figure8.2)
+
+All139 rectangle edge quadruples match original PDF rectangles within0.01pt; every fill/pattern agrees with the correct panel legend, including the different Invertebrates/Leaves shades. All12 UluSegama and24 Sabangau month positions checked.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

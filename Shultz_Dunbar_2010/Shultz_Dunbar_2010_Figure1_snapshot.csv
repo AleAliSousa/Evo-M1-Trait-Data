@@ -9,7 +9,7 @@ P007,Delay,1364,806,4,Visually digitised marker centre; native embedded raster c
 P008,Delay,1398,1036,4,Visually digitised marker centre; native embedded raster coordinates
 P009,Delay,1800,232,4,Visually digitised marker centre; native embedded raster coordinates
 P010,Detour,656,1927.5,4,Zero-aligned marker; native black-pixel bounding-box centre y=1927.5 matches zero tick
-P011,Detour,1086,1162,4,Visually digitised marker centre; native embedded raster coordinates
+P011,Detour,1086,1223.5,4,Source-audit correction 2026-11-30; isolated plus bbox y1209-1238 centred at 1223.5; x retained within reading uncertainty
 P012,Detour,1214,956,4,Visually digitised marker centre; native embedded raster coordinates
 P013,Detour,1252,1162,4,Visually digitised marker centre; native embedded raster coordinates
 P014,Detour,1318,496,4,Visually digitised marker centre; native embedded raster coordinates

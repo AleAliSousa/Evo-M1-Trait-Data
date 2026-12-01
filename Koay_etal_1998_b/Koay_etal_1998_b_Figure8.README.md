@@ -58,3 +58,11 @@ For the 12 species shared with `Heffner_etal_1994_c_Table1`, prefer that item: i
 ## Figure audit replot (2026-11-28)
 
 Run from the repository root: `Rscript --vanilla Koay_etal_1998_b/Koay_etal_1998_b_Figure8_replot.R`. The script reads `Koay_etal_1998_b_Figure8.csv` directly and writes `Koay_etal_1998_b_Figure8_replot.png` beside it. Assistant inspection against the original source (PDF page 9): The horizontal log scale and 30 labels above/below it follow source order; long-stimulus rows use dashed ticks. Source angled leaders and exact label placement are simplified. Review scale calibration, shared ticks and source leader assignments. **Human visual signoff: pending.**
+
+## Source audit continuation (2026-11-30; Koay_etal_1998_b_Figure8)
+
+Read all30 leader labels, sides, bends, braces and dashed long-stimulus ticks on the original5156×1600 source image. Three mouse/rat labels share one tick and pig/opossum plus kangaroo-rat/gerbil remain paired. Ferret conflict withFigure9 is a publication discrepancy, not a changed printed label.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

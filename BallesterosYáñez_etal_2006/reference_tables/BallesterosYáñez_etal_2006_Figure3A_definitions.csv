@@ -13,3 +13,7 @@ method,method,,,,info,C57BL/6 mice,BallesterosYáñez_etal_2006_Figure3A,,Public
 value_basis,value basis,,,,info,C57BL/6 mice,BallesterosYáñez_etal_2006_Figure3A,,Publication and frozen snapshot; see item README
 source_locus,source locus,,,,info,C57BL/6 mice,BallesterosYáñez_etal_2006_Figure3A,,Publication and frozen snapshot; see item README
 Method:observation_level,Published observation level and dependencies,,,,method,C57BL/6 mice,BallesterosYáñez_etal_2006_Figure3A,"Rows are group/region/parameter or literature-value summaries, never independent species replicates; do not merge secondary values or average 2-D and 3-D methods.",Methods and Results; see README
+source_uncertainty_lower_endpoint_approx,Visible lower cap endpoint; only two M2 3-D pairs independently read; source statistic unspecified.,,,,,,,,
+source_uncertainty_upper_endpoint_approx,Visible upper cap endpoint; calibrated from frozen publisher pixel readings; not inferred from mean or SD/SEM.,,,,,,,,
+uncertainty_type_as_published,Unspecified: Figure3 caption does not define the cap statistic; Table1 SEM cannot be assumed here.,,,,,,,,
+uncertainty_reading_status,Explicit distinction between independently separable cap pairs and unresolved/possibly hidden caps; blank endpoints never mean zero.,,,,,,,,

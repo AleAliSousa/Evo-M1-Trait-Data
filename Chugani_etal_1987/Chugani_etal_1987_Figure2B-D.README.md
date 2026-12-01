@@ -1,5 +1,111 @@
 # Chugani et al. (1987) — Figure 2B–D (digitised), lCMRGlc vs age
 
+## B/C and thesis source follow-up (2026-12-01; current)
+
+Re-inspected native B/C artwork, including 3.5/3.7-,6.7–7.5-,8.4–8.6- and 15.1-year neighborhoods. Used exposed native square corners, semicircles, ring interiors and triangle bases, not fitted curves or printed group means. Fresh PDF extraction matches the reviewed bitmap.
+
+Recovered 7 B glyphs and 3 C glyphs. Corrected B circle→triangle at 872,1354; B triangle→open ring at 1098,1407; B circle→triangle at 1105,1344; C triangle→lenticular circle at 1120,2470. Repaired 24 additional provisional slots. The ambiguous middle7.2-year B square, possible merged circles and infant marks remain unmeasured.
+
+242 rows (B110/C83/D49), ten added native readings and 28 existing assignment rows updated in 121 output cells. All 232 prior measured abscissae/uptakes and the 47 D matches preserved. Corrected 104 age labels in the 390-cell coverage manifest: repeated Table 1 headers had shifted P22–P29 labels; all 13 adult cells are now classified as published groups. Reader mismatch flags 10→6, without changing means to force agreement. Rebuilt and inspected the standalone replot.
+
+Remaining: 28 B-D cohort cells unrepresented: B10/C7/D11, not necessarily 28 hidden observations. Four B/C series/bin discrepancies plus two further source-bin flags remain (six total). Patient associations, dense infant glyphs and B7.2 middle-square geometry need better artwork/raw data. All partial arcs retain source-reading limits.
+
+Next: Use the B/C native review sheets to target dense infant series and the middle7.2-year calcarine square; seek original regional observations/artwork. Preserve measured x coordinates and provisional patient-ID caveats. Do not insert a second point solely to satisfy a cohort count or mean. **Human scientific/visual signoffs remain pending.**
+
+Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
+
+Commands: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R`; `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R`. Both ran; inspected all source-review sheets and the new PNG. The replot reads the item CSV directly, preserves measured abscissae and printed adult SEM symbol-height encoding, omits unresolved glyphs/clinical annotations and performs no extraction, fit or merge. Partial semicircles/bases retain approximately +/-2-source-pixel limitations. Ten added glyphs and28 reassigned rows are keyed by native pixels in `reference_tables/Chugani_etal_1987_Figure2BC_native_review.csv`; full121-cell metadata diff plus10added rows is in `_Figure2B-D_BC_thesis_output_diff.csv`. Exact pre-pass captures are indexed in `____TODO/figure_BC_thesis_before_inputs.csv`. B7.2 middle-square and infant candidates remain unmeasured, with reasons in `_Figure2BC_deferred_candidates.csv`. Source x/y and uptake for all232 old rows are preserved; source-labelled patient ages/IDs are not asserted.
+
+## Unmatched-point and source follow-up (2026-12-01; current)
+
+Completed native1987 reinspection of all seven previously unmatched2014 points and the flagged infant capture. The flagged D_P02_Brnstm and unmatched S1b_02 identify the same physical glyph. Followed Sterner et al. 2013 (DOI10.1002/ajhb.22394), coauthored by Chugani/Kuzawa. Its Figure1 was inspected directly in the author-uploaded copy: normalized schematic human/macaque curves, no individual PET markers. Dryad10.5061/dryad.fj8dm exposes five files described as gene-expression, association, GO/pathway and phenotype analyses; no PET table is listed. The file inventory was inspected, not the workbook contents. Elsevier TDM XML for Feinberg and Ballesteros returned core metadata only, despite HTTP200.
+
+Six omitted native glyphs have recoverable square corners or circle arcs; all were measured from the1987 bitmap using its original axis calibration. Reclassified D_P02_Brnstm as cerebellar square, retaining its measured coordinates/value. Corrected nine further synthetic age-slot labels to avoid displaced infant/toddler bookkeeping; equal-age subjects remain unidentified. All47 later circles now have distinct nearby1987 counterparts:28 cerebellar and19 brainstem child glyphs.
+
+Item grows226→232 rows (D43→49 including two adults); six new measurements, ten existing rows changed only in series/slot metadata or cleared invalid NCC. All226 previous measured ages/uptakes preserved. Proximity,390-cell coverage, reader checks, CSV/public TSV and inspected standalone replot refreshed. Native partial-arc limitations retained; no later-paper coordinate copied.
+
+Remaining: B/C capture and assignment gaps remain:27 cohort slots unrepresented there. D visible-glyph comparison is complete at the documented partial-edge precision, but11 additional D cohort cells have no distinct counterpart in either plotted source and do not establish missing observations. Overall38 B-D cohort cells remain unrepresented; regional availability and actual patient identities still need raw data.
+
+Next: Prioritize original B/C artwork or the regional observation table; use native marker geometry and independent series evidence. Keep D low-confidence partial arcs flagged for human review, and establish whether the11 unrepresented D cohort cells reflect unavailable regional measurements. Do not infer patient identity or missing values. **Human scientific and visual signoffs remain pending.**
+
+See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
+
+Commands from repository root: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R`; `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R`. Both ran; the updated PNG and native review contact sheet were inspected against the source. Replot reads the item CSV directly, using measured abscissae and the printed adult SEM symbol-height encoding. B/C unresolved glyphs and clinical annotations remain omitted. No extraction/fit/merge runs inside the replot. No2014 ordinate or age was copied into1987.
+
+Native readings and limitations: `reference_tables/Chugani_etal_1987_Figure2D_unmatched_review.csv` and `_unmatched_native_review.png`. Six new centres use independent native geometry and original calibration. The S1c_05 infant is a low-confidence partial upper-right circle arc (approximately +/-2source pixels); its later-paper match corroborates series only. Blank NCC means manual geometry/no applicable template score. Ten existing rows change40 metadata cells, with six whole rows added; all226 old measured abscissae/uptakes remain unchanged. Full diff: `reference_tables/Chugani_etal_1987_Figure2B-D_unmatched_output_diff.csv`. Exact pre-pass captures: `____TODO/reference_captures/chugani_unmatched_before/`. Row IDs/Pnn slots are synthetic; the two1.5-year individuals cannot be distinguished, and labels must not be joined across regions as known people.
+
+## PET supplement and source follow-up (2026-11-30; current)
+
+Retrieved and inspected the official 15-page Kuzawa–Chugani 2014 SI (PMC PDF SHA256 4ba285da20f78ad316d6c88961927641bafe615d585b3bc653daaf821a0a51b9). Figure S1 PDF3 has individual PET circles explicitly attributed to Chugani et al. 1987; SI Tables S1/S2 are predictions and S3 volume weights. Methods describe the 29-child/seven-adult cohort without patient-level data.
+
+S1b/c contain 28/19 distinct visible circles. Original 1987 native detail independently confirms that the 8.617-y,34.92 point is a square (cerebellar cortex), not a brainstem circle. Corrected three shifted synthetic slots near 8.4/8.5 y. Proximity audit:40 later points have one nearby captured original glyph;7 have none. Captured D_P02_Brnstm has no later match and remains flagged, not deleted.
+
+Four assignment rows corrected; measured x/y and uptake values preserved; invalid circle NCC cleared for reassigned square. Reader, CSV/public TSV and replot rebuilt. Independent 47-point S1bc table with six adult mean/95%CI lines and a standalone inspected replot deposited. 270 is now qualified as a theoretical cohort-slot ceiling, not verified drawn-point count.
+
+Remaining: 44 cohort-slot cells remain unrepresented, but this is not proof of 44 hidden markers. Regional availability, infant overlap/possible series error, B/C readings and patient identities remain open. S1 does not supply a numerical patient table.
+
+Next: Use the47-row proximity audit and original scan to inspect seven unmatched later glyphs and D_P02_Brnstm. Obtain regional raw data or artwork to establish availability and infant series; do not copy later coordinates into1987 or infer patient identity. Human signoff pending. **All human signoffs remain pending.**
+
+Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
+
+Commands: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R`; `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R`. Reader and replot ran; inspected against all native panels and the 8-year detail. Replot reads the updated item CSV directly. No points were inserted; missing/ambiguous observations remain omitted. No fit or merge ran. Four changed opaque row IDs and all16 changed output cells are recorded in `reference_tables/Chugani_etal_1987_Figure2B-D_PET2014_output_diff.csv`; pre-pass inputs are captured under `____TODO/reference_captures/pet2014_before/`. The old circle NCC is cleared for the square; synthetic Pnn slots remain non-identifying.
+
+## ARO trail and further source leads (2026-11-30; latest pass)
+
+Shared the new Kuzawa–Chugani 2014 primary-paper lineage check with Figure 2A. The article explicitly models cerebrum, brainstem and cerebellum PET data; the supplement may help assess the D-panel observation lineage, but access attempts did not deliver a readable supplementary PDF.
+
+The original 1987 EndNote scan is identical to the working source. The 2014 cohort description alone does not identify individual 1987 glyphs; regional aggregation and reported ages must be reconciled first.
+
+No numeric values, patient associations or replot changed; no later fit substituted for a source point.
+
+Remaining: 44 expected glyphs and source-labelled patient identities remain unresolved. Supplementary Figure S1 is a specific, still-uninspected lead.
+
+Next: Inspect the 2014 supplementary Figure S1 and its methods, with particular attention to brainstem/cerebellum versus the 1987 D panel. Establish exact cohort, age and measurement correspondence; fitted or aggregated cerebral trajectories cannot fill B/C regional observations. **Human visual signoff remains pending.**
+
+Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
+
+## Six-gap source follow-up (2026-11-30; latest pass)
+
+Shared the renewed Wiley PDF, article/issue and DOI-location searches with Figure 2A. No usable higher-resolution copy or individual observation table was recovered; access failures were recorded separately from no-match results.
+
+Re-inspected native source panels B–D and infant clusters. Updated all 217 child plotting positions to the existing measured abscissae (maximum change 0.1483 years), preserving nine adult categories and caption-linked SEMs. Ran and inspected the new PNG against the three source panels.
+
+Replot and age-field definitions corrected; CSV, snapshot and public TSV numerical values unchanged. Added a row-level abscissa audit; no patient identity asserted.
+
+Remaining: 44 expected child glyphs remain unresolved, with unlabelled patient identities and existing group-bin discrepancies.
+
+Next source: Obtain original B–D artwork or the 29-by-region child observation table with patient/age identifiers. Keep the complete unresolved-slot manifest and measured x positions; do not force group means. **Human visual signoff remains pending.**
+
+Commands from the repository root: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R`. The script reads the item CSV directly and writes the adjacent PNG. All child positions use `age_years_from_abscissa`; inferred `age_years` values remain as bookkeeping fields and provisional bin diagnostics. Adult symbol height still represents caption-linked Table 2 SEM. Hidden glyphs, source annotations and patient identities are omitted. Row-level plotting audit: `reference_tables/Chugani_etal_1987_Figure2B-D_sixgap_replot_abscissa_audit.csv`. The source-panel crops are in the same folder.
+
+Search log and six-case results: `____TODO/figure_remaining6_source_attempts_2026-11-30.csv` and `____TODO/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
+
+## Remaining-eleven source correction pass (2026-11-30)
+
+Preserved226 recorded glyphs and all nine caption-linked adult means/SEMs. Built a complete source-slot coverage manifest, including44 unresolved expected slots. Qualified every child subject-slot association as inferred from abscissa, without claiming patient identity across regional panels. No child value was imputed or changed.
+
+Remaining evidence gap: 44 expected glyphs remain unresolved acrossB–D; patient identities are not printed. Complete-bin discrepancies remain a source/assignment issue, not permission to infer values.
+
+Use the deposited source-slot coverage manifest for original regional observations or source annotations; retain all44 unresolved slots and identity caveats. Human visual signoff pending.
+
+Commands from the repository root: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R`; `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R`. The replot reads only the item CSV. Output changes: `reference_tables/Chugani_etal_1987_Figure2B-D_remaining11_output_diff.csv`; earlier capture: `reference_tables/Chugani_etal_1987_Figure2B-D_pre_remaining11_capture.csv`. No merge was run.
+
+`reference_tables/Chugani_etal_1987_Figure2_source_slot_coverage.csv` records390 expected region/slot cells (327 recorded,63 unresolved) across both items. It is an audit of synthetic slot coverage, not a patient-ID crosswalk. Previously labelled complete bins do not establish correct patient linkage or justify imputing children from their means.
+
+Earlier capture/review history follows; this pass supersedes conflicting old counts, copying assumptions and methods.
+
+## Further source search and correction (2026-11-30)
+
+Figure2 caption explicitly links adult symbol SEM to same-paper Table2. Visually checked Table2 final column and footnote; appended printed adult mean/SEM fields for 9 series while preserving every digitized mean/age. CSV/TSV and replots rebuilt; adult symbol heights equal the printed SEMs, centered on the printed adult means (caption encoding; no separate whiskers). Publisher full/PDF access did not provide a better figure.
+
+Remaining: 44 source markers remain merged/unresolved; multiple captured glyph/subject assignments and complete-bin mean discrepancies need original observations. Adult SEM source is now resolved.
+
+Seek original observation table/artwork for overlapping child glyphs; do not reconstruct missing individuals from group means or ages. Adult uncertainty is caption-linked Table2 SEM; human signoff pending.
+
+Output changes: `reference_tables/Chugani_etal_1987_Figure2B-D_followup_output_diff.csv`. Commands: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R`; `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R`. The assistant inspected the new PNG against the source. No merge was run.
+
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
+
 **Replot check (2026-11-28):** Run `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R` from the repository root. It reads the item CSV and saves `Chugani_etal_1987_Figure2B-D_replot.png`. The assistant checked the B/C/D panel identities, nine regional symbol series, 0–72 µmol/min/100 g axis, age pattern and separate adult category against PDF pp. 6–7 (printed pp. 492–493). Adult SEM symbol-size encoding and unresolved source markers are omitted; no uncertainty was invented. Human visual signoff remains pending.
 
 Chugani, H. T., Phelps, M. E., & Mazziotta, J. C. (1987). *Positron emission tomography study of
@@ -119,3 +225,11 @@ prints no species name), resolved to *Homo sapiens* through `_keys/General/speci
 
 <!-- errata:begin -->
 <!-- errata:end -->
+
+## Source audit continuation (2026-11-30; Chugani_etal_1987_Figure2B-D)
+
+Inspected native-source crops at all 226 frozen coordinates across B/C/D, including all 43 D positions. Dense infant/child clusters physically merge, and adult SEM is encoded by glyph size rather than separate caps.
+
+Still unresolved: 44 of270 source markers remain unresolved acrossB/C/D; adult SEM is glyph-size encoded. Resolve the crowded infant/child clusters from a better original or author data and recover the adult glyph-size calibration. Human visual signoff pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

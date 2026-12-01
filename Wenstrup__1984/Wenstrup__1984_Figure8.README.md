@@ -49,3 +49,11 @@ Registered **secondary**, which holds for the two replotted panels. The ***Nocti
 | `reference_tables/Wenstrup__1984_errata.csv` | the paper's errata file (shared with `Figures3-5`) |
 
 Public TSV: `__Public/comparative-data/10.1007%2FBf00610934_Figure8.tsv`.
+
+## Source audit continuation (2026-11-30; Wenstrup__1984_Figure8)
+
+Inspected all64 frozen coordinates on original native source across three stacked bat panels and the Eptesicus dashed-ring comparison. Curve vertices versus dot-confirmed flags, independent panel ordinates, common log abscissa, skew and omitted echolocation bars retained.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

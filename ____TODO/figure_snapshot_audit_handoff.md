@@ -1,5 +1,287 @@
 # Handoff: extend the source/snapshot audit to figures
 
+## 2026-12-01 Chugani B/C corrections and located thesis holdings (current)
+
+**Ten additional native Chugani B/C glyphs recovered; four series classifications and 24 other provisional slot assignments corrected.** Figure 2B–D now contains **242 rows: B 110 / C 83 / D 49**. All 232 earlier measured abscissae and uptake values remain unchanged. Exposed square corners, ring interiors, semicircles and triangle bases support the readings; partial edges retain approximately ±2-source-pixel limits. The standalone replot was run and inspected against the source. Patient identities remain unresolved and synthetic slots remain bookkeeping.
+
+The reader's flagged group comparisons decreased from ten to **six of 45 checks**. Remaining flags are B calcarine 1–2 and 3–8 years; B sensorimotor birth–1 and 1–2 years; B transverse temporal birth–1 year; and C thalamus birth–1 year. No coordinate was chosen to force a printed mean. Ambiguous infant marks, a possible merged circle and the middle B 7.2-year square remain unmeasured. Native review sheets, reading limits and deferred candidates are in `Chugani_etal_1987/reference_tables/Chugani_etal_1987_Figure2BC_*`. The exact output diff contains 121 changed metadata cells across 28 existing rows plus ten added glyph rows in `Chugani_etal_1987_Figure2B-D_BC_thesis_output_diff.csv`. Exact pre-pass captures are indexed in `figure_BC_thesis_before_inputs.csv`; earlier PET2014 and D-recovery stages remain independently verifiable.
+
+**Coverage-map repair:** repeated Table 1 continuation/column headers had shifted the P22–P29 age labels. Filtering the 29 genuine patient rows corrected **104 age labels** across 13 series. All 13 adult cells are explicitly published adult groups. The 390-cell manifest now records **343 captured / 47 unrepresented** cells: 19 in A and 28 in B–D (B 10 / C 7 / D 11). These counts do not establish regional availability or prove hidden observations. Neither the source Table 1 snapshot nor Figure 2A measurements changed. All 47 later-paper D points still have distinct original counterparts.
+
+**Ballesteros-Yáñez thesis:** inspected the live UCM catalog record [OCLC 1025299143](https://ucm.on.worldcat.org/search/detail/1025299143), identifying the 2006 thesis in print/CD-ROM formats and two available holdings: Biblioteca de Ciencias Biológicas, **T591.48BALcel**; Servicio de Tesis Doctorales y Publicaciones académicas, **T 29057**. The abstract supports normal-mouse cortical comparisons, but the full thesis and its exact Figure 3A correspondence were not inspected. No downloadable text was exposed in the record; Docta search/API attempts timed out. These are access failures, not evidence of absence. No reservation or interlibrary request was sent. Check the normal-mouse/Sholl chapter and source-specific uncertainty definition in the actual copy; 59 potential endpoint directions and the Figure 3 statistic remain unresolved. Catalog pagination is inconsistent (149-page description versus bibliography pp. 141–152), so check the copy itself. Holding evidence: `BallesterosYáñez_etal_2006/reference_tables/BallesterosYáñez_etal_2006_thesis_holdings_2026-12-01.json`.
+
+**Other four cases revisited:** Chugani A remains at 101 glyphs with 19 unrepresented cohort cells; later cerebral aggregates cannot replace its four regional series. Feinberg's additional publisher GIF endpoint returned 404; 28 independently visible circles remain, with no defensible 29th centre. A valid archived Koay author PDF has another low-resolution Figure 7 with the same 24/32 label occlusions; its sharper neighboring page is Figure 6, and a second archive payload fails PDF parsing. Retain both low-confidence centres. The primary NLM serial record confirms the ARO series identity but supplies neither the 1992 abstract body nor the historical groundhog 90.2° statement; keep the separate 2026 90.5° result separate. Specific acquisition/artwork leads remain active in the six-case review.
+
+Current case findings and next actions: `figure_BC_thesis_and_source_leads_2026-12-01.csv`; 15 bounded retrieval/observation records: `figure_BC_thesis_source_retrievals_2026-12-01.csv`. All six whole cases remain partial. Totals remain **106 complete at extracted precision / 6 partial / 13 other workflows**, with **64 registered replot pairs plus one separate 2014 reference pair**. **All 125 human signoffs remain pending and unchanged; registry workbooks are unchanged.**
+
+Validation passed: all 16 CSV/public-TSV pairs equal, 2,058 source diagnostics with no inspection flags, 330 measured child replot abscissae, all preserved-stage hashes and earlier measurements verified, byte-identical ledger rebuild, and arithmetic screens completed. Ink proximity alone does not establish marker identity, completeness or human signoff. Machine-readable checks: `figure_snapshot_audit_verification.json`.
+
+Commit reproducibility: `.gitattributes` preserves exact bytes for the audited CSV inputs and frozen capture tree. This prevents Git line-ending conversion from invalidating recorded SHA-256 hashes; any additional existing CSV changes for this purpose preserve the same parsed content. The unrelated Iwaniuk Table 4 workbook is excluded from this audit commit.
+
+Earlier sections below retain historical counts, access states and results; this section supersedes their current-status claims.
+
+
+## 2026-12-01 unmatched Chugani points resolved; all six cases revisited (historical)
+
+**Resolved all seven unmatched 2014 points and the flagged Chugani infant capture.** The flag and S1b_02 refer to the same physical square. Original native 1987 corners/arcs independently support **six omitted glyphs**; the flag was a square misclassified as brainstem and is now cerebellar cortex. Nine other synthetic infant/toddler slots were shifted and are corrected. All 226 previous measured abscissae and uptake values are preserved. No later-paper coordinate was copied. The recovered partial arcs retain explicit approximate ±2-source-pixel limits; the S1c_05 infant circle is low confidence and remains a human-review target.
+
+Chugani Figure 2B–D now has **232 rows**. D has **49 glyphs: 28 cerebellar child squares, 19 brainstem child circles and two adult means**. Every one of the 47 later-paper circles has a unique nearby original capture; the previous 40-matched/7-unmatched count is historical. Both infant means now agree with printed Table 2 within 0.12 uptake units without being forced to match. The normal reader retains **10 flagged group comparisons**, all in B/C. The 390-cell cohort-slot manifest has 333 recorded / **57 unrepresented** cells overall (19 in A, 38 in B–D). The B–D count comprises 27 B/C cells and 11 D cohort cells without distinct markers in either source; these are not automatically missing observations. Regional availability and patient identity still require source data.
+
+Evidence: `Chugani_etal_1987/reference_tables/Chugani_etal_1987_Figure2D_unmatched_review.csv`, `_unmatched_native_review.png`, `_unmatched_metadata.json`; 40 changed metadata cells across ten existing rows plus six added glyphs in `Chugani_etal_1987_Figure2B-D_unmatched_output_diff.csv`. Exact pre-pass CSVs/snapshots are under `reference_captures/chugani_unmatched_before/`, indexed by `figure_unmatched_before_inputs.csv`. The earlier four-row PET2014 pass remains verifiable against its own preserved end state. Fresh PDF extraction confirmed identical native pixels to the reviewed bitmap. Reader and replot ran; the PNG was inspected against the source. The separate 2014 reference table/replot remains unchanged.
+
+**Other source leads pursued:** Sterner et al. 2013, DOI 10.1002/ajhb.22394, provides normalized schematic human/macaque curves, confirmed by inspecting the actual author-uploaded Figure 1. Its Dryad DOI 10.5061/dryad.fj8dm lists five gene-analysis files; the inventory, not workbook contents, was inspected and lists no PET table. This cannot currently fill Chugani A or Feinberg's hidden observation. Elsevier XML endpoints returned bibliographic core metadata rather than figure/data bodies. Ballesteros-Yáñez's 2006 UCM thesis is now identified precisely (Dialnet 194687; defense 30 March 2006; DeFelipe/Ambrosio), but full text was not recovered and its overlap with this experiment is unverified. HathiTrust/OpenLibrary/Internet Archive bounded queries yielded no usable 1992 ARO scan; they do not establish universal unavailability. The official Koay URL redirects to university HTML, and a rate-limited metadata call is retained as an access failure. No other scientific value changed and no external request was sent.
+
+**Current totals: 106 complete at extracted precision / 6 partial / 13 other workflows; 64 registered replot pairs plus one separate 2014 reference pair. All 125 human signoffs remain pending and unchanged.** No whole case was closed; D's visible-glyph subcomparison is now complete at documented partial-edge precision. Prioritize original Chugani B/C and A artwork/observations, the actual 1990 frontal data, the 2006 thesis/artwork, the 1992 abstract/retinal annotation and better Koay 24/32 artwork. Current case-specific findings/next actions: `figure_unmatched_and_source_leads_2026-12-01.csv`; 19 retrieval records: `figure_unmatched_source_retrievals_2026-12-01.csv`. Final verification passed: 125 audit rows, 64 registered replot pairs, all 16 CSV/public-TSV pairs equal, 2,048 source diagnostics, 320 measured child replot abscissae, 47 distinct cross-source matches, historical capture hashes valid, byte-identical ledger rebuild and clean diff whitespace. Registry workbooks and all 125 human signoff fields are unchanged. Machine-readable results: `figure_snapshot_audit_verification.json`.
+
+
+## 2026-11-30 official PET supplement and remaining source leads (historical)
+
+Retrieved and inspected the official **15-page Kuzawa–Chugani 2014 supplement**, saved with its SHA256 in `Kuzawa_etal_2014/`. Figure S1 contains individual PET circles, explicitly attributed to Chugani et al. 1987. Its aggregate cerebrum panel cannot fill separate cortical series; its tables contain predictions/volume weights rather than raw patient observations.
+
+**Resolved four Chugani Figure2D assignment rows:** the original native square at measured age8.617, uptake34.92 is cerebellar cortex, previously misclassified as brainstem. Three adjacent synthetic8.4/8.5-year slots were shifted and are corrected. All measured abscissae, pixel centres and uptake values are unchanged; the obsolete circle-template NCC is cleared. Reader and standalone replot ran; assistant inspected B–D and the enlarged original glyphs. CSV/public TSV match. Exact pre-pass inputs and16-cell output diff retained. Synthetic slots remain non-identifying.
+
+The later source has **28 visible cerebellum and19 visible brainstem circles**, retained in a separate47-point reference table, with six adult mean/95%CI lines and its own standalone inspected replot. This is unregistered reference evidence, outside the125-item audit and64 registered replot pairs. Forty later circles have one nearby captured1987 glyph;7 have none. `D_P02_Brnstm` has no later match and remains a specific source-review flag. No later-paper coordinate was copied into1987. The old270 expected B–D count is now a **cohort-slot ceiling**, not proof of270 distinct drawn markers;44 cells remain unrepresented without assuming that all are hidden observations. The390-cell slot manifest remains bookkeeping, not a patient crosswalk.
+
+Other leads: inspected publisher Figure5 in the2010 Feinberg–Campbell reprint (normalized fitted curves only; cannot expose the29th circle); rechecked the UC Davis author bibliography, ResearchGate access and official CSIC metadata; no improved source for the remaining figure gaps. Official Toledo CVs cite the same1992 chinchilla abstract as143 and50, supporting the inference that groundhog146/51 are abstract-number/printed-page locators. The groundhog abstract body and historical90.2-degree provenance remain unavailable;2026 90.5 is separate.
+
+Current totals remain **106 complete at extracted precision /6 partial /13 other workflows**. **All125 human signoffs remain pending and unchanged.** No registry workbook, fit or merge changed. Case-by-case limits and next actions: `figure_PET2014_and_source_leads_2026-11-30.csv`;21 retrieval records: `figure_PET2014_source_retrievals_2026-11-30.csv`. Both Chugani source-item READMEs and the new reference README distinguish current findings from older history below. Historical unchanged-input hashes are checked against preserved captures for the two legitimately revised B–D files; the other10 still match current files. Verification passed:125 registered rows,64 registered replot pairs plus one independent reference pair,16 CSV/public-TSV pairs equal,2042 geometry diagnostics,47 reference points reproduced exactly, and all125 human signoffs unchanged. The reader retains11 flagged group comparisons; these remain source/availability/assignment diagnostics rather than repaired biological values.
+
+
+## 2026-11-30 ARO trail pursued: online abstract limitation established
+
+Followed the 1992 groundhog lead through archived ARO entries, the older membership archive, the NLM serial catalog and the local reference library. **Historical 90.2° remains unverified; no further numerical source gap was closed.** Current totals remain **106 complete at extracted precision / 6 partial / 13 other workflows**, **64 replot pairs**, with **all 125 human signoffs pending and unchanged**.
+
+The groundhog trail is now specific enough for a print/author-copy acquisition:
+
+- The old ARO archive path survives in Wayback as individual 1992 records. Entries **035** and **470** explicitly state that abstract bodies are unavailable before 1994; these are metadata records, not scans of the 1992 book. Candidate 146, 051/51 and year-index requests did not recover the target. Two broader index requests timed out; these were recorded as access failures.
+- The [NLM serial record](https://www.ncbi.nlm.nih.gov/nlmcatalog/?term=0742-3152) identifies **NLM ID 8916568, OCLC 10319377, ISSN 0742-3152**. Its former ARO `AbstractArchives` link was followed in a browser and leads to a website-not-configured result. The record identifies the serial; it does **not** establish that a particular library currently holds the 1992 volume.
+- A local primary Conesa et al. **1991** scan was found and inspected: **abstract 83, printed page 24, PDF page 2**. It is the earlier groundhog hearing/audiogram study and contains no retinal-width statement. It must not be confused with Conesa, Koay & R. S. Heffner’s **1992 localization** abstract. The private library-supplied scan was inspected in place and not copied into this repository.
+- The 2007 vector Figure 6 explicitly identifies groundhog as **glyph 7**. Corrected the reader header’s old description of comparison points as unlabelled. A caption citation to the localization abstract does not by itself verify a numerical retinal width. **90.2° stays secondary and unverified; the separate 2026 primary 90.5° result is not substituted.**
+
+**Next source acquisition:** the actual 1992 15th ARO Midwinter abstract book or an author copy, located using the Conesa/Koay/R. S. Heffner title. Check **locator 146** from the 2007 reference and **page 51** from the author CV; abstract-number/page conventions remain unconfirmed until the book is seen. Check whether the text actually reports retinal width or only sound localization. If the latter, pursue the original retinal annotation or a hydrated Bath compilation source note. Bibliographic identifiers above are ready for library discovery. No external request was sent.
+
+Other source leads were pursued as well:
+
+| Case | New finding | Remaining route |
+|---|---|---|
+| Chugani 2A and 2B–D | Located the primary Kuzawa–Chugani 2014 reanalysis, DOI **10.1073/pnas.1323099111**. Its methods reuse PET observations and model cerebrum, brainstem and cerebellum; supplementary Fig. S1 is a specific lineage lead. The linked PDF did not arrive by HTTP, browser navigation reached a reCAPTCHA challenge, and the publisher request returned 403. **The supplement was not inspected.** The local 1987 EndNote PDF is byte-identical to the working source. | Obtain readable `pnas.1323099111.sapp.pdf`; determine whether it supplies points or only fits/aggregates, then reconcile the cohort, ages and region definitions before using it. It cannot presently fill the 19/44 unresolved glyphs or establish patient identity. |
+| Koay Figure 7 | The alternate Egyptian-fruit-bat EndNote PDF has a different file hash, but its **1238×1650 Figure 7 pixels are exactly identical** to the current source. Its higher-resolution neighbouring image is a bibliography page. The other Koay 1998 file is a different paper. Public paper-location metadata supplies no new PDF. | A genuinely different original Figure 7 image is needed for 24/32; do not repeat the same pixels under a different PDF wrapper. |
+| Feinberg Figure 1c | Local EndNote PDF is byte-identical to the working source; public paper-location metadata supplies no new PDF. Later curve reprints do not supply individual CMR coordinates. | A different author original/artwork or the actual 29 observations; retain 28 drawable rings and the source-count limitation. |
+| Ballesteros Figure 3A | Checked the coauthor’s Columbia publication page and DeFelipe publication trail. No original 2006 artwork/data download was exposed. Local EndNote PDF is byte-identical; related studies are different experiments. | Original Sholl artwork/table and a statistic definition for this experiment. Preserve the 13 measured tips and 59 unresolved potential directions. |
+
+Current six-case findings and next actions: `figure_ARO_and_source_leads_2026-11-30.csv`. The **37 retrieval/browser checks**, including response type, available hashes and failures, are in `figure_ARO_and_source_retrievals_2026-11-30.csv`. Groundhog evidence is in `Heffner_etal_2007/reference_tables/Heffner_etal_2007_Figure6_ARO_source_trail.csv` and `_ARO_archive_limit_evidence.json`. Twelve item CSV/snapshot hashes are preserved in `figure_ARO_followup_unchanged_inputs.csv`.
+
+No scientific data, figure coordinates, replot, merge, fit or human-signoff field changed in this pass. Only source documentation, reader comments and audit checks changed. Final verification passed: 12 item CSV/snapshot hashes unchanged, 16 CSV/TSV pairs equal, 2,042 source diagnostics, 64 replot pairs and all 125 human-signoff fields unchanged. Older sections below retain earlier search states. Verification results are in `figure_snapshot_audit_verification.json`.
+
+## 2026-11-30 six-gap follow-up: all searched; source gaps remain open
+
+All six outstanding cases were revisited. No additional source gap can be closed from the evidence retrieved. Counts remain **106 complete at extracted precision / 6 partial / 13 other workflows**, with **64 replot pairs** and **all 125 human signoffs pending and unchanged**. This pass corrected a Chugani plotting issue while preserving every numerical item CSV, snapshot and public TSV.
+
+- **Chugani Figure 2A and 2B–D:** Wiley retrieval remained blocked (403), and the primary scans remain the best available artwork. The replots previously used inferred Table 1 slot ages rather than the measured abscissae already carried in the item CSV. Both now use `age_years_from_abscissa` for all **314 child glyphs** (97 + 217); maximum x changes are **0.1482 / 0.1483 years**. The 13 adult categories and caption-linked SEMs are retained. Ran both scripts and inspected their PNGs against all four native panels. Definitions now distinguish inferred slot ages from measured plot coordinates. All 63 unresolved expected glyph slots (19 + 44), patient associations and bin discrepancies remain explicit.
+- **Ballesteros Figure 3A:** newly located DIGITAL.CSIC record [10261/12841](https://digital.csic.es/handle/10261/12841) has the correct title/DOI but no downloadable artwork/data bitstream. A larger publisher-image probe returned 404. Re-reading the full primary paper confirms Table 1's SEM definition concerns spine morphometry, without defining the Figure 3 Sholl bars. Re-inspected all six source columns; no additional assignable tip was recovered. A complete **72-direction inventory** records 13 measured tips and 59 unresolved directions, without interpreting hidden tips as absent. Original means and existing measured endpoints remain unchanged.
+- **Feinberg Figure 1c:** an author-uploaded ResearchGate record was located, but direct retrieval returned 403; publisher-image probes returned 404. Native infant/peak arcs still support 28 drawable circles, with model N=29. The caption/table do not identify an extra individual coordinate. No fitted-curve value or cross-paper coordinate was substituted.
+- **Koay Figure 7:** the author PDF URL again returned HTTP 200 HTML rather than a PDF. The newly located CiteSeer record `10.1.1.604.2097` returned 404 at its PDF endpoint; the USF record is bibliographic. The native 24/32 discs still run into label text; no independent centres were invented. Earlier 14/19/54 corrections and the source-shared 8/57 glyph remain.
+- **Heffner 2007 Figure 6:** narrowed the historical groundhog trail to Conesa, Koay & R. S. Heffner's **1992 ARO volume 15** abstract, locator **146** in the 2007 reference and **page 51** in the author CV. These may be abstract-number/page conventions; neither verifies a retinal width. The current ARO archive page reaches 2003; its media search for 1992 was empty, which does not prove the older book is unavailable elsewhere. Both original Bath workbook candidates are dataless cloud placeholders; a bounded read of the second also failed with **TimeoutError / Errno 60**, without exposing workbook contents. Keep historical **90.2° unverified/secondary** and the separate 2026 primary **90.5°** result distinct. Next: inspect the actual 1992 abstract and/or a hydrated original annotation, checking whether it reports retinal width or only sound localization.
+
+Current case results and precise next actions: `figure_remaining6_review_2026-11-30.csv`. The 18 logged HTTP/discovery/cloud attempts, including response types and available content hashes, are in `figure_remaining6_source_attempts_2026-11-30.csv`. Endpoint probes and access failures are explicitly distinguished from located usable sources. New source-detail crops and Chugani row-level abscissa audits are in the paper reference folders. The four pre-pass Chugani data hashes are preserved in `figure_remaining6_unchanged_inputs.csv`.
+
+Verification passed after a byte-identical ledger rebuild and refreshed source-input hashes: 125 ledger rows; 64 replot pairs; 16 CSV/TSV pairs equal; 2,042 source diagnostics; all four pre-pass Chugani CSV/snapshot hashes unchanged; 314 child abscissae audited; all 125 human signoffs unchanged. The source gaps still require original artwork, individual observations or provenance documents. Human review remains separately pending. No merge, fit, invented observation, or new statistical uncertainty type was introduced. The commands below remain applicable; machine-readable results are in `figure_snapshot_audit_verification.json`.
+
+## 2026-11-30 remaining eleven: all reviewed, five assistant comparisons resolved
+
+Current counts: **106 complete at extracted precision, 6 partial, 13 exclusions/other workflows**. There are **64 standalone replot script/PNG pairs** and 61 non-replot items. **All 125 human signoffs remain pending and unchanged.** The item-by-item results and next actions are in `figure_remaining11_review_2026-11-30.csv`. Earlier sections below are historical and retain their earlier counts.
+
+The retinal-mask omission was addressed first. The following five assistant source comparisons are now complete at their documented extraction precision:
+
+- **Heffner 2007 Figure 4:** rebuilt complete native-pixel density masks, including the omitted inferior Ph ≥75% patch, label holes and explicit optic-disc exclusions. Both Ph components are preserved; ≥75% areas are now **0.439 mm² (Ph) / 0.289 mm² (Cp)**. Every dependent area, percentage and extent was regenerated from the frozen masks. Deposited editable SVG, every pixel-edge vertex, indexed mask, source overlays and a read-only mask/trace checker. One-pixel boundary sensitivity replaces the unsupported blanket ±3% assertion; it is a geometric diagnostic, not statistical uncertainty. Added and inspected a standalone contour replot reading geometry directly from the item CSV.
+- **Heffner 2003 Figure 5:** recovered eight source circles from visible native ring arcs, including two additional rhesus-cluster rings. All **70 glyphs** are present (59 open circles, 8 filled circles, 3 triangles); prior coordinates were retained. Anonymous points stay anonymous. Aj retains its plotted coordinate and the explicitly documented figure/Results discrepancy.
+- **Carlo–Stevens Figure 2:** the overlapping mouse circle and monkey diamond have offset centres. Independent native arcs/vertices support three corrections: mouse 7 A **135.3→136.8 thousand**, monkey 6 B **94.0→92.1**, C **42.2→42.9**. Confirmed the two line-covered B diamonds. All 24 rows and previous thickness estimates remain; A−B−C residual is at most 0.6 thousand without forcing equality. The local one-page supplement contains histology/specimen metadata, no raw point table. Removed diagnostic regression refits from the normal reader.
+- **Koay 1998 Figure 6:** recovered point 13 from its native circle lobe and label. There are **68 numeric source points**; the separate Figure-7-only beluga row 61 remains blank. All 68 label-neighbourhood crops were inspected, and the other 67 measurements retained.
+- **Wu Figure 21:** the source has uncapped SEM stems. Native M1 tips support approximate upper endpoints **13/13/16 µA**, giving SEMs **2/1/3 µA** from independently rounded means. All 20 endpoints are now present; previous SMA corrections remain. The replot now draws uncapped stems. Small M1 SEMs retain explicit pixel/rounding limitations.
+
+The other six cases were also worked on; their specific evidence gaps remain active:
+
+| Item | Resolved this pass | Remaining evidence needed |
+|---|---|---|
+| Ballesteros Figure 3A | Added nine independently visible one-sided tips: **13 endpoints across 11 marker rows**, including the earlier two pairs. All 36 means unchanged; replot preserves one-sided readings. | Original artwork or numeric endpoints for covered tips, plus a source definition of the uncertainty statistic. No missing opposite end was reflected. |
+| Chugani Figure 2A | Preserved 101 glyphs and four printed adult mean/SEM pairs; deposited a full slot-coverage manifest and qualified synthetic patient IDs. | **19** expected child glyphs remain unresolved; source does not label patient identities. Obtain original regional observations or source annotations. |
+| Chugani Figure 2B–D | Preserved 226 glyphs and nine printed adult mean/SEM pairs; added the same identity qualifications. | **44** expected child glyphs remain unresolved, plus patient associations and existing age-bin discrepancies. |
+| Feinberg Figure 1c | Removed a false detection on curve ink, recovered a separate peak-cluster ring and corrected another centre. Removed forced age-rank allocation to source bins. | **28 visible rings versus model N=29**: original artwork/observations needed for the overprinted or omitted observation. No coordinate borrowed from another paper. |
+| Heffner 2007 Figure 6 | Rechecked historical groundhog provenance; kept the newer 2026 primary 90.5° observation separate. | Historical **90.2°** primary provenance remains unverified. A candidate original cloud workbook timed out; this is unavailable evidence, not corruption or a no-match. Inspect a hydrated compilation/source annotation or pre-2007 primary record. |
+| Koay 1998 Figure 7 | Separated and corrected 14/19/54. The two arrows for 8/57 lead to one source glyph, retained as shared. | Individual centres for **24/32** remain inseparable from touching text. Their existing measurements retain explicit low-confidence flags; seek original artwork/values. |
+
+Chugani's combined coverage manifest has 390 region/age slots and explicitly lists all 63 unresolved slots. Synthetic Pnn labels are abscissa-based bookkeeping and must not be joined across regions as known individuals. No child measurement or age was changed to force agreement with printed group statistics.
+
+Ten readers rebuilt local CSV and registered public TSV outputs, with separate `*_remaining11_output_diff.csv` records and preserved pre-pass captures. Their ten standalone replots were run and inspected (Chugani PNGs remain byte-identical); item READMEs record commands, source references and omissions. No merge or biological fit was run. Registry workbooks were unchanged.
+
+Verification passed: **125 ledger rows, 64 replot pairs, all 16 checked CSV/TSV pairs equal, 82 hashed source/check inputs, and 2,042 source-geometry diagnostics** (564 matched, 18 within reading tolerance, 1,459 ink-support-only checks, one resolved retinal omission). Ink support is a diagnostic, not proof of point identity. Retinal mask/trace/SVG round-trips and one-pixel sensitivity checks pass. Koay's 57 shared high limits retain median absolute difference 0.85%, maximum 3.05%; all 20 Wu endpoint arithmetic checks close. Human visual review is still required for every item.
+
+Commands from the repository root (the geometry checker requires numpy, Pillow and pdfplumber; verification also requires openpyxl; the mask checker uses numpy, Pillow and scikit-image):
+
+```sh
+python3 ____TODO/build_figure_snapshot_audit_ledger.py
+/Users/crossmodal/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 ____TODO/check_figure_source_geometry.py
+python3 Heffner_etal_2007/reference_tables/Heffner_etal_2007_Figure4_mask_review.py
+python3 Koay_etal_1998_a/reference_tables/Koay_etal_1998_a_Figures6_7_crosscheck.py
+python3 ____TODO/check_figure_internal_arithmetic.py
+python3 ____TODO/verify_figure_snapshot_audit.py
+```
+
+Machine-readable verification: `figure_snapshot_audit_verification.json`. Continue with the six evidence gaps above; keep human signoffs pending.
+
+## 2026-11-30 further source search: 3 of the 14 cases resolved
+
+Current assistant comparison counts are **101 complete at the extracted scope,
+11 partial, and 13 exclusions/other workflows**. All **125 human signoffs remain
+pending and unchanged**; all **63 replot pairs** remain present. The prior pass
+below is retained as history. The 14-case results and explicit next actions are in
+`figure_source_followup_2026-11-30.csv`; URL, content-type, dimension and hash
+records are in `figure_source_assets_followup_2026-11-30.csv`.
+
+- Buchanan red panda: removed unsupported `superior_triangular=yes`; it is now
+  unassigned, with the species-specific enlarged club-shaped head recorded. This
+  does not assert absence. The categorical source comparison is complete.
+- Heffner 2020 Figure3: the publisher image and original vector crop identify
+  **Alpaca=m069, Pig=m068, Reindeer=m070**. The two previously suspected alpaca
+  circles are unlabeled. All77 glyphs remain; label assignments and outputs were
+  corrected and the replot rerun/inspected.
+- Kaskan Figure3: original PDF vectors provide **56 whole glyphs** (27/29 in a/b),
+  replacing46 coarse raster readings. Source object IDs, tick calibrations and
+  the prior46-row capture are preserved. All8 diurnal circles and2 crosses per
+  panel are present; square counts are17/19, versus the caption's20. This is a
+  source availability discrepancy, not permission to invent four observations.
+  Four arrows and their unique same-group cross-panel x matches were reviewed,
+  including Saimiri. Replot symbols and above-axis points were fixed.
+- Ballesteros Figure3A: the larger publisher image supports two separate M2 3-D
+  cap pairs at75/100µm: lower–upper25.8–27.6 and22.4–24.2 intersections. Frozen
+  cap pixels and calibration are preserved; all36 means stay unchanged. The cap
+  statistic remains unspecified and other caps remain unresolved. Filled S2
+  diamond replot coding was also fixed.
+- Chugani Figure2A/B–D: all **13 adult means/SEMs** are printed in caption-linked
+  Table2. They are now separate fields alongside the unchanged digitized values.
+  Replots show adult symbol height=SEM at the printed mean, as the caption states,
+  without inventing separate whisker tips. The19/44 unresolved child glyphs and
+  existing complete-bin discrepancies remain active.
+- Heffner 2007 Figure6: three comparison widths now have primary numeric support,
+  including **chinchilla144° in the 1994 Results p252**. The new 2026 primary
+  Table2 reports **groundhog90.5°**, whereas this historical item carries90.2°.
+  Both are documented; the older value is not silently replaced.
+- Heffner 2007 Figure4: independent source-component checking confirms a
+  **260-pixel inferior ≥75% black patch omitted** by the old size threshold.
+  Source main+inferior pixels total2201 versus1940 frozen (including one edge
+  pixel difference). Full contour masks, text holes and optic-disc treatment
+  need review before all dependent areas can be corrected; numeric totals were
+  not patched in isolation. Annotated source evidence and seeds/counts are saved.
+
+The remaining eleven cases have source-specific blockers: merged Ballesteros
+caps despite a larger969x1683 publisher image; Carlo concentric/line-covered
+markers; Chugani child overlaps (two items); Feinberg's superimposed point;
+Heffner2003 merged circles plus a source figure/Results discrepancy; the retinal
+mask issue; historical groundhog provenance; dense Koay6/7 labels (two items);
+and three Wu M1 SEM tips. **Koay61 is Figure7-only, not a missing Figure6
+measurement; point13 is the genuine missing Figure6 reading.** Publisher/PMC
+renditions that were smaller than the local native artwork were not treated as
+improvements. The former Toledo PDF URL now returns university HTML, and another
+EndNote Koay1998 PDF is a different paper; neither supplies missing values.
+
+Seven item readers rebuilt their CSV/public TSV outputs. Each has a separate
+`*_followup_output_diff.csv`; old correction diffs are retained. Five existing
+replots were rerun and inspected (Ballesteros, Heffner2020, Kaskan, Chugani A and B–D).
+No merge or biological fit was run. Source calibration uses only printed ticks.
+Human visual signoff is still required for every item.
+
+Run with Python containing numpy, Pillow, pdfplumber and openpyxl, plus Poppler:
+
+```sh
+python3 ____TODO/build_figure_snapshot_audit_ledger.py
+python3 ____TODO/check_figure_source_geometry.py
+python3 ____TODO/check_figure_internal_arithmetic.py
+python3 ____TODO/verify_figure_snapshot_audit.py
+```
+
+The geometry report explicitly includes the known retinal omission; a successful
+verification checks that it remains documented and partial, not that it vanished. Final verification
+passed with1,992 diagnostics,69 hashed inputs,10 checked CSV/TSV pairs and an
+unchanged discovery rebuild. Existing child-point/group discrepancies remain open.
+
+
+## 2026-11-30 available-source assistant pass finished
+
+The 53 previously partial entries received a further source/evidence review, recorded
+individually in `figure_source_review_2026-11-30.csv`. The main ledger now has
+**98 comparisons complete at extracted precision, 14 partial with specific source
+limitations, and 13 exclusions/other workflows**. All 125 entries remain classified;
+all **63 applicable replot script/PNG pairs** are present. These are scoped assistant
+results, not an unqualified verification of every biological interpretation.
+All **125 human visual signoffs remain pending and unchanged**.
+
+Four datasets were corrected, their item CSV/public TSV outputs rebuilt, and their
+separate replots run and inspected against the originals:
+
+- **Heffner 2020 Figure 3:** 79 size-filtered PDF path candidates became **77 complete
+  source glyphs** (55 circles, 11 squares, six triangles, three diamonds, two stars).
+  The old method omitted all rectangle-based squares, counted separate diamond edges,
+  included arrowheads/masking paths, and merged two overlapping circles. Fourteen old
+  path rows were removed and twelve glyph rows added. The reviewed source-object map,
+  corrected label assignments and source shape/fill fields are preserved in the paper's
+  `reference_tables/`. The extractor validates the frozen table against that map without
+  overwriting it; the old automatic label heuristic preserves curated assignments.
+- **Shultz–Dunbar Figure 1:** isolated Detour plus P011 was at source row 1223.5,
+  not 1162. Ability changes from 0.630263393305677 to 0.579628254588108. Other
+  scientific values and genus hypotheses are unchanged; replot task symbols were fixed.
+- **Norlén Figure 1:** removed one unsupported Maltose-circle coordinate at (1129,792),
+  leaving **91 points**. Other scientific values are unchanged; later source/point
+  order fields shift. No SD was inferred from the caption's wording.
+- **Wu Figure 21:** three SMA upper SEM tips move from rows 546/533/541 to
+  554/538/548. Upper endpoints change 41/49/44 to 36/46/40 µA; all means are unchanged.
+  The frozen source-coordinate reference and snapshot agree. Three tiny M1 SEMs stay blank.
+
+Each corrected paper has a cell/row-level `*_source_audit_output_diff.csv` and an
+updated README with commands and omissions. No merge or model fit was run. Corrections used specifically inspected source
+evidence and frozen coordinate references; original digitizers were not rerun to replace their outputs. Read-only source checks now compare original PDF primitives,
+native raster coordinates, source bar/cap records and independent renders:
+
+```sh
+python3 ____TODO/check_figure_source_geometry.py
+python3 ____TODO/check_figure_internal_arithmetic.py
+python3 ____TODO/verify_figure_snapshot_audit.py
+python3 ____TODO/build_figure_snapshot_audit_ledger.py
+```
+
+The discovery rebuild now normalizes item/path keys to Unicode NFC: decomposed
+macOS accented filenames no longer erase saved review fields. Two consecutive
+rebuilds were byte-identical.
+
+The geometry checker requires numpy, Pillow, pdfplumber and Poppler `pdfimages`.
+It writes `figure_source_geometry_checks.csv` and a SHA-256 input manifest.
+Optional `--views /path/to/temp` recreates temporary source overlays and point-crop
+contact sheets; those are source-comparison aids, not replots or human signoff.
+Nearness to source ink is explicitly a diagnostic, not marker-identity proof.
+
+Final verification passed: 1,917 source diagnostics (1,435 ink-support diagnostics,
+464 primitive/whole-glyph matches, 18 edge-neighborhood checks), 58 hashed inputs,
+125 ledger entries, 63 replot pairs, matching CSV/TSV contents for all four
+corrected items, and unchanged registry workbooks/human signoffs. The machine-readable
+result is `figure_snapshot_audit_verification.json`. Passing these diagnostics does
+not close the 14 source/interpretation limitations below.
+
+The remaining 14 partials are **specific unresolved readings**, not a general
+request to repeat the shape pass: small Ballesteros uncertainty caps; a red-panda
+triangular-versus-club-shaped coding question; Carlo occlusions; Chugani overlaps and
+glyph-size SEM (two items); Feinberg's overlapping 29th marker; eight merged Heffner
+2003 circles/Aj discrepancy; Heffner 2007 segmentation masks and two unlocated primary
+comparison widths (two items); two Heffner 2020 label ambiguities; missing Kaskan
+calibration/overprinted markers; missing/dense Koay 1998a Figure 6 readings; shared
+Koay Figure 7 clusters; and three unreadable Wu M1 SEMs. The main ledger and dated
+review CSV specify the needed source, annotation or adjudication for each.
+
+Non-replot follow-up closes Dom's seven OCR exceptions and the Preuss 1999/2002
+diagram/photo-mark rows at their recorded scope. Winkler now has an explicit
+67-row `Figure1_tip_audit.csv`: all Table 1 taxa located (four wrapped scientific
+names checked), 66 Figure 1 tips plus the table-only domestic ferret, matching
+colour codes and seven diamonds. The paper's prose N=65 versus its 67 listed taxa
+and 66 tips remains a publication bookkeeping discrepancy; no roster row was dropped.
+
 ## 2026-11-28 all-figure internal-opportunity and non-replot second pass
 
 `figure_internal_check_opportunity_ledger.csv` now records a relationship decision for all 63 numeric/replotted items. Fifteen reproducible arithmetic/identity screens are in `figure_internal_arithmetic_checks.csv` (`python3 ____TODO/check_figure_internal_arithmetic.py`). These add Babushina log-frequency/pressure-reference checks; Heffner 1985 A/B-versus-mean and Heffner 2014 individual-versus-summary checks; Itoh printed percentage checks; Wu and Sheridan uncertainty-endpoint checks; Braitenberg calibration checks; and Westergaard panel-label alignment. The Heffner 1985 64-kHz mean differs from the digitized A/B average by 2.7 dB and remains a source-glyph review item. Three Braitenberg displayed half-integer rounding boundaries are precision flags, not source corrections. Existing checks in Barks, Kochiyama, Hevner, Koay, Heffner and other families were retained without duplicating extraction. The remaining items have a stated reason a direct equation is unavailable (different cohorts, constructs, regions or missing denominator).

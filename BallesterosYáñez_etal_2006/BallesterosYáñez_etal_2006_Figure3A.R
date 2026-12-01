@@ -42,13 +42,36 @@ final.dataframe <- do.call(rbind, lapply(seq_len(nrow(snapshot)), function(i) {
   }))
 }))
 
+# Independently separable source cap tips; the source does not define their statistic.
+u <- read.csv(file.path(folder, "reference_tables", paste0(item_name, "_uncertainty_readings.csv")), stringsAsFactors=FALSE)
+final.dataframe$source_uncertainty_lower_endpoint_approx <- NA_real_
+final.dataframe$source_uncertainty_upper_endpoint_approx <- NA_real_
+final.dataframe$uncertainty_type_as_published <- "unspecified"
+final.dataframe$uncertainty_reading_status <- "not independently resolved; do not infer endpoint or absence"
+for (i in seq_len(nrow(u))) {
+  area <- gsub("V2L_TeA", "V2L/TeA", sub("_[23]D$", "", u$series_as_snapshot[i]))
+  dimension <- sub(".*_([23])D$", "\\1-D", u$series_as_snapshot[i])
+  j <- which(final.dataframe$area_as_published == area & final.dataframe$analysis_dimension == dimension &
+             final.dataframe$distance_from_soma_um == u$distance_um[i])
+  stopifnot(length(j)==1L)
+  convert <- function(y) round((u$axis_zero_y_px[i]-y) /
+                        (u$axis_zero_y_px[i]-u$axis_30_y_px[i])*u$axis_upper_value[i], 1)
+  final.dataframe$source_uncertainty_lower_endpoint_approx[j] <- convert(u$lower_cap_y_px[i])
+  final.dataframe$source_uncertainty_upper_endpoint_approx[j] <- convert(u$upper_cap_y_px[i])
+  final.dataframe$uncertainty_reading_status[j] <- if (!is.na(u$lower_cap_y_px[i]) && !is.na(u$upper_cap_y_px[i]))
+    "two separately visible caps; approximate native-pixel reading" else
+    "one separately visible cap; opposite endpoint unresolved, not inferred"
+}
+
 utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names = FALSE, na = "", fileEncoding = "UTF-8")
 dir.create(file.path(root, "__Public", "comparative-data"), recursive = TRUE, showWarnings = FALSE)
 # Never silently replace a different pre-existing public table.
 p <- file.path(root, "__Public", "comparative-data", paste0(item_encoded, ".tsv"))
 if (file.exists(p)) {
   old <- utils::read.delim(p, check.names = FALSE, stringsAsFactors = FALSE, na.strings = "", fileEncoding = "UTF-8")
-  stopifnot(isTRUE(all.equal(old, final.dataframe, check.attributes = FALSE)))
-} else {
-  utils::write.table(final.dataframe, p, sep = "\t", row.names = FALSE, quote = TRUE, na = "", fileEncoding = "UTF-8")
+  stable <- setdiff(intersect(names(old), names(final.dataframe)),
+                    c("source_uncertainty_lower_endpoint_approx", "source_uncertainty_upper_endpoint_approx",
+                      "uncertainty_type_as_published", "uncertainty_reading_status"))
+  stopifnot(isTRUE(all.equal(old[stable], final.dataframe[stable], check.attributes = FALSE)))
 }
+utils::write.table(final.dataframe, p, sep = "\t", row.names = FALSE, quote = TRUE, na = "", fileEncoding = "UTF-8")

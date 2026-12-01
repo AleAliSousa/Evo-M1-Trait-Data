@@ -33,3 +33,11 @@ expected from the different individual-brain reconstruction. The three
 exceptions are Fr O NT, Te I EH and Ce P NT. This is an internal pattern
 check, not an equality rule or human visual signoff. A human comparison of
 the small raster caps remains pending.
+
+## Source audit continuation (2026-11-30; Kochiyama_etal_2018_ExtendedDataFigure4)
+
+Reassembled the original two1297×440 raster strips at their printed origins; checked13 region titles,39 means/upper SD caps, NT/EH/MH order and each panel axis, including0.9 lower bound forOc SM and1.1 upper bounds forCe V/A. Existing source_barcheck evidence retained.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

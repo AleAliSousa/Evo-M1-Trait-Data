@@ -50,3 +50,11 @@ kHz; dB SPL.
 | `__Public/comparative-data/10.1016%2Fj.heares.2012.09.011_Figure2.tsv` | public TSV (repo-level) |
 
 Human visual check of the snapshot: pending (record `DDMMYYYY_initials` in `__ReadMe.xlsx` column AH).
+
+## Source audit continuation (2026-11-30; Heffner_etal_2013_Figure2)
+
+Independently matched all 38 snapshot coordinates to original PDF path vertices within 0.015pt; source black pure-tone and grey noiseband identities, all tick scales and the 60-dB guide were inspected on PDF p.4.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

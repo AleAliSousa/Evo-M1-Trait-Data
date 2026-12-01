@@ -1,5 +1,25 @@
 # Koay, Heffner & Heffner (1998) — Figure 6
 
+## Remaining-eleven source correction pass (2026-11-30)
+
+Recovered point13 directly from its native circle lobe and label, using separately frozen printed-tick calibration. Now68 numeric source points plus the structurally absent Figure7-only beluga row. Reviewed all68 label-neighbourhood source crops; retained the other67 readings. Native reading reference and full source overlay deposited.
+
+Assistant comparison complete at extracted precision. Keep61 absent from Figure6 and retain source-specific taxonomic/citation notes. Human visual signoff pending.
+
+Commands from the repository root: `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure6.R`; `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure6_replot.R`. The replot reads only the item CSV. Output changes: `reference_tables/Koay_etal_1998_a_Figure6_remaining11_output_diff.csv`; earlier capture: `reference_tables/Koay_etal_1998_a_Figure6_pre_remaining11_capture.csv`. No merge was run.
+
+Earlier capture/review history follows; this pass supersedes conflicting old counts, copying assumptions and methods.
+
+## Further source search and correction (2026-11-30)
+
+Inspected native1239x1650 150-dpi page and dense13/14/18 cluster. Author PDF URL and moved-path retry return university HTML, not a PDF (search cache had looked like PDF). Second EndNote1998PDF is a different paper, not a better copy. Corrected missing-case accounting:13 genuinely unresolved;61 is explicitly Figure7-only.
+
+Remaining: One genuine Figure6 point13 (Macaca irus) lacks coordinates; dense13/14/18 and other labels lack independent click evidence.61 is not a missing Figure6 measurement.
+
+Seek genuine original APA artwork/click evidence for point13 and dense labels. Keep61 structurally absent; do not fill either from related1998 papers. Human signoff pending.
+
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
+
 ## Replot check (2026-11-26)
 
 Run `Rscript --vanilla Koay_etal_1998_a_Figure6_replot.R` from the paper
@@ -61,3 +81,11 @@ Check rows citing "Koay et al 1998" for the two figure traits, 94 rows:
 - `species_key.csv` token: `Koay1998`.
 
 **2026-11-28 cross-item check:** Run `python3 Koay_etal_1998_a/reference_tables/Koay_etal_1998_a_Figures6_7_crosscheck.py` from the repository root. The same high-frequency limit is Figure 6's y coordinate and Figure 7's x coordinate. For 57 shared numeric figure labels, independent digitizations differ by a median absolute 0.85% and maximum absolute 3.05%. Figure-specific missing/extra labels are excluded. This supports source identity and axis calibration at the current digitization precision; it is not human signoff or a reason to overwrite either reading.
+
+## Source audit continuation (2026-11-30; Koay_etal_1998_a_Figure6)
+
+Retained prior same-source axes/outlier checks and57-label cross-figure check; current source-limited review does not recover two missing-coordinate rows or separate all dense numbered labels. The public snapshot lacks raw click coordinates.
+
+Still unresolved: Two source rows lack coordinates, and dense-cluster labels cannot all be traced from the public snapshot, which has no click records. Recover the original point/click evidence or a higher-resolution source and reconcile each remaining dense-cluster label; do not supply the two absent coordinates by cross-paper substitution. Human visual signoff pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

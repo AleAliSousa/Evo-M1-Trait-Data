@@ -85,3 +85,11 @@ Generated from `reference_tables/Heffner_etal_2014_errata.csv` by `_tools/datase
 ## Additional assistant check
 
 Internal arithmetic screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` verifies the recorded three-animal means and ranges at 14 frequencies against the individual thresholds; the maximum difference is 0.0033 dB. This tests the derived fields, not independent source glyph placement. Human visual signoff remains pending.
+
+## Source audit continuation (2026-11-30; Heffner_etal_2014_Figure3)
+
+Inspected all 42 letter-marker source crops and the original printed frequency/ordinate ticks. A/B/C identities are retained even where letters touch; the printed20 versus position22.5-kHz publication discrepancy is preserved.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

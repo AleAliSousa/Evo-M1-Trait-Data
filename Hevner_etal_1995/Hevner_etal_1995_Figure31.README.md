@@ -125,3 +125,11 @@ Run `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript --vanilla Hevner_etal_1995/Hevn
 
 <!-- errata:begin -->
 <!-- errata:end -->
+
+## Source audit continuation (2026-11-30; Hevner_etal_1995_Figure31)
+
+Rechecked A/B/C region order, ND, scales and all 35 recorded mean positions plus available SEM endpoints against an independent600-dpi render; native-ink diagnostics supplement the README’s earlier independent within-one-pixel implementation. Text-versus-figure discrepancies remain printed-source ambiguities.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

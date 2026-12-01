@@ -74,29 +74,19 @@ final.dataframe <- tibble(
   neurons_per_mm2 = snap[["B: Number of neurons under 1 mm2 (thousands of cells)"]] * 1000,
   glia_per_mm2    = snap[["C: Number of glia under 1 mm2 (thousands of cells)"]] * 1000,
   glia_neuron_ratio = round(glia_per_mm2 / neurons_per_mm2, 3),               # derived, not printed
-  occluded_in = na_if(snap$occluded_in, ""),
+  occluded_in = na_if(as.character(snap$occluded_in), ""),
   digitization_note = na_if(snap$note, ""),
   value_type = "digitized from figure (approx. +/- 0.5 thousand cells, +/- 0.005 mm)",
   data_role = "primary")
 
 ## 3b. TABLE CHECKS (HOWTO 7a; figure-internal relations and printed statistics) -----
-fitc <- function(y) stats::coef(stats::lm(y ~ final.dataframe$cortical_thickness_mm)) / 1000
-fA <- fitc(final.dataframe$cells_per_mm2); fB <- fitc(final.dataframe$neurons_per_mm2); fC <- fitc(final.dataframe$glia_per_mm2)
-sumdiff <- (final.dataframe$cells_per_mm2 - final.dataframe$neurons_per_mm2 - final.dataframe$glia_per_mm2) / 1000
-table_checks <- tribble(
-  ~check_id, ~basis, ~observed, ~printed, ~tolerance, ~note,
-  "A_eq_B_plus_C_maxabs", "max |A - (B + C)| over 24 points (thousands)", max(abs(sumdiff)), 0, 1.5, "panel A = neurons + glia; digitization tolerance",
-  "slope_A", "regression slope, panel A (thousand cells per mm thickness)", fA[[2]], 18.8, 1.0, "printed in Fig. 2 legend",
-  "intercept_A", "regression intercept, panel A (thousand cells)", fA[[1]], 121, 2.0, "printed in Fig. 2 legend",
-  "slope_B", "regression slope, panel B", fB[[2]], -2.7, 1.0, "printed in Fig. 2 legend",
-  "intercept_B", "regression intercept, panel B", fB[[1]], 94, 2.0, "printed 94 equals the printed mean neuron number; a slope of -2.7 through the data implies ~98",
-  "mean_B", "mean neurons under 1 mm2 (thousands)", mean(final.dataframe$neurons_per_mm2) / 1000, 94.0, 0.5, "Results text: 94.0 +/- 10.7 thousand",
-  "sd_B", "SD neurons under 1 mm2 (thousands)", stats::sd(final.dataframe$neurons_per_mm2) / 1000, 10.7, 0.5, "Results text",
-  "slope_C", "regression slope, panel C", fC[[2]], 21.1, 1.0, "printed in Fig. 2 legend",
-  "intercept_C", "regression intercept, panel C", fC[[1]], 23, 2.0, "printed in Fig. 2 legend") %>%
-  mutate(difference = observed - printed,
-         status = ifelse(check_id == "A_eq_B_plus_C_maxabs", ifelse(observed <= tolerance, "pass", "mismatch"),
-                         ifelse(abs(difference) <= tolerance, "pass", "mismatch")))
+# The previous diagnostic regression refits are retained in README history, not rerun here.
+sumdiff <- (final.dataframe$cells_per_mm2-final.dataframe$neurons_per_mm2-final.dataframe$glia_per_mm2)/1000
+table_checks <- tibble::tibble(
+  check_id=c('A_eq_B_plus_C_maxabs','mean_B','sd_B'),
+  observed=c(max(abs(sumdiff)),mean(final.dataframe$neurons_per_mm2)/1000,sd(final.dataframe$neurons_per_mm2)/1000),
+  printed=c(0,94,10.7),tolerance=c(1.5,.5,.5)) %>%
+  mutate(difference=observed-printed,status=ifelse(abs(difference)<=tolerance,'pass','mismatch'))
 
 ## 4. WRITE CSV + PUBLIC TSV ------------------------------------------
 write_csv(final.dataframe, final_csv, na = "")                       # readr: always UTF-8

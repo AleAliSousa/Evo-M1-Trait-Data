@@ -1,0 +1,204 @@
+panel,series,slot,field,before,after,human_visual_signoff
+A,Frontal cortex,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+A,Frontal cortex,P23,Table1_age,Age,8.6 years,pending
+A,Frontal cortex,P24,Table1_age,8.5 years,9.3 years,pending
+A,Frontal cortex,P25,Table1_age,8.6 years,9.5 years,pending
+A,Frontal cortex,P26,Table1_age,9.3 years,9.8 years,pending
+A,Frontal cortex,P27,Table1_age,9.5 years,12 years,pending
+A,Frontal cortex,P28,Table1_age,9.8 years,13.5 years,pending
+A,Frontal cortex,P29,Table1_age,12 years,15.1 years,pending
+A,Occipital cortex,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+A,Occipital cortex,P23,Table1_age,Age,8.6 years,pending
+A,Occipital cortex,P24,Table1_age,8.5 years,9.3 years,pending
+A,Occipital cortex,P25,Table1_age,8.6 years,9.5 years,pending
+A,Occipital cortex,P26,Table1_age,9.3 years,9.8 years,pending
+A,Occipital cortex,P27,Table1_age,9.5 years,12 years,pending
+A,Occipital cortex,P28,Table1_age,9.8 years,13.5 years,pending
+A,Occipital cortex,P29,Table1_age,12 years,15.1 years,pending
+A,Parietal cortex,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+A,Parietal cortex,P23,Table1_age,Age,8.6 years,pending
+A,Parietal cortex,P24,Table1_age,8.5 years,9.3 years,pending
+A,Parietal cortex,P25,Table1_age,8.6 years,9.5 years,pending
+A,Parietal cortex,P26,Table1_age,9.3 years,9.8 years,pending
+A,Parietal cortex,P27,Table1_age,9.5 years,12 years,pending
+A,Parietal cortex,P28,Table1_age,9.8 years,13.5 years,pending
+A,Parietal cortex,P29,Table1_age,12 years,15.1 years,pending
+A,Temporal cortex,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+A,Temporal cortex,P23,Table1_age,Age,8.6 years,pending
+A,Temporal cortex,P24,Table1_age,8.5 years,9.3 years,pending
+A,Temporal cortex,P25,Table1_age,8.6 years,9.5 years,pending
+A,Temporal cortex,P26,Table1_age,9.3 years,9.8 years,pending
+A,Temporal cortex,P27,Table1_age,9.5 years,12 years,pending
+A,Temporal cortex,P28,Table1_age,9.8 years,13.5 years,pending
+A,Temporal cortex,P29,Table1_age,12 years,15.1 years,pending
+B,Anterior cingulate cortex,P15,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+B,Anterior cingulate cortex,P15,source_pixel_x,,1070,pending
+B,Anterior cingulate cortex,P15,source_pixel_y,,1354,pending
+B,Anterior cingulate cortex,P17,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+B,Anterior cingulate cortex,P17,source_pixel_x,,1098,pending
+B,Anterior cingulate cortex,P17,source_pixel_y,,1407,pending
+B,Anterior cingulate cortex,P21,source_pixel_x,1199,1193,pending
+B,Anterior cingulate cortex,P21,source_pixel_y,1533,1381,pending
+B,Anterior cingulate cortex,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+B,Anterior cingulate cortex,P22,source_pixel_x,1193,1199,pending
+B,Anterior cingulate cortex,P22,source_pixel_y,1381,1533,pending
+B,Anterior cingulate cortex,P23,Table1_age,Age,8.6 years,pending
+B,Anterior cingulate cortex,P24,Table1_age,8.5 years,9.3 years,pending
+B,Anterior cingulate cortex,P25,Table1_age,8.6 years,9.5 years,pending
+B,Anterior cingulate cortex,P26,Table1_age,9.3 years,9.8 years,pending
+B,Anterior cingulate cortex,P27,Table1_age,9.5 years,12 years,pending
+B,Anterior cingulate cortex,P28,Table1_age,9.8 years,13.5 years,pending
+B,Anterior cingulate cortex,P29,Table1_age,12 years,15.1 years,pending
+B,Anterior cingulate cortex,P29,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+B,Anterior cingulate cortex,P29,source_pixel_x,,1633.78,pending
+B,Anterior cingulate cortex,P29,source_pixel_y,,1582.55,pending
+B,Calcarine cortex,P17,source_pixel_x,1105,1098,pending
+B,Calcarine cortex,P17,source_pixel_y,1337,1300,pending
+B,Calcarine cortex,P18,source_pixel_x,1098,1105,pending
+B,Calcarine cortex,P18,source_pixel_y,1300,1337,pending
+B,Calcarine cortex,P19,source_glyph_status,recorded glyph; subject association inferred,unresolved source glyph,pending
+B,Calcarine cortex,P19,source_pixel_x,1124,,pending
+B,Calcarine cortex,P19,source_pixel_y,1486,,pending
+B,Calcarine cortex,P20,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+B,Calcarine cortex,P20,source_pixel_x,,1124,pending
+B,Calcarine cortex,P20,source_pixel_y,,1486,pending
+B,Calcarine cortex,P21,source_pixel_x,1199,1192,pending
+B,Calcarine cortex,P21,source_pixel_y,1540,1357,pending
+B,Calcarine cortex,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+B,Calcarine cortex,P22,source_pixel_x,1192,1199,pending
+B,Calcarine cortex,P22,source_pixel_y,1357,1540,pending
+B,Calcarine cortex,P23,Table1_age,Age,8.6 years,pending
+B,Calcarine cortex,P24,Table1_age,8.5 years,9.3 years,pending
+B,Calcarine cortex,P25,Table1_age,8.6 years,9.5 years,pending
+B,Calcarine cortex,P26,Table1_age,9.3 years,9.8 years,pending
+B,Calcarine cortex,P27,Table1_age,9.5 years,12 years,pending
+B,Calcarine cortex,P28,Table1_age,9.8 years,13.5 years,pending
+B,Calcarine cortex,P29,Table1_age,12 years,15.1 years,pending
+B,Calcarine cortex,P29,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+B,Calcarine cortex,P29,source_pixel_x,,1634.5,pending
+B,Calcarine cortex,P29,source_pixel_y,,1520,pending
+B,Sensorimotor cortex,P12,source_pixel_x,872,858,pending
+B,Sensorimotor cortex,P12,source_pixel_y,1354,1453,pending
+B,Sensorimotor cortex,P16,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+B,Sensorimotor cortex,P16,source_pixel_x,,1083,pending
+B,Sensorimotor cortex,P16,source_pixel_y,,1551,pending
+B,Sensorimotor cortex,P17,source_pixel_x,1105,1101,pending
+B,Sensorimotor cortex,P17,source_pixel_y,1344,1455,pending
+B,Sensorimotor cortex,P18,source_pixel_x,1101,1110,pending
+B,Sensorimotor cortex,P18,source_pixel_y,1455,1485,pending
+B,Sensorimotor cortex,P19,source_pixel_x,1110,1112,pending
+B,Sensorimotor cortex,P19,source_pixel_y,1485,1562,pending
+B,Sensorimotor cortex,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+B,Sensorimotor cortex,P23,Table1_age,Age,8.6 years,pending
+B,Sensorimotor cortex,P24,Table1_age,8.5 years,9.3 years,pending
+B,Sensorimotor cortex,P25,Table1_age,8.6 years,9.5 years,pending
+B,Sensorimotor cortex,P26,Table1_age,9.3 years,9.8 years,pending
+B,Sensorimotor cortex,P27,Table1_age,9.5 years,12 years,pending
+B,Sensorimotor cortex,P28,Table1_age,9.8 years,13.5 years,pending
+B,Sensorimotor cortex,P29,Table1_age,12 years,15.1 years,pending
+B,Transverse temporal cortex,P13,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+B,Transverse temporal cortex,P13,source_pixel_x,,872,pending
+B,Transverse temporal cortex,P13,source_pixel_y,,1354,pending
+B,Transverse temporal cortex,P17,source_pixel_x,1098,1099,pending
+B,Transverse temporal cortex,P17,source_pixel_y,1407,1428,pending
+B,Transverse temporal cortex,P18,source_pixel_x,1099,1105,pending
+B,Transverse temporal cortex,P18,source_pixel_y,1428,1344,pending
+B,Transverse temporal cortex,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+B,Transverse temporal cortex,P22,source_pixel_x,1206,1200,pending
+B,Transverse temporal cortex,P22,source_pixel_y,1422,1559,pending
+B,Transverse temporal cortex,P23,Table1_age,Age,8.6 years,pending
+B,Transverse temporal cortex,P23,source_pixel_x,1200,1206,pending
+B,Transverse temporal cortex,P23,source_pixel_y,1559,1422,pending
+B,Transverse temporal cortex,P24,Table1_age,8.5 years,9.3 years,pending
+B,Transverse temporal cortex,P25,Table1_age,8.6 years,9.5 years,pending
+B,Transverse temporal cortex,P26,Table1_age,9.3 years,9.8 years,pending
+B,Transverse temporal cortex,P27,Table1_age,9.5 years,12 years,pending
+B,Transverse temporal cortex,P28,Table1_age,9.8 years,13.5 years,pending
+B,Transverse temporal cortex,P29,Table1_age,12 years,15.1 years,pending
+B,Transverse temporal cortex,P29,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+B,Transverse temporal cortex,P29,source_pixel_x,,1633.5,pending
+B,Transverse temporal cortex,P29,source_pixel_y,,1590.5,pending
+C,Caudate (head),P15,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+C,Caudate (head),P15,source_pixel_x,,1089,pending
+C,Caudate (head),P15,source_pixel_y,,2549,pending
+C,Caudate (head),P16,source_glyph_status,recorded glyph; subject association inferred,unresolved source glyph,pending
+C,Caudate (head),P16,source_pixel_x,1089,,pending
+C,Caudate (head),P16,source_pixel_y,2549,,pending
+C,Caudate (head),P17,source_pixel_x,1112,1105,pending
+C,Caudate (head),P17,source_pixel_y,2401,2365,pending
+C,Caudate (head),P18,source_pixel_x,1105,1112,pending
+C,Caudate (head),P18,source_pixel_y,2365,2401,pending
+C,Caudate (head),P21,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+C,Caudate (head),P21,source_pixel_x,,1199,pending
+C,Caudate (head),P21,source_pixel_y,,2452,pending
+C,Caudate (head),P22,Table1_age,Table 1. (Continued),8.5 years,pending
+C,Caudate (head),P22,source_pixel_x,1199,1206,pending
+C,Caudate (head),P22,source_pixel_y,2452,2559,pending
+C,Caudate (head),P23,Table1_age,Age,8.6 years,pending
+C,Caudate (head),P23,source_pixel_x,1206,1212,pending
+C,Caudate (head),P23,source_pixel_y,2559,2381,pending
+C,Caudate (head),P24,Table1_age,8.5 years,9.3 years,pending
+C,Caudate (head),P25,Table1_age,8.6 years,9.5 years,pending
+C,Caudate (head),P26,Table1_age,9.3 years,9.8 years,pending
+C,Caudate (head),P27,Table1_age,9.5 years,12 years,pending
+C,Caudate (head),P28,Table1_age,9.8 years,13.5 years,pending
+C,Caudate (head),P29,Table1_age,12 years,15.1 years,pending
+C,Lenticular nuclei,P15,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+C,Lenticular nuclei,P15,source_pixel_x,,1088,pending
+C,Lenticular nuclei,P15,source_pixel_y,,2497,pending
+C,Lenticular nuclei,P16,source_glyph_status,recorded glyph; subject association inferred,unresolved source glyph,pending
+C,Lenticular nuclei,P16,source_pixel_x,1088,,pending
+C,Lenticular nuclei,P16,source_pixel_y,2497,,pending
+C,Lenticular nuclei,P17,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+C,Lenticular nuclei,P17,source_pixel_x,,1105,pending
+C,Lenticular nuclei,P17,source_pixel_y,,2316,pending
+C,Lenticular nuclei,P18,source_pixel_x,1105,1112,pending
+C,Lenticular nuclei,P18,source_pixel_y,2316,2337,pending
+C,Lenticular nuclei,P19,source_pixel_x,1112,1120,pending
+C,Lenticular nuclei,P19,source_pixel_y,2337,2470,pending
+C,Lenticular nuclei,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+C,Lenticular nuclei,P22,source_pixel_x,1212,1206,pending
+C,Lenticular nuclei,P22,source_pixel_y,2347,2520,pending
+C,Lenticular nuclei,P23,Table1_age,Age,8.6 years,pending
+C,Lenticular nuclei,P23,source_pixel_x,1206,1212,pending
+C,Lenticular nuclei,P23,source_pixel_y,2520,2347,pending
+C,Lenticular nuclei,P24,Table1_age,8.5 years,9.3 years,pending
+C,Lenticular nuclei,P25,Table1_age,8.6 years,9.5 years,pending
+C,Lenticular nuclei,P26,Table1_age,9.3 years,9.8 years,pending
+C,Lenticular nuclei,P27,Table1_age,9.5 years,12 years,pending
+C,Lenticular nuclei,P28,Table1_age,9.8 years,13.5 years,pending
+C,Lenticular nuclei,P29,Table1_age,12 years,15.1 years,pending
+C,Thalamus,P18,source_pixel_y,2470,2411,pending
+C,Thalamus,P21,source_glyph_status,unresolved source glyph,recorded glyph; subject association inferred,pending
+C,Thalamus,P21,source_pixel_x,,1199,pending
+C,Thalamus,P21,source_pixel_y,,2363,pending
+C,Thalamus,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+C,Thalamus,P22,source_pixel_x,1199,1206,pending
+C,Thalamus,P22,source_pixel_y,2363,2548,pending
+C,Thalamus,P23,Table1_age,Age,8.6 years,pending
+C,Thalamus,P23,source_pixel_x,1206,1212,pending
+C,Thalamus,P23,source_pixel_y,2548,2389,pending
+C,Thalamus,P24,Table1_age,8.5 years,9.3 years,pending
+C,Thalamus,P25,Table1_age,8.6 years,9.5 years,pending
+C,Thalamus,P26,Table1_age,9.3 years,9.8 years,pending
+C,Thalamus,P27,Table1_age,9.5 years,12 years,pending
+C,Thalamus,P28,Table1_age,9.8 years,13.5 years,pending
+C,Thalamus,P29,Table1_age,12 years,15.1 years,pending
+D,Brainstem,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+D,Brainstem,P23,Table1_age,Age,8.6 years,pending
+D,Brainstem,P24,Table1_age,8.5 years,9.3 years,pending
+D,Brainstem,P25,Table1_age,8.6 years,9.5 years,pending
+D,Brainstem,P26,Table1_age,9.3 years,9.8 years,pending
+D,Brainstem,P27,Table1_age,9.5 years,12 years,pending
+D,Brainstem,P28,Table1_age,9.8 years,13.5 years,pending
+D,Brainstem,P29,Table1_age,12 years,15.1 years,pending
+D,Brainstem,Adult,source_glyph_status,recorded glyph; subject association inferred,published adult group,pending
+D,Cerebellar cortex,P22,Table1_age,Table 1. (Continued),8.5 years,pending
+D,Cerebellar cortex,P23,Table1_age,Age,8.6 years,pending
+D,Cerebellar cortex,P24,Table1_age,8.5 years,9.3 years,pending
+D,Cerebellar cortex,P25,Table1_age,8.6 years,9.5 years,pending
+D,Cerebellar cortex,P26,Table1_age,9.3 years,9.8 years,pending
+D,Cerebellar cortex,P27,Table1_age,9.5 years,12 years,pending
+D,Cerebellar cortex,P28,Table1_age,9.8 years,13.5 years,pending
+D,Cerebellar cortex,P29,Table1_age,12 years,15.1 years,pending
+D,Cerebellar cortex,Adult,source_glyph_status,recorded glyph; subject association inferred,published adult group,pending

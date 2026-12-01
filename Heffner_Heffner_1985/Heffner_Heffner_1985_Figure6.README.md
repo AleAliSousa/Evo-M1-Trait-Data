@@ -9,3 +9,11 @@ Run from the repository root: `Rscript --vanilla Heffner_Heffner_1985/Heffner_He
 ## Same-paper result check (2026-11-28)
 
 Run `python3 Heffner_Heffner_1985/reference_tables/check_figure6_against_results.py` from the repository root; it writes `reference_tables/Heffner_Heffner_1985_Figure6_results_crosscheck.csv`. The least-weasel silhouette reads 0.0547 and 59.42 kHz, versus 0.051 and 60.5 kHz in the Results text (+7.25% and −1.79%). The low-frequency percentage is sensitive to the small absolute value. These are approximate marker coordinates, so the differences are recorded for source review rather than treated as exact-equality failures. No measurement was changed. Human signoff remains pending.
+
+## Source audit continuation (2026-11-30; Heffner_Heffner_1985_Figure6)
+
+Native source overlay reviewed all 31 recorded numeral/silhouette anchors, including leaders 9/41 and 13/14; code-anchored coordinates remain approximate and the same-paper least-weasel difference is retained.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

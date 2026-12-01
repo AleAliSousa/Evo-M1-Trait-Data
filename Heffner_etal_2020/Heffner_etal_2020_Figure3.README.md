@@ -1,71 +1,53 @@
-# Heffner, Koay & Heffner (2020) — Figure 3
+# Heffner, Koay & Heffner (2020), Figure 3
 
-**Source paper.** Heffner, R. S., Koay, G., & Heffner, H. E. (2020). Hearing and sound localization in Cottontail rabbits, *Sylvilagus floridanus*. *Journal of Comparative Physiology A*, 206(4), 543–552. https://doi.org/10.1007/s00359-020-01424-8
+## Further source search and correction (2026-11-30)
 
-**The item is a figure.** Figure 3 (journal p. 548) plots **high-frequency hearing limit at 60 dB SPL** (kHz) against **functional interaural distance** (µs), both log axes, for *n* = 74 species in the regression plus 3 subterranean species excluded from it. The paper prints no comparative table. Fourth Route-A sensory source folder; same variable pair as `Koay_etal_1998_a/` Figure 6, twenty-two years later.
+Publisher Figure3 (1431x1166) and 600-dpi original vector crop resolve Alpaca=m069, Pig=m068, Reindeer=m070. Split merged PigReindeer label; m067/c067 are unlabeled overlapping source circles. All77 source glyphs retained. Reader and replot rerun/inspected.
 
-## Two very different kinds of value in this paper
+Retain source-only assignments, anonymous glyphs and comparative provenance caveats; human signoff pending.
 
-| | what it is | use it? |
-| --- | --- | --- |
-| **Cottontail rabbit values** (`reference_tables/…_cottontail_values_from_text.csv`) | the paper's **own measurements**, stated numerically in the running text | **yes — this is the mergeable primary data** |
-| **Figure 3 comparative points** (`Heffner_etal_2020_Figure3.csv`) | ~79 markers compiled from earlier literature, **with no per-point references anywhere in the paper** | provenance only — **never merge** |
+Output changes: `reference_tables/Heffner_etal_2020_Figure3_followup_output_diff.csv`. Commands: `Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3.R`; `Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3_replot.R`. The assistant inspected the new PNG against the source. No merge was run.
 
-**Fig. 3 carries no reference key.** Unlike `Koay_etal_1998` Fig. 6, whose caption names an audiogram source for every point, this caption gives only the symbol scheme. Its comparative points are therefore unattributed compiled values: recorded here for completeness and comparison, but they fail the repo's "no value without a traceable source" rule and are excluded from any merge.
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
 
-## ⚠️ The paper contradicts itself on the Cottontail's high-frequency limit
+Source: *Hearing and sound localization in Cottontail rabbits, Sylvilagus floridanus*, J Comp Physiol A 206:543–552, DOI 10.1007/s00359-020-01424-8. Original PDF p. 6 / printed p. 548. Both axes are logarithmic: functional interaural distance in microseconds and the high-frequency hearing limit at 60 dB SPL in kHz.
 
-- **Abstract:** "their hearing ranged from 300 Hz to **32 kHz**, a span of 7.5 octaves"
-- **Results and Discussion (twice):** "their hearing range extends from 300 Hz to **56 kHz**"
+## Source audit correction, 2026-11-30
 
-**56 kHz is correct**, on three independent grounds: it is the value stated in the Results; R. Heffner confirmed it by email to the Bath curators (recorded in the compilation's comment field); and the paper's own "7.5 octaves" is arithmetic proof — log₂(56000/300) = **7.54**, whereas log₂(32000/300) = 6.74. The abstract's 32 kHz is a typo. Documented in the values table with the quoted text and the location of each statement.
+The old 79-row snapshot was a list of size-filtered vector paths, not 79 complete plotted markers. It omitted all 11 square markers because those are PDF rectangles, represented the three open diamonds with separate edge paths, retained several arrowheads/white masking paths, and merged two closely overlapping circles. The corrected snapshot has **77 complete source glyphs: 55 circles, 11 squares, six triangles, three diamonds and two stars**. This agrees with the caption's 74 regression observations plus three excluded subterranean species; matching this count alone does not establish biological independence or identify unlabeled marks.
 
-## Files in this folder
+`reference_tables/Heffner_etal_2020_Figure3_source_marker_audit.csv` preserves the source PDF SHA-256, zero-based `pdfplumber` object indices, assembled source bounding boxes, directly reviewed shape/fill and stable marker IDs. Existing `m` IDs are retained when their glyph survives; `s` IDs identify recovered square objects, and `c067` is the separately drawn circle next to `m067`. Fourteen prior path rows were removed and twelve complete glyph rows added. The three retained diamond representatives and one circle formerly centered on a masking path were recalibrated. Other existing coordinates were retained where they agree with the complete source glyph within 0.05 PDF points; this is a rounding/geometry tolerance, not biological uncertainty. Source tick fits retain the earlier approximately 0.57% x / 0.54% y calibration spread.
 
-| file | what it is |
-| --- | --- |
-| `Heffner-2020-Hearing and sound localization in.pdf` | the publication (born-digital) |
-| `Heffner_etal_2020_Figure3_extract.py` | reproducible **vector** extraction: marker paths + axis ticks → calibrated values |
-| `Heffner_etal_2020_Figure3_snapshot.csv` | frozen snapshot: 79 markers, calibrated values + raw geometry audit columns |
-| `Heffner_etal_2020_Figure3_assign.py` | label→marker assignment + independent validation against Koay 1998 |
-| `Heffner_etal_2020_Figure3.R` | canonical reformat: snapshot + assignment → CSV + public TSV |
-| `Heffner_etal_2020_Figure3_mirror.py` | offline Python mirror that generated the committed outputs — delete after verifying the `.R` |
-| `Heffner_etal_2020_Figure3.csv` | analysis-ready data (79 rows) |
-| `reference_tables/…_cottontail_values_from_text.csv` | **the paper's own primary values**, quoted verbatim with locations |
-| `reference_tables/…_label_assignment.csv` | per-label assignment, method, confidence, and the Koay cross-check |
-| `reference_tables/…_definitions.csv` | data dictionary (10-col schema) |
-| `…_vs_SensoryData_compiled.csv` (moved 2026-09-05 to `Evo-M1-Trait-Data-restricted/restricted_checks/Heffner_etal_2020/comparison/`) | audit vs the compiled sensory check fixture |
+Source-visible label/leader corrections include all six named bats, the two prairie-dog species, domestic mouse, grasshopper mouse, gerbil, kangaroo rat, chipmunk, groundhog and wood rat. The printed “Prairie dogs” block is a group heading. `prior_marker_id` and `prior_…` Koay diagnostics preserve the former assignments without presenting their old percentage differences as comparisons of the corrected coordinates. They were not used to select source marks. The legacy automatic assignment script now preserves the curated source-audit table.
 
-Public TSV: `__Public/comparative-data/10.1007%2Fs00359-020-01424-8_Figure3.tsv`.
+Two overlapping source circles near the alpaca label (`m067` and `c067`) and the adjacent Pig/Reindeer label block remain unresolved. Other crowded source assignments retain their explicit confidence flags. An unassigned glyph is labeled `no_resolved_label_assignment`; that does not assert the source has no label. Human source/snapshot visual signoff remains pending.
 
-## How the values were extracted (and how precise they are)
+## Build and verification
 
-The PDF is born-digital, so Figure 3 is **vector art**: each marker is a drawn path with exact page coordinates and each axis tick is a line. The extractor reads both, least-squares fits log₁₀(value) against page coordinate for each axis, and converts marker centres to data units. **Max relative residual: 0.57 % (x), 0.54 % (y)** — random, not systematic, so that is the figure's own tick-placement precision and the floor on achievable accuracy. This is reproducible and far better than pixel digitisation, but the values remain figure-derived (`value_origin = digitised_from_figure` on every row).
+From the repository root:
 
-79 markers were recovered (the caption's 74 regression species + 3 subterranean + a small number of overlapping/duplicated draws in the dense cluster). Each marker is drawn twice in the PDF (fill path + outline path); those pairs are merged.
+```sh
+Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3.R
+Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3_replot.R
+python3 ____TODO/check_figure_source_geometry.py
+```
 
-## Species identity — deliberately incomplete
+The item reader reads the frozen snapshot and assignment sidecar and writes the 77-row item CSV and `__Public/comparative-data/10.1007%2Fs00359-020-01424-8_Figure3.tsv`. It checks the observed glyph counts and derives caption groups from the **source shape**, independently of uncertain species names. The standalone base-R replot reads only the item CSV and retains actual shapes, black/grey/white interiors, both log axes and source units. The PNG was run and inspected against the original PDF on 2026-11-30, including every square and the three assembled diamonds. Source labels and the regression line are omitted; stars use base R's star glyph. No fit or merge is run.
 
-Only **42 of the ~79 points carry a printed label**, and most sit in a dense cluster with crossing leader lines. Assignment is therefore kept as a separate, auditable step with an explicit confidence column, and **34 markers** end up carrying a label:
+The revised `Figure3_extract.py` uses the reviewed source-object map and validates an existing frozen snapshot without writing it. Running it on 2026-11-30 verified all 77 glyphs, source hash, source object membership, shape/fill and calibrated values; the snapshot remained unchanged. This was a validation run, not a fresh digitization. If the snapshot is absent it can construct a new table from the reviewed original PDF objects. It never overwrites an existing snapshot.
 
-- **17 `validated_vs_Koay1998`** — assignment independently confirmed: the same species' point in `Koay_etal_1998_Figure6.csv` (independent digitisation, same two variables) agrees within 12 %.
-- **5 `CHECK_value_differs_from_Koay1998`** — assignment looks right but the value moved between 1998 and 2020. Some are real revisions: **killer whale** is ~34 kHz in Koay 1998 (Hall & Johnson 1972) but ~101 kHz here, and **chimpanzee** 23 → 28 kHz. Treat as "the 2020 figure used newer data", not as extraction error.
-- **15 `AMBIGUOUS_marker_claimed_by_2_labels`** and **5 unvalidated** — the geometry cannot decide. Flagged, never guessed.
+The full cell-level before/after output diff is `reference_tables/Heffner_etal_2020_Figure3_source_audit_output_diff.csv`. Changes include removed non-glyph rows, recovered squares/overlapping circle, three diamond centers and the masking-path circle, label/confidence metadata, visible fills, and the two new source-shape/fill columns. No merge was rerun.
 
-**The confidence flags earned their keep on the two rabbits.** Leader-line geometry put *Cottontail* on a marker reading 51.7 kHz and *Domestic rabbit* on 57.6 kHz; both tripped the Koay cross-check. The caption states rabbits are drawn as **stars**, and the figure contains exactly two star paths, which pins both — and both then confirm independently: the Cottontail star reads **56.17 kHz against the paper's own text value of 56 kHz**, and the other reads 247.7 µs / 49.5 kHz against Koay's *Oryctolagus* 252.9 / 49.2. Those two assignments are marked `star_symbol_caption` in the assignment table. The Cottontail agreement is also an end-to-end check on the whole extraction chain: an independent route to a value the text states in print, correct to 0.3 %.
+## Data role and independent primary values
 
-Two printed blocks are not species: "Prairie dogs" is a group heading over the two prairie-dog labels, and "Pig"/"Reindeer" are adjacent labels the character clustering merges.
+This figure compiles earlier literature and supplies **no per-point reference key**. Its comparative coordinates are provenance/comparison material and must not enter a merge. Species identity remains separate from source geometry; agreement with an older compilation is not independent biological replication.
 
-## Comparison vs the compiled check fixture
+The paper's own cottontail measurements are quoted in `reference_tables/Heffner_etal_2020_cottontail_values_from_text.csv`: use those text values for primary data. The abstract prints a conflicting 32-kHz high limit, while Results/Discussion print 56 kHz. The reported 7.5-octave range from 300 Hz supports 56 kHz; the original curator correspondence is recorded in the restricted compilation. The source star independently reads approximately 56.17 kHz. This publication discrepancy is preserved rather than replacing either printed statement. The cottontail text values and their merge treatment were unchanged by this audit.
 
-The compilation cites this paper exactly once — Cottontail high-frequency limit, 56 kHz — and it **agrees exactly** with the paper's text value, including the curator's note about the internal conflict. Nothing else in the compilation depends on this paper.
+## Source audit continuation (2026-11-30; Heffner_etal_2020_Figure3)
 
-## Notes for the database
+Whole-glyph PDF object audit corrected 79 path candidates to77 source glyphs, recovered11 squares and an overlapping circle, assembled3 diamonds, removed14 non-glyph/edge candidates and corrected source-visible label assignments. Source shape/fill now drives caption classes. Alpaca overlapping circles and Pig/Reindeer remain unresolved.
 
-- Figures 4 (histogram of low-frequency limits) and 5 (distribution of localization thresholds) are distributions, not per-species scatter; Fig. 5 could yield localization thresholds if wanted, but with the same no-reference problem.
-- For *Sylvilagus floridanus* a merge should take the **text** values (300 Hz, 56 kHz, 7.5 octaves, MAA 27.6°), not the Fig. 3 marker.
-- `species_key.csv` token: `HeffnerEtAl2020`.
+Still unresolved: m067/c067 overlap at the alpaca label; Pig/Reindeer is a merged label block. Anonymous source glyphs are resolved but these individual species assignments are not. Resolve those label-to-glyph relationships from an author source or independent source annotation; retain77 glyphs and explicit assignment uncertainty. Human visual signoff pending.
 
-## Figure audit replot (2026-11-28)
-
-Run from the repository root: `Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3_replot.R`. The script reads `Heffner_etal_2020_Figure3.csv` directly and writes `Heffner_etal_2020_Figure3_replot.png` beside it. Assistant inspection against the original source (PDF page 6): 79 extracted markers reproduce the broad log-log cloud and special rabbit, bat, subterranean and aquatic symbols. The source regression and point labels are omitted. Review individual vector-marker matches and caption groups. **Human visual signoff: pending.**
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

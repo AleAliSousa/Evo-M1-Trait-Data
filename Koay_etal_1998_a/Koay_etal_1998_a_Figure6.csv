@@ -16,7 +16,7 @@
 "10","Aotus trivirgatus","owl monkey","Aotus trivirgatus",227.94616779502,50.5076494032799,"air","filled_circle","FALSE","Beecher, 1974a","digitised_from_figure",""
 "11","Saimiri sciureus","squirrel monkey","Saimiri sciureus",304.291073225991,43.1202343540541,"air","filled_circle","FALSE","Beecher, 1974b; Green, 1975","digitised_from_figure",""
 "12","Macaca nemestrina","pigtailed macaque","Macaca nemestrina",474.589090209156,34.465933782662,"air","filled_circle","FALSE","Stebbins, Green, & Miller, 1966","digitised_from_figure",""
-"13","Macaca irus","crab-eating macaque","Macaca fascicularis",,,"air","filled_circle","FALSE","Stebbins et al., 1966","","point present in the figure but not recoverable from the Bath digitisation (dense cluster); audiogram ref in audiogram_source"
+"13","Macaca irus","crab-eating macaque","Macaca fascicularis",406.9832,42.3829,"air","filled_circle","FALSE","Stebbins et al., 1966","digitised_from_figure","Independent native-source center review of point13; approx1px precision; source Figure6 only"
 "14","Macaca mulatta","rhesus macaque","Macaca mulatta",421.64519309213,40.9061962571161,"air","filled_circle","FALSE","Pfingst, Laycock, Flammino, Lonsbury-Martin, & Martin, 1978","digitised_from_figure",""
 "15","Macaca fuscata","Japanese macaque","Macaca fuscata",460.71813005452,34.465933782662,"air","filled_circle","FALSE","Jackson & Heffner, 1997","digitised_from_figure",""
 "16","Cercopithecus aithiops","vervet","Chlorocebus aethiops",400.400593648244,45.1556008587297,"air","filled_circle","FALSE","Owren, Hopp, Sinnott, & Petersen, 1988","digitised_from_figure",""

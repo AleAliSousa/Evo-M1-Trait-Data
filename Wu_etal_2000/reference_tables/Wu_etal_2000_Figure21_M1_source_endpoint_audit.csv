@@ -1,0 +1,4 @@
+source_order,series,native_stem_x_px,native_tip_y_px,reference_tip_y_px,source_to_reference_translation_y_px,source_page,source_native_size,source_marker_form,reading_precision
+7,forelimb,337,567,590,23,34,1000x684,uncapped vertical SEM stem,"approx1 native pixel; low-amplitude SEM is approximate, not an exact endpoint"
+8,trunk,355,566,589,23,34,1000x684,uncapped vertical SEM stem,"approx1 native pixel; low-amplitude SEM is approximate, not an exact endpoint"
+9,hindlimb,373,562,585,23,34,1000x684,uncapped vertical SEM stem,"approx1 native pixel; low-amplitude SEM is approximate, not an exact endpoint"

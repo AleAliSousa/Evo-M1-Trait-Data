@@ -1,0 +1,26 @@
+{
+  "review_date": "2026-12-01",
+  "source_pdf": "Chugani_etal_1987/Chugani-1987-Positron emission to.pdf",
+  "source_sha256": "7c6c52c975f8fa10100771beeb5c493453be2a5c442c4394f8294c4c1f9acbff",
+  "native_pdf_page": 7,
+  "native_dimensions": [
+    2400,
+    3449
+  ],
+  "calibration": {
+    "x_zero_px": 633,
+    "px_per_year": 67.123,
+    "y_zero_px": 1154,
+    "y_72_px": 356
+  },
+  "new_native_glyphs": 6,
+  "reclassified_existing_infant": 1,
+  "existing_assignment_rows_updated": 10,
+  "old_measurements_preserved": 226,
+  "later_reference_points": 47,
+  "proximity": "47 unique one-to-one geometric counterparts within0.15year/0.6uptake; no patient identity inferred",
+  "source_review_limit": "Partially obscured corners/arcs yield approximate readings; low-confidence infant arc is explicitly flagged. No source coordinate borrowed from2014.",
+  "human_visual_signoff": "pending",
+  "fresh_native_extraction_verified": true,
+  "native_pixel_sha256": "054307b052070d8f7bb40536e518e5a7de7b262c8847e7d183d27596435f1ead"
+}

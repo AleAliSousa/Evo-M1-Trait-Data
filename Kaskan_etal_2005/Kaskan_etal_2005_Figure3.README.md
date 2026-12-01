@@ -1,5 +1,15 @@
 # Kaskan et al. 2005 — Figure 3 (digitized), visual cortical scaling in nocturnal/diurnal species
 
+## Further source search and correction (2026-11-30)
+
+Original PDF5 contains vectors. Reviewed56 whole glyphs: a17 squares+8 circles+2 crosses; b19+8+2. Saved source object map and axis-tick records; corrected46 coarse rows to56 calibrated glyphs. Four b arrows traced; unique same-group x matches support a labels, including Saimiri. Replot includes crosses and above-axis points.
+
+Assistant geometry comparison complete for all56 drawn glyphs. Caption20 nocturnal vs17/19 actual square objects is a source availability discrepancy; no unseen point invented. Unnamed glyph identities and human signoff pending.
+
+Output changes: `reference_tables/Kaskan_etal_2005_Figure3_followup_output_diff.csv`. Commands: `Rscript --vanilla Kaskan_etal_2005/Kaskan_etal_2005_Figure3.R`; `Rscript --vanilla Kaskan_etal_2005/Kaskan_etal_2005_Figure3_replot.R`. The assistant inspected the new PNG against the source. No merge was run.
+
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
+
 **Replot check (2026-11-28):** Run `Rscript --vanilla Kaskan_etal_2005/Kaskan_etal_2005_Figure3_replot.R` from the repository root. It reads the extracted item CSV and writes `Kaskan_etal_2005_Figure3_replot.png`. The assistant compared both log-value panels, nocturnal/diurnal symbols, axis directions and point-cloud shape with PDF p. 5. Published regression lines and source text arrows are omitted. Source-to-snapshot identities and dense individual markers remain for independent checking; human visual signoff is pending.
 
 Kaskan PM, Franco ECS, Yamada ES, Silveira LCL, Darlington RB, Finlay BL (2005). *Peripheral
@@ -171,3 +181,11 @@ merge. This item's value is as a roadmap: it shows which species the paper
 plotted and roughly where, so the primary per-species areas can be fetched
 from the sources compiled in `Kaskan_etal_2005_TableS1` rather than from
 these coordinates.
+
+## Source audit continuation (2026-11-30; Kaskan_etal_2005_Figure3)
+
+Rechecked original PDF p.5 both panels, filled squares/open circles/monotreme crosses, axes and four arrow names. Only46 of about60 marks have captured approximate coordinates; missing original pixel/grid sidecars and crowded source identities prevent a defensible complete coordinate recovery.
+
+Still unresolved: About14 source marks are not independently resolved; original pixel/grid sidecars are missing and the Saimiri cross-panel match is uncertain. Recover the original calibration/grid records or obtain an author point table; independently assign crowded marker classes and Saimiri before replacing approximate coordinates. Human visual signoff pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

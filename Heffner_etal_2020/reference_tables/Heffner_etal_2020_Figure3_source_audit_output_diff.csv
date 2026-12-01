@@ -1,0 +1,282 @@
+observation,change,column,before,after
+c067,added row,entire row,null,"{""marker_id"": ""c067"", ""functional_interaural_distance_us"": ""469.72"", ""high_freq_hearing_limit_60dB_kHz"": ""34.3844"", ""species_label_as_printed"": """", ""label_confidence"": ""no_resolved_label_assignment"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""FALSE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""circle"", ""source_marker_fill"": ""white"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+m001,cell,label_confidence,AMBIGUOUS_marker_claimed_by_2_labels,assistant_source_assignment; human_review_pending
+m001,cell,note,two printed labels resolve to this marker,
+m001,cell,source_marker_fill,,grey
+m001,cell,source_marker_shape,,circle
+m001,cell,species_label_as_printed,Domestic mouse | Wild mouse,Wild mouse
+m002,removed row,entire row,"{""marker_id"": ""m002"", ""functional_interaural_distance_us"": ""59.4807"", ""high_freq_hearing_limit_60dB_kHz"": ""11.6647"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m003,removed row,entire row,"{""marker_id"": ""m003"", ""functional_interaural_distance_us"": ""59.4811"", ""high_freq_hearing_limit_60dB_kHz"": ""11.1285"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m004,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m004,cell,marker_grey_fill,TRUE,FALSE
+m004,cell,source_marker_fill,,white
+m004,cell,source_marker_shape,,circle
+m005,cell,caption_group,bat (square),rodent (grey fill)
+m005,cell,label_confidence,leader_line_unvalidated,assistant_source_assignment; human_review_pending
+m005,cell,source_marker_fill,,grey
+m005,cell,source_marker_shape,,circle
+m005,cell,species_label_as_printed,Dog-faced fruit bat,Grasshopper mouse
+m006,cell,caption_group,,rodent (grey fill)
+m006,cell,label_confidence,unlabelled_in_figure,assistant_source_assignment; human_review_pending
+m006,cell,source_marker_fill,,grey
+m006,cell,source_marker_shape,,circle
+m006,cell,species_label_as_printed,,Domestic mouse
+m007,removed row,entire row,"{""marker_id"": ""m007"", ""functional_interaural_distance_us"": ""62.4415"", ""high_freq_hearing_limit_60dB_kHz"": ""11.1285"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m008,cell,functional_interaural_distance_us,62.4417,60.9854
+m008,cell,high_freq_hearing_limit_60dB_kHz,11.6647,11.4011
+m008,cell,marker_filled,TRUE,FALSE
+m008,cell,source_marker_fill,,white
+m008,cell,source_marker_shape,,diamond
+m009,cell,functional_interaural_distance_us,63.7696,64.1958
+m009,cell,high_freq_hearing_limit_60dB_kHz,74.2815,73.7795
+m009,cell,source_marker_fill,,grey
+m009,cell,source_marker_shape,,circle
+m010,cell,label_confidence,AMBIGUOUS_marker_claimed_by_2_labels,assistant_source_assignment; human_review_pending
+m010,cell,note,two printed labels resolve to this marker,
+m010,cell,source_marker_fill,,grey
+m010,cell,source_marker_shape,,circle
+m010,cell,species_label_as_printed,Grasshopper mouse | Spinymouse,Spinymouse
+m011,cell,source_marker_fill,,grey
+m011,cell,source_marker_shape,,circle
+m012,removed row,entire row,"{""marker_id"": ""m012"", ""functional_interaural_distance_us"": ""69.3875"", ""high_freq_hearing_limit_60dB_kHz"": ""80.7476"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m013,cell,caption_group,,aquatic/amphibious (triangle)
+m013,cell,label_confidence,AMBIGUOUS_marker_claimed_by_2_labels,assistant_source_assignment; human_review_pending
+m013,cell,note,two printed labels resolve to this marker,
+m013,cell,source_marker_fill,,black
+m013,cell,source_marker_shape,,triangle
+m013,cell,species_label_as_printed,Porpoise | Short-tailed fruit bat,Porpoise
+m014,cell,caption_group,rodent (grey fill),
+m014,cell,label_confidence,AMBIGUOUS_marker_claimed_by_2_labels,no_resolved_label_assignment
+m014,cell,marker_grey_fill,TRUE,FALSE
+m014,cell,note,two printed labels resolve to this marker,
+m014,cell,source_marker_fill,,white
+m014,cell,source_marker_shape,,circle
+m014,cell,species_label_as_printed,Gerbil | Kangaroo rat,
+m015,cell,caption_group,,aquatic/amphibious (triangle)
+m015,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m015,cell,marker_filled,TRUE,FALSE
+m015,cell,source_marker_fill,,white
+m015,cell,source_marker_shape,,triangle
+m016,cell,caption_group,,aquatic/amphibious (triangle)
+m016,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m016,cell,source_marker_fill,,black
+m016,cell,source_marker_shape,,triangle
+m017,cell,caption_group,,aquatic/amphibious (triangle)
+m017,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m017,cell,marker_filled,TRUE,FALSE
+m017,cell,source_marker_fill,,white
+m017,cell,source_marker_shape,,triangle
+m018,cell,functional_interaural_distance_us,84.7379,86.8821
+m018,cell,high_freq_hearing_limit_60dB_kHz,5.97943,5.83645
+m018,cell,marker_filled,TRUE,FALSE
+m018,cell,source_marker_fill,,white
+m018,cell,source_marker_shape,,diamond
+m019,removed row,entire row,"{""marker_id"": ""m019"", ""functional_interaural_distance_us"": ""84.7381"", ""high_freq_hearing_limit_60dB_kHz"": ""5.70458"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m020,cell,label_confidence,CHECK_value_differs_from_Koay1998,assistant_source_assignment; human_review_pending
+m020,cell,source_marker_fill,,grey
+m020,cell,source_marker_shape,,circle
+m020,cell,species_label_as_printed,Wood rat,Gerbil
+m021,removed row,entire row,"{""marker_id"": ""m021"", ""functional_interaural_distance_us"": ""89.0795"", ""high_freq_hearing_limit_60dB_kHz"": ""5.97943"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m022,removed row,entire row,"{""marker_id"": ""m022"", ""functional_interaural_distance_us"": ""89.0799"", ""high_freq_hearing_limit_60dB_kHz"": ""5.70458"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m023,cell,label_confidence,CHECK_value_differs_from_Koay1998,assistant_source_assignment; human_review_pending
+m023,cell,source_marker_fill,,grey
+m023,cell,source_marker_shape,,circle
+m023,cell,species_label_as_printed,Chipmunk,Kangaroo rat
+m024,cell,caption_group,,rodent (grey fill)
+m024,cell,label_confidence,unlabelled_in_figure,assistant_source_assignment; human_review_pending
+m024,cell,source_marker_fill,,grey
+m024,cell,source_marker_shape,,circle
+m024,cell,species_label_as_printed,,Chipmunk
+m025,cell,functional_interaural_distance_us,108.786,111.538
+m025,cell,high_freq_hearing_limit_60dB_kHz,8.40222,8.59645
+m025,cell,marker_filled,TRUE,FALSE
+m025,cell,source_marker_fill,,white
+m025,cell,source_marker_shape,,diamond
+m026,removed row,entire row,"{""marker_id"": ""m026"", ""functional_interaural_distance_us"": ""108.786"", ""high_freq_hearing_limit_60dB_kHz"": ""8.80705"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m027,removed row,entire row,"{""marker_id"": ""m027"", ""functional_interaural_distance_us"": ""111.075"", ""high_freq_hearing_limit_60dB_kHz"": ""8.63118"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m028,cell,source_marker_fill,,grey
+m028,cell,source_marker_shape,,circle
+m029,cell,caption_group,bat (square),
+m029,cell,label_confidence,CHECK_value_differs_from_Koay1998,no_resolved_label_assignment
+m029,cell,marker_grey_fill,TRUE,FALSE
+m029,cell,source_marker_fill,,white
+m029,cell,source_marker_shape,,circle
+m029,cell,species_label_as_printed,Egyptian fruit bat,
+m030,removed row,entire row,"{""marker_id"": ""m030"", ""functional_interaural_distance_us"": ""114.359"", ""high_freq_hearing_limit_60dB_kHz"": ""8.40222"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m031,removed row,entire row,"{""marker_id"": ""m031"", ""functional_interaural_distance_us"": ""114.359"", ""high_freq_hearing_limit_60dB_kHz"": ""8.80705"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m032,cell,caption_group,,rodent (grey fill)
+m032,cell,label_confidence,unlabelled_in_figure,assistant_source_assignment; human_review_pending
+m032,cell,source_marker_fill,,grey
+m032,cell,source_marker_shape,,circle
+m032,cell,species_label_as_printed,,Wood rat
+m033,cell,caption_group,,aquatic/amphibious (triangle)
+m033,cell,label_confidence,AMBIGUOUS_marker_claimed_by_2_labels,no_resolved_label_assignment
+m033,cell,marker_filled,TRUE,FALSE
+m033,cell,note,two printed labels resolve to this marker,
+m033,cell,source_marker_fill,,white
+m033,cell,source_marker_shape,,triangle
+m033,cell,species_label_as_printed,Common vampire bat | Jamaican fruit bat,
+m034,cell,label_confidence,AMBIGUOUS_marker_claimed_by_2_labels,assistant_source_assignment; human_review_pending
+m034,cell,note,printed group heading 'Prairiedogs' resolves here; the species labels are the two prairie dogs; two printed labels resolve to this marker,
+m034,cell,source_marker_fill,,grey
+m034,cell,source_marker_shape,,circle
+m034,cell,species_label_as_printed,Black-tailed prairie dog | White-tailed prairie dog,White-tailed prairie dog
+m035,cell,marker_filled,TRUE,FALSE
+m035,cell,source_marker_fill,,white
+m035,cell,source_marker_shape,,star
+m036,removed row,entire row,"{""marker_id"": ""m036"", ""functional_interaural_distance_us"": ""131.203"", ""high_freq_hearing_limit_60dB_kHz"": ""38.8056"", ""species_label_as_printed"": ""Straw-colored fruit bat"", ""label_confidence"": ""leader_line_unvalidated"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m037,cell,caption_group,,rodent (grey fill)
+m037,cell,label_confidence,unlabelled_in_figure,assistant_source_assignment; human_review_pending
+m037,cell,source_marker_fill,,grey
+m037,cell,source_marker_shape,,circle
+m037,cell,species_label_as_printed,,Black-tailed prairie dog
+m038,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m038,cell,marker_grey_fill,TRUE,FALSE
+m038,cell,source_marker_fill,,white
+m038,cell,source_marker_shape,,circle
+m039,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m039,cell,marker_filled,TRUE,FALSE
+m039,cell,source_marker_fill,,white
+m039,cell,source_marker_shape,,circle
+m040,removed row,entire row,"{""marker_id"": ""m040"", ""functional_interaural_distance_us"": ""142.596"", ""high_freq_hearing_limit_60dB_kHz"": ""44.991"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m041,cell,source_marker_fill,,grey
+m041,cell,source_marker_shape,,circle
+m042,cell,source_marker_fill,,grey
+m042,cell,source_marker_shape,,circle
+m043,cell,source_marker_fill,,grey
+m043,cell,source_marker_shape,,circle
+m044,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m044,cell,marker_filled,TRUE,FALSE
+m044,cell,source_marker_fill,,white
+m044,cell,source_marker_shape,,circle
+m045,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m045,cell,marker_grey_fill,TRUE,FALSE
+m045,cell,source_marker_fill,,white
+m045,cell,source_marker_shape,,circle
+m046,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m046,cell,marker_grey_fill,TRUE,FALSE
+m046,cell,source_marker_fill,,white
+m046,cell,source_marker_shape,,circle
+m047,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m047,cell,marker_grey_fill,TRUE,FALSE
+m047,cell,source_marker_fill,,white
+m047,cell,source_marker_shape,,circle
+m048,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m048,cell,marker_filled,TRUE,FALSE
+m048,cell,source_marker_fill,,white
+m048,cell,source_marker_shape,,circle
+m049,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m049,cell,marker_filled,TRUE,FALSE
+m049,cell,source_marker_fill,,white
+m049,cell,source_marker_shape,,circle
+m050,cell,label_confidence,AMBIGUOUS_marker_claimed_by_2_labels,assistant_source_assignment; human_review_pending
+m050,cell,note,two printed labels resolve to this marker,
+m050,cell,source_marker_fill,,grey
+m050,cell,source_marker_shape,,circle
+m050,cell,species_label_as_printed,Chinchilla | Groundhog,Chinchilla
+m051,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m051,cell,marker_filled,TRUE,FALSE
+m051,cell,source_marker_fill,,white
+m051,cell,source_marker_shape,,circle
+m052,cell,marker_filled,TRUE,FALSE
+m052,cell,source_marker_fill,,white
+m052,cell,source_marker_shape,,star
+m053,cell,caption_group,rodent (grey fill),
+m053,cell,marker_grey_fill,TRUE,FALSE
+m053,cell,source_marker_fill,,white
+m053,cell,source_marker_shape,,circle
+m054,cell,source_marker_fill,,black
+m054,cell,source_marker_shape,,triangle
+m055,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m055,cell,marker_grey_fill,TRUE,FALSE
+m055,cell,source_marker_fill,,white
+m055,cell,source_marker_shape,,circle
+m056,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m056,cell,marker_grey_fill,TRUE,FALSE
+m056,cell,source_marker_fill,,white
+m056,cell,source_marker_shape,,circle
+m057,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m057,cell,marker_grey_fill,TRUE,FALSE
+m057,cell,source_marker_fill,,white
+m057,cell,source_marker_shape,,circle
+m058,cell,caption_group,,rodent (grey fill)
+m058,cell,label_confidence,unlabelled_in_figure,assistant_source_assignment; human_review_pending
+m058,cell,source_marker_fill,,grey
+m058,cell,source_marker_shape,,circle
+m058,cell,species_label_as_printed,,Groundhog
+m059,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m059,cell,marker_filled,TRUE,FALSE
+m059,cell,source_marker_fill,,white
+m059,cell,source_marker_shape,,circle
+m060,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m060,cell,marker_grey_fill,TRUE,FALSE
+m060,cell,source_marker_fill,,white
+m060,cell,source_marker_shape,,circle
+m061,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m061,cell,marker_filled,TRUE,FALSE
+m061,cell,source_marker_fill,,white
+m061,cell,source_marker_shape,,circle
+m062,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m062,cell,marker_filled,TRUE,FALSE
+m062,cell,source_marker_fill,,white
+m062,cell,source_marker_shape,,circle
+m063,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m063,cell,marker_filled,TRUE,FALSE
+m063,cell,source_marker_fill,,white
+m063,cell,source_marker_shape,,circle
+m064,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m064,cell,marker_filled,TRUE,FALSE
+m064,cell,source_marker_fill,,white
+m064,cell,source_marker_shape,,circle
+m065,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m065,cell,marker_filled,TRUE,FALSE
+m065,cell,source_marker_fill,,white
+m065,cell,source_marker_shape,,circle
+m066,cell,marker_filled,TRUE,FALSE
+m066,cell,source_marker_fill,,white
+m066,cell,source_marker_shape,,circle
+m067,cell,label_confidence,nearest_label_unvalidated,unresolved_two_overlapping_source_circles
+m067,cell,marker_filled,TRUE,FALSE
+m067,cell,source_marker_fill,,white
+m067,cell,source_marker_shape,,circle
+m068,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m068,cell,source_marker_fill,,white
+m068,cell,source_marker_shape,,circle
+m069,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m069,cell,marker_filled,TRUE,FALSE
+m069,cell,source_marker_fill,,white
+m069,cell,source_marker_shape,,circle
+m070,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m070,cell,marker_filled,TRUE,FALSE
+m070,cell,source_marker_fill,,white
+m070,cell,source_marker_shape,,circle
+m071,cell,label_confidence,unlabelled_in_figure,no_resolved_label_assignment
+m071,cell,source_marker_fill,,white
+m071,cell,source_marker_shape,,circle
+m072,cell,source_marker_fill,,white
+m072,cell,source_marker_shape,,circle
+m073,cell,source_marker_fill,,white
+m073,cell,source_marker_shape,,circle
+m074,cell,marker_filled,TRUE,FALSE
+m074,cell,source_marker_fill,,white
+m074,cell,source_marker_shape,,circle
+m075,cell,source_marker_fill,,white
+m075,cell,source_marker_shape,,circle
+m076,cell,source_marker_fill,,white
+m076,cell,source_marker_shape,,circle
+m077,cell,source_marker_fill,,white
+m077,cell,source_marker_shape,,circle
+m078,removed row,entire row,"{""marker_id"": ""m078"", ""functional_interaural_distance_us"": ""2818.09"", ""high_freq_hearing_limit_60dB_kHz"": ""192.937"", ""species_label_as_printed"": """", ""label_confidence"": ""unlabelled_in_figure"", ""caption_group"": """", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}",null
+m079,cell,source_marker_fill,,white
+m079,cell,source_marker_shape,,circle
+s001,added row,entire row,null,"{""marker_id"": ""s001"", ""functional_interaural_distance_us"": ""47.0457"", ""high_freq_hearing_limit_60dB_kHz"": ""150.077"", ""species_label_as_printed"": ""Short-tailed fruit bat"", ""label_confidence"": ""assistant_source_assignment; human_review_pending"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""black"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+s003,added row,entire row,null,"{""marker_id"": ""s003"", ""functional_interaural_distance_us"": ""41.1765"", ""high_freq_hearing_limit_60dB_kHz"": ""114.692"", ""species_label_as_printed"": """", ""label_confidence"": ""no_resolved_label_assignment"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""black"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+s005,added row,entire row,null,"{""marker_id"": ""s005"", ""functional_interaural_distance_us"": ""50.2862"", ""high_freq_hearing_limit_60dB_kHz"": ""105.236"", ""species_label_as_printed"": """", ""label_confidence"": ""no_resolved_label_assignment"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""black"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+s007,added row,entire row,null,"{""marker_id"": ""s007"", ""functional_interaural_distance_us"": ""54.9571"", ""high_freq_hearing_limit_60dB_kHz"": ""102.996"", ""species_label_as_printed"": """", ""label_confidence"": ""no_resolved_label_assignment"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""black"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+s009,added row,entire row,null,"{""marker_id"": ""s009"", ""functional_interaural_distance_us"": ""60.7328"", ""high_freq_hearing_limit_60dB_kHz"": ""113.465"", ""species_label_as_printed"": """", ""label_confidence"": ""no_resolved_label_assignment"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""black"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+s011,added row,entire row,null,"{""marker_id"": ""s011"", ""functional_interaural_distance_us"": ""86.6417"", ""high_freq_hearing_limit_60dB_kHz"": ""111.05"", ""species_label_as_printed"": """", ""label_confidence"": ""no_resolved_label_assignment"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""black"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+s013,added row,entire row,null,"{""marker_id"": ""s013"", ""functional_interaural_distance_us"": ""88.5864"", ""high_freq_hearing_limit_60dB_kHz"": ""130.494"", ""species_label_as_printed"": ""Jamaican fruit bat"", ""label_confidence"": ""assistant_source_assignment; human_review_pending"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""black"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+s015,added row,entire row,null,"{""marker_id"": ""s015"", ""functional_interaural_distance_us"": ""108.183"", ""high_freq_hearing_limit_60dB_kHz"": ""105.236"", ""species_label_as_printed"": ""Common vampire bat"", ""label_confidence"": ""assistant_source_assignment; human_review_pending"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""black"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+s017,added row,entire row,null,"{""marker_id"": ""s017"", ""functional_interaural_distance_us"": ""133.59"", ""high_freq_hearing_limit_60dB_kHz"": ""64.1629"", ""species_label_as_printed"": ""Egyptian fruit bat"", ""label_confidence"": ""assistant_source_assignment; human_review_pending"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""TRUE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""black"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+s019,added row,entire row,null,"{""marker_id"": ""s019"", ""functional_interaural_distance_us"": ""144.188"", ""high_freq_hearing_limit_60dB_kHz"": ""41.3366"", ""species_label_as_printed"": ""Straw-colored fruit bat"", ""label_confidence"": ""assistant_source_assignment; human_review_pending"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""FALSE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""white"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"
+s021,added row,entire row,null,"{""marker_id"": ""s021"", ""functional_interaural_distance_us"": ""85.6846"", ""high_freq_hearing_limit_60dB_kHz"": ""69.9287"", ""species_label_as_printed"": ""Dog-faced fruit bat"", ""label_confidence"": ""assistant_source_assignment; human_review_pending"", ""caption_group"": ""bat (square)"", ""excluded_from_regression"": """", ""marker_filled"": ""FALSE"", ""marker_grey_fill"": ""FALSE"", ""source_marker_shape"": ""square"", ""source_marker_fill"": ""white"", ""value_origin"": ""digitised_from_figure"", ""note"": """"}"

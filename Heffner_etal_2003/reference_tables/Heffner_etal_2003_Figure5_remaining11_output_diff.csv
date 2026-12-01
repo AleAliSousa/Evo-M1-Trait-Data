@@ -1,0 +1,337 @@
+observation,column,before,after
+m01,px_x,,142.26
+m01,px_y,,116
+m01,source_reading_basis,,retained original frozen digitization
+m01,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m02,px_x,,145.5
+m02,px_y,,72.5
+m02,source_reading_basis,,retained original frozen digitization
+m02,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m03,px_x,,160.91
+m03,px_y,,22.25
+m03,source_reading_basis,,retained original frozen digitization
+m03,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m04,px_x,,191.85
+m04,px_y,,92.99
+m04,source_reading_basis,,retained original frozen digitization
+m04,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m05,px_x,,198.98
+m05,px_y,,95.57
+m05,source_reading_basis,,retained original frozen digitization
+m05,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v01,marker_id,,v01
+v01,marker_type,,open circle
+v01,px_x,,207.5
+v01,px_y,,148
+v01,source_reading_basis,,independent native ring-arc review; approx1px centering; human signoff pending
+v01,functional_interaural_distance_us,,59.45
+v01,highest_audible_frequency_60dB_kHz,,78
+v01,in_printed_correlation,,yes
+v01,value_origin,,digitised_from_figure
+v01,value_precision,,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v01,data_role,,secondary
+m06,px_x,,212.14
+m06,px_y,,174.09
+m06,source_reading_basis,,retained original frozen digitization
+m06,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m07,px_x,,213.17
+m07,px_y,,144.98
+m07,source_reading_basis,,retained original frozen digitization
+m07,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m08,px_x,,216.96
+m08,px_y,,516.11
+m08,source_reading_basis,,retained original frozen digitization
+m08,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v02,marker_id,,v02
+v02,marker_type,,open circle
+v02,px_x,,218.5
+v02,px_y,,156
+v02,source_reading_basis,,independent native ring-arc review; approx1px centering; human signoff pending
+v02,functional_interaural_distance_us,,63.46
+v02,highest_audible_frequency_60dB_kHz,,74.8
+v02,in_printed_correlation,,yes
+v02,value_origin,,digitised_from_figure
+v02,value_precision,,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v02,data_role,,secondary
+v03,marker_id,,v03
+v03,marker_type,,open circle
+v03,px_x,,218.5
+v03,px_y,,167
+v03,source_reading_basis,,independent native ring-arc review; approx1px centering; human signoff pending
+v03,functional_interaural_distance_us,,63.46
+v03,highest_audible_frequency_60dB_kHz,,70.6
+v03,in_printed_correlation,,yes
+v03,value_origin,,digitised_from_figure
+v03,value_precision,,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v03,data_role,,secondary
+m09,px_x,,223.87
+m09,px_y,,162.79
+m09,source_reading_basis,,retained original frozen digitization
+m09,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m10,px_x,,246.94
+m10,px_y,,32.72
+m10,source_reading_basis,,retained original frozen digitization
+m10,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v04,marker_id,,v04
+v04,marker_type,,open circle
+v04,px_x,,247.5
+v04,px_y,,197
+v04,source_reading_basis,,independent native ring-arc review; approx1px centering; human signoff pending
+v04,functional_interaural_distance_us,,75.41
+v04,highest_audible_frequency_60dB_kHz,,60.32
+v04,in_printed_correlation,,yes
+v04,value_origin,,digitised_from_figure
+v04,value_precision,,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v04,data_role,,secondary
+m11,px_x,,258.11
+m11,px_y,,185.81
+m11,source_reading_basis,,retained original frozen digitization
+m11,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m12,px_x,,258.14
+m12,px_y,,90.22
+m12,source_reading_basis,,retained original frozen digitization
+m12,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m13,px_x,,258.49
+m13,px_y,,197.19
+m13,source_reading_basis,,retained original frozen digitization
+m13,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m14,px_x,,271.63
+m14,px_y,,80.26
+m14,source_reading_basis,,retained original frozen digitization
+m14,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m15,px_x,,271.92
+m15,px_y,,204.38
+m15,source_reading_basis,,retained original frozen digitization
+m15,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m16,px_x,,276.11
+m16,px_y,,638.63
+m16,source_reading_basis,,retained original frozen digitization
+m16,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m17,px_x,,277.53
+m17,px_y,,225.67
+m17,source_reading_basis,,retained original frozen digitization
+m17,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m18,px_x,,281.66
+m18,px_y,,40.6
+m18,source_reading_basis,,retained original frozen digitization
+m18,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m19,px_x,,299.72
+m19,px_y,,92.39
+m19,source_reading_basis,,retained original frozen digitization
+m19,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m20,px_x,,308.54
+m20,px_y,,225.57
+m20,source_reading_basis,,retained original frozen digitization
+m20,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m21,px_x,,317.84
+m21,px_y,,246.53
+m21,source_reading_basis,,retained original frozen digitization
+m21,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m22,px_x,,318.09
+m22,px_y,,153.03
+m22,source_reading_basis,,retained original frozen digitization
+m22,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m23,px_x,,319.14
+m23,px_y,,210.29
+m23,source_reading_basis,,retained original frozen digitization
+m23,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m24,px_x,,320.25
+m24,px_y,,566.15
+m24,source_reading_basis,,retained original frozen digitization
+m24,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m25,px_x,,325.72
+m25,px_y,,357.94
+m25,source_reading_basis,,retained original frozen digitization
+m25,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m26,px_x,,325.78
+m26,px_y,,118.16
+m26,source_reading_basis,,retained original frozen digitization
+m26,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m27,px_x,,329.17
+m27,px_y,,210.47
+m27,source_reading_basis,,retained original frozen digitization
+m27,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m28,px_x,,344.57
+m28,px_y,,357.43
+m28,source_reading_basis,,retained original frozen digitization
+m28,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m29,px_x,,346.52
+m29,px_y,,195.16
+m29,source_reading_basis,,retained original frozen digitization
+m29,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v05,marker_id,,v05
+v05,marker_type,,open circle
+v05,px_x,,364
+v05,px_y,,173.5
+v05,source_reading_basis,,independent native ring-arc review; approx1px centering; human signoff pending
+v05,functional_interaural_distance_us,,150.75
+v05,highest_audible_frequency_60dB_kHz,,68.24
+v05,in_printed_correlation,,yes
+v05,value_origin,,digitised_from_figure
+v05,value_precision,,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v05,data_role,,secondary
+m30,px_x,,364.16
+m30,px_y,,162.71
+m30,source_reading_basis,,retained original frozen digitization
+m30,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v06,marker_id,,v06
+v06,marker_type,,open circle
+v06,px_x,,367.5
+v06,px_y,,237.5
+v06,source_reading_basis,,independent native ring-arc review; approx1px centering; human signoff pending
+v06,functional_interaural_distance_us,,153.92
+v06,highest_audible_frequency_60dB_kHz,,48.78
+v06,in_printed_correlation,,yes
+v06,value_origin,,digitised_from_figure
+v06,value_precision,,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v06,data_role,,secondary
+m31,px_x,,375.15
+m31,px_y,,237.15
+m31,source_reading_basis,,retained original frozen digitization
+m31,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m32,px_x,,383.03
+m32,px_y,,201.11
+m32,source_reading_basis,,retained original frozen digitization
+m32,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m33,px_x,,394.33
+m33,px_y,,266.19
+m33,source_reading_basis,,retained original frozen digitization
+m33,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m34,px_x,,421.24
+m34,px_y,,181.7
+m34,source_reading_basis,,retained original frozen digitization
+m34,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m35,px_x,,426.91
+m35,px_y,,257.3
+m35,source_reading_basis,,retained original frozen digitization
+m35,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m36,px_x,,427.72
+m36,px_y,,265.61
+m36,source_reading_basis,,retained original frozen digitization
+m36,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m37,px_x,,432.53
+m37,px_y,,233.56
+m37,source_reading_basis,,retained original frozen digitization
+m37,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m38,px_x,,433.14
+m38,px_y,,311.89
+m38,source_reading_basis,,retained original frozen digitization
+m38,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m39,px_x,,450.17
+m39,px_y,,237.31
+m39,source_reading_basis,,retained original frozen digitization
+m39,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m40,px_x,,455.61
+m40,px_y,,145.94
+m40,source_reading_basis,,retained original frozen digitization
+m40,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m41,px_x,,459.85
+m41,px_y,,305.53
+m41,source_reading_basis,,retained original frozen digitization
+m41,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m42,px_x,,463.4
+m42,px_y,,261.26
+m42,source_reading_basis,,retained original frozen digitization
+m42,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m43,px_x,,465.27
+m43,px_y,,174.3
+m43,source_reading_basis,,retained original frozen digitization
+m43,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m44,px_x,,474.54
+m44,px_y,,348.16
+m44,source_reading_basis,,retained original frozen digitization
+m44,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m45,px_x,,482.02
+m45,px_y,,263.17
+m45,source_reading_basis,,retained original frozen digitization
+m45,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m46,px_x,,518.86
+m46,px_y,,381
+m46,source_reading_basis,,retained original frozen digitization
+m46,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m47,px_x,,526.78
+m47,px_y,,316.08
+m47,source_reading_basis,,retained original frozen digitization
+m47,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m48,px_x,,528.85
+m48,px_y,,252.95
+m48,source_reading_basis,,retained original frozen digitization
+m48,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m49,px_x,,528.92
+m49,px_y,,241.53
+m49,source_reading_basis,,retained original frozen digitization
+m49,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v08,marker_id,,v08
+v08,marker_type,,open circle
+v08,px_x,,531.5
+v08,px_y,,264.5
+v08,source_reading_basis,,independent native ring-arc review; approx1px centering; human signoff pending
+v08,functional_interaural_distance_us,,408.12
+v08,highest_audible_frequency_60dB_kHz,,42.34
+v08,in_printed_correlation,,yes
+v08,value_origin,,digitised_from_figure
+v08,value_precision,,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v08,data_role,,secondary
+m50,px_x,,537.65
+m50,px_y,,272.71
+m50,source_reading_basis,,retained original frozen digitization
+m50,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m51,px_x,,538.63
+m51,px_y,,265.16
+m51,source_reading_basis,,retained original frozen digitization
+m51,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v07,marker_id,,v07
+v07,marker_type,,open circle
+v07,px_x,,546
+v07,px_y,,258.5
+v07,source_reading_basis,,independent native ring-arc review; approx1px centering; human signoff pending
+v07,functional_interaural_distance_us,,444.87
+v07,highest_audible_frequency_60dB_kHz,,43.69
+v07,in_printed_correlation,,yes
+v07,value_origin,,digitised_from_figure
+v07,value_precision,,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+v07,data_role,,secondary
+m52,px_x,,557.32
+m52,px_y,,304.11
+m52,source_reading_basis,,retained original frozen digitization
+m52,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m53,px_x,,566.81
+m53,px_y,,273.53
+m53,source_reading_basis,,retained original frozen digitization
+m53,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m54,px_x,,591.49
+m54,px_y,,275.66
+m54,source_reading_basis,,retained original frozen digitization
+m54,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m55,px_x,,610.59
+m55,px_y,,380.82
+m55,source_reading_basis,,retained original frozen digitization
+m55,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m56,px_x,,616.49
+m56,px_y,,265.85
+m56,source_reading_basis,,retained original frozen digitization
+m56,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m57,px_x,,618.24
+m57,px_y,,291.11
+m57,source_reading_basis,,retained original frozen digitization
+m57,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m58,px_x,,619.75
+m58,px_y,,310.31
+m58,source_reading_basis,,retained original frozen digitization
+m58,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m59,px_x,,660.57
+m59,px_y,,433.2
+m59,source_reading_basis,,retained original frozen digitization
+m59,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m60,px_x,,725.89
+m60,px_y,,300.33
+m60,source_reading_basis,,retained original frozen digitization
+m60,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m61,px_x,,836.49
+m61,px_y,,18.23
+m61,source_reading_basis,,retained original frozen digitization
+m61,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)
+m62,px_x,,886.53
+m62,px_y,,532.44
+m62,source_reading_basis,,retained original frozen digitization
+m62,value_precision,+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring,up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)

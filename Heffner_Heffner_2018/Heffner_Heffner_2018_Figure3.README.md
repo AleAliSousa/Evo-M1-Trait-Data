@@ -69,3 +69,11 @@ Generated from `reference_tables/Heffner_Heffner_2018_errata.csv` by `_tools/dat
 
 1 recorded, 1 open (proposed), 0 confirmed, 0 withdrawn.
 <!-- errata:end -->
+
+## Source audit continuation (2026-11-30; Heffner_Heffner_2018_Figure3)
+
+Inspected all 22 native-source marker crops and every label/leader against the assignment table, including three touching midrange points, six bats and the isolated human. Piecewise log calibration retains the irregular 180/200 ticks and publication ambiguity.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

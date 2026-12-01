@@ -7,6 +7,7 @@ its provisional class as final.
 
 import csv
 import re
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,9 +24,14 @@ FIELDS = [
 ]
 
 
+def canonical(value):
+    """macOS filenames may be decomposed even when registry/CSV names are NFC."""
+    return unicodedata.normalize("NFC", value)
+
+
 def registry_rows():
     with REGISTRY.open(newline="", encoding="utf-8-sig") as f:
-        return {r["Item name"]: r for r in csv.DictReader(f) if r["Item name"]}
+        return {canonical(r["Item name"]): r for r in csv.DictReader(f) if r["Item name"]}
 
 
 def classify(item, fmt):
@@ -54,7 +60,7 @@ def main():
     prior = {}
     if LEDGER.exists():
         with LEDGER.open(newline="", encoding="utf-8-sig") as f:
-            prior = {r["item"]: r for r in csv.DictReader(f)}
+            prior = {canonical(r["item"]): r for r in csv.DictReader(f)}
     snapshots = {}
     for folder in ROOT.iterdir():
         if not folder.is_dir() or folder.name.startswith("_"):
@@ -63,7 +69,7 @@ def main():
             if (path.is_file() and path.suffix.lower() in EXTS
                     and path.stem.lower().endswith("_snapshot")
                     and re.search(r"fig(?:ure)?s?\s*\d", path.stem, re.I)):
-                snapshots[path.stem[:-9]] = path
+                snapshots[canonical(path.stem[:-9])] = path
     # Add figure-derived snapshots whose item names do not contain Fig.
     for item, reg in registry.items():
         fmt = reg["Source format (table, figure, text; legibility notes)"]
@@ -92,14 +98,14 @@ def main():
         row = {field: "" for field in FIELDS}
         row.update({
             "item": item,
-            "snapshot": str(snap.relative_to(ROOT)),
+            "snapshot": canonical(str(snap.relative_to(ROOT))),
             "classification": classify(item, fmt),
             "classification_evidence": ("registry source format: " + fmt[:180]) if fmt else "filename; README review pending",
-            "source_candidates": "; ".join(str(p.relative_to(ROOT)) for p in source_paths),
+            "source_candidates": "; ".join(canonical(str(p.relative_to(ROOT))) for p in source_paths),
             "source_availability": "candidate on disk" if source_paths else "local source not found",
             "source_snapshot_comparison": "pending",
-            "replot_script": str((folder / (item + "_replot.R")).relative_to(ROOT)) if (folder / (item + "_replot.R")).exists() else "",
-            "replot_png": str((folder / (item + "_replot.png")).relative_to(ROOT)) if (folder / (item + "_replot.png")).exists() else "",
+            "replot_script": canonical(str((folder / (item + "_replot.R")).relative_to(ROOT))) if (folder / (item + "_replot.R")).exists() else "",
+            "replot_png": canonical(str((folder / (item + "_replot.png")).relative_to(ROOT))) if (folder / (item + "_replot.png")).exists() else "",
             "replot_review": "pending verification" if (folder / (item + "_replot.R")).exists() else "pending or not applicable",
             "correction": "none recorded",
             "human_visual_signoff": "pending; assistant checks do not sign off",

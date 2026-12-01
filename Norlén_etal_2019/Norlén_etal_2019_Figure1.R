@@ -4,7 +4,7 @@ folder <- dirname(normalizePath(sub('^--file=','',args[1])))
 root <- dirname(folder)
 item <- 'Norlén_etal_2019_Figure1'
 s <- read.csv(file.path(folder,paste0(item,'_snapshot.csv')),stringsAsFactors=FALSE)
-stopifnot(nrow(s)==92L, identical(unique(s$panel),c('Sucrose','Fructose','Glucose','Maltose','Lactose')),
+stopifnot(nrow(s)==91L, identical(unique(s$panel),c('Sucrose','Fructose','Glucose','Maltose','Lactose')),
           all(s$series_symbol %in% c('circle','square','triangle')))
 out <- data.frame(source_order=seq_len(nrow(s)),Species='Pan troglodytes verus',
                   sugar=s$panel,series_symbol=s$series_symbol,

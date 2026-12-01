@@ -9,13 +9,15 @@ png(file.path(folder, paste0(item, '_replot.png')), width = 1100, height = 650, 
 par(mfrow = c(1, 2), mar = c(5, 4.5, 2, 1))
 for (panel in c('a', 'b')) {
   x <- d[d$panel == panel, ]
-  plot(NA, xlim = c(-0.5, 5), ylim = c(-1, 4),
+  plot(NA, xlim = c(-0.5, 5), ylim = c(-1, if (panel == 'a') 4.2 else 5), yaxt = 'n', xaxt = 'n',
        xlab = 'log total neocortex',
        ylab = if (panel == 'a') 'log V1' else 'log total visual cortex',
        main = paste('Figure 3', panel))
+  axis(2, at = -1:4)
+  axis(1, at = seq(-0.5, 4.5, 1))
   for (g in unique(x$group)) {
     j <- x$group == g
-    pch <- if (grepl('monotreme', g, ignore.case = TRUE)) 3 else symbols[g]
+    pch <- if (grepl('monotrem', g, ignore.case = TRUE)) 3 else symbols[g]
     points(x$log_total_neocortex[j], x$log_y_value[j], pch = pch)
   }
   if (panel == 'a') legend('topleft', legend = c('nocturnal', 'diurnal', 'monotreme'),

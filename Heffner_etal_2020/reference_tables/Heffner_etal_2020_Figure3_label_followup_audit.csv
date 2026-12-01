@@ -1,0 +1,4 @@
+prior_label,prior_marker_id,label_as_printed,marker_id,source_evidence
+Alpaca,m067,Alpaca,m069,Label lies below the isolated circle m069; m067/c067 are the two unlabeled overlapping circles to its upper left.
+PigReindeer,m066,Pig,m068,Split extracted text block: Pig is above circle m068; the separate Reindeer label has a leader to m070.
+PigReindeer,m066,Reindeer,m070,Separate label; sloping leader to m070.

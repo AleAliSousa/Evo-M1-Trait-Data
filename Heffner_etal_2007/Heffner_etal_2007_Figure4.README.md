@@ -1,5 +1,29 @@
 # Heffner et al. (2007) — Figure 4 (digitised), retinal isodensity contours
 
+## Remaining-eleven source correction pass (2026-11-30)
+
+Reviewed complete native-pixel zone masks, including both Ph75% components, label-hole filling and explicit optic-disc exclusions. Deposited indexed masks, editable SVG, every pixel-edge vertex, source overlays, construction record and read-only trace/mask checks. Corrected all dependent areas, percentages and extents; new ≥75% areas are Ph0.439/Cp0.289mm2, with2/1 components. Added a contour replot reading geometry carried in the item CSV.
+
+Assistant comparison complete at native-pixel mask precision; retain boundary sensitivity and exclusion conventions. Human visual signoff pending.
+
+Commands from the repository root: `Rscript --vanilla Heffner_etal_2007/Heffner_etal_2007_Figure4.R`; `Rscript --vanilla Heffner_etal_2007/Heffner_etal_2007_Figure4_replot.R`. The replot reads only the item CSV. Output changes: `reference_tables/Heffner_etal_2007_Figure4_remaining11_output_diff.csv`; earlier capture: `reference_tables/Heffner_etal_2007_Figure4_pre_remaining11_capture.csv`. No merge was run.
+
+Mask conventions: the outer retinal envelope retains the optic-disc footprint in its denominator; the disc interior plus one native-pixel rim is excluded from the density zones. Both maps are shaded at least25% elsewhere. Text holes take the surrounding zone; the source black outline is allocated to its neighbouring shade. Native edge pixels are retained without contour smoothing. Thus the new areas repair the omitted patch, lettering holes and boundary losses together. The old threshold totals and unsupported blanket ±3% claim below are superseded.
+
+Editable sources are `reference_tables/Heffner_etal_2007_Figure4_editable_contours.svg`, `_zone_mask.png` (labels0 outside/2 ≥25-only/3 ≥50-only/4 ≥75/5 optic disc), and `_contour_vertices.csv` (every pixel-edge vertex). The snapshot and item CSV carry the same contour geometry. The construction record writes candidates only to a caller-selected directory. Read-only check: `python3 Heffner_etal_2007/reference_tables/Heffner_etal_2007_Figure4_mask_review.py` (numpy, Pillow, scikit-image). `_mask_metric_audit.csv` contains one-pixel erosion/dilation sensitivity; these ranges are not statistical uncertainty. Source percentages, cardinal text and texture are omitted from the shape replot; the source shading, orientation, two components and separate1mm scales are retained. Human review must inspect masks as well as the PNG.
+
+Earlier capture/review history follows; this pass supersedes conflicting old counts, copying assumptions and methods.
+
+## Further source search and correction (2026-11-30)
+
+Compared native906x444 source with PMC800x401 manuscript image. Native seeded-component audit independently finds Ph main1941 black pixels and separate inferior75pct patch260px; old1940px/one-component count omits that patch. Cp main4125 agrees. Preserved annotated source and component evidence. No area totals patched before complete zone-mask review.
+
+Remaining: Confirmed omitted inferior black75pct patch (260px), plus whole-zone masks/label/optic-disc treatment still need review before area summaries can be trusted.
+
+Create editable complete contour masks with explicit boundary, label-hole and optic-disc rules; include both Ph75pct components and compare every area/extent with frozen counts. Human signoff pending.
+
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
+
 Heffner, R. S., Koay, G., & Heffner, H. E. (2007). *Sound-localization acuity and its relation to
 vision in large and small fruit-eating bats: I. Echolocating species, Phyllostomus hastatus and
 Carollia perspicillata.* Hearing Research 234, 1–9. https://doi.org/10.1016/j.heares.2007.06.001
@@ -70,3 +94,11 @@ statements.
 
 <!-- errata:begin -->
 <!-- errata:end -->
+
+## Source audit continuation (2026-11-30; Heffner_etal_2007_Figure4)
+
+Rechecked the two original retinal outlines, 25/50/75% zones, optic discs and separate 1-mm scale bars. Numeric area summaries depend on a raster segmentation whose reviewed masks were not deposited; source-shape review cannot validate every allocated boundary pixel.
+
+Still unresolved: Pixel allocation to contour zones depends on undocumented reviewed segmentation masks; source labels/scale bars alone do not verify planimetric boundaries. Preserve editable independently reviewed zone masks/tracings, including outline/optic-disc/text exclusions, then compare their pixel areas and75/124px calibrations with the frozen counts. Human visual signoff pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

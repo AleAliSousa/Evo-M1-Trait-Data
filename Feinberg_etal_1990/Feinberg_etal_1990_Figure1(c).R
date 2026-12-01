@@ -71,38 +71,13 @@ final.dataframe <- snap %>%
             primary_source_ref_key = "Chugani et al. (1987)",
             data_role = "secondary")
 
-## 4. TABLE CHECKS (HOWTO 7a) -- the replotted points against the PRIMARY source ----------
-## Chugani's Table 2 prints the FRONTAL CORTEX mean lCMRGlc of the very same 29 patients in
-## four age bins of n = 7 / 4 / 12 / 6. Bin membership is fixed by the patients' printed
-## ages (Chugani Table 1), so the resolved points are assigned to bins by age RANK, not by
-## Feinberg's own abscissa reading (which places Chugani's 1.0-year patient just below 1 y).
-## One of the 29 points could not be resolved; the shortfall is taken in the 3-8 y bin,
-## which is where the unresolved point lies on Feinberg's abscissa.
-nrank <- c(7, 4, 11, 6)
-bin <- rep(c("Birth-1 year", "1-2 years", "3-8 years", "9-15 years"), nrank)
-stopifnot(length(bin) == nrow(final.dataframe))
-F <- final.dataframe %>% arrange(age_years) %>% mutate(bin = bin)
-T2 <- c("Birth-1 year" = 19.68, "1-2 years" = 29.65, "3-8 years" = 54.01, "9-15 years" = 44.59)
-obs <- F %>% group_by(bin) %>% summarise(m = round(mean(lCMRGlc.umol_min_100g), 2), .groups = "drop")
-g <- function(b) obs$m[obs$bin == b]
-table_checks <- tibble::tribble(
-  ~check_id, ~basis, ~observed, ~printed, ~tolerance, ~note,
-  "n_points", "points resolved in Fig. 1(c); Table 2 of this paper prints N = 29 for CMR",
-              nrow(final.dataframe), 29, 0, "28 of 29 resolved; one circle could not be separated",
-  "bin_Birth1y", "mean of the Birth-1 year points vs Chugani Table 2 frontal cortex",
-              g("Birth-1 year"), T2[["Birth-1 year"]], 1.0, "",
-  "bin_1to2y",   "mean of the 1-2 years points vs Chugani Table 2 frontal cortex",
-              g("1-2 years"), T2[["1-2 years"]], 1.0, "",
-  "bin_3to8y",   "mean of the 3-8 years points vs Chugani Table 2 frontal cortex",
-              g("3-8 years"), T2[["3-8 years"]], 1.0, "11 of 12 points resolved",
-  "bin_9to15y",  "mean of the 9-15 years points vs Chugani Table 2 frontal cortex",
-              g("9-15 years"), T2[["9-15 years"]], 1.0, "",
-  "range_min",   "lowest plotted value vs the lowest frontal-cortex point digitised from Chugani Fig. 2A",
-              round(min(F$lCMRGlc.umol_min_100g), 1), 14.8, 2.0, "",
-  "range_max",   "highest plotted value vs the highest frontal-cortex point digitised from Chugani Fig. 2A",
-              round(max(F$lCMRGlc.umol_min_100g), 1), 59.7, 2.0, "") %>%
-  mutate(difference = round(observed - printed, 2),
-         status = ifelse(abs(difference) <= tolerance, "pass", "mismatch"))
+## 4. SOURCE COUNT CHECK -- no unsupported patient assignment by age rank.
+# Table2 model N29 does not identify a 29th source glyph. The source age axis is
+# approximate and unlabeled by patient; do not force the28 readings into 7/4/11/6 bins.
+table_checks <- data.frame(check_id='distinct_visible_rings_vs_model_N',
+  observed=nrow(final.dataframe),printed=29,difference=nrow(final.dataframe)-29,
+  status='source_count_shortfall',
+  note='28 independently visible rings; one model observation remains overprinted or omitted. No age-rank imputation.')
 
 ## WRITE CSV + PUBLIC TSV ---------------------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")

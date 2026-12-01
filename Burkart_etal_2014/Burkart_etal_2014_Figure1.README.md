@@ -27,3 +27,11 @@ No published arithmetic relation recomputable from these cells; not assessed.
 ## Online database
 
 Registered by item name in `__ReadMe.xlsx`; public TSV: `10.1038%2Fncomms5747_Figure1.tsv`. All columns have item-scoped definitions. Source database/catalog intake only; aggregate merge pipelines are unchanged.
+
+## Source audit continuation (2026-11-30; Burkart_etal_2014_Figure1)
+
+Reviewed the original PDF p.3 labels/leader positions for all 15 species and frozen 400-dpi point crop, including the touching Pithecia/siamang and human/Leontopithecus pairs; linear axes, source score scope and human kindergarten age scope retained.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

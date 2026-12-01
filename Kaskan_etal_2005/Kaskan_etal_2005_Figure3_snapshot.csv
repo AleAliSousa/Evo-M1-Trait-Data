@@ -1,47 +1,57 @@
-panel,panel_y_axis_label_printed,marker_shape,legend_group_printed,arrow_label_printed,identification_basis,label_annotation,x_log_total_neocortex,y_log_value
-a,log VI,filled square,nocturnal species,,,,0.9,-0.3
-a,log VI,filled square,nocturnal species,,,,1.0,-0.15
-a,log VI,filled square,nocturnal species,,,,1.05,-0.55
-a,log VI,filled square,nocturnal species,,,,1.3,0.2
-a,log VI,filled square,nocturnal species,,,,1.6,1.1
-a,log VI,filled square,nocturnal species,,,,1.95,1.05
-a,log VI,filled square,nocturnal species,,,,2.05,1.15
-a,log VI,filled square,nocturnal species,,,,2.35,1.55
-a,log VI,filled square,nocturnal species,,,,2.35,1.75
-a,log VI,filled square,nocturnal species,Galago s.,cross-panel x-coordinate match to the panel b arrow label,,2.4,1.95
-a,log VI,filled square,nocturnal species,,,,2.85,2.0
-a,log VI,filled square,nocturnal species,Aotus t.,cross-panel x-coordinate match to the panel b arrow label,,3.0,2.2
-a,log VI,filled square,nocturnal species,,,,3.15,2.35
-a,log VI,open circle,diurnal species,,,,2.25,1.2
-a,log VI,open circle,diurnal species,,,,2.5,1.5
-a,log VI,open circle,diurnal species,,,,2.5,2.0
-a,log VI,open circle,diurnal species,Callithrix j.,cross-panel x-coordinate match to the panel b arrow label,,2.65,1.85
-a,log VI,open circle,diurnal species,,,,2.9,2.2
-a,log VI,open circle,diurnal species,Saimiri s.,cross-panel x-coordinate match to the panel b arrow label,uncertain match,3.35,2.65
-a,log VI,open circle,diurnal species,,,,3.9,3.15
-a,log VI,open circle,diurnal species,,,,4.85,4.0
-a,log VI,+,Monotremata,,,Ornithorhyncus or Tachyglossus,2.75,0.75
-a,log VI,+,Monotremata,,,Ornithorhyncus or Tachyglossus,3.05,0.95
-b,log total visual cortex,filled square,nocturnal species,,,,0.95,-0.3
-b,log total visual cortex,filled square,nocturnal species,,,,1.05,0.5
-b,log total visual cortex,filled square,nocturnal species,,,,1.15,-0.1
-b,log total visual cortex,filled square,nocturnal species,,,,1.45,0.25
-b,log total visual cortex,filled square,nocturnal species,,,,1.6,1.1
-b,log total visual cortex,filled square,nocturnal species,,,,2.0,1.3
-b,log total visual cortex,filled square,nocturnal species,,,,2.3,1.6
-b,log total visual cortex,filled square,nocturnal species,,,,2.4,1.85
-b,log total visual cortex,filled square,nocturnal species,,,,2.6,1.8
-b,log total visual cortex,filled square,nocturnal species,,,,2.7,1.9
-b,log total visual cortex,filled square,nocturnal species,Galago s.,arrow label in panel b,,2.45,2.35
-b,log total visual cortex,filled square,nocturnal species,,,,2.65,2.1
-b,log total visual cortex,filled square,nocturnal species,Aotus t.,arrow label in panel b,,2.95,2.7
-b,log total visual cortex,filled square,nocturnal species,,,,3.15,2.6
-b,log total visual cortex,filled square,nocturnal species,,,,3.25,2.6
-b,log total visual cortex,open circle,diurnal species,,,,2.35,1.4
-b,log total visual cortex,open circle,diurnal species,,,,2.55,2.1
-b,log total visual cortex,open circle,diurnal species,,,,2.7,2.25
-b,log total visual cortex,open circle,diurnal species,Callithrix j.,arrow label in panel b,,2.75,2.45
-b,log total visual cortex,open circle,diurnal species,Saimiri s.,arrow label in panel b,,3.15,3.0
-b,log total visual cortex,open circle,diurnal species,,,,3.9,3.7
-b,log total visual cortex,+,Monotremata,,,Ornithorhyncus or Tachyglossus,2.75,0.9
-b,log total visual cortex,+,Monotremata,,,Ornithorhyncus or Tachyglossus,3.05,1.85
+panel,panel_y_axis_label_printed,marker_shape,legend_group_printed,arrow_label_printed,identification_basis,label_annotation,x_log_total_neocortex,y_log_value,source_marker_id,page_x,page_y
+a,log VI,filled square,nocturnal species,,,,1.0021,-0.2877,a_r44,394.293000,184.560500
+a,log VI,filled square,nocturnal species,,,,1.1003,0.4846,a_r38,397.997500,165.805000
+a,log VI,filled square,nocturnal species,,,,1.1607,-0.0983,a_r42,400.275500,179.961000
+a,log VI,filled square,nocturnal species,,,,1.1903,-0.4862,a_r46,401.392000,189.383000
+a,log VI,filled square,nocturnal species,,,,1.4128,0.2198,a_r40,409.788500,172.235500
+a,log VI,filled square,nocturnal species,,,,1.4376,-0.2509,a_r48,410.725000,183.667000
+a,log VI,filled square,nocturnal species,,,,1.7094,1.0975,a_r50,420.980500,150.919500
+a,log VI,filled square,nocturnal species,,,,2.0029,1.0681,a_r58,432.054000,151.635000
+a,log VI,filled square,nocturnal species,,,,2.0973,1.1150,a_r60,435.615000,150.496500
+a,log VI,open circle,diurnal species,,,,2.1832,1.2403,a_c18,438.858500,147.452000
+a,log VI,filled square,nocturnal species,,,,2.3816,1.6123,a_r62,446.343000,138.417500
+a,log VI,filled square,nocturnal species,,,,2.3880,1.7741,a_r52,446.585000,134.487500
+a,log VI,filled square,nocturnal species,,,,2.4290,1.4407,a_r56,448.130500,142.585500
+a,log VI,filled square,nocturnal species,,,,2.5016,1.8330,a_r54,450.872000,133.057500
+a,log VI,+,Monotremata,,,,2.5046,0.7132,a_l73_74,450.985000,160.253000
+a,log VI,open circle,diurnal species,,,,2.5383,1.5400,a_c16,452.255000,140.173500
+a,log VI,open circle,diurnal species,,,,2.6425,2.0107,a_c14,456.185500,128.742000
+a,log VI,filled square,nocturnal species,,,,2.7299,1.8331,a_r70,459.486000,133.055500
+a,log VI,open circle,diurnal species,,,,2.8070,1.8158,a_c15,462.393500,133.476000
+a,log VI,filled square,nocturnal species,Galago s.,unique same-group cross-panel x match to panel-b arrow,assistant source assignment; human review pending,2.8361,2.0536,a_r68,463.492000,127.700500
+a,log VI,+,Monotremata,,,,2.9590,1.6694,a_l75_76,468.131000,137.030000
+a,log VI,open circle,diurnal species,Callithrix j.,unique same-group cross-panel x match to panel-b arrow,assistant source assignment; human review pending,2.9797,2.1836,a_c17,468.911500,124.544000
+a,log VI,filled square,nocturnal species,Aotus t.,unique same-group cross-panel x match to panel-b arrow,assistant source assignment; human review pending,3.0918,2.2301,a_r66,473.139000,123.414000
+a,log VI,filled square,nocturnal species,,,,3.2243,2.4213,a_r64,478.138000,118.770000
+a,log VI,open circle,diurnal species,Saimiri s.,unique same-group cross-panel x match to panel-b arrow,assistant source assignment; human review pending,3.4235,2.6947,a_c20,485.657000,112.130000
+a,log VI,open circle,diurnal species,,,,4.0437,3.1728,a_c19,509.058000,100.519000
+a,log VI,open circle,diurnal species,,,,4.9148,4.0701,a_c21,541.922500,78.726500
+b,log total visual cortex,filled square,nocturnal species,,,,1.0056,-0.2570,b_r6,392.282500,373.243000
+b,log total visual cortex,filled square,nocturnal species,,,,1.1098,0.5177,b_r0,396.212000,354.427000
+b,log total visual cortex,filled square,nocturnal species,,,,1.1698,-0.0708,b_r4,398.476000,368.719000
+b,log total visual cortex,filled square,nocturnal species,,,,1.1950,-0.4581,b_r10,399.427500,378.125500
+b,log total visual cortex,filled square,nocturnal species,,,,1.4159,0.2529,b_r2,407.764500,360.859000
+b,log total visual cortex,filled square,nocturnal species,,,,1.4443,-0.2226,b_r8,408.835000,372.407000
+b,log total visual cortex,filled square,nocturnal species,,,,1.7126,1.1109,b_r12,418.957000,340.022000
+b,log total visual cortex,filled square,nocturnal species,,,,1.9998,1.2924,b_r18,429.795000,335.614000
+b,log total visual cortex,filled square,nocturnal species,,,,2.1070,1.5571,b_r20,433.839500,329.186000
+b,log total visual cortex,open circle,diurnal species,,,,2.1927,1.3966,b_c12,437.074000,333.082500
+b,log total visual cortex,filled square,nocturnal species,,,,2.3754,1.8072,b_r22,443.966500,323.112000
+b,log total visual cortex,filled square,nocturnal species,,,,2.3943,1.9248,b_r24,444.681000,320.254500
+b,log total visual cortex,filled square,nocturnal species,,,,2.4322,1.6160,b_r14,446.108000,327.755500
+b,log total visual cortex,+,Monotremata,,,,2.5023,0.9283,b_l43_44,448.753000,344.455000
+b,log total visual cortex,filled square,nocturnal species,,,,2.5205,1.9740,b_r26,449.442000,319.060500
+b,log total visual cortex,open circle,diurnal species,,,,2.5430,1.7864,b_c11,450.289000,323.616500
+b,log total visual cortex,open circle,diurnal species,,,,2.6471,2.1321,b_c10,454.219000,315.221500
+b,log total visual cortex,filled square,nocturnal species,,,,2.7225,2.0622,b_r28,457.064500,316.920000
+b,log total visual cortex,filled square,nocturnal species,,,,2.7288,1.8513,b_r16,457.301500,322.039500
+b,log total visual cortex,open circle,diurnal species,,,,2.8081,2.2425,b_c9,460.292500,312.540500
+b,log total visual cortex,filled square,nocturnal species,Galago s.,direct panel-b arrow/glyph review,assistant source assignment; human review pending,2.8266,2.3760,b_r32,460.990000,309.298500
+b,log total visual cortex,+,Monotremata,,,,2.9780,1.8845,b_l41_42,466.703000,321.235000
+b,log total visual cortex,open circle,diurnal species,Callithrix j.,direct panel-b arrow/glyph review,assistant source assignment; human review pending,2.9833,2.4705,b_c8,466.902500,307.004000
+b,log total visual cortex,filled square,nocturnal species,,,,3.1043,2.4643,b_r34,471.470000,307.154500
+b,log total visual cortex,filled square,nocturnal species,Aotus t.,direct panel-b arrow/glyph review,assistant source assignment; human review pending,3.1138,2.6016,b_r36,471.827000,303.819500
+b,log total visual cortex,filled square,nocturnal species,,,,3.2306,2.6407,b_r30,476.234000,302.869000
+b,log total visual cortex,open circle,diurnal species,Saimiri s.,direct panel-b arrow/glyph review,assistant source assignment; human review pending,3.4377,3.0368,b_c7,484.050000,293.250500
+b,log total visual cortex,open circle,diurnal species,,,,4.0484,3.7208,b_c6,507.093000,276.639500
+b,log total visual cortex,open circle,diurnal species,,,,5.0094,4.8093,b_c13,543.350000,250.204500

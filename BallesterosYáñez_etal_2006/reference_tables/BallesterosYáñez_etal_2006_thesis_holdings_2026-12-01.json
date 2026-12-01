@@ -1,0 +1,38 @@
+{
+  "review_date": "2026-12-01",
+  "title": "La célula piramidal de la corteza cerebral de roedores: alteraciones microanatómicas en modelos de drogadicción",
+  "author": "Inmaculada Ballesteros Yáñez",
+  "record_url": "https://ucm.on.worldcat.org/search/detail/1025299143",
+  "oclc": "1025299143",
+  "defense_date": "2006-03-30",
+  "institution": "Universidad Complutense de Madrid, Facultad de Ciencias Biológicas, Departamento de Biología Celular",
+  "directors": [
+    "Javier DeFelipe Oroquieta",
+    "Emilio Ambrosio Flores"
+  ],
+  "formats_catalogued": [
+    "CD-ROM",
+    "print"
+  ],
+  "holdings_observed": [
+    {
+      "library": "Biblioteca de Ciencias Biológicas",
+      "call_number": "T591.48BALcel",
+      "access": "protected thesis loan",
+      "available": 1
+    },
+    {
+      "library": "Servicio de Tesis Doctorales y Publicaciones académicas",
+      "call_number": "T 29057",
+      "access": "reading-room thesis loan",
+      "available": 1
+    }
+  ],
+  "online_full_text_retrieved": false,
+  "public_access_options": "shelf locator, reserve and interlibrary-loan links; no downloadable thesis link exposed",
+  "repository_search_status": "Docta home returned200; correct /rest endpoint identified in served configuration; search/API connections and browser search timed out. These are access failures, not no-matches.",
+  "catalog_pagination_note": "Record combines a149-page description with bibliography pages141-152; pagination requires checking the actual copy.",
+  "scientific_scope": "Catalog and thesis abstract establish rodent cortical morphology and normal mouse comparisons; exact correspondence to Figure3A and its uncertainty statistic still unverified without thesis text.",
+  "request_sent": false,
+  "human_visual_signoff": "pending"
+}

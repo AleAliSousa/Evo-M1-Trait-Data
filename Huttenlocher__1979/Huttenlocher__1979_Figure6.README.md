@@ -76,3 +76,11 @@ Methods state human), resolved to *Homo sapiens* through `_keys/General/species_
 Run from the repository root: `Rscript --vanilla Huttenlocher__1979/Huttenlocher__1979_Figure6_replot.R`. The script reads `Huttenlocher__1979_Figure6.csv` directly and writes `Huttenlocher__1979_Figure6_replot.png` beside it. Assistant inspection against source Figure 6 (PDF page 9): 10 open circles on the source broken age axis, early rise and adult plateau agree in shape. The published fitted curve is omitted. Both adult and aged ±1 S.D. cap pairs are now preserved as source pixel rows and item endpoints and drawn in the replot. The axis segments are drawn at separate display positions, preserving source order and within-segment scale; distances across breaks are presentation-only. Exact point/endpoint reconciliation remains pending. **Human visual signoff: pending.**
 
 **2026-11-28 uncertainty follow-up:** Source was the native embedded 1950 × 3000 page bitmap (PDF p. 9); cap pixel rows were read at the two grouped points and calibrated with the printed ordinate ticks. Rebuilt with `Rscript --vanilla Huttenlocher__1979/Huttenlocher__1979_Figure6.R` and reran the replot command above. Source caps were visually compared to the new PNG. No other marker coordinates or fitted curves were changed. Reader cross-check results remain as previously documented. Assistant review only; human source signoff remains pending.
+
+## Source audit continuation (2026-11-30; Huttenlocher__1979_Figure6)
+
+Inspected all10 native-source open-circle crops and both grouped SD cap pairs; source scale is grams and broken age positions are retained. Adult-change prose discrepancy is preserved.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

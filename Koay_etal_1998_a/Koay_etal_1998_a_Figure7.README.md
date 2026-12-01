@@ -1,5 +1,97 @@
 # Koay, Heffner & Heffner (1998) — Figure 7
 
+## B/C and thesis source follow-up (2026-12-01; current)
+
+Wayback exact-URL index exposed two distinct archived official author PDFs. Retrieved a valid 12-page2020-01 copy and a 2020-11 payload that fails PDF parsing. APA direct DOI route returned403. Inspected actual Figure 7 from the valid copy on PDF10 rather than inferring improvement from PDF size or adjacent pages.
+
+Archived Figure 7 is 1239x1650, versus current1238x1650, with slight pixel differences;24/32 remain merged into their labels. The archived1981x2640 neighboring page is Figure 6/key, not Figure 7. Saved native side-by-side24/32 comparison and PDF/image hashes.
+
+Ruled out two new archive leads at their actual content scope; no plotted value, centre or replot changed.24/32 low-confidence flags remain.
+
+Remaining: Source discs 24/32 remain inseparable from touching labels in the available Figure 7 artwork.
+
+Next: Seek genuinely different original Figure 7 artwork or a numerical figure table. The verified archived author copy offers no defensible new24/32 centres; the 1MiB invalid payload is not a usable paper. **Human scientific/visual signoffs remain pending.**
+
+Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
+
+## Unmatched-point and source follow-up (2026-12-01; current)
+
+Followed the official Toledo URL again to its actual destination: HTTP200 HTML university JHC landing page, same30462-byte content hash as the prior redirect, not a PDF. Crossref metadata request was rate-limited429; this is an access failure, not a no-match. No genuinely different Figure7 artwork was recovered.
+
+Prior native24/32 source-detail review remains applicable: touching labels prevent independent centres. The duplicate EndNote native image remains excluded as an improvement.
+
+No plotted limits, source centres, species associations or replot changed; low-confidence24/32 flags preserved.
+
+Remaining: Source discs 24/32 remain inseparable from touching labels in the available Figure 7 artwork.
+
+Next: Obtain original author Figure 7 artwork or a genuinely different journal/APA scan. Compare the Figure 7 image itself, not PDF file size, added cover pages or the resolution of adjacent text pages. **Human scientific and visual signoffs remain pending.**
+
+See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
+
+## PET supplement and source follow-up (2026-11-30; current)
+
+Rechecked the official Toledo paper and USF bibliographic route through targeted searches. They identify the already reviewed primary paper; no alternate Figure7 artwork/data surfaced. Prior native-pixel comparison already rules out the EndNote variant as higher-resolution Figure7 evidence.
+
+The alternate copy’s higher-resolution 1980×2637 image is the following bibliography page, not Figure 7. It cannot improve the 24/32 readings. Preserved all previous coordinates and low-confidence flags.
+
+No new source pixels or numerical correction justified;24/32 remain explicitly low confidence.
+
+Remaining: Source discs 24/32 remain inseparable from touching labels in the available Figure 7 artwork.
+
+Next: Obtain original author Figure 7 artwork or a genuinely different journal/APA scan. Compare the Figure 7 image itself, not PDF file size, added cover pages or the resolution of adjacent text pages. **All human signoffs remain pending.**
+
+Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
+
+## ARO trail and further source leads (2026-11-30; latest pass)
+
+Public Semantic Scholar DOI metadata exposes no downloadable open-access PDF. Inspected both local EndNote Koay 1998 candidates rather than relying on filenames: one is the different big-brown-bat paper; the Egyptian-fruit-bat copy has a different PDF hash but its Figure 7 native 1238×1650 pixels are exactly identical to the current source.
+
+The alternate copy’s higher-resolution 1980×2637 image is the following bibliography page, not Figure 7. It cannot improve the 24/32 readings. Preserved all previous coordinates and low-confidence flags.
+
+No frequencies, source centres or replot changed; recorded native-pixel equality to rule out the duplicate source lead.
+
+Remaining: Source discs 24/32 remain inseparable from touching labels in the available Figure 7 artwork.
+
+Next: Obtain original author Figure 7 artwork or a genuinely different journal/APA scan. Compare the Figure 7 image itself, not PDF file size, added cover pages or the resolution of adjacent text pages. **Human visual signoff remains pending.**
+
+Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
+
+## Six-gap source follow-up (2026-11-30; latest pass)
+
+Retried the author university PDF URL: HTTP 200 but HTML, not a PDF. Located the old CiteSeer record 10.1.1.604.2097 through DOI-location metadata; its PDF endpoint returned 404. The USF record provides bibliographic metadata. No better original plot was retrieved.
+
+Re-inspected the native 24/32 cluster: disc ink runs into the printed labels, leaving no defensible independent centres. Preserved the earlier independent 14/19/54 readings and the source-shared 8/57 glyph. Deposited the unresolved source detail.
+
+No coordinates, frequencies or identities changed. Existing 24/32 approximate readings retain explicit low-confidence notes.
+
+Remaining: The individual source centres for 24/32 remain inseparable from touching label text.
+
+Next source: Obtain an original journal/APA scan or author Figure 7 artwork at higher native resolution, specifically the chipmunk 24 / kangaroo-rat 32 cluster. Do not replace the plotted readings with literature audiogram limits without source reconciliation. **Human visual signoff remains pending.**
+
+Search log and six-case results: `____TODO/figure_remaining6_source_attempts_2026-11-30.csv` and `____TODO/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
+
+## Remaining-eleven source correction pass (2026-11-30)
+
+Separated the three visible native circle lobes labelled14/19/54 and corrected their individual coordinates. Both8/57 arrows intentionally lead to one source glyph, so its shared plotted position is retained without inventing separate centres.24/32 remain partly obscured by their touching labels; retained values now explicitly qualified.
+
+Remaining evidence gap: The individual24/32 centres are still not independently separable from touching source text. Their retained digitized values are approximate, not new independently verified readings.
+
+Obtain original artwork or author values for24/32; preserve explicit low-confidence flags and source-shared8/57 interpretation. Human signoff pending.
+
+Commands from the repository root: `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure7.R`; `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure7_replot.R`. The replot reads only the item CSV. Output changes: `reference_tables/Koay_etal_1998_a_Figure7_remaining11_output_diff.csv`; earlier capture: `reference_tables/Koay_etal_1998_a_Figure7_pre_remaining11_capture.csv`. No merge was run.
+
+Earlier capture/review history follows; this pass supersedes conflicting old counts, copying assumptions and methods.
+
+## Further source search and correction (2026-11-30)
+
+Source search shares Figure6 author URL failure. Rechecked existing58 source crops and reported overprints8/57,14/19/54,24/32. Higher-dpi other EndNote Koay1998PDF is a different paper and cannot resolve these identities.
+
+Remaining: Shared clusters8/57,14/19/54,24/32 remain physically overprinted in available source.
+
+Obtain original Figure7 artwork/author table; preserve shared-cluster flags and source-specific marker discrepancy for51. Human signoff pending.
+
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
+
 ## Replot check (2026-11-26)
 
 Run `Rscript --vanilla Koay_etal_1998_a_Figure7_replot.R` from the paper
@@ -63,3 +155,11 @@ The Bath team digitised this figure in 2021 (`hearing data.xlsx`, sheet "Koay 19
 - `species_key.csv` token: `Koay_etal_1998` (collection key rows are keyed by folder name).
 
 **2026-11-28 cross-item check:** Run `python3 Koay_etal_1998_a/reference_tables/Koay_etal_1998_a_Figures6_7_crosscheck.py` from the repository root. The same high-frequency limit is Figure 6's y coordinate and Figure 7's x coordinate. For 57 shared numeric figure labels, independent digitizations differ by a median absolute 0.85% and maximum absolute 3.05%. Figure-specific missing/extra labels are excluded. This supports source identity and axis calibration at the current digitization precision; it is not human signoff or a reason to overwrite either reading.
+
+## Source audit continuation (2026-11-30; Koay_etal_1998_a_Figure7)
+
+Inspected all58 source-coordinate crops on a fresh300-dpi source render, including five bat rings, three subterranean triangles and four marine open triangles. Source-overprinted clusters8/57,14/19/54 and24/32 remain shared/merged as flagged.
+
+Still unresolved: Shared/merged source clusters8/57,14/19/54 and24/32 cannot yield separate individual centers at this resolution. Retain shared-marker flags; obtain a clearer original or author coordinates before separating these clusters. Human visual signoff pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

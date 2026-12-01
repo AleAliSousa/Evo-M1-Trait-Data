@@ -1,0 +1,49 @@
+observation,column,before,after
+Carollia perspicillata,area_ge25pct_maxdensity_mm2,2.892,3.2
+Carollia perspicillata,area_ge50pct_maxdensity_mm2,1.199,1.309
+Carollia perspicillata,area_ge75pct_maxdensity_mm2,0.268,0.289
+Carollia perspicillata,boundary_precision_basis,,"Native-pixel allocation; reference mask metric audit gives one-pixel erosion/dilation sensitivity, not a statistical interval."
+Carollia perspicillata,fbv75_nasotemporal_extent_mm,1.5,1.508
+Carollia perspicillata,fbv75_superoinferior_extent_mm,0.476,0.484
+Carollia perspicillata,implied_deg_per_mm_retina,73.33,72.94
+Carollia perspicillata,mm_per_px,0.008065,0.008064516
+Carollia perspicillata,n_fbv75_components,,1
+Carollia perspicillata,pct_retina_ge50,37.4,40.8
+Carollia perspicillata,pct_retina_ge75,8.4,9
+Carollia perspicillata,px_ge25_only,,29072
+Carollia perspicillata,px_ge50_only,,15679
+Carollia perspicillata,px_ge75,,4449
+Carollia perspicillata,px_optic_disc_excluded,,105
+Carollia perspicillata,px_retina,,49305
+Carollia perspicillata,trace_ge25_xy_px,,sha256:9a697caa1c3dd504dfe6b823791dd32dce9fe70c5d09a816d9421f0d5f9c7854
+Carollia perspicillata,trace_ge50_xy_px,,sha256:ecaf2a9c49adf4cb5305ae2ebaf87cc3bddd5774468b9ffbf713cbd4c20dc1e7
+Carollia perspicillata,trace_ge75_xy_px,,sha256:b84d85a786fa7a2909a6f3c67d8adc93371adb45efed294f8d5e1e15c902dc4d
+Carollia perspicillata,trace_optic_disc_xy_px,,sha256:1174ea1fbc775cd95bc0868c80bea1cb8543ca4fd4e42501fdd12321dae4196f
+Carollia perspicillata,trace_outline_xy_px,,sha256:480b297d3bcbcee5c564ec5c9091d8b58071c8d8f32e125300d7c0f9a42ac493
+Carollia perspicillata,value_origin,digitised_from_figure (scale-bar planimetry),digitised_from_figure (reviewed native contour masks)
+Carollia perspicillata,value_precision,areas +/- ~3% (1 px of contour edge over the outline); linear extents +/- 0.016 mm,Native-pixel boundaries; area sensitivity in reference mask metric audit; linear edge allocation approximately 0.016 mm (not statistical uncertainty)
+Carollia perspicillata,zone_mask_basis,,Reviewed complete source contours; lettering filled to its surrounding zone; optic-disc interior plus1px rim excluded from density zones; outer-envelope denominator retains disc.
+Phyllostomus hastatus,area_ge25pct_maxdensity_mm2,11.99,13
+Phyllostomus hastatus,area_ge50pct_maxdensity_mm2,4.929,5.297
+Phyllostomus hastatus,area_ge75pct_maxdensity_mm2,0.345,0.439
+Phyllostomus hastatus,boundary_precision_basis,,"Native-pixel allocation; reference mask metric audit gives one-pixel erosion/dilation sensitivity, not a statistical interval."
+Phyllostomus hastatus,fbv75_nasotemporal_extent_mm,1.187,1.2
+Phyllostomus hastatus,fbv75_superoinferior_extent_mm,0.627,1.08
+Phyllostomus hastatus,implied_deg_per_mm_retina,42.97,42.5
+Phyllostomus hastatus,mm_per_px,0.013333,0.013333333
+Phyllostomus hastatus,n_fbv75_components,,2
+Phyllostomus hastatus,pct_retina_ge50,37.9,40.7
+Phyllostomus hastatus,pct_retina_ge75,2.7,3.4
+Phyllostomus hastatus,px_ge25_only,,43327
+Phyllostomus hastatus,px_ge50_only,,27325
+Phyllostomus hastatus,px_ge75,,2471
+Phyllostomus hastatus,px_optic_disc_excluded,,68
+Phyllostomus hastatus,px_retina,,73191
+Phyllostomus hastatus,trace_ge25_xy_px,,sha256:0fa8b433a527291bd5dd8110a1fa02fe593876fc2ce81a173e9cc02ed3f24864
+Phyllostomus hastatus,trace_ge50_xy_px,,sha256:5044b58689fbaa6f6706e477906771f5bff052b3f175cb70bfe51ba8ea981167
+Phyllostomus hastatus,trace_ge75_xy_px,,sha256:643fe3bff792dd76151199930bda017ece293c7a3328b9d07ac128d4e3d65ac4
+Phyllostomus hastatus,trace_optic_disc_xy_px,,sha256:e6c978d703bf47f37fa6aa18a705ac8f271c536be3fc5e25fc509a76bdb8626e
+Phyllostomus hastatus,trace_outline_xy_px,,sha256:ff7cd3847dae1c58e7fc2317cdf32bea5af6d53100a9faf6a36b17f911e1f4eb
+Phyllostomus hastatus,value_origin,digitised_from_figure (scale-bar planimetry),digitised_from_figure (reviewed native contour masks)
+Phyllostomus hastatus,value_precision,areas +/- ~3% (1 px of contour edge over the outline); linear extents +/- 0.027 mm,Native-pixel boundaries; area sensitivity in reference mask metric audit; linear edge allocation approximately 0.027 mm (not statistical uncertainty)
+Phyllostomus hastatus,zone_mask_basis,,Reviewed complete source contours; lettering filled to its surrounding zone; optic-disc interior plus1px rim excluded from density zones; outer-envelope denominator retains disc.

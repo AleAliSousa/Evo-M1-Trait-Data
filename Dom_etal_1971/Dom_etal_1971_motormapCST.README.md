@@ -58,3 +58,11 @@ Not applicable (no table).
 ## Non-replot second pass
 
 Second assistant image pass (2026-11-28): rendered original PDF p. 227 Figure 2. The source legend expands B, E, Ey, F, L1, L2, N, S, Sg and T as recorded in snapshot row 11. Seven OCR-limited passages and each movement-code location on the motor map remain for direct image review. Human signoff remains pending.
+
+## Source audit continuation (2026-11-30; Dom_etal_1971_motormapCST)
+
+Read original PDF pp.1–4,6,10 / printed pp.225–228,230,234. All 42 snapshot claims, including the seven prior OCR exceptions, agree at the quoted scope; the ten Figure2 code expansions, eye-field position, medial hindlimb statement and 0.7-mA thresholds were checked on page images.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

@@ -108,3 +108,11 @@ Generated from `reference_tables/Heffner_etal_1994_c_errata.csv` by `_tools/data
 ## Figure audit replot (2026-11-28)
 
 Run from the repository root: `Rscript --vanilla Heffner_etal_1994_c/Heffner_etal_1994_c_Figure7_replot.R`. The script reads `Heffner_etal_1994_c_Figure7.csv` directly and writes `Heffner_etal_1994_c_Figure7_replot.png` beside it. Assistant inspection against the original source (PDF page 8): 29 species-code markers reproduce the left-panel log-log pattern; the right residual panel and published regression are outside this item. Review code-centroid positions and source label collisions individually. **Human visual signoff: pending.**
+
+## Source audit continuation (2026-11-30; Heffner_etal_1994_c_Figure7)
+
+Reviewed all 29 code/dot source positions, eight shared dots and the code-centroid versus displaced-dot distinction on native left-panel source overlay. Sp code position is retained as a glyph anchor, not silently moved to the Table1 value.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

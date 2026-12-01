@@ -1,0 +1,80 @@
+{
+  "review_date": "2026-12-01",
+  "archive_index": [
+    [
+      "urlkey",
+      "timestamp",
+      "original",
+      "mimetype",
+      "statuscode",
+      "digest",
+      "length"
+    ],
+    [
+      "edu,utoledo)/al/psychology/pdfs/comphearaudio/hearing_in_egyptian_fruit_bat_1998.pdf",
+      "20200101160100",
+      "https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+      "application/pdf",
+      "200",
+      "HHNL4B57NHHK4EHWBICI5F75CCZHWXNE",
+      "1574684"
+    ],
+    [
+      "edu,utoledo)/al/psychology/pdfs/comphearaudio/hearing_in_egyptian_fruit_bat_1998.pdf",
+      "20201130150123",
+      "https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+      "application/pdf",
+      "200",
+      "P4C45L2XZ2CJ476Z52AUOLVLJ5UKMKEG",
+      "1000424"
+    ],
+    [
+      "edu,utoledo)/al/psychology/pdfs/comphearaudio/hearing_in_egyptian_fruit_bat_1998.pdf",
+      "20211006043111",
+      "https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+      "application/pdf",
+      "200",
+      "HHNL4B57NHHK4EHWBICI5F75CCZHWXNE",
+      "1580542"
+    ]
+  ],
+  "retrievals": [
+    {
+      "name": "koay_archive_202001.pdf",
+      "source": "https://web.archive.org/web/20200101160100id_/https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+      "response": "200|application/pdf",
+      "bytes": 1666219,
+      "sha256": "ce160cdebfd3549c829e787245a6853103407c407ea2fa8bee9607a5d09ab1f8",
+      "final_url": "https://web.archive.org/web/20200101160100id_/https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf"
+    },
+    {
+      "name": "koay_archive_202011.pdf",
+      "source": "https://web.archive.org/web/20201130150123id_/https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+      "response": "200|application/pdf",
+      "bytes": 1048576,
+      "sha256": "f9cc964a1feeff7d07d1bf18e8f1f08c278c679413f5d254cca6206ede1a23f5",
+      "final_url": "https://web.archive.org/web/20201130150123id_/https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf"
+    }
+  ],
+  "valid_copy": {
+    "pdf_pages": 12,
+    "figure7_pdf_page": 10,
+    "figure7_size": [
+      1239,
+      1650
+    ],
+    "native_pixel_sha256": "43a00d3871ca5a6c95092f2fc84b72ac3fd10723f254651732a578e064f72e0f"
+  },
+  "current_figure7": {
+    "pdf_pages": 13,
+    "figure7_pdf_page": 11,
+    "size": [
+      1238,
+      1650
+    ],
+    "native_pixel_sha256": "505112b8d25c48ff025f5d235fdd9d44877a001b3fdeb8b36076f6be9306d2bb"
+  },
+  "comparison": "Figure7 is1239x1650 versus current1238x1650; pixels differ slightly but24/32 remain merged with labels.1981x2640 archived page9 is Figure6/key, not Figure7. No numeric replacement justified.",
+  "second_capture": "2020-11 PDF arrived as1048576bytes and fails pdfinfo with invalid XRef/missing stream errors; not a usable full source.",
+  "human_visual_signoff": "pending"
+}

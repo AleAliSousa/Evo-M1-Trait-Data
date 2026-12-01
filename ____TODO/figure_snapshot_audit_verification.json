@@ -1,0 +1,166 @@
+{
+  "audit_date": "2026-12-01",
+  "ledger_rows": 125,
+  "status_counts": {
+    "complete at extracted precision": 106,
+    "partial": 6,
+    "excluded": 13
+  },
+  "replot_pairs": 64,
+  "nonreplot_rows": 61,
+  "human_signoffs_pending_unchanged": 125,
+  "source_review_rows": 53,
+  "geometry_diagnostics": 2058,
+  "geometry_diagnostic_results": {
+    "ink support only": 1475,
+    "matched": 564,
+    "edge within reading tolerance": 18,
+    "resolved source omission": 1
+  },
+  "hashed_geometry_inputs": 82,
+  "corrected_outputs": {
+    "Heffner_etal_2020_Figure3": {
+      "rows": 77,
+      "csv_tsv_equal": true,
+      "output_diff_records": 281,
+      "csv_sha256": "82703e65a61e14ebfac9cd963c14a8355df2ef8dd5c1c62ff19a42f8d6873f98",
+      "tsv_sha256": "6a69e64c858ae39f479f339559728628b8ddc94701156c1dfd49a80598979e9e"
+    },
+    "Shultz_Dunbar_2010_Figure1": {
+      "rows": 63,
+      "csv_tsv_equal": true,
+      "output_diff_records": 3,
+      "csv_sha256": "e9a030f9e926e312a6fa55f6e65fe3b3939a48e05cfe939d3bb3b4b00797352d",
+      "tsv_sha256": "ec5b3edf0065c730bc6c5743f78122eb28d1f64f82cf40c534d91dc64a971b59"
+    },
+    "Norlén_etal_2019_Figure1": {
+      "rows": 91,
+      "csv_tsv_equal": true,
+      "output_diff_records": 35,
+      "csv_sha256": "545d4141f9b85d636fa2b7a38118d3565228ecda1e160230241b96795889643a",
+      "tsv_sha256": "2001c5c6a937345e314f8e9921aed27fe13e28cbd7cab0c1be548c4ebfd77243"
+    },
+    "Wu_etal_2000_Figure21": {
+      "rows": 20,
+      "csv_tsv_equal": true,
+      "output_diff_records": 6,
+      "csv_sha256": "4a8d58d70f215e0835df25392d94c892fee9deaef6c6004fe3a628021627cf19",
+      "tsv_sha256": "863fb497e231bb47b3a98db08cb433e1dbff46db97f93f5b0f6e6f2e81ab3cf1"
+    },
+    "Buchanan_Johnson_2011_ResultsText": {
+      "rows": 26,
+      "csv_tsv_equal": true,
+      "output_diff_records": 1,
+      "csv_sha256": "cc6310f477fefabac581421ab0d8018c33d196b59ce67628de8de3c33395dced",
+      "tsv_sha256": "0e49127b7f106eb1e04729a4d94ff98ad9849a073bbe96b248eb5223533637d5"
+    },
+    "Kaskan_etal_2005_Figure3": {
+      "rows": 56,
+      "csv_tsv_equal": true,
+      "output_diff_records": 102,
+      "csv_sha256": "2a6fc30c5ef6b18102e5f26edde7ef88a3ad9b3624dca807e6ec60048fd2f419",
+      "tsv_sha256": "f966d10b03bce1eeb44914f288387974f16f3039d05bdc5ccbf59ecc58c0da13"
+    },
+    "Chugani_etal_1987_Figure2A": {
+      "rows": 101,
+      "csv_tsv_equal": true,
+      "output_diff_records": 299,
+      "csv_sha256": "6731c4643b42c8b03a9b7ee5c3edaf12ab0f3762def537396735ecaa45785c95",
+      "tsv_sha256": "caef7884d1aab13fa27c03f00576336d0d9196cf1ef3d7ddddfa80168230c4cf"
+    },
+    "Chugani_etal_1987_Figure2B-D": {
+      "rows": 242,
+      "csv_tsv_equal": true,
+      "output_diff_records": 669,
+      "csv_sha256": "7929730c8f17d0375eab8fb510a44bda293bd28c1f05b7dea80f9175de087b55",
+      "tsv_sha256": "6b746b4d412282b9b7e84b260a1baba50b3c05d348d27910bc0515fec1a8998e"
+    },
+    "Heffner_etal_2007_Figure6": {
+      "rows": 6,
+      "csv_tsv_equal": true,
+      "output_diff_records": 4,
+      "csv_sha256": "97bd0a1d32a5e2d5245f0ce6c1ede36fbd31d3e52d6ca3ce56c223c268897cfa",
+      "tsv_sha256": "b2487a9455dd5e6c99d9d559b829dec0bbe73106d12ae325b8c19bd0e2a3b9f6"
+    },
+    "BallesterosYáñez_etal_2006_Figure3A": {
+      "rows": 36,
+      "csv_tsv_equal": true,
+      "output_diff_records": 20,
+      "csv_sha256": "b87a07d03e372fe68449cdf52738367c32cde3f561ad3b6d0b6b77e631e6912b",
+      "tsv_sha256": "77b765ad02e48f307f80fb45077efabe83485d14bdfb81091ffea02afdd9b72c"
+    },
+    "Heffner_etal_2007_Figure4": {
+      "rows": 2,
+      "csv_tsv_equal": true,
+      "output_diff_records": 48,
+      "csv_sha256": "4dad1c96820912db3d97e5f041be944a55c0b221c9ac253e530cfd798f959b4a",
+      "tsv_sha256": "f9b9e7ac3d45c15f2580dfdee3ecd12930a1860b6b8a9da947e94586e6f18002"
+    },
+    "Heffner_etal_2003_Figure5": {
+      "rows": 70,
+      "csv_tsv_equal": true,
+      "output_diff_records": 336,
+      "csv_sha256": "e2b4273c5383f42e4733d6a6d08f35f6db7c4989529ce23a88b8fe37ce48bfa1",
+      "tsv_sha256": "7e4e2983171155cea30e8a6ed0b9626ff0749853e6dc2324ead2919d2368fb87"
+    },
+    "Carlo_Stevens_2013_Figure2": {
+      "rows": 24,
+      "csv_tsv_equal": true,
+      "output_diff_records": 10,
+      "csv_sha256": "eee0b0689b4e0a164c03b46148b846e4171c12e6cfb6a310e0b6a9d5fd0d7010",
+      "tsv_sha256": "2bc3aee602489efe7ef68845c65cd776b4613b02cd55359430351a417040b477"
+    },
+    "Koay_etal_1998_a_Figure6": {
+      "rows": 69,
+      "csv_tsv_equal": true,
+      "output_diff_records": 4,
+      "csv_sha256": "e5c9827deb6db7baddae1ec55096826e0966c85284dad8a55f319b71ec92484a",
+      "tsv_sha256": "02ebf17021f460d61e021d691324b1c9f32af9c2d1db130afd59b5158c55ea15"
+    },
+    "Koay_etal_1998_a_Figure7": {
+      "rows": 58,
+      "csv_tsv_equal": true,
+      "output_diff_records": 21,
+      "csv_sha256": "05f9ed30b8a2a8174d7514625d9d981d0f7a7c3fa6cdbec238fcb8ac3a678105",
+      "tsv_sha256": "b4f04dda144e597ba1aa96a3ad5d1a683f8e7de8ad936e278f70f747933d002f"
+    },
+    "Feinberg_etal_1990_Figure1(c)": {
+      "rows": 28,
+      "csv_tsv_equal": true,
+      "output_diff_records": 25,
+      "csv_sha256": "bf6048df970db18700ee375c5275d4520bca99c860a2cb8c3de37a88640224fd",
+      "tsv_sha256": "e146bd9aab34ea0332eea2bc1989fd709744cfe775da79936876b0b8846a80a1"
+    }
+  },
+  "remaining11_cases_reviewed": 11,
+  "remaining11_cases_resolved": 5,
+  "remaining6_cases_revisited": 6,
+  "remaining6_newly_resolved": 0,
+  "remaining6_source_attempts": 18,
+  "chugani_child_replot_abscissae": 330,
+  "ARO_followup_cases": 6,
+  "ARO_followup_retrievals": 37,
+  "ARO_followup_historical_input_hashes_verified": 12,
+  "PET2014_prior_inputs_still_unchanged": 10,
+  "PET2014_superseded_inputs_with_captures": 2,
+  "PET2014_cases_reviewed": 6,
+  "PET2014_reference_visible_points": 47,
+  "PET2014_corrected_assignment_rows": 4,
+  "PET2014_corrected_output_cells": 16,
+  "PET2014_unregistered_reference_replot_pairs": 1,
+  "unmatched_followup_cases_reviewed": 6,
+  "unmatched_followup_new_native_glyphs": 6,
+  "unmatched_followup_existing_assignment_rows_updated": 10,
+  "unmatched_followup_existing_measurements_preserved": 226,
+  "unmatched_followup_distinct_later_point_matches": 47,
+  "BC_thesis_cases_reviewed": 6,
+  "BC_new_native_glyphs": 10,
+  "BC_existing_assignment_rows_updated": 28,
+  "BC_existing_measurements_preserved": 232,
+  "BC_updated_output_cells": 121,
+  "BC_coverage_age_labels_corrected": 104,
+  "BC_total_cohort_cells_unrepresented": 47,
+  "Ballesteros_thesis_OCLC": "1025299143",
+  "Ballesteros_thesis_holdings": 2,
+  "scope": "Recovered ten native B/C glyphs, corrected four series and 24 other provisional slots; all 232 earlier measured coordinates/uptakes preserved. Repaired 104 coverage age labels shifted by repeated headers. Thesis holdings located; full text unavailable. All six whole cases remain partial and all 125 human signoffs pending."
+}

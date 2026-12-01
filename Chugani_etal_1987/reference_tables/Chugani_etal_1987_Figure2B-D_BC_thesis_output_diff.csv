@@ -1,0 +1,132 @@
+panel,source_x,source_y,action,old_point_id,new_point_id,field,before,after
+B,858.0,1453.0,added native glyph,,B_P12_Snsrmt,whole row,,independently measured native B/C source geometry
+B,872.0,1354.0,updated field,B_P12_Snsrmt,B_P13_Trnsvr,point_id,B_P12_Snsrmt,B_P13_Trnsvr
+B,872.0,1354.0,updated field,B_P12_Snsrmt,B_P13_Trnsvr,structure_as_printed,Sensorimotor cortex,Transverse temporal cortex
+B,872.0,1354.0,updated field,B_P12_Snsrmt,B_P13_Trnsvr,plot_symbol,circle,triangle
+B,872.0,1354.0,updated field,B_P12_Snsrmt,B_P13_Trnsvr,subject_slot,P12,P13
+B,872.0,1354.0,updated field,B_P12_Snsrmt,B_P13_Trnsvr,age_as_printed,3.5 years,3.7 years
+B,872.0,1354.0,updated field,B_P12_Snsrmt,B_P13_Trnsvr,age_years,3.5,3.7
+B,872.0,1354.0,updated field,B_P12_Snsrmt,B_P13_Trnsvr,ncc_score,0.569,
+B,1070.0,1354.0,added native glyph,,B_P15_Antrrc,whole row,,independently measured native B/C source geometry
+B,1083.0,1551.0,added native glyph,,B_P16_Snsrmt,whole row,,independently measured native B/C source geometry
+B,1098.0,1300.0,updated field,B_P18_Clcrnc,B_P17_Clcrnc,point_id,B_P18_Clcrnc,B_P17_Clcrnc
+B,1098.0,1300.0,updated field,B_P18_Clcrnc,B_P17_Clcrnc,subject_slot,P18,P17
+B,1098.0,1300.0,updated field,B_P18_Clcrnc,B_P17_Clcrnc,age_as_printed,7.1 years,7 years
+B,1098.0,1300.0,updated field,B_P18_Clcrnc,B_P17_Clcrnc,age_years,7.1,7
+B,1098.0,1407.0,updated field,B_P17_Trnsvr,B_P17_Antrrc,point_id,B_P17_Trnsvr,B_P17_Antrrc
+B,1098.0,1407.0,updated field,B_P17_Trnsvr,B_P17_Antrrc,structure_as_printed,Transverse temporal cortex,Anterior cingulate cortex
+B,1098.0,1407.0,updated field,B_P17_Trnsvr,B_P17_Antrrc,plot_symbol,triangle,open_circle
+B,1098.0,1407.0,updated field,B_P17_Trnsvr,B_P17_Antrrc,ncc_score,0.35,
+B,1099.0,1428.0,updated field,B_P18_Trnsvr,B_P17_Trnsvr,point_id,B_P18_Trnsvr,B_P17_Trnsvr
+B,1099.0,1428.0,updated field,B_P18_Trnsvr,B_P17_Trnsvr,subject_slot,P18,P17
+B,1099.0,1428.0,updated field,B_P18_Trnsvr,B_P17_Trnsvr,age_as_printed,7.1 years,7 years
+B,1099.0,1428.0,updated field,B_P18_Trnsvr,B_P17_Trnsvr,age_years,7.1,7
+B,1101.0,1455.0,updated field,B_P18_Snsrmt,B_P17_Snsrmt,point_id,B_P18_Snsrmt,B_P17_Snsrmt
+B,1101.0,1455.0,updated field,B_P18_Snsrmt,B_P17_Snsrmt,subject_slot,P18,P17
+B,1101.0,1455.0,updated field,B_P18_Snsrmt,B_P17_Snsrmt,age_as_printed,7.1 years,7 years
+B,1101.0,1455.0,updated field,B_P18_Snsrmt,B_P17_Snsrmt,age_years,7.1,7
+B,1105.0,1337.0,updated field,B_P17_Clcrnc,B_P18_Clcrnc,point_id,B_P17_Clcrnc,B_P18_Clcrnc
+B,1105.0,1337.0,updated field,B_P17_Clcrnc,B_P18_Clcrnc,subject_slot,P17,P18
+B,1105.0,1337.0,updated field,B_P17_Clcrnc,B_P18_Clcrnc,age_as_printed,7 years,7.1 years
+B,1105.0,1337.0,updated field,B_P17_Clcrnc,B_P18_Clcrnc,age_years,7,7.1
+B,1105.0,1344.0,updated field,B_P17_Snsrmt,B_P18_Trnsvr,point_id,B_P17_Snsrmt,B_P18_Trnsvr
+B,1105.0,1344.0,updated field,B_P17_Snsrmt,B_P18_Trnsvr,structure_as_printed,Sensorimotor cortex,Transverse temporal cortex
+B,1105.0,1344.0,updated field,B_P17_Snsrmt,B_P18_Trnsvr,plot_symbol,circle,triangle
+B,1105.0,1344.0,updated field,B_P17_Snsrmt,B_P18_Trnsvr,subject_slot,P17,P18
+B,1105.0,1344.0,updated field,B_P17_Snsrmt,B_P18_Trnsvr,age_as_printed,7 years,7.1 years
+B,1105.0,1344.0,updated field,B_P17_Snsrmt,B_P18_Trnsvr,age_years,7,7.1
+B,1105.0,1344.0,updated field,B_P17_Snsrmt,B_P18_Trnsvr,ncc_score,0.641,
+B,1110.0,1485.0,updated field,B_P19_Snsrmt,B_P18_Snsrmt,point_id,B_P19_Snsrmt,B_P18_Snsrmt
+B,1110.0,1485.0,updated field,B_P19_Snsrmt,B_P18_Snsrmt,subject_slot,P19,P18
+B,1110.0,1485.0,updated field,B_P19_Snsrmt,B_P18_Snsrmt,age_as_printed,7.2 years,7.1 years
+B,1110.0,1485.0,updated field,B_P19_Snsrmt,B_P18_Snsrmt,age_years,7.2,7.1
+B,1112.0,1562.0,added native glyph,,B_P19_Snsrmt,whole row,,independently measured native B/C source geometry
+B,1124.0,1486.0,updated field,B_P19_Clcrnc,B_P20_Clcrnc,point_id,B_P19_Clcrnc,B_P20_Clcrnc
+B,1124.0,1486.0,updated field,B_P19_Clcrnc,B_P20_Clcrnc,subject_slot,P19,P20
+B,1124.0,1486.0,updated field,B_P19_Clcrnc,B_P20_Clcrnc,age_as_printed,7.2 years,7.5 years
+B,1124.0,1486.0,updated field,B_P19_Clcrnc,B_P20_Clcrnc,age_years,7.2,7.5
+B,1192.0,1357.0,updated field,B_P22_Clcrnc,B_P21_Clcrnc,point_id,B_P22_Clcrnc,B_P21_Clcrnc
+B,1192.0,1357.0,updated field,B_P22_Clcrnc,B_P21_Clcrnc,subject_slot,P22,P21
+B,1192.0,1357.0,updated field,B_P22_Clcrnc,B_P21_Clcrnc,age_as_printed,8.5 years,8.4 years
+B,1192.0,1357.0,updated field,B_P22_Clcrnc,B_P21_Clcrnc,age_years,8.5,8.4
+B,1193.0,1381.0,updated field,B_P22_Antrrc,B_P21_Antrrc,point_id,B_P22_Antrrc,B_P21_Antrrc
+B,1193.0,1381.0,updated field,B_P22_Antrrc,B_P21_Antrrc,subject_slot,P22,P21
+B,1193.0,1381.0,updated field,B_P22_Antrrc,B_P21_Antrrc,age_as_printed,8.5 years,8.4 years
+B,1193.0,1381.0,updated field,B_P22_Antrrc,B_P21_Antrrc,age_years,8.5,8.4
+B,1199.0,1533.0,updated field,B_P21_Antrrc,B_P22_Antrrc,point_id,B_P21_Antrrc,B_P22_Antrrc
+B,1199.0,1533.0,updated field,B_P21_Antrrc,B_P22_Antrrc,subject_slot,P21,P22
+B,1199.0,1533.0,updated field,B_P21_Antrrc,B_P22_Antrrc,age_as_printed,8.4 years,8.5 years
+B,1199.0,1533.0,updated field,B_P21_Antrrc,B_P22_Antrrc,age_years,8.4,8.5
+B,1199.0,1540.0,updated field,B_P21_Clcrnc,B_P22_Clcrnc,point_id,B_P21_Clcrnc,B_P22_Clcrnc
+B,1199.0,1540.0,updated field,B_P21_Clcrnc,B_P22_Clcrnc,subject_slot,P21,P22
+B,1199.0,1540.0,updated field,B_P21_Clcrnc,B_P22_Clcrnc,age_as_printed,8.4 years,8.5 years
+B,1199.0,1540.0,updated field,B_P21_Clcrnc,B_P22_Clcrnc,age_years,8.4,8.5
+B,1200.0,1559.0,updated field,B_P23_Trnsvr,B_P22_Trnsvr,point_id,B_P23_Trnsvr,B_P22_Trnsvr
+B,1200.0,1559.0,updated field,B_P23_Trnsvr,B_P22_Trnsvr,subject_slot,P23,P22
+B,1200.0,1559.0,updated field,B_P23_Trnsvr,B_P22_Trnsvr,age_as_printed,8.6 years,8.5 years
+B,1200.0,1559.0,updated field,B_P23_Trnsvr,B_P22_Trnsvr,age_years,8.6,8.5
+B,1206.0,1422.0,updated field,B_P22_Trnsvr,B_P23_Trnsvr,point_id,B_P22_Trnsvr,B_P23_Trnsvr
+B,1206.0,1422.0,updated field,B_P22_Trnsvr,B_P23_Trnsvr,subject_slot,P22,P23
+B,1206.0,1422.0,updated field,B_P22_Trnsvr,B_P23_Trnsvr,age_as_printed,8.5 years,8.6 years
+B,1206.0,1422.0,updated field,B_P22_Trnsvr,B_P23_Trnsvr,age_years,8.5,8.6
+B,1633.5,1590.5,added native glyph,,B_P29_Trnsvr,whole row,,independently measured native B/C source geometry
+B,1633.78,1582.55,added native glyph,,B_P29_Antrrc,whole row,,independently measured native B/C source geometry
+B,1634.5,1520.0,added native glyph,,B_P29_Clcrnc,whole row,,independently measured native B/C source geometry
+C,1088.0,2497.0,updated field,C_P16_Lntclr,C_P15_Lntclr,point_id,C_P16_Lntclr,C_P15_Lntclr
+C,1088.0,2497.0,updated field,C_P16_Lntclr,C_P15_Lntclr,subject_slot,P16,P15
+C,1088.0,2497.0,updated field,C_P16_Lntclr,C_P15_Lntclr,age_as_printed,6.8 years,6.7 years
+C,1088.0,2497.0,updated field,C_P16_Lntclr,C_P15_Lntclr,age_years,6.8,6.7
+C,1089.0,2549.0,updated field,C_P16_Cadthd,C_P15_Cadthd,point_id,C_P16_Cadthd,C_P15_Cadthd
+C,1089.0,2549.0,updated field,C_P16_Cadthd,C_P15_Cadthd,subject_slot,P16,P15
+C,1089.0,2549.0,updated field,C_P16_Cadthd,C_P15_Cadthd,age_as_printed,6.8 years,6.7 years
+C,1089.0,2549.0,updated field,C_P16_Cadthd,C_P15_Cadthd,age_years,6.8,6.7
+C,1105.0,2316.0,updated field,C_P18_Lntclr,C_P17_Lntclr,point_id,C_P18_Lntclr,C_P17_Lntclr
+C,1105.0,2316.0,updated field,C_P18_Lntclr,C_P17_Lntclr,subject_slot,P18,P17
+C,1105.0,2316.0,updated field,C_P18_Lntclr,C_P17_Lntclr,age_as_printed,7.1 years,7 years
+C,1105.0,2316.0,updated field,C_P18_Lntclr,C_P17_Lntclr,age_years,7.1,7
+C,1105.0,2365.0,updated field,C_P18_Cadthd,C_P17_Cadthd,point_id,C_P18_Cadthd,C_P17_Cadthd
+C,1105.0,2365.0,updated field,C_P18_Cadthd,C_P17_Cadthd,subject_slot,P18,P17
+C,1105.0,2365.0,updated field,C_P18_Cadthd,C_P17_Cadthd,age_as_printed,7.1 years,7 years
+C,1105.0,2365.0,updated field,C_P18_Cadthd,C_P17_Cadthd,age_years,7.1,7
+C,1112.0,2337.0,updated field,C_P19_Lntclr,C_P18_Lntclr,point_id,C_P19_Lntclr,C_P18_Lntclr
+C,1112.0,2337.0,updated field,C_P19_Lntclr,C_P18_Lntclr,subject_slot,P19,P18
+C,1112.0,2337.0,updated field,C_P19_Lntclr,C_P18_Lntclr,age_as_printed,7.2 years,7.1 years
+C,1112.0,2337.0,updated field,C_P19_Lntclr,C_P18_Lntclr,age_years,7.2,7.1
+C,1112.0,2401.0,updated field,C_P17_Cadthd,C_P18_Cadthd,point_id,C_P17_Cadthd,C_P18_Cadthd
+C,1112.0,2401.0,updated field,C_P17_Cadthd,C_P18_Cadthd,subject_slot,P17,P18
+C,1112.0,2401.0,updated field,C_P17_Cadthd,C_P18_Cadthd,age_as_printed,7 years,7.1 years
+C,1112.0,2401.0,updated field,C_P17_Cadthd,C_P18_Cadthd,age_years,7,7.1
+C,1120.0,2411.0,added native glyph,,C_P18_Thalms,whole row,,independently measured native B/C source geometry
+C,1120.0,2470.0,updated field,C_P18_Thalms,C_P19_Lntclr,point_id,C_P18_Thalms,C_P19_Lntclr
+C,1120.0,2470.0,updated field,C_P18_Thalms,C_P19_Lntclr,structure_as_printed,Thalamus,Lenticular nuclei
+C,1120.0,2470.0,updated field,C_P18_Thalms,C_P19_Lntclr,plot_symbol,triangle,circle
+C,1120.0,2470.0,updated field,C_P18_Thalms,C_P19_Lntclr,subject_slot,P18,P19
+C,1120.0,2470.0,updated field,C_P18_Thalms,C_P19_Lntclr,age_as_printed,7.1 years,7.2 years
+C,1120.0,2470.0,updated field,C_P18_Thalms,C_P19_Lntclr,age_years,7.1,7.2
+C,1120.0,2470.0,updated field,C_P18_Thalms,C_P19_Lntclr,ncc_score,0.692,
+C,1199.0,2363.0,updated field,C_P22_Thalms,C_P21_Thalms,point_id,C_P22_Thalms,C_P21_Thalms
+C,1199.0,2363.0,updated field,C_P22_Thalms,C_P21_Thalms,subject_slot,P22,P21
+C,1199.0,2363.0,updated field,C_P22_Thalms,C_P21_Thalms,age_as_printed,8.5 years,8.4 years
+C,1199.0,2363.0,updated field,C_P22_Thalms,C_P21_Thalms,age_years,8.5,8.4
+C,1199.0,2452.0,updated field,C_P22_Cadthd,C_P21_Cadthd,point_id,C_P22_Cadthd,C_P21_Cadthd
+C,1199.0,2452.0,updated field,C_P22_Cadthd,C_P21_Cadthd,subject_slot,P22,P21
+C,1199.0,2452.0,updated field,C_P22_Cadthd,C_P21_Cadthd,age_as_printed,8.5 years,8.4 years
+C,1199.0,2452.0,updated field,C_P22_Cadthd,C_P21_Cadthd,age_years,8.5,8.4
+C,1206.0,2520.0,updated field,C_P23_Lntclr,C_P22_Lntclr,point_id,C_P23_Lntclr,C_P22_Lntclr
+C,1206.0,2520.0,updated field,C_P23_Lntclr,C_P22_Lntclr,subject_slot,P23,P22
+C,1206.0,2520.0,updated field,C_P23_Lntclr,C_P22_Lntclr,age_as_printed,8.6 years,8.5 years
+C,1206.0,2520.0,updated field,C_P23_Lntclr,C_P22_Lntclr,age_years,8.6,8.5
+C,1206.0,2548.0,updated field,C_P23_Thalms,C_P22_Thalms,point_id,C_P23_Thalms,C_P22_Thalms
+C,1206.0,2548.0,updated field,C_P23_Thalms,C_P22_Thalms,subject_slot,P23,P22
+C,1206.0,2548.0,updated field,C_P23_Thalms,C_P22_Thalms,age_as_printed,8.6 years,8.5 years
+C,1206.0,2548.0,updated field,C_P23_Thalms,C_P22_Thalms,age_years,8.6,8.5
+C,1206.0,2559.0,updated field,C_P23_Cadthd,C_P22_Cadthd,point_id,C_P23_Cadthd,C_P22_Cadthd
+C,1206.0,2559.0,updated field,C_P23_Cadthd,C_P22_Cadthd,subject_slot,P23,P22
+C,1206.0,2559.0,updated field,C_P23_Cadthd,C_P22_Cadthd,age_as_printed,8.6 years,8.5 years
+C,1206.0,2559.0,updated field,C_P23_Cadthd,C_P22_Cadthd,age_years,8.6,8.5
+C,1212.0,2347.0,updated field,C_P22_Lntclr,C_P23_Lntclr,point_id,C_P22_Lntclr,C_P23_Lntclr
+C,1212.0,2347.0,updated field,C_P22_Lntclr,C_P23_Lntclr,subject_slot,P22,P23
+C,1212.0,2347.0,updated field,C_P22_Lntclr,C_P23_Lntclr,age_as_printed,8.5 years,8.6 years
+C,1212.0,2347.0,updated field,C_P22_Lntclr,C_P23_Lntclr,age_years,8.5,8.6
+C,1212.0,2381.0,added native glyph,,C_P23_Cadthd,whole row,,independently measured native B/C source geometry
+C,1212.0,2389.0,added native glyph,,C_P23_Thalms,whole row,,independently measured native B/C source geometry

@@ -158,3 +158,19 @@ whiskers. Their bar order, series direction and error-cap pattern were checked
 against PDF pp. 7–8. Proportional panels B and significance symbols remain
 omitted. Assistant source checks and internal arithmetic are recorded here;
 human visual signoff remains pending.
+
+## Source audit continuation (2026-11-30; Barks_etal_2014_Fig4A)
+
+Native PDF p.7 source overlay reviewed all 52 bar tops and 52 upper SD endpoints; source_barcheck records were linked back to each species/raw snapshot cell. Tiny bars retain original rounding.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+
+## Source audit continuation (2026-11-30; Barks_etal_2014_Fig5A)
+
+Native PDF p.8 source overlay reviewed all 52 adult bar tops and 52 upper SD endpoints; source_barcheck records were linked back to each species/raw snapshot cell. Tiny bars retain original rounding.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

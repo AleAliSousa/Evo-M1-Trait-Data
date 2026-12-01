@@ -1,0 +1,47 @@
+source_panel,source_x,source_y,change,old_point_id,new_point_id,field,before,after
+D,633.5,935,added native glyph,,D_P01_Crbllr,whole row,,measured independently from native1987 pixels; no later coordinate copied
+D,634,959,added native glyph,,D_P01_Brnstm,whole row,,measured independently from native1987 pixels; no later coordinate copied
+D,641,902,updated field,D_P03_Brnstm,D_P02_Brnstm,point_id,D_P03_Brnstm,D_P02_Brnstm
+D,641,902,updated field,D_P03_Brnstm,D_P02_Brnstm,subject_slot,P03,P02
+D,641,902,updated field,D_P03_Brnstm,D_P02_Brnstm,age_as_printed,8 weeks,5 weeks
+D,641,902,updated field,D_P03_Brnstm,D_P02_Brnstm,age_years,0.1533,0.0958
+D,642,925,updated field,D_P02_Brnstm,D_P02_Crbllr,point_id,D_P02_Brnstm,D_P02_Crbllr
+D,642,925,updated field,D_P02_Brnstm,D_P02_Crbllr,structure_as_printed,Brainstem,Cerebellar cortex
+D,642,925,updated field,D_P02_Brnstm,D_P02_Crbllr,plot_symbol,circle,square
+D,642,925,updated field,D_P02_Brnstm,D_P02_Crbllr,ncc_score,0.644,
+D,644,941,updated field,D_P04_Brnstm,D_P03_Brnstm,point_id,D_P04_Brnstm,D_P03_Brnstm
+D,644,941,updated field,D_P04_Brnstm,D_P03_Brnstm,subject_slot,P04,P03
+D,644,941,updated field,D_P04_Brnstm,D_P03_Brnstm,age_as_printed,13.5 weeks,8 weeks
+D,644,941,updated field,D_P04_Brnstm,D_P03_Brnstm,age_years,0.2587,0.1533
+D,645,963,updated field,D_P05_Crbllr,D_P03_Crbllr,point_id,D_P05_Crbllr,D_P03_Crbllr
+D,645,963,updated field,D_P05_Crbllr,D_P03_Crbllr,subject_slot,P05,P03
+D,645,963,updated field,D_P05_Crbllr,D_P03_Crbllr,age_as_printed,4 months,8 weeks
+D,645,963,updated field,D_P05_Crbllr,D_P03_Crbllr,age_years,0.3333,0.1533
+D,650,976,updated field,D_P05_Brnstm,D_P04_Brnstm,point_id,D_P05_Brnstm,D_P04_Brnstm
+D,650,976,updated field,D_P05_Brnstm,D_P04_Brnstm,subject_slot,P05,P04
+D,650,976,updated field,D_P05_Brnstm,D_P04_Brnstm,age_as_printed,4 months,13.5 weeks
+D,650,976,updated field,D_P05_Brnstm,D_P04_Brnstm,age_years,0.3333,0.2587
+D,650,988,updated field,D_P03_Crbllr,D_P04_Crbllr,point_id,D_P03_Crbllr,D_P04_Crbllr
+D,650,988,updated field,D_P03_Crbllr,D_P04_Crbllr,subject_slot,P03,P04
+D,650,988,updated field,D_P03_Crbllr,D_P04_Crbllr,age_as_printed,8 weeks,13.5 weeks
+D,650,988,updated field,D_P03_Crbllr,D_P04_Crbllr,age_years,0.1533,0.2587
+D,655.5,991.5,added native glyph,,D_P05_Brnstm,whole row,,measured independently from native1987 pixels; no later coordinate copied
+D,656,1006,updated field,D_P04_Crbllr,D_P05_Crbllr,point_id,D_P04_Crbllr,D_P05_Crbllr
+D,656,1006,updated field,D_P04_Crbllr,D_P05_Crbllr,subject_slot,P04,P05
+D,656,1006,updated field,D_P04_Crbllr,D_P05_Crbllr,age_as_printed,13.5 weeks,4 months
+D,656,1006,updated field,D_P04_Crbllr,D_P05_Crbllr,age_years,0.2587,0.3333
+D,669,879,updated field,D_P07_Brnstm,D_P06_Brnstm,point_id,D_P07_Brnstm,D_P06_Brnstm
+D,669,879,updated field,D_P07_Brnstm,D_P06_Brnstm,subject_slot,P07,P06
+D,669,879,updated field,D_P07_Brnstm,D_P06_Brnstm,age_as_printed,7.6 months,6.25 months
+D,669,879,updated field,D_P07_Brnstm,D_P06_Brnstm,age_years,0.6333,0.5208
+D,670,932,updated field,D_P07_Crbllr,D_P06_Crbllr,point_id,D_P07_Crbllr,D_P06_Crbllr
+D,670,932,updated field,D_P07_Crbllr,D_P06_Crbllr,subject_slot,P07,P06
+D,670,932,updated field,D_P07_Crbllr,D_P06_Crbllr,age_as_printed,7.6 months,6.25 months
+D,670,932,updated field,D_P07_Crbllr,D_P06_Crbllr,age_years,0.6333,0.5208
+D,679,961.5,added native glyph,,D_P07_Crbllr,whole row,,measured independently from native1987 pixels; no later coordinate copied
+D,679,975,added native glyph,,D_P07_Brnstm,whole row,,measured independently from native1987 pixels; no later coordinate copied
+D,736,991,updated field,D_P11_Crbllr,D_P09_Crbllr,point_id,D_P11_Crbllr,D_P09_Crbllr
+D,736,991,updated field,D_P11_Crbllr,D_P09_Crbllr,subject_slot,P11,P09
+D,736,991,updated field,D_P11_Crbllr,D_P09_Crbllr,age_as_printed,1.6 years,1.5 years
+D,736,991,updated field,D_P11_Crbllr,D_P09_Crbllr,age_years,1.6,1.5
+D,744.5,962,added native glyph,,D_P11_Crbllr,whole row,,measured independently from native1987 pixels; no later coordinate copied

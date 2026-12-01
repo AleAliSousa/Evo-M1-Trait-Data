@@ -88,7 +88,7 @@ final.dataframe <- snap %>%
             subject_slot,
             observation_level = ifelse(subject_slot == "Adult",
                                        "group mean of 7 normal adults aged 19-30 y",
-                                       "individual patient (Table 1)"),
+                                       "individual plotted measurement; patient identity not source-labelled"),
             age_as_printed = age_as_printed_Table1,
             age_years      = round(age_to_years(age_as_printed_Table1), 4),
             age_years_from_abscissa,
@@ -97,6 +97,17 @@ final.dataframe <- snap %>%
             value_origin   = "digitised_from_figure",
             value_precision = "+/- 0.3 umol/min/100 g (digitisation; see README)",
             data_role = "primary")
+
+# Adult uncertainty is printed in Table2, explicitly linked by the figure caption.
+# Preserve every frozen digitized mean and age; append the independently printed mean/SEM.
+j <- match(final.dataframe$point_id, sprintf("%s_%s_%s", snap$panel, snap$subject_slot,
+            abbreviate(gsub("[^A-Za-z]", "", snap$series_as_printed), 6)))
+stopifnot(!anyNA(j))
+final.dataframe$adult_mean_Table2_umol_min_100g <- snap$adult_mean_Table2_umol_min_100g[j]
+final.dataframe$adult_sem_Table2_umol_min_100g <- snap$adult_sem_Table2_umol_min_100g[j]
+final.dataframe$adult_uncertainty_source <- snap$adult_uncertainty_source[j]
+final.dataframe$subject_assignment_basis <- snap$subject_assignment_basis[j]
+final.dataframe$source_patient_identity_status <- snap$source_patient_identity_status[j]
 
 ## 4. TABLE CHECKS (HOWTO 7a) -- digitised points vs this paper's own Table 2 --------
 ## Table 2 prints the mean lCMRGlc of the same patients, by the same four age bins

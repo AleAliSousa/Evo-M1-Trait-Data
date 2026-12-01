@@ -61,3 +61,11 @@ Registered **secondary**, which holds for the 23 keyed species. The big brown ba
 ## Figure audit replot (2026-11-28)
 
 Run from the repository root: `Rscript --vanilla Koay_etal_1998_b/Koay_etal_1998_b_Figure9_replot.R`. The script reads `Koay_etal_1998_b_Figure9.csv` directly and writes `Koay_etal_1998_b_Figure9_replot.png` beside it. Assistant inspection against the original source (PDF page 10): The 24 numeral/disc markers follow the source log-log relationship; published regression line and source text labels are omitted. Review each numbered marker and the special bat disc against source. **Human visual signoff: pending.**
+
+## Source audit continuation (2026-11-30; Koay_etal_1998_b_Figure9)
+
+Inspected source crops at all24 numeral/disc anchors, including the17* bbox whose center lies in the numeral gap. Six discs versus18 source numeral anchors and their log axes agree; crowded typography and the printed ferret conflict remain explicit.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

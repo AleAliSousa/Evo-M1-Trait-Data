@@ -25,3 +25,11 @@ No cross-paper merge is performed by this item build. Condition labels and sourc
 **2026-11-28 uncertainty presentation follow-up:** The source Figure 1A/B bars show upper whiskers only; its caption identifies mean ± SEM. The existing item `SEM_approx.mm3` values are unchanged. Reran `Rscript --vanilla ClippertonAllen_etal_2019/ClippertonAllen_etal_2019_Figure1_replot.R` with visible upper whiskers only and compared all six pairs to PDF p. 4. This is an assistant shape check; exact bar/cap calibration and human signoff remain pending.
 
 **Within-figure check:** Run `python3 ClippertonAllen_etal_2019/reference_tables/ClippertonAllen_etal_2019_Figure1_crosscheck.py`. For each age/genotype, Figure 1A total brain exceeds Figure 1B gray plus white matter by 0.93–1.94% of total. This supports panel consistency at the digitization scale; gray plus white need not exhaust total brain, so exact equality is not imposed. No measurements were adjusted.
+
+## Source audit continuation (2026-11-30; ClippertonAllen_etal_2019_Figure1)
+
+Rechecked the native source A/B panels, all six genotype pairs and upper SEM directions against the 12 snapshot means/caps. Each broken/dual axis was read separately; native-image origin differs from the original digitizer crop, so raw y coordinates are not compared without axis alignment.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

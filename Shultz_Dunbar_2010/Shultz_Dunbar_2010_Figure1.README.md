@@ -69,7 +69,7 @@ Several assignments remain hypotheses:
 
 ## Completeness limitation
 
-OLS on 63 visible marker centres gives R-squared 0.30481; Figure 1 prints
+OLS on 63 visible marker centres gives R-squared 0.30425 after the 2026-11-30 coordinate correction; Figure 1 prints
 0.323. This difference exceeds digitization rounding. The main-table
 roster implies 65 genus-task combinations: the Cebus Reversal and Pan
 Displacement symbols cannot be independently identified in the image.
@@ -92,3 +92,19 @@ combinations; that discrepancy is retained, not repaired by adding a row.
 ## Figure audit replot (2026-11-28)
 
 Run from the repository root: `Rscript --vanilla Shultz_Dunbar_2010/Shultz_Dunbar_2010_Figure1_replot.R`. The script reads `Shultz_Dunbar_2010_Figure1.csv` directly and writes `Shultz_Dunbar_2010_Figure1_replot.png` beside it. Assistant inspection against the original source (PDF page 7): All 63 resolved markers reproduce the source log10 hippocampus/Ability cloud with task-specific plot symbols. The printed regression line is omitted. Review pixel-centre calibration and overlapping task symbols; source taxon identities remain provisional. **Human visual signoff: pending.**
+
+## Source-coordinate audit (2026-11-30)
+
+Compared all 63 frozen positions with native 2700 × 2247 source-image point crops and the task-symbol legend. P011 (Detour, provisional Cebus association) was recorded at y=1162, in white space. The isolated printed plus has a black-pixel bounding box x=1070–1101, y=1209–1238 (threshold <100); its y center is 1223.5. Corrected only P011's y coordinate and the duplicate coordinate/value in the identity-audit sidecar. The x reading remains within the existing ±4-pixel reading bound. Ability changes 0.630263393305677 → 0.579628254588108. All other scientific values and identity hypotheses are unchanged.
+
+Ran `Rscript --vanilla Shultz_Dunbar_2010/Shultz_Dunbar_2010_Figure1.R` and `Rscript --vanilla Shultz_Dunbar_2010/Shultz_Dunbar_2010_Figure1_replot.R`. The CSV/public TSV changed only P011's y, Ability and coordinate-audit note. Source-symbol fidelity was also corrected in the separate replot (LS asterisk, open Displace triangle, String filled circle, and source fills); the PNG was inspected against the source. The regression is omitted from this simple replot. The reader's separately labeled reconstructed OLS now has R-squared 0.3042511, still distinct from the printed 0.323. The source completeness/genus ambiguities above remain open. No merge was rerun. Human signoff remains pending.
+
+Read-only source check: `python3 ____TODO/check_figure_source_geometry.py`. Full output diff: `reference_tables/Shultz_Dunbar_2010_Figure1_source_audit_output_diff.csv`.
+
+## Source audit continuation (2026-11-30; Shultz_Dunbar_2010_Figure1)
+
+Inspected all63 native-source crops and task symbols; corrected P011 y1162→1223.5 from isolated plus bbox y1209–1238. CSV/TSV changed only P011 y, Ability and audit note; replot series symbols corrected. Source genus/hidden-point ambiguities remain separate from the visible-marker geometry check.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

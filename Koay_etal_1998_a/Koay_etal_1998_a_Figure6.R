@@ -58,7 +58,7 @@ library(readxl)
 snap  <- read.csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
 key   <- read.csv(key_csv,   stringsAsFactors = FALSE, colClasses = "character")
 xwalk <- read.csv(xwalk_csv, stringsAsFactors = FALSE, colClasses = "character")
-stopifnot(nrow(key) == 69, nrow(snap) == 67)
+stopifnot(nrow(key) == 69, nrow(snap) == 68)
 
 ## 3. JOIN + CLEAN ---------------------------------------------------
 sk <- snap[match(key$figure_id, snap$figure_id), ]
@@ -77,6 +77,7 @@ final.dataframe <- tibble(
   audiogram_source = key$audiogram_reference_as_printed,
   value_origin = ifelse(is.na(sk$figure_id), "", "digitised_from_figure"),
   note = case_when(
+    key$figure_id == "13" ~ "Independent native-source center review of point13; approx1px precision; source Figure6 only",
     key$figure_id == "61" ~ "beluga appears in Figure 7 only (caption); no Figure 6 point",
     is.na(sk$figure_id)   ~ "point present in the figure but not recoverable from the Bath digitisation (dense cluster); audiogram ref in audiogram_source",
     TRUE ~ "")

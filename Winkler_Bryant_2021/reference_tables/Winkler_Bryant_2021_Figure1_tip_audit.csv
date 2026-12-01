@@ -1,0 +1,68 @@
+snapshot_excel_row,common_name,scientific_name,table1_pdf_pages,source_figure_tip,source_color_category,snapshot_color_category,source_diamond,snapshot_diamond,comparison,source_locator,human_visual_signoff
+3,Human,Homo sapiens,6,Human,panting_heavy_breathing,panting_heavy_breathing,Y,Y,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+4,Chimpanzee,Pan troglodytes,6,Chimpanzee,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+5,Bonobo,Pan paniscus,6,Bonobo,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+6,Western lowland gorilla,Gorilla gorilla gorilla,6,Western lowland gorilla,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+7,Mountain gorilla,Gorilla beringei beringei,6,Mountain gorilla,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+8,Sumatran orangutan,Pongo abelii,6,Sumatran orangutan,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+9,Bornean orangutan,Pongo pygmaeus,6,Bornean orangutan,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+10,White-handed gibbon,Hylobates lar,6,White-handed gibbon,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+11,Siamang,Symphalangus syndactylus,6,Siamang,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+12,Olive baboon,Papio anubis,6,Olive baboon,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+13,Hamadryas baboon,Papio hamadryas,6,Hamadryas baboon,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+14,Vervet monkey,Chlorocebus aethiops,6,Vervet monkey,mixed,mixed,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+15,Patas monkey,Erythrocebus patas,6,Patas monkey,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+16,Barbary macaque,Macaca sylvanus,6,Barbary macaque,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+17,Rhesus macaque,Macaca mulatta,6,Rhesus macaque,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+18,Moor macaque,Macaca maura,6,Moor macaque,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+19,Japanese macaque,Macaca fuscata,6,Japanese macaque,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+20,Northern plains grey langur/Hanuman langur,Semnopithecus entellus,7,Northern plains gray langur,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+21,King colobus,Colobus polykomos,7,King colobus,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+22,Silver leaf monkey/Silver lutung,Trachypithecus cristatus,7,Silver leaf monkey,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+23,François' leaf monkey/François' langur,Trachypithecus francoisi,7,François’ leaf monkey,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+24,John's leaf monkey/Nilgiri langur,Trachypithecus johnii,7,John’s leaf monkey,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+25,Golden-backed uakari,Cacajao melanocephalus,7,Golden-backed uakari,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+26,Geoffroy's spider monkey,Ateles geoffroyi,7,Geoffroy's spider monkey,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+27,Mantled howler monkey,Alouatta palliata,7,Mantled howler monkey,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+28,Common squirrel monkey,Saimiri sciureus,7,Common squirrel monkey,high_pitched_tonal,high_pitched_tonal,Y,Y,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+29,Goeldi's monkey,Callimico goeldii,7,Goeldi's monkey,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+30,Golden lion tamarin,Leontopithecus rosalia,7,Golden lion tamarin,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+31,Saddleback tamarin,Leontocebus fuscicollis,7,Saddleback tamarin,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+32,Common marmoset,Callithrix jacchus,7,Common marmoset,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+33,White-lipped tamarin,Saguinus labiatus,7,White-lipped tamarin,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+34,Cotton-top tamarin,Saguinus oedipus,7,Cotton-top tamarin,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+35,Senegal bushbaby,Galago senegalensis,7,Senegal bushbaby,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+36,Slow loris,Nycticebus coucang,8,Slow loris,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+37,Ring-tailed lemur,Lemur catta,8,Ring-tailed lemur,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+38,Gray mouse lemur,Microcebus murinus,8,Gray mouse lemur,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+39,Laboratory rat,Rattus norvegicus,8,Laboratory rat,ultrasonic,ultrasonic,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+40,Degu,Octodon degus,8,Degu,purring_grumbling,purring_grumbling,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+41,Mongolian gerbil,Meriones unguiculatus,8,Mongolian gerbil,ultrasonic,ultrasonic,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+42,Domestic dog,Canis lupus familiaris,8,Domestic dog,panting_heavy_breathing,panting_heavy_breathing,Y,Y,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+43,Red fox,Vulpes vulpes,8,Red fox,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+44,Bat-eared fox,Otocyon megalotis,8,Bat-eared fox,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+45,European badger,Meles meles,8,European badger,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+46,Louisiana mink,Neovison vison,8,Louisiana mink,hissing,hissing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+47,European polecat,Mustela putorius,8,European polecat,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+48,Ferret/Domesticated polecat,Mustela putorius furo,8,absent,not_in_figure,not_in_figure,,,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+49,Stoat/ermine,Mustela erminea,8,Stoat,purring_grumbling,purring_grumbling,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+50,California sea lion,Zalophus californianus,9,California sea lion,none,none,Y,Y,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+51,Harbour seal/Common seal,Phoca vitulina,9,Harbor seal,none,none,Y,Y,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+52,American black bear,Ursus americanus,9,American black bear,panting_heavy_breathing,panting_heavy_breathing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+53,Egyptian mongoose,Herpestes ichneumon,9,Egyptian mongoose,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+54,Indian grey mongoose,Urva edwardsii,9,Indian grey mongoose,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+55,Common dwarf mongoose,Helogale parvula,9,Common dwarf mongoose,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+56,Margay,Leopardus wiedii,9,Margay,purring_grumbling,purring_grumbling,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+57,Pallas's cat,Otocolobus manul,9,Pallas's cat,hissing,hissing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+58,Domestic cat,Felis catus,9,Domestic cat,hissing,hissing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+59,European wildcat,Felis silvestris,9,European wildcat,hissing,hissing,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+60,Bottlenose dolphin,Tursiops truncatus,9,Bottlenose dolphin,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+61,Atlantic spotted dolphin,Stenella frontalis,9,Atlantic spotted dolphin,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+62,Killer whale,Orcinus orca,9,Killer whale,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+63,Rocky Mountain elk,Cervus canadensis nelsoni,9,Rocky Mountain elk,high_pitched_tonal,high_pitched_tonal,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+64,Domestic cow,Bos taurus,9,Domestic cow,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+65,African elephant,Loxodonta africana,9,African elephant,none,none,Y,Y,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+66,Eastern grey kangaroo,Macropus giganteus,9,Eastern grey kangaroo,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+67,Kea parrot,Nestor notabilis,10,Kea parrot,none,none,Y,Y,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+68,Budgerigar,Melopsittacus undulatus,10,Budgerigar,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending
+69,Australian magpie,Gymnorhina tibicen,10,Australian magpie,none,none,N,N,agree,"PDF p.12 / printed p.509, Fig.1; Table1 pp.503-507",pending

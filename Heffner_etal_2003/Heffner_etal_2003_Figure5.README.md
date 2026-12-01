@@ -1,5 +1,25 @@
 # Heffner et al. (2003) — Figure 5 (digitised), interaural distance vs high-frequency hearing
 
+## Remaining-eleven source correction pass (2026-11-30)
+
+Recovered eight separate open circles by following native source ring arcs, including two extra rings in the rhesus cluster. Snapshot now has70 glyphs:59 open circles,8 filled circles,3 triangles. Coordinates and source overlays preserved; all prior coordinates retained. Aj remains as plotted, with its own-paper Results discrepancy documented rather than forced to agree.
+
+Assistant geometry comparison complete for70 source glyphs. Unlabelled glyphs remain anonymous and comparative provenance remains secondary. Human visual signoff pending.
+
+Commands from the repository root: `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure5.R`; `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure5_replot.R`. The replot reads only the item CSV. Output changes: `reference_tables/Heffner_etal_2003_Figure5_remaining11_output_diff.csv`; earlier capture: `reference_tables/Heffner_etal_2003_Figure5_pre_remaining11_capture.csv`. No merge was run.
+
+Earlier capture/review history follows; this pass supersedes conflicting old counts, copying assumptions and methods.
+
+## Further source search and correction (2026-11-30)
+
+PublisherFigure5 JPEG533x426 is lower resolution than native945x755; large-image endpoint404. Aj plotted position still differs from131kHz/96us Results; source image itself shows Aj at plotted position. Existing62 source glyphs retained.
+
+Remaining: Eight caption-count circles remain merged. Aj discrepancy belongs to source figure versus Results; plotted and printed measurements are kept separate.
+
+Obtain original artwork/source point table to separate merged circles; retain Aj as plotted with own-Results discrepancy, rather than adjusting it to force agreement. Human signoff pending.
+
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
+
 Heffner, R. S., Koay, G., & Heffner, H. E. (2003). *Hearing in American leaf-nosed bats. III:
 Artibeus jamaicensis.* Hearing Research 184, 113–122.
 https://doi.org/10.1016/s0378-5955(03)00233-8
@@ -97,3 +117,11 @@ Run from the repository root: `Rscript --vanilla Heffner_etal_2003/Heffner_etal_
 Run `python3 Heffner_etal_2003/reference_tables/check_figures4_5_against_results.py` from the repository root; it writes `reference_tables/Heffner_etal_2003_Figures4_5_results_crosscheck.csv`. The *Artibeus jamaicensis* Figure 4 curve crosses 60 dB at 2.830 and 130.796 kHz, agreeing with printed 2.8 and 131 kHz; its 96 µs label matches Results text. The labeled `Aj` Figure 5 marker gives 137.02 kHz and 92.39 µs, differing from the printed 131 kHz and 96 µs by +4.60% and −3.76%. The existing digitisation-check overlay places `Aj` on the source's filled marker. This is an open cross-panel precision/placement issue, not evidence to overwrite the plotted coordinate with prose. Independently reconcile the source marker and scale; human source/snapshot signoff remains pending.
 
 A separate cross-paper script and seven-row report are kept in `Evo-M1-Trait-Data-restricted/restricted_checks/_cross_table/Heffner_2003_Figure5_vs_cited_primaries/` because they compare this compilation with its cited earlier measurement lineage. `Cp` and `Ph` high limits differ from their Koay 2003/2002 Results by +0.57% and −0.55%; `Nl` differs from the earlier Koay 1998 plotted high limit by −0.07%; `Ra` differs by −4.87%. The latter remains open for source-marker/scale review, alongside `Aj`. These are related readings of the same underlying studies, not independent animal samples.
+
+## Source audit continuation (2026-11-30; Heffner_etal_2003_Figure5)
+
+Checked native source support for all 62 captured markers and the original Aj label/calibration. Eight source circles remain merged/unextracted; Aj marker-versus-text discrepancy remains a publication/placement ambiguity, not silently corrected.
+
+Still unresolved: Eight circles remain merged; Aj figure-versus-Results values disagree. Obtain a source with separable merged circles and adjudicate the Aj137.02kHz/92.39µs versus printed131kHz/96µs difference without forcing agreement. Human visual signoff pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

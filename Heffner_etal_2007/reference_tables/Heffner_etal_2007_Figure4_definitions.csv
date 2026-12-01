@@ -12,11 +12,24 @@ pct_retina_ge75,area_ge75pct_maxdensity_mm2 as a percentage of retina_flatmount_
 fbv75_nasotemporal_extent_mm,Greatest horizontal extent of the >=75% zone,mm,
 fbv75_superoinferior_extent_mm,Greatest vertical extent of the >=75% zone,mm,
 fbv75_width_deg_from_text,Angular width of the field of best vision as PRINTED in Section 3.2 (51 deg / 110 deg),degrees,Not measured from the figure; carried so the retinal-mm reading can be expressed in degrees. The sibling item Heffner_etal_2007_Figure6 is the source of record for these two numbers.
-implied_deg_per_mm_retina,fbv75_width_deg_from_text / fbv75_nasotemporal_extent_mm,degrees per mm,Internal consistency test: the ratio between species (1.71) matches the inverse ratio of their retinal extents (1.69) to 0.8%.
+implied_deg_per_mm_retina,"Printed angular width divided by the measured >=75% horizontal extent; derived diagnostic, not a separate source observation.",degrees per mm,Current 2026-11-30 source review supersedes earlier capture assumptions.
 scale_bar_px,Length of the printed 1 mm scale bar in bitmap pixels,pixels,
 mm_per_px,1 / scale_bar_px,mm per pixel,
-value_origin,Whether the value was printed in the source or read off a plotted figure,text,"always 'digitised_from_figure' in this item. Digitisation: Fig. 4 has no axes, so it was digitised by SCALE-BAR PLANIMETRY of the embedded 444 x 906 px bitmap by Heffner_etal_2007_Figure4_extract.py: the printed 1 mm bars measure 75 px (left panel) and 124 px (right panel), and the shaded zones were separated by grey level inside the filled retinal outline. Estimated error about +/- 3% on areas (one pixel of contour edge taken round the outline) and +/- 0.027 mm (P. hastatus) / +/- 0.016 mm (C. perspicillata) on linear extents. The figure contains two panels (two retinae, each with three nested contours) and both were fully resolved; nothing was inferred."
+value_origin,Figure geometry measured by reviewed native-pixel contour masks; printed angular widths are carried separately from source text. Supersedes the old grey-threshold extraction.,text,Current 2026-11-30 source review supersedes earlier capture assumptions.
 value_precision,Per-row statement of the digitisation uncertainty,text,
 data_role,Whether the row is this paper's own new measurement (primary) or a value it reproduces from another study (secondary),text,
 Species,Accepted binomial resolved from the printed name via _keys/General/species_key.csv (source_publication = this paper's folder name),text,
 species_basis,"How the binomial was arrived at (verbatim / our_judgment / hypothesis / unspecified_in_source), from the species key",text,
+px_retina,"Pixels in the filled outer retinal envelope, including the optic-disc footprint.",pixels,Indexed native mask; classes close exactly to the outer envelope.
+px_ge25_only,Pixels assigned to the >=25% but <50% density zone.,pixels,Indexed native mask; classes close exactly to the outer envelope.
+px_ge50_only,Pixels assigned to the >=50% but <75% density zone.,pixels,Indexed native mask; classes close exactly to the outer envelope.
+px_ge75,"Pixels assigned to the >=75% density zone, including both Ph components.",pixels,Indexed native mask; classes close exactly to the outer envelope.
+px_optic_disc_excluded,Optic-disc interior plus one native-pixel rim excluded from all density zones.,pixels,Indexed native mask; classes close exactly to the outer envelope.
+n_fbv75_components,"Number of disconnected >=75% components: Ph 2, Cp 1.",count,Counted from the reviewed native mask.
+trace_outline_xy_px,Editable pixel-edge contour geometry of the outer envelope.,native source pixels,"x,y vertices separated by semicolons; paths separated by |; native origin at top left. Closed paths include holes; use even-odd filling."
+trace_ge25_xy_px,Editable pixel-edge contour geometry of the cumulative >=25% density zone.,native source pixels,"x,y vertices separated by semicolons; paths separated by |; native origin at top left. Closed paths include holes; use even-odd filling."
+trace_ge50_xy_px,Editable pixel-edge contour geometry of the cumulative >=50% density zone.,native source pixels,"x,y vertices separated by semicolons; paths separated by |; native origin at top left. Closed paths include holes; use even-odd filling."
+trace_ge75_xy_px,Editable pixel-edge contour geometry of the cumulative >=75% density zone.,native source pixels,"x,y vertices separated by semicolons; paths separated by |; native origin at top left. Closed paths include holes; use even-odd filling."
+trace_optic_disc_xy_px,Editable pixel-edge contour geometry of the excluded optic disc.,native source pixels,"x,y vertices separated by semicolons; paths separated by |; native origin at top left. Closed paths include holes; use even-odd filling."
+zone_mask_basis,"Source-zone allocation, text-hole and optic-disc conventions.",text,"See source overlay, indexed mask, editable SVG and mask-generation record."
+boundary_precision_basis,Boundary reading precision and location of geometric sensitivity diagnostics.,text,One-pixel erosion/dilation is not statistical uncertainty.

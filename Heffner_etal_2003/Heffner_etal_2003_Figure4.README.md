@@ -81,3 +81,11 @@ reproduced from Koay et al. (2002, 2003) (`secondary`).
 <!-- errata:end -->
 
 The reproducible 2026-11-28 Figure 4 / Figure 5 / Results comparison is in `reference_tables/check_figures4_5_against_results.py` and its same-stem CSV. Figure 4's 60-dB crossings and 96 µs label agree with the printed result; Figure 5's `Aj` marker remains offset as documented in the Figure 5 README. This diagnostic does not replace human visual signoff.
+
+## Source audit continuation (2026-11-30; Heffner_etal_2003_Figure4)
+
+All 49 frozen polyline vertices have native source ink support and were inspected against grey/black/dotted source series, 60-dB guide, printed µs labels and log-frequency ticks. Vertices remain inferred curve vertices rather than invented printed test markers.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

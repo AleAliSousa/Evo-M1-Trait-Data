@@ -89,3 +89,11 @@ Run from the repository root: `Rscript --vanilla Huttenlocher__1979/Huttenlocher
 **2026-11-28 uncertainty follow-up:** Source was the native embedded 1950 × 3000 page bitmap (PDF p. 9); cap pixel rows were read at the two grouped points and calibrated with the printed ordinate ticks. Rebuilt with `Rscript --vanilla Huttenlocher__1979/Huttenlocher__1979_Figure5.R` and reran the replot command above. Source caps were visually compared to the new PNG. No other marker coordinates or fitted curves were changed. Reader cross-check results remain as previously documented. Assistant review only; human source signoff remains pending.
 
 **Cross-item internal check (2026-11-28):** Run `python3 Huttenlocher__1979/reference_tables/Huttenlocher__1979_Figure3_4_5_crosscheck.py`. It compares seven age-matched Figure 5 synapses/neuron values with Figure 3 synapses/mm³ divided by Figure 4 neurons/mm³, using present-study (open-circle) Figure 4 points only. Differences range from −5.6% to +13.1%; the 7-year comparison is +13.1%, so this check supports the broad derived relationship but does not establish pointwise equality. The 2-year point lacks a nearby Figure 3 marker; adult and aged Figure 5 group points are not matched to Figure 3 individual scatter. The CSV is a diagnostic, not a source measurement or merge input.
+
+## Source audit continuation (2026-11-30; Huttenlocher__1979_Figure5)
+
+Inspected all10 native-source triangle crops and both grouped SD cap pairs against the original figure and broken-age scale. No fitted curve is interpreted as observations.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

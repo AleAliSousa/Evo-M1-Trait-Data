@@ -1,0 +1,36 @@
+observation,change,column,before,after
+Lactose | circle | 101.5,cell,source_order,79,78
+Lactose | circle | 20.1,cell,source_order,74,73
+Lactose | circle | 201,cell,source_order,80,79
+Lactose | circle | 30.9,cell,source_order,75,74
+Lactose | circle | 41,cell,source_order,76,75
+Lactose | circle | 50.5,cell,source_order,77,76
+Lactose | circle | 80,cell,source_order,78,77
+Lactose | square | 101.5,cell,source_order,85,84
+Lactose | square | 20.1,cell,source_order,81,80
+Lactose | square | 201,cell,source_order,86,85
+Lactose | square | 50.5,cell,source_order,82,81
+Lactose | square | 71.1,cell,source_order,83,82
+Lactose | square | 80,cell,source_order,84,83
+Lactose | triangle | 101.5,cell,source_order,91,90
+Lactose | triangle | 20.1,cell,source_order,87,86
+Lactose | triangle | 201,cell,source_order,92,91
+Lactose | triangle | 50.5,cell,source_order,88,87
+Lactose | triangle | 71.1,cell,source_order,89,88
+Lactose | triangle | 80,cell,source_order,90,89
+Maltose | circle | 100,cell,point_order,5,4
+Maltose | circle | 100,cell,source_order,61,60
+Maltose | circle | 198,cell,point_order,6,5
+Maltose | circle | 198,cell,source_order,62,61
+Maltose | circle | 60.3,removed row,entire row,"{""source_order"": ""60"", ""Species"": ""Pan troglodytes verus"", ""sugar"": ""Maltose"", ""series_symbol"": ""circle"", ""point_order"": ""4"", ""concentration_mM"": ""60.3"", ""preference_percent"": ""78.6"", ""source_pdf_page"": ""4"", ""measurement_note"": ""approximate plotted-point digitization; animal identity not printed""}",null
+Maltose | square | 100,cell,source_order,66,65
+Maltose | square | 19.8,cell,source_order,63,62
+Maltose | square | 198,cell,source_order,67,66
+Maltose | square | 39.8,cell,source_order,64,63
+Maltose | square | 49.7,cell,source_order,65,64
+Maltose | triangle | 100,cell,source_order,72,71
+Maltose | triangle | 19.8,cell,source_order,68,67
+Maltose | triangle | 198,cell,source_order,73,72
+Maltose | triangle | 49.7,cell,source_order,69,68
+Maltose | triangle | 70,cell,source_order,70,69
+Maltose | triangle | 80,cell,source_order,71,70

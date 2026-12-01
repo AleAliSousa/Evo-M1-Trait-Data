@@ -1,0 +1,5 @@
+px_x,px_y,age_years_from_abscissa,value_preserved,old_series,new_series,old_slot,new_slot,reason,human_visual_signoff
+1196,784,8.394,33.38,Brainstem,Brainstem,P22,P21,"Measured abscissa and unambiguous ordered 8.4/8.5/8.6-y group; synthetic slot only, patient identity unresolved",pending
+1198,823,8.424,29.86,Cerebellar cortex,Cerebellar cortex,P22,P21,"Measured abscissa and unambiguous ordered 8.4/8.5/8.6-y group; synthetic slot only, patient identity unresolved",pending
+1204,757,8.513,35.82,Cerebellar cortex,Cerebellar cortex,P23,P22,"Measured abscissa and unambiguous ordered 8.4/8.5/8.6-y group; synthetic slot only, patient identity unresolved",pending
+1211,767,8.617,34.92,Brainstem,Cerebellar cortex,P23,P23,Original native square glyph plus 2014 S1b at 8.6 y,pending

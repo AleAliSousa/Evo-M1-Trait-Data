@@ -78,6 +78,12 @@ def label_blocks(page):
     return out
 
 def main():
+    # The source audit corrected omitted rectangle markers and source-visible labels.
+    # Keep the curated assignment table; this legacy nearest-label heuristic cannot replace it.
+    with open(OUT, newline="", encoding="utf-8") as existing:
+        if "source_audit_note" in (csv.DictReader(existing).fieldnames or []):
+            print("Curated source-audit assignments retained; automatic reassignment skipped.")
+            return
     markers = list(csv.DictReader(open(SNAP, newline="", encoding="utf-8")))
     with pdfplumber.open(PDF) as pdf:
         page = pdf.pages[PAGE]

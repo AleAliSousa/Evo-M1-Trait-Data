@@ -80,3 +80,11 @@ the same species.
 Run from the repository root: `Rscript --vanilla Heffner_etal_2014/Heffner_etal_2014_Figure9_replot.R`. The script reads `Heffner_etal_2014_Figure9.csv` directly and writes `Heffner_etal_2014_Figure9_replot.png` beside it. Assistant inspection against the original source (PDF page 9): The vertical log scale, side assignments and 38 species labels are retained. Some closely spaced labels overlap in this simplified replot. Reconcile scale tick/leader positions and overlapping source labels. **Human visual signoff: pending.**
 
 **2026-11-28 cross-item check:** Run `python3 Heffner_etal_2014/reference_tables/Heffner_etal_2014_Figures9_10_crosscheck.py` from the repository root. The repeated localization threshold agrees across 21 exact shared species labels to a median absolute 0.42% and maximum absolute 4.08% (least weasel), consistent with independent leader-line digitizations. The figures include additional nonshared species. No values were averaged or replaced; human visual signoff remains pending.
+
+## Source audit continuation (2026-11-30; Heffner_etal_2014_Figure9)
+
+Read all 34 source leader-label groups (38 species after splitting) and both sides of the original PDF p.9 log scale, including the crowded bat names, four paired labels, top180° and bottom1° anchors. Shared-label/source precision retained.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

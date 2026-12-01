@@ -1,0 +1,21 @@
+observation,column,before,after
+M2|3-D|150,source_uncertainty_upper_endpoint_approx,,7.2
+M2|3-D|150,uncertainty_reading_status,not independently resolved; do not infer endpoint or absence,"one separately visible cap; opposite endpoint unresolved, not inferred"
+M2|3-D|125,source_uncertainty_upper_endpoint_approx,,15.2
+M2|3-D|125,uncertainty_reading_status,not independently resolved; do not infer endpoint or absence,"one separately visible cap; opposite endpoint unresolved, not inferred"
+M2|2-D|125,source_uncertainty_lower_endpoint_approx,,12.1
+M2|2-D|125,uncertainty_reading_status,not independently resolved; do not infer endpoint or absence,"one separately visible cap; opposite endpoint unresolved, not inferred"
+M2|2-D|75,source_uncertainty_upper_endpoint_approx,,25.1
+M2|2-D|75,uncertainty_reading_status,not independently resolved; do not infer endpoint or absence,"one separately visible cap; opposite endpoint unresolved, not inferred"
+M2|3-D|100,uncertainty_reading_status,two independently separable caps; native-pixel precision approx0.1 intersections,two separately visible caps; approximate native-pixel reading
+V2L/TeA|2-D|100,source_uncertainty_lower_endpoint_approx,,3.7
+V2L/TeA|2-D|100,uncertainty_reading_status,not independently resolved; do not infer endpoint or absence,"one separately visible cap; opposite endpoint unresolved, not inferred"
+S2|2-D|75,source_uncertainty_lower_endpoint_approx,,17.5
+S2|2-D|75,uncertainty_reading_status,not independently resolved; do not infer endpoint or absence,"one separately visible cap; opposite endpoint unresolved, not inferred"
+M2|2-D|100,source_uncertainty_lower_endpoint_approx,,20
+M2|2-D|100,uncertainty_reading_status,not independently resolved; do not infer endpoint or absence,"one separately visible cap; opposite endpoint unresolved, not inferred"
+S2|3-D|75,source_uncertainty_upper_endpoint_approx,,21.8
+S2|3-D|75,uncertainty_reading_status,not independently resolved; do not infer endpoint or absence,"one separately visible cap; opposite endpoint unresolved, not inferred"
+M2|3-D|75,uncertainty_reading_status,two independently separable caps; native-pixel precision approx0.1 intersections,two separately visible caps; approximate native-pixel reading
+M2|2-D|150,source_uncertainty_lower_endpoint_approx,,5.2
+M2|2-D|150,uncertainty_reading_status,not independently resolved; do not infer endpoint or absence,"one separately visible cap; opposite endpoint unresolved, not inferred"

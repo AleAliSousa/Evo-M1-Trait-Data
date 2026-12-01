@@ -1,0 +1,13 @@
+change_type,observation,column,before,after
+cell_change,A_Adult_Frntlc,adult_mean_Table2_umol_min_100g,,27.11
+cell_change,A_Adult_Frntlc,adult_sem_Table2_umol_min_100g,,1.26
+cell_change,A_Adult_Frntlc,adult_uncertainty_source,,"Same-paper Table2 adult19-30y n7; Figure2 caption explicitly refers to Table2; SEM, not measured from glyph size"
+cell_change,A_Adult_Occptl,adult_mean_Table2_umol_min_100g,,26.85
+cell_change,A_Adult_Occptl,adult_sem_Table2_umol_min_100g,,1.09
+cell_change,A_Adult_Occptl,adult_uncertainty_source,,"Same-paper Table2 adult19-30y n7; Figure2 caption explicitly refers to Table2; SEM, not measured from glyph size"
+cell_change,A_Adult_Prtlcr,adult_mean_Table2_umol_min_100g,,24.15
+cell_change,A_Adult_Prtlcr,adult_sem_Table2_umol_min_100g,,1.4
+cell_change,A_Adult_Prtlcr,adult_uncertainty_source,,"Same-paper Table2 adult19-30y n7; Figure2 caption explicitly refers to Table2; SEM, not measured from glyph size"
+cell_change,A_Adult_Tmprlc,adult_mean_Table2_umol_min_100g,,23.98
+cell_change,A_Adult_Tmprlc,adult_sem_Table2_umol_min_100g,,1.15
+cell_change,A_Adult_Tmprlc,adult_uncertainty_source,,"Same-paper Table2 adult19-30y n7; Figure2 caption explicitly refers to Table2; SEM, not measured from glyph size"

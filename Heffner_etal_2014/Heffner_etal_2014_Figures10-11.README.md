@@ -109,3 +109,11 @@ Generated from `reference_tables/Heffner_etal_2014_errata.csv` by `_tools/datase
 Run from the repository root: `Rscript --vanilla Heffner_etal_2014/Heffner_etal_2014_Figures10-11_replot.R`. The script reads `Heffner_etal_2014_Figures10-11.csv` directly and writes `Heffner_etal_2014_Figures10-11_replot.png` beside it. Assistant inspection against the original source (PDF page 10–11): The two vertical panels retain the source Figure 10 linear 0–35 degree scale and Figure 11 log interaural-distance scale, with both-cue names left and one-cue names right. Close names overlap in the simplified display. Reconcile species labels and both scale positions, including shared ticks. **Human visual signoff: pending.**
 
 **2026-11-28 cross-item check:** Run `python3 Heffner_etal_2014/reference_tables/Heffner_etal_2014_Figures9_10_crosscheck.py` from the repository root. The repeated localization threshold agrees across 21 exact shared species labels to a median absolute 0.42% and maximum absolute 4.08% (least weasel), consistent with independent leader-line digitizations. The figures include additional nonshared species. No values were averaged or replaced; human visual signoff remains pending.
+
+## Source audit continuation (2026-11-30; Heffner_etal_2014_Figures10-11)
+
+Read both original source scales and all 48 snapshot label rows: linear localization threshold versus log interaural distance, left/right cue groups, stars/italics/bold source meanings and the joined Egyptian-fruit-bat/prairie-dog and kangaroo-rat/Jamaican-fruit-bat leaders. Shared tick values retained.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

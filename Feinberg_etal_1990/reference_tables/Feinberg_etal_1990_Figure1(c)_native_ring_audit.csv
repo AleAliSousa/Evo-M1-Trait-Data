@@ -1,0 +1,4 @@
+action,native_x_px,native_y_px,evidence
+remove,320,1993,The source has only fitted-curve ink at the candidate window; no independent circular outline.
+review existing upper-right circle,420.5,1702.5,Separate annular lobes in peak cluster; source-ring center approximately1–2 native pixels.
+add lower-right circle,421.5,1711,Separate annular lobes in peak cluster; source-ring center approximately1–2 native pixels.

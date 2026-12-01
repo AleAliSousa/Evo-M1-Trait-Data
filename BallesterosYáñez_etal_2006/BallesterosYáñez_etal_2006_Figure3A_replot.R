@@ -17,12 +17,26 @@ for (j in seq_along(dimensions)) for (i in seq_along(areas)) {
   z <- z[order(z$distance_from_soma_um), ]
   lines(z$distance_from_soma_um, z$sholl_intersections_mean_approx,
         lty = if (j == 1) 1 else 2, col = c("black", "grey35", "grey65")[i])
+  ok <- !is.na(z$source_uncertainty_lower_endpoint_approx) & !is.na(z$source_uncertainty_upper_endpoint_approx)
+  if (any(ok)) arrows(z$distance_from_soma_um[ok], z$source_uncertainty_lower_endpoint_approx[ok],
+                       z$distance_from_soma_um[ok], z$source_uncertainty_upper_endpoint_approx[ok],
+                       code=3, angle=90, length=0.05, col=c("black", "grey35", "grey65")[i])
+  for (side in c("lower", "upper")) {
+    endpoint <- z[[paste0("source_uncertainty_", side, "_endpoint_approx")]]
+    single <- !ok & !is.na(endpoint)
+    if (any(single)) {
+      segments(z$distance_from_soma_um[single], z$sholl_intersections_mean_approx[single],
+               z$distance_from_soma_um[single], endpoint[single], col=c("black", "grey35", "grey65")[i])
+      segments(z$distance_from_soma_um[single]-1.2, endpoint[single],
+               z$distance_from_soma_um[single]+1.2, endpoint[single], col=c("black", "grey35", "grey65")[i])
+    }
+  }
   points(z$distance_from_soma_um, z$sholl_intersections_mean_approx,
-         pch = if (j == 1) symbols[i] else symbols[i] + 15,
+         pch = if (j == 1) symbols[i] else c(16, 18, 15)[i],
          col = c("black", "grey35", "grey65")[i], cex = 1.1)
 }
 legend("topright", paste(rep(areas, 2), rep(dimensions, each = 3)),
        lty = rep(c(1, 2), each = 3), col = rep(c("black", "grey35", "grey65"), 2),
-       pch = c(symbols, symbols + 15), bty = "n", cex = 0.78)
-mtext("Approximate points; source error bars were not extracted.", 3, line = 0.2, cex = 0.75)
+       pch = c(symbols, 16, 18, 15), bty = "n", cex = 0.78)
+mtext("Two cap pairs and nine one-sided tips included; statistic unspecified; other tips unresolved.", 3, line = 0.2, cex = 0.75)
 dev.off()

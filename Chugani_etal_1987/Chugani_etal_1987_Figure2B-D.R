@@ -11,12 +11,12 @@
 ## nuclei / Thalamus) and cerebellar cortex and brainstem (D, p. 493).
 ## Caption: in infants and children each point is ONE patient of Table 1 (29 of them);
 ## the rightmost point of each series is the mean of 7 normal adults aged 19-30 years,
-## plotted with the symbol size equal to its SEM. So each series carries 30 points.
+## plotted with the symbol size equal to its SEM. Table 1 gives a cohort ceiling, not a verified count of distinct regional glyphs.
 ##
 ## The pages are grey SCANS; the points were pixel-digitised from the embedded page
 ## bitmaps by Chugani_etal_1987_Figure2_extract.py (axis calibration + glyph template
 ## matching, constrained to the 29 printed patient ages), which wrote the frozen
-## Chugani_etal_1987_Figure2B-D_snapshot.csv. 226 of the 270 plotted points were
+## Chugani_etal_1987_Figure2B-D_snapshot.csv. 242 glyphs within 270 theoretical cohort/region slots were
 ## individually resolved; the rest overprint one another and are ABSENT from both the
 ## snapshot and this CSV -- nothing is interpolated. See the README.
 ## value_origin = digitised_from_figure on every row; data_role = primary.
@@ -63,7 +63,7 @@ resolve_basis <- function(x) key$basis[match(tolower(trimws(x)), tolower(trimws(
 
 ## 2. LOAD (frozen snapshot -- the digitisation as captured) -----------------
 snap <- read.csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
-stopifnot(nrow(snap) == 226, all(c("panel","series_as_printed","plot_symbol",
+stopifnot(nrow(snap) == 242, all(c("panel","series_as_printed","plot_symbol",
           "subject_slot","age_as_printed_Table1","lCMRGlc_umol_min_100g") %in% names(snap)))
 
 ## 3. CLEAN -------------------------------------------------------------
@@ -89,7 +89,7 @@ final.dataframe <- snap %>%
             subject_slot,
             observation_level = ifelse(subject_slot == "Adult",
                                        "group mean of 7 normal adults aged 19-30 y",
-                                       "individual patient (Table 1)"),
+                                       "individual plotted measurement; patient identity not source-labelled"),
             age_as_printed = age_as_printed_Table1,
             age_years      = round(age_to_years(age_as_printed_Table1), 4),
             age_years_from_abscissa,
@@ -98,6 +98,17 @@ final.dataframe <- snap %>%
             value_origin   = "digitised_from_figure",
             value_precision = "+/- 0.3 umol/min/100 g (digitisation; see README)",
             data_role = "primary")
+
+# Adult uncertainty is printed in Table2, explicitly linked by the figure caption.
+# Preserve every frozen digitized mean and age; append the independently printed mean/SEM.
+j <- match(final.dataframe$point_id, sprintf("%s_%s_%s", snap$panel, snap$subject_slot,
+            abbreviate(gsub("[^A-Za-z]", "", snap$series_as_printed), 6)))
+stopifnot(!anyNA(j))
+final.dataframe$adult_mean_Table2_umol_min_100g <- snap$adult_mean_Table2_umol_min_100g[j]
+final.dataframe$adult_sem_Table2_umol_min_100g <- snap$adult_sem_Table2_umol_min_100g[j]
+final.dataframe$adult_uncertainty_source <- snap$adult_uncertainty_source[j]
+final.dataframe$subject_assignment_basis <- snap$subject_assignment_basis[j]
+final.dataframe$source_patient_identity_status <- snap$source_patient_identity_status[j]
 
 ## 4. TABLE CHECKS (HOWTO 7a) -- digitised points vs this paper's own Table 2 --------
 ## Table 2 prints the mean lCMRGlc of the same patients, by the same four age bins
@@ -175,7 +186,7 @@ table_checks <- T2 %>%
             ## legitimately differ further, so the tolerance scales with the fraction
             ## of that bin's points that could be resolved.
             tolerance = round(0.3 + 3.0 * (1 - n_resolved / n_expected[bin]), 2),
-            note = paste0(n_resolved, " of ", n_expected[bin], " plotted points resolved")) %>%
+            note = paste0(n_resolved, " of ", n_expected[bin], " cohort slots captured (regional availability not established)")) %>%
   mutate(status = ifelse(is.na(observed), "not_evaluable",
                   ifelse(abs(difference) <= tolerance, "pass", "mismatch")))
 

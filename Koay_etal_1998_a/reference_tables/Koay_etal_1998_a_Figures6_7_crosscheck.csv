@@ -1,10 +1,10 @@
 figure_id,species_as_published,figure6_high_limit_kHz,figure7_high_limit_kHz,figure7_minus_figure6_kHz,relative_difference_pct
 1,Didelphis virginiana,68.841,67.4,-1.441,-2.09
 11,Saimiri sciureus,43.12,42.69,-0.43,-1.0
-14,Macaca mulatta,40.906,40.38,-0.526,-1.29
+14,Macaca mulatta,40.906,40.86,-0.046,-0.11
 15,Macaca fuscata,34.466,34.51,0.044,0.13
 17,Cercopithecus mitis,47.914,48.59,0.676,1.41
-19,Papio cynocephalus,40.371,40.38,0.009,0.02
+19,Papio cynocephalus,40.371,39.85,-0.521,-1.29
 2,Marmosa elegans,78.022,77.44,-0.582,-0.75
 21,Homo sapiens,17.717,17.66,-0.057,-0.32
 22,Oryctolagus cuniculus,49.194,48.63,-0.564,-1.15
@@ -41,7 +41,7 @@ figure_id,species_as_published,figure6_high_limit_kHz,figure7_high_limit_kHz,fig
 51,Zalophus californianus,32.696,32.32,-0.376,-1.15
 52,Elephas maximus,10.458,10.51,0.052,0.5
 53,Equus caballus,33.349,33.46,0.111,0.33
-54,Sus scrofa,40.906,40.38,-0.526,-1.29
+54,Sus scrofa,40.906,40.43,-0.476,-1.16
 55,Bos taurus,35.154,34.76,-0.394,-1.12
 56,Capra hircus,37.302,36.95,-0.352,-0.94
 57,Ovis aries,42.556,41.73,-0.826,-1.94

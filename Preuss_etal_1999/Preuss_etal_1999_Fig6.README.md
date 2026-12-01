@@ -60,3 +60,11 @@ Listed in the app's source-table browser (`__ShinyApp/data/source_manifest.csv`)
 ## Non-replot second pass
 
 Second assistant image pass (2026-11-28): rendered original PDF p. 11605. Seven terminal labels, the two printed question marks, the ancestor label, and the branch-change/meshwork labels agree with the 16-row snapshot at this scope. Human image-level state and branch signoff remains pending.
+
+## Source audit continuation (2026-11-30; Preuss_etal_1999_Fig6)
+
+Reviewed all16 source rows on original PDF p.5 / printed11605: seven terminals, Hylobates/Gorilla question marks, hominoid clade, root architecture, alternative two-arrow timing of CO changes, human meshwork arrow and four Discussion states.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

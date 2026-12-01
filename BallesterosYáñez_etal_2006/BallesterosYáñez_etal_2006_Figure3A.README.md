@@ -1,5 +1,109 @@
 # BallesterosYáñez_etal_2006_Figure3A
 
+## B/C and thesis source follow-up (2026-12-01; current)
+
+Located and inspected the live UCM library holding record OCLC 1025299143. It identifies 2006 print/CD-ROM material, exact defense date 30 March 2006 and two available copies: Biblioteca de Ciencias Biológicas, T591.48BALcel; Servicio de Tesis Doctorales y Publicaciones académicas, T29057. No downloadable thesis was exposed. Public access options are shelf location, reservation and interlibrary loan. No request sent.
+
+The thesis abstract explicitly describes normal-mouse comparisons across three cortical areas, strengthening the same-experiment lead, but the full thesis remains uninspected. Exact Figure 3A overlap, numeric Sholl endpoints and uncertainty statistic are not established. Correct Docta /rest API identified from official served configuration; search/API and browser navigation timed out, not no-match.
+
+Saved verified library identifiers, formats, call numbers and observed availability in thesis_holdings JSON. No measurement or uncertainty type changed.
+
+Remaining: Thesis content, source-specific error statistic and 59 potential endpoint directions remain unresolved. Physical/CD-ROM copies are now specifically located.
+
+Next: Acquire/read the UCM copy via OCLC 1025299143 and call T29057 or T591.48BALcel, checking the normal-mouse cortical/Sholl chapter and source-specific uncertainty definition. A catalog holding is not full-text evidence; keep human signoff pending. **Human scientific/visual signoffs remain pending.**
+
+Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
+
+Holding evidence: `reference_tables/BallesterosYáñez_etal_2006_thesis_holdings_2026-12-01.json`. The catalog combines a149-page physical description with bibliography pages141–152; check pagination in the actual copy. No thesis PDF or chapter artwork was obtained, so this does not supply an error-bar definition or close an endpoint gap.
+
+## Unmatched-point and source follow-up (2026-12-01; current)
+
+Located the author’s2006 UCM thesis, La célula piramidal de la corteza cerebral de roedores: alteraciones microanatómicas en modelos de drogadicción; defense30March2006, directors DeFelipe/Ambrosio. Official UCM/UNED metadata and Dialnet thesis194687 identify it, but Dialnet states full text unavailable and no downloadable thesis was recovered. Publisher XML is core metadata only; alternate figure GIF404.
+
+The thesis is a specific acquisition lead, not inspected evidence that it contains this experiment or defines Figure3A bars. Retained36 means and13 endpoint tips;59 potential directions and uncertainty statistic remain unresolved.
+
+No measurement or uncertainty type changed. Added exact thesis identifiers and distinguished unavailable full text from an absent experiment.
+
+Remaining: The remaining hidden endpoint directions and the Figure 3 uncertainty statistic are not supplied by the available source.
+
+Next: Obtain the2006 UCM thesis via library/author route and verify whether it includes the same mouse motor/somatosensory/visuotemporal Sholl experiment and defines its uncertainty; otherwise seek original Figure3A artwork or numerical table. No request sent. **Human scientific and visual signoffs remain pending.**
+
+See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
+
+## PET supplement and source follow-up (2026-11-30; current)
+
+Rechecked the official CSIC record10261/12841: HTTP200, same50926-byte metadata page and SHA256 as the earlier pass; no bitstream/download or artwork link. Targeted title/author searches found related studies rather than this experiment’s Sholl table. Related methods cannot define Figure3 uncertainty.
+
+No genuinely different artwork, raw Sholl table or source-specific statistic definition was recovered. Retained the 72-direction coverage audit: 13 measured tips, 59 unassigned potential directions; no absence or opposite endpoint inferred.
+
+No source-specific numerical table or better artwork recovered; values, endpoint types and replot preserved.
+
+Remaining: The remaining hidden endpoint directions and the Figure 3 uncertainty statistic are not supplied by the available source.
+
+Next: Obtain original Figure 3A artwork or a numerical Sholl mean/uncertainty table with an explicit statistic definition from this experiment. Neither a related study nor Table 1’s separate spine-morphometry SEM is a valid substitute. **All human signoffs remain pending.**
+
+Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
+
+## ARO trail and further source leads (2026-11-30; latest pass)
+
+Checked the coauthor’s Columbia laboratory publication page and searched the DeFelipe publication trail. The current lab page lists selected papers and routes the full bibliography to PubMed; no 2006 figure/data download was exposed there. The EndNote paper is byte-identical to the working PDF. Methodologically related papers are different experiments and cannot define this figure’s bars.
+
+No genuinely different artwork, raw Sholl table or source-specific statistic definition was recovered. Retained the 72-direction coverage audit: 13 measured tips, 59 unassigned potential directions; no absence or opposite endpoint inferred.
+
+No means, endpoint readings, uncertainty type or replot changed.
+
+Remaining: The remaining hidden endpoint directions and the Figure 3 uncertainty statistic are not supplied by the available source.
+
+Next: Obtain original Figure 3A artwork or a numerical Sholl mean/uncertainty table with an explicit statistic definition from this experiment. Neither a related study nor Table 1’s separate spine-morphometry SEM is a valid substitute. **Human visual signoff remains pending.**
+
+Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
+
+## Six-gap source follow-up (2026-11-30; latest pass)
+
+Located DIGITAL.CSIC handle 10261/12841 via article-location metadata and inspected the repository record: correct title/DOI, no downloadable artwork or data bitstream. The publisher larger-image probe returned 404. Re-read the full primary paper: Table 1 defines SEM for spine morphometry, but no statement extends that definition to Figure 3 Sholl bars.
+
+Re-inspected all six distance columns in the 969×1683 publisher image. The 13 previously measured tips remain supported; no additional endpoint could be assigned independently where glyphs and neighbouring series cover the stems. Deposited a 72-direction coverage inventory (13 measured, 59 unresolved), with source detail.
+
+No mean or endpoint changed. Unknown directions are unresolved, not evidence of absent error bars; the Figure 3 statistic stays unspecified.
+
+Remaining: 59 potential upper/lower endpoint directions remain unassigned, and the source does not define the Figure 3 uncertainty statistic.
+
+Next source: Obtain original Figure 3A vector artwork or a numeric 36-row Sholl mean/uncertainty table with a statistic definition. DIGITAL.CSIC currently supplies metadata only; Table 1 SEM is not a Figure 3 definition. **Human visual signoff remains pending.**
+
+The 72-direction inventory is `reference_tables/BallesterosYáñez_etal_2006_Figure3A_sixgap_endpoint_coverage.csv`; the new `_sixgap_source_review.png` and four native-column enlargements document the current source. These are source-review aids, not additional measurements or a statistical uncertainty assignment. The existing standalone replot remains valid because no mean or endpoint changed.
+
+Search log and six-case results: `____TODO/figure_remaining6_source_attempts_2026-11-30.csv` and `____TODO/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
+
+## Remaining-eleven source correction pass (2026-11-30)
+
+Recorded nine additional independently visible one-sided cap tips, alongside the two existing pairs:13 endpoints across11 of36 marker neighbourhoods. Opposite ends remain blank where covered by glyphs. All36 means are unchanged, and the uncertainty statistic remains unspecified. Frozen pixel readings, source detail and one-sided replot segments are preserved.
+
+Remaining evidence gap: The other cap endpoints are covered by symbols/overlaps or not individually readable; their statistic is not defined in the Figure3 caption.
+
+Obtain original artwork or author endpoint/statistic definitions for the remaining hidden tips. Preserve measured one-sided endpoints without reflecting or inventing an opposite tip. Human visual signoff pending.
+
+Commands from the repository root: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.R`; `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_replot.R`. The replot reads only the item CSV. Output changes: `reference_tables/BallesterosYáñez_etal_2006_Figure3A_remaining11_output_diff.csv`; earlier capture: `reference_tables/BallesterosYáñez_etal_2006_Figure3A_pre_remaining11_capture.csv`. No merge was run.
+
+Earlier capture/review history follows; this pass supersedes conflicting old counts, copying assumptions and methods.
+
+## Separable uncertainty endpoints (2026-11-30)
+
+Retrieved larger publisher969x1683 source. Added two independently separable M2 3-D cap pairs (75um25.8–27.6;100um22.4–24.2 intersections), with frozen pixels, unspecified statistic and no mean changes. Fixed filled S2 diamond replot symbol; reran/inspected PNG. Remaining34 marker neighborhoods have unresolved or inseparable cap endpoints.
+
+Source cap-stroke centers are in `reference_tables/BallesterosYáñez_etal_2006_Figure3A_uncertainty_readings.csv`, with source-image zero/30 axis calibration. Endpoints are approximate to0.1 intersections (about1 native pixel). No SD/SEM type is inferred. The earlier wide mean snapshot is unchanged; the reader adds endpoint fields from this frozen reference.
+
+Commands: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.R`; `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_replot.R`. The assistant inspected the rerun PNG. Output diff: `reference_tables/BallesterosYáñez_etal_2006_Figure3A_followup_output_diff.csv`. Other caps and human visual signoff remain pending.
+
+## Further source search and correction (2026-11-30)
+
+Retrieved publisher300-dpi Figure3 JPEG969x1683, larger than local801x1390. Preserved asset and URL/hash. Inspected all36 marker neighborhoods and source caption; it does not define cap statistic. Several caps remain merged with glyphs/series; no guessed endpoint added.
+
+Remaining: Small caps remain partly merged even in larger publisher asset; full numerical endpoint recovery is not defensible and uncertainty type is unspecified.
+
+Two independently separable pairs are now recorded above; seek original EPS/data for remaining merged caps. Do not infer SD/SEM from Table1. Human signoff pending.
+
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
+
 ## Source → Snapshot
 
 **Figure 3A. Sholl analysis of basal dendritic trees in 2-D and 3-D**
@@ -31,3 +135,11 @@ Rscript is not installed in this environment; repository audit → dry-run → b
 Run `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_replot.R` from the repository root. The standalone base-R script reads the item CSV and saves the adjacent `_replot.png`. It retains all six area-by-method Sholl series, the six 25–150 µm distances, and the linear 0–30 intersection scale. Line segments connect extracted points only; no smoothing or fit is added. The source's small error bars were not extracted and are omitted, with their type left unstated.
 
 Assistant compared the PNG and snapshot with source Figure 3A on printed p. 406/PDF p. 4. Series identities, first/peak/last positions and overall ordering agree at approximate eye-reading precision. Original click/calibration evidence is absent, so exact point-by-point source fidelity remains open. No values changed. Human visual signoff remains pending.
+
+## Source audit continuation (2026-11-30; BallesterosYáñez_etal_2006_Figure3A)
+
+Read all 36 means against the six source shape/fill series and the 25–150 µm / 0–30 axes on PDF p.4; small source uncertainty caps remain unresolved.
+
+Still unresolved: Small unlabeled source uncertainty caps have not yielded defensible numerical endpoints. Obtain higher-resolution Figure3A or a source uncertainty table; retain the36 means and leave omitted caps explicit. Human visual signoff pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

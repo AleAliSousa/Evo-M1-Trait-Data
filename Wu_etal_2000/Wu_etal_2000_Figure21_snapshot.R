@@ -14,7 +14,7 @@ snap <- rbind(c('Figure 21','Stimulation thresholds by cortical area and evoked 
               c('source_order','area','series','group_order','series_order','mean_threshold_uA_approx','upper_sem_endpoint_uA_approx','bar_top_y_px','upper_sem_y_px','x_px'),
               cbind(as.character(p$source_order),p$area,p$series,as.character(p$group_order),as.character(p$series_order),
                     as.character(mean_uA),as.character(upper_uA),as.character(p$bar_top_y_px),as.character(p$upper_sem_y_px),as.character(p$x_px)),
-              c('Note','SEM is identified by the figure caption. M1 whisker endpoints were not legible in the frozen image; no SEM values inferred. Axis calibration: 0 µA at y=610 px and 300 µA at y=140 px in cropped image.',rep('',8)))
+              c('Note','SEM is identified by the figure caption. M1 endpoints are native-read uncapped stem tips at approximately1px precision; no horizontal caps assumed. Axis calibration: 0 µA at y=610 px and 300 µA at y=140 px in cropped image.',rep('',8)))
 out <- file.path(folder,paste0(item_name,'_snapshot.csv'));tmp <- tempfile(tmpdir=folder,fileext='.csv')
 utils::write.table(snap,tmp,sep=',',quote=TRUE,row.names=FALSE,col.names=FALSE,na='',fileEncoding='UTF-8')
 if(file.exists(out) && !identical(readBin(out,'raw',file.info(out)$size),readBin(tmp,'raw',file.info(tmp)$size))){unlink(tmp);stop('Frozen snapshot differs; inspect source before replacement.')}

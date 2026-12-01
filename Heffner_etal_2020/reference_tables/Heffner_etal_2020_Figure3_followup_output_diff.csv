@@ -1,0 +1,12 @@
+change_type,observation,column,before,after
+cell_change,m066,label_confidence,leader_line_unvalidated,no_resolved_label_assignment
+cell_change,m066,note,Pig / Reindeer (two adjacent labels; marker not resolvable between them),
+cell_change,m066,species_label_as_printed,PigReindeer,
+cell_change,m067,label_confidence,unresolved_two_overlapping_source_circles,no_resolved_label_assignment
+cell_change,m067,species_label_as_printed,Alpaca,
+cell_change,m068,label_confidence,no_resolved_label_assignment,assistant_source_assignment; human_review_pending
+cell_change,m068,species_label_as_printed,,Pig
+cell_change,m069,label_confidence,no_resolved_label_assignment,assistant_source_assignment; human_review_pending
+cell_change,m069,species_label_as_printed,,Alpaca
+cell_change,m070,label_confidence,no_resolved_label_assignment,assistant_source_assignment; human_review_pending
+cell_change,m070,species_label_as_printed,,Reindeer

@@ -85,9 +85,12 @@ final.dataframe <- snap %>%
             implied_deg_per_mm_retina = round(unname(fbv_deg[species_as_printed]) /
                                                 fbv75_nasotemporal_extent_mm, 2),
             scale_bar_px, mm_per_px,
-            value_origin = "digitised_from_figure (scale-bar planimetry)",
-            value_precision = paste0("areas +/- ~3% (1 px of contour edge over the outline); ",
-                                     "linear extents +/- ", round(2 * mm_per_px, 3), " mm"),
+            px_retina, px_ge25_only, px_ge50_only, px_ge75, px_optic_disc_excluded, n_fbv75_components,
+            trace_outline_xy_px, trace_ge25_xy_px, trace_ge50_xy_px, trace_ge75_xy_px, trace_optic_disc_xy_px,
+            zone_mask_basis, boundary_precision_basis,
+            value_origin = "digitised_from_figure (reviewed native contour masks)",
+            value_precision = paste0("Native-pixel boundaries; area sensitivity in reference mask metric audit; ",
+                                     "linear edge allocation approximately ", round(2 * mm_per_px, 3), " mm (not statistical uncertainty)"),
             data_role = "primary")
 
 ## 4. TABLE CHECKS (HOWTO 7a) -- against this paper's own printed Section 3.2 numbers ---

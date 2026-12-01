@@ -1,0 +1,77 @@
+change_type,observation,column,before,after
+cell_change,M2 / 3-D / 25,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 3-D / 25,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,S2 / 3-D / 25,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 3-D / 25,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 3-D / 25,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 3-D / 25,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 2-D / 25,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 2-D / 25,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,S2 / 2-D / 25,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 2-D / 25,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 2-D / 25,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 2-D / 25,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 3-D / 50,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 3-D / 50,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,S2 / 3-D / 50,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 3-D / 50,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 3-D / 50,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 3-D / 50,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 2-D / 50,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 2-D / 50,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,S2 / 2-D / 50,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 2-D / 50,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 2-D / 50,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 2-D / 50,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 3-D / 75,source_uncertainty_lower_endpoint_approx,,25.8
+cell_change,M2 / 3-D / 75,source_uncertainty_upper_endpoint_approx,,27.6
+cell_change,M2 / 3-D / 75,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 3-D / 75,uncertainty_reading_status,,two independently separable caps; native-pixel precision approx0.1 intersections
+cell_change,S2 / 3-D / 75,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 3-D / 75,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 3-D / 75,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 3-D / 75,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 2-D / 75,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 2-D / 75,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,S2 / 2-D / 75,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 2-D / 75,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 2-D / 75,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 2-D / 75,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 3-D / 100,source_uncertainty_lower_endpoint_approx,,22.4
+cell_change,M2 / 3-D / 100,source_uncertainty_upper_endpoint_approx,,24.2
+cell_change,M2 / 3-D / 100,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 3-D / 100,uncertainty_reading_status,,two independently separable caps; native-pixel precision approx0.1 intersections
+cell_change,S2 / 3-D / 100,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 3-D / 100,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 3-D / 100,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 3-D / 100,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 2-D / 100,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 2-D / 100,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,S2 / 2-D / 100,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 2-D / 100,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 2-D / 100,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 2-D / 100,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 3-D / 125,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 3-D / 125,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,S2 / 3-D / 125,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 3-D / 125,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 3-D / 125,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 3-D / 125,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 2-D / 125,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 2-D / 125,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,S2 / 2-D / 125,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 2-D / 125,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 2-D / 125,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 2-D / 125,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 3-D / 150,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 3-D / 150,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,S2 / 3-D / 150,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 3-D / 150,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 3-D / 150,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 3-D / 150,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,M2 / 2-D / 150,uncertainty_type_as_published,,unspecified
+cell_change,M2 / 2-D / 150,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,S2 / 2-D / 150,uncertainty_type_as_published,,unspecified
+cell_change,S2 / 2-D / 150,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence
+cell_change,V2L/TeA / 2-D / 150,uncertainty_type_as_published,,unspecified
+cell_change,V2L/TeA / 2-D / 150,uncertainty_reading_status,,not independently resolved; do not infer endpoint or absence

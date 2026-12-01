@@ -1,0 +1,48 @@
+reference_point_id,reference_panel,reference_age,reference_uptake,candidate_1987_point_ids,proximity_status,age_tolerance_years,uptake_tolerance,interpretation,human_visual_signoff
+S1b_01,b,-0.007,19.67,,no nearby captured glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_02,b,0.054,20.47,,no nearby captured glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_03,b,0.164,17.27,D_P05_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_04,b,0.252,14.94,D_P03_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_05,b,0.316,13.35,D_P04_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_06,b,0.502,20.07,D_P07_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_07,b,0.579,17.16,,no nearby captured glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_08,b,0.987,19.58,D_P08_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_09,b,1.495,14.84,D_P11_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_10,b,1.496,26.36,D_P10_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_11,b,1.588,17.15,,no nearby captured glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_12,b,3.408,33.01,D_P12_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_13,b,3.557,26.59,D_P13_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_14,b,5.655,37.26,D_P14_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_15,b,6.576,35.14,D_P15_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_16,b,6.728,23.44,D_P16_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_17,b,6.98,39.23,D_P17_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_18,b,7.064,37.95,D_P18_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_19,b,7.175,30.11,D_P19_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_20,b,7.425,24.08,D_P20_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_21,b,8.416,29.79,D_P21_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_22,b,8.503,35.64,D_P22_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_23,b,8.585,34.72,D_P23_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_24,b,9.238,28.99,D_P24_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_25,b,9.496,29.29,D_P25_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_26,b,9.747,25.69,D_P26_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_27,b,11.999,26.58,D_P27_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1b_28,b,13.497,26.03,D_P28_Crbllr,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_01,c,-0.009,17.43,,no nearby captured glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_02,c,0.051,22.69,D_P03_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_03,c,0.161,19.2,D_P04_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_04,c,0.253,15.87,D_P05_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_05,c,0.315,14.72,,no nearby captured glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_06,c,0.503,24.9,D_P07_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_07,c,0.586,16.06,,no nearby captured glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_08,c,0.987,23.95,D_P08_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_09,c,1.495,24.58,D_P10_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_10,c,1.496,17.77,D_P09_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_11,c,1.576,18.57,D_P11_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_12,c,5.654,31.02,D_P14_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_13,c,6.98,38.52,D_P18_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_14,c,7.172,29.59,D_P19_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_15,c,7.423,21.65,D_P20_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_16,c,8.415,33.25,D_P21_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_17,c,9.496,26.79,D_P25_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_18,c,12.002,35.75,D_P27_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending
+S1c_19,c,13.497,29.39,D_P28_Brnstm,one nearby glyph,0.15,0.6,geometric comparison only; no patient identity; no copied 1987 value,pending

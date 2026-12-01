@@ -1,5 +1,15 @@
 # Buchanan & Johnson (2011): comparative claustrum–insula morphology
 
+## Further source search and correction (2026-11-30)
+
+Species-specific Fig7F caption and rendered PDF25 / E54 checked. Generic carnivore yes removed for red panda; value now blank, with club-shaped enlarged head retained in evidence. 26-row CSV/TSV rebuilt.
+
+Categorical source check complete at coded scope. No numeric replot applies. Human signoff pending.
+
+Output changes: `reference_tables/Buchanan_Johnson_2011_ResultsText_followup_output_diff.csv`. Command: `Rscript --vanilla Buchanan_Johnson_2011/Buchanan_Johnson_2011_ResultsText.R`. This categorical/printed-endpoint item has no coordinate replot. No merge was run.
+
+Earlier capture/review history follows; where it conflicts, the current correction above supersedes it.
+
 Buchanan, K. J., & Johnson, J. I. (2011). Diversity of spatial relationships of the claustrum and insula in branches of the mammalian radiation. *Annals of the New York Academy of Sciences*, 1225(S1), E30–E63. https://doi.org/10.1111/j.1749-6632.2011.06022.x
 
 ## Source and construction
@@ -33,3 +43,11 @@ The 26 Figure 2–8 names/panels were checked against rendered PDF pages; source
 ## Non-replot second pass
 
 Second-pass inventory correction (2026-11-28): both the frozen snapshot and item CSV contain 26 species rows. The figure ledger previously said 27 and has been corrected. Panel-by-panel qualitative state reconciliation against Figures 2–8 and the Results text remains open; no source state was changed. Human visual signoff remains pending.
+
+## Source audit continuation (2026-11-30; Buchanan_Johnson_2011_ResultsText)
+
+Rechecked the 26-row roster and group/caption claims, primate opercula and claustrum-free superior cortex, hyena triangular expansion, zebra/pig triangles, dolphin islands and the corrected seal caption. Red-panda triangular-state attribution remains specifically unsupported by its club-shaped-head wording.
+
+Still unresolved: Red-panda superior-triangular=yes is not explicitly supported by Figure7F’s enlarged club-shaped-head wording; anatomical state interpretation remains ambiguous. Adjudicate the red-panda row against Figure7F sections and the precise triangular-expansion definition; preserve the current value as flagged until that comparison is resolved. Human visual signoff pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

@@ -1,0 +1,22 @@
+observation,column,before,after
+19,high_freq_hearing_limit_60dB_kHz,40.38,39.85
+19,low_freq_hearing_limit_60dB_kHz,0.0447,0.0455
+19,note,marker merged with the marker(s) of point(s) 14;54 at this resolution; the shared blob centre is reported for both,Three separately visible source circle lobes reviewed at native resolution; Upper-left circle under19 label; approximately1 native pixel precision. Human signoff pending.
+19,read_method,shared_merged_blob,independent_native_lobe_center
+19,shared_marker_with,14;54,
+14,high_freq_hearing_limit_60dB_kHz,40.38,40.86
+14,low_freq_hearing_limit_60dB_kHz,0.0447,0.0455
+14,note,marker merged with the marker(s) of point(s) 19;54 at this resolution; the shared blob centre is reported for both,Three separately visible source circle lobes reviewed at native resolution; Upper-right circle under14 label; approximately1 native pixel precision. Human signoff pending.
+14,read_method,disc_centroid,independent_native_lobe_center
+14,shared_marker_with,19;54,
+8,note,marker merged with the marker(s) of point(s) 57 at this resolution; the shared blob centre is reported for both,Both printed arrows8 and57 point to the same source circle. Shared plotted position is retained; no independent underlying coordinate inferred.
+8,read_method,shared_merged_blob,source_shared_glyph
+54,high_freq_hearing_limit_60dB_kHz,40.38,40.43
+54,low_freq_hearing_limit_60dB_kHz,0.0447,0.0415
+54,note,marker merged with the marker(s) of point(s) 14;19 at this resolution; the shared blob centre is reported for both,Three separately visible source circle lobes reviewed at native resolution; Lower circle at end of54 leader; approximately1 native pixel precision. Human signoff pending.
+54,read_method,shared_merged_blob,independent_native_lobe_center
+54,shared_marker_with,14;19,
+57,note,marker merged with the marker(s) of point(s) 8 at this resolution; the shared blob centre is reported for both,Both printed arrows8 and57 point to the same source circle. Shared plotted position is retained; no independent underlying coordinate inferred.
+57,read_method,disc_centroid,source_shared_glyph
+24,note,,Neighboring24/32 marks touch their labels. Retained approximate readings are not independently separated; source precision unresolved.
+32,note,,Neighboring24/32 marks touch their labels. Retained approximate readings are not independently separated; source precision unresolved.

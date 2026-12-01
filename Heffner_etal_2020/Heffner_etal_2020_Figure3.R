@@ -70,13 +70,13 @@ library(readxl)
 ## 2. LOAD ----------------------------------------------------------
 snap   <- read.csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
 assign <- read.csv(assign_csv,   stringsAsFactors = FALSE, colClasses = "character")
-stopifnot(nrow(snap) == 79)
+stopifnot(nrow(snap) == 77L, !anyDuplicated(snap$marker_id),
+          all(table(factor(snap$source_marker_shape, levels=c('circle','square','triangle','diamond','star'))) == c(55L,11L,6L,3L,2L)))
 
 ## 3. LABEL BOOKKEEPING ----------------------------------------------
-## the figure prints common names only; two printed blocks are not species
+## The figure prints common names only; the prairie-dog heading is not a species.
 group_headers <- c("Prairiedogs")
-merged_labels <- c("PigReindeer" =
-  "Pig / Reindeer (two adjacent labels; marker not resolvable between them)")
+merged_labels <- character(0) # Pig and Reindeer separately traced to source glyphs.
 readable <- c(
   "Blindmolerat" = "Blind mole rat", "Commonvampirebat" = "Common vampire bat",
   "Cottonrat" = "Cotton rat", "Darwin'smouse" = "Darwin's mouse",
@@ -96,6 +96,7 @@ bats <- c("Short-tailed fruit bat", "Jamaican fruit bat", "Common vampire bat",
 rabbits <- c("Cottontail", "Domestic rabbit")
 
 lab <- assign %>%
+  filter(nzchar(replace_na(marker_id, ""))) %>%
   mutate(is_header = label_as_printed %in% group_headers,
          name = ifelse(label_as_printed %in% names(readable),
                        readable[label_as_printed], label_as_printed)) %>%
@@ -119,16 +120,17 @@ final.dataframe <- snap %>%
     high_freq_hearing_limit_60dB_kHz  = as.numeric(high_freq_hearing_limit_60dB_kHz),
     species_label_as_printed = replace_na(species_label_as_printed, ""),
     label_confidence = ifelse(nzchar(replace_na(species_label_as_printed, "")),
-                              replace_na(label_confidence, ""), "unlabelled_in_figure"),
+                              replace_na(label_confidence, ""), "no_resolved_label_assignment"),
     caption_group = case_when(
-      species_label_as_printed %in% subterranean ~ "subterranean rodent (diamond)",
-      species_label_as_printed %in% aquatic      ~ "aquatic/amphibious (triangle)",
-      species_label_as_printed %in% bats         ~ "bat (square)",
-      species_label_as_printed %in% rabbits      ~ "rabbit (star)",
-      nzchar(species_label_as_printed) & grey_fill == "TRUE" ~ "rodent (grey fill)",
+      source_marker_shape == "diamond" ~ "subterranean rodent (diamond)",
+      source_marker_shape == "triangle" ~ "aquatic/amphibious (triangle)",
+      source_marker_shape == "square" ~ "bat (square)",
+      source_marker_shape == "star" ~ "rabbit (star)",
+      grey_fill == "TRUE" ~ "rodent (grey fill)",
       TRUE ~ ""),
-    excluded_from_regression = ifelse(species_label_as_printed %in% subterranean, "TRUE", ""),
+    excluded_from_regression = ifelse(source_marker_shape == "diamond", "TRUE", ""),
     marker_filled = filled, marker_grey_fill = grey_fill,
+    source_marker_shape, source_marker_fill,
     value_origin = "digitised_from_figure",
     note = replace_na(note, ""))
 

@@ -83,7 +83,7 @@ record("Itoh_etal_2001_Figure2", "alpha-group change vs printed percent annotati
 data = rows("Wu_etal_2000_Figure21")
 valid = [x for x in data if x["upper_sem_endpoint_uA_approx"] and x["sem_uA_approx"]]
 diffs = [abs(float(x["mean_threshold_uA_approx"]) + float(x["sem_uA_approx"]) - float(x["upper_sem_endpoint_uA_approx"])) for x in valid]
-record("Wu_etal_2000_Figure21", "SEM length plus mean vs upper endpoint", len(valid), max(diffs) if diffs else 0, "µA", "pass" if diffs and max(diffs) < 0.01 else "review", "Does not recover three still-unread tiny M1 source caps.")
+record("Wu_etal_2000_Figure21", "SEM length plus mean vs upper endpoint", len(valid), max(diffs) if diffs else 0, "µA", "pass" if diffs and max(diffs) < 0.01 else "review", "Transformation consistency only; all 20 native uncapped tips now read. Tiny M1 SEMs are sensitive to independent rounding.")
 
 data = rows("Braitenberg_Schüz_1998_Figure62")
 pixel_diffs = [abs(float(x["height_px"]) * 100 / float(x["px_per_100_neurons"]) - float(x["count_digitized"])) for x in data]

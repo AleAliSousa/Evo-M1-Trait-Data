@@ -1,0 +1,4 @@
+source_order,area,series,source_stem_x_px,prior_upper_sem_y_px,reviewed_upper_sem_y_px,prior_upper_endpoint_uA,reviewed_upper_endpoint_uA,source,basis,human_visual_signoff
+10,SMA,forelimb,398,546,554,41,36,"Wu_etal_2000_Figure21_source.png, native300-dpi pixels",Top of the visible stem in this column; original reading lay above ink; means unchanged,pending
+11,SMA,trunk,416,533,538,49,46,"Wu_etal_2000_Figure21_source.png, native300-dpi pixels",Top of the visible stem in this column; original reading lay above ink; means unchanged,pending
+12,SMA,hindlimb,433,541,548,44,40,"Wu_etal_2000_Figure21_source.png, native300-dpi pixels",Top of the visible stem in this column; original reading lay above ink; means unchanged,pending

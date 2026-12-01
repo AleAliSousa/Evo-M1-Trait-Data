@@ -69,3 +69,11 @@ Rows were written by a Python mirror of `supplementary_compiled.R` (R NOT RUN); 
 ## Non-replot second pass
 
 Second assistant image pass (2026-11-28): rendered original PDF pp. 684–685. The 13 terminal letter-code strings, main clade labels and branch annotations in the 52-row snapshot appear consistent with Figure 11. The photo marks and inferred character states need a high-resolution panel-by-panel review. This is not human visual signoff.
+
+## Source audit continuation (2026-11-30; Preuss_Coleman_2002_Fig11Matrix)
+
+Reviewed all52 rows against original PDF pp.14–15 / printed684–685: five letter-key definitions,13 terminal code strings, three clades, all ancestral/Aotus/hominoid/human annotation states, and all16 photo-mark cells (two filled arrows, one Pan NPNF asterisk, three Homo open arrows, ten no-mark cells).
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

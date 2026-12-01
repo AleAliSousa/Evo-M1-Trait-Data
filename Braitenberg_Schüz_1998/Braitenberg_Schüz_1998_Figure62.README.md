@@ -55,3 +55,11 @@ From the repository root, run `Rscript --vanilla Braitenberg_Schüz_1998/Braiten
 ## Additional assistant check
 
 Internal arithmetic screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` checks 68 bar-height/count conversions (maximum 0.055 neurons/bin). Three displayed .5 values straddle integer rounding boundaries because the one-decimal display hides underlying precision; no source value was altered. Independent bar-top visual review remains open.
+
+## Source audit continuation (2026-11-30; Braitenberg_Schüz_1998_Figure62)
+
+Reviewed the all-68-bin source overlay, single 100-neuron tick, sloping baseline, shear correction and thin tail. Independent native-ink support was checked for each nonblank bar; the blank 6.7–6.8 slot remains zero by the documented indistinguishable-from-baseline reading.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

@@ -1,0 +1,9 @@
+point_id,species_marker,panel,native_x_px,native_y_px,calibrated_thickness_mm,calibrated_count_thousands,reading,precision
+7,mouse,A,1070,471,1.1204,136.8,"Circle arc extrema, offset from diamond; earlier value was copied from monkey.",approx2 native pixels /0.5 thousand; human signoff pending
+6,monkey,A,1068.5,477.5,1.1174,135.4,Diamond opposite vertices visible; confirms retained A coordinate.,approx2 native pixels /0.5 thousand; human signoff pending
+7,mouse,B,1075,2160,1.1178,94.4,Upper circle arc extrema; confirms retained mouse B within0.5 thousand.,approx2 native pixels /0.5 thousand; human signoff pending
+6,monkey,B,1075,2171.5,1.1178,92.1,"Diamond top/bottom vertices, offset below upper circle; earlier value copied from mouse.",approx2 native pixels /0.5 thousand; human signoff pending
+7,mouse,C,1084,3815,1.1109,42.2,Outer circle arc extrema; confirms retained C within0.5 thousand.,approx2 native pixels /0.5 thousand; human signoff pending
+6,monkey,C,1084,3811.5,1.1109,42.9,"Diamond opposite vertices, slightly above circle; earlier value copied from mouse.",approx2 native pixels /0.5 thousand; human signoff pending
+18,monkey,B,1390,2154,1.7461,95.6,Separate diamond vertices visible across regression lines; confirms retained95.6.,approx2 native pixels /0.5 thousand; human signoff pending
+20,monkey,B,1405.5,2154,1.777,95.6,Separate diamond vertices visible across regression lines; confirms retained95.6.,approx2 native pixels /0.5 thousand; human signoff pending

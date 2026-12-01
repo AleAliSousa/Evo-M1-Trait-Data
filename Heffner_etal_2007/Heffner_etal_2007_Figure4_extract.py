@@ -30,6 +30,8 @@ areas are measured on the embedded bitmap at native resolution:
 Run (conda env "python": pymupdf, numpy, scipy, pandas, pillow):
     python Heffner_etal_2007_Figure4_extract.py
 """
+raise SystemExit("Historical threshold extractor is superseded by the reviewed frozen zone mask. Use Figure4.R to build and reference_tables/Figure4_mask_review.py to check; do not overwrite the capture with the old one-component rule.")
+
 import io, os, sys
 import numpy as np, pandas as pd, pymupdf
 from PIL import Image

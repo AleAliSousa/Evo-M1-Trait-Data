@@ -1,0 +1,43 @@
+{
+  "review_date": "2026-12-01",
+  "source_pdf": "Chugani_etal_1987/Chugani-1987-Positron emission to.pdf",
+  "source_sha256": "7c6c52c975f8fa10100771beeb5c493453be2a5c442c4394f8294c4c1f9acbff",
+  "source_pdf_page": 6,
+  "native_dimensions": [
+    2400,
+    3449
+  ],
+  "fresh_extraction_pixel_match": true,
+  "calibration": {
+    "B": {
+      "x_zero": 632,
+      "y_zero": 2065,
+      "y_72": 1266,
+      "px_per_year": 67.131
+    },
+    "C": {
+      "x_zero": 637,
+      "y_zero": 2987,
+      "y_72": 2191,
+      "px_per_year": 66.863
+    }
+  },
+  "new_glyphs": 10,
+  "series_reclassifications": 4,
+  "provisional_slot_only_repairs": 24,
+  "old_measured_coordinates_and_uptakes_preserved": 232,
+  "output_rows": 242,
+  "panel_counts": {
+    "B": 110,
+    "C": 83,
+    "D": 49
+  },
+  "coverage_age_labels_corrected": 104,
+  "coverage_invalid_rows_excluded": [
+    "continued table heading",
+    "repeated column heading"
+  ],
+  "remaining_cohort_cells": 47,
+  "reading_limits": "Visible corners, semicircles, ring interiors and triangle bases only; partial-edge readings approximately +/-2px. Ambiguous middle B7.2 square and dense infant possibilities remain unmeasured.",
+  "human_visual_signoff": "pending"
+}

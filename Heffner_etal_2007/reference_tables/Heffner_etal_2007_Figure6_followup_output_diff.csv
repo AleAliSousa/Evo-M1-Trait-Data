@@ -1,0 +1,5 @@
+change_type,observation,column,before,after
+cell_change,3,source,"Heffner et al. (2001a), as plotted in Heffner et al. (2007) Fig. 6","Heffner et al. (2001a), PDF p.8 / printed418: 34 deg explicitly stated; secondary comparison in 2007 Figure6"
+cell_change,4,source,"Heffner and Heffner (1992b), as plotted in Heffner et al. (2007) Fig. 6","Heffner et al. (1994), Sound localization in chinchillas I, DOI10.1016/0378-5955(94)90116-3, PDF p.6 / printed252 Results: 144 deg explicitly stated; 1992b citation was incomplete provenance"
+cell_change,5,source,"Heffner and Heffner (source not restated in this PDF), as plotted in Heffner et al. (2007) Fig. 6","Carried-forward 90.2 deg remains unverified as a 2007 source value. Heffner et al. (2026), DOI10.1007/s00359-026-01841-1, Table2 / PDF12 reports 90.5 deg; different publication, not substituted."
+cell_change,6,source,"Heffner and Heffner (source not restated in this PDF), as plotted in Heffner et al. (2007) Fig. 6","Heffner et al. (1999), PDF p.5 / printed301: 27 deg explicitly stated; secondary comparison in 2007 Figure6"

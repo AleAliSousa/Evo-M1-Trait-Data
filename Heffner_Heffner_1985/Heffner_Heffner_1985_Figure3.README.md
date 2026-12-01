@@ -9,3 +9,11 @@ Run from the repository root: `Rscript --vanilla Heffner_Heffner_1985/Heffner_He
 ## Additional assistant check
 
 Internal curve screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` compares the independently digitized mean glyph with the arithmetic mean of A/B at 14 frequencies. The largest difference is 2.7 dB at 64 kHz; inspect those source glyph centers before changing any value. This does not replace human signoff.
+
+## Source audit continuation (2026-11-30; Heffner_Heffner_1985_Figure3)
+
+Native source overlay reviewed all 59 A/B/mean/background-noise positions. At 64 kHz, the mean line ends below the shared A,B glyph: the 2.7-dB diagnostic compares different graphical anchors and does not establish a snapshot error. Printed curve is preserved.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

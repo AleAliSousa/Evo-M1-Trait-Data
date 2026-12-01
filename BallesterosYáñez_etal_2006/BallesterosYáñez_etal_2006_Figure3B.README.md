@@ -31,3 +31,11 @@ Rscript is not installed in this environment; repository audit → dry-run → b
 Run `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3B_replot.R` from the repository root. The standalone base-R script reads the item CSV and saves the adjacent `_replot.png`. It retains the M2, S2 and V2L/TeA series on the linear 10–190 µm and 0–25 spines-per-10-µm axes; line segments connect extracted points only. No error bars are printed in this panel. Missing distal observations are not plotted as zeros.
 
 Assistant compared the PNG and snapshot with source Figure 3B on printed p. 406/PDF p. 4. The early rise, midrange plateau, distal endpoints, and the documented V2L/TeA and M2 boundary corrections agree visually. Original click/calibration evidence for other points is absent, so exact point-by-point source fidelity remains open. No values changed. Human visual signoff remains pending.
+
+## Source audit continuation (2026-11-30; BallesterosYáñez_etal_2006_Figure3B)
+
+Read the 19 M2, 15 S2 and 14 V2L/TeA source positions, series endings and 10–190 µm / 0–25 scale against PDF p.4. Blank distal series cells are not zero.
+
+Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
+
+Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.

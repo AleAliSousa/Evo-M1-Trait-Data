@@ -67,7 +67,7 @@ assign <- read.csv(file.path(folder, "reference_tables", paste0(item_name, "_lab
                    stringsAsFactors = FALSE, encoding = "UTF-8")
 refs   <- read.csv(file.path(folder, "reference_tables", paste0(item_name, "_references.csv")),
                    stringsAsFactors = FALSE, encoding = "UTF-8")
-stopifnot(nrow(snap) == 62L, nrow(assign) == 21L, all(assign$marker_id %in% snap$marker_id),
+stopifnot(nrow(snap) == 70L, nrow(assign) == 21L, all(assign$marker_id %in% snap$marker_id),
           all(assign$label_as_printed %in% refs$ref_key))
 
 ## 3. CLEAN -------------------------------------------------------------
@@ -75,7 +75,7 @@ final.dataframe <- snap %>%
   left_join(assign, by = "marker_id") %>%
   mutate(has_ref = !is.na(label_as_printed) &
            label_as_printed %in% refs$ref_key[nzchar(refs$citation)]) %>%
-  transmute(marker_id, marker_type,
+  transmute(marker_id, marker_type, px_x, px_y, source_reading_basis,
             label_as_printed = ifelse(is.na(label_as_printed), "", label_as_printed),
             species_as_published = label_as_printed,
             Species = ifelse(nzchar(label_as_printed), resolve(label_as_printed), NA_character_),
@@ -86,7 +86,7 @@ final.dataframe <- snap %>%
             in_printed_correlation = ifelse(marker_type == "open triangle", "no (subterranean)", "yes"),
             source_ref_key = ifelse(has_ref, label_as_printed, ""),
             value_origin = "digitised_from_figure",
-            value_precision = "+/- 0.9% (calibration residual) + ~0.3% per pixel of marker centring",
+            value_precision = "up to0.9% tick-calibration residual; approx1–2 native pixels for crowded arcs (about0.5–0.6% per pixel)",
             data_role = "secondary") %>%
   arrange(functional_interaural_distance_us)
 
@@ -101,7 +101,7 @@ table_checks <- tibble::tribble(
   "Aj_us",        "A. jamaicensis functional interaural distance (us); Fig. 4 label: 96 us", gv("Aj", "functional_interaural_distance_us"), 96, 6,
   "Cp_us",        "C. perspicillata functional interaural distance (us); Fig. 4 label: 47 us", gv("Cp", "functional_interaural_distance_us"), 47, 3,
   "Ph_us",        "P. hastatus functional interaural distance (us); Fig. 4 label: 108 us", gv("Ph", "functional_interaural_distance_us"), 108, 6,
-  "n_resolved",   "markers resolved of the 70 plotted", nrow(final.dataframe), 62, 0,
+  "n_resolved",   "markers resolved of the 70 plotted", nrow(final.dataframe), 70, 0,
   "n_labelled",   "resolved markers carrying a printed label", sum(nzchar(final.dataframe$label_as_printed)), 21, 0) %>%
   mutate(difference = observed - printed,
          status = ifelse(abs(difference) <= tolerance, "pass", "mismatch"))

@@ -1,40 +1,15 @@
-# Kochiyama_etal_2018_Figure3
+# Kochiyama_etal_2018_Figure3 — inactive historical composite
 
-**Audit correction (2026-11-28):** This README's older file table is stale. `Kochiyama_etal_2018_Figure3_snapshot.csv` is an inactive composite of the plotted Figure 3A and 3B digitizations, not the legend transcription. Its A rows equal `Kochiyama_etal_2018_Figure3A_snapshot.csv` and its B rows equal `Kochiyama_etal_2018_Figure3B_snapshot.csv`; no `Figure3.R` or `Figure3.csv` exists. The active plotted items are Figure3A and Figure3B. The printed legend is stored separately as `Kochiyama_etal_2018_Figure3legend_snapshot.csv` and built by `Kochiyama_etal_2018_Figure3legend.R`. Source comparison and replots should use those live items; this composite is excluded from the figure audit denominator. Human visual signoff remains pending.
+Source: Kochiyama et al. (2018), *Reconstructing the Neanderthal brain using computational anatomy*, *Scientific Reports* 8:6296, Figure 3, PDF p. 4, https://doi.org/10.1038/s41598-018-24331-0.
 
-## Source
+`Kochiyama_etal_2018_Figure3_snapshot.csv` is an older combined transcription of panels 3a and 3b. It is retained as extraction history, but no active reader or item CSV uses it. There is no `Kochiyama_etal_2018_Figure3.R` or `Kochiyama_etal_2018_Figure3.csv`. Do not use the composite as a source of current figure measurements or count it as a separate active figure item.
 
-PDF: `Kochiyama-2018-Reconstructing the Neanderthal.pdf`
+| Current item | Source content | Active files |
+| --- | --- | --- |
+| `Figure3A` | Thirteen relative-volume panels, three groups (NT, EH, MH), with extracted upper SD endpoints | `Kochiyama_etal_2018_Figure3A_snapshot.csv`, `.R`, `.csv`, `_replot.R`, `_replot.png`, and its item README |
+| `Figure3B` | Left and right absolute cerebellar bars (cc) for Ce A and Ce P, with extracted upper SD endpoints | `Kochiyama_etal_2018_Figure3B_snapshot.csv`, `.R`, `.csv`, `_replot.R`, `_replot.png`, and its item README |
+| `Figure3legend` | Printed caption values: MH regional means and SDs, abbreviations, and ANOVA results | `Kochiyama_etal_2018_Figure3legend_snapshot.csv`, `.R`, and `.csv` |
 
-Paper: Kochiyama, T., Tanabe, H. C., Sawada, R., Kondo, O., Amano, H., Suzuki, H., Homma, S., Ogihara, N., et al. (2018). *Reconstructing the Neanderthal brain using computational anatomy.* Scientific Reports, 8, 6296. https://doi.org/10.1038/s41598-018-24331-0
+The historical composite's 13 panel-3a rows have the same four mean fields as the active Figure3A snapshot, but omit the later extracted SD endpoints. Its six panel-3b rows have **11 of 12 bar means that differ** from the corrected active Figure3B snapshot, and also omit the SD endpoints. In particular, the older composite must not overwrite the active Figure3B values. The Figure3legend snapshot is the separate caption transcription; the composite is not legend data.
 
-Figure: **Figure 3. Comparisons of the relative volumes of the parcellated brain regions among NT, EH and MH.**
-
-> **Citation / naming note.** The task brief cited the 2018 book chapter (Kochiyama et al., in *Digital Endocasts*, Springer) and the token `Kochiyama_etal_2019`. However, the repo registry (`__ReadMe.xlsx`), the existing folder, and the PDF all correspond to the **Scientific Reports 2018** paper (DOI 10.1038/s41598-018-24331-0), which is the source that contains "Figure 3 ... relative volumes of the parcellated brain regions among NT, EH and MH" with the data in the legend. This dataset was therefore built as **`Kochiyama_etal_2018_Figure3`** to match the registry (so the DOI-encoded TSV lookup resolves). NT = Neanderthal, EH = early Homo sapiens, MH = modern Homo sapiens.
-
-## What the figure reports
-
-The numeric data are printed in the **figure legend**: the mean (± s.d.) MH (modern human) volumes of the **13 parcellated brain regions** in cc, plus the ANOVA F/p for the four regions with a significant relative-volume difference among the three groups (Pa SI, Oc SM, Ce V, Ce P; df = 2,1190, Bonferroni p < 0.003). Panel (a) shows the NT/EH/MH relative-volume bars, but the NT and EH values are **not** given numerically in the text and are not transcribed (they would require figure digitization). Panel (b) shows absolute Ce A / Ce P volumes by hemisphere and group as bars — also not numerically in the text.
-
-## Files
-
-| Path | Role |
-|---|---|
-| `Kochiyama_etal_2018_Figure3_snapshot.csv` | Faithful capture of the legend data (caption + 13 region rows: MH mean/sd cc, ANOVA F/p). Source of truth. |
-| `Kochiyama_etal_2018_Figure3.R` | Preparation: snapshot -> CSV (+ DOI-named TSV). Maps region codes to canonical structure/subregion (from the legend key) and converts cc -> mm3. |
-| `Kochiyama_etal_2018_Figure3.csv` | Analysis-ready data, 13 rows (one per region). "use this". |
-| `reference_tables/Kochiyama_etal_2018_Figure3_definitions.csv` | Data dictionary. |
-
-No `comparison/` folder: there is no independent curated copy of this figure's data to audit against (allowed by the pipeline — comparison is only required when such a source exists).
-
-## Units & conversions
-
-Region volumes are printed in **cc (cm³)**. The analysis CSV keeps the printed cc values (`MH_mean_Vol.cc`, `MH_sd_Vol.cc`) and adds project-unit columns in **mm³** (`× 1000`).
-
-## Sample sizes
-
-Reconstructions used 1,185 living-human MR brains and eight fossil endocasts (four NT: Amud 1, La Chapelle-aux-Saints 1, La Ferrassie 1, Forbes' Quarry 1; four early H. sapiens: Qafzeh 9, Skhul 5, Mladeč 1, Cro-Magnon 1). The MH means are over n = 1185 (consistent with the ANOVA within-group df of 1190 for three groups of 1185 / 4 / 4).
-
-## Data role
-
-`primary` for the reconstructed MH region volumes (Kochiyama et al.'s own measurements), but note they are **computationally reconstructed** modern-human region volumes for a single species; add to a merge only deliberately. ANOVA columns are `secondary` (test statistics).
+**Assistant audit, 2026-11-30:** Compared the historical and active snapshot cells and inspected Figure 3 on PDF p. 4. This correction changes documentation and the audit ledger only; no figure measurement, reader, or replot was changed. See the Figure3A and Figure3B item READMEs and the paper overview README for source checks, run commands, and omissions. Human source/snapshot visual signoff remains pending for each active item.

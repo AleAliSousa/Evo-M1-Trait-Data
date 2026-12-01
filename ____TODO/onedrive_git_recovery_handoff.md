@@ -21,6 +21,15 @@ older Terborgh intermediate table, a vocabulary candidate table superseded
 by the reviewed mapping, and a registry alias helper whose second input
 report is missing and which has not been run on the current workbook.
 
+After the 30 workbooks were restored to HEAD, OneDrive immediately rewrote
+package metadata in 27 `.xlsx` files. A second pass found the same sheets,
+dimensions, parsed cells, and formulas as HEAD in all 27. Their changed ZIP
+parts were Office document properties, content type/relationship declarations,
+and `customXml` payloads. The set stayed stable across six status checks.
+Exact copies of these post-restore binaries were saved with SHA-256 manifest at
+`<external backup drive>/EvoM1_post_restore_metadata_2026-11-30` before their
+metadata-only Git commit. The two `.xls` files did not recur.
+
 The historical notes below describe the state before this review. Retain the
 external recovery copies until they are no longer needed.
 

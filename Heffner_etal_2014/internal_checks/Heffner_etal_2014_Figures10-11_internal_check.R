@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Heffner_etal_2014_Figures10-11_internal_check.R -- cross-item internal check (build HOWTO 7b)
 ##
 ## Heffner, R. S., Koay, G., & Heffner, H. E. (2014). Hearing in alpacas (Vicugna pacos):
@@ -41,8 +51,8 @@ invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 suppressPackageStartupMessages({ library(tidyverse) })
 
 ## 2. LOAD (own snapshot + sibling snapshot, read only) ------------------
-snap <- read.csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
-f9   <- read.csv(sibling_csv,  comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
+snap <- figure_read_csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
+f9   <- figure_read_csv(sibling_csv,  comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
 stopifnot(nrow(snap) == 48L, nrow(f9) == 34L)
 
 ## 3. CHECKS ---------------------------------------------------------

@@ -59,3 +59,17 @@ Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry
 The three source SMA whisker tips lie at y=554, 538 and 548, in stem columns398,416 and433. The previous endpoint rows546,533 and541 fell above the visible ink. Corrected the frozen pixel-readings reference and snapshot; approximate upper endpoints change41→36,49→46 and44→40 µA, and corresponding SEM lengths9→4,8→5 and8→4 µA. All20 mean values remain unchanged. The three unreadable M1 SEMs remain blank.
 
 Ran `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21.R` and `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21_replot.R`; inspected the new PNG against the original crop. Source hatching is simplified; the three M1 uncertainties and neighboring Figure22 remain omitted. The corrected SMA stems now follow the native source. `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21_snapshot.R` then verified that the corrected frozen coordinate table reproduces the snapshot byte for byte without replacing it. Full six-cell output diff: `reference_tables/Wu_etal_2000_Figure21_source_audit_output_diff.csv`. Human signoff remains pending.
+
+## Common figure-matrix layout (2026-12-01)
+
+The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+Commands: `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21.R`; `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
+
+```text
+"Figure 21","Stimulation thresholds by cortical area and evoked movement category; mean and SEM digitized from 300-dpi source image","","","","","","","",""
+```

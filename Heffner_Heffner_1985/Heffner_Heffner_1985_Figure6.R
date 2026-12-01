@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Heffner_Heffner_1985_Figure6.R -- frozen figure digitisation -> analysis CSV + public TSV
 ##
 ## Heffner, R. S., & Heffner, H. E. (1985). Hearing in Mammals: The Least
@@ -53,7 +63,7 @@ library(readxl)
 
 ## SPECIES KEY (collection-scoped: _keys/General/species_key.csv)
 key_file <- file.path(base, "_keys", "General", "species_key.csv")
-key <- read.csv(key_file, stringsAsFactors = FALSE, encoding = "UTF-8")
+key <- figure_read_csv(key_file, stringsAsFactors = FALSE, encoding = "UTF-8")
 key <- key[trimws(key$source_publication) == basename(folder), , drop = FALSE]
 if (nrow(key) == 0L)
   stop("No species_key rows for source_publication == '", basename(folder),
@@ -67,9 +77,9 @@ resolve <- function(x) {
 }
 
 ## 2. LOAD ----------------------------------------------------------
-snap  <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE, encoding = "UTF-8")
-refs  <- read.csv(refs_csv, stringsAsFactors = FALSE, encoding = "UTF-8")
-trace <- read.csv(trace_csv, stringsAsFactors = FALSE, encoding = "UTF-8")
+snap  <- figure_read_csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE, encoding = "UTF-8")
+refs  <- figure_read_csv(refs_csv, stringsAsFactors = FALSE, encoding = "UTF-8")
+trace <- figure_read_csv(trace_csv, stringsAsFactors = FALSE, encoding = "UTF-8")
 stopifnot(nrow(snap) == 31L, !anyDuplicated(snap$label_as_printed))
 names(snap)[names(snap) == "legend_name_as_printed (Fig. 5 legend)"] <- "legend_name"
 
@@ -146,3 +156,6 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
               sep = "\t", row.names = FALSE, na = "", fileEncoding = "UTF-8")
 } else warning("__Public not mounted; TSV not written -- copy later")
 cat("Built", item_name, ":", nrow(final.dataframe), "rows x", ncol(final.dataframe), "cols\n")
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Heffner_Heffner_1985_Figure6")

@@ -6,6 +6,11 @@ pdfimages on PATH. Optional
 Ink proximity is deliberately NOT a test of marker identity or completeness.
 The CSV records that limitation rather than promoting a source audit to passed.
 """
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"_helpers"))
+from figure_matrix_format import legacy_text
+
 import argparse
 import csv
 import hashlib
@@ -21,12 +26,12 @@ from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "____TODO/figure_source_geometry_checks.csv"
-AUDITED_INPUTS = set()
+AUDITED_INPUTS = {ROOT/'_keys/figure_matrix_layout.json', ROOT/'_helpers/figure_matrix_format.py', ROOT/'_helpers/figure_matrix_format.R'}
 
 
 def table(path):
     AUDITED_INPUTS.add(path.resolve())
-    lines = [s for s in path.read_text(encoding="utf-8-sig").splitlines()
+    lines = [s for s in legacy_text(path).splitlines()
              if s and not s.startswith("#")]
     # Some historical snapshots precede the header with a prose CSV row.
     starts = ("Site,Category,", "Site,Month,", "Species label,", '"source_order",')

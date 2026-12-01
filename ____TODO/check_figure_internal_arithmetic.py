@@ -5,7 +5,12 @@ This reads existing item outputs only. It does not digitize, refit, merge, or
 alter a snapshot. Tolerances reflect printed/digitized precision, not signoff.
 """
 
+from pathlib import Path
 import csv
+import io
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"_helpers"))
+from figure_matrix_format import legacy_text
 import math
 from collections import defaultdict
 from pathlib import Path
@@ -18,8 +23,7 @@ def rows(item):
     path = root / item.split("_Figure")[0] / f"{item}.csv"
     # Names such as Figure1(a) and figures with alternate paper stems are not
     # needed by this targeted arithmetic screen.
-    with path.open(newline="") as handle:
-        return list(csv.DictReader(handle))
+    return list(csv.DictReader(io.StringIO(legacy_text(path))))
 
 
 def record(items, check, n, max_difference, unit, result, caveat):

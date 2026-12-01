@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## 0. PATHS ---------------------------------------------------------------
 
 ## ---- paths: self-contained (Rscript or RStudio; full repo or lone folder) ----
@@ -44,7 +54,7 @@ public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 # directly — do NOT skip a line. (An earlier snapshot carried a title row above the header, so
 # this used skip = 1; the current snapshot starts at the header, and skipping it would promote
 # the first data row to column names, e.g. a "Gorilla beringei" / "1.0...16" garbage header.)
-raw <- read_csv(snapshot_csv, col_names = TRUE, show_col_types = FALSE) %>%
+raw <- figure_readr_csv(snapshot_csv, col_names = TRUE, show_col_types = FALSE) %>%
   select(where(~ !all(is.na(.x))))
 if (!"Species" %in% names(raw))
   stop("Barks_etal_2014_Fig4A: expected a 'Species' column header on line 1 of the snapshot; got: ",
@@ -75,3 +85,6 @@ write.table(
   sep = "\t",
   row.names = FALSE
 )
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Barks_etal_2014_Fig4A")

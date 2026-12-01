@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Koay_etal_1998_b_Figure9.R -- frozen figure digitisation -> analysis CSV + public TSV
 ##
 ## Koay, G., Kearns, D., Heffner, H. E., & Heffner, R. S. (1998). Passive sound-localization
@@ -40,9 +50,9 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
-key  <- read.csv(key_csv,      stringsAsFactors = FALSE, colClasses = "character")
-refs <- read.csv(refs_csv,     stringsAsFactors = FALSE, colClasses = "character")
+snap <- figure_read_csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
+key  <- figure_read_csv(key_csv,      stringsAsFactors = FALSE, colClasses = "character")
+refs <- figure_read_csv(refs_csv,     stringsAsFactors = FALSE, colClasses = "character")
 stopifnot(nrow(snap) == 24, nrow(key) == 24, setequal(snap$caption_key_label, key$caption_key_label))
 
 ## 3. JOIN + CLEAN ---------------------------------------------------
@@ -75,3 +85,6 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
 ## 5. COMPARISON -----------------------------------------------------
 ## None. The README records the agreement with Heffner et al. (1994) Table 1 and with
 ## Figure 8 of this same paper, including the one place they disagree (label 20, ferret).
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Koay_etal_1998_b_Figure9")

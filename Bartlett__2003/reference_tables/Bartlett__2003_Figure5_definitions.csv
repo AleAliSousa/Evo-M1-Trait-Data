@@ -10,3 +10,5 @@
 "Groom_time.pct_raw","Verbatim source cell","","","","info","","Bartlett__2003_Figure5","",""
 "source_item","Source metadata","","","","info","","Bartlett__2003_Figure5","",""
 "data_role","Source metadata","","","","info","","Bartlett__2003_Figure5","",""
+"record_id","Formatting row identifier in retained item order; not a patient, specimen or taxon identity.","","","","info","","Bartlett__2003_Figure5","Common figure-matrix layout; see _keys/README_figure_matrix_format.md.",""
+"row_type","Record role. Data denotes an extracted data record; source-specific role fields remain authoritative.","","","","info","","Bartlett__2003_Figure5","Common figure-matrix layout; see _keys/README_figure_matrix_format.md.",""

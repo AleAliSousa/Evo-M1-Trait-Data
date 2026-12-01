@@ -1,10 +1,13 @@
 """Compare Figure 3 layer thickness/total with its separately digitized proportions."""
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"_helpers"))
+from figure_matrix_format import dict_reader as figure_dict_reader
 import csv
 
 folder = Path(__file__).resolve().parents[1]
 with (folder / 'Hutsler_etal_2005_Figure3.csv').open(newline='') as f:
-    data = list(csv.DictReader(f))
+    data = list(figure_dict_reader(f))
 rows = []
 for row in data:
     total = float(row['total_cortical_thickness_um'])

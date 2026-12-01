@@ -1,7 +1,7 @@
-"source_order"	"Species"	"n_subjects"	"behavior_as_published"	"adjusted_frequency_difference_score"	"unit"	"significant_p_lt_0.05"	"extraction"	"source_page"
-1	"Pan paniscus"	9	"Touch Mouth"	2.5	"adjusted frequency score per subject; mirror-on minus mirror-off"	TRUE	"approximate from plotted bar; 170-dpi PDF render"	274
-2	"Pan paniscus"	9	"Touch Face"	2.2	"adjusted frequency score per subject; mirror-on minus mirror-off"	TRUE	"approximate from plotted bar; 170-dpi PDF render"	274
-3	"Pan paniscus"	9	"Touch Body"	1.4	"adjusted frequency score per subject; mirror-on minus mirror-off"	FALSE	"approximate from plotted bar; 170-dpi PDF render"	274
-4	"Pan paniscus"	9	"Contingent Action"	2.2	"adjusted frequency score per subject; mirror-on minus mirror-off"	TRUE	"approximate from plotted bar; 170-dpi PDF render"	274
-5	"Pan paniscus"	9	"Inactive Looking"	13.7	"adjusted frequency score per subject; mirror-on minus mirror-off"	TRUE	"approximate from plotted bar; 170-dpi PDF render"	274
-6	"Pan paniscus"	9	"Inactive Not Looking"	7.2	"adjusted frequency score per subject; mirror-on minus mirror-off"	FALSE	"approximate from plotted bar; 170-dpi PDF render"	274
+"record_id"	"row_type"	"source_order"	"Species"	"n_subjects"	"behavior_as_published"	"adjusted_frequency_difference_score"	"unit"	"significant_p_lt_0.05"	"extraction"	"source_page"
+"r0001"	"data"	"1"	"Pan paniscus"	"9"	"Touch Mouth"	"2.5"	"adjusted frequency score per subject; mirror-on minus mirror-off"	"TRUE"	"approximate from plotted bar; 170-dpi PDF render"	"274"
+"r0002"	"data"	"2"	"Pan paniscus"	"9"	"Touch Face"	"2.2"	"adjusted frequency score per subject; mirror-on minus mirror-off"	"TRUE"	"approximate from plotted bar; 170-dpi PDF render"	"274"
+"r0003"	"data"	"3"	"Pan paniscus"	"9"	"Touch Body"	"1.4"	"adjusted frequency score per subject; mirror-on minus mirror-off"	"FALSE"	"approximate from plotted bar; 170-dpi PDF render"	"274"
+"r0004"	"data"	"4"	"Pan paniscus"	"9"	"Contingent Action"	"2.2"	"adjusted frequency score per subject; mirror-on minus mirror-off"	"TRUE"	"approximate from plotted bar; 170-dpi PDF render"	"274"
+"r0005"	"data"	"5"	"Pan paniscus"	"9"	"Inactive Looking"	"13.7"	"adjusted frequency score per subject; mirror-on minus mirror-off"	"TRUE"	"approximate from plotted bar; 170-dpi PDF render"	"274"
+"r0006"	"data"	"6"	"Pan paniscus"	"9"	"Inactive Not Looking"	"7.2"	"adjusted frequency score per subject; mirror-on minus mirror-off"	"FALSE"	"approximate from plotted bar; 170-dpi PDF render"	"274"

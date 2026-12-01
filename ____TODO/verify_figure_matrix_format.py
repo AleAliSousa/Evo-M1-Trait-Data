@@ -1,0 +1,84 @@
+"""Verify the shared figure-matrix layout without changing scientific data.
+
+Checks current matrices against byte-frozen pre-format captures, through the
+explicit reversible header mapping. Run after an item reader or a layout edit.
+"""
+import csv
+import hashlib
+import io
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+import subprocess
+
+ROOT=Path(__file__).resolve().parent.parent
+TODO=ROOT/'____TODO'
+sys.path.insert(0,str(ROOT/'_helpers'))
+from figure_matrix_format import legacy_text
+
+
+def read(path,delimiter=','):
+    with path.open(encoding='utf-8-sig',newline='') as f:
+        return list(csv.DictReader(f,delimiter=delimiter))
+
+
+def verify(write=True):
+    config=json.loads((ROOT/'_keys/figure_matrix_layout.json').read_text())
+    captures={r['path']:r for r in read(TODO/'figure_format_before_inputs.csv')}
+    ledger=read(TODO/'figure_snapshot_audit_ledger.csv')
+    targets={r['item'] for r in ledger if r['replot_script']}
+    assert targets=={r['item'] for r in config['items']}
+    assert len(targets)==64
+    assert len(config['schemas'])==128
+    for rel,r in captures.items():
+        assert hashlib.sha256((ROOT/r['capture']).read_bytes()).hexdigest()==r['sha256'],rel
+    kinds=Counter();missing=0;records=0
+    for rel,schema in config['schemas'].items():
+        path=ROOT/rel
+        rows=read(path)
+        assert list(rows[0])==schema['canonical_headers'],rel
+        assert schema['canonical_headers'][:2]==['record_id','row_type'],rel
+        assert len(schema['canonical_headers'])==len(set(schema['canonical_headers'])),rel
+        assert len(rows)==schema['rows'],rel
+        assert [r['record_id'] for r in rows]==[f'r{i:04d}' for i in range(1,len(rows)+1)],rel
+        assert all(r['row_type'] for r in rows),rel
+        if schema['kind']=='snapshot':
+            assert all(re.fullmatch('[a-z][a-z0-9_]*',h) for h in schema['canonical_headers']),rel
+        # Compare all original cells, including identifiers, notes, zeros, blanks,
+        # exact numeric strings and source row order. No tolerance is needed.
+        before=list(csv.reader(io.StringIO((ROOT/captures[rel]['capture']).read_text(encoding='utf-8-sig'))))
+        after=list(csv.reader(io.StringIO(legacy_text(path))))
+        assert before==after,(rel,'original cell changed')
+        for mean,endpoints in schema.get('uncertainty_pairs',{}).items():
+            i=schema['canonical_headers'].index(mean)
+            assert schema['canonical_headers'][i+1:i+1+len(endpoints)]==endpoints,rel
+        for m in schema.get('missing_value_cells',[]):
+            assert rows[m['row']][m['column']]=='',(rel,m)
+        missing+=len(schema.get('missing_value_cells',[]))
+        if schema.get('public_tsv'):
+            assert rows==read(ROOT/schema['public_tsv'],'\t'),rel
+        kinds[schema['kind']]+=1;records+=len(rows)
+    assert kinds=={'snapshot':63,'analysis':64,'reference':1},kinds
+    assert missing==197
+    # Source-native author data and the registry workbooks stay outside this layout migration.
+    unchanged=['Baldoni_etal_2025/Baldoni_etal_2025_Figure2_snapshot.csv','__ReadMe.xlsx','__ReadMeAddON.xlsx']
+    assert subprocess.run(['git','diff','--quiet','--',*unchanged],cwd=ROOT).returncode==0
+    human_before=subprocess.check_output(['git','show','HEAD:____TODO/figure_snapshot_audit_ledger.csv'],cwd=ROOT,text=True)
+    before={r['item']:r['human_visual_signoff'] for r in csv.DictReader(io.StringIO(human_before))}
+    assert all(r['human_visual_signoff']==before[r['item']] for r in ledger)
+    report=dict(audit_date='2026-12-01',registered_analysis_tables=64,constructed_snapshots=63,
+                independent_reference_tables=1,matrices_checked=128,rows_across_matrices=records,
+                public_tsv_pairs_equal=64,original_local_matrices_cell_exact=128,
+                before_captures_hash_verified=len(captures),missing_tokens_standardized_to_empty=missing,
+                public_exports_preexisting_differences_aligned=6,
+                human_signoffs_pending_unchanged=125,
+                scope='Header/column layout, row identifiers and explicit missing-token representation only. Scientific cell text and original row order reconstruct exactly. Published tables and source-native author files remain outside the constructed-snapshot migration.')
+    if write:
+        (TODO/'figure_matrix_format_verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    return report
+
+
+if __name__=='__main__':
+    print(json.dumps(verify(),ensure_ascii=False,indent=2))

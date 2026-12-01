@@ -5,13 +5,16 @@ Run from the repository root: python3 Heffner_Heffner_1985/reference_tables/chec
 
 import csv
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"_helpers"))
+from figure_matrix_format import dict_reader as figure_dict_reader
 
 
 folder = Path(__file__).resolve().parents[1]
 with (folder / "Heffner_Heffner_1985_Figure6.csv").open(newline="") as handle:
-    figure = list(csv.DictReader(handle))
+    figure = list(figure_dict_reader(handle))
 with (folder / "Heffner_Heffner_1985_ResultsText.csv").open(newline="") as handle:
-    text = next(csv.DictReader(handle))
+    text = next(figure_dict_reader(handle))
 
 comparisons = (
     ("audible_freq_low_60dB_khz", "audible_freq_low_60dBSPL_khz"),

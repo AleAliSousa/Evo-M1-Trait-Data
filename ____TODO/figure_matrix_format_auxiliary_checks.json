@@ -1,0 +1,16 @@
+{
+  "readonly_R": [
+    "Huttenlocher__1979/internal_checks/Huttenlocher__1979_Figure5_internal_check.R",
+    "Heffner_etal_2014/internal_checks/Heffner_etal_2014_Figures10-11_internal_check.R",
+    "Hevner_etal_1995/internal_checks/Hevner_etal_1995_Text_internal_check.R"
+  ],
+  "readonly_Python": [
+    "Heffner_Heffner_1985/reference_tables/check_figure6_against_results.py",
+    "Heffner_etal_2003/reference_tables/check_figures4_5_against_results.py",
+    "Kochiyama_etal_2018/Kochiyama_etal_2018_internal_check.py",
+    "ClippertonAllen_etal_2019/reference_tables/ClippertonAllen_etal_2019_Figure1_crosscheck.py",
+    "Hutsler_etal_2005/reference_tables/Hutsler_etal_2005_Figure3_layer_crosscheck.py",
+    "Heffner_etal_2007/reference_tables/Heffner_etal_2007_Figure4_mask_review.py"
+  ],
+  "protected_assignment_reader": "Heffner_etal_2020/Heffner_etal_2020_Figure3_assign.py"
+}

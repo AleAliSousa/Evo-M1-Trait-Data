@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Wenstrup__1984_Figure8.R -- frozen figure digitisation -> analysis CSV + public TSV
 ##
 ## Wenstrup, J. J. (1984). Auditory sensitivity in the fish-catching bat, Noctilio
@@ -40,8 +50,8 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
-refs <- read.csv(refs_csv,     stringsAsFactors = FALSE, colClasses = "character")
+snap <- figure_read_csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
+refs <- figure_read_csv(refs_csv,     stringsAsFactors = FALSE, colClasses = "character")
 stopifnot(nrow(snap) == 64, length(unique(snap$panel_label_as_printed)) == 3)
 
 ## 3. CLEAN ----------------------------------------------------------
@@ -80,3 +90,6 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
 ## None. The README records the check against this paper's own Results text for NL 21 and
 ## against the existing erratum Wenstrup__1984-E001 (CF band 56-59 kHz), which Figure 8
 ## neither contradicts nor extends.
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Wenstrup__1984_Figure8")

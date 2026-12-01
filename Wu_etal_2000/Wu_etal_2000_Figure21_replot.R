@@ -1,9 +1,19 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Visual shape check; reads only the built item CSV, never hardcodes measurements.
 a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
 if(!length(a))stop('Run with Rscript.')
 folder <- dirname(normalizePath(sub('^--file=','',a[1])))
 item_name <- tools::file_path_sans_ext(basename(sub('_replot[.]R$','.R',sub('^--file=','',a[1]))))
-d <- utils::read.csv(file.path(folder,paste0(item_name,'.csv')),check.names=FALSE)
+d <- figure_read_csv(file.path(folder,paste0(item_name,'.csv')),check.names=FALSE)
 stopifnot(nrow(d)==20L,identical(d$source_order,seq_len(20L)))
 areas <- unique(d$area_as_published)
 colors <- c('gray55','gray75','gray30','white','gray90')

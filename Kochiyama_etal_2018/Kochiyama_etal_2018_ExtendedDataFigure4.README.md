@@ -41,3 +41,17 @@ Reassembled the original two1297×440 raster strips at their printed origins; ch
 Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
 
 Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+
+## Common figure-matrix layout (2026-12-01)
+
+The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+Commands: `Rscript --vanilla Kochiyama_etal_2018/Kochiyama_etal_2018_ExtendedDataFigure4.R`; `Rscript --vanilla Kochiyama_etal_2018/Kochiyama_etal_2018_ExtendedDataFigure4_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
+
+```text
+Extended Data Figure 4: relative volumes among NT/EH/MH assuming within-NT/EH variation equals MH's (4x1185 individual-brain reconstruction). MH=1.0. Means close to Figure 3; SDs much larger. Figure-digitized estimates (+/-0.02).
+```

@@ -1,10 +1,20 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 # Visual check of the extracted Fig. 31 A-C bars. D and E are scatter
 # displays of the same regional values and were not separately extracted.
 a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
 if (length(a) != 1L) stop("Run with Rscript")
 folder <- dirname(normalizePath(sub("^--file=", "", a)))
 item_name <- sub("_replot\\.R$", "", basename(sub("^--file=", "", a)))
-d <- read.csv(file.path(folder, paste0(item_name, ".csv")),
+d <- figure_read_csv(file.path(folder, paste0(item_name, ".csv")),
               check.names = FALSE, fileEncoding = "UTF-8")
 stopifnot(identical(unique(d$panel), c("A", "B", "C")))
 regions <- d$region_as_printed[d$panel == "A"]

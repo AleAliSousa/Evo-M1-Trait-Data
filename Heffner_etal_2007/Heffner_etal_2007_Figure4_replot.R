@@ -1,8 +1,18 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 # Replot the frozen contour geometry carried in the item CSV. No segmentation rerun.
 a <- grep('^--file=', commandArgs(FALSE), value=TRUE)
 folder <- dirname(normalizePath(sub('^--file=', '', a[1])))
 item <- 'Heffner_etal_2007_Figure4'
-d <- read.csv(file.path(folder, paste0(item, '.csv')), check.names=FALSE)
+d <- figure_read_csv(file.path(folder, paste0(item, '.csv')), check.names=FALSE)
 loops <- function(s, scale) {
   parts <- lapply(strsplit(s, '|', fixed=TRUE)[[1]], function(loop) {
     pts <- do.call(rbind, lapply(strsplit(loop, ';', fixed=TRUE)[[1]], function(x)

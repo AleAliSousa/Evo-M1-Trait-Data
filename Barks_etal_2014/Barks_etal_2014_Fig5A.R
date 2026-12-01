@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## 0. PATHS ---------------------------------------------------------------
 
 ## ---- paths: self-contained (Rscript or RStudio; full repo or lone folder) ----
@@ -40,7 +50,7 @@ public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 ## 1. LOAD SNAPSHOT AND SET HEADERS ---------------------------------------
 
 
-raw <- read_csv(snapshot_csv)
+raw <- figure_readr_csv(snapshot_csv)
 
 ## 2. SAVE ---------------------------------------------------------------
 
@@ -67,3 +77,6 @@ write.table(
   sep = "\t",
   row.names = FALSE
 )
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Barks_etal_2014_Fig5A")

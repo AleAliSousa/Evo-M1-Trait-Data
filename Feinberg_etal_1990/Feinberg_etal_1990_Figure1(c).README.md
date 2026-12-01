@@ -184,3 +184,22 @@ Inspected source-image crops at all 28 recorded open-circle centers and confirme
 Still unresolved: One of29 source markers remains superimposed and cannot be independently centered. Obtain a clearer original or author coordinates for the overlapping29th open circle; do not add an inferred datum. Human visual signoff pending.
 
 Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+
+## Common figure-matrix layout (2026-12-01)
+
+The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+Commands: `Rscript --vanilla Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).R`; `Rscript --vanilla Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c)_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
+
+```text
+# Feinberg_etal_1990 FIG. 1(c) constructed snapshot -- pixel digitisation of the embedded page bitmap (1890 x 2850 px, 8-bit grey), PDF p. 4.
+# SECONDARY DATA: the plotted observations are Chugani et al. (1987), frontal cortex.
+# abscissa: ticks at px [308, 390, 473, 557, 640, 722, 803, 886] -> [0, 5, 10, 15, 20, 25, 30, 35] years (linear, max residual 0.079).
+# ordinate: label centres at rows [1373.5, 1534.5, 1695.8, 1855.5, 2017.5] -> [100, 80, 60, 40, 20] umol min^-1 100 g^-1 (linear, max residual 0.093).
+# the panel plots 29 points (Table 2, N); 28 were individually resolved.
+# A fitted-curve false detection removed; one missed ring recovered; crowded-ring center corrected.28 distinct visible rings; model N29 does not supply an unprinted coordinate.
+```

@@ -13,6 +13,10 @@ digitisation: agreement within a few percent confirms the assignment, a large
 disagreement flags it for visual checking (reported, never silently accepted).
 """
 import pdfplumber, csv, os, math
+from pathlib import Path
+import io,sys
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"_helpers"))
+from figure_matrix_format import dict_reader as figure_dict_reader
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -81,10 +85,10 @@ def main():
     # The source audit corrected omitted rectangle markers and source-visible labels.
     # Keep the curated assignment table; this legacy nearest-label heuristic cannot replace it.
     with open(OUT, newline="", encoding="utf-8") as existing:
-        if "source_audit_note" in (csv.DictReader(existing).fieldnames or []):
+        if "source_audit_note" in (figure_dict_reader(existing).fieldnames or []):
             print("Curated source-audit assignments retained; automatic reassignment skipped.")
             return
-    markers = list(csv.DictReader(open(SNAP, newline="", encoding="utf-8")))
+    markers = list(figure_dict_reader(open(SNAP, newline="", encoding="utf-8")))
     with pdfplumber.open(PDF) as pdf:
         page = pdf.pages[PAGE]
         labels = label_blocks(page)
@@ -154,7 +158,7 @@ def main():
     # ---- validation against Koay et al 1998 Figure 6 (independent digitisation)
     koay = {}
     if os.path.exists(KOAY):
-        for k in csv.DictReader(open(KOAY, newline="", encoding="utf-8")):
+        for k in figure_dict_reader(open(KOAY, newline="", encoding="utf-8")):
             if k["functional_interaural_distance_us"]:
                 koay[k["Species_Koay1998"].lower()] = k
     for r in rows:

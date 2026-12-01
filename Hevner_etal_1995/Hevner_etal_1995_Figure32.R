@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 # Hevner_etal_1995_Figure32.R ---------------------------------------------------
 #
 # Hevner R. F., Liu S. & Wong-Riley M. T. T. (1995) Neuroscience 65(2): 313-342.
@@ -31,13 +41,13 @@ base  <- item_name
 root <- folder
 while (dirname(root) != root && !file.exists(file.path(root, "__ReadMe.xlsx"))) root <- dirname(root)
 if (!file.exists(file.path(root, "__ReadMe.xlsx"))) stop("Repository registry not found")
-species_key <- read.csv(file.path(root, "_keys", "General", "species_key.csv"),
+species_key <- figure_read_csv(file.path(root, "_keys", "General", "species_key.csv"),
                         colClasses = "character", check.names = FALSE, encoding = "UTF-8")
 species_key <- species_key[species_key$source_publication == basename(folder), ]
 if (nrow(species_key) == 0L) stop("species_key.csv has no rows for source_publication = ", basename(folder))
 lk <- setNames(species_key$accepted_name, tolower(species_key$variant_name))
 
-read_snapshot <- function(file) read.csv(file, header = TRUE, colClasses = "character",
+read_snapshot <- function(file) figure_read_csv(file, header = TRUE, colClasses = "character",
                                          na.strings = character(0), check.names = FALSE, encoding = "UTF-8")
 num_of <- function(x) suppressWarnings(as.numeric(gsub("\\s+", "", x)))
 
@@ -133,3 +143,6 @@ if (!dir.exists(tsv_dir)) stop("Public TSV directory not found")
 write.table(final.dataframe, file.path(tsv_dir, paste0(item_encoded, ".tsv")),
             sep = "\t", row.names = FALSE, quote = TRUE, na = "", fileEncoding = "UTF-8")
 message(item_name, ": public TSV ", item_encoded, ".tsv")
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Hevner_etal_1995_Figure32")

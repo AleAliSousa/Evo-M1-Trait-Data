@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Huttenlocher__1979_Figure5.R -- constructed snapshot (digitised figure) -> analysis CSV + public TSV
 ##
 ## Huttenlocher, P. R. (1979). Synaptic density in human frontal cortex: developmental
@@ -48,7 +58,7 @@ suppressPackageStartupMessages({ library(tidyverse); library(readxl) })
 
 ## 1b. SPECIES KEY (collection-scoped: _keys/General, source_publication = folder name)
 key_file <- file.path(base, "_keys", "General", "species_key.csv")
-key <- read.csv(key_file, stringsAsFactors = FALSE, encoding = "UTF-8")
+key <- figure_read_csv(key_file, stringsAsFactors = FALSE, encoding = "UTF-8")
 key <- key[trimws(key$source_publication) == basename(folder), , drop = FALSE]
 if (nrow(key) == 0L)
   stop("No species_key rows for source_publication == '", basename(folder), "' in ", key_file, call. = FALSE)
@@ -61,7 +71,7 @@ resolve <- function(x) {
 resolve_basis <- function(x) key$basis[match(tolower(trimws(x)), tolower(trimws(key$variant_name)))]
 
 ## 2. LOAD (frozen snapshot -- the digitisation as captured) -----------------
-snap <- read.csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
+snap <- figure_read_csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
 stopifnot(nrow(snap) == 10)
 # Source ordinate calibration from the five printed ticks (10 to 2 in 10^4).
 cap_to_count <- function(px_y) (-0.026281163554484187 * px_y + 18.336378172474866) * 10000
@@ -122,3 +132,6 @@ if (exists("table_checks")) {
   if (nrow(bad)) print(as.data.frame(bad), row.names = FALSE)
 }
 cat("Built", item_name, ":", nrow(final.dataframe), "rows x", ncol(final.dataframe), "cols\n")
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Huttenlocher__1979_Figure5")

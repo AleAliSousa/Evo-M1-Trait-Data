@@ -1,11 +1,14 @@
 """Compare Figure 1A total brain with Figure 1B gray plus white matter."""
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"_helpers"))
+from figure_matrix_format import dict_reader as figure_dict_reader
 import csv
 from collections import defaultdict
 
 folder = Path(__file__).resolve().parents[1]
 with (folder / 'ClippertonAllen_etal_2019_Figure1.csv').open(newline='') as f:
-    data = list(csv.DictReader(f))
+    data = list(figure_dict_reader(f))
 groups = defaultdict(dict)
 for row in data:
     groups[(row['age'], row['genotype'])][row['Structure_as_published']] = float(row['Volume.mm3'])

@@ -280,6 +280,16 @@ copy you can compare to the paper.
 
 ## When there is no table (constructed snapshots)
 
+For **new prose extractions**, use a consistent matrix in source order. Give each claim
+a record ID, source page or section, taxon or group as printed, structure, measure,
+value or state, unit, uncertainty and its stated type, sample size and basis,
+qualifier, and source wording or a precise locator. Add the citation and evidence
+role for comparisons or interpretations. Use separate fields for range bounds when
+reported. Preserve explicit negative results and unknowns. Link repeated statements
+to the same observation. The shared working example and per-item export are in
+[`____TODO/text_snapshot_audit_plan.md`](../../../____TODO/text_snapshot_audit_plan.md).
+
+
 Sometimes the values are published only in a figure or in running text. The
 snapshot is then a table **we** construct — name it by its locus:
 `<Paper>_Figure2_snapshot.csv`, `<Paper>_text_snapshot.csv`. Because the
@@ -293,6 +303,14 @@ provenance and the ReadMe **must** record it:
 
 The fidelity checklist still applies to the values themselves (units,
 footnote marks, `n.a.` as printed). Everything downstream is unchanged.
+
+For the table **we construct from a figure**, use the common matrix conventions
+in `_keys/README_figure_matrix_format.md`: one header row, row identifiers and
+roles, consistent source-label/coordinate fields, measurement and uncertainty
+columns, and provenance fields. Keep source order, units, precision and panel/
+series identity. This does not authorize reshaping a literal printed table or
+resaving a source-native author download. Update the item's reader and field
+mapping, and run `python3 ____TODO/verify_figure_matrix_format.py`.
 
 For figure data, also add `<Item>_replot.R` in the paper folder. It reads the
 extracted item table directly and saves `<Item>_replot.png` there for a quick

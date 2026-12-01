@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 # Hutsler et al. (2005) Figure 6: order-level supragranular thickness across
 # primary motor, premotor, and primary somatosensory cortex.
 #
@@ -27,7 +37,7 @@ base <- local({
   if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
 })
 
-raw <- read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
+raw <- figure_read_csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
                 stringsAsFactors = FALSE, check.names = FALSE)
 
 absolute <- (raw$panel_A_axis_0_y_px - raw$panel_A_bar_top_y_px) /
@@ -93,3 +103,6 @@ if (!is.na(base) && requireNamespace("readxl", quietly = TRUE)) {
     warning("No registry row for ", item_name, "; public TSV skipped.")
   }
 }
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Hutsler_etal_2005_Figure6")

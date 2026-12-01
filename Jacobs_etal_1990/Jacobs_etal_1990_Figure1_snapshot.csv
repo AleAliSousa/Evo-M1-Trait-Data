@@ -1,11 +1,10 @@
-"Constructed snapshot: Figure 1. Manually selected points and SE caps; 200 dpi crop, PDF page 3; linear y axes.",,,,,,,,,,,
-Panel,Published species label,Sex,Point x (px),Mean y (px),Upper SE cap y (px),Lower SE cap y (px),Upper axis y (px),Upper axis value,Lower axis y (px),Lower axis value,Published units
-A,Meadow Vole,Male,102,238,224,252,64,40,469,20,mm3
-A,Meadow Vole,Female,238,302,285,320,64,40,469,20,mm3
-B,Meadow Vole,Male,570,282,267,295,64,0.06,469,0.04,plotted axis values; label includes x100
-B,Meadow Vole,Female,706,368,344,390,64,0.06,469,0.04,plotted axis values; label includes x100
-C,Pine Vole,Male,106,954,937,976,610,40,1015,20,mm3
-C,Pine Vole,Female,240,966,951,981,610,40,1015,20,mm3
-D,Pine Vole,Male,580,935,904,965,609,0.06,1015,0.04,plotted axis values; label includes x100
-D,Pine Vole,Female,723,897,851,944,609,0.06,1015,0.04,plotted axis values; label includes x100
-"Caption: Means ± SE; n=10 for each species and sex. Pixel coordinates are estimates, not author numeric data.",,,,,,,,,,,
+"record_id","row_type","published_species_label","panel","sex","upper_axis_value","lower_axis_value","published_units","source_x_px","source_y_px","upper_se_cap_y_px","lower_se_cap_y_px","upper_axis_y_px","lower_axis_y_px"
+"r0001","data","Meadow Vole","A","Male","40","20","mm3","102","238","224","252","64","469"
+"r0002","data","Meadow Vole","A","Female","40","20","mm3","238","302","285","320","64","469"
+"r0003","data","Meadow Vole","B","Male","0.06","0.04","plotted axis values; label includes x100","570","282","267","295","64","469"
+"r0004","data","Meadow Vole","B","Female","0.06","0.04","plotted axis values; label includes x100","706","368","344","390","64","469"
+"r0005","data","Pine Vole","C","Male","40","20","mm3","106","954","937","976","610","1015"
+"r0006","data","Pine Vole","C","Female","40","20","mm3","240","966","951","981","610","1015"
+"r0007","data","Pine Vole","D","Male","0.06","0.04","plotted axis values; label includes x100","580","935","904","965","609","1015"
+"r0008","data","Pine Vole","D","Female","0.06","0.04","plotted axis values; label includes x100","723","897","851","944","609","1015"
+"r0009","data","","Caption: Means ± SE; n=10 for each species and sex. Pixel coordinates are estimates, not author numeric data.","","","","","","","","","",""

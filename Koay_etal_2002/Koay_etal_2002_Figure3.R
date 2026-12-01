@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Koay_etal_2002_Figure3.R -- frozen figure digitisation -> analysis CSV + public TSV
 ##
 ## Koay, G., Bitter, K. S., Heffner, H. E., & Heffner, R. S. (2002). Hearing in American
@@ -39,8 +49,8 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
-refs <- read.csv(refs_csv,     stringsAsFactors = FALSE, colClasses = "character")
+snap <- figure_read_csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
+refs <- figure_read_csv(refs_csv,     stringsAsFactors = FALSE, colClasses = "character")
 stopifnot(nrow(snap) == 26, length(unique(snap$series_as_printed)) == 2)
 
 ## 3. CLEAN ----------------------------------------------------------
@@ -75,3 +85,6 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
 ## None. The README records the agreement with this paper's own Results text
 ## (built as Koay_etal_2002_ResultsText): 60-dB limits 1.8/105 kHz and best
 ## sensitivity 1 dB at 20 kHz.
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Koay_etal_2002_Figure3")

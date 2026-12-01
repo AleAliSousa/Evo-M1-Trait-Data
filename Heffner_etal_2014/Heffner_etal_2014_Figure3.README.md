@@ -93,3 +93,19 @@ Inspected all 42 letter-marker source crops and the original printed frequency/o
 Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
 
 Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+
+## Common figure-matrix layout (2026-12-01)
+
+The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+Commands: `Rscript --vanilla Heffner_etal_2014/Heffner_etal_2014_Figure3.R`; `Rscript --vanilla Heffner_etal_2014/Heffner_etal_2014_Figure3_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
+
+```text
+# Heffner_etal_2014_Figure3 constructed snapshot -- digitised letter markers.
+# y ticks (px): [44.0, 107.0, 170.0, 234.0, 297.0, 362.0, 424.0, 487.0, 551.0] -> [80, 70, 60, 50, 40, 30, 20, 10, 0] dB SPL; x ticks (px): [123.0, 151.0, 230.0, 311.0, 392.0, 473.0, 554.0, 635.0, 716.0, 797.0, 880.0, 919.0, 961.0, 986.0]
+# 60-dB arrows at px columns [175, 966] -> [0.039, 33.632] kHz (text: 0.040 and 32.8 kHz)
+```

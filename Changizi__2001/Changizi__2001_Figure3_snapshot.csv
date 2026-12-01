@@ -1,13 +1,13 @@
-﻿Species,log brain volume (mmˆ3),log # areas
-star-nosed mole,3.15,0.6
-hedgehog,3.53,0.78
-tenrec,2.79,0.78
-echidna,4.04,1
-opossum,3.89,1
-quoll,3.67,1.04
-squirrel,3.88,1.15
-marmoset,4.6,1.34
-cat,4.49,1.38
-owl monkey,4.81,1.45
-macaque,4.97,1.45
-human,6.13,1.7
+"record_id","row_type","species","log_brain_volume_mm3","log_n_areas"
+"r0001","data","star-nosed mole","3.15","0.6"
+"r0002","data","hedgehog","3.53","0.78"
+"r0003","data","tenrec","2.79","0.78"
+"r0004","data","echidna","4.04","1"
+"r0005","data","opossum","3.89","1"
+"r0006","data","quoll","3.67","1.04"
+"r0007","data","squirrel","3.88","1.15"
+"r0008","data","marmoset","4.6","1.34"
+"r0009","data","cat","4.49","1.38"
+"r0010","data","owl monkey","4.81","1.45"
+"r0011","data","macaque","4.97","1.45"
+"r0012","data","human","6.13","1.7"

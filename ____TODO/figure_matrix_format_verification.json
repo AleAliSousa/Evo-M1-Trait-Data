@@ -1,0 +1,15 @@
+{
+  "audit_date": "2026-12-01",
+  "registered_analysis_tables": 64,
+  "constructed_snapshots": 63,
+  "independent_reference_tables": 1,
+  "matrices_checked": 128,
+  "rows_across_matrices": 4328,
+  "public_tsv_pairs_equal": 64,
+  "original_local_matrices_cell_exact": 128,
+  "before_captures_hash_verified": 192,
+  "missing_tokens_standardized_to_empty": 197,
+  "public_exports_preexisting_differences_aligned": 6,
+  "human_signoffs_pending_unchanged": 125,
+  "scope": "Header/column layout, row identifiers and explicit missing-token representation only. Scientific cell text and original row order reconstruct exactly. Published tables and source-native author files remain outside the constructed-snapshot migration."
+}

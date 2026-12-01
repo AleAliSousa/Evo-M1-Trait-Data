@@ -209,3 +209,20 @@ Inspected native-source crops at all 101 frozen coordinates, the four glyph clas
 Still unresolved: 19 of120 source markers remain unresolved; multiple captured glyphs merge and adult SEM is encoded by glyph size. Resolve infant/6.7–7.5-year overlaps from a better original or author data; recover adult glyph-size calibration before adding SEM. Human visual signoff pending.
 
 Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+
+## Common figure-matrix layout (2026-12-01)
+
+The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+Commands: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A.R`; `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
+
+```text
+# Chugani_etal_1987 FIG 2 constructed snapshot -- pixel digitisation of the embedded page bitmaps (2400 x 3449 px, 8-bit grey), panel(s) A.
+# Each series carries 29 individual patients (Table 1) + 1 adult mean = 30 plotted points; 120 points are plotted in total and 101 were individually resolved.
+# Unresolved points are ABSENT (never interpolated): they lie in the birth-to-1-year cluster and the 6.7-7.5 y cluster, where glyphs overprint.
+# panel A calibration: y-axis col 618 = age 0; x-axis row 1131 = 0 umol/min/100 g; y-axis top row 338 = 72; 66.841 px/year (fit on 19 1-year ticks); points resolved 101 of 120.
+```

@@ -117,3 +117,19 @@ Read both original source scales and all 48 snapshot label rows: linear localiza
 Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
 
 Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+
+## Common figure-matrix layout (2026-12-01)
+
+The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+Commands: `Rscript --vanilla Heffner_etal_2014/Heffner_etal_2014_Figures10-11.R`; `Rscript --vanilla Heffner_etal_2014/Heffner_etal_2014_Figures10-11_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
+
+```text
+# Heffner_etal_2014_Figures10-11 constructed snapshot -- digitised leader-line scale positions.
+# Fig.10 linear scale [35, 30, 25, 20, 15, 10, 5, 0] deg at px rows [76.4, 227.5, 377.9, 531.6, 682.6, 833.2, 984.8, 1137.7]; fit residuals (deg): [-0.015, 0.001, 0.039, -0.031, -0.011, 0.021, 0.02, -0.024]
+# Fig.11 log scale [4000, 2000, 1000, 800, 400, 200, 100, 80, 40] us at px rows [85.5, 244.4, 403.2, 455.5, 613.5, 772.5, 931.7, 984.0, 1142.2]; fit residuals (%): [-0.05, 0.03, 0.15, -0.32, 0.15, 0.19, 0.13, -0.34, 0.04]
+```

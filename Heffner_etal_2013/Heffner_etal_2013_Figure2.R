@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Heffner_etal_2013_Figure2.R -- frozen vector extraction of Figure 2 -> analysis CSV + public TSV
 ##
 ## Heffner, R. S., Koay, G., & Heffner, H. E. (2013). Hearing in American leaf-nosed bats. IV:
@@ -50,7 +60,7 @@ library(readxl)
 ## SPECIES KEY (collection-scoped: _keys/General/species_key.csv, rows with
 ## source_publication == this folder's name). No mapping is hand-coded here.
 key_file <- file.path(base, "_keys", "General", "species_key.csv")
-key <- read.csv(key_file, stringsAsFactors = FALSE, encoding = "UTF-8")
+key <- figure_read_csv(key_file, stringsAsFactors = FALSE, encoding = "UTF-8")
 key <- key[trimws(key$source_publication) == basename(folder), , drop = FALSE]
 if (nrow(key) == 0L)
   stop("No species_key rows for source_publication == '", basename(folder),
@@ -64,9 +74,9 @@ resolve <- function(x) {
 }
 
 ## 2. LOAD -------------------------------------------------------------
-snap <- read.csv(snapshot_csv, check.names = FALSE, stringsAsFactors = FALSE,
+snap <- figure_read_csv(snapshot_csv, check.names = FALSE, stringsAsFactors = FALSE,
                  colClasses = "character", fileEncoding = "UTF-8", na.strings = NULL)
-refs <- read.csv(refs_csv, stringsAsFactors = FALSE, colClasses = "character", fileEncoding = "UTF-8")
+refs <- figure_read_csv(refs_csv, stringsAsFactors = FALSE, colClasses = "character", fileEncoding = "UTF-8")
 stopifnot(nrow(snap) == 38L, sum(snap$`Series (label as printed)` == "Pure Tone Thresholds") == 29L)
 
 ## 3. CLEAN -------------------------------------------------------------
@@ -118,3 +128,6 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
               sep = "\t", row.names = FALSE, na = "", fileEncoding = "UTF-8")
 } else warning("__Public not mounted; TSV not written -- copy later")
 cat("Built", item_name, ":", nrow(final.dataframe), "rows x", ncol(final.dataframe), "cols\n")
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Heffner_etal_2013_Figure2")

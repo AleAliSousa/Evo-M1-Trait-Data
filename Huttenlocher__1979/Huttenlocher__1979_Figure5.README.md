@@ -97,3 +97,20 @@ Inspected all10 native-source triangle crops and both grouped SD cap pairs again
 Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
 
 Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+
+## Common figure-matrix layout (2026-12-01)
+
+The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+Commands: `Rscript --vanilla Huttenlocher__1979/Huttenlocher__1979_Figure5.R`; `Rscript --vanilla Huttenlocher__1979/Huttenlocher__1979_Figure5_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
+
+```text
+# Huttenlocher__1979 Figure5 constructed snapshot -- pixel digitisation of the embedded page bitmap (1950 x 3000 px, 8-bit grey), PDF p. 9.
+# ordinate: ticks at rows [317.0, 393.5, 469.5, 545.5, 621.5] -> [10, 8, 6, 4, 2] synapses/neuron x 10^4 (linear fit, max residual 0.005).
+# abscissa (BROKEN, piecewise linear): NB=342.0 px; 0.5=418.0 px; 1=493.0 px; 2=646.0 px; 5=758.0 px; 10=947.0 px; Adult=1060.0 px; Aged (74-90)=1136.0 px
+# 10 markers resolved: {'open_triangle': np.int64(10)}
+```

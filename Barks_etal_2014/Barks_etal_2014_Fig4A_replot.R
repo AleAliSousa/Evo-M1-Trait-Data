@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 # Visual check of the extracted CSV; base R only.
 # Run: Rscript Barks_etal_2014/Barks_etal_2014_Fig4A_replot.R
 local({
@@ -12,7 +22,7 @@ local({
   })
   folder <- dirname(script)
   item_name <- sub("_replot[.]R$", "", basename(script))
-  d <- read.csv(file.path(folder, paste0(item_name, ".csv")))
+  d <- figure_read_csv(file.path(folder, paste0(item_name, ".csv")))
   d <- d[match(c("Gorilla beringei", "Gorilla gorilla"), d$Species), ]
   # Raw cm3 columns are in source order; exclude derived mm3 aggregates.
   columns <- grep("_cm3$", names(d), value = TRUE)

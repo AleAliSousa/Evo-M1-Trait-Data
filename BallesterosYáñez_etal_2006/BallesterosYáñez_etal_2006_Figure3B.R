@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 folder <- local({
   for (fr in rev(sys.frames())) {
     p <- fr$ofile
@@ -26,9 +36,9 @@ filecodes <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet
 nfc <- function(x) if (requireNamespace("stringi", quietly = TRUE)) stringi::stri_trans_nfc(x) else x
 item_encoded <- filecodes[["Item encoded"]][match(nfc(item_name), nfc(filecodes[["Item name"]]))]
 stopifnot(length(item_encoded) == 1L, !is.na(item_encoded), !grepl("_$", item_encoded))
-snapshot <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
+snapshot <- figure_read_csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
                            check.names = FALSE, stringsAsFactors = FALSE, na.strings = "", fileEncoding = "UTF-8")
-context <- utils::read.csv(file.path(folder, "reference_tables", paste0(item_name, "_context.csv")), stringsAsFactors = FALSE, fileEncoding = "UTF-8")
+context <- figure_read_csv(file.path(folder, "reference_tables", paste0(item_name, "_context.csv")), stringsAsFactors = FALSE, fileEncoding = "UTF-8")
 final.dataframe <- do.call(rbind, lapply(seq_len(nrow(snapshot)), function(i) {
   do.call(rbind, lapply(seq.int(2L, 4L), function(j) {
     if (is.na(snapshot[i, j])) return(NULL)
@@ -46,8 +56,11 @@ dir.create(file.path(root, "__Public", "comparative-data"), recursive = TRUE, sh
 # Never silently replace a different pre-existing public table.
 p <- file.path(root, "__Public", "comparative-data", paste0(item_encoded, ".tsv"))
 if (file.exists(p)) {
-  old <- utils::read.delim(p, check.names = FALSE, stringsAsFactors = FALSE, na.strings = "", fileEncoding = "UTF-8")
+  old <- figure_read_delim(p, check.names = FALSE, stringsAsFactors = FALSE, na.strings = "", fileEncoding = "UTF-8")
   stopifnot(isTRUE(all.equal(old, final.dataframe, check.attributes = FALSE)))
 } else {
   utils::write.table(final.dataframe, p, sep = "\t", row.names = FALSE, quote = TRUE, na = "", fileEncoding = "UTF-8")
 }
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("BallesterosYáñez_etal_2006_Figure3B")

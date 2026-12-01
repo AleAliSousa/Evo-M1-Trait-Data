@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Heffner_etal_2020_Figure3.R -- frozen figure extraction -> analysis CSV + public TSV
 ##
 ## Heffner, R. S., Koay, G., & Heffner, H. E. (2020). Hearing and sound
@@ -68,8 +78,8 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap   <- read.csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
-assign <- read.csv(assign_csv,   stringsAsFactors = FALSE, colClasses = "character")
+snap   <- figure_read_csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
+assign <- figure_read_csv(assign_csv,   stringsAsFactors = FALSE, colClasses = "character")
 stopifnot(nrow(snap) == 77L, !anyDuplicated(snap$marker_id),
           all(table(factor(snap$source_marker_shape, levels=c('circle','square','triangle','diamond','star'))) == c(55L,11L,6L,3L,2L)))
 
@@ -147,3 +157,6 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
 ## comparison/..._vs_SensoryData_compiled.csv: the compiled sensory check
 ## fixture cites this paper once (Cottontail high-frequency limit, 56 kHz) and
 ## that value agrees exactly with the paper's text.
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Heffner_etal_2020_Figure3")

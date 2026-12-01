@@ -4,14 +4,16 @@ measurements are a separate manually read table. Existing CSV must agree exactly
 Requires numpy, Pillow and scipy. Run from any directory with python3.
 """
 from pathlib import Path
-import csv,io
+import csv,io,sys
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"_helpers"))
+from figure_matrix_format import canonical_bytes
 import numpy as np
 from PIL import Image
 from scipy.ndimage import label,find_objects,binary_closing,binary_fill_holes
 O=Path(__file__).resolve().parent
 def write(p,rows):
  out=io.StringIO(newline="");w=csv.DictWriter(out,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
- expected=out.getvalue().encode()
+ expected=canonical_bytes(p,out.getvalue().encode())
  if p.exists():
   assert p.read_bytes()==expected,"Frozen reference differs; review rather than overwrite"
  else:p.write_bytes(expected)

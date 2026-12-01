@@ -19,3 +19,5 @@
 "extraction","Figure-derived approximation and extraction method","","","","info","mice","Itoh_etal_2001_Figure2","","Figure 2, printed p.9916; percentages cross-check independently read means"
 "source","Source dataset item","","","","info","mice","Itoh_etal_2001_Figure2","","Figure 2, printed p.9916; percentages cross-check independently read means"
 "Method:observation_level","One regional group mean per genotype, not individual measurements or a species mean","","","","method","mice","Itoh_etal_2001_Figure2","19 regions x 3 genotypes = 57 rows; young WT n=3","Figure 2; Methods and Table 1"
+"record_id","Formatting row identifier in retained item order; not a patient, specimen or taxon identity.","","","","info","","Itoh_etal_2001_Figure2","Common figure-matrix layout; see _keys/README_figure_matrix_format.md.",""
+"row_type","Record role. Data denotes an extracted data record; source-specific role fields remain authoritative.","","","","info","","Itoh_etal_2001_Figure2","Common figure-matrix layout; see _keys/README_figure_matrix_format.md.",""

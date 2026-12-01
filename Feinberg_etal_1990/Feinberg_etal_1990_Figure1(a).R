@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Feinberg_etal_1990_Figure1(a).R -- constructed snapshot (digitised figure) -> CSV + TSV
 ##
 ## Feinberg, I., Thode, H. C., Jr., Chugani, H. T., & March, J. D. (1990). Gamma distribution
@@ -41,7 +51,7 @@ suppressPackageStartupMessages({ library(tidyverse); library(readxl) })
 
 ## 1b. SPECIES KEY (collection-scoped: _keys/General, source_publication = folder name)
 key_file <- file.path(base, "_keys", "General", "species_key.csv")
-key <- read.csv(key_file, stringsAsFactors = FALSE, encoding = "UTF-8")
+key <- figure_read_csv(key_file, stringsAsFactors = FALSE, encoding = "UTF-8")
 key <- key[trimws(key$source_publication) == basename(folder), , drop = FALSE]
 if (nrow(key) == 0L)
   stop("No species_key rows for source_publication == '", basename(folder), "' in ", key_file, call. = FALSE)
@@ -54,7 +64,7 @@ resolve <- function(x) {
 resolve_basis <- function(x) key$basis[match(tolower(trimws(x)), tolower(trimws(key$variant_name)))]
 
 ## 2. LOAD (frozen snapshot) -------------------------------------------
-snap <- read.csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
+snap <- figure_read_csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
 stopifnot(nrow(snap) == 12L)
 
 ## 3. CLEAN -------------------------------------------------------------
@@ -78,7 +88,7 @@ final.dataframe <- snap %>%
 ## 22 brains; Feinberg used "only data from birth to 30 years of age" (p. 152), which is 12
 ## of them -- the N its own Table 2 prints. The two sets are paired by sorted value (no
 ## common key exists) and compared.
-h3 <- read.csv(file.path(base, "Huttenlocher__1979", "Huttenlocher__1979_Figure3_snapshot.csv"),
+h3 <- figure_read_csv(file.path(base, "Huttenlocher__1979", "Huttenlocher__1979_Figure3_snapshot.csv"),
                comment.char = "#", stringsAsFactors = FALSE)
 h3 <- h3[!is.na(h3$age_years_from_abscissa) & h3$age_years_from_abscissa <= 32, ]
 hv <- sort(h3$value_in_figure_units); fv <- sort(final.dataframe$Synaptic_density.synapses_mm3 / 1e8)
@@ -122,3 +132,6 @@ if (exists("table_checks")) {
   if (nrow(bad)) print(as.data.frame(bad), row.names = FALSE)
 }
 cat("Built", item_name, ":", nrow(final.dataframe), "rows x", ncol(final.dataframe), "cols\n")
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Feinberg_etal_1990_Figure1(a)")

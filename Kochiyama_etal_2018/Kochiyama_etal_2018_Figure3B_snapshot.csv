@@ -1,8 +1,7 @@
-Figure 3(b): absolute cerebellar volumes (cc), Left/Right, digitized estimates.
-Region,Group,Left_cc,Right_cc,Left_upper_1SD_cc,Right_upper_1SD_cc
-Ce A,NT,6.3,6.1,6.6,6.4
-Ce A,EH,6.3,6.3,6.4,6.5
-Ce A,MH,6.3,6.3,6.4,6.4
-Ce P,NT,55.0,51.5,59.0,55.7
-Ce P,EH,55.5,57.0,56.9,58.2
-Ce P,MH,57.0,56.5,59.1,58.4
+"record_id","row_type","region","group","left_cc","left_upper_1sd_cc","right_cc","right_upper_1sd_cc"
+"r0001","data","Ce A","NT","6.3","6.6","6.1","6.4"
+"r0002","data","Ce A","EH","6.3","6.4","6.3","6.5"
+"r0003","data","Ce A","MH","6.3","6.4","6.3","6.4"
+"r0004","data","Ce P","NT","55.0","59.0","51.5","55.7"
+"r0005","data","Ce P","EH","55.5","56.9","57.0","58.2"
+"r0006","data","Ce P","MH","57.0","59.1","56.5","58.4"

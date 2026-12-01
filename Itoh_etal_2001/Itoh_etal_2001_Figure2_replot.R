@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 # Visual check of the extracted CSV; base R only. No extraction or data writes.
 # Run from the repository root: Rscript Itoh_etal_2001/Itoh_etal_2001_Figure2_replot.R
 # Also supports source(".../Itoh_etal_2001_Figure2_replot.R").
@@ -13,7 +23,7 @@ local({
   })
   folder <- dirname(script)
   item_name <- sub("_replot[.]R$", "", basename(script))
-  d <- read.csv(file.path(folder, paste0(item_name, ".csv")))
+  d <- figure_read_csv(file.path(folder, paste0(item_name, ".csv")))
 
   # Match physical bar order in the source (different from its legend order).
   groups <- c("WT", "TRalphaPV/+", "TRbetaPV/PV")

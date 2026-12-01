@@ -20,3 +20,11 @@ The source counts for animal `a` do not exactly satisfy total cells = neurons + 
 ## Figure replot and review
 
 `Baldoni_etal_2025_Figure2_replot.R` reads the built item CSV directly and plots the exact individual points for the 10 animals included in Figure 2. It overlays approximate posterior means and 95% credible intervals from `reference_tables/Baldoni_etal_2025_Figure2_posterior_digitized.csv`, whose source pixel coordinates are preserved in `reference_tables/Baldoni_etal_2025_Figure2_posterior_pixels.csv`. These digitized summaries are **not** used in the public TSV, and no Bayesian model was refit. The replot preserves the two panels, seven facet identities, source order, linear cell-count axes and separate summer/winter series. Jitter positions and facet layout differ from the source. The PNG was run and visually checked by the assistant against PDF page 6; human visual signoff remains pending.
+
+## Common figure-matrix layout (2026-12-01)
+
+The analysis CSV/TSV uses the shared figure-matrix conventions. The source-native author snapshot is preserved. `record_id` and `row_type` are formatting metadata; neither changes the observation level or asserts subject identity.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+Commands: `Rscript --vanilla Baldoni_etal_2025/Baldoni_etal_2025_Figure2.R`; `Rscript --vanilla Baldoni_etal_2025/Baldoni_etal_2025_Figure2_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.

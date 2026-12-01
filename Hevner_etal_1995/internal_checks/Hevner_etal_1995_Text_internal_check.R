@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 # internal_checks/Hevner_etal_1995_Text_internal_check.R -------------------------
 #
 # Cross-item check (build HOWTO 7b): values the RUNNING TEXT prints for bars of
@@ -22,7 +32,7 @@
 folder    <- dirname(dirname(.sp))                 # the paper folder
 item_name <- sub("_internal_check$", "", tools::file_path_sans_ext(basename(.sp)))
 base      <- item_name
-rd <- function(f) read.csv(f, colClasses = "character", na.strings = character(0), check.names = FALSE, encoding = "UTF-8")
+rd <- function(f) figure_read_csv(f, colClasses = "character", na.strings = character(0), check.names = FALSE, encoding = "UTF-8")
 tx  <- rd(file.path(folder, paste0(base, "_snapshot.csv")))
 f31 <- rd(file.path(folder, "Hevner_etal_1995_Figure31_snapshot.csv"))
 f32 <- rd(file.path(folder, "Hevner_etal_1995_Figure32_snapshot.csv"))

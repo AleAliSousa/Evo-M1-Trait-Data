@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Kochiyama_etal_2018 — Figure 3A
 ## Relative volumes (region volume / mean MH volume; MH = 1.0) of the 13 parcellated
 ## regions among NT, EH and MH, read from the Figure 3(a) bar graphs.
@@ -28,7 +38,7 @@ subregion_map <- c("Fr SM"="superior and middle","Fr I"="inferior","Fr O"="orbit
   "Te SM"="superior and middle","Te I"="inferior/medial","Oc SM"="superior and middle",
   "Oc I"="inferior","Ce V"="vermis","Ce A"="anterior","Ce P"="posterior")
 
-raw <- read.csv("Kochiyama_etal_2018_Figure3A_snapshot.csv", skip = 1,
+raw <- figure_read_csv("Kochiyama_etal_2018_Figure3A_snapshot.csv", skip = 1,
                 colClasses = "character", check.names = FALSE, na.strings = c("", "NA"))
 as_num <- function(x) suppressWarnings(as.numeric(x))
 clean <- data.frame(
@@ -51,3 +61,6 @@ stopifnot(nrow(clean) == 13L, !anyNA(clean$Structure), !anyNA(clean$Subregion),
 write.csv(clean, paste0(item_name, ".csv"), row.names = FALSE)
 write.table(clean, "10.1038%2Fs41598-018-24331-0_Figure3A.tsv", sep = "\t", row.names = FALSE, quote = FALSE)
 message(item_name, ": ", nrow(clean), " rows")
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Kochiyama_etal_2018_Figure3A")

@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 # Shultz & Dunbar 2010, Figure 1 (p. 258), doi:10.1037/a0018894.
 # Frozen raster marker centres -> plotted values, identity audit, CSV/TSV and PNG.
 # This recovers 63 separately visible markers, not the underlying study dataset.
@@ -6,7 +16,7 @@ a <- grep('^--file=', commandArgs(FALSE), value=TRUE)
 if(length(a)!=1L) stop('Run with Rscript')
 folder <- dirname(normalizePath(sub('^--file=','',a)))
 item <- 'Shultz_Dunbar_2010_Figure1'
-read <- function(s) read.csv(file.path(folder,paste0(item,s)),stringsAsFactors=FALSE,na.strings='')
+read <- function(s) figure_read_csv(file.path(folder,paste0(item,s)),stringsAsFactors=FALSE,na.strings='')
 s <- read('_snapshot.csv');cal <- read('_calibration.csv');audit <- read('_identity_audit.csv')
 stopifnot(nrow(s)==63L,!anyDuplicated(s$point_id),identical(s$point_id,audit$point_id))
 cx <- lm(value~pixel,cal[cal$axis=='x',]);cy <- lm(value~I(1927.5-pixel)+0,cal[cal$axis=='y',])
@@ -41,3 +51,6 @@ mtext('63 visible markers digitized; overlapping or hidden points may remain unr
 mtext(sprintf('Visible-marker R-squared = %.3f; original figure reports 0.323',summary(fit)$r.squared),side=1,line=3.8,cex=.82)
 dev.off()
 cat('Built',item,':',nrow(d),'visible markers; identity status is explicit in every row.\n')
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Shultz_Dunbar_2010_Figure1")

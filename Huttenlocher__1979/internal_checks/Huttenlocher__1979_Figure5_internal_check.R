@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Huttenlocher__1979_Figure5_internal_check.R -- cross-item check (build HOWTO 7b)
 ##
 ## Huttenlocher, P. R. (1979). Synaptic density in human frontal cortex: developmental
@@ -36,10 +46,10 @@ snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 check_csv    <- file.path(check_dir, paste0(item_name, "_internal_check.csv"))
 
 ## 1. LOAD (read-only) ------------------------------------------------
-snap <- read.csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
-f4 <- read.csv(file.path(folder, "Huttenlocher__1979_Figure4_snapshot.csv"),
+snap <- figure_read_csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
+f4 <- figure_read_csv(file.path(folder, "Huttenlocher__1979_Figure4_snapshot.csv"),
                comment.char = "#", stringsAsFactors = FALSE)
-f3 <- read.csv(file.path(folder, "Huttenlocher__1979_Figure3_snapshot.csv"),
+f3 <- figure_read_csv(file.path(folder, "Huttenlocher__1979_Figure3_snapshot.csv"),
                comment.char = "#", stringsAsFactors = FALSE)
 stopifnot(nrow(snap) == 10)
 snap <- snap[order(snap$plot_symbol, snap$px_x), ]                  # as in Huttenlocher__1979_Figure5.R

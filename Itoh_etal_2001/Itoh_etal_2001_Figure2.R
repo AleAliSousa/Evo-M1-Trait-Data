@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Figure 2 reader. Reads only its own frozen snapshot for scientific values.
 ## All three genotypes are retained; only WT is used downstream for reference costs.
 invisible(Sys.setlocale('LC_ALL','en_US.UTF-8'))
@@ -10,7 +20,7 @@ invisible(Sys.setlocale('LC_ALL','en_US.UTF-8'))
 folder <- dirname(.sp);item_name<-tools::file_path_sans_ext(basename(.sp))
 base <- local({d<-folder;while(dirname(d)!=d&&!file.exists(file.path(d,'__ReadMe.xlsx')))d<-dirname(d);if(file.exists(file.path(d,'__ReadMe.xlsx')))d else Sys.getenv('EVOM1_ROOT',unset=NA_character_)})
 setwd(folder)
-snap<-read.csv(paste0(item_name,'_snapshot.csv'),check.names=FALSE,colClasses='character',na.strings='')
+snap<-figure_read_csv(paste0(item_name,'_snapshot.csv'),check.names=FALSE,colClasses='character',na.strings='')
 d<-snap[snap[[1]]=='data', ];stopifnot(nrow(d)==19L)
 num<-function(x)as.numeric(gsub('[^0-9.eE+-]','',x))
 wt<-num(d[[4]]);alpha<-num(d[[8]]);eps<-num(d[[12]]);printed<-num(d[[10]])
@@ -54,3 +64,6 @@ write.table(final.dataframe,file.path(tsv_dir,paste0(item_encoded,'.tsv')),sep='
 cat('Registry:',registry_source,'; item:',item_name,'; rows:',nrow(final.dataframe),'\n')
 print(table_checks,row.names=FALSE)
 cat('Percentage checks:',sum(table_checks$status=='pass'),'pass;',sum(table_checks$status=='mismatch'),'mismatch.\n')
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Itoh_etal_2001_Figure2")

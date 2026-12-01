@@ -102,3 +102,17 @@ Rechecked the two original retinal outlines, 25/50/75% zones, optic discs and se
 Still unresolved: Pixel allocation to contour zones depends on undocumented reviewed segmentation masks; source labels/scale bars alone do not verify planimetric boundaries. Preserve editable independently reviewed zone masks/tracings, including outline/optic-disc/text exclusions, then compare their pixel areas and75/124px calibrations with the frozen counts. Human visual signoff pending.
 
 Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+
+## Common figure-matrix layout (2026-12-01)
+
+The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+Commands: `Rscript --vanilla Heffner_etal_2007/Heffner_etal_2007_Figure4.R`; `Rscript --vanilla Heffner_etal_2007/Heffner_etal_2007_Figure4_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
+
+```text
+# Reviewed native906x444 contour-mask planimetry; source and editable traces in reference_tables; human signoff pending.
+```

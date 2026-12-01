@@ -1,19 +1,19 @@
-source_order,series_code,species_as_published,frequency_kHz,source_pixel_y,source_pixel_y_zero,source_pixel_y_90,source_page,extraction_note
-1,d,Monodelphis domestica,1,241,806,267,70,Approximate marker center at 250-dpi; PDF p4
-2,d,Monodelphis domestica,2,376,806,267,70,Approximate marker center at 250-dpi; PDF p4
-3,d,Monodelphis domestica,4,485,806,267,70,Approximate marker center at 250-dpi; PDF p4
-4,d,Monodelphis domestica,8,675,806,267,70,Approximate marker center at 250-dpi; PDF p4
-5,d,Monodelphis domestica,16,674,806,267,70,Approximate marker center at 250-dpi; PDF p4
-6,d,Monodelphis domestica,32,615,806,267,70,Approximate marker center at 250-dpi; PDF p4
-7,d,Monodelphis domestica,64,630,806,267,70,Approximate marker center at 250-dpi; PDF p4
-8,d,Monodelphis domestica,75,485,806,267,70,Approximate marker center at 250-dpi; crowded high-frequency points
-9,d,Monodelphis domestica,85,291,806,267,70,Approximate marker center at 250-dpi; Results text reports 86 dB
-10,e,Marmosa elegans,1,231,806,267,70,Approximate marker center at 250-dpi; PDF p4
-11,e,Marmosa elegans,2,283,806,267,70,Approximate marker center at 250-dpi; PDF p4
-12,e,Marmosa elegans,4,475,806,267,70,Approximate marker center at 250-dpi; PDF p4
-13,e,Marmosa elegans,8,575,806,267,70,Approximate marker center at 250-dpi; PDF p4
-14,e,Marmosa elegans,16,536,806,267,70,Approximate marker center at 250-dpi; PDF p4
-15,e,Marmosa elegans,32,600,806,267,70,Approximate marker center at 250-dpi; PDF p4
-16,e,Marmosa elegans,64,565,806,267,70,Approximate marker center at 250-dpi; PDF p4
-17,e,Marmosa elegans,75,508,806,267,70,Approximate marker center at 250-dpi; crowded high-frequency points
-18,e,Marmosa elegans,85,339,806,267,70,Approximate marker center at 250-dpi; Results text reports 78 dB
+"record_id","row_type","source_order","species_as_published","series_code","frequency_khz","source_y_px","source_pixel_y_zero","source_pixel_y_90","source_page","extraction_note"
+"r0001","data","1","Monodelphis domestica","d","1","241","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0002","data","2","Monodelphis domestica","d","2","376","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0003","data","3","Monodelphis domestica","d","4","485","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0004","data","4","Monodelphis domestica","d","8","675","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0005","data","5","Monodelphis domestica","d","16","674","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0006","data","6","Monodelphis domestica","d","32","615","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0007","data","7","Monodelphis domestica","d","64","630","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0008","data","8","Monodelphis domestica","d","75","485","806","267","70","Approximate marker center at 250-dpi; crowded high-frequency points"
+"r0009","data","9","Monodelphis domestica","d","85","291","806","267","70","Approximate marker center at 250-dpi; Results text reports 86 dB"
+"r0010","data","10","Marmosa elegans","e","1","231","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0011","data","11","Marmosa elegans","e","2","283","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0012","data","12","Marmosa elegans","e","4","475","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0013","data","13","Marmosa elegans","e","8","575","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0014","data","14","Marmosa elegans","e","16","536","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0015","data","15","Marmosa elegans","e","32","600","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0016","data","16","Marmosa elegans","e","64","565","806","267","70","Approximate marker center at 250-dpi; PDF p4"
+"r0017","data","17","Marmosa elegans","e","75","508","806","267","70","Approximate marker center at 250-dpi; crowded high-frequency points"
+"r0018","data","18","Marmosa elegans","e","85","339","806","267","70","Approximate marker center at 250-dpi; Results text reports 78 dB"

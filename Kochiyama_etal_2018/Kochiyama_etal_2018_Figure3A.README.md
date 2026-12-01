@@ -29,3 +29,19 @@ The new replot was compared with the source's 13 panels, bar order, vertical
 ranges and visible whiskers. The 13 MH relative upper-whisker lengths agree
 with the caption's printed MH SD/mean ratios to within 0.0005 relative units.
 This is an internal relationship check, not human visual signoff.
+
+## Common figure-matrix layout (2026-12-01)
+
+The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+The public TSV was aligned with the unchanged local analysis values. Its earlier differences (number formatting, missing tokens, quote escaping or missing existing uncertainty columns) are logged in `____TODO/figure_format_public_parity_repairs.csv`; pre-format files are preserved in the audit captures.
+
+Commands: `Rscript --vanilla Kochiyama_etal_2018/Kochiyama_etal_2018_Figure3A.R`; `Rscript --vanilla Kochiyama_etal_2018/Kochiyama_etal_2018_Figure3A_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
+
+```text
+Figure 3(a): relative volumes (region volume / mean MH volume) read from the bar graphs. MH=1.0 by construction. Values are figure-digitized estimates (+/-0.02).
+```

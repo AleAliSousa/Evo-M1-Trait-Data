@@ -10,3 +10,5 @@
 "data_role","primary for Noctilio leporinus, secondary for Rhinolophus and Eptesicus","","","","note","","Wenstrup__1984_Figure8","",""
 "value_origin","digitised_from_figure for every value","","","","note","","Wenstrup__1984_Figure8","",""
 "note","Per-point note: how the point was recovered, and the axis-bisected open circle","","","","note","","Wenstrup__1984_Figure8","",""
+"record_id","Formatting row identifier in retained item order; not a patient, specimen or taxon identity.","","","","info","","Wenstrup__1984_Figure8","Common figure-matrix layout; see _keys/README_figure_matrix_format.md.",""
+"row_type","Record role. Data denotes an extracted data record; source-specific role fields remain authoritative.","","","","info","","Wenstrup__1984_Figure8","Common figure-matrix layout; see _keys/README_figure_matrix_format.md.",""

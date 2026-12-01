@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Carlo_Stevens_2013_Figure2.R -- constructed snapshot (digitized figure) -> analysis CSV + public TSV
 ##
 ## Carlo, C. N., & Stevens, C. F. (2013). Structural uniformity of neocortex, revisited.
@@ -40,11 +50,11 @@ tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data"
 suppressPackageStartupMessages({ library(tidyverse); library(readxl) })
 
 ## 2. LOAD (frozen snapshot, read positionally as text) -------------
-snap <- utils::read.csv(snapshot_csv, header = FALSE, stringsAsFactors = FALSE,
+snap <- figure_read_csv(snapshot_csv, header = FALSE, stringsAsFactors = FALSE,
                  colClasses = "character", encoding = "UTF-8", check.names = FALSE)
 
 ## 2b. SPECIES KEY (collection-scoped: _keys/General; source_publication = folder name)
-key <- utils::read.csv(file.path(base, "_keys", "General", "species_key.csv"),
+key <- figure_read_csv(file.path(base, "_keys", "General", "species_key.csv"),
                 stringsAsFactors = FALSE, colClasses = "character", encoding = "UTF-8")
 key <- key[key$source_publication == basename(folder), ]
 if (nrow(key) == 0L)
@@ -63,7 +73,7 @@ num <- function(x) suppressWarnings(as.numeric(gsub(",", "", trimws(x))))
 ## one row per plotted point (24 = specimen x area, Table S1 without frontal); values in
 ## thousands of cells under 1 mm2 of cortical surface, thickness in mm. Cortical area and
 ## specimen of each point are NOT identified by the figure (markers code species only).
-snap <- utils::read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE, encoding = "UTF-8")
+snap <- figure_read_csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE, encoding = "UTF-8")
 stopifnot(nrow(snap) == 24)
 final.dataframe <- tibble(
   point_id = snap$point_id,
@@ -103,3 +113,6 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
 if (exists("table_checks") && any(table_checks$status != "pass"))
   print(as.data.frame(table_checks[table_checks$status != "pass", c("check_id","observed","printed","difference","tolerance","status")]))
 message(item_name, ": ", nrow(final.dataframe), " rows x ", ncol(final.dataframe), " columns")
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Carlo_Stevens_2013_Figure2")

@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Kaskan_etal_2005_Figure3.R -- frozen digitisation capture -> analysis CSV + public TSV
 ##
 ## Kaskan, P. M., Franco, E. C. S., Yamada, E. S., Silveira, L. C. L.,
@@ -45,7 +55,7 @@ tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data"
 suppressPackageStartupMessages({ library(readxl) })
 
 ## 2. LOAD THE FROZEN CAPTURE ---------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE,
+snap <- figure_read_csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE,
                  colClasses = "character", na.strings = NULL, encoding = "UTF-8")
 stopifnot(nrow(snap) == 56L,
           identical(names(snap)[seq_len(9)],
@@ -59,7 +69,7 @@ stopifnot(nrow(snap) == 56L,
 key_file <- if (!is.na(base)) file.path(base, "_keys", "General", "species_key.csv") else NA
 if (is.na(key_file) || !file.exists(key_file))
   stop("General collection species key not found.", call. = FALSE)
-key <- read.csv(key_file, colClasses = "character", check.names = FALSE, encoding = "UTF-8")
+key <- figure_read_csv(key_file, colClasses = "character", check.names = FALSE, encoding = "UTF-8")
 key <- key[key$source_publication == "Kaskan_etal_2005", , drop = FALSE]
 if (nrow(key) == 0L)
   stop("No _keys/General/species_key.csv rows for source_publication == \"Kaskan_etal_2005\"; ",
@@ -178,3 +188,6 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
               sep = "\t", row.names = FALSE, quote = FALSE)
 } else warning("__Public not mounted; TSV not written -- copy later")
 message(sprintf("%s: %d rows written", item_name, nrow(final.dataframe)))
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Kaskan_etal_2005_Figure3")

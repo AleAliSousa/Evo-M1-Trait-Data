@@ -23,3 +23,7 @@ See `../Chugani_etal_1987/reference_tables/Chugani_etal_1987_Figure2D_PET2014_as
 ## 2026-12-01 correspondence update
 
 The1987 D-panel reinspection recovered six native glyphs and corrected the flagged infant square; all47 later circles now have distinct nearby1987 captures. Reference measurements in this folder are unchanged. Native readings, partial-arc limitations, synthetic slot corrections and the provenance-preserving output diff are in the Chugani reference folder. Earlier40/7 proximity counts describe the previous capture. Human signoff remains pending.
+
+## Common figure-matrix layout (2026-12-01)
+
+The independent reference CSV uses the same `record_id`, `row_type` and column-block conventions as the registered figure tables. All 47 original point records, metadata, human-signoff values and row positions reconstruct exactly. Adult reference lines are unchanged. The frozen extraction writer applies layout before its refuse-overwrite comparison; it reproduced the same frozen data. The standalone replot ran and its pixels are identical to the pre-format PNG. See `_keys/README_figure_matrix_format.md` and `python3 ____TODO/verify_figure_matrix_format.py`. No 1987 measurement or human signoff changed.

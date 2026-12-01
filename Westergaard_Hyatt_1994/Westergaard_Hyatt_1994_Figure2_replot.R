@@ -1,7 +1,17 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 args <- grep('^--file=', commandArgs(FALSE), value=TRUE)
 stopifnot(length(args)==1L)
 folder <- dirname(normalizePath(sub('^--file=', '', args[1])))
-d <- read.csv(file.path(folder,'Westergaard_Hyatt_1994_Figure2.csv'),stringsAsFactors=FALSE)
+d <- figure_read_csv(file.path(folder,'Westergaard_Hyatt_1994_Figure2.csv'),stringsAsFactors=FALSE)
 stopifnot(identical(d$source_order,1:6))
 png(file.path(folder,'Westergaard_Hyatt_1994_Figure2_replot.png'),width=900,height=650,res=120)
 par(mar=c(10,6,3,1))

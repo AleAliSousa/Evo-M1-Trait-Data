@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 # Hutsler et al. (2005) Figure 3: species-level laminar thickness in primary
 # somatosensory cortex, digitized from the embedded 646 x 834 JPEG.
 #
@@ -31,12 +41,12 @@ species_lookup <- local({
   key <- NULL
   shared <- if (!is.na(base)) file.path(base, "_keys", "Stephan", "species_key.csv") else NA_character_
   if (!is.na(shared) && file.exists(shared)) {
-    key <- read.csv(shared, stringsAsFactors = FALSE, check.names = FALSE)
+    key <- figure_read_csv(shared, stringsAsFactors = FALSE, check.names = FALSE)
     key <- key[squish(key$source_publication) == species_token, , drop = FALSE]
   }
   if (is.null(key) || nrow(key) == 0) {
     pending <- file.path(folder, "PROPOSED_species_key_rows.csv")
-    key <- read.csv(pending, stringsAsFactors = FALSE, check.names = FALSE)
+    key <- figure_read_csv(pending, stringsAsFactors = FALSE, check.names = FALSE)
     key <- key[squish(key$source_publication) == species_token, , drop = FALSE]
   }
   stats::setNames(squish(key$accepted_name), tolower(squish(key$variant_name)))
@@ -51,7 +61,7 @@ resolve_species <- function(...) {
   out
 }
 
-raw <- read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
+raw <- figure_read_csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
                 stringsAsFactors = FALSE, check.names = FALSE)
 
 absolute_scale <- 3000 / (raw$panel_A_axis_0_y_px - raw$panel_A_axis_3000_y_px)
@@ -108,3 +118,6 @@ if (!is.na(base) && requireNamespace("readxl", quietly = TRUE)) {
     warning("No registry row for ", item_name, "; public TSV skipped.")
   }
 }
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Hutsler_etal_2005_Figure3")

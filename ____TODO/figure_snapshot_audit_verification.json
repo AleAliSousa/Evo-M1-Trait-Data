@@ -17,35 +17,35 @@
     "edge within reading tolerance": 18,
     "resolved source omission": 1
   },
-  "hashed_geometry_inputs": 82,
+  "hashed_geometry_inputs": 85,
   "corrected_outputs": {
     "Heffner_etal_2020_Figure3": {
       "rows": 77,
       "csv_tsv_equal": true,
       "output_diff_records": 281,
-      "csv_sha256": "82703e65a61e14ebfac9cd963c14a8355df2ef8dd5c1c62ff19a42f8d6873f98",
-      "tsv_sha256": "6a69e64c858ae39f479f339559728628b8ddc94701156c1dfd49a80598979e9e"
+      "csv_sha256": "4d365abf1d19addf6ed47f21e309de4924b9720ce5690f35c3c544f0201a2844",
+      "tsv_sha256": "9fe3e36f417b02f8016ff0aa227470ba8565e8b108ac90143ff691bd83335c5e"
     },
     "Shultz_Dunbar_2010_Figure1": {
       "rows": 63,
       "csv_tsv_equal": true,
       "output_diff_records": 3,
-      "csv_sha256": "e9a030f9e926e312a6fa55f6e65fe3b3939a48e05cfe939d3bb3b4b00797352d",
-      "tsv_sha256": "ec5b3edf0065c730bc6c5743f78122eb28d1f64f82cf40c534d91dc64a971b59"
+      "csv_sha256": "6cc0add6bd2cf942ceffd9e201c652f2f1cf1d22c5603ce9c4cfe7193c504c23",
+      "tsv_sha256": "e1011e150f6589d64edea01ff99f7432af2d651d8b5f9f9e55ffbbe3b9664753"
     },
     "Norlén_etal_2019_Figure1": {
       "rows": 91,
       "csv_tsv_equal": true,
       "output_diff_records": 35,
-      "csv_sha256": "545d4141f9b85d636fa2b7a38118d3565228ecda1e160230241b96795889643a",
-      "tsv_sha256": "2001c5c6a937345e314f8e9921aed27fe13e28cbd7cab0c1be548c4ebfd77243"
+      "csv_sha256": "52e392d13b29f405e94c08eb374aea0ff8a797df962fd94e032f99c93e720367",
+      "tsv_sha256": "e98d59ab872387b70e381ae60a70fb6c661c8a775fb6d0d4413f883ef9e9b70a"
     },
     "Wu_etal_2000_Figure21": {
       "rows": 20,
       "csv_tsv_equal": true,
       "output_diff_records": 6,
-      "csv_sha256": "4a8d58d70f215e0835df25392d94c892fee9deaef6c6004fe3a628021627cf19",
-      "tsv_sha256": "863fb497e231bb47b3a98db08cb433e1dbff46db97f93f5b0f6e6f2e81ab3cf1"
+      "csv_sha256": "514d66ad866f24e773946aa501b360aea4769b5742df571512c415af3e471de4",
+      "tsv_sha256": "240f6cb7b25e0e49964e43dc80e4978286f577c863abe4756460041bbcc9c765"
     },
     "Buchanan_Johnson_2011_ResultsText": {
       "rows": 26,
@@ -58,22 +58,22 @@
       "rows": 56,
       "csv_tsv_equal": true,
       "output_diff_records": 102,
-      "csv_sha256": "2a6fc30c5ef6b18102e5f26edde7ef88a3ad9b3624dca807e6ec60048fd2f419",
-      "tsv_sha256": "f966d10b03bce1eeb44914f288387974f16f3039d05bdc5ccbf59ecc58c0da13"
+      "csv_sha256": "bdf6b55c60df2dc22ae1eff0c03a221befd2b1e4c41cadacb05bca5eaae1d82a",
+      "tsv_sha256": "6c5dde63583892c5b7cdf98950b6ba320d351f13095694f0235059f8020a6b8f"
     },
     "Chugani_etal_1987_Figure2A": {
       "rows": 101,
       "csv_tsv_equal": true,
       "output_diff_records": 299,
-      "csv_sha256": "6731c4643b42c8b03a9b7ee5c3edaf12ab0f3762def537396735ecaa45785c95",
-      "tsv_sha256": "caef7884d1aab13fa27c03f00576336d0d9196cf1ef3d7ddddfa80168230c4cf"
+      "csv_sha256": "48cea46968301b5897bfeec50e7b217e047da1125d65f0875348c74ca0d036a4",
+      "tsv_sha256": "b4d282f2e6a91e515664bc1256c11aa00a3e233750055c20635ec8b3deb3f397"
     },
     "Chugani_etal_1987_Figure2B-D": {
       "rows": 242,
       "csv_tsv_equal": true,
       "output_diff_records": 669,
-      "csv_sha256": "7929730c8f17d0375eab8fb510a44bda293bd28c1f05b7dea80f9175de087b55",
-      "tsv_sha256": "6b746b4d412282b9b7e84b260a1baba50b3c05d348d27910bc0515fec1a8998e"
+      "csv_sha256": "56df3290fea3b729c93682c9f2fabd3b7a2386ea3f76215ddf9e5d18727a2544",
+      "tsv_sha256": "611607c5a8ed3bb504593ab4c041b4e4e05a5fb330adb0f783ec7a91f5703972"
     },
     "Heffner_etal_2007_Figure6": {
       "rows": 6,
@@ -86,51 +86,66 @@
       "rows": 36,
       "csv_tsv_equal": true,
       "output_diff_records": 20,
-      "csv_sha256": "b87a07d03e372fe68449cdf52738367c32cde3f561ad3b6d0b6b77e631e6912b",
-      "tsv_sha256": "77b765ad02e48f307f80fb45077efabe83485d14bdfb81091ffea02afdd9b72c"
+      "csv_sha256": "95e43e1920662e3118ccad153f449c0e7597048673a0ba9dfad251cebc8e7447",
+      "tsv_sha256": "8b29b03815129c0f43fc2db79419f01ed92ec371f0083dd80afcfe31092009c8"
     },
     "Heffner_etal_2007_Figure4": {
       "rows": 2,
       "csv_tsv_equal": true,
       "output_diff_records": 48,
-      "csv_sha256": "4dad1c96820912db3d97e5f041be944a55c0b221c9ac253e530cfd798f959b4a",
-      "tsv_sha256": "f9b9e7ac3d45c15f2580dfdee3ecd12930a1860b6b8a9da947e94586e6f18002"
+      "csv_sha256": "077f43061c8ba6cda50b0998c7ea96c87d91f2c04049ee89466f093bfd55ae03",
+      "tsv_sha256": "7f1ef97a1f41996995b7bea8f320797565ed7e7584e5552707973452e045aa04"
     },
     "Heffner_etal_2003_Figure5": {
       "rows": 70,
       "csv_tsv_equal": true,
       "output_diff_records": 336,
-      "csv_sha256": "e2b4273c5383f42e4733d6a6d08f35f6db7c4989529ce23a88b8fe37ce48bfa1",
-      "tsv_sha256": "7e4e2983171155cea30e8a6ed0b9626ff0749853e6dc2324ead2919d2368fb87"
+      "csv_sha256": "5bdada2ff0d5922c928699d97c5e143a6e132e4c7f66d62aa9a75f103527cc32",
+      "tsv_sha256": "358fe1c5f611cf94423ebe46c861f713431b6671341d14fee172ef2533c53145"
     },
     "Carlo_Stevens_2013_Figure2": {
       "rows": 24,
       "csv_tsv_equal": true,
       "output_diff_records": 10,
-      "csv_sha256": "eee0b0689b4e0a164c03b46148b846e4171c12e6cfb6a310e0b6a9d5fd0d7010",
-      "tsv_sha256": "2bc3aee602489efe7ef68845c65cd776b4613b02cd55359430351a417040b477"
+      "csv_sha256": "2bcc92e672b0733f1fbaf4b2cc2ab434c619ba0cbbd59cb040d7488d47629034",
+      "tsv_sha256": "5b6df75834fa99f380d22d3f822fb82da485ebd28b2a36b189373c5c250219c3"
     },
     "Koay_etal_1998_a_Figure6": {
       "rows": 69,
       "csv_tsv_equal": true,
       "output_diff_records": 4,
-      "csv_sha256": "e5c9827deb6db7baddae1ec55096826e0966c85284dad8a55f319b71ec92484a",
-      "tsv_sha256": "02ebf17021f460d61e021d691324b1c9f32af9c2d1db130afd59b5158c55ea15"
+      "csv_sha256": "187f9a6f769c4ceede09b91dba7f4e33dc65bb8d1172226545ddba730bda2335",
+      "tsv_sha256": "71ea7cf3ceb4cbe91bbb8ab616d48942e646fff4ac8cd6728ba83cd20e72f57e"
     },
     "Koay_etal_1998_a_Figure7": {
       "rows": 58,
       "csv_tsv_equal": true,
       "output_diff_records": 21,
-      "csv_sha256": "05f9ed30b8a2a8174d7514625d9d981d0f7a7c3fa6cdbec238fcb8ac3a678105",
-      "tsv_sha256": "b4f04dda144e597ba1aa96a3ad5d1a683f8e7de8ad936e278f70f747933d002f"
+      "csv_sha256": "5704978f6c2714a4d672ac89e35795a5812f328c13856c02f3eea47f5050a2de",
+      "tsv_sha256": "e8d7930c047f1d0bdaf3cd542db86ccad5be3f8548a5d27e64f541986644698e"
     },
     "Feinberg_etal_1990_Figure1(c)": {
       "rows": 28,
       "csv_tsv_equal": true,
       "output_diff_records": 25,
-      "csv_sha256": "bf6048df970db18700ee375c5275d4520bca99c860a2cb8c3de37a88640224fd",
-      "tsv_sha256": "e146bd9aab34ea0332eea2bc1989fd709744cfe775da79936876b0b8846a80a1"
+      "csv_sha256": "fcbf1890306433ac9a2ac9c78255119a8b6412293699ae67542efd4f26ddeb1e",
+      "tsv_sha256": "8b71cbb229dce7907b5bcc686eb2916a25767958173f8b1ba78fc0c8a568dd68"
     }
+  },
+  "matrix_format": {
+    "audit_date": "2026-12-01",
+    "registered_analysis_tables": 64,
+    "constructed_snapshots": 63,
+    "independent_reference_tables": 1,
+    "matrices_checked": 128,
+    "rows_across_matrices": 4328,
+    "public_tsv_pairs_equal": 64,
+    "original_local_matrices_cell_exact": 128,
+    "before_captures_hash_verified": 192,
+    "missing_tokens_standardized_to_empty": 197,
+    "public_exports_preexisting_differences_aligned": 6,
+    "human_signoffs_pending_unchanged": 125,
+    "scope": "Header/column layout, row identifiers and explicit missing-token representation only. Scientific cell text and original row order reconstruct exactly. Published tables and source-native author files remain outside the constructed-snapshot migration."
   },
   "remaining11_cases_reviewed": 11,
   "remaining11_cases_resolved": 5,

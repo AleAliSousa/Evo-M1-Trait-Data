@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Changizi 2001, Biol Cybern 82:207-215 — Figure 3 (log #cortical areas vs log neocortical grey-matter volume)
 ## Data are only given in the Fig. 3 caption (not a printed table), so a snapshot table was made by hand:
 ##   Changizi__2001_Figure3_snapshot.csv  (Species = COMMON NAME, log brain volume, log # areas)
@@ -26,7 +36,7 @@ base      <- local({                                     # repo root; NA if run 
 setwd(folder)
 
 ## ---- read frozen snapshot (Species column holds COMMON names) ----
-raw <- read.csv("Changizi__2001_Figure3_snapshot.csv", check.names = FALSE, stringsAsFactors = FALSE)
+raw <- figure_read_csv("Changizi__2001_Figure3_snapshot.csv", check.names = FALSE, stringsAsFactors = FALSE)
 common_name <- trimws(raw[[1]])                          # first column = common name
 
 ## ---- unlog the two log10 axes (as in the caption) ----
@@ -36,7 +46,7 @@ brain_volume_mm3 <- trunc(10^log_brain)
 n_areas          <- round(10^log_areas)  # discrete count; truncation biases rounded caption values downward
 
 ## ---- add binomial Species from the reviewable mapping (no inline hardcoding) ----
-map <- read.csv(file.path(folder, "common_name_to_species.csv"), stringsAsFactors = FALSE)
+map <- figure_read_csv(file.path(folder, "common_name_to_species.csv"), stringsAsFactors = FALSE)
 Species <- map$Species[match(tolower(common_name), tolower(map$common_name))]
 if (any(is.na(Species)))
   warning("No binomial for: ", paste(common_name[is.na(Species)], collapse = ", "),
@@ -74,3 +84,6 @@ if (is.na(item_encoded) || !nzchar(item_encoded)) {
   write.table(clean, tsv_file, sep = "\t", row.names = FALSE)
   message("Wrote ", tsv_file)
 }
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Changizi__2001_Figure3")

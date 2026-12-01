@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Koay_etal_1998_a_Figure7.R -- frozen figure digitisation -> analysis CSV + public TSV
 ##
 ## Koay, G., Heffner, R. S., & Heffner, H. E. (1998). Hearing in a megachiropteran
@@ -54,10 +64,10 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap  <- read.csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
-key   <- read.csv(key_csv,      stringsAsFactors = FALSE, colClasses = "character")
-xwalk <- read.csv(xwalk_csv,    stringsAsFactors = FALSE, colClasses = "character")
-refs  <- read.csv(refs_csv,     stringsAsFactors = FALSE, colClasses = "character")
+snap  <- figure_read_csv(snapshot_csv, stringsAsFactors = FALSE, colClasses = "character")
+key   <- figure_read_csv(key_csv,      stringsAsFactors = FALSE, colClasses = "character")
+xwalk <- figure_read_csv(xwalk_csv,    stringsAsFactors = FALSE, colClasses = "character")
+refs  <- figure_read_csv(refs_csv,     stringsAsFactors = FALSE, colClasses = "character")
 stopifnot(nrow(snap) == 58, nrow(key) == 58, setequal(snap$figure_id, key$figure_id))
 
 ## every printed audiogram reference must resolve in the references table
@@ -100,3 +110,6 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
 ## None. All checks live in Evo-M1-Trait-Data-restricted per REPO_BOUNDARY.md; the
 ## comparison against the older Bath digitisation of this figure is reported in the
 ## README (high-frequency axis agrees to +/-1.4%, low-frequency axis does not).
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Koay_etal_1998_a_Figure7")

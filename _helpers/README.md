@@ -41,3 +41,7 @@ source(file.path(root_dir, "_helpers", "openxlsx_compat.R"))
 ```
 
 If it is useful to run on its own, it is a tool or a check, not a helper.
+
+## Figure-matrix formatting
+
+`figure_matrix_format.R` reads canonical figure matrices through explicit legacy calculation-name mappings and formats item CSV/public-TSV outputs consistently. `figure_matrix_format.py` provides the corresponding read-only mapping for source checks and a layout-only frozen-writer adapter. They read the current item table, never historical measurement captures. Rules and mapping: `_keys/README_figure_matrix_format.md`, `_keys/figure_matrix_layout.json`.

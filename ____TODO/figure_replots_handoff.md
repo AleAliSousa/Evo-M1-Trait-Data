@@ -1,6 +1,65 @@
 # Handoff: simple replots for previously extracted figures
 
-## 2026-12-01 Chugani B/C corrections and located thesis holdings (current)
+## 2026-12-01 common figure-matrix layout (current)
+
+Standardized **63 constructed numeric figure snapshots, 64 registered analysis
+CSV/public-TSV pairs and the separate Kuzawa 2014 reference CSV**. These are
+128 local matrices with 4,328 retained rows across snapshots and outputs. The
+Baldoni Figure 2 source-native author matrix is preserved; its analysis output
+uses the common layout. Caption/prose records, literal published tables and
+inactive exports retain their source representations.
+
+Matrices now start with `record_id` and `row_type`, followed by original
+identifiers/source labels, measurements and uncertainty, source coordinates,
+and reading/provenance fields. Snapshot headers use `snake_case`; equivalent
+pixel coordinates and plot symbols have common names. Unambiguous analysis
+metadata aliases are aligned in 14 items, and Shultz's accidental `note.x` /
+`note.y` suffixes now have explicit digitization/identity names. Existing
+measurement codes, units, precision, observation levels and row order are
+preserved. Explicitly named matching 1-SD endpoints are beside their means.
+197 documented legacy analysis `NA` tokens in four items use empty fields;
+real zeros and printed source missing symbols remain distinct.
+
+**No local scientific measurement changed.** Both Python and R reconstruct all
+128 former local matrices exactly, cell for cell, through the explicit layout
+mapping, including source-context rows, notes and missing-value representation.
+The current item snapshot remains the only scientific input; old captures are
+verification evidence. The compatibility adapters contain header/layout
+metadata, not replacement measurement arrays. All 64 readers ran successfully;
+all 65 registered/reference replots ran with pixels identical to their prior,
+source-reviewed PNGs. Prior scientific source comparisons and omissions carry
+forward; this is not a new human visual signoff.
+
+Six older public TSVs differed from local CSVs. They now match their unchanged
+local scientific data: Ballesteros Figure 3B had integer/decimal spelling
+differences; Hevner Figures 31/32 had missing-token differences; Koay 1998b
+Figures 8/9 had quote escaping in notes; Kochiyama Figure 3A lacked three
+existing upper-1SD columns and had decimal spelling differences. These are
+logged in `figure_format_public_parity_repairs.csv`; pre-format inputs are
+indexed in `figure_format_before_inputs.csv` (192 byte-hashed captures).
+
+Conventions and future-entry instructions: `_keys/README_figure_matrix_format.md`.
+The 2,017-field map is `figure_matrix_format_column_map.csv`; the executable
+mapping is `_keys/figure_matrix_layout.json`. Each affected item README records
+the reader/replot commands and retained limits. `AGENTS.md` and the constructed-
+snapshot HOWTO now point to the same convention.
+
+Run `python3 ____TODO/verify_figure_matrix_format.py` and
+`python3 ____TODO/verify_figure_snapshot_audit.py`. Format checks cover all 128
+local matrices and all 64 public pairs. Source diagnostics remain at 2,058;
+the geometry input manifest also hashes the format declaration and adapters.
+The source audit remains **106 complete at extracted precision / 6 partial /
+13 other workflows**. **All 125 human signoffs remain pending and unchanged;
+registry workbooks are unchanged.** No extraction, fit or merge was rerun to
+change a measurement; the separate 2014 frozen-reference writer was checked
+for idempotence after applying the layout adapter.
+
+Earlier sections retain historical field names, counts and access states.
+Use this section and the column map for the current format; the B/C and source-
+lead section immediately below remains the current scientific finding.
+
+
+## 2026-12-01 Chugani B/C corrections and located thesis holdings (scientific source follow-up)
 
 **Ten additional native Chugani B/C glyphs recovered; four series classifications and 24 other provisional slot assignments corrected.** Figure 2B–D now contains **242 rows: B 110 / C 83 / D 49**. All 232 earlier measured abscissae and uptake values remain unchanged. Exposed square corners, ring interiors, semicircles and triangle bases support the readings; partial edges retain approximately ±2-source-pixel limits. The standalone replot was run and inspected against the source. Patient identities remain unresolved and synthetic slots remain bookkeeping.
 

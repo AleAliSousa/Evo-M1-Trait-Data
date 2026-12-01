@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Owner decision 2026-10-16: the public TSV is written automatically with the analysis CSV.
 ## Release switches default ON here; every identity/registry/overwrite check below is unchanged.
 if (!nzchar(Sys.getenv("EVOM1_ALLOW_PUBLIC_TSV"))) Sys.setenv(EVOM1_ALLOW_PUBLIC_TSV = "validated")
@@ -34,7 +44,7 @@ base <- local({
   while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
   if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
 })
-read_source <- function(path) utils::read.csv(path, colClasses = "character",
+read_source <- function(path) figure_read_csv(path, colClasses = "character",
   stringsAsFactors = FALSE, check.names = FALSE, fileEncoding = "UTF-8", na.strings = "")
 snap <- read_source(file.path(folder, paste0(item_name, "_snapshot.csv")))
 cal <- read_source(file.path(folder, "reference_tables", paste0(item_name, "_calibration.csv")))
@@ -128,3 +138,6 @@ if (authority && identical(Sys.getenv("EVOM1_ALLOW_PUBLIC_TSV"), "validated")) {
                        sep = "\t", row.names = FALSE, na = "", fileEncoding = "UTF-8")
   }
 } else warning("Public TSV withheld: fresh authority and explicit post-validation publication gate required.")
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Braitenberg_Schüz_1998_Figure62")

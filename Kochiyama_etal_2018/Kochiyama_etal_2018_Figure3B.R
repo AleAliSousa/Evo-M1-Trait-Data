@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Kochiyama_etal_2018 — Figure 3B
 ## Absolute left/right cerebellar volumes (cc) read from Figure 3(b).
 ##
@@ -22,7 +32,7 @@ structure_map <- c("Ce A"="Cerebellum", "Ce P"="Cerebellum")
 subregion_map <- c("Ce A"="anterior", "Ce P"="posterior")
 group_map <- c("NT"="Neanderthal", "EH"="early Homo sapiens", "MH"="modern Homo sapiens")
 
-raw <- read.csv("Kochiyama_etal_2018_Figure3B_snapshot.csv", skip = 1,
+raw <- figure_read_csv("Kochiyama_etal_2018_Figure3B_snapshot.csv", skip = 1,
                 colClasses = "character", check.names = FALSE, na.strings = c("", "NA"))
 as_num <- function(x) suppressWarnings(as.numeric(x))
 clean <- data.frame(
@@ -42,7 +52,7 @@ stopifnot(nrow(clean) == 12L, !anyNA(clean$Structure), !anyNA(clean$Subregion), 
 
 ## Taxon assignment for the printed group codes (NT/EH/MH are group hypotheses):
 ## binomial, basis and taxon type from reference_tables/<item>_taxa.csv.
-taxa <- read.csv(file.path("reference_tables", paste0(item_name, "_taxa.csv")),
+taxa <- figure_read_csv(file.path("reference_tables", paste0(item_name, "_taxa.csv")),
                  stringsAsFactors = FALSE, na.strings = c("", "NA"))
 ti <- match(clean$Group_printed, taxa$printed_name)
 stopifnot(!anyNA(ti))
@@ -71,3 +81,6 @@ if (is.na(base)) {
   }
 }
 message(item_name, ": ", nrow(clean), " rows")
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Kochiyama_etal_2018_Figure3B")

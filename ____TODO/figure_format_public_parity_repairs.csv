@@ -1,0 +1,7 @@
+item,before_tsv_rows,analysis_rows,missing_public_columns,extra_public_columns,different_common_columns,action
+BallesterosYáñez_etal_2006_Figure3B,48,48,,,spines_per_10um_approx,Aligned public TSV with unchanged analysis CSV; see frozen before capture
+Hevner_etal_1995_Figure31,35,35,,,mean_printed_in_text;dispersion_printed_in_text;dispersion_type_in_text;page_in_text,Aligned public TSV with unchanged analysis CSV; see frozen before capture
+Hevner_etal_1995_Figure32,11,11,,,mean_printed_in_text;dispersion_printed_in_text;dispersion_type_in_text;page_in_text,Aligned public TSV with unchanged analysis CSV; see frozen before capture
+Koay_etal_1998_b_Figure8,30,30,,,binomial_source,Aligned public TSV with unchanged analysis CSV; see frozen before capture
+Koay_etal_1998_b_Figure9,24,24,,,note,Aligned public TSV with unchanged analysis CSV; see frozen before capture
+Kochiyama_etal_2018_Figure3A,13,13,NT_upper_1SD_rel;EH_upper_1SD_rel;MH_upper_1SD_rel,,NT_rel;EH_rel;MH_rel,Aligned public TSV with unchanged analysis CSV; see frozen before capture

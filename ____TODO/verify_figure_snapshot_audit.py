@@ -13,6 +13,11 @@ from pathlib import Path
 import subprocess
 from collections import Counter
 
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"_helpers"))
+from figure_matrix_format import legacy_text, schema_for
+from verify_figure_matrix_format import verify as verify_matrix_format
+
 from openpyxl import load_workbook
 
 ROOT=Path(__file__).resolve().parent.parent
@@ -20,6 +25,8 @@ TODO=ROOT/'____TODO'
 
 
 def csv_rows(path,delimiter=','):
+    if schema_for(path) is not None:
+        return list(csv.DictReader(io.StringIO(legacy_text(path))))
     with path.open(newline='',encoding='utf-8-sig') as f:
         return list(csv.DictReader(f,delimiter=delimiter))
 
@@ -27,6 +34,18 @@ def csv_rows(path,delimiter=','):
 def main():
     # Earlier unchanged-input assertions refer to earlier passes. Preserve their
     # exact captured bytes when a later, explicitly audited correction supersedes them.
+    format_captures={r['path']:r for r in csv_rows(TODO/'figure_format_before_inputs.csv')}
+    def before_format_hash(path):
+        r=format_captures.get(path)
+        if r is None:
+            return hashlib.sha256((ROOT/path).read_bytes()).hexdigest()
+        capture=ROOT/r['capture']
+        assert hashlib.sha256(capture.read_bytes()).hexdigest()==r['sha256'],path
+        # Require every old cell, header and row position to survive the layout adapter.
+        old=list(csv.reader(io.StringIO(capture.read_text(encoding='utf-8-sig'))))
+        restored=list(csv.reader(io.StringIO(legacy_text(ROOT/path))))
+        assert old==restored,(path,'formatting altered legacy cells')
+        return r['sha256']
     captures={r['path']:r for r in csv_rows(TODO/'figure_PET2014_before_inputs.csv')}
     unmatched_captures={r['path']:r for r in csv_rows(TODO/'figure_unmatched_before_inputs.csv')}
     assert len(unmatched_captures)==12
@@ -39,7 +58,7 @@ def main():
     revised_paths={'Chugani_etal_1987/Chugani_etal_1987_Figure2B-D'+suffix
                    for suffix in ['.csv','_snapshot.csv']}
     def check_historical_hash(path, expected):
-        actual=hashlib.sha256((ROOT/path).read_bytes()).hexdigest()
+        actual=before_format_hash(path)
         if actual==expected:
             return
         assert path in revised_paths,path
@@ -193,7 +212,7 @@ def main():
     snapshot_path='Chugani_etal_1987/'+item+'_snapshot.csv'
     def snapshot_rows(path):
         return list(csv.DictReader(io.StringIO('\n'.join(
-            line for line in path.read_text().splitlines() if not line.startswith('#')))))
+            line for line in legacy_text(path).splitlines() if not line.startswith('#')))))
     old_snapshot=snapshot_rows(ROOT/captures[snapshot_path]['capture'])
     new_snapshot=snapshot_rows(ROOT/unmatched_captures[snapshot_path]['capture'])
     snapshot_allowed={'series_as_printed','plot_symbol','subject_slot','age_as_printed_Table1','ncc'}
@@ -336,7 +355,7 @@ def main():
     assert len(age_fixes)==104 and all(r['before']!=r['after'] and r['human_visual_signoff']=='pending' for r in age_fixes)
     for path,r in bc_captures.items():
         if path not in revised_paths and not path.endswith('Figure2_source_slot_coverage.csv'):
-            assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==r['sha256'],path
+            assert before_format_hash(path)==r['sha256'],path
     carlo=csv_rows(ROOT/'Carlo_Stevens_2013/Carlo_Stevens_2013_Figure2.csv')
     c6=next(r for r in carlo if r['point_id']=='6');c7=next(r for r in carlo if r['point_id']=='7')
     assert float(c6['neurons_per_mm2'])==92100 and float(c6['glia_per_mm2'])==42900
@@ -375,11 +394,12 @@ def main():
         assert hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest()==r['sha256'],r['path']
     # The registry workbooks, including their human signoff fields, were not edited.
     assert subprocess.run(['git','diff','--quiet','--','__ReadMe.xlsx','__ReadMeAddON.xlsx'],cwd=ROOT).returncode==0
+    matrix_format=verify_matrix_format()
     report={'audit_date':'2026-12-01','ledger_rows':len(ledger),'status_counts':dict(status),
             'replot_pairs':replots,'nonreplot_rows':len(nonreplot),'human_signoffs_pending_unchanged':125,
             'source_review_rows':len(review),'geometry_diagnostics':len(geometry),
             'geometry_diagnostic_results':dict(Counter(r['result'] for r in geometry)),
-            'hashed_geometry_inputs':len(inputs),'corrected_outputs':built,
+            'hashed_geometry_inputs':len(inputs),'corrected_outputs':built,'matrix_format':matrix_format,
             'remaining11_cases_reviewed':11,'remaining11_cases_resolved':5,
             'remaining6_cases_revisited':len(six),'remaining6_newly_resolved':0,
             'remaining6_source_attempts':len(source_attempts),'chugani_child_replot_abscissae':child_abscissae,

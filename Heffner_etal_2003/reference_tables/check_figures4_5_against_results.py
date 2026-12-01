@@ -8,24 +8,27 @@ axis; it does not refit the audiogram or edit extracted data.
 import csv
 import math
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"_helpers"))
+from figure_matrix_format import dict_reader as figure_dict_reader
 
 
 folder = Path(__file__).resolve().parents[1]
 with (folder / "Heffner_etal_2003_Figure4.csv").open(newline="") as handle:
     curve = [
-        row for row in csv.DictReader(handle)
+        row for row in figure_dict_reader(handle)
         if row["Species"] == "Artibeus jamaicensis"
     ]
 curve.sort(key=lambda row: int(row["vertex_index"]))
 with (folder / "Heffner_etal_2003_Figure5.csv").open(newline="") as handle:
     markers = [
-        row for row in csv.DictReader(handle)
+        row for row in figure_dict_reader(handle)
         if row["Species"] == "Artibeus jamaicensis"
     ]
 if len(markers) != 1:
     raise ValueError("Expected one Artibeus marker in Figure 5")
 with (folder / "Heffner_etal_2003_ResultsText.csv").open(newline="") as handle:
-    printed = next(csv.DictReader(handle))
+    printed = next(figure_dict_reader(handle))
 
 crossings = []
 for first, second in zip(curve, curve[1:]):

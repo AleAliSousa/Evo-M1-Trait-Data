@@ -1,4 +1,4 @@
-area,condition_3D,condition_2D
-M2,4230,3865
-S2,2732,2591
-V2L/TeA,1875,1650
+"record_id","row_type","condition_3d","condition_2d","area"
+"r0001","data","4230","3865","M2"
+"r0002","data","2732","2591","S2"
+"r0003","data","1875","1650","V2L/TeA"

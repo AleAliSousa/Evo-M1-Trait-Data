@@ -1,3 +1,13 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Kochiyama_etal_2018 — Extended Data Figure 4
 ## Relative volumes (region volume / mean MH volume; MH = 1.0) of the 13 parcellated
 ## regions among NT, EH and MH under the individual-brain (4 x 1185) reconstruction,
@@ -40,7 +50,7 @@ subregion_map <- c("Fr SM"="superior and middle","Fr I"="inferior","Fr O"="orbit
   "Oc I"="inferior","Ce V"="vermis","Ce A"="anterior","Ce P"="posterior")
 as_num <- function(x) suppressWarnings(as.numeric(x))
 
-raw <- read.csv(paste0(item_name, "_snapshot.csv"), skip = 1, fill = TRUE,
+raw <- figure_read_csv(paste0(item_name, "_snapshot.csv"), skip = 1, fill = TRUE,
                 colClasses = "character", check.names = FALSE, na.strings = c("", "NA"))
 raw <- raw[raw$Region %in% names(structure_map), , drop = FALSE]   # drops the trailing Cohen's d note line
 clean <- data.frame(
@@ -77,3 +87,6 @@ if (is.na(base)) {
   }
 }
 message(item_name, ": ", nrow(clean), " rows")
+
+# Save the common layout after the source-specific calculations.
+format_figure_outputs("Kochiyama_etal_2018_ExtendedDataFigure4")

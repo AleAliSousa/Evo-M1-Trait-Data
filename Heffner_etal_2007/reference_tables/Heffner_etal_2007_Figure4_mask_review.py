@@ -3,6 +3,9 @@ Run with Python containing numpy, Pillow and scikit-image. Does not extract,
 segment, write measurements or overwrite snapshots. Uses the deposited mask.
 """
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"_helpers"))
+from figure_matrix_format import legacy_text
 import csv,io
 import xml.etree.ElementTree as ET
 import numpy as np
@@ -31,7 +34,7 @@ def main():
     rows=list(csv.DictReader(HERE.joinpath(ITEM+'_contour_vertices.csv').open()))
     paths={p.attrib['id']:p.attrib['d'] for p in ET.parse(HERE/(ITEM+'_editable_contours.svg')).getroot() if 'id' in p.attrib}
     metrics=list(csv.DictReader(HERE.joinpath(ITEM+'_mask_metric_audit.csv').open()))
-    snap=list(csv.DictReader(l for l in HERE.parent.joinpath(ITEM+'_snapshot.csv').read_text().splitlines() if not l.startswith('#')))
+    snap=list(csv.DictReader(l for l in legacy_text(HERE.parent.joinpath(ITEM+'_snapshot.csv')).splitlines() if not l.startswith('#')))
     for panel,c0,c1,r in zip(['Ph','Cp'],[0,460],[460,906],snap):
         z=mask[:,c0:c1];scale=int(r['scale_bar_px'])
         for field,truth in [('outline',z>0),('ge25',np.isin(z,[2,3,4])),('ge50',np.isin(z,[3,4])),('ge75',z==4),('optic_disc',z==5)]:

@@ -1,10 +1,11 @@
 # Reader shared by the Nick/Fran source batch. Frozen files are never rewritten here.
 build_source_table <- function(folder, item_name, base, raw_transform=NULL) {
+  source(file.path(base, '_helpers', 'figure_matrix_format.R'), local=environment())
   spec <- jsonlite::fromJSON(file.path(folder, 'reference_tables', paste0(item_name, '_build.json')), simplifyVector = FALSE)
   frozen <- file.path(folder, spec$snapshot)
   if (grepl('\\.xlsx?$', frozen)) {
     raw <- as.data.frame(readxl::read_excel(frozen, sheet=spec$sheet, skip=spec$skip, col_types='text', .name_repair='minimal'), check.names=FALSE)
-  } else raw <- read.csv(frozen, skip=if(is.null(spec$csv_skip)) 0L else spec$csv_skip,
+  } else raw <- figure_read_csv(frozen, skip=if(is.null(spec$csv_skip)) 0L else spec$csv_skip,
                          check.names=FALSE, colClasses='character', na.strings=NULL)
   raw[is.na(raw)] <- ''
   if (!is.null(raw_transform)) raw <- raw_transform(raw)

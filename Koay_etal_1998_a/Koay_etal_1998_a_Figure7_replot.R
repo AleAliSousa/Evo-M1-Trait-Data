@@ -1,9 +1,19 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 # Replot the extracted Figure 7 points without rerunning digitisation or fits.
 args <- grep("^--file=", commandArgs(FALSE), value = TRUE)
 if (length(args) != 1L) stop("Run with Rscript")
 folder <- dirname(normalizePath(sub("^--file=", "", args[[1]])))
 item <- "Koay_etal_1998_a_Figure7"
-d <- read.csv(file.path(folder, paste0(item, ".csv")), check.names = FALSE,
+d <- figure_read_csv(file.path(folder, paste0(item, ".csv")), check.names = FALSE,
               stringsAsFactors = FALSE)
 x <- as.numeric(d$high_freq_hearing_limit_60dB_kHz)
 y <- as.numeric(d$low_freq_hearing_limit_60dB_kHz)

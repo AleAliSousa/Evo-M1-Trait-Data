@@ -1,13 +1,16 @@
 """Cross-item check; writes only its comparison CSV, not item data or merges."""
 import csv
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"_helpers"))
+from figure_matrix_format import dict_reader as figure_dict_reader
 
 folder = Path(__file__).resolve().parent
 
 
 def read(name):
     with (folder / name).open(newline="") as stream:
-        return list(csv.DictReader(stream))
+        return list(figure_dict_reader(stream))
 
 
 a = {row["Region_code"]: row for row in read("Kochiyama_etal_2018_Figure3A.csv")}

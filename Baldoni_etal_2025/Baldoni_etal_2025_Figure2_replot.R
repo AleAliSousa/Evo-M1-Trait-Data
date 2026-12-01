@@ -1,11 +1,21 @@
+# Common figure-matrix fields; retain legacy calculation names internally.
+local({
+  a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
+  p <- if (length(a)) sub('^--file=','',a[1]) else NULL
+  for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { p <- fr$ofile; break }
+  if (is.null(p)) stop('Run this saved figure script with Rscript or source().')
+  d <- dirname(normalizePath(p))
+  while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
+  source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
+})
 ## Replot exact deposited individual counts plus separately digitized posterior summaries.
 me <- "Baldoni_etal_2025_Figure2_replot.R"
 a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
 if (!length(a) || basename(sub("^--file=", "", a[1])) != me) stop("Run with Rscript")
 folder <- dirname(normalizePath(sub("^--file=", "", a[1])))
 base <- sub("_replot\\.R$", "", me)
-d <- utils::read.csv(file.path(folder, paste0(base, ".csv")), check.names = FALSE)
-p <- utils::read.csv(file.path(folder, "reference_tables", paste0(base, "_posterior_digitized.csv")), check.names = FALSE)
+d <- figure_read_csv(file.path(folder, paste0(base, ".csv")), check.names = FALSE)
+p <- figure_read_csv(file.path(folder, "reference_tables", paste0(base, "_posterior_digitized.csv")), check.names = FALSE)
 stopifnot(nrow(d) == 98L, nrow(p) == 28L)
 d <- d[d$figure2_plotted, , drop = FALSE]
 regions <- unique(d$Structure_as_published)

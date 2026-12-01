@@ -89,3 +89,20 @@ All 49 frozen polyline vertices have native source ink support and were inspecte
 Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
 
 Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+
+## Common figure-matrix layout (2026-12-01)
+
+The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
+
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+
+Commands: `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure4.R`; `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure4_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
+
+```text
+# Heffner_etal_2003_Figure4 constructed snapshot -- digitised audiogram polylines.
+# x ticks [1, 2, 4, 8, 16, 20, 25, 32, 40, 56, 80, 100, 140, 160] kHz at px [125.0, 229.5, 334.0, 436.0, 540.0, 574.5, 608.0, 644.5, 679.0, 729.0, 784.0, 818.0, 868.0, 888.0]; log-fit residuals (%): [0.32, 0.51, 0.71, -0.76, -0.89, -0.26, -0.29, -0.7, -0.07, -0.46, 0.46, 0.76, 0.37, 0.32]
+# y ticks [90, 80, 70, 60, 50, 40, 30, 20, 10, 0] dB SPL at px [14.5, 71.0, 125.0, 181.5, 235.0, 289.0, 346.0, 400.0, 453.5, 510.0]; linear-fit residuals (dB): [0.18, -0.11, 0.05, -0.24, 0.02, 0.18, -0.2, -0.03, 0.22, -0.07]
+# vertex frequencies are AS EXTRACTED, not snapped to nominal test frequencies.
+```

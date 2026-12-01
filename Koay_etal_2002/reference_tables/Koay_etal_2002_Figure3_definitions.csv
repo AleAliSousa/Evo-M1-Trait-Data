@@ -9,3 +9,5 @@
 "data_role","primary for the behavioural series, secondary for the replotted inferior-colliculus series","","","","note","","Koay_etal_2002_Figure3","",""
 "value_origin","digitised_from_figure for every value","","","","note","","Koay_etal_2002_Figure3","",""
 "note","Per-point note; carries the vertex caveat for the behavioural series","","","","note","","Koay_etal_2002_Figure3","",""
+"record_id","Formatting row identifier in retained item order; not a patient, specimen or taxon identity.","","","","info","","Koay_etal_2002_Figure3","Common figure-matrix layout; see _keys/README_figure_matrix_format.md.",""
+"row_type","Record role. Data denotes an extracted data record; source-specific role fields remain authoritative.","","","","info","","Koay_etal_2002_Figure3","Common figure-matrix layout; see _keys/README_figure_matrix_format.md.",""

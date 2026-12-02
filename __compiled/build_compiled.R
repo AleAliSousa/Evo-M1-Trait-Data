@@ -196,32 +196,120 @@ auth_parts <- function(a) {
   au <- ifelse(grepl("[a-z]", a), sub("^[^a-z]*([a-z]+).*$", "\\1", a), "")
   list(year = suppressWarnings(as.integer(yr)), author = au)
 }
-epithet_stem <- function(x) sub("(us|um|a|is|e|er|ra|i|ii|ae|ensis|ense)$", "", tolower(sub("^.* ", "", x)))
+# One epithet, however spelt: the variant spellings the zoological code treats as one name (ICZN Art. 58:
+# ae/oe/e, ei/i/y, c/k, f/ph, aspirated or not, single or double consonant, ct/t, i/j, u/v, -i/-ii,
+# -ae/-iae, -orum/-iorum, -ensis/-iensis) and the gender endings of Art. 34.2 (-us/-a/-um, -is/-e,
+# -er/-ra/-rum). No two of the 6,904 valid species of MDD v2.5, nor of the 7,065 NCBI current species
+# names in _keys/ncbi_name_reports.csv, share a genus and this key (checked 2 December 2026).
+epithet_key <- function(x) {
+  e <- tolower(iconv(sub("^.* ", "", x), "UTF-8", "ASCII//TRANSLIT", sub = ""))
+  e <- gsub("[^a-z]", "", e)
+  e <- sub("iensis$", "ensis", e); e <- sub("iense$", "ense", e)
+  e <- sub("ii$", "i", e); e <- sub("iae$", "ae", e); e <- sub("iorum$", "orum", e); e <- sub("iarum$", "arum", e)
+  e <- sub("(um|us|a|is|e)$", "", e); e <- sub("er$", "r", e)
+  for (p in list(c("ae", "e"), c("oe", "e"), c("ph", "f"), c("k", "c"), c("rh", "r"), c("th", "t"), c("ch", "c"),
+                 c("ct", "t"), c("ei", "i"), c("y", "i"), c("j", "i"), c("v", "u")))
+    e <- gsub(p[1], p[2], e, fixed = TRUE)
+  gsub("(.)\\1+", "\\1", e)
+}
+binom <- function(x) grepl("^[A-Z][a-z-]+ [a-z][a-z-]+$", x)
+genus_of <- function(x) sub(" .*$", "", x)
 same_type <- function(name, name_auth, current, current_auth) {
   pa <- auth_parts(name_auth); pc <- auth_parts(current_auth)
   both <- !is.na(pa$year) & !is.na(pc$year) & nzchar(pa$author) & nzchar(pc$author)
-  E <- epithet_stem(name) == epithet_stem(current); W <- pa$author == pc$author
+  E <- epithet_key(name) == epithet_key(current); W <- pa$author == pc$author
   dy <- abs(pa$year - pc$year)
   ifelse(both, (dy == 0 & (W | E)) | (dy == 1 & W & E), E)
 }
 ncbi_one$same_type <- same_type(ncbi_one$query, ncbi_one$name_authority, ncbi_one$current_name, ncbi_one$current_authority)
 ncbi_one$same_type[is.na(ncbi_one$same_type)] <- FALSE
-ncbi_ok <- ncbi_one$rank == "species" & ncbi_one$name_class %in% c("homotypic_synonym", "basionym") &
-  ncbi_one$same_type & nzchar(ncbi_one$current_name) & ncbi_one$current_name != ncbi_one$query &
+# A spelling of the current name (same genus, same epithet key) is the current name, whatever NCBI's
+# label: NCBI files some -i/-ii spellings as heterotypic synonyms of the same taxon (e.g. Callithrix
+# kuhli under Callithrix kuhlii, taxid 867363).
+ncbi_one$spelling <- ncbi_one$rank == "species" & ncbi_one$name_class %in% c("heterotypic_synonym", "other") &
+  binom(ncbi_one$query) & binom(ncbi_one$current_name) & genus_of(ncbi_one$query) == genus_of(ncbi_one$current_name) &
+  epithet_key(ncbi_one$query) == epithet_key(ncbi_one$current_name)
+ncbi_ok <- ncbi_one$rank == "species" &
+  ((ncbi_one$name_class %in% c("homotypic_synonym", "basionym") & ncbi_one$same_type) | ncbi_one$spelling) &
+  nzchar(ncbi_one$current_name) & ncbi_one$current_name != ncbi_one$query &
   !ncbi_one$query %in% SL_NAMES & !ncbi_one$query %in% POOLED_SUBSPECIES
 ncbi_map  <- setNames(ncbi_one$current_name[ncbi_ok], ncbi_one$query[ncbi_ok])
+# ---- Names NCBI does not have: MDD, PBDB, GBIF, ITIS (step 21) ----------------
+# The ladder of _keys/README_navigation_taxonomy.md ("Not in NCBI is not a terminal status") applied to names.
+# _keys/name_fallback_reports.csv (written by _keys/fetch_name_fallbacks.py) holds one row per name and
+# authority asked; for a name NCBI does not have, the first authority on the ladder with a decisive answer
+# decides:
+#   MDD (mammals, curated as current taxonomy like NCBI): a name of the same type (a recombination or
+#     misspelling of the valid species' own name) is served under MDD's valid name.
+#   PBDB (fossils), GBIF and ITIS: a name of the same type (PBDB: recombined, objective synonym, replacement
+#     name, misspelling; GBIF: the evidence rule above; ITIS: original or subsequent combination,
+#     misspelling) is joined only when its accepted name is a name the project already uses, i.e. when it
+#     unites two names; a single name is not renamed to their choice (their accepted names are older
+#     combinations for some fossils: GBIF Proconsul for Ekembo heseloni, PBDB Macropus for Procoptodon goliah).
+#   Everywhere: a subjective (heterotypic) synonym, a fuzzy match, or a name with two candidate species is
+#     listed, not joined.
+fb <- read_key_chr("_keys/name_fallback_reports.csv")
+if (!all(c("query", "authority", "status", "match_type", "matched_authority", "accepted_name", "accepted_authority") %in% names(fb)))
+  stop("_keys/name_fallback_reports.csv lacks columns.", call. = FALSE)
+fb <- fb[fb$query %in% ncbi_one$query[ncbi_one$name_class == "not_found"], , drop = FALSE]
+fb$auth <- sub(" v[0-9.]+$", "", fb$authority)
+gbif_same <- fb$auth == "GBIF backbone" & fb$match_type == "exact" & fb$status %in% c("synonym", "homotypic_synonym") &
+  (fb$status == "homotypic_synonym" | same_type(fb$query, fb$matched_authority, fb$accepted_name, fb$accepted_authority))
+fb$same <- (fb$auth %in% c("MDD", "PBDB", "ITIS") & fb$status == "homotypic_synonym") | gbif_same
+fb$decisive <- ifelse(fb$auth %in% c("MDD", "PBDB"), TRUE,
+                 ifelse(fb$auth == "GBIF backbone", fb$match_type == "exact" & (fb$status %in% c("valid", "heterotypic_synonym") | gbif_same),
+                 !fb$status %in% c("not_found", "ambiguous", "")))
+fb$rank_order <- match(fb$auth, c("MDD", "PBDB", "GBIF backbone", "ITIS"))
+fb <- fb[order(fb$query, !fb$decisive, fb$rank_order), , drop = FALSE]
+fb_one <- fb[!duplicated(fb$query), , drop = FALSE]                  # the deciding (or, if none decides, the first) answer
+# names the feeds, data points, keys and tree use (not names asked of NCBI only because they are served)
+in_use <- unique(ncbi_rep$query[if ("asked_because" %in% names(ncbi_rep)) ncbi_rep$asked_because != "served name" else TRUE])
+fb_ok <- fb_one$decisive & fb_one$same & binom(fb_one$query) & binom(fb_one$accepted_name) & fb_one$accepted_name != fb_one$query &
+  !fb_one$query %in% SL_NAMES & !fb_one$query %in% POOLED_SUBSPECIES &
+  (fb_one$auth == "MDD" | fb_one$accepted_name %in% in_use)
+fallback_map <- setNames(fb_one$accepted_name[fb_ok], fb_one$query[fb_ok])
 alias_map <- setNames(trimws(as.character(aliases$canonical)), trimws(as.character(aliases$variant)))
+spelling_map <- setNames(character(0), character(0))                 # filled below
 unalias <- function(sp) {
   out <- unname(sp)
-  for (i in 1:5) {                     # aliases, then NCBI, until nothing changes
+  for (i in 1:6) {                     # aliases, NCBI, the ladder, spellings, until nothing changes
     a <- alias_map[out]; nxt <- ifelse(is.na(a), out, unname(a))
     b <- ncbi_map[nxt];  nxt <- ifelse(is.na(b), nxt, unname(b))
+    f <- fallback_map[nxt]; nxt <- ifelse(is.na(f), nxt, unname(f))
+    s <- spelling_map[nxt]; nxt <- ifelse(is.na(s), nxt, unname(s))
     nxt <- unname(nxt)
     if (identical(nxt, out)) return(out)
     out <- nxt
   }
   stop("species names: the aliases and the NCBI names form a loop.", call. = FALSE)
 }
+# ---- Spellings of one name among the names in use (step 21) -----------------
+# After the joins above, two served names of one genus with the same epithet key are one name spelt two
+# ways (e.g. Lagothrix lagothricha of MDD and Lagothrix lagotricha of NCBI; Alouatta palliatus and
+# Alouatta palliata). A name NCBI has no record of is served under the one NCBI current name of its
+# spelling, or, if NCBI has none, under the one MDD valid name. Names NCBI has a record of keep NCBI's
+# answer; a spelling with two NCBI current names, or two MDD valid names, is not joined.
+ncbi_current <- unique(ncbi_rep$current_name[ncbi_rep$rank == "species" & nzchar(ncbi_rep$current_name)])
+ncbi_has <- unique(ncbi_rep$query[ncbi_rep$name_class != "not_found"])
+mdd_valid <- unique(fb$accepted_name[fb$auth == "MDD" & fb$status %in% c("valid", "homotypic_synonym", "heterotypic_synonym") &
+                                       nzchar(fb$accepted_name)])
+spelling_basis <- character(0)
+local({
+  S <- unique(unalias(in_use)); S <- S[binom(S)]
+  grp <- split(S, paste(genus_of(S), epithet_key(S)))
+  grp <- grp[lengths(grp) > 1]
+  m <- character(0); why <- character(0)
+  for (g in grp) {
+    cur <- g[g %in% ncbi_current]; mv <- g[g %in% mdd_valid]
+    tgt <- if (length(cur) == 1) cur else if (!length(cur) && length(mv) == 1) mv else NA_character_
+    if (is.na(tgt)) next
+    j <- g[g != tgt & !g %in% ncbi_current & !g %in% ncbi_has & !g %in% SL_NAMES & !g %in% POOLED_SUBSPECIES &
+             !(g %in% mdd_valid & !length(cur))]
+    m <- c(m, setNames(rep(tgt, length(j)), j))
+    why <- c(why, setNames(rep(if (length(cur) == 1) "NCBI current name" else "MDD valid name", length(j)), j))
+  }
+  spelling_map <<- m; spelling_basis <<- why
+})
 alias_only <- function(sp) { a <- unname(alias_map[sp]); ifelse(is.na(a), sp, a) }   # the aliases alone
 # the one route: data points under the served names (the rules then see one species per taxon)
 dp_all <- dp_points(repo, rename = unalias)
@@ -863,8 +951,8 @@ close(reg_con)
 cat(sprintf("subspecies register: %d filed, %d not filed\n", sum(reg$status == "filed"), sum(reg$status != "filed")))
 
 # ---- species names: the map the apps read, and the register for the owner ----------
-# species_names.csv: every name that is served under another name (the aliases and the NCBI joins),
-# with the name it is served as. species_name_register.csv: every name the table received that NCBI
+# species_names.csv: every name that is served under another name (the aliases, the NCBI joins, the
+# ladder of MDD, PBDB, GBIF and ITIS, and spellings of one name), with the name it is served as. species_name_register.csv: every name the table received that NCBI
 # does not list as current, with what was done and why (joined; not joined, and why; not in NCBI).
 write_small <- function(d, file) {
   cells <- lapply(names(d), function(nm) if (is.character(d[[nm]])) fmt_chr(d[[nm]]) else fmt_int(as.integer(d[[nm]])))
@@ -873,17 +961,22 @@ write_small <- function(d, file) {
              con, sep = "\n", useBytes = TRUE)
   close(con)
 }
-nm_all <- sort(unique(c(names(alias_map), names(ncbi_map))), method = "radix")
+nm_all <- sort(unique(c(names(alias_map), names(ncbi_map), names(fallback_map), names(spelling_map))), method = "radix")
 nr <- ncbi_one[match(nm_all, ncbi_one$query), , drop = FALSE]
+fr <- fb_one[match(nm_all, fb_one$query), , drop = FALSE]
 species_names <- data.frame(
   name = nm_all, served_as = unalias(nm_all),
   basis = ifelse(nm_all %in% names(alias_map), "alias (_keys/species_display_aliases.csv)",
-                 ifelse(nr$name_class == "basionym", "NCBI: basionym", "NCBI: homotypic synonym")),
+          ifelse(nm_all %in% names(fallback_map), paste0(fr$authority, ": same type (", ifelse(nzchar(fr$note), fr$note, fr$status), ")"),
+          ifelse(nm_all %in% names(spelling_map), paste0("spelling of the same name (ICZN Art. 58, 34.2); served as the ",
+                                                         unname(spelling_basis[nm_all])),
+          ifelse(!is.na(nr$spelling) & nr$spelling, paste0("NCBI: spelling of the current name (NCBI's label: ", gsub("_", " ", nr$name_class), ")"),
+                 ifelse(nr$name_class == "basionym", "NCBI: basionym", "NCBI: homotypic synonym"))))),
   ncbi_taxid = ifelse(is.na(nr$tax_id), "", nr$tax_id), stringsAsFactors = FALSE)
 species_names <- species_names[species_names$served_as != species_names$name, , drop = FALSE]
 write_small(species_names, "species_names.csv")
-left <- intersect(unique(compiled$Species), names(ncbi_map))
-if (length(left)) stop("species names: still served under an NCBI homotypic synonym: ", paste(head(left, 5), collapse = "; "), call. = FALSE)
+left <- intersect(unique(compiled$Species), c(names(ncbi_map), names(fallback_map), names(spelling_map)))
+if (length(left)) stop("species names: still served under a name of the same type as another: ", paste(head(left, 5), collapse = "; "), call. = FALSE)
 rin <- table(names_in$Species); pin <- table(dp_species_in)
 cand <- sort(unique(c(names(rin), names(pin))), method = "radix")
 q <- ncbi_rep[ncbi_rep$query %in% cand, , drop = FALSE]
@@ -896,6 +989,37 @@ action <- rep("", length(cand))                               # NCBI's current n
 action[!latin & cls == "not queried"] <- "not queried: not a Latin name"
 action[latin & cls == "not queried"]  <- "not yet queried (run _keys/fetch_ncbi_names.py)"
 action[cls == "not_found"] <- "not in NCBI Taxonomy"
+f1 <- fb_one[match(cand, fb_one$query), , drop = FALSE]; nf <- cls == "not_found" & !is.na(f1$query)
+fa <- f1$authority; acc <- f1$accepted_name
+action[nf & f1$status == "valid" & f1$decisive] <- paste0("not in NCBI; valid in ", fa[nf & f1$status == "valid" & f1$decisive])
+action[nf & f1$status == "heterotypic_synonym"] <- paste0("not joined: ", fa[nf & f1$status == "heterotypic_synonym"], ": junior synonym of ", acc[nf & f1$status == "heterotypic_synonym"], " (a lump), awaiting a decision")
+action[nf & f1$status == "ambiguous"] <- paste0("not joined: ", fa[nf & f1$status == "ambiguous"], ": more than one species (", acc[nf & f1$status == "ambiguous"], ")")
+x <- nf & f1$same & f1$decisive & !(cand %in% names(fallback_map))
+action[x] <- paste0("not renamed: ", fa[x], ": same type as ", acc[x], ", a name the project does not otherwise use")
+x <- nf & grepl("^fuzzy", f1$status); action[x] <- paste0("not joined: ", fa[x], ": near spelling of ", ifelse(nzchar(f1$matched_name[x]), f1$matched_name[x], "?"), " (check the spelling)")
+x <- nf & f1$auth == "GBIF backbone" & f1$status == "synonym" & !f1$same; action[x] <- paste0("not joined: GBIF: synonym of ", acc[x], " without author or epithet evidence")
+x <- nf & f1$status == "higher rank only"; action[x] <- "not in NCBI; GBIF knows the genus only"
+x <- nf & f1$status %in% c("not_found", "") & !f1$decisive; action[x] <- "not in NCBI, MDD, PBDB, GBIF or ITIS"
+x <- nf & f1$decisive & !f1$status %in% c("valid", "heterotypic_synonym", "ambiguous", "homotypic_synonym", "synonym") & !grepl("^fuzzy", f1$status)
+action[x] <- paste0("not joined: ", fa[x], ": ", f1$status[x], ifelse(nzchar(acc[x]), paste0(" (", acc[x], ")"), ""))
+# a name no authority has, one or two letters from an NCBI current name of its genus that the project
+# uses: probably a typing error (listed for the owner; not joined)
+served_now <- unique(unalias(in_use)); cur_use <- served_now[served_now %in% ncbi_current & binom(served_now)]
+unjoined <- !(cand %in% c(names(alias_map), names(ncbi_map), names(fallback_map), names(spelling_map))) &
+  binom(cand) & cls %in% c("not_found", "not queried") &
+  (is.na(f1$query) | !f1$decisive | grepl("^fuzzy", f1$status))
+typo_of <- rep(NA_character_, length(cand))
+for (i in which(unjoined)) {
+  pool <- cur_use[genus_of(cur_use) == genus_of(cand[i]) & cur_use != cand[i]]
+  if (!length(pool)) next
+  d <- adist(sub("^.* ", "", cand[i]), sub("^.* ", "", pool))[1, ]
+  if (min(d) <= 2 && sum(d == min(d)) == 1) typo_of[i] <- pool[which.min(d)]
+}
+x <- !is.na(typo_of); action[x] <- paste0(action[x], "; probably a typing error for ", typo_of[x], " (check the source)")
+fbk <- cand %in% names(fallback_map)
+action[fbk] <- paste0("served as ", unalias(cand[fbk]), " (", f1$authority[fbk], ": same type)")
+spl <- cand %in% names(spelling_map)
+action[spl] <- paste0("served as ", unalias(cand[spl]), " (spelling of the same name; the ", unname(spelling_basis[cand[spl]]), ")")
 action[cls == "more than one NCBI record"] <- "not joined: more than one NCBI record"
 action[cls == "other"] <- "not joined: a common name; NCBI matches it to the species named"
 action[cls == "heterotypic_synonym"] <- "not joined: heterotypic synonym (a lump), awaiting a decision"
@@ -917,10 +1041,11 @@ nreg <- data.frame(name = cand, ncbi_class = cls, ncbi_taxid = ifelse(is.na(r1$t
                    datasets = unname(ds_of[cand]), stringsAsFactors = FALSE)
 nreg <- nreg[nzchar(nreg$action), , drop = FALSE]
 write_small(nreg, "species_name_register.csv")
-cat(sprintf("species names: %d served under another name (%d by NCBI, %d by alias); register: %d heterotypic, %d not in NCBI, %d other\n",
-            sum(cand %in% c(names(ncbi_map), names(alias_map))), sum(cand %in% names(ncbi_map)),
-            sum(cand %in% names(alias_map) & !cand %in% names(ncbi_map)), sum(cls == "heterotypic_synonym"),
-            sum(cls == "not_found"), sum(nzchar(nreg$action) & !grepl("^served as|^not in NCBI|heterotypic", nreg$action))))
+cat(sprintf("species names: %d served under another name (%d by NCBI, %d by MDD/PBDB/GBIF/ITIS, %d as spellings, %d by alias); register: %d heterotypic, %d not in NCBI, %d probable typing errors, %d other\n",
+            sum(cand %in% c(names(ncbi_map), names(alias_map), names(fallback_map), names(spelling_map))), sum(cand %in% names(ncbi_map)), sum(fbk),
+            sum(spl & !fbk & !cand %in% names(ncbi_map)),
+            sum(cand %in% names(alias_map) & !cand %in% names(ncbi_map) & !fbk & !spl), sum(grepl("heterotypic", nreg$action) & !grepl("^served as", nreg$action)),
+            sum(cls == "not_found"), sum(!is.na(typo_of)), sum(nzchar(nreg$action) & !grepl("^served as|^not in NCBI|heterotypic", nreg$action))))
 
 csv_bytes <- sum(nchar(lines, type = "bytes")) + length(lines)
 cat(sprintf("compiled: %d rows, %d species, %d variables, %d datasets, %d columns\n", nrow(compiled),

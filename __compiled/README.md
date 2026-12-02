@@ -14,7 +14,7 @@ the one exception; see its README).
 | `trait_definitions.csv` | Definitions of traits the one route serves whose definitions lived in a merge folder (picked up by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
 | `datapoints.csv.gz` | Written by every build: every data point of the one route, as printed, with its species, trait, source row and status. The provenance table. |
 | `subspecies_register.csv` | Written by every build: each subspecies filed under a species, with counts, and the three-word labels that are not filed. |
-| `species_names.csv` | Written by every build: every name that is served under another name (the hand-kept aliases and NCBI's homotypic synonyms), with the name it is served as. Both apps read it to match their own keys, the tree and the cohorts to the table. |
+| `species_names.csv` | Written by every build: every name that is served under another name (the hand-kept aliases, NCBI's homotypic synonyms, the answers of MDD, PBDB, GBIF and ITIS for names NCBI does not have, and spellings of one name), with the name it is served as and why (`basis`). Both apps read it to match their own keys, the tree and the cohorts to the table. |
 | `species_name_register.csv` | Written by every build: every name the table received that NCBI does not list as current, with what was done and why (joined; not joined, and why; not in NCBI). |
 | `compiled_long.csv.gz` | The output: one row per species × variable × dataset value. Gzip, because the plain CSV is 55.7 MB (3.9 MB zipped on 2026-11-23). UTF-8, LF line ends. |
 
@@ -131,12 +131,44 @@ served under NCBI's current scientific name, e.g. *Saguinus fuscicollis* → *Le
   et al. 2000 under *Pseudohydromys musseri* (Flannery, 1989)): both authors given, the same year, and the
   same first author or the same epithet (one year apart only if both agree); where NCBI gives no
   author, the same epithet.
+- **The same epithet** means the same however spelt: the variant spellings the zoological code treats as
+  one name (ICZN Art. 58: ae/oe/e, ei/i/y, c/k, f/ph, aspirated or not, single or double consonant, ct/t,
+  i/j, u/v, -i/-ii, -ae/-iae, -orum/-iorum, -ensis/-iensis) and the gender endings of Art. 34.2
+  (-us/-a/-um, -is/-e, -er/-ra/-rum). No two valid species of MDD v2.5 (6,904), nor of NCBI's current
+  species names in `_keys/ncbi_name_reports.csv` (7,065), share a genus and this key. (Until step 21 the
+  comparison cut -ra and -a alike, so *Macaca maurus* was not joined to *Macaca maura*.)
+- **A spelling of NCBI's current name** (same genus, same epithet key) is served under it, whatever
+  NCBI's label: NCBI files some -i/-ii spellings as heterotypic synonyms of the same taxon (*Callithrix
+  kuhli* under *Callithrix kuhlii*, taxid 867363). Since step 21.
 - Not joined, and listed in `species_name_register.csv`: heterotypic synonyms (lumps, awaiting the
   owner's decision), names NCBI holds at subspecies rank (the subspecies rule files them), names with
   more than one NCBI record, common names, the *sensu lato* concepts of
   `_keys/specimen_crosswalk/taxon_concept_registry.csv`, names `_keys/species_pooling.csv` files as a
   subspecies (the owner's key wins), and names NCBI does not have (NCBI lists only taxa with sequence
   records).
+- **Names NCBI does not have** (since step 21) go down the house ladder of
+  `_keys/README_navigation_taxonomy.md`: the Mammal Diversity Database (MDD), the Paleobiology Database
+  (PBDB), GBIF, ITIS (`_keys/name_fallback_reports.csv`, one row per name and authority asked, written by
+  `_keys/fetch_name_fallbacks.py`). The first authority with a decisive answer decides. MDD (mammals, curated
+  as current taxonomy): a name of the same type (a recombination or misspelling of the valid species' own
+  name) is served under MDD's valid name. PBDB, GBIF and ITIS: a name of the same type (PBDB: recombined,
+  objective synonym, replacement name, misspelling; GBIF with the evidence rule above; ITIS: original or
+  subsequent combination, misspelling) is joined only when it unites it with a name the project already
+  uses; a single name is not renamed to their choice (their accepted names are older combinations for
+  some fossils, e.g. PBDB *Macropus goliah* for *Procoptodon goliah*). Junior (subjective) synonyms, fuzzy matches and
+  names with two candidate species are listed, not joined. A name the ladder serves is itself checked
+  against NCBI (`asked_because = served name` in `_keys/ncbi_name_reports.csv`; only names with
+  `asked_because = in use` count as names the project uses).
+- **Spellings of one name among the names in use** (since step 21): after the joins above, two served
+  names of one genus with the same epithet key are one name spelt two ways (*Lagothrix lagothricha* of
+  MDD and *Lagothrix lagotricha* of NCBI; *Alouatta palliatus* and *Alouatta palliata*). A name NCBI has
+  no record of is served under the one NCBI current name of its spelling or, where NCBI has none, under
+  the one MDD valid name. A name NCBI has a record of keeps NCBI's answer; two NCBI current names, or two
+  MDD valid names, are never joined.
+- **Probable typing errors** are listed, not joined: a name that no authority has, one or two letters
+  from an NCBI current name of its genus that the project uses (*Capra hirous*, *Lepus califomicus*), is
+  marked in `species_name_register.csv` with the name it probably means; a correction goes into
+  `_keys/species_display_aliases.csv` once the source is checked.
 - Data points are renamed before the rules, so two reports of one species under two names are compared
   as one species (`species_resolved` in `datapoints.csv.gz` keeps the resolver's name). Rows of a merge
   are renamed as they are; where a merge served both names, both rows stay until that merge moves to

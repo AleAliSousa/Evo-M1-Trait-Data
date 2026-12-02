@@ -15,6 +15,12 @@ on author and year (or keeps the epithet where NCBI gives no author). NCBI's ans
 `_keys/ncbi_name_reports.csv` (`python3 _keys/fetch_ncbi_names.py`). Heterotypic synonyms, subspecies
 rank, *sensu lato* concepts and names `species_pooling.csv` files as subspecies are not joined. The
 map is `__compiled/species_names.csv`; what was and was not joined, `__compiled/species_name_register.csv`.
+Names NCBI does not have continue down the ladder of `README_navigation_taxonomy.md` (MDD, PBDB,
+GBIF, ITIS; `_keys/name_fallback_reports.csv`, `python3 _keys/fetch_name_fallbacks.py`; step 21).
+Epithets are compared however spelt (the variant spellings of ICZN Art. 58 and the gender endings of
+Art. 34.2), so spellings of one name in one genus are served as one name: NCBI's current spelling
+first, MDD's valid spelling where NCBI has none. Probable typing errors are listed in
+`__compiled/species_name_register.csv`, not joined (`__compiled/README.md`, *Species names*).
 The resolver's own accepted names (the hub) are unchanged.
 
 **Status:** v1 implemented 2026-09-28 — `_keys/resolve_species.R` (identity resolver, §3c), all

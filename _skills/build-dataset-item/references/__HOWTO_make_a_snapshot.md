@@ -15,8 +15,8 @@ The paper folder holds the evidence and the files that turn it into observations
 
 | Source | What a reviewer should be able to check |
 |---|---|
-| Printed table | Match a value to its printed row, column, unit and footnote. Keep the published arrangement as closely as practical. |
-| Digital-native table | Identify the exact untouched file and the sheet or range used. The original download itself can be the frozen representation. |
+| Table or structured list (printed) | Trace each value to its row or entry, including any heading, unit, qualifier, footnote or citation that applies to it. Keep the published arrangement as closely as practical. |
+| Table or structured list (digital-native) | Identify the untouched file and the sheet, range or records used. For a database export, record the release, retrieval date and any query or filters used. |
 | Figure | Locate each extracted series or mark in the specified panel. Preserve source order, scales, units and extraction evidence. Run the replot and compare it with the figure. |
 | Text | Find the wording and location supporting each claim. Keep qualifiers and link all contributing passages to their observation. |
 
@@ -24,18 +24,27 @@ The analysis table may have different rows, fields or units. Keep a reproducible
 route from each analysis observation back to its frozen evidence.
 [Analysis build guide](__HOWTO_build_a_dataset_file.md)
 
-## Preserving a printed table
+## When the source layout carries meaning
 
-Think of it as the spreadsheet an author might have prepared for the publisher,
-or that a publisher might have formatted further for the page. It retains the
-published table's organisation: headings and subheadings, row order, column order,
-values, footnote marks, reference numbers, units, and meaningful blank cells. It
-is digitised as text (CSV or Excel) but **not yet tidied for analysis**.
+Ask what a reader needs to identify a value. A column heading can supply its
+unit, a heading spanning several rows can name the group, and indentation can
+show that an entry continues the species account above it. Preserve these
+relationships, the reading order and meaningful blanks in the snapshot. The
+analysis reader can then repeat an inherited label on each observation.
 
-Published tables often contain features that help a reader but are inconvenient
-for statistical software, such as grouped rows, multi-level headings, notes, and
-footnotes. Those features belong in the snapshot when they preserve meaning or
-make comparison with the paper easier.
+**Hayssen et al. (1993)** organise their species accounts as a printed structured
+list. On p. 51, the value of 423 days for *Choloepus didactylus* appears under
+*INTERLITTER INTERVAL*. Keep the entry with its range (361–622 days), sample size
+(14), qualifier (`yg dies`) and reference number (2940). Keep indented
+continuations with the species they belong to, even where the name is printed
+only once. [Hayssen species accounts](../../../Hayssen_etal_1993/Hayssen_etal_1993.README.md)
+
+**AnAge** is a database distributed as a tabular export. Within the downloaded
+Build 15 file, the `HAGRID` record ID and the field name identify a value even
+if the analysis changes the row order. Freeze `anage_data.txt` untouched and
+record the build and retrieval date. For a subset, also record the query or
+filters that selected it. AnAge reassigns IDs between builds, so interpret
+each ID within its recorded release. [AnAge export](../../../deMagalhães_etal_2024/deMagalhães_etal_2024_anagedata.txt.README.md)
 
 ## Why we bother (the point of it)
 
@@ -70,8 +79,9 @@ The snapshot only earns its keep when someone actually puts it next to the
 source and reads across. Do this before the item is signed off, and record the
 outcome in the `Human visual check of snapshot` column of `__ReadMe.xlsx`. For a
 text item, read the supporting passages in context. For a figure, compare the
-replot and its extracted records with the published panels. For printed tables
-use the row checks below.
+replot and its extracted records with the published panels. For a structured
+list, check continuation lines against their species or group and topic,
+especially across a page break. For printed tables use the row checks below.
 
 **Read along rows, not down columns.** Take a printed row, read it left to
 right in the publication, and read the same row left to right in the snapshot.
@@ -161,14 +171,14 @@ source type:
    visual check for such a file: record `Not applicable: tabulated and digital
    already` in the `Human visual check of snapshot` column of `__ReadMe.xlsx`.
    (A check inside the table — build HOWTO §7a — still applies if it has one.)
-2. **Printed table** (PDF or scan) — transcribe it:
+2. **Printed table or structured list** (PDF or scan) — transcribe it:
    - flat layout → **`_snapshot.csv`** (the default: plain text, diffable);
    - layout that CSV cannot hold losslessly (multi-row or merged headers,
      superscript footnote marks, formatting that carries meaning) →
      **`_snapshot.xlsx`**. Excel here is not a compromise; it is the more
      faithful medium.
-3. **No published table** — the values live in a figure or in prose: build a
-   *constructed snapshot* (see *When there is no table*, below).
+3. **Figure or prose** — build a *constructed snapshot* from the marks or
+   passages that report the observations (see *Constructed snapshots*, below).
 
 Never add a conversion step to make snapshots uniform: it duplicates the
 file — and worse, it leaves two frozen copies, and two frozen sources is one
@@ -271,7 +281,7 @@ without changing the faithful snapshot.
 Whatever the method, the result is the same kind of file: a faithful, frozen
 copy you can compare to the paper.
 
-## When there is no table (constructed snapshots)
+## Constructed snapshots from figures or prose
 
 For **new prose extractions**, use a consistent matrix in source order. Give each claim
 a record ID, source page or section, taxon or group as printed, structure, measure,

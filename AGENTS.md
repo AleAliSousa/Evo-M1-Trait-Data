@@ -4,9 +4,13 @@ Every dataset item follows **source → frozen representation → analysis CSV/T
 Use the source's form to decide what to freeze. Use the observation to decide
 how to organise the analysis table.
 
-- **Table.** Preserve the published headings, row and column order, original
-  units, footnotes and meaningful blanks as closely as practical. An untouched
-  digital-native data file can itself serve as the frozen representation.
+- **Table or structured list.** Preserve headings, row and column order, units,
+  footnotes and meaningful blanks. Keep grouping and indentation when they
+  show which label, qualifier or citation belongs to a value. In Hayssen’s
+  species accounts, a continuation line inherits the species and topic above
+  it. For a database export such as AnAge, the untouched download can serve as
+  the frozen representation. Keep its field names and record IDs, and document
+  the release, retrieval date and any query or filters used.
 - **Figure.** Freeze the observations extracted from the specified figure.
   Keep the panel, series, source order, axis scales and units, and the evidence
   used to read values and error bars. Replot the extraction for a visual check.

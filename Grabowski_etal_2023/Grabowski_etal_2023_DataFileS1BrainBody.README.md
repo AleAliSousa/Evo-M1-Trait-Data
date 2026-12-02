@@ -7,7 +7,7 @@ Data: Dryad, https://doi.org/10.5061/dryad.2547d7wpg (Data File S1).
 **Registry:** no row yet in `__ReadMe.xlsx`. Item number (col D) **Data File S1 Brain Body** → Item name **`Grabowski_etal_2023_DataFileS1BrainBody`**, Item encoded **`10.5061%2Fdryad.2547d7wpg_DataFileS1BrainBody`**. The row to paste is in `out/registry_rows_digital.json`; the script looks both names up live.
 
 ## Frozen source (born-digital, no derived snapshot)
-`Grabowski_SB_Data_File_S1.xlsx` is the untouched Dryad Data File S1 (https://doi.org/10.5061/dryad.2547d7wpg), kept under its original name in `Grabowski_etal_2023/` (sha256 `3f407068a9fc6fb5ace78fd8c468ed440108cd9eeef579cd71de4fa4b0b2df08`). Under build HOWTO §0a there is no copy-renamed `_snapshot`; the R script reads this file directly with `readxl` (`col_types = "list"`, positional), so `audit_dataset_item()` reporting the snapshot as missing is expected.
+`Grabowski_SB_Data_File_S1.xlsx` is the untouched Dryad Data File S1 (https://doi.org/10.5061/dryad.2547d7wpg), kept under its original name in `Grabowski_etal_2023/` (sha256 `3f407068a9fc6fb5ace78fd8c468ed440108cd9eeef579cd71de4fa4b0b2df08`). This workbook is the frozen input. The R reader reads the named sheet directly with `readxl` (`col_types = "list"`, positional).
 Sheet read: `Prmate Brain Body Means ME Data` (name as printed), title row 1 "Primate Species Average Endocranial Volume (cc^3) and Body Mass (g), with sample sizes and measurement error". Rows 1-3 (title, description with the AB2/AC2 notes, header) are not data; rows 4-242 are the 239 species rows; there are no blank or footnote rows and no formulas in this sheet.
 
 

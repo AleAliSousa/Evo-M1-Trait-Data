@@ -44,17 +44,31 @@ log10(VA_area_mm2) = slope · log10(TF_area_mm2) + intercept
 
 Back-transform with `10^(...)`. **No smearing / retransformation correction is given.**
 
-**Two files staged here:**
+**Analysis tables**
 
 | File | Content |
 |---|---|
 | `deJager_etal_2022_calibration.csv` | Table 2 — slope, intercept, Pearson r, per level × side. **C2–C6 only, 15 rows.** |
 | `deJager_etal_2022_Table1.csv` | Table 1 — mean and min–max foramen and artery areas, C1–C6, both sides. Descriptive reference distribution. |
 
+### Table 1 source and analysis
+
+Table 1 is on printed p. 450 (PDF p. 4). Its frozen CSV preserves the caption, the RF/LF/RA/LA column order, the six vertebral section headings, each printed Mean/Range pair and the overall Mean/Range pair, which has no vertebral heading. The ranges remain single cells, including the printed C5 RF range of 17.0–52.99 mm². [Source PDF](<de Jager-2022-Exploring the relationship betwe.pdf>) · [Frozen Table 1](deJager_etal_2022_Table1_snapshot.csv)
+
+The Table 1 reader expands each Mean/Range pair into four analysis rows, in printed column order. It decodes the structure and side, separates the two range limits, and labels the final pair `level = all`. The printed overall LF mean of 32.24 mm² is preserved. The mean of the six LF level means is 32.40 mm². The reader carries the study-wide sample size of 16 from Methods §2.1, printed p. 448 (PDF p. 2). That passage describes “16 individuals (including 5 females and 11 males)”. Each analysis row is a summary of the study cohort. [Table 1 reader](deJager_etal_2022_Table1.R) · [Analysis CSV](deJager_etal_2022_Table1.csv) · [Field definitions](reference_tables/deJager_etal_2022_definitions.csv)
+
+From the repository root, run `Rscript deJager_etal_2022/deJager_etal_2022_Table1.R` to rebuild Table 1 and its registered public TSV. The frozen table was checked against the PDF text and rendered page. The rebuilt 28 analysis records reproduce the earlier values, order and eight columns. Human source review remains pending.
+
 Foramen areas span 13.40–71.25 mm²; artery areas 4.53–29.40 mm². Foramen area is large
 at C1–C2, dips at C3–C4, and rises again to C6; **artery area stays nearly constant**
 (mean 10.6–12.8 mm²) all the way up. That flatness is why the foramen is only a moderate
 predictor.
+
+### Table 2 source and calibration
+
+Printed p. 451 (PDF p. 5) gives 18 regressions. The snapshot keeps the caption, five printed columns, vertebral group labels and blank continuation cells. Each superscript `ᵃ` is attached to its printed Pearson correlation, and the last row gives the footnote. The snapshot includes the three C1 fits. [Frozen Table 2](deJager_etal_2022_Table2_snapshot.csv)
+
+From the repository root, `Rscript deJager_etal_2022/deJager_etal_2022.R` runs the Table 1 reader, builds the calibration from the 15 marked C2–C6 fits and writes the calibration check. It adds the study sample size from Methods §2.1, the log transform described in §2.4 and the matching foramen ranges from Table 1. A bilateral row uses the lowest and highest of the two side-specific range limits to flag extrapolation. The `r2` and `p_value` cells stay blank because Table 2 reports Pearson *r* and a significance mark. The rebuilt CSV preserves the 15 original rows, all 15 fields and the published decimal precision of the coefficients. The rendered table was compared with the snapshot, including all 15 significance marks. Human source review remains pending. [Calibration CSV](deJager_etal_2022_calibration.csv) · [Field definitions](reference_tables/deJager_etal_2022_definitions.csv)
 
 ### C1 is excluded on purpose
 
@@ -111,10 +125,8 @@ Pending that, the transcription is checked four ways by `deJager_etal_2022.R`, a
    ~35% of foramen area. Recomputing from the transcribed Table 1 over C1–C6 gives
    **35.2%** — an independent confirmation that Table 1 was transcribed correctly.
 
-Running the script writes the per-row report to `deJager_etal_2022_calibration_check.csv`.
-**That file is not in the folder yet** — R was not available in the environment where this
-was staged, so the four checks above were run as a line-by-line reimplementation in Python
-and the script was not executed. Run it once locally to produce the report and confirm.
+The R script passes the four checks above and writes the per-row report to
+`deJager_etal_2022_calibration_check.csv`.
 
 Separately, every number in both CSVs was re-derived from the PDF by an independent
 audit pass: all 45 Table 2 coefficients and all 84 Table 1 values match the print, signs
@@ -205,12 +217,12 @@ Superseding the scaffold's original plan (which assumed StW 573):
 |---|---|---|
 | `deJager_etal_2022.README.md` | this file | scope, verification, caveats |
 | `de Jager-2022-Exploring the relationship betwe.pdf` | staged | the paper |
+| `deJager_etal_2022_Table2_snapshot.csv` | frozen | printed Table 2 coefficients and significance footnote, C1–C6 |
 | `deJager_etal_2022_calibration.csv` | **done** | Table 2 coefficients, C2–C6 × 3 sides |
-| `deJager_etal_2022_Table1.csv` | **done** | Table 1 descriptive areas, C1–C6 |
-| `deJager_etal_2022_calibration_check.csv` | **not yet generated** | written when you run the R script |
-| `deJager_etal_2022.R` | ready to run | validation + `estimate_VA_area()` accessor; not yet executed (no R where this was staged) |
+| `deJager_etal_2022_Table1_snapshot.csv` | frozen | printed Table 1 layout, labels and ranges |
+| `deJager_etal_2022_Table1.csv` | **done** | reshaped Table 1 descriptive areas, C1–C6 and overall |
+| `deJager_etal_2022_calibration_check.csv` | verified | per-row calibration checks |
+| `deJager_etal_2022_Table1.R` | verified | registered item reader for the Table 1 analysis CSV and public TSV |
+| `deJager_etal_2022.R` | verified | paper command for Table 1, calibration, validation and the `estimate_VA_area()` accessor |
 | `reference_tables/deJager_etal_2022_definitions.csv` | **done** | column definitions |
 | _(supplementary Table S1)_ | **TODO** | not retrieved; assumed to be cross-validation metrics, unverified — see step 0 |
-
-There is no `_snapshot.xlsx` here: this is a digital-native transcription from the PDF
-with no upstream spreadsheet to snapshot.

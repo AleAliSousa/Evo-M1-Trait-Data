@@ -8,22 +8,18 @@
 folder <- dirname(.sp)
 repo <- dirname(folder)
 library(readxl)
-snap <- as.data.frame(read_excel(file.path(folder, "HerculanoHouzel_etal_2013_Table1-a_snapshot.xlsx"), sheet="Table1a", .name_repair="minimal"), check.names=FALSE)
-snap <- snap[snap$Area != "Total", ]
+snap <- read_excel(file.path(folder, "HerculanoHouzel_etal_2013_Table1-a_snapshot.xlsx"),
+                   sheet = "Table1", range = "A2:J20", col_types = "text")
 stopifnot(nrow(snap)==18L, !anyDuplicated(snap$Area))
-# Abbreviations printed beside the Figure 2 points; values come from Table 1.
-area <- c(par="Parietal", il="Infralimbic", fr="Frontal", orb="Orbital",
-          ect="Ectorhinal", c="Cingulate", V2L="V2L", V2M="V2M",
-          S2="S2", ins="Insula", rs="Retrosplenial", `S1l`="S1-limb",
-          a="Auditory", ent="Entorhinal", pir="Piriform", m="Motor",
-          V1="V1", `S1f`="S1-face")
-stopifnot(length(area)==18L, setequal(unname(area), snap$Area))
-s <- snap[match(unname(area), snap$Area), ]
+key <- read.csv(file.path(folder, "reference_tables", "Figure2TopLeft_area_key.csv"))
+stopifnot(nrow(key) == nrow(snap), !anyDuplicated(key$region),
+          setequal(key$table_area, snap$Area))
+s <- snap[match(key$table_area, snap$Area), ]
 number <- function(x) as.numeric(gsub(",", "", sub("\\s*±.*", "", as.character(x))))
-neurons <- number(s$Neurons_mean_SEM)
-density <- as.numeric(s$N_per_mm3)
+neurons <- number(s[["Neurons"]])
+density <- number(s[["N/mm³"]])
 stopifnot(all(is.finite(neurons)), all(is.finite(density)), all(density>0))
-out <- data.frame(region=names(area), neurones=neurons,
+out <- data.frame(region=key$region, neurones=neurons,
                   `vol mm^3`=neurons/density, check.names=FALSE)
 write.csv(out, file.path(folder,"HerculanoHouzel_etal_2013_Figure2TopLeft.csv"), row.names=FALSE, na="")
 registry <- read_excel(file.path(repo,"__ReadMe.xlsx"), sheet="Sheet1")

@@ -23,37 +23,7 @@ library(readxl)
 library(readr)
 library(stringr)
 
-# ------------------------------------------------------------
-# Paths: works from RStudio or Rscript
-# ------------------------------------------------------------
-
-get_script_path <- function() {
-  args <- commandArgs(FALSE)
-  file_arg <- sub("^--file=", "", args[grepl("^--file=", args)])
-  
-  if (length(file_arg) && nzchar(file_arg[1])) {
-    return(normalizePath(file_arg[1]))
-  }
-  
-  if (requireNamespace("rstudioapi", quietly = TRUE) && rstudioapi::isAvailable()) {
-    path <- .sp
-    if (nzchar(path)) return(normalizePath(path))
-  }
-  
-  NA_character_
-}
-
-script_path <- get_script_path()
-
-if (is.na(script_path)) {
-  stop("Could not identify script path. Save the script or run it with Rscript --file=...")
-}
-
-paper_dir    <- dirname(script_path)
-dataset_root <- dirname(paper_dir)
-table_name   <- tools::file_path_sans_ext(basename(script_path))
-
-input_xlsx     <- file.path(paper_dir, "rilling_insel_1998.xlsx")
+snapshot_csv   <- file.path(paper_dir, paste0(table_name, "_snapshot.csv"))
 final_csv      <- file.path(paper_dir, paste0(table_name, ".csv"))
 readme_xlsx    <- file.path(dataset_root, "__ReadMe.xlsx")
 public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
@@ -96,22 +66,15 @@ int_value <- function(x) {
 # Read and clean table
 # ------------------------------------------------------------
 
-raw <- read_excel(
-  input_xlsx,
-  sheet = "Table 2",
-  col_names = FALSE,
-  skip = 2,
-  col_types = "text",
-  .name_repair = "minimal"
-)
+raw <- read.csv(snapshot_csv, skip = 2, header = FALSE, colClasses = "character",
+                check.names = FALSE, fileEncoding = "UTF-8")
 
-names(raw)[1:8] <- c(
+names(raw) <- c(
   "sp_abbrev",
   "common_name",
   "males",
   "females",
   "body_kg",
-  "blank",
   "brain_cc",
   "cerebellum_cc"
 )

@@ -55,8 +55,7 @@ snapshot_candidates <- unique(c(
   paste0(table_name, "_snapshot.xlsx"),
   paste0(table_name, "_snapshot.csv"),
   "MacLeod__2000_APPENDIXI_snapshot.xlsx",
-  "MacLeod__2000_APPENDIXI_snapshot.csv",
-  "MacLeod__2000_APPENDIXI.csv"
+  "MacLeod__2000_APPENDIXI_snapshot.csv"
 ))
 
 snapshot_file <- snapshot_candidates[file.exists(snapshot_candidates)][1]
@@ -458,7 +457,8 @@ if (!is.na(dataset_root)) {
       file = public_tsv,
       sep = "\t",
       row.names = FALSE,
-      quote = FALSE,
+      quote = TRUE,
+      qmethod = "double",
       na = ""
     )
     message("Wrote public TSV: ", public_tsv)

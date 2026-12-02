@@ -16,10 +16,12 @@
 #   foramina. J. Anat. 241(2), 447-452. doi:10.1111/joa.13681
 #
 # Inputs
-#   deJager_etal_2022_calibration.csv   Table 2 coefficients, C2-C6 x {right,left,both}
-#   deJager_etal_2022_Table1.csv        Table 1 descriptive areas, C1-C6
+#   deJager_etal_2022_Table2_snapshot.csv   Table 2 in printed row and column order
+#   deJager_etal_2022_Table1_snapshot.csv   Table 1 in printed row and column order
 #
 # Outputs
+#   deJager_etal_2022_Table1.csv and its DOI-coded public TSV   Table 1 descriptive areas
+#   deJager_etal_2022_calibration.csv   significant Table 2 fits and Table 1 foramen ranges
 #   deJager_etal_2022_calibration_check.csv   per-row internal-consistency report
 #   console PASS/FAIL summary
 #
@@ -44,13 +46,13 @@
 ## self-locate (fixed 2026-08-29: inputs were read relative to the CALLER's cwd, so the
 ## script failed under run_all_scripts_v2.R / Rscript-from-elsewhere)
 .sp <- local({
-  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
-  if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
   frames <- sys.frames()
   for (i in rev(seq_along(frames))) {
     of <- frames[[i]]$ofile
     if (is.character(of) && length(of) == 1L && nzchar(of)) return(normalizePath(of))
   }
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
   if (requireNamespace("rstudioapi", quietly = TRUE) && rstudioapi::isAvailable()) {
     p <- rstudioapi::getActiveDocumentContext()$path
     if (nzchar(p)) return(normalizePath(p))
@@ -59,10 +61,38 @@
 })
 setwd(dirname(.sp))
 
-calib <- read.csv("deJager_etal_2022_calibration.csv", comment.char = "#",
-                  stringsAsFactors = FALSE)
-tab1  <- read.csv("deJager_etal_2022_Table1.csv", comment.char = "#",
-                  stringsAsFactors = FALSE)
+# Build the registered Table 1 item and use its area ranges for the calibration.
+tab1 <- source("deJager_etal_2022_Table1.R", local = TRUE)$value
+
+coefficients <- read.csv("deJager_etal_2022_Table2_snapshot.csv", skip = 1,
+                         colClasses = "character", fileEncoding = "UTF-8")
+stopifnot(identical(names(coefficients), c("Vertebra", "Side", "r", "Intercept", "Slope")),
+          tail(coefficients$Vertebra, 1L) == "\u1d43Significant correlation coefficients.")
+coefficients <- head(coefficients, -1L)
+level_headings <- coefficients$Vertebra[nzchar(coefficients$Vertebra)]
+stopifnot(identical(level_headings, paste0("C", 1:6)),
+          identical(coefficients$Side, rep(c("Right", "Left", "Both sides"), 6L)))
+coefficients$Vertebra <- level_headings[cumsum(nzchar(coefficients$Vertebra))]
+# Only C2-C6 regressions with the printed significance footnote enter the calibration.
+fits <- subset(coefficients, Vertebra != "C1" & endsWith(r, "\u1d43"))
+sides <- unname(c(Right = "right", Left = "left", "Both sides" = "both")[fits$Side])
+foramina <- subset(tab1, structure == "transverse_foramen" & level != "all")
+bounds <- t(vapply(seq_len(nrow(fits)), function(i) {
+  selected <- foramina$level == fits$Vertebra[i] & (sides[i] == "both" | foramina$side == sides[i])
+  stopifnot(any(selected))
+  c(min(foramina$min_mm2[selected]), max(foramina$max_mm2[selected]))
+}, numeric(2)))
+calib <- data.frame(level = fits$Vertebra, response = "VA_area_mm2", predictor = "TF_area_mm2",
+                    transform = "log10", slope = as.numeric(fits$Slope),
+                    intercept = as.numeric(chartr("\u2212", "-", fits$Intercept)), r2 = NA_real_,
+                    r = as.numeric(sub("\u1d43$", "", fits$r)), p_value = NA_real_,
+                    n = unique(tab1$n), side = sides, significant = "yes",
+                    foramen_area_min_mm2 = bounds[, 1L], foramen_area_max_mm2 = bounds[, 2L],
+                    note = "")
+calib$note[calib$side == "both"] <- "outer envelope of R and L ranges"
+calib$note[which.min(calib$r)] <- "weakest significant fit in the table"
+calib$note[which.max(calib$r)] <- "strongest correlation in the table"
+calib$note[calib$level == "C5" & calib$side == "right"] <- 'Table 1 prints the lower bound as "17.0"'
 
 fail <- character(0)
 chk  <- function(cond, msg) if (!isTRUE(cond)) fail <<- c(fail, msg)
@@ -228,27 +258,13 @@ estimate_VA_area <- function(TF_area_mm2, level, side = "both", warn_outside_ran
   10^(row$slope * log10(TF_area_mm2) + row$intercept)
 }
 
-## ---- DOI-coded public TSV for Table 1 (sec 4, invariant 2) -------------------------------
-## Added 2026-08-05. deJager_etal_2022_Table1.csv is BOTH the frozen source and the data: a
-## hand transcription of the printed Table 1 carrying its provenance in leading "#" comment
-## lines. The published table is that file with the comment header stripped - same rows, same
-## columns, nothing recomputed.
-local({
-  base <- local({
-    d <- getwd()
-    while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-    if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
-  })
-  if (is.na(base)) { warning("Repo root not found; public TSV skipped."); return(invisible(NULL)) }
-  filecodes <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
-  enc     <- filecodes$"Item encoded"[match("deJager_etal_2022_Table1", filecodes$"Item name")]
-  tsv_dir <- file.path(base, "__Public", "comparative-data")
-  if (is.na(enc) || !nzchar(enc)) {
-    warning("No 'Item encoded' for deJager_etal_2022_Table1; public TSV skipped.")
-  } else if (!dir.exists(path.expand(tsv_dir))) {
-    warning("Shared folder not found: ", tsv_dir, "; public TSV skipped.")
-  } else {
-    write.table(tab1, file.path(tsv_dir, paste0(enc, ".tsv")), sep = "\t", row.names = FALSE)
-    message("Wrote ", file.path(tsv_dir, paste0(enc, ".tsv")))
-  }
-})
+## ---- Analysis files -------------------------------------------------------
+local_calib <- calib
+local_calib$slope <- fits$Slope
+local_calib$intercept <- chartr("\u2212", "-", fits$Intercept)
+local_calib$r <- sub("\u1d43$", "", fits$r)
+for (field in c("foramen_area_min_mm2", "foramen_area_max_mm2")) {
+  local_calib[[field]] <- sprintf("%.2f", calib[[field]])
+}
+write.table(local_calib, "deJager_etal_2022_calibration.csv", sep = ",", na = "",
+            quote = match("note", names(local_calib)), qmethod = "double", row.names = FALSE)

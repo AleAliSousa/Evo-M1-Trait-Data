@@ -1,0 +1,12 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+SpecimenID,Author identifier for one measured MRI specimen,,,,info,Primates,Heuer_etal_2019_Data,Use the specimen registration audit to link to the scanned S1 record,SpecimenID in both frozen author files
+species_sci,Scientific label used in the authors' phylogenetic analysis,,,,info,Primates,Heuer_etal_2019_Data,Underscores replaced with spaces and subspecies retained,10kTrees_34PrimateSpecies.tsv column WilsonReeder Name
+common_name,English name or comma-separated aliases for the specimen,,,,info,Primates,Heuer_etal_2019_Data,Author wording preserved,10kTrees_34PrimateSpecies.tsv column English Name
+Cerebral_surface_area_mm2,Surface area of the reconstructed cerebrum in square millimetres,Cerebrum,Area.mm2,point,primary,Primates,Heuer_etal_2019_Data,Individual MRI mesh measurement,stats.csv column Surface Area
+Cerebral_volume_mm3,Volume enclosed by the reconstructed cerebrum in cubic millimetres,Cerebrum,Volume.mm3,point,primary,Primates,Heuer_etal_2019_Data,Individual MRI mesh measurement,stats.csv column Volume
+Absolute_gyrification_index,Ratio of cerebral mesh surface area to surface area of a sphere with the same volume,Cerebrum,Ratio,point,primary,Primates,Heuer_etal_2019_Data,Dimensionless 3-D index defined in section 2.6 on p. 279,stats.csv column AbsGI
+Folding_length_mm,Total length in millimetres of curves separating sulci from gyri on the mean-curvature map,Cerebrum,Length.mm,total,primary,Primates,Heuer_etal_2019_Data,Individual mesh measurement,stats.csv column Folding Length
+Folding_number,Estimated number of sulci counted as regions of negative mean curvature,Cerebrum,Count,point,primary,Primates,Heuer_etal_2019_Data,One mesh-based count per specimen,stats.csv column Folding number
+Fold_wavelength_mm,Estimated mean wavelength of folds in millimetres,Cerebrum,Length.mm,mean,primary,Primates,Heuer_etal_2019_Data,Twice the surface area of the volume-scaled convex hull divided by total folding length (section 2.6),stats.csv column Lambda
+Fold_depth_mm,Estimated mean depth of folds in millimetres,Cerebrum,Length.mm,mean,primary,Primates,Heuer_etal_2019_Data,(Mesh surface area minus volume-scaled hull area) / total folding length (section 2.6). Signed estimates are retained.,stats.csv column Delta
+source,Repository identifier for the study supplying the measurements,,,,info,Primates,Heuer_etal_2019_Data,Constant for all measured specimens,Assigned by the reader

@@ -1,4 +1,4 @@
-# Frozen published supplement -> analysis CSV and public TSV.
+# Frozen prose and caption claims -> analysis CSV and public TSV.
 # Optional DATASET_REGISTRY supplies an explicitly staged registry during registration.
 suppressPackageStartupMessages({library(readxl); library(readr)})
 base <- NULL

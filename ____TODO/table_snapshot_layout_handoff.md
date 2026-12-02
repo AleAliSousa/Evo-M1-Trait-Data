@@ -1,5 +1,43 @@
 # Table and matrix snapshot layout audit
 
+## Current inventory (2026-12-02)
+
+The [inventory](table_snapshot_layout_inventory.csv) lists 1,059 existing files.
+Of these, 1,017 in 487 paper folders carry a table-layout review status. The
+other 42 are classified as figure, text, internal, or superseded material.
+Each entry refers to a file. A paper can use one publisher workbook for
+several items or several page transcriptions for one item.
+
+The table checks compare frozen evidence with the source at its stated
+table, page or worksheet. The item reader reshapes that evidence and adds
+the identifiers, units and definitions needed for analysis. For example,
+Terborgh Chapter 7 keeps five printed tables and produces one long CSV.
+Soria's reported-trait item retains the original digital CSV and applies
+the documented family-name changes when building the analysis file.
+
+The seven newly registered printed-table snapshots and their restricted source-page locations are documented in the [11-item intake review](source_snapshot_analysis_intake_2026-12-02.md). Supporting grids, such as Altenburg Table 1, are linked from their registered items.
+
+Earlier December 2 additions include [Rilling and Insel Table 1](../Rilling_Insel_1998/Rilling_Insel_1998_Table1.README.md)
+and [de Jager Tables 1 and 2](../deJager_etal_2022/deJager_etal_2022.README.md).
+Each now has a source-layout capture linked to its analysis rows.
+
+[Felleman and Van Essen Table 3](../Felleman_VanEssen_1991/Felleman_VanEssen_1991_Table3.README.md)
+now captures all 35 source rows and 35 target columns, including PIT, CIT and
+STP on the higher target header. Two readings of printed page 10 agreed on
+all 1,225 cell symbols and plus sizes. Its R reader builds the directed
+area-pair table from this matrix. The item correction log identifies 105 added
+target cells and 376 corrected existing pairs. The local source manifests in
+`_keys/data/` and `__ShinyApp/data/` now report 1,225 rows and eight fields
+for the corrected TSV.
+
+[Felleman and Van Essen Table 5](../Felleman_VanEssen_1991/Felleman_VanEssen_1991_Table5.README.md)
+now preserves all 18 printed columns. The six reference fields were transcribed
+across all 184 pairs (438 populated cells, 666 printed blanks) and checked against
+the facing page. The printed key has 52 entries. One unkeyed spelling and the
+differences in typeface and caption direction are documented in the paper folder.
+Both analysis exports reproduce the previous ten fields and the six citation fields.
+The earlier omission below is historical. Human visual signoff is tracked separately.
+
 ## Open source-context work (2026-11-28)
 
 The eight Baron et al. 1996 table snapshots previously missing printed

@@ -152,14 +152,11 @@ of the table.
   `species_as_published`, `species`, `data_role` = primary, `note`.
 * **Change on 2026-11-07:** the CSV keeps its 28 rows, 22 columns and every value, note included,
   except `snapshot_row`, which now points into the re-taken snapshot: 9213 stays 3; 9321 4 → 5; 9324
-  5 → 7; Average 6 → 9 (21 cells). The committed public TSV was not regenerated after this change: see
-  *`snapshot_row` in the public TSV*.
-* **`snapshot_row` in the public TSV.** `snapshot_row` = the row of the value's area line in the snapshot. In the CSV it is
-  3, 5, 7, 9 (the line-by-line snapshot). The committed public TSV still carries the row numbers of the superseded
-  one-line-per-case snapshot (`archive/…_superseded_2026-11-07.csv`): 3, 4, 5, 6 for 9213, 9321, 9324 and Average; the
-  other 21 columns equal the CSV. To keep the TSV as committed, the build script remaps `snapshot_row` for the TSV only
-  (`match(snapshot_row, area_rows) + 2`). **needs_owner:** the TSV value is stale and the CSV and TSV now disagree in this
-  one column; decide whether to write 3, 5, 7, 9 in both (delete the remap, regenerate the TSV).
+  5 → 7; Average 6 → 9 (21 cells).
+* **`snapshot_row` in the public TSV.** On 2026-12-02 the public TSV adopted
+  the same locators as the CSV. Both now point to the area lines for cases
+  9213, 9321, 9324 and Average at rows 3, 5, 7 and 9 of the current frozen
+  snapshot. The previous TSV used rows 3, 4, 5 and 6 of the archived snapshot.
 * **Observation level:** individual animals plus the printed mean of those same animals. Use the case
   rows or the printed Average, not both. One hemisphere was mapped per animal (METHODS p. 31).
 * **Units:** areas printed in mm² and kept in mm² (no conversion); percentages as printed.

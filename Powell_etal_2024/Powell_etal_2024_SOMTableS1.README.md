@@ -5,7 +5,7 @@ Powell, V. C. R., Barr, W. A., Hammond, A. S., & Wood, B. A. (2024). Behavioral 
 **Registry:** no row yet in `__ReadMe.xlsx`. Item number (col D) **SOM Table S1** → Item name **`Powell_etal_2024_SOMTableS1`**, Item encoded **`10.1016%2Fj.jhevol.2024.103494_SOMTableS1`**. The row to paste is in `out/registry_rows_digital.json`; the script looks both names up live.
 
 ## Frozen source (born-digital, no derived snapshot)
-`1-s2.0-S0047248424000022-mmc2.xlsx` is the untouched journal SOM workbook (Elsevier mmc2; SOM text = 1-s2.0-S0047248424000022-mmc1.pdf), kept under its original name in `Powell_etal_2024/` (sha256 `29cfee08092ac440661962f1dbd7ae19231b063be0b48592d6fc06ca7b9b647f`). Under build HOWTO §0a there is no copy-renamed `_snapshot`; the R script reads this file directly with `readxl` (`col_types = "list"`, positional), so `audit_dataset_item()` reporting the snapshot as missing is expected.
+`1-s2.0-S0047248424000022-mmc2.xlsx` is the untouched journal SOM workbook (Elsevier mmc2; SOM text = 1-s2.0-S0047248424000022-mmc1.pdf), kept under its original name in `Powell_etal_2024/` (sha256 `29cfee08092ac440661962f1dbd7ae19231b063be0b48592d6fc06ca7b9b647f`). This workbook is the frozen input. The R reader reads the named sheet directly with `readxl` (`col_types = "list"`, positional).
 Sheet read: `SOM Table S1`. Row 1 "SOM Table S1 / Complete anthropoid sample included in the current study. A", row 2 the caption (footnote a), row 3 the header (21 columns A-U; `Localityb` carries footnote b, `ID ` a trailing space), rows 4-1828 the 1,825 specimens, row 1829 the abbreviations and footnotes a and b in one cell (dropped). No formulas. The local copy used by the mirror (`src/Powell_2024_mmc2.xlsx`) is byte-identical to the journal file.
 
 

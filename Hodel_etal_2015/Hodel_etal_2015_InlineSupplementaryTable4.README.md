@@ -51,9 +51,6 @@ page (downloaded 2026-11-09), and the original folder is left as is. The build r
 digital-native source, so there is no PDF-to-snapshot visual check (`Not applicable: tabulated and
 digital already`). An earlier session's independent XML read agrees on every B/SE pair.
 
-**Audit-tool note.** `audit_dataset_item()` recognises only `_snapshot.(csv|xlsx|xls|tsv)`, so it reports
-the `.docx` frozen source as `snapshot MISSING`. Converting the file would break the born-digital rule.
-
 ```
 1-s2.0-S1053811914008441-mmc4.docx  (ScienceDirect supplement)
   -> Hodel_etal_2015_InlineSupplementaryTable4_snapshot.docx      FROZEN (byte copy)

@@ -5,12 +5,16 @@ MacLeod CE (2000). *The Cerebellum and Its Part in the Evolution of the Hominoid
 Full appendix title: **"Duesseldorf records of primates used in volumetric study (Hirnforschung sample)"**.
 
 ## Source -> Snapshot
-`macleod_2000.pdf`, Appendix I, printed pp. 199-200 (PDF pages 218-219). The table was taken from rendered page images of the scanned dissertation and transcribed into `MacLeod_2000_APPENDIXI_snapshot.xlsx`.
+`macleod_2000.pdf`, Appendix I, printed pp. 199-200 (PDF pages 218-219). The table was taken from rendered page images of the scanned dissertation and transcribed into `MacLeod__2000_APPENDIXI_snapshot.xlsx`.
 
 Snapshot fidelity: original row order, line breaks, `NA` values, units (`K.`, `G.`, `GR.`), section-plane labels, stain labels, and the `STEPHAN *` footnote marker were retained. The snapshot is intentionally not cleaned.
 
 ## Data readable
-`MacLeod_2000_APPENDIXI.R` -> `MacLeod_2000_APPENDIXI.csv` and `MacLeod_2000_APPENDIXI.tsv` (**use these**).
+Run `Rscript --vanilla MacLeod__2000/MacLeod__2000_APPENDIXI.R` from the
+repository root to rebuild `MacLeod__2000_APPENDIXI.csv` and
+`__Public/comparative-data/NQ%3A61662_APPENDIXI.tsv`. Both tables contain
+47 specimens and 34 fields. The TSV quotes text fields so that line breaks
+inside printed specimen labels remain inside their cells.
 
 Cleaning performed in the script:
 

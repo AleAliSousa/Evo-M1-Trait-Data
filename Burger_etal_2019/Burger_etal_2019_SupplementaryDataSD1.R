@@ -37,41 +37,6 @@ if (is.na(base)) {
 
 setwd(base)
 
-# ---- species resolver (single source of truth = _keys) ----------------------
-ref <- read.csv(file.path(base, "_keys", "species_reference.csv"),
-                stringsAsFactors = FALSE)$accepted_name
-
-key_files <- list.files(
-  file.path(base, "_keys"),
-  pattern = "species_key\\.csv$",
-  recursive = TRUE,
-  full.names = TRUE
-)
-
-km <- list()
-for (kf in key_files) {
-  k <- read.csv(kf, stringsAsFactors = FALSE)
-  if (all(c("variant_name", "accepted_name") %in% names(k))) {
-    for (i in seq_len(nrow(k))) {
-      v <- tolower(trimws(k$variant_name[i]))
-      if (nzchar(v) && is.null(km[[v]])) km[[v]] <- k$accepted_name[i]
-    }
-  }
-}
-
-clean_sp <- function(x) {
-  trimws(gsub("\\s+", " ", gsub("_", " ", gsub("\\*", "", x))))
-}
-
-resolve <- function(x) {
-  c <- clean_sp(x)
-  hit <- match(tolower(c), tolower(ref))
-  if (!is.na(hit)) return(ref[hit])
-  a <- km[[tolower(c)]]
-  if (!is.null(a)) return(a)
-  c
-}
-
 # ---- read frozen source (digital-native: untouched journal download) --------
 snap <- read.csv(
   file.path(folder, "gyz043_suppl_Supplement_Data.csv"),
@@ -79,11 +44,17 @@ snap <- read.csv(
   stringsAsFactors = FALSE
 )
 
-df <- cbind(
-  species_sci = vapply(snap$Binomial, resolve, character(1)),
-  snap,
-  stringsAsFactors = FALSE
-)
+# Analytical name mapping used in the November 2026 public release. All
+# unmatched source names retain their original spelling with spaces.
+labels <- read.csv(file.path(folder, "reference_tables", paste0(item_name, "_analysis_names.csv")),
+                   colClasses = "character", stringsAsFactors = FALSE)
+stopifnot(!anyDuplicated(labels$Binomial), all(labels$Binomial %in% snap$Binomial),
+          all(!is.na(labels$species_sci) & nzchar(labels$species_sci)))
+species_sci <- gsub("_", " ", snap$Binomial, fixed = TRUE)
+index <- match(snap$Binomial, labels$Binomial)
+species_sci[!is.na(index)] <- labels$species_sci[index[!is.na(index)]]
+df <- data.frame(species_sci = species_sci, snap, check.names = FALSE,
+                 stringsAsFactors = FALSE)
 
 # ---- write analysis CSV + DOI-coded public TSV ------------------------------
 write.csv(

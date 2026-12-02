@@ -44,7 +44,7 @@ EVOM1_RESTRICTED=/Users/<you>/…/OneDrive-AllenInstitute/Evo-M1-Trait-Data-rest
 
 **Public — the build.** Every step from a frozen source snapshot to a citable public table, plus the
 registry and keys that name them. Its contents are, by construction, publishable: a reader can follow
-any value from the public TSV back to the printed table it came from.
+any value from the public TSV back to its source table, figure or passage.
 
 **Private — the evidence that cannot be published.** Two kinds: checks whose inputs are not public,
 and source data that is not ours to release. Nothing here is needed to *rebuild* the public data; it
@@ -65,7 +65,7 @@ unpublished spreadsheet does not.
 
 | artefact | repo | path |
 |---|---|---|
-| frozen snapshot of a published source table | public | `<Paper>/` |
+| frozen representation of publishable evidence from a table, figure or text, including a source-native data file | public | `<Paper>/` |
 | reader / build script | public | `<Paper>/<Paper>_<Item>.R` |
 | analysis CSV | public | `<Paper>/<Paper>_<Item>.csv` |
 | DOI-coded public TSV | public | `__Public/comparative-data/<encoded>_<item>.tsv` |

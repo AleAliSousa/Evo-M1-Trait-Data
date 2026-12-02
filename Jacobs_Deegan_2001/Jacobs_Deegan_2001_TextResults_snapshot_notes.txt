@@ -1,1 +1,9 @@
 Constructed snapshot from Methods and Results, pp.695–699. The 47 Ateles include two named species and 17 hybrids/uncertain animals. Nine Lagothrix comprise two subspecies. Pooled estimates stay pooled. An internal 16-versus-17 discrepancy in the trichromat-fit paragraph is flagged. Sample-composition counts are not species-level spectral measurements.
+
+Physical rows in Jacobs_Deegan_2001_TextResults_snapshot.csv count the header as row 1. Quoted phrases locate passages in the paper.
+Rows 2–8. Printed p. 695 (PDF p. 1), Methods, first paragraph. The 47 spider monkeys include animals from a “colony in which hybridization had occurred”. The paragraph also gives the sex breakdown and the two subspecies of the nine woolly monkeys.
+Rows 9–13. Printed pp. 696–697 (PDF pp. 2–3), Results, Spider monkeys. The first paragraph introduces “31 out of 47 animals”. Its continuation gives the two adaptation means with SD. The paragraph comparing sexes gives the 16 of 29 females.
+Rows 14–17 and 19–22. Printed p. 698 (PDF p. 4), Photopigments of Atelid monkeys, right column. The phrase “computing peak values for each subject individually” identifies the individual-peak means and SDs. The same paragraphs describe the fits to the averaged curves. The Figure 6 caption on p. 699 repeats the averaged-curve peaks.
+Rows 18 and 23. Printed p. 699 (PDF p. 5), Results paragraph referring to Figure 4. The fits give “432 nm (spider monkeys) and 437 nm (woolly monkey)”.
+Row 24. Printed p. 698, Woolly monkeys, first paragraph. The statement beginning “None of the nine woolly monkeys tested” gives the mean shift and SD for chromatic adaptation.
+Rows 25–26. Printed p. 698, right column, the Figure 3 fit gives 44% and 56%. The passage calls this group “the 17 animals” while the Figure 3 caption on p. 697 gives 16. Both source readings are retained.

@@ -1,6 +1,10 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
+# Keep the pinned Heuer author inputs byte-identical on every checkout.
+/Heuer_etal_2019/stats.csv -text
+/Heuer_etal_2019/10kTrees_34PrimateSpecies.tsv -text
+
 # Figure-audit byte hashes include native line endings. Preserve these inputs
 # and frozen captures exactly so recorded SHA-256 checks survive checkout.
 /____TODO/reference_captures/** -text whitespace=cr-at-eol

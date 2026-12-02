@@ -76,4 +76,14 @@ clean <- data.frame(
   stringsAsFactors = FALSE
 )
 
-write.csv(clean, "Stephan_etal_1987_Table2.csv", row.names = FALSE)
+write.csv(clean, paste0(item_name, ".csv"), row.names = FALSE)
+
+if (!is.na(dataset_root)) {
+  registry <- readxl::read_excel(file.path(dataset_root, "__ReadMe.xlsx"), sheet = "Sheet1")
+  item_encoded <- registry[["Item encoded"]][which(registry[["Item name"]] == item_name)]
+  if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded))
+    stop("Expected one registered public identifier for ", item_name, call. = FALSE)
+  tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
+  write.table(clean, file.path(tsv_dir, paste0(item_encoded, ".tsv")),
+              sep = "\t", row.names = FALSE)
+}

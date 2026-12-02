@@ -1,5 +1,5 @@
 Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
-species_sci,Harmonised accepted binomial (project species key),,,,info,mammals,Burger_etal_2019_SupplementaryDataSD1,join key,added in build
+species_sci,Analysis species label reproduced from the November 2026 project release,,,,info,mammals,Burger_etal_2019_SupplementaryDataSD1,join key,source Binomial plus the item analysis-name mapping
 Binomial,Species name as printed (Genus_species; Wilson & Reeder 2005 taxonomy),,,,info,mammals,Burger_etal_2019_SupplementaryDataSD1,printed name preserved,
 order,Taxonomic order (as printed),,,,info,mammals,Burger_etal_2019_SupplementaryDataSD1,,
 family,Taxonomic family (as printed),,,,info,mammals,Burger_etal_2019_SupplementaryDataSD1,,

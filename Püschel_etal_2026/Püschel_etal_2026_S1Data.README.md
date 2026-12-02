@@ -12,7 +12,7 @@ Püschel, T. A., Hurwitz, R. M., & Venditti, C. (2026). Bipedalism and brain exp
 ## Frozen source (born-digital, no derived snapshot)
 The source is `journal.pbio.3003771.s010.csv`, the journal's S1 Data file. It is the 10th supporting file in the paper's order: S1–S3 Table, S1–S2 Fig, S1–S2 Section, S1–S2 Code, S1 Data, S2 Data. PDF p. 14 describes it as "S1 Data. Dataset analyzed in the present study. (CSV)". It is kept verbatim (sha256 `0ff81cea1f63ac7a2dc84f77c6bb363a63d0b589632775db51dccab67c541dd2`).
 
-The R script reads this download directly. Under build HOWTO §0a there is no copy-renamed `_snapshot`, so `audit_dataset_item()` reports the snapshot as MISSING. That is expected for a digital-native item.
+The untouched journal CSV is the frozen representation. The R script reads it under its original filename and writes the item analysis CSV and public TSV.
 
 The script handles these quirks on read and never repairs them in the file:
 - Mac Roman encoding (0x87 á, 0x92 í, 0xD0 en dash, 0xD5 right quote).

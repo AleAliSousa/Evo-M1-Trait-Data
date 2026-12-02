@@ -6,8 +6,8 @@
 #
 # WHAT THIS TABLE IS - AND IS NOT. S1 is the scan-quality/provenance roster: one row per scanned
 # specimen with SNR, voxel size, volume dimensions, in vivo flag, extracted flag and archive.
-# It carries NO folding measurement. The folding metrics are in the authors' Zenodo archive
-# (doi:10.5281/zenodo.2538751) which could not be reached from the authoring environment.
+# It carries NO folding measurement. The separate Data reader uses the authors'
+# stats.csv for the 65 measured specimens. See the paper README.
 #
 # Species: S1 prints COMMON NAMES only. They are resolved through Heuer2019 rows in
 # _keys/Stephan/species_key.csv, whose accepted names are read off Table 1 of the same paper.

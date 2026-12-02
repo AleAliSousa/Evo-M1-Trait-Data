@@ -18,7 +18,7 @@ Table 1: Orbit convergence and binocular visual field overlap.
 
 ## Files
 - `Heesy__2004_Table1_snapshot.xlsx`: faithful table snapshot transcribed from the PDF.
-- `Heesy__2004_Table1.R`: reproducible snapshot-to-CSV build script.
+- `Heesy__2004_Table1.R` builds both the analysis CSV and the registered public TSV from the snapshot.
 - `Heesy__2004_Table1.csv`: analysis-ready table.
 - `reference_tables/Heesy__2004_Table1_definitions.csv`: field definitions and provenance.
 - `reference_tables/Heesy__2004_Table1_references.csv`: item-scoped source lookup for `binocular_visual_field_reference` — one row per cited work (`ref_key`, `cited_in_column`, verbatim `citation`, `note`); binds to the analysis CSV by splitting multi-citations on `"; "` and joining on `ref_key`. A roadmap for primary ingestion (extracted 2026-09-02).
@@ -31,3 +31,9 @@ The snapshot was transcribed from the printed table and should receive a second 
 ## Snapshot layout audit (2026-11-27)
 
 Compared with printed Table 1 in the local PDF. The paper has six columns; the former snapshot added two extra raw-value columns after normalizing the orbit-convergence field. The six printed columns now retain the printed strings, and the R reader parses mean, SD, and field ranges from those cells. `Rscript --vanilla Heesy__2004/Heesy__2004_Table1.R` rebuilt the 27-row CSV with unchanged SHA-256 `545d094a998adfded0d2f08be5cac66e2b423327d01227631a4f9282d5de2006`. Human visual signoff remains separate.
+
+On 2026-12-02 the dog range's footnote marker and the wording of footnote a
+were restored from printed p. 1106 (PDF p. 3). Heesy reports using a mean
+of the values from Walls (1942). The printed entry gives the range 78–116°.
+The 97° midpoint in the exports is calculated from those endpoints. The
+reader carries the footnote into the dog's `note` field in both exports.

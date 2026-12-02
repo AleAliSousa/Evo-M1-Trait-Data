@@ -15,14 +15,11 @@ Toro, R. (2019). *Evolution of neocortical folding: a phylogenetic comparative a
   surface-reconstruction folding metrics across **34 primate species / 65 individuals** — an
   **absolute gyrification index**, **total folding length**, **average fold wavelength** (~stable
   12 mm ± 20 % despite ~20× cerebral-volume range), and **average fold depth**, plus cerebral surface
-  area and convex-hull surface.
-- **Author data:** the authors' archived dataset is on **Zenodo doi:10.5281/zenodo.2538751**
-  and at `github.com/neuroanatomy/34primates`. The 65 measured cases in
-  `Heuer_etal_2019_Data.csv` were checked against author GitHub
-  `data/derived/stats/stats.csv` at commit
-  `55ae95e5dbf1c3e114c1b6949e036c9aa2798e78` on 2026-11-25.
-  Source SHA-256: `b9453ac9555209d514ef0df5ffdd392247b70430b85ce7b9b44ab7e0f685a597`.
-  All case IDs and seven numeric fields agree to within 1e-6.
+  area, volume and estimated sulcus count. Convex-hull area enters the paper's
+  wavelength and depth formulas. The author release supplies seven measurements.
+- **Author data:** Zenodo archive **doi:10.5281/zenodo.2538751** and the study's GitHub
+  repository. Two untouched files from commit `55ae95e5dbf1c3e114c1b6949e036c9aa2798e78`
+  are held locally for the 65-case analysis. [Measured Data build](#measured-data)
 
 ## DECISION: house separately — do NOT pool into `__merging_gyrification` (method differs, confirmed)
 
@@ -37,19 +34,19 @@ metrics the Zilles coronal method does not produce. The paper itself presents th
 - **Do not reconcile to, or pool with, the Zilles GI merge.** Even Heuer's "gyrification index" is the
   3-D surface-to-sphere ratio, not the Zilles coronal-contour GI — not interchangeable.
 - **House it here** as its own MRI folding source (exactly as Mota FI lives in its own folder).
-- Its **cerebral / convex-hull surface-area** columns belong with cortical-surface data
-  (`__merging_cortical_areas`) if ever merged — same rule the GI README applies to Mota — **not** the
-  GI merge.
+- The **cerebral surface-area** measurement belongs with cortical-surface data
+  (`__merging_cortical_areas`) if ever merged. The paper uses hull surface area
+  to derive fold wavelength and depth. A separate hull area is absent from `stats.csv`.
 
-## Built items and specimen registration (updated 2026-11-25)
+## Built items and specimen registration (updated 2026-12-02)
 
 The folding measurements and sample documentation are built:
 
-| Registry item | Source | Frozen copy | Rows |
+| Item | Source | Frozen copy | Rows |
 |---|---|---|---|
 | `Heuer_etal_2019_Table1` | printed Table 1, article p. 3 | `Heuer_etal_2019_Table1_snapshot.xlsx` (hand-verified) | **34 species / 65 individuals** |
 | `Heuer_etal_2019_S1` | journal supplement `1-s2.0-S0010945219301704-mmc1.zip` | `S1_QCtable_mmc1.tsv` (digital-native, unpacked verbatim) | **66 scanned specimens** |
-| `Heuer_etal_2019_Data` | authors' `data/derived/stats/stats.csv` | author GitHub commit and SHA-256 above | **65 measured cases** |
+| `Heuer_etal_2019_Data` (local analysis) | author phenotype release and specimen lookup | `stats.csv` and `10kTrees_34PrimateSpecies.tsv` | **65 measured cases** |
 
 Public TSVs: `10.1016%2Fj.cortex.2019.04.011_Table1.tsv` and `..._S1.tsv`.
 
@@ -64,6 +61,32 @@ the gibbon, Kinyani the gorilla) are **probable**, not confirmed by a shared acc
 The ten ABIDE human S1 IDs use `Human_` prefixes, whereas the author stats use
 numeric IDs; both forms are retained in the crosswalk. Table 1 provenance resolves
 the two S1 rows labelled only "Gorilla" to different species.
+
+### Measured Data
+
+Both frozen inputs are tab-delimited, including the file named `stats.csv`.
+The original names, row order, spelling and decimal precision are preserved.
+
+| Local frozen input | Upstream file at the pinned commit | SHA-256 |
+|---|---|---|
+| `stats.csv` | [Author measurements](https://github.com/neuroanatomy/34primates/blob/55ae95e5dbf1c3e114c1b6949e036c9aa2798e78/data/derived/stats/stats.csv) | `b9453ac9555209d514ef0df5ffdd392247b70430b85ce7b9b44ab7e0f685a597` |
+| `10kTrees_34PrimateSpecies.tsv` | [Author specimen lookup](https://github.com/neuroanatomy/34primates/blob/55ae95e5dbf1c3e114c1b6949e036c9aa2798e78/src/10kTrees_34PrimateSpecies.tsv) | `db5b8079e2174ad7143ec8a6dd37a4a86c13f290894991f4c3672cd09ce9ce8d` |
+
+From the repository root run `Rscript --vanilla Heuer_etal_2019/Heuer_etal_2019_Data.R`
+with the R package `readr` installed. The reader joins the lookup on `SpecimenID`
+as the authors did and writes `Heuer_etal_2019_Data.csv` in measurement-file order.
+It carries the English label and changes underscores to spaces in the Wilson–Reeder
+scientific label. One row is one measured individual. The item covers all seven raw
+measurement fields. It retains the grey mouse lemur's reported `Delta` of
+`-0.0824343` mm. The authors set negative values to zero in subsequent statistical
+analysis. The column definitions give the units and the mesh-based interpretations
+in article §2.6, pp. 279–280. [Author analysis script](https://github.com/neuroanatomy/34primates/blob/55ae95e5dbf1c3e114c1b6949e036c9aa2798e78/src/10.1_phylo-stats_raw.R) · [Data definitions](reference_tables/Heuer_etal_2019_Data_definitions.csv)
+
+The 2026-12-02 rebuild reproduced the existing local CSV byte for byte, including
+all 65 identifiers, 130 label fields and 455 measurement fields. Its SHA-256 is
+`9db6ed80c469ff8d783be7ee4781020ddc4f4c71dc9303745d5bc3d3b0a722e0`
+with the reader's CRLF line endings. Registration and public TSV release of this
+measurement item await an owner decision.
 
 ### Table 1 — why it was hand-transcribed
 
@@ -99,13 +122,13 @@ carried on every row so a future analysis can filter on them rather than pooling
 ## Build steps completed
 
 1. `Heuer_etal_2019_Table1.R` and `Heuer_etal_2019_S1.R` — snapshot/frozen source → CSV + TSV.
-2. `reference_tables/Heuer_etal_2019_Table1_definitions.csv` and `..._S1_definitions.csv`
-   (the earlier speculative `Heuer_etal_2019_definitions.csv`, whose column names were guesses at
-   the unseen Zenodo file, has been **removed** — it described data this repo does not hold).
+2. The `reference_tables` directory holds field definitions for Table 1, S1 and the
+   measured Data item.
 3. 33 `Heuer2019` rows added to `_keys/Stephan/species_key.csv` (common name → binomial, read off
    Table 1; `Gorilla` deliberately excluded as ambiguous).
 4. `Table1` and `S1` are registered in `__ReadMe.xlsx` Sheet1. The 65-case `Data` measurement CSV is **not** a registered item as of 2026-11-26.
-5. `Heuer_etal_2019_Data.csv` is present and listed in the compiled item columns, but needs a frozen local author-stats source, reproducible item reader, definitions, registry row, and public TSV before its build is complete. The 3-D folding measure remains distinct from the Zilles 2-D GI merge.
+5. The 65-case `Data` reader builds the local CSV from the two frozen author files.
+   Its measurement definitions and verification are documented above.
 6. On 2026-11-25, registered all 66 S1 cases and the 65 measured-case links
    in the specimen crosswalk, with three probable cross-paper name matches.
 

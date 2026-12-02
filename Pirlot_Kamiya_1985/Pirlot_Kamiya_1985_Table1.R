@@ -37,37 +37,39 @@ component_names <- c(
   O = "medulla oblongata"
 )
 
-result <- tribble(
-  ~brain_component_code, ~volume_mm3, ~pct_of_total_brain, ~pct_of_telencephalon,
-  "N",   127460.42, 57.17, 78.16,
-  "RH",   22549.38, 10.11, 13.82,
-  "S",     1629.19,  0.73,  1.00,
-  "D",    15643.63,  7.01,  NA,
-  "St",    9386.18,  4.21,  5.75,
-  "H",     2074.54,  0.93,  1.27,
-  "M",     2863.77,  1.28,  NA,
-  "C",    32651.51, 14.64,  NA,
-  "O",     8743.52,  3.92,  NA
-) %>%
-  mutate(
-    species = "Dugong", species_sci = "Dugong dugong", specimen_type = "individual",
-    brain_component_name = component_names[brain_component_code],
-    total_brain_volume_mm3 = 223002.14
-  ) %>%
-  select(species, species_sci, specimen_type, brain_component_code, brain_component_name,
-         volume_mm3, pct_of_total_brain, pct_of_telencephalon, total_brain_volume_mm3)
+grid <- read_csv(
+  file.path(folder, paste0(item_name, "_snapshot.csv")),
+  col_names = c("code", "volume", "brain_pct", "tel_pct"),
+  col_types = cols(.default = col_character()),
+  na = c("", "-")
+)
+values <- grid[!is.na(grid$volume) & grid$volume != "Volumes", ]
+components <- values[!is.na(values$code), ]
+total <- values[is.na(values$code), ]
+stopifnot(nrow(total) == 1L, !anyDuplicated(components$code),
+          setequal(components$code, names(component_names)))
 
-## ---- checks ----
-stopifnot(abs(sum(result$volume_mm3) - 223002.14) < 0.01)
-stopifnot(abs(sum(result$pct_of_total_brain) - 100) < 0.01)
-stopifnot(abs(sum(result$pct_of_telencephalon, na.rm = TRUE) - 100) < 0.01)
+# The neocortex volume has a decimal comma in the scan.
+parse_volume <- function(x) as.numeric(chartr(",", ".", x))
+result <- components %>%
+  transmute(
+    species = "Dugong", species_sci = "Dugong dugong", specimen_type = "individual",
+    brain_component_code = code, brain_component_name = component_names[code],
+    volume_mm3 = parse_volume(volume),
+    pct_of_total_brain = as.numeric(brain_pct),
+    pct_of_telencephalon = as.numeric(tel_pct),
+    total_brain_volume_mm3 = parse_volume(total$volume)
+  )
+
+stopifnot(
+  abs(sum(result$volume_mm3) - parse_volume(total$volume)) < 0.01,
+  abs(sum(result$pct_of_total_brain) - as.numeric(total$brain_pct)) < 0.01,
+  abs(sum(result$pct_of_telencephalon, na.rm = TRUE) - as.numeric(total$tel_pct)) < 0.01
+)
 
 out_path <- file.path(folder, paste0(item_name, ".csv"))
 write_csv(result, out_path)
 message("Wrote ", nrow(result), " rows to ", out_path)
-
-## Public TSV mirror (registry key = Item encoded); written via the house
-## file_list.R pipeline, not duplicated here.
 
 ## Public TSV (house convention: registry Item encoded = file stem). Added 2026-10-17 after owner decision.
 local({

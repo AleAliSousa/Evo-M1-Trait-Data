@@ -1,0 +1,13 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+species,Expanded binomial corresponding to species_abbrev,,,,info,Primates,Rilling_Insel_1998_Table1,,Item reader's mapping
+species_abbrev,Species abbreviation as printed,,,,info,Primates,Rilling_Insel_1998_Table1,,Species column
+common_name,Common name as printed,,,,info,Primates,Rilling_Insel_1998_Table1,,Common name column
+n_males,Male subjects contributing to the species row,,,,info,Primates,Rilling_Insel_1998_Table1,,Number column (M)
+n_females,Female subjects contributing to the species row,,,,info,Primates,Rilling_Insel_1998_Table1,,Number column (F)
+body_weight_kg,Species mean body weight in kilograms,Body,Mass.kg,mean,primary,Primates,Rilling_Insel_1998_Table1,,Mean body weight column
+body_weight_kg_SEM,Standard error of mean body weight in kilograms,Body,Mass.kg,SEM,primary,Primates,Rilling_Insel_1998_Table1,,SEM in the same printed cell
+brain_volume_cc,Species mean brain volume in cubic centimetres,Brain,Vol.cm3,mean,primary,Primates,Rilling_Insel_1998_Table1,,Mean brain volume column
+brain_volume_cc_SEM,Standard error of mean brain volume in cubic centimetres,Brain,Vol.cm3,SEM,primary,Primates,Rilling_Insel_1998_Table1,,SEM in the same printed cell
+cerebellum_volume_cc,Species mean cerebellum volume in cubic centimetres,Cerebellum,Vol.cm3,mean,primary,Primates,Rilling_Insel_1998_Table1,,Mean cerebellum volume column
+cerebellum_volume_cc_SEM,Standard error of mean cerebellum volume in cubic centimetres,Cerebellum,Vol.cm3,SEM,primary,Primates,Rilling_Insel_1998_Table1,,SEM in the same printed cell
+source,Project identifier for the source paper,,,,info,Primates,Rilling_Insel_1998_Table1,,Rilling_Insel_1998

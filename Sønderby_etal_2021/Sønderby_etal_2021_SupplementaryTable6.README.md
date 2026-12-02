@@ -1,44 +1,66 @@
-# Sonderby_etal_2021_SupplementaryTable6
+# Sønderby_etal_2021_SupplementaryTable6
 
-Sønderby, I. E., et al. (2021). 1q21.1 distal copy number variants are associated with cerebral and cognitive alterations in humans. Translational Psychiatry, 11, 170. https://doi.org/10.1038/s41398-021-01213-0
+Sønderby, I. E., et al. (2021). 1q21.1 distal copy number variants are associated with cerebral and cognitive alterations in humans. Translational Psychiatry, 11, 170. [Article](https://doi.org/10.1038/s41398-021-01213-0)
 
-Source: <https://static-content.springer.com/esm/art%3A10.1038%2Fs41398-021-01213-0/MediaObjects/41398_2021_1213_MOESM2_ESM.xlsx>. Downloaded 2026-11-22; SHA-256 `3cc97c9bb25c75ff4f2892fbde9565d48c3f25fa88552ccd1bdfdd52c99c707f`.
-Frozen source: `Sønderby_etal_2021_SupplementaryTable6_snapshot.xlsx`, bytes unchanged. 340 analysis rows.
+## Frozen representation
 
-Full workbook frozen unchanged; one sheet curated per item, all sensitivity blocks retained. Other workbook sheets retained in source only.
+The publisher supplied the complete workbook `41398_2021_1213_MOESM2_ESM.xlsx`.
+The copy inside `reference_tables/publisher_workbook_original.zip` matches the
+download recorded on 2026-11-22, SHA-256
+`3cc97c9bb25c75ff4f2892fbde9565d48c3f25fa88552ccd1bdfdd52c99c707f`.
+This item uses worksheet **Table 6**. The archive retains the original sheets,
+cell values, headings, layout and formatting. [Publisher workbook](https://static-content.springer.com/esm/art%3A10.1038%2Fs41398-021-01213-0/MediaObjects/41398_2021_1213_MOESM2_ESM.xlsx)
 
-The source is already tabulated and digital: there is no transcription or figure digitization.
-The R reader retains numerical values and source identifiers, trims CSV header whitespace,
-and supplies explicit model metadata. No physical units are converted. For the 1q21.1 workbook,
-source sheet/row/panel and original CI halfwidths identify every extraction; CI bounds are
-computed from the rounded effect and rounded halfwidth. All sensitivity blocks remain available.
-Repeated global rows in its two panels are retained upstream and excluded from regional comparisons.
+The adjacent `Sønderby_etal_2021_SupplementaryTable6_snapshot.xlsx` is the historical item-named
+copy. Its workbook, worksheet, shared-string and style parts match the publisher
+file. Office custom metadata and package relationships give the loose copy a
+different whole-file checksum. The reader uses the archived workbook and checks
+its digest against `reference_tables/download_provenance.csv`. For a portable
+copy without the archive, the reader accepts the item-named workbook only when
+its digest matches the publisher download.
 
-ENIGMA fields named `d_icv` are generic. The original article defines the covariates.
-Walton cortical baseline models adjust age and age squared (scanner indicators where needed),
-with mean cortical thickness or total cortical surface area added in wGlo models; no ICV
-covariate for cortical baseline models. Sun case-control CT includes age squared, age, sex,
-site; SA includes age, sex, site, ICV. Sun psychosis contrasts include age, sex, site and ICV
-only for SA. Source ROI n is absent for Sun: contrast-level 386/315 or 60/60 is separate metadata.
-Sonderby normalizes covariate residuals before the group test. Its ICV-adjusted effects are not
-total-cortex-adjusted effects. Its printed contrast headings and numerical signs are preserved.
+## Analysis CSV/TSV
 
-Observation level: regional group contrast. These records are unsuitable for a species-volume
-or cell-count merge. ENIGMA Toolbox exports are secondary representations of the named primary
-paper, not new independent cohorts. Overlapping contrasts must not be meta-analysed together.
+The reader produces **340 observations** for global and subcortical measures. Each row is a
+published standardized group difference (Cohen’s d) for one outcome, model and cohort subset.
+`source_sheet`, `source_row` and `source_column` locate the worksheet entry.
+The analysis fields identify the outcome, model, adjustment, sample sizes and
+effect. The printed CI halfwidth is retained and the lower and upper bounds
+are calculated from the rounded effect and halfwidth. Source measurement units
+and all sensitivity blocks are retained. Definitions are in `reference_tables/Sønderby_etal_2021_SupplementaryTable6_definitions.csv`.
+
+The study normalizes covariate residuals before estimating effects. Printed
+contrast headings and numerical signs are retained. Cohorts overlap across
+contrasts and sensitivity subsets. The item contains human group results,
+and the observation level should be retained in downstream analysis.
+
+### Comparison with other ENIGMA effect tables
+
+The generic ENIGMA field `d_icv` has study-specific covariates. In Sønderby,
+`plusICV` indicates adjustment for intracranial volume except when ICV itself
+is the outcome. Walton cortical baseline models adjust for age and age squared
+with scanner indicators where needed. Its wGlo models also adjust for mean
+cortical thickness or total cortical surface area. Sun case-control thickness
+models include age squared, age, sex and site. Surface-area models include age,
+sex, site and ICV. Sun psychosis contrasts include age, sex and site, with ICV
+for surface area. Sun gives contrast-level sample sizes of 386/315 or 60/60;
+ROI-level sample sizes are unspecified. ENIGMA Toolbox exports of the same
+results share the primary paper’s cohort.
 
 ## Rebuild and checks
 
-From the repository root: `LC_ALL=en_US.UTF-8 Rscript Sønderby_etal_2021/Sønderby_etal_2021_SupplementaryTable6.R`.
-Clean-session rebuild completed. Source numeric fields are checked against the untouched
-CSV/Excel cells in `reference_tables/ingestion_validation.csv`. These effect tables do not
-print additive totals suitable for a table-sum check. No figure-derived replot is required.
+From the repository root, run
 
-CSV and public TSV are written. Definitions accompany the item. Registry insertion is pending:
-`Sønderby_etal_2021_SupplementaryTable6_registry_row.xlsx` contains paste-ready manual fields and HOW_TO_PASTE instructions.
-The build looks up the live registry by Item name and uses an explicitly provisional DOI code
-only while that row is absent. Per repository rules the master workbook was not script-edited.
+```sh
+LC_ALL=en_US.UTF-8 Rscript --vanilla Sønderby_etal_2021/Sønderby_etal_2021_SupplementaryTable6.R
+```
 
-## Frozen-file integrity
+The reader writes `Sønderby_etal_2021_SupplementaryTable6.csv` and the DOI-coded public TSV.
+The live registry uses the prefix `Sønderby__2021`. The reader’s DOI-based
+fallback produces the registered public filename. [Registry naming audit](../_checks/registry_tsv_only_aliases_2026-11-26.md)
 
-Automatic Office custom metadata initially changed the copied XLSX byte hashes without changing worksheet/value parts. The exact publisher bytes were restored and the snapshots made read-only. `reference_tables/publisher_workbook_original.zip` also preserves the original workbook bytes. Final SHA-256 checks match download_provenance.csv.
+On 2026-12-02 a clean-session build with the archive, provenance record and
+current registry reproduced the local CSV and public TSV byte-for-byte.
+These effect tables have no printed additive totals for a sum check.
+Selected numeric source checks are recorded in
+`reference_tables/ingestion_validation.csv`.

@@ -6,10 +6,8 @@
 #
 # WHAT THIS TABLE IS - AND IS NOT. Table 1 is the sample roster: species, binomial, number of
 # individuals, in vivo vs post-mortem, brain extracted or not, and provenance archive. It carries
-# NO folding measurement. The absolute gyrification index, folding length, fold wavelength, fold
-# depth and cerebral / convex-hull surface areas live in the authors' Zenodo archive
-# (doi:10.5281/zenodo.2538751, mirrored at github.com/neuroanatomy/34primates) which could not be
-# reached from the authoring environment. See the README.
+# NO folding measurement. The separate Data reader uses the 65 measured specimens
+# from the authors' stats.csv. See the paper README for sources and definitions.
 #
 # Sample-composition columns matter here because folding metrics are method-sensitive: in vivo
 # scans and extracted (ex-cranio) brains are not directly comparable, and the paper pools them.

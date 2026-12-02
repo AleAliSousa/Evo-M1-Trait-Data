@@ -1,4 +1,4 @@
-# Frozen published supplement -> analysis CSV and public TSV.
+# Frozen Table S1 sex counts and documented Results claim -> analysis CSV and public TSV.
 # Optional DATASET_REGISTRY supplies an explicitly staged registry during registration.
 suppressPackageStartupMessages({library(readxl); library(readr)})
 base <- NULL

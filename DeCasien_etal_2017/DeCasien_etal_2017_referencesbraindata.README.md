@@ -3,43 +3,46 @@
 DeCasien, A. R., Williams, S. A., & Higham, J. P. (2017). Primate brain size is predicted by diet
 but not sociality. *Nature Ecology & Evolution*, 1, 0112. doi:10.1038/s41559-017-0112
 
-A small, hand-built reference key resolving the two numeric `Reference` codes (47, 48) used by the
-`Reference` column of the sibling item `DeCasien_etal_2017_BrainData` (worksheet "Brain Data" of
-`41559_2017_BFs415590170112_MOESM250_ESM.xls`) to the compilation sources they identify.
+This secondary reference key resolves the two `Reference` codes used in
+`DeCasien_etal_2017_BrainData.csv`. Each row identifies a compilation
+cited for the measurements. The lookup contains bibliographic metadata.
 
-## What we built
-The folder had only an already-built CSV and a working `.R` script (no README, no definitions). Now
-documented to convention:
+## Source evidence
 
-- **Source:** the article's own bibliography, `DeCasien-2017-Primate brain size i.pdf`. This item
-  has no separate frozen-source file of its own — it is a small hand-built lookup, sourced by the
-  build script directly from the two matching bibliography entries.
-- **Build:** `DeCasien_etal_2017_referencesbraindata.R` hard-codes the two resolved citations as an
-  explicit table (not extracted at run time), records **both** numbering schemes — the workbook's
-  internal `ref_number` (47/48, as printed in Brain Data's `Reference` column) and the article's own
-  bibliography `article_ref_number` (48/49) for the same two works — and writes:
-  - `DeCasien_etal_2017_referencesbraindata.csv` (2 rows)
-  - `__Public/comparative-data/10.1038%2Fs41559-017-0112_referencesbraindata.tsv` (public,
-    DOI-encoded, already present — matches the registry's `Item encoded`)
-- **Definitions:** `reference_tables/DeCasien_etal_2017_referencesbraindata_definitions.csv` (added
-  now).
+The [frozen snapshot](DeCasien_etal_2017_referencesbraindata_snapshot.csv) records
+a worksheet example for each code, the corresponding Methods excerpt, and the
+number and wording of the bibliography entry. In the workbook
+`41559_2017_BFs415590170112_MOESM250_ESM.xls`, sheet `Brain Data`, column N
+is `Reference` and column O is `Source`. The Methods on p. 4 and References
+on p. 6 of `DeCasien-2017-Primate brain size i.pdf` give the article's
+compilation-level attribution.
 
-## Data role
-**Secondary (reference/lookup table).** Not merge-worthy data in itself — it exists to resolve the
-`Reference` column of `DeCasien_etal_2017_BrainData`, per the house rule that per-row source
-citations should be extracted item-scoped and join-ready rather than left as bare numbers.
+| Workbook code | Worksheet evidence | Article reference |
+| ---: | --- | --- |
+| 47 | 691 records. For example, N3:O3 reads `47`, `Sherwood`. The authors give individual source labels in this group. | Methods p. 4 attributes the original-source brain weights to the compilation in ref. 48. Ref. 48 on p. 6 is Boddy et al. |
+| 48 | All 147 records name `Isler et al 2008` in column O, including N2:O2. | Methods p. 4 attributes the endocranial volumes to ref. 49. Ref. 49 on p. 6 is Isler et al. |
 
-## Scope note
-This resolves only the **two compilation-level** references (Boddy et al. 2012; Isler et al. 2008)
-that `BrainData`'s `Reference` column cites. `BrainData`'s own `Source` column additionally names the
-underlying **primary** literature for each measurement (e.g. "Spitzka 1903", "Sherwood") — those are
-not resolved here, since DeCasien et al. 2017 do not republish full citations for them.
+The link between workbook code 47 and Boddy is inferred from those two
+compilations and the explicit identification of code 48. The worksheet retains
+the individual attributions, such as `Sherwood` and `Spitzka 1903`, for users
+tracing specific observations.
 
-## Checks
-- 2 rows, `ref_number` hard-checked as exactly `{47, 48}` in the build script.
-- Citation text transcribed verbatim from the article's own bibliography.
+## Analysis files
 
-## Extraction / build record
-The CSV and public TSV were already in place and working. This README and the definitions file were
-added by Microsoft Copilot (AI assistant) on 2026-09-25, reading the existing `.R` script and source
-PDF bibliography to document the pipeline. No values were re-transcribed or changed.
+Run `Rscript --vanilla DeCasien_etal_2017/DeCasien_etal_2017_referencesbraindata.R`
+from the repository root. The reader loads the frozen snapshot and writes
+the [local CSV](DeCasien_etal_2017_referencesbraindata.csv) and the registered
+public TSV, `10.1038%2Fs41559-017-0112_referencesbraindata.tsv`.
+Join `ref_number` to the sibling data item's `Reference`. The field `article_ref_number`
+locates the entry in the printed bibliography. The snapshot retains printed
+page-range en dashes and the Boddy year suffix `2012a`. The existing analysis
+format uses hyphens and four-digit years. The
+[field definitions](reference_tables/DeCasien_etal_2017_referencesbraindata_definitions.csv)
+describe these fields.
+
+## Build record
+
+The 2026-09-25 documentation described a reader with the two citations entered
+in its code. On 2026-12-02 the two original sources were checked and the evidence
+transcribed into the snapshot. Rebuilding reproduced both existing exports
+byte for byte.

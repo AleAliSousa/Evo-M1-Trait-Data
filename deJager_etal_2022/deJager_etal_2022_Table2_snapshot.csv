@@ -1,0 +1,21 @@
+TABLE 2 Pearson correlation coefficient (r) and coefficients (intercept and slope) computed by applying a linear regression model to the cross-sectional areas of the cervical (C) vertebrae. Each vertebra and each side are considered independently. The coefficients for each vertebra when considering the mean values of both sides are also provided,,,,
+Vertebra,Side,r,Intercept,Slope
+C1,Right,0.38,0.4104,0.3854
+,Left,0.41,−0.1194,0.7142
+,Both sides,0.23,0.5013,0.3236
+C2,Right,0.79ᵃ,−0.6844,1.0980
+,Left,0.71ᵃ,−0.4974,1.0081
+,Both sides,0.70ᵃ,−0.3000,0.8718
+C3,Right,0.84ᵃ,−0.9536,1.3821
+,Left,0.63ᵃ,−0.1055,0.7875
+,Both sides,0.82ᵃ,−0.6116,1.1476
+C4,Right,0.75ᵃ,−0.9864,1.4089
+,Left,0.54ᵃ,0.03023,0.68746
+,Both sides,0.62ᵃ,−0.3260,0.9421
+C5,Right,0.77ᵃ,−0.3068,0.9003
+,Left,0.76ᵃ,−0.3344,0.9496
+,Both sides,0.75ᵃ,−0.2759,0.8932
+C6,Right,0.87ᵃ,−0.2118,0.8384
+,Left,0.80ᵃ,−0.2544,0.8898
+,Both sides,0.83ᵃ,−0.1075,0.7823
+ᵃSignificant correlation coefficients.,,,,

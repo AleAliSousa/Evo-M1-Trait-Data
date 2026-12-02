@@ -25,14 +25,7 @@
 # at the area line of the re-taken snapshot (3, 5, 7, 9). Table checks extended
 # with the body-part percentage sums.
 #
-# 2026-11-12: run in R (temporary copy of the repo; Rscript 'evom1-r'). The CSV is
-# byte-identical to the committed CSV. The committed public TSV differs from the CSV in
-# one column only, `snapshot_row`, and this script now reproduces it (see the TSV block):
-#   `snapshot_row` = the row of the value's area line in the snapshot (CSV: 3, 5, 7, 9 in the
-#   line-by-line snapshot of 2026-11-07). The committed TSV still carries the row numbers of
-#   the superseded one-line-per-case snapshot (archive/..._superseded_2026-11-07.csv): 3, 4,
-#   5, 6 for cases 9213, 9321, 9324 and Average. Every other column of the TSV equals the CSV.
-#   needs_owner: the TSV value is stale; write 3, 5, 7, 9 in both files (drop the remap).
+# Both analysis files point to the area lines in the current frozen snapshot.
 # The Python mirror that wrote the first CSV/TSV was retired (renamed .py.retired).
 # ---------------------------------------------------------------------------
 
@@ -385,11 +378,7 @@ if (file.exists(file.path(root, "__ReadMe.xlsx"))) {
          " -- refusing to write NA.tsv.", call. = FALSE)
   tsv_dir <- file.path(root, "__Public", "comparative-data")
   if (dir.exists(tsv_dir)) {
-    ## Committed TSV (reference, D3): `snapshot_row` = line number of the case's row in the superseded
-    ## one-line-per-case snapshot (3, 4, 5, 6), not the area-line row of the current snapshot (3, 5, 7, 9).
-    tsv.dataframe <- final.dataframe
-    tsv.dataframe$snapshot_row <- match(tsv.dataframe$snapshot_row, area_rows) + 2L
-    write.table(tsv.dataframe, file.path(tsv_dir, paste0(item_encoded, ".tsv")),
+    write.table(final.dataframe, file.path(tsv_dir, paste0(item_encoded, ".tsv")),
                 sep = "\t", row.names = FALSE, quote = TRUE, na = "", fileEncoding = "UTF-8")
     message(item_name, ": public TSV ", item_encoded, ".tsv")
   } else warning(item_name, ": __Public/comparative-data not found; public TSV not written.")

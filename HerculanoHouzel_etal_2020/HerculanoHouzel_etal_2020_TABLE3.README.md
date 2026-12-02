@@ -2,7 +2,7 @@
 
 Herculano-Houzel, S., da Cunha, F. B., Reed, J. L., Kaswera-Kyamakya, C., Gillissen, E., & Manger, P. R. (2020). Microchiropterans have a diminutive cerebral cortex, not an enlarged cerebellum, compared to megachiropterans and other mammals. J Comp Neurol, 528(17), 2978-2993. https://doi.org/10.1002/cne.24985
 
-**Status: built 2026-11-24, not yet registered.** No row in `__ReadMe.xlsx`, so no public TSV yet (see "Still to do").
+Table 3 is registered in `__ReadMe.xlsx`. The item reader writes the local analysis CSV and the matching public TSV. Human visual review of the snapshot remains pending.
 
 Source
 1. Read Table 3 into R from pdf (downloaded): `HerculanoHouzel_etal_2020_TABLE3_snapshot.R` (tabulapdf, page 5 of the PDF = journal p. 2982; fixed area and column separators; no value is typed in the script).
@@ -25,7 +25,7 @@ HerculanoHouzel_etal_2020_TABLE3.csv <-- USE THIS
 
 --> Online database
 
-5. Not done yet: the TSV copy named with the DOI is written by `HerculanoHouzel_etal_2020_TABLE3.R` once the item has its row in `__ReadMe.xlsx` (expected name `10.1002%2Fcne.24985_TABLE3.tsv`). Until then the script writes the CSV, warns, and skips the TSV.
+5. From the repository root, run `Rscript --vanilla HerculanoHouzel_etal_2020/HerculanoHouzel_etal_2020_TABLE3.R`. The reader uses the registered item code to write `__Public/comparative-data/10.1002%2Fcne.24985_TABLE3.tsv`.
 
 ## Who read the values, and how they were checked
 - Reader: the snapshot script (tabulapdf / tabula-java on the PDF text layer), run by an AI assistant on 2026-11-24. No cell was typed by hand.
@@ -51,6 +51,4 @@ HerculanoHouzel_etal_2020_TABLE3.csv <-- USE THIS
 
 ## Still to do (owner's routine)
 1. RA side-by-side check of the snapshot with the PDF.
-2. Add the row to `__ReadMe.xlsx` (Item number `TABLE 3`; Item name `HerculanoHouzel_etal_2020_TABLE3`), run `_tools/file_list.R`.
-3. Re-run `HerculanoHouzel_etal_2020_TABLE3.R` to write the public TSV; confirm its name equals `Item encoded`.
-4. `build_dataset_item()` / `validate_dataset_item()`; `_keys/build_variable_catalog.R`.
+2. Refresh the public file list and variable catalog during the next registry update.

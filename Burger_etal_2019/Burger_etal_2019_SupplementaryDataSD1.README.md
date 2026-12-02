@@ -11,14 +11,14 @@ brain-mass value. SD2 (`gyz043_suppl_supplement_material.docx`) holds the full r
 A house-style build was missing (the folder had only the raw supplement + a hand-placed public
 TSV). Now built to convention:
 
-- **Frozen source (digital-native, no snapshot):** the journal download
+- **Frozen source (digital-native):** the journal download
   `gyz043_suppl_Supplement_Data.csv` (14 columns, 1,552 rows) is machine-readable, so it **is** the
   frozen source — kept verbatim, never edited (see `__HOWTO_build_a_dataset_file.md` §0a invariant 1).
   A legacy `_snapshot.xlsx` remains in the folder. Its 1,553 × 14 worksheet
   grid was checked cell for cell against the journal CSV on 2026-11-27; the
   reader continues to use the journal CSV directly.
 - **Reformat:** `Burger_etal_2019_SupplementaryDataSD1.R` reads the source CSV directly, adds the accepted
-  binomial as `species_sci` (via `_keys/*/species_key.csv` + `species_reference.csv`; printed
+  binomial as `species_sci` (using the documented release mapping; printed
   `Binomial` preserved), and writes:
   - `Burger_etal_2019_SupplementaryDataSD1.csv` (analysis-ready)
   - `__Public/comparative-data/10.1093%2Fjmammal%2Fgyz043_SupplementaryDataSD1.tsv`
@@ -43,11 +43,21 @@ mass are both compiled here.
   `__merging_body_ecology` disagreement report, not introduced here.
 
 ## Species names
-Printed `Binomial` (Wilson & Reeder 2005) preserved; `species_sci` added via the project key.
-**176** of the 1,552 species map to the project's core reference species (brain + body mass);
-more resolve to accepted names known to other collections. No synonym bridges were added (the
-overlap is already broad); add rows to `species_key.csv` (source_publication = Burger2019) if a
-specific project species needs recovering.
+The frozen journal CSV retains Wilson and Reeder's (2005) `Binomial` labels
+with underscores. The analysis reader keeps that source column. It uses spaces
+for the `species_sci` analysis label and applies 52 spelling or name mappings
+from the project's November 2026 release. The mappings are keyed by the exact
+source label. [Analysis name mapping](reference_tables/Burger_etal_2019_SupplementaryDataSD1_analysis_names.csv)
+
+The mapping reproduces the item-specific analysis labels at commit
+`d7ece16996408a9d0a937ccf9567137ba2e83403`. On 2026-12-02 the assistant
+read all 1,552 source rows using the project keys and item reader from that
+revision, applying the release's fallback to the space-separated printed name
+when a key had an empty accepted name. All 1,552 labels matched the approved
+public TSV. The analysis-name file records only the 52 exceptions to the
+space-separated spelling. Both exports now use this same mapping, including
+the 231 labels formerly blank in the local CSV. Current taxonomic resolution
+for comparisons remains available through the project species keys.
 
 ## Registry
 Already registered in `__ReadMe.xlsx` Sheet1 (row 27): Publication `Burger_etal_2019`, 1st Author

@@ -13,8 +13,8 @@ item_name <- tools::file_path_sans_ext(basename(.sp))
 options(stringsAsFactors = FALSE)
 doi <- "10.1038/s41398-021-01213-0"
 sheet <- "Table S7"
-raw <- as.data.frame(readxl::read_excel(file.path(folder,paste0(item_name,"_snapshot.xlsx")),
-  sheet=sheet, col_names=FALSE, col_types="text", .name_repair="minimal"))
+source(file.path(folder, "reference_tables", "read_publisher_sheet.R"), local = TRUE)
+raw <- read_publisher_sheet(folder, paste0(item_name, "_snapshot.xlsx"), sheet)
 num <- function(x) suppressWarnings(as.numeric(x))
 out <- list()
 for (offset in c(0,11)) {
@@ -54,14 +54,14 @@ final.dataframe <- do.call(rbind,out)
 stopifnot(nrow(final.dataframe)>0,all(is.finite(final.dataframe$effect)),all(final.dataframe$n>0))
 
 write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names=FALSE, na="NA")
-# Resolve the live registry by name. A new item has a prepared registry packet;
-# use its explicitly provisional DOI code until the owner pastes that packet.
+# Match the local item name where possible. The current registry uses the
+# Sønderby__2021 prefix; the DOI and item suffix identify the same public TSV.
 filecodes <- as.data.frame(readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet="Sheet1"))
 idx <- match(item_name, filecodes[["Item name"]])
 item_encoded <- if (!is.na(idx)) filecodes[["Item encoded"]][idx] else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
   item_encoded <- paste0(URLencode(doi, reserved=TRUE), "_", sub(paste0(basename(folder), "_"), "", item_name, fixed=TRUE))
-  message("Registry pending; provisional TSV code: ", item_encoded)
+  message("Exact local name absent from registry; DOI-based TSV code: ", item_encoded)
 }
 stopifnot(!endsWith(item_encoded,"_"))
 write.table(final.dataframe, file.path(base,"__Public","comparative-data",paste0(item_encoded,".tsv")),

@@ -43,29 +43,32 @@ snapshot <- read_excel(
   skip = 1
 )
 
+# The dog range carries footnote a. Its printed wording follows the species rows.
+footnote_row <- is.na(snapshot$n) & startsWith(snapshot$Species, "ᵃ ")
+stopifnot(sum(footnote_row) == 1L)
+range_footnote <- sub("^ᵃ ", "", snapshot$Species[footnote_row])
+snapshot <- snapshot[!footnote_row, ]
+
 parse_num <- function(x) {
   as.numeric(sub("°.*$", "", trimws(as.character(x))))
 }
 
 parse_sd <- function(x) {
-  z <- sub(
+  has_sd <- grepl("\\(", x)
+  sd <- rep(NA_real_, length(x))
+  sd[has_sd] <- as.numeric(sub(
     ".*\\(([-0-9.]+)°\\).*",
     "\\1",
-    as.character(x)
-  )
-  
-  ifelse(
-    grepl("\\(", x),
-    as.numeric(z),
-    NA_real_
-  )
+    x[has_sd]
+  ))
+  sd
 }
 
 parse_range <- function(x) {
   
-  x <- gsub("°", "", as.character(x))
+  x <- gsub("°|ᵃ", "", as.character(x))
   
-  p <- strsplit(x, "-")
+  p <- strsplit(x, "[-–]")
   
   data.frame(
     binocular_visual_field_min_deg =
@@ -112,6 +115,8 @@ final.dataframe <- snapshot %>%
       ),
       ""
     ),
+    note = ifelse(endsWith(`Binocular visual field`, "ᵃ"),
+                  paste0(note, " Table 1, footnote a: ", range_footnote), note),
     source = "Heesy__2004 Table1"
   )
 
@@ -120,6 +125,19 @@ write_csv(
   file.path(folder, paste0(item_name, ".csv")),
   na = ""
 )
+
+registry_path <- file.path(dirname(folder), "__ReadMe.xlsx")
+if (file.exists(registry_path)) {
+  registry <- read_excel(registry_path, sheet = "Sheet1")
+  public_name <- registry[["Item encoded"]][match(item_name, registry[["Item name"]])]
+  if (!is.na(public_name) && nzchar(public_name)) {
+    write_tsv(final.dataframe,
+              file.path(dirname(folder), "__Public", "comparative-data", paste0(public_name, ".tsv")),
+              na = "")
+  } else {
+    warning("No registered public TSV name for ", item_name)
+  }
+}
 
 message(
   "Built ",

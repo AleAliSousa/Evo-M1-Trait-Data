@@ -11,8 +11,9 @@ stages visible in the layout instead of mixing all four in one folder:
 
 1. **Sources** — the material exactly as published (publisher PDF, full-text
    XML, supplementary bundles, downloaded data files). Frozen, never edited.
-2. **Snapshots** — the published table frozen as data (`<Item>_snapshot.*`),
-   one per item, made before any cleaning. Frozen.
+2. **Frozen representations** preserve the evidence used for each item before
+   cleaning. They can be a source-layout table, an untouched digital file,
+   observations from a specified figure, or located excerpts from text.
 3. **Scripts** — the snapshot-makers (`<Item>_snapshot.R`) and the item
    builders (`<Item>.R`). These are the only things that *run*.
 4. **Outputs** — analysis CSVs, definitions, references, errata, READMEs, and
@@ -44,9 +45,9 @@ Worked example — Beatty_Laughlin_2006, the folder that prompted this:
 The same mapping applies repo-wide: Michael-supplied paper PDFs (Kruska,
 Röhrs) and the Dryad/publisher downloads (Gonzalez-Voyer CSV, Baker XLSX) are
 stage 1; every `<Item>_snapshot.*` is stage 2; every `.R` is stage 3; every
-analysis CSV is stage 4. Born-digital items (Baker, Gonzalez-Voyer) have no
-stage 2 — their stage-1 file *is* what the script reads, which the registry
-already records.
+analysis CSV is stage 4. For born-digital items such as Baker and Gonzalez-Voyer,
+one untouched file serves as both the published source and the frozen input
+that the registry identifies for the reader.
 
 ## Two ways to lay it out
 

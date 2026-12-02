@@ -1,0 +1,4 @@
+variable,definition,units
+region,"Abbreviation printed beside the point for one mouse cortical area in Figure 2 (top left). Figure2TopLeft_area_key.csv links each label to its Table 1 row.",label
+neurones,"Mean neuron count for the area in one hemisphere, from the Neurons column of Table 1. The study reports four mice.",neurons
+vol mm^3,"Area volume calculated from the printed mean neuron count divided by mean neurons per cubic millimetre (Table 1). Precision is limited by the printed inputs.",mm³

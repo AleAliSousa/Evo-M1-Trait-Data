@@ -8,7 +8,7 @@ Melchionna, M., Mondanaro, A., Serio, C., Castiglione, S., Di Febbraro, M., Rook
 **Registry:** no row yet in `__ReadMe.xlsx`. Item number (col D) **Supplementary Appendix** → Item name **`Melchionna_etal_2020_SupplementaryAppendix`**, Item encoded **`10.1093%2Fbiolinnean%2Fblz161_SupplementaryAppendix`**. The row to paste is in `out/registry_rows_digital.json`; the script looks both names up live.
 
 ## Frozen source (born-digital, no derived snapshot)
-`blz161_suppl_supplementary_appendix.xlsx` is the untouched journal supplementary file (Supporting Information, Appendix S1), kept under its original name in `Melchionna_etal_2020/` (sha256 `980857464f6b453b0a02c762803012db5973fdea57e30714331e04e0c9491677`). Under build HOWTO §0a there is no copy-renamed `_snapshot`; the R script reads this file directly with `readxl` (`col_types = "list"`, positional), so `audit_dataset_item()` reporting the snapshot as missing is expected.
+`blz161_suppl_supplementary_appendix.xlsx` is the untouched journal supplementary file (Supporting Information, Appendix S1), kept under its original name in `Melchionna_etal_2020/` (sha256 `980857464f6b453b0a02c762803012db5973fdea57e30714331e04e0c9491677`). This workbook is the frozen input. The R reader reads the named sheet directly with `readxl` (`col_types = "list"`, positional).
 Sheet read: `Appendix 1` (the article calls it Supporting Information, Appendix S1: "We collected from the literature estimates of primate body mass and endocranial volume (ECV; see Supporting Information, Appendix S1)"). Row 1 is the header (8 columns A-H); rows 2-318 are the 317 species rows; no title, blank or footnote rows; no formulas. The SI text (`blz161_suppl_supplementary_information.docx`) holds only model-result tables and figures.
 
 

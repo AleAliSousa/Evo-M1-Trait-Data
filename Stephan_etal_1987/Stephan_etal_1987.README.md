@@ -41,8 +41,13 @@ Both generated analysis CSVs were checked cell for cell against their previous v
 45 rows respectively) and are unchanged. `Stephan_etal_1987_Table1.R` reads both printed-table
 snapshots to retain its established 89-species output; `_Table2.R` reads the Table 2 snapshot.
 These produce `Stephan_etal_1987_Table1.csv` / `_Table2.csv`
-(**use these**). Species harmonized to `_keys/Stephan/species_key.csv` (all 89 matched via
-`source_publication == "Stephan1987"`); `species_printed` retained for traceability.
+(**use these**). The Table 2 reader maps the 45 printed labels through
+`reference_tables/Stephan_etal_1987_species_lookup.csv` and the
+`Stephan_etal_1987` entries in `_keys/Stephan/species_key.csv`. The lookup
+links `species_printed` in the analysis table back to `source_label` in the
+snapshot. Both readers write their registered public TSV. The 45 primate
+observations in Table 2 are also present in the combined 89-row Table 1
+output and should be counted once.
 
 ## Amygdaloid anatomy (how the columns nest)
 - **AMY** = whole amygdaloid complex. **AMY = LAM + MAM.**
@@ -77,4 +82,6 @@ Barger where they overlap** (Homo, *Pan troglodytes*, *Gorilla gorilla*, *Hyloba
 - *Setifer setosus* is printed AMY 68.7 though LAM+MAM = 71.1 — a rounding/measurement artifact in the
   original; kept as printed.
 
-Pipeline: Source → Snapshot ✅ → Data readable ✅ → Species harmonized ✅ → Barger cross-check ✅ → Online database ☐
+The Table 2 public analysis file is `__Public/comparative-data/PMID%3A3693895_Table2.tsv`.
+Field definitions are in `Stephan_etal_1987_definitions.csv`. The printed note
+about NTO zeros applies to both the CSV and TSV.

@@ -1,16 +1,10 @@
 # DeCasien_etal_2017_referencesbraindata.R
 #
-# Reference key for the numeric Reference values used by worksheet "Brain Data"
-# in 41559_2017_BFs415590170112_MOESM250_ESM.xls. The workbook uses 47 and 48;
-# its Source column identifies these compilations as Boddy et al. and Isler et al.
-# The article bibliography numbers the same publications 48 and 49, respectively.
-#
-# Input : DeCasien-2017-Primate brain size i.pdf (bibliographic source)
-# Output: DeCasien_etal_2017_referencesbraindata.csv
-#         <Item encoded>.tsv under __Public/comparative-data/
+# The frozen reference key links the two workbook codes to the Methods and
+# bibliography entries. The analysis labels use four-digit years and ASCII page ranges.
 
 suppressPackageStartupMessages({
-  library(readxl); library(readr); library(dplyr)
+  library(readxl); library(readr)
 })
 
 .sp <- local({
@@ -33,20 +27,23 @@ dataset_root <- local({
   if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
 })
 
-pdf_file <- "DeCasien-2017-Primate brain size i.pdf"
-if (!file.exists(pdf_file)) stop("Missing source PDF: ", pdf_file, call. = FALSE)
-
-# Journal-faithful citation text from the article bibliography. workbook_ref is
-# the numbering printed in Brain Data; article_ref records the PDF numbering.
-final.dataframe <- tibble::tribble(
-  ~ref_number, ~article_ref_number, ~source_label, ~citation,
-  47L, 48L, "Boddy et al. 2012",
-  "Boddy, A. M. et al. Comparative analysis of encephalization in mammals reveals relaxed constraints on anthropoid primate and cetacean brain scaling. J. Evol. Biol. 25, 981-994 (2012).",
-  48L, 49L, "Isler et al. 2008",
-  "Isler, K. et al. Endocranial volumes of primate species: scaling analyses using a comprehensive and reliable data set. J. Hum. Evol. 55, 967-978 (2008)."
+evidence <- read_csv(paste0(item_name, "_snapshot.csv"),
+                     col_types = cols(.default = col_character(),
+                                      workbook_reference = col_integer(),
+                                      article_reference = col_integer()))
+citations <- evidence$citation_as_printed
+year_pattern <- ".*\\(([0-9]{4})[a-z]?\\)\\.$"
+stopifnot(nrow(evidence) == 2L, !anyNA(evidence), !anyDuplicated(evidence$workbook_reference),
+          !anyDuplicated(evidence$article_reference), all(grepl(year_pattern, citations)))
+year <- sub(year_pattern, "\\1", citations)
+citation <- sub("\\(([0-9]{4})[a-z]\\)\\.$", "(\\1).", citations)
+final.dataframe <- data.frame(
+  ref_number = evidence$workbook_reference,
+  article_ref_number = evidence$article_reference,
+  source_label = paste(sub(",.*$", "", citations), "et al.", year),
+  citation = chartr("–", "-", citation),
+  stringsAsFactors = FALSE
 )
-
-if (!identical(final.dataframe$ref_number, c(47L, 48L))) stop("Reference-key construction failed.", call. = FALSE)
 write_csv(final.dataframe, paste0(item_name, ".csv"), na = "")
 
 if (is.na(dataset_root)) {

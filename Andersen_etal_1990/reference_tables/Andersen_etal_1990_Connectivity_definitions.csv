@@ -1,0 +1,13 @@
+field,definition
+observation_id,Stable identifier combining the registered source item with its source_record.
+source_record,Local record identifier for joining the Table 5 citation audit.
+data_role,Primary. The named publication reports the experiment. Later reports may share subjects or observations.
+study_taxa,"Study coverage. Where the paper pooled taxa, the observation has the taxonomic resolution given in the sample field."
+from_as_reported,Origin label or region at the resolution used in the source. A reciprocal or undirected report retains that qualification.
+to_as_reported,Target label or region at the resolution used in the source.
+measure,"Anatomical feature examined, such as cells of origin, terminal layers, area-to-area projection, or a negative tracer result."
+value_as_reported,Source finding and its qualifications in words or source notation. Percentages or layer labels apply only to the indicated sample and denominator.
+sample_and_observation_level,"Tracer, case, injection or series summarized by the author. One row can summarize multiple animals, sections or sites."
+source_wording,Short source wording or native anatomical labels anchoring the result.
+source_location,"Page and passage, abstract, panel or table identifying the primary evidence."
+source_url,"Original publication, author copy or archival record used for this finding."

@@ -1,0 +1,25 @@
+# Boussaoud et al. 1990 · Macaque cortical tracer connections
+
+Boussaoud D, Ungerleider LG, Desimone R. Pathways for motion analysis: cortical connections of the medial superior temporal and fundus of the superior temporal visual areas in the macaque. *Journal of Comparative Neurology* 296, 462–495 (1990). [Original paper](https://doi.org/10.1002/cne.902960311)
+
+## Source and frozen evidence
+
+The two tables on p. 465 (PDF p. 4) report the same 14 tracer rows and 26 cortical areas. Table 1 gives the amount of label and Table 2 its laminar distribution. Both grids preserve the caption, column groups, case order, codes, blanks and footnote. The original PDF used for comparison has SHA-256 `e57e47cc39a2cbe64bb07113c0713adb836a61a52bbc59ce34b54ef66dc64c22`. [Table 1](Boussaoud_etal_1990_Connectivity_snapshot.csv) · [Table 2](reference_tables/Boussaoud_etal_1990_Table2_snapshot.csv)
+
+Three located passages cover findings needed to interpret the review. In case 8, fast blue in LIP labelled FST cells in both upper and lower layers. Diamidino yellow on the exposed inferior parietal gyrus labelled mainly the MSTc territory, and the authors qualified whether the outer MSTp margin was involved. On p. 489 they infer that MSTc returns a projection to TEO. Their one anterograde MSTc case (2-AA) had a blank TEO cell. These records retain the wording, location, sample and status of each finding. [Additional source passages](reference_tables/Boussaoud_etal_1990_additional_results.csv)
+
+## Observations and counting
+
+The analysis has 364 matched table records and three text records. A table record joins one tracer/animal row and one cortical area across the two original tables. For a retrograde tracer, the labelled cells are the projection origin and the injection site is its target. For an anterograde tracer, the injection site is the origin and the labelled terminals are its target. The output gives both endpoints, animal, tracer, source column and row. All values are categorical. The source reports no uncertainty statistic for them.
+
+The authors studied eight cynomolgus macaques (*Macaca fascicularis*). Cases 1–7 contributed the 14 table rows. Some animals received several tracers, and each row appears once for each of 26 remote areas. Case 8 received multiple parietal tracer placements. The `animal_id` identifies the animal across sites and tracers. Each `observation_id` identifies a single original record. A Table 5 citation links through `source_record`, which selects the entire series for one injection site, tracer direction and remote area. For example, `MSTc-retro-TEO` returns three tracer rows from two animals. Existence, rare occurrence and cell layers can refer to that same series. Measurements from those tracers should enter an analysis only once at the intended level.
+
+Of the 364 table records, 180 show extrinsic label, 148 have a printed blank, 22 are indeterminate because of infarct, and 14 have an intrinsic-label dash. [Field and code definitions](reference_tables/Boussaoud_etal_1990_Connectivity_definitions.csv)
+
+The authors use plus signs to grade label strength. Their p. 487 threshold of label in at least 40% of cases determined which connections appeared in summary diagrams 19–21. Felleman and Van Essen call a connection rare without providing a numerical cutoff. The citation audit records positive cases, assessable cases and animal counts where incidence is in question. A single positive tracer in a small series supports reporting the observed incidence. Testing a rarity claim requires evidence appropriate to the sampled animals and pathway. Blanks record no label for the specified tracer and area. The asterisks identify unevaluable white-matter-infarct cases.
+
+The original distinguishes MSTc and MSTp when they are injection sites and uses a single MST column when FST is injected. The FST-to-MST result therefore supplies one native observation series when Table 5 assigns it to two MST subdivisions. The authors also discuss uncertainty about peripheral V1/V2 results from possible spread into adjacent MTp (p. 487). This item preserves printed regions and their laminar codes; Felleman and Van Essen's areal interpretations and comparison decisions belong to the reviewing item. [Reviewing item](../Felleman_VanEssen_1991/Felleman_VanEssen_1991_Table5.README.md)
+
+## Build and verification
+
+From the repository root run `Rscript --vanilla Boussaoud_etal_1990/Boussaoud_etal_1990_Connectivity.R`. The reader checks that the table headings, case identifiers, blanks, infarct and intrinsic marks correspond between tables. It writes the local analysis CSV and uses the registry to locate the public TSV. Two independent transcriptions agreed across all 728 printed positions in the paired tables. The rest of the article’s narrative and graphical coordinates fall outside this extraction. Independent human visual signoff is pending. [Reader](Boussaoud_etal_1990_Connectivity.R) · [Analysis CSV](Boussaoud_etal_1990_Connectivity.csv) · [Registered public TSV](../__Public/comparative-data/10.1002%252Fcne.902960311_Connectivity.tsv)

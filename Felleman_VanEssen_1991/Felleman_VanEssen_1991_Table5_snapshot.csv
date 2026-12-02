@@ -1,185 +1,187 @@
-Table 5. Connectivity table for visual areas,,,,,,,,,,,
-Outputs,,,,,Inputs,,,,,Hierarchical relationship,Levels crossed
-From,To,Origin,Termination,Direction,From,To,Origin,Termination,Direction,Relationship,Levels crossed
-V1,V2,S,F,A,V2,V1,B,M,D,A-D,1
-,V3,S,F,A,V3,,B,M,D,A-D,2
-,V3A,,F,A,V3A,,I,,D,A-D,3
-,PIP,,F,A,PIP,,,,u,,3
-,V4,S,,A,V4,,B,M(s),D?,A-D?,4
-,V4t,,,,V4t,,I,,D,NR,4
-,MT,S,F,A,MT,,I,M,D,A-D,4
-,PO,S,,A,PO,,,,u,,4
-,MSTl,S,,A,MSTl,,,,,NR,6
-V2,V3,S,F,A,V3,V2,,M,D,A-D,1
-,VP,S,F,A,VP,,B,M,D,A-D,1
-,V3A,S,F,A,V3A,,,M,D,A-D,2
-,PIP,,,u,PIP,,,,,,2
-,V4,S,F,A,V4,,B,M,D,A-D,3
-,VOT,,,u,VOT,,,,u,,4
-,V4t,S,F,A,V4t,,,,,,3
-,MT,S,F,A,MT,,B,M,D,A-D,3
-,PO,S,,A,PO,,,,,,3
-,MSTd,S,F,A,MSTd,,,M,D,A-D,5
-,MSTl,S,,A,MSTl,,,M,D,A-D,5
-,FST,S,,A?,FST,,,,,NR?,5
-,VIP,,,u,VIP,,,,,,5
-,FEF,S,,A,FEF,,,,,,6
-V3,VP,,,,VP,V3,B,,u,,0
-,V3A,,F,A,V3A,,I,M,D,A-D,1
-,PIP,,F,A,PIP,,B,,u,,
-,V4,S,F,A,V4,,I,M,D,A-D,2
-,V4t,S,F,A,V4t,,B,,u,,2
-,MT,S,F,A,MT,,B,M,D,A-D,2
-,PO,S,,A,PO,,,,,,2
-,MSTd,S,F,A,MSTd,,I,,D,A-D,4
-,FST,S,,A,FST,,,M,D,A-D,4
-,LIP,,F,A,LIP,,I,,D,A-D,4
-,VIP,,F,A,VIP,,I,,D,A-D,4
-,FEF,S,,A,FEF,,,,,,5
-,TF,,F,A,TF,,I,,D,A-D,7
-VP,V3A,,F/C,A/L?,V3A,VP,B,,u,,1
-,PIP,,F,A,PIP,,B,,u,,1
-,V4,B,F,A,V4,,I,,D,A-D,2
-,VOT,,F,A,VOT,,,M,D,A-D,3
-,MT,S,,A,MT,,I,M,D,A-D,2
-,PO,S,,A,PO,,,,,,2
-,MSTd,S,F,A,MSTd,,I,,D,A-D,4
-,FST,S,,A,FST,,,,,NR?,4
-,LIP,,,,LIP,,,M,D,,4
-,VIP,,F,A,VIP,,,,,,4
-,FEF,S,,A,FEF,,,,,,5
-,TF,,F,A,TF,,I,,D,A-D,7
-V3A,V4,B,F,A,V4,V3A,,M,D,A-D,
-,MT,B,F,A,MT,,I,C/M,D/L?,,
-,PO,B,,u,PO,,,,,,
-,DP,S/B,,A?,DP,,,M,D,A-D?,
-,MSTd,S/B,,A?,MSTd,,,M,D,A-D?,
-,LIP,,,,LIP,,I,M,D,,3
-,FEF,S,,A,FEF,,,,,,4
-PIP,V4,B,,u,V4,PIP,,M,D,,1
-,MT,,,u,MT,,,,u,,1
-,PO,S,,A,PO,,,,,,1
-,DP,S/B,,A?,DP,,,M,D,A-D?,2
-,7a,B,,u,7a,,,,,,4
-PO,V4t,B,,u,V4t,PO,B,,u,,0
-,MT,B,,u,MT,,B,C/M,L/D?,,0
-,MIP,,,,MIP,,B,,u,,0
-,MDP,,,,MDP,,B,,u,,0
-,DP,S/B?,,A?,DP,,,C/M?,L/D?,,1
-,MSTd,S,,A,MSTd,,B,M,D,A-D,2
-,MSTl,S,,A,MSTl,,B,M,D,A-D,2
-,LIP,S,,A,LIP,,B,C/F,L/A?,NC,2
-,VIP,,,u,VIP,,B,,u,,2
-,7a,S/B,,A?,7a,,B,M(l),D?,A-D?,3
-,FEF,S,,A,FEF,,,,u,,3
-V4,V4t,B,F/C,L/A?,V4t,V4,B,,u,,0
-,MT,S/B,C,L/A?,MT,,B,C/M,L/D?,L-L?,0
-,VOT,,,,VOT,,B,M,D,,1
-,DP,B,,u,DP,,,M,D,,1
-,LIP,,F,A,LIP,,B,M,D,A-D,2
-,FST,S,,A,FST,,,M,D,A-D,2
-,PITd,S,F,A,PITd,,B,M,D,A-D,2
-,PITv,S,F,A,PITv,,B,M,D,A-D,2
-,CITd,S,F,A,CITd,,I,,D,A-D,3
-,CITv,S,F,A,CITv,,I,,D,A-D,3
-,AITv,S,,A,AITv,,,,u,,4
-,FEF,S,,A?,FEF,,,,,,3
-,TF,,F,A,TF,,I,M,D,A-D,5
-,TH,,F,A,TH,,I,,D,A-D,5
-,46,S,,A,46,,,,,,5
-V4t,MT,B,,u,MT,V4t,B,C,L,,0
-,MSTd,,,,MSTd,,B,M,D?,NR?,2
-,MSTl,S,,A?,MSTl,,B,M,D?,NR?,2
-,FST,S,,A,FST,,B,M,D,A-D,2
-,FEF,S,,A,FEF,,,,,,3
-MT,MSTd,S/B,F,A,MSTd,MT,B/I,M,D,A-D,2
-,MSTl,S/B,F,A,MSTl,,B/I,M,D,A-D,2
-,FST,S/B,F,A,FST,,I,M,D,A-D,2
-,LIP,,,u,LIP,,,M,D,,2
-,VIP,,F,A,VIP,,B,,u,,2
-,FEF,S,F,A,FEF,,,M?,D?,A-D?,3
-,46,S,,A,46,,,,,,5
-MIP,7a,B,,u,7a,MIP,,,,,3
-MDP,7a,B,,u,7a,MDP,,,,,3
-VOT,PITd,,F,A,PITd,VOT,,,,,1
-,PITv,,F,A,PITv,,,,,,1
-DP,FST,,,u,FST,DP,,,,,1
-,LIP,,C/F,L/A?,LIP,,B,C/M,L/D?,L-L?,1
-,MSTd,S/B,,A?,MSTd,,B,C,L,NC?,1
-,MSTl,S,,A?,MSTl,,B,,,NR?,1
-,7a,B,F,A,7a,,B,M,D,,2
-,FEF,,,,FEF,,,,u,,2
-,46,,F,A,46,,,,u,,4
-FST,MSTd,S/B,C,L/A?,MSTd,FST,B,M/C,L/D?,L-L?,0
-,MSTl,B,C,L,MSTl,,B,C/F,L/A?,L-L?,0
-,PIT,,M/C,D/L?,PIT,,B,,u,,0
-,LIP,B,C/M?,L/D?,LIP,,B,,u,,0
-,VIP,,M/C,D/L?,VIP,,B,,u,,0
-,FEF,S,F/M,A/D?,FEF,,I,,D,,1
-,7a,B,,u,7a,,,,,,1
-,STPp,,F,A,STPp,,I,,D,A-D,1
-,TF,,C,L,TF,,B/S,A?,,NC?,3
-VIP,MSTd,B,,u,MSTd,VIP,,C,L,,0
-,MSTl,B,,u,MSTl,,,C/M,L/D?,,0
-,LIP,,,u,LIP,,,,u,,0
-,FEF,B,,u,FEF,,,M,D,,1
-,7a,B,,u,7a,,,,,,1
-LIP,MSTd,B,C/F,L/A?,MSTd,LIP,B,C,L?,L-L?,0
-,MSTl,B,,u,MSTl,,,,,,0
-,PITv,,C?,L?,PITv,,,,,,0
-,7a,B,,u,7a,,,M,D,,1
-,FEF,S,F,A,FEF,,,M,D,A-D,1
-,TF,,F/C?,A/L?,TF,,,,,,3
-,46,S,F,A,46,,,,,,3
-MSTd,7a,B,C,L,7a,MSTd,B,M,D,NC,1
-,PIT,S?,,A?,PIT,,B,,u,,0
-,TF,,,,TF,,I,,D,,3
-,FEF,S,F,A,FEF,,I,,D,A-D,1
-,STPp,,F,A,STPp,,I/B,,D,A-D,1
-MSTl,7a,,,,7a,MSTl,B,,u,NR?,1
-,FEF,S,F,A,FEF,,I,,D,A-D,1
-,STPp,,F,A,STPp,,I/B,,D?,A-D?,1
-PIT,FEF,S,,A,FEF,PIT,,,,,1
-,46,S,,A,46,,,,,,3
-PITd,CITv,S/B,,A?,CITv,PITd,,,,,1
-,AITd,S/B,,A?,AITd,,,,,,2
-,AITv,S/B,,A?,AITv,,,,,,2
-PITv,CITd,,,,CITd,PITv,I/B,,D?,,1
-,CITv,S/B,,A?,CITv,,I/B,,D?,A-D?,1
-,AITd,,,,AITd,,I/B,,D?,,2
-,AITv,S/B,,A?,AITv,,I/B,,D?,A-D?,2
-,TF,,,,TF,,I/B,,D?,,3
-,TH,,,,TH,,I,,D,,3
-CIT,STPp,,,,STPp,CIT,,C,L,,0
-,TH,,,,TH,,I,,D,,2
-,FEF,S,,A,FEF,,S/B,,A?,NC?,0
-,46,S,,A,46,,S/B,M,A/D?,NC?,2
-CITd,AITd,S/B,,A?,AITd,CITd,,,,,1
-,AITv,S/B,,A?,AITv,,,,,,1
-CITv,AITd,S/B,,A?,AITd,CITv,I/B,,D?,A-D?,1
-,AITv,S/B,,A?,AITv,,I/B,,D?,A-D?,1
-,TF,,,,TF,,I,,D,,2
-7a,AITd,,F,A,AITd,7a,B,,u,,1
-,STP,,F/M?,A/D?,STP,,B/I,,u,NC?,1
-,TF,,F,A,TF,,I/B,,D?,A-D?,2
-,TH,,F,A,TH,,I,,D,A-D,2
-,FEF,B,C/M?,L/D?,FEF,,B,,u,,0
-,46,B,F/C,A/L?,46,,B/S,M,D?,,2
-FEF,AITd,S,,A,AITd,FEF,,M(s),D?,A-D?,1
-,STPp,B,M(s),D?,STPp,,B,M(s),D?,NC,0
-,46,B,F/C,A/L?,46,,B,,u,,2
-STPp,STPa,S,F,A,STPa,STPp,I,M,D,A-D,1
-,TF,,,u,TF,,I,,D,,2
-,TH,,,u,TH,,I,,D,,2
-,46,S,C,A/L?,46,,S,M,A/D?,NC,2
-STPa,TF,,,u,TF,STPa,I,,D,,1
-,TH,,,u,TH,,I,,D,,1
-,46,S,,A,46,,,M,D,A-D,1
-AITd,STPa,,,,STPa,AITd,B,,u,,0
-,TF,,,,TF,,I,,u,,1
-,TH,,,,TH,,I,,u,,1
-AITv,TF,,F,A,TF,AITv,I,,D,A-D,1
-,TH,,F/C,A/L?,TH,,I,,D,A-D?,1
-46,AITd,S,,A,AITd,46,,M(s),D?,A-D?,1
-,TF,,M/C,D/L?,TF,,B,,u,,0
-,TH,,C,L?,TH,,I/B,,D?,NC?,0
+Table 5. Connectivity table for visual areas,,,,,,,,,,,,,,,,,
+Outputs,,,,,Inputs,,,,,Hierarchical relationship,Levels crossed,Output Referencesᵃ,,,Input Referencesᵃ,,
+From,To,Origin,Termination,Direction,From,To,Origin,Termination,Direction,Relationship,Levels crossed,Origin,Termination,"Special (E, R, S, A)",Origin,Termination,"Special (E, R, S, A)"
+V1,V2,S,F,A,V2,V1,B,M,D,A-D,1,"LH, '84","RP, '79",,"VNMB, '86","RP, '79",
+,V3,S,F,A,V3,,B,M,D,A-D,2,"BFNV, '86","C, '69",,"PBK, '86","*FV, '84*",
+,V3A,,F,A,V3A,,I,,D,A-D,3,,"Z, '80",,"PBK, '86",,"R: VNMB, '86"
+,PIP,,F,A,PIP,,,,u,,3,,"Z, '80","E: VNMB, '86",,,"E: PBK, '86"
+,V4,S,,A,V4,,B,M(s),D?,A-D?,4,"YI, '85",,"E: Z, '78a","PBK, '86","YI, '85","R: VNMB, '86"
+,V4t,,,,V4t,,I,,D,NR,4,,,"A: UD, '86a; VNMB, '86","PBK, '86",,
+,MT,S,F,A,MT,,I,M,D,A-D,4,"MV, '83","UD, '86a",,"PBK, '86","MV, '83",
+,PO,S,,A,PO,,,,u,,4,"CGOG, '88",,,,,"E: VNMB, '86"
+,MSTl,S,,A,MSTl,,,,,NR,6,"BUD, '90",,"A: VNMB, '86",,,"A: PBK, '86"
+V2,V3,S,F,A,V3,V2,,M,D,A-D,1,"*FV, '84*","*UGSM, '83*",,,"*FV, '84*",
+,VP,S,F,A,VP,,B,M,D,A-D,1,"*BV, '83*","NMV, '86",,"NMV, '86","*BV, '83*",
+,V3A,S,F,A,V3A,,,M,D,A-D,2,"*BV, un*","Z, '78b",,,"*FV, un*",
+,PIP,,,u,PIP,,,,,,2,,,"E: NMV, '86",,,
+,V4,S,F,A,V4,,B,M,D,A-D,3,"DV, '85","*UGSM, '83*",,"RP, '79","*FV, '83*",
+,VOT,,,u,VOT,,,,u,,4,,,"E: NMV, '86",,,"E: NMV, '86"
+,V4t,S,F,A,V4t,,,,,,3,"*FDKOV, '88*","UD, '86a",,,,
+,MT,S,F,A,MT,,B,M,D,A-D,3,"DV, '85","UD, '86a",,"RP, '79","MV, '83",
+,PO,S,,A,PO,,,,,,3,"CGOG, '88",,,,,
+,MSTd,S,F,A,MSTd,,,M,D,A-D,5,"BUD, '90","UD, '86a",,,"BUD, '90",
+,MSTl,S,,A,MSTl,,,M,D,A-D,5,"BUD, '90",,,,"BUD, '90",
+,FST,S,,A?,FST,,,,,NR?,5,"BUD, '90",,"S: NMV, '86; R: BUD, '90",,,"A: BUD, '90"
+,VIP,,,u,VIP,,,,,,5,,,"E: NMV, '86",,,
+,FEF,S,,A,FEF,,,,,,6,"B, '88",,"A: HKK, '87",,,
+V3,VP,,,,VP,V3,B,,u,,0,,,,"*FV, '84*",,
+,V3A,,F,A,V3A,,I,M,D,A-D,1,,"*FV, '84*",,"*FV, '84*","*FV, un*",
+,PIP,,F,A,PIP,,B,,u,,1,,"*FBV, '87*",,"*FBV, '87*",,
+,V4,S,F,A,V4,,I,M,D,A-D,2,"*FV, '83*","*FV, '84*",,"*FV, '84*","*FV, '83*",
+,V4t,S,F,A,V4t,,B,,u,,2,"*FDKOV, '88*","*FV, '84*",,"*FV, '84*",,
+,MT,S,F,A,MT,,B,M,D,A-D,2,"MV, '83","*FV, '84*",,"*FV, '84*","MV, '83",
+,PO,S,,A,PO,,,,,,2,"CGOG, '88",,,,,
+,MSTd,S,F,A,MSTd,,I,,D,A-D,4,"BUD, '90","*FV, '84*","R: BUD, '90","*FV, '84*",,"R: BUD, '90"
+,FST,S,,A,FST,,,M,D,A-D,4,"BUD, '90","*FV, '84*",,,"BUD, '90","R: BUD, '90"
+,LIP,,F,A,LIP,,I,,D,A-D,4,,,,"*FV, '84*",,
+,VIP,,F,A,VIP,,I,,D,A-D,4,,"*FV, '84*",,"*FV, '84*",,
+,FEF,S,,A,FEF,,,,,,5,"B, '88",,"A: HKK, '87",,,
+,TF,,F,A,TF,,I,,D,A-D,7,,"*FV, '84*",,"*FV, '84*",,
+VP,V3A,,F/C,A/L?,V3A,VP,B,,u,,1,,"*BV, '83*",,"*BV, '83*",,
+,PIP,,F,A,PIP,,B,,u,,1,,"*BV, '83*",,"*BV, '83*",,
+,V4,B,F,A,V4,,I,,D,A-D,2,"*FV, '84*","*BV, '83*",,"*BV, '83*",,
+,VOT,,F,A,VOT,,,M,D,A-D,3,,"*BV, '83*",,,"*FV, '84*",
+,MT,S,F,A,MT,,I,M,D,A-D,2,"UD, '86b","*BV, '83*",,"*BV, '83*","MV, '83",
+,PO,S,,A,PO,,,,,,2,"CGOG, '88",,,,,"A: *BV, '83*"
+,MSTd,S,F,A,MSTd,,I,,D,A-D,4,"BUD, '90","*BV, '83*",,"*BV, '83*",,"R: BUD, '90"
+,FST,S,F,A,FST,,,,,NR?,4,"BUD, '90","*BV, '83*","R: BUD, '90",,,"A: BUD, '90"
+,LIP,,,,LIP,,,M,D,,4,,,,,"AAES, '90",
+,VIP,,F,A,VIP,,,,,,4,,"*BV, '83*",,,,
+,FEF,S,,A,FEF,,,,,,5,"B, '88",,"A: HKK, '87",,,
+,TF,,F,A,TF,,I,,D,A-D,7,,"*BV, '83*",,"*BV, '83*",,
+V3A,V4,B,F,A,V4,V3A,,M,D,A-D,1,"*FV, '84*","*FV, un*",,,"*FV, '84*",
+,MT,B,F,A,MT,,I,C/M,D/L?,,1,"UD, '86b","*FV, un*",,"*FV, un*","UD, '86b","A: MV, '83"
+,PO,B,,u,PO,,,,,,1,"CGOG, '88",,,,,
+,DP,S/B,,A?,DP,,,M,D,A-D?,2,"AAES, '90",,,,"AAES, '90",
+,MSTd,S/B,,A?,MSTd,,,M,D,A-D?,3,"BUD, '90",,,,"BUD, '90",
+,MSTl,S/B,,A?,MSTl,,,M,D,A-D?,3,"BUD, '90",,,,"BUD, '90",
+,FST,S,,A,FST,,,M,D,A-D,3,"BUD, '90",,,,"BUD, '90",
+V3A (cont'd),LIP,,,,LIP,V3A (cont'd),I,M,D,,3,,,,"AAES, '90","*BSA, '87*",
+,FEF,S,,A,FEF,,,,,,4,"B, '88",,"A: HKK, '87",,,
+PIP,V4,B,,u,V4,PIP,,M,D,,1,"*FBV, '87*",,,,"*FV, '84*",
+,MT,,,u,MT,,,,u,,1,,,"E: UD, '86b",,,"E: UD, '86b"
+,PO,S,,A,PO,,,,,,1,"CGOG, '88",,,,,
+,DP,S/B,,A?,DP,,,M,D,A-D?,2,"AAES, '90",,,,"AAES, '90",
+,7a,B,,u,7a,,,,,,4,"AAES, '90",,,,,
+PO,V4t,,,,V4t,PO,B,,u,,0,,,,"CGOG, '88",,
+,MT,B,,u,MT,,B,C/M,L/D?,,0,"UD, '86b",,,"CGOG, '88","UD, '86b","A: MV, '83"
+,MIP,,,,MIP,,B,,u,,0,,,,"CGOG, '88",,
+,MDP,,,,MDP,,B,,u,,0,,,,"CGOG, '88",,
+,DP,S/B?,,A?,DP,,,C/M?,L/D?,,1,"AAES, '90",,,,"AAES, '90",
+,MSTd,S,,A,MSTd,,B,M,D,A-D,2,"BUD, '90",,,"CGOG, '88","BUD, '90",
+,MSTl,S,,A,MSTl,,,M,D,A-D,2,"BUD, '90",,,,"BUD, '90",
+,LIP,S,,A,LIP,,B,C/F,L/A?,NC,2,"*BSA, '87*",,,"CGOG, '88","AAES, '90",
+,VIP,,,u,VIP,,B,,u,,2,,,"E: SP, '80","CGOG, '88",,
+,7a,S/B,,A?,7a,,B,M(l),D?,A-D?,3,"CG, '89; AAES, '90",,,"*BSA, '87*","AAES, '90",
+,FEF,S,,A,FEF,,,,u,,3,"B, '88",,"A: HKK, '87",,,"S: CGOG, '88"
+V4,V4t,B,F/C,L/A?,V4t,V4,B,,u,,0,"*FDKOV, '88*","*FV, '83*",,"*FV, '83*",,
+,MT,S/B,C,L/A?,MT,,B,C/M,L/D?,L-L?,0,"MV, '83; UD, '86a","*FV, '83*",,"*FV, '83*","MV, '83; UD, '86a",
+,VOT,,,,VOT,,B,M,D,,1,,,,"*FKV, '86*","*FV, '84*",
+,DP,B,,u,DP,,,M,D,,1,"AAES, '90",,,,"AAES, '90",
+,LIP,,F,A,LIP,,B,M,D,A-D,2,,"*BSA, '87*",,"*FV, '83*","*BSA, '87*",
+,FST,S,,A,FST,,,M,D,A-D,2,"BUD, '90",,,"VFDOK, '91","BUD, '90",
+,PITd,S,F,A,PITd,,B,M,D,A-D,2,"DFG, '80","*FKV, '86*",,"VFDOK, '91","RP, '79",
+,PITv,S,F,A,PITv,,B,M,D,A-D,2,"DFG, '80","*FKV, '86*",,"VFDOK, '91","RP, '79",
+,CITd,S,F,A,CITd,,I,,D,A-D,3,"DFG, '80","*FKV, '86*",,"VFDOK, '91",,
+,CITv,S,F,A,CITv,,I,,D,A-D,3,"DFG, '80","*FKV, '86*",,"VFDOK, '91",,
+,AITv,S,,A,AITv,,,,u,,4,"F, '86",,,,,"E: F, '86"
+,FEF,S,,A?,FEF,,,,,,3,"BM, '81",,"A: HKK, '87",,,
+,TF,,F,A,TF,,I,M,D,A-D,5,,"*FKV, '86*",,"*FKV, '86*","RP, '79",
+,TH,,F,A,TH,,I,,D,A-D,5,,"*FKV, '86*",,"*FKV, '86*",,
+,46,S,,A,46,,,,,,5,"BM, '81",,"S: B, '88",,,
+V4t,MT,B,,u,MT,V4t,B,C,L,,0,"UD, '86b",,,"*FDKOV, '88*","UD, '86b",
+,MSTd,,,,MSTd,,B,M,D?,NR?,2,,,,"*FDKOV, '88*","BUD, '90","R: BUD, '90"
+,MSTl,S,,A?,MSTl,,,,,NR?,2,"BUD, '90",,"R: BUD, '90",,,
+,FST,S,,A,FST,,B,M,D,A-D,2,"BUD, '90",,,"*FDKOV, '88*","BUD, '90",
+,FEF,S,,A,FEF,,,,,,3,"B, '88",,"A: HKK, '87",,,
+MT,MSTd,S/B,F,A,MSTd,MT,B/I,M,D,A-D,2,"BUD, '90","MV, '83",,"MV, '83; UD, '86b","BUD, '90",
+,MSTl,S/B,F,A,MSTl,,B/I,M,D,A-D,2,"BUD, '90","MV, '83",,"MV, '83; UD, '86b","BUD, '90",
+,FST,S/B,F,A,FST,,I,M,D,A-D,2,"BUD, '90","UD, '86b",,"UD, '86b","BUD, '90",
+,LIP,,,u,LIP,,,M,D,,2,"*BSA, '87*",,,,"*BSA, '87*",
+,VIP,,F,A,VIP,,B,,u,,2,,"MV, '83",,"UD, '86b",,
+,FEF,S,F,A,FEF,,,M?,D?,A-D?,3,"B, '88","UD, '86b",,,"HKK, '87","A: UD, '86b"
+,46,S,,A,46,,,,,,5,"B, '88",,"A: UD, '86b; S: B, '88",,,"A: UD, '86b"
+MIP,7a,B,,u,7a,MIP,,,,,3,"AAES, '90",,,,,
+MDP,7a,B,,u,7a,MDP,,,,,3,"AAES, '90",,,,,
+VOT,PITd,,F,A,PITd,VOT,,,,,1,,"*FV, un*",,,,
+,PITv,,F,A,PITv,,,,,,1,,"*FV, un*",,,,
+DP,FST,,,u,FST,DP,,,,,1,,,"E: AAES, '90",,,
+,LIP,,C/F,L/A?,LIP,,B,C/M,L/D?,L-L?,1,,"AAES, '90",,"AAES, '90","AAES, '90",
+,MSTd,S/B,,A?,MSTd,,B,C,L,NC?,1,"BUD, '90",,"E: AAES, '90","AAES, '90","BUD, '90",
+,MSTl,S,,A?,MSTl,,,,,NR?,1,"BUD, '90",,"R: BUD, '90",,,"A: BUD, '90"
+,7a,B,F,A,7a,,B,M,D,,2,"CG, '89; AAES, '90","AAES, '90",,"AAES, '90","CG, '89; AAES, '90",
+,FEF,,,,FEF,,,,u,,2,,,,,,"E: AAES, '90"
+,46,,F,A,46,,,,u,,4,,"AAES, '90",,,,"E: AAES, '90"
+FST,MSTd,S/B,C,L/A?,MSTd,FST,B,M/C,L/D?,L-L?,0,"BUD, '90","BUD, '90",,"BUD, '90","BUD, '90",
+,MSTl,B,C,L,MSTl,,B,C/F,L/A?,L-L?,0,"BUD, '90","BUD, '90",,"BUD, '90","BUD, '90",
+,PIT,,M/C,D/L?,PIT,,B,,u,,0,,"BUD, '90",,"BUD, '90",,
+,LIP,B,C/M?,L/D?,LIP,,B,,u,,0,"BUD, '90","BUD, '90",,"BUD, '90",,
+,VIP,,M/C,D/L?,VIP,,B,,u,,0,,"BUD, '90",,"BUD, '90",,
+,FEF,S,F/M,A/D?,FEF,,I,,D,,1,"HKK, '87","BUD, '90",,"BUD, '90",,
+,7a,B,,u,7a,,,,,,1,"AAES, '90",,,,,
+,STPp,,F,A,STPp,,I,,D,A-D,1,,"BUD, '90",,"BUD, '90",,
+,TF,,C,L,TF,,B/S,,A?,NC?,3,,"BUD, '90",,"BUD, '90",,
+VIP,MSTd,B,,u,MSTd,VIP,,C,L,,0,"BUD, '90",,,,"BUD, '90",
+,MSTl,B,,u,MSTl,,,C/M,L/D?,,0,"BUD, '90",,,,"BUD, '90",
+,LIP,,,u,LIP,,,,u,,0,,,"E: *BSA, '87*",,,"E: *BSA, '87*"
+,FEF,B,,u,FEF,,,M,D,,1,"HKK, '87",,,,"HKK, '87",
+,7a,B,,u,7a,,,,,,1,"AAES, '90",,,,,
+LIP,MSTd,B,C/F,L/A?,MSTd,LIP,B,C,L?,L-L?,0,"BUD, '90","*BSA, '87*","E: AAES, '90","*BSA, '87*","BUD, '90",
+,MSTl,B,,u,MSTl,,,,,,0,"BUD, '90",,"R: BUD, '90",,,
+,PITv,,C?,L?,PITv,,,,,,0,,"AAES, '90",,,,
+,7a,B,,u,7a,,,M,D,,1,"AAES, '90",,,,"AAES, '90",
+,FEF,S,F,A,FEF,,,M,D,A-D,1,"B, '88","AAES, '90",,,"KA, '77; HKK, '87",
+,TF,,F/C?,A/L?,TF,,,,,,3,,"AAES, '90",,,,
+,46,S,F,A,46,,,,,,3,"B, '88","AAES, '90",,,,
+MSTd,7a,B,C,L,7a,MSTd,B,M,D,NC,1,"AAES, '90","BUD, '90",,"BUD, '90","AAES, '90",
+,PIT,S?,,A?,PIT,,B,,u,,0,"BUD, '90",,"S: BUD, '90","BUD, '90",,
+,TF,,,,TF,,I,,D,,3,,,,"BUD, '90",,"R: BUD, '90"
+,FEF,S,F,A,FEF,,I,,D,A-D,1,"BM, '81","BUD, '90",,"BUD, '90",,
+,STPp,,F,A,STPp,,I/B,,D,A-D,1,,"BUD, '90",,"BUD, '90",,
+MSTl,7a,,,,7a,MSTl,B,,u,NR?,1,,,"A: BUD, '90","BUD, '90",,"R: BUD, '90"
+,FEF,S,F,A,FEF,,I,,D,A-D,1,"BM, '81","BUD, '90",,"BUD, '90",,
+,STPp,,F,A,STPp,,I/B,,D?,A-D?,1,,"BUD, '90",,"BUD, '90",,
+PIT,FEF,S,,A,FEF,PIT,,,,,1,"BM, '81",,,,,
+,46,S,,A,46,,,,,,3,"B, '88",,,,,
+PITd,CITv,S/B,,A?,CITv,PITd,,,,,1,"S, '87",,,,,
+,AITd,S/B,,A?,AITd,,,,,,2,"F, '86",,,,,
+,AITv,S/B,,A?,AITv,,,,,,2,"S, '87",,,,,
+PITv,CITd,,,,CITd,PITv,I/B,,D?,,1,,,,"S, '87",,
+,CITv,S/B,,A?,CITv,,I/B,,D?,A-D?,1,"S, '87",,,"S, '87",,
+,AITd,,,,AITd,,I/B,,D?,,2,,,,"S, '87",,
+,AITv,S/B,,A?,AITv,,I/B,,D?,A-D?,2,"S, '87",,,"S, '87",,
+,TF,,,,TF,,I/B,,D?,,3,,,,"S, '87",,
+,TH,,,,TH,,I,,D,,3,,,,"S, '87",,
+CIT,STPp,,,,STPp,CIT,,C,L,,0,,,,"*SP, '84*",,
+,TH,,,,TH,,I,,D,,2,,,,"SP, '87",,
+,FEF,S,,A,FEF,,S/B,,A?,NC?,0,"BM, '81",,"S: BM, '81","SP, '89a",,
+,46,S,,A,46,,S/B,M,A/D?,NC?,2,"B, '88",,,"SP, '89a","GSS, '84",
+CITd,AITd,S/B,,A?,AITd,CITd,,,,,1,"F, '86",,,,,
+,AITv,S/B,,A?,AITv,,,,,,1,"S, '87",,,,,
+CITv,AITd,S/B,,A?,AITd,CITv,I/B,,D?,A-D?,1,"F, '86",,,"S, '87",,
+,AITv,S/B,,A?,AITv,,I/B,,D?,A-D?,1,"S, '87",,,"S, '87",,
+,TF,,,,TF,,I,,D,,2,,,,"SP, '87",,
+7a,AITd,,F,A,AITd,7a,B,,u,,1,,"L, '80",,"AAES, '90",,
+,STP,,F/M?,A/D?,STP,,B/I,,u,NC?,1,,"SGR, '88; CG, '89; AAES, '90",,"MVPG, '77; CG, '89; AAES, '90",,
+,TF,,F,A,TF,,I/B,,D?,A-D?,2,,"SP, '84; CG, '89","E: AAES, '90","MVPG, '77; CG, '89",,
+,TH,,F,A,TH,,I,,D,A-D,2,,"SP, '84",,"MVPG, '77; CG, '89",,
+,FEF,B,C/M?,L/D?,FEF,,B,,u,,0,"BM, '81","L, '80; AAES, '90","A: HKK, '87","AAES, '90",,
+,46,B,F/C,A/L?,46,,B/S,M,D?,,2,"BM, '81","L, '80",,"AAES, '90","SG, '84",
+FEF,AITd,S,,A,AITd,FEF,,M(s),D?,A-D?,1,,"SP, '89a",,"SP, '89a",,
+,STPp,B,M(s),D?,STPp,,B,M(s),D?,NC,0,"SP, '89a","KA, '77",,"BM, '81; HKK, '87","SP, '89a",
+,46,B,F/C,A/L?,46,,B,,u,,2,"B, '88","HKK, '87; BP, '89","E: KA, '77","B, '88",,
+STPp,STPa,S,F,A,STPa,STPp,I,M,D,A-D,1,"SP, '89b","SP, '89b",,"SP, '89b","SP, '89b",
+,TF,,,u,TF,,I,,D,,2,,,"E: *SP, '87*","B, '85",,
+,TH,,,u,TH,,I,,D,,2,,,"E: *SP, '87*","B, '85",,
+,46,S,C,A/L?,46,,S,M,A/D?,NC,2,"BM, '85","SP, '89a",,"SP, '89a","SG, '88",
+STPa,TF,,,u,TF,STPa,I,,D,,1,,,"E: *SP, '87*","B, '85",,
+,TH,,,u,TH,,I,,D,,1,,,"E: *SP, '87*","B, '85",,
+,46,S,,A,46,,,M,D,A-D,1,"BM, '85",,,,"SG, '88",
+AITd,STPa,,,,STPa,AITd,B,,u,,0,,,,"F, '86",,
+,TF,,,,TF,,,,u,,1,,,,,,"E: F, '86"
+,TH,,,,TH,,,,u,,1,,,,,,"E: F, '86"
+AITv,TF,,F,A,TF,AITv,I,,D,A-D,1,,"SP, '76",,"S, '87",,
+,TH,,F/C,A/L?,TH,,I,,D,A-D?,1,,"SP, '76",,"S, '87",,
+46,AITd,S,,A,AITd,46,,M(s),D?,A-D?,1,"SP, '89a",,,,"SP, '89a",
+,TF,,M/C,D/L?,TF,,B,,u,,0,,"GSS, '84; SG, '88",,"GSS, '84",,
+,TH,,C,L?,TH,,I/B,,D?,NC?,0,,"GSS, '84",,"GSS, '84",,

@@ -1,0 +1,5 @@
+species_as_snapshot,carried_value_deg,located_primary_value_deg,source_locator,comparison,action
+Artibeus jamaicensis,34,34,"Heffner et al. (2001a), PDF p.8 / printed418: 34 deg explicitly stated; secondary comparison in 2007 Figure6",agrees,primary numeric source located; retain secondary role in 2007 item
+Chinchilla laniger,144,144,"Heffner et al. (1994), Sound localization in chinchillas I, DOI10.1016/0378-5955(94)90116-3, PDF p.6 / printed252 Results: 144 deg explicitly stated; 1992b citation was incomplete provenance",agrees,primary numeric source located; retain secondary role in 2007 item
+Marmota monax,90.2,90.5,"Carried-forward 90.2 deg remains unverified as a 2007 source value. Heffner et al. (2026), DOI10.1007/s00359-026-01841-1, Table2 / PDF12 reports 90.5 deg; different publication, not substituted.",disagrees; distinct publication,retain 90.2; provenance unresolved
+Rousettus aegyptiacus,27,27,"Heffner et al. (1999), PDF p.5 / printed301: 27 deg explicitly stated; secondary comparison in 2007 Figure6",agrees,primary numeric source located; retain secondary role in 2007 item

@@ -1,0 +1,4 @@
+Group,Rats,n,AVD O₂ (vol %),CBF (ml/100 g/min),CMRO₂ (ml/100 g/min)
+I,Non-starved Wistar,6,10.3 ± 0.4,100 ± 3,10.2 ± 0.3
+II,Non-starved Sprague Dawley,7,8.5* ± 0.4,137* ± 10,11.4 ± 0.4
+III,Starved Sprague Dawley,8,7.13** ± 0.3,164** ± 8,11.6 ± 0.4

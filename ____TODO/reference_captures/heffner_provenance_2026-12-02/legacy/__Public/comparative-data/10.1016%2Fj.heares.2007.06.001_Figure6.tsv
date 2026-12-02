@@ -1,0 +1,7 @@
+"species_row"	"binomial"	"common_name"	"field_of_best_vision_width_deg"	"stated_in_this_papers_text"	"data_role"	"source"
+1	"Phyllostomus hastatus"	"Greater spear-nosed bat"	51	TRUE	"primary"	"Heffner et al. (2007) Results, p. 5-6"
+2	"Carollia perspicillata"	"Short-tailed fruit bat"	110	TRUE	"primary"	"Heffner et al. (2007) Results, p. 6"
+3	"Artibeus jamaicensis"	"Jamaican fruit bat"	34	FALSE	"secondary"	"Heffner et al. (2001a), PDF p.8 / printed418: 34 deg explicitly stated; secondary comparison in 2007 Figure6"
+4	"Chinchilla laniger"	"Chinchilla"	144	FALSE	"secondary"	"Heffner et al. (1994), Sound localization in chinchillas I, DOI10.1016/0378-5955(94)90116-3, PDF p.6 / printed252 Results: 144 deg explicitly stated; 1992b citation was incomplete provenance"
+5	"Marmota monax"	"Groundhog"	90.2	FALSE	"secondary"	"Carried-forward 90.2 deg remains unverified as a 2007 source value. Heffner et al. (2026), DOI10.1007/s00359-026-01841-1, Table2 / PDF12 reports 90.5 deg; different publication, not substituted."
+6	"Rousettus aegyptiacus"	"Egyptian fruit bat"	27	FALSE	"secondary"	"Heffner et al. (1999), PDF p.5 / printed301: 27 deg explicitly stated; secondary comparison in 2007 Figure6"

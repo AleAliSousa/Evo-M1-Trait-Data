@@ -79,3 +79,7 @@ were measured at all (100 Hz-75 kHz), for context.
 - No printed table states an exact single best-sensitivity dB value or best
   frequency (only the 60-dB range is stated numerically in text); the full
   curve is only in Fig. 1 and is not digitized here.
+
+## Text snapshot audit, 1 December 2026
+
+The original CSV leaves the comma in the abstract/discussion page locator unquoted. The reader now restores that field in memory, checks the species and both pages, and extracts the five numeric fields from the quoted abstract. The tested range is 100 Hz to 75 kHz. The stated sensitivity of at least 60 dB below one dyne/cm² applies to 1–32 kHz. Run `Rscript --vanilla Gillette_etal_1973/Gillette_etal_1973_ResultsText.R` from the repository root.

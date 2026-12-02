@@ -1,0 +1,3 @@
+"Species_as_printed"	"condition"	"measure"	"value"	"state"	"unit"	"statistic"	"uncertainty"	"uncertainty_type"	"n"	"source_record"	"source_column"	"as_printed"	"ref_key"	"data_role"	"Species"
+"C57BL/6 mice"	"head tracking"	"Optomotor acuity"	0.39	""	"cycles/degree"	"group estimate"	0.0013	"printed ± term"		1	"Threshold (cycles/degree)"	"0.39"	""	"primary"	"Mus musculus"
+"Long-Evans rats"	"head tracking"	"Optomotor acuity"	0.54	""	"cycles/degree"	"group estimate"	0.0013	"printed ± term"		2	"Threshold (cycles/degree)"	"0.54"	""	"primary"	"Rattus norvegicus"

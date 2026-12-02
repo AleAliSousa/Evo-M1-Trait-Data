@@ -1,0 +1,6 @@
+"Species_as_printed"	"condition"	"measure"	"value"	"state"	"unit"	"statistic"	"uncertainty"	"uncertainty_type"	"n"	"source_record"	"source_column"	"as_printed"	"ref_key"	"data_role"	"Species"
+"nine-banded armadillo"	"Corticospinal origin"	"Corticospinal distribution"		"rostral and caudal cortex"	""	"qualitative finding"		""		1	"Reported finding"	"rostral and caudal cortex"	""	"primary"	"Dasypus novemcinctus"
+"nine-banded armadillo"	"Caudal extent"	"Corticospinal distribution"		"T6"	""	"qualitative finding"		""		2	"Reported finding"	"T6"	""	"primary"	"Dasypus novemcinctus"
+"nine-banded armadillo"	"Rostral origin"	"Corticospinal distribution"		"lateral VI; ventral/lateral V; dorsolateral VII"	""	"qualitative finding"		""		3	"Reported finding"	"lateral VI; ventral/lateral V; dorsolateral VII"	""	"primary"	"Dasypus novemcinctus"
+"nine-banded armadillo"	"Caudal origin"	"Corticospinal distribution"		"predominantly medial V and VI"	""	"qualitative finding"		""		4	"Reported finding"	"predominantly medial V and VI"	""	"primary"	"Dasypus novemcinctus"
+"nine-banded armadillo"	"Lamina IX"	"Corticospinal distribution"		"no degeneration reported in lamina IX"	""	"qualitative finding"		""		5	"Reported finding"	"no degeneration reported in lamina IX"	""	"primary"	"Dasypus novemcinctus"

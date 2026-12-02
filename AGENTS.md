@@ -1,3 +1,17 @@
+# Original sources in citation audits
+
+Prioritize original sources for comparative primate brain data. When a paper
+reports another study's measurement, trace it to the study that collected the
+data and check the value, units and sample against the original. Link the
+reporting item to the existing source item, or add a source item if the
+measurement is needed and has no item yet. Count a repeated observation once.
+
+For other traits, keep the citation, reported value and verification status in
+the audit. Retrieve the original when an analysis needs the data or a
+discrepancy needs investigation. If checking the original resolves the
+discrepancy, record the result in the audit. Add a database item when the
+source contributes data the project needs.
+
 # Replot extracted figure data
 
 For every new or updated figure-derived dataset, add a separate `<Item>_replot.R`

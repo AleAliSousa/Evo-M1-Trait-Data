@@ -61,6 +61,10 @@ clean <- data.frame(
   source = item_name, stringsAsFactors = FALSE, check.names = FALSE
 )
 
+prefrontal <- which(clean$structure == "Prefrontal Cortex" & clean$hemisphere == "right")
+clean$note[prefrontal] <- paste(clean$note[prefrontal],
+  "(p. 742). The workbook infers a million multiplier for n_cells. The exact block total is unverified.")
+
 csv_file <- file.path(folder, paste0(item_name, ".csv"))
 write.csv(clean, csv_file, row.names = FALSE)
 message(item_name, ": ", nrow(clean), " region rows written")

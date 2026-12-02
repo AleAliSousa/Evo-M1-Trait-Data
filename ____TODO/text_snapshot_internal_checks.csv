@@ -1,0 +1,74 @@
+item,check,observed,reference,tolerance,unit,result,basis
+Heffner_etal_2003_ResultsText,60-dB bandwidth 1,5.5479962,5.5,0.05,octaves,agrees,log2(131/2.8) from displayed kHz endpoints. Endpoint rounding can affect the last digit.
+Heffner_etal_2006_ResultsText,60-dB bandwidth 1,4.8928837,4.82,0.005,octaves,discrepancy retained,log2(41/1.38) from displayed kHz endpoints. Endpoint rounding can affect the last digit.
+Heffner_etal_2006_ResultsText,60-dB bandwidth 2,4.7342202,4.73,0.005,octaves,agrees,log2(70/2.63) from displayed kHz endpoints. Endpoint rounding can affect the last digit.
+Heffner_etal_2013_ResultsText,60-dB bandwidth 1,7.3021475,7.3,0.05,octaves,agrees,log2(113/0.716) from displayed kHz endpoints. Endpoint rounding can affect the last digit.
+Heffner_etal_2013_ResultsText,60-dB bandwidth 2,5.8904962,5.9,0.05,octaves,agrees,log2(105/1.77) from displayed kHz endpoints. Endpoint rounding can affect the last digit.
+Heffner_etal_2014_ResultsText,60-dB bandwidth 1,9.6794801,9.7,0.05,octaves,agrees,log2(32.8/0.04) from displayed kHz endpoints. Endpoint rounding can affect the last digit.
+Koay_etal_2002_ResultsText,60-dB bandwidth 1,5.8662486,5.9,0.05,octaves,agrees,log2(105/1.8) from displayed kHz endpoints. Endpoint rounding can affect the last digit.
+Koay_etal_2003_ResultsText,60-dB bandwidth 1,4.8503071,4.85,0.005,octaves,agrees,log2(150/5.2) from displayed kHz endpoints. Endpoint rounding can affect the last digit.
+Heffner_etal_2001_b_ResultsText,Tamias striatus,10.380822,10.4,0.05,octaves,agrees,60-dB bandwidth from published endpoints.
+Heffner_etal_2001_b_ResultsText,Marmota monax,9.4252159,9.4,0.05,octaves,agrees,60-dB bandwidth from published endpoints.
+Heffner_etal_2001_b_ResultsText,Mesocricetus auratus,8.9199806,8.9,0.05,octaves,agrees,60-dB bandwidth from published endpoints.
+Heffner_etal_2001_b_ResultsText,Phyllotis darwinii,5.5674041,5.5,0.05,octaves,discrepancy retained,60-dB bandwidth from published endpoints.
+Heffner_etal_2001_b_ResultsText,Acomys cahirinus,4.9481133,4.9,0.05,octaves,agrees,60-dB bandwidth from published endpoints.
+Sarko_etal_2011_ResultsText,juvenile V1,11.607629,12,0.5,%,agrees,Region mean divided by age-matched mean neocortex area (36.7 mm²). The printed percentage is approximate.
+Sarko_etal_2011_ResultsText,juvenile PMBSF of S1,2.4523161,5,0.5,%,discrepancy retained,Region mean divided by age-matched mean neocortex area (36.7 mm²). The printed percentage is approximate.
+Sarko_etal_2011_ResultsText,adult V1,14.52581,15,0.5,%,agrees,Region mean divided by age-matched mean neocortex area (58.31 mm²). The printed percentage is approximate.
+Sarko_etal_2011_ResultsText,adult PMBSF of S1,5.1106157,5,0.5,%,agrees,Region mean divided by age-matched mean neocortex area (58.31 mm²). The printed percentage is approximate.
+Hiwatashi_etal_2011_TextResults,Hylobate agilis,35,35,0,individuals,agrees,"Additional file 1 Table S1. All L/M genotypes, including the separate printed Total row."
+Hiwatashi_etal_2011_TextResults,H. klossii,2,2,0,individuals,agrees,"Additional file 1 Table S1. All L/M genotypes, including the separate printed Total row."
+Hiwatashi_etal_2011_TextResults,H. lar,39,39,0,individuals,agrees,"Additional file 1 Table S1. All L/M genotypes, including the separate printed Total row."
+Hiwatashi_etal_2011_TextResults,H. moloch,6,6,0,individuals,agrees,"Additional file 1 Table S1. All L/M genotypes, including the separate printed Total row."
+Hiwatashi_etal_2011_TextResults,H. muelleri,6,6,0,individuals,agrees,"Additional file 1 Table S1. All L/M genotypes, including the separate printed Total row."
+Hiwatashi_etal_2011_TextResults,H. pileatus,19,19,0,individuals,agrees,"Additional file 1 Table S1. All L/M genotypes, including the separate printed Total row."
+Hiwatashi_etal_2011_TextResults,Nomascus leucogenys,16,16,0,individuals,agrees,"Additional file 1 Table S1. All L/M genotypes, including the separate printed Total row."
+Hiwatashi_etal_2011_TextResults,Symphalangus syndactylus,29,29,0,individuals,agrees,"Additional file 1 Table S1. All L/M genotypes, including the separate printed Total row."
+Hiwatashi_etal_2011_TextResults,Total,152,152,0,individuals,agrees,"Additional file 1 Table S1. All L/M genotypes, including the separate printed Total row."
+Hiwatashi_etal_2011_TextResults,Male across species,72,72,0,individuals,agrees,Sum of eight species against Total.
+Hiwatashi_etal_2011_TextResults,Female across species,80,80,0,individuals,agrees,Sum of eight species against Total.
+Hiwatashi_etal_2011_TextResults,Total across species,152,152,0,individuals,agrees,Sum of eight species against Total.
+VanEssen_Drury_1997_Text,V1 22 min,2200,2200,0,mm²,agrees,Published cm² × 100 versus the same row’s converted bound.
+VanEssen_Drury_1997_Text,V1 29 max,2900,2900,0,mm²,agrees,Published cm² × 100 versus the same row’s converted bound.
+VanEssen_Drury_1997_Text,V1 15 min,1500,1500,0,mm²,agrees,Published cm² × 100 versus the same row’s converted bound.
+VanEssen_Drury_1997_Text,V1 37 max,3700,3700,0,mm²,agrees,Published cm² × 100 versus the same row’s converted bound.
+Salvesen_etal_2015_text,"mean within range, row 1",0,0,0,cm³,agrees,"4.9 compared with 3.8–5.8, same region and group."
+Salvesen_etal_2015_text,"mean within range, row 2",0,0,0,cm³,agrees,"4 compared with 2.1–6.2, same region and group."
+Salvesen_etal_2015_text,"mean within range, row 3",0,0,0,cm³,agrees,"3.3 compared with 2.3–4.2, same region and group."
+Salvesen_etal_2015_text,"mean within range, row 4",0,0,0,cm³,agrees,"3.1 compared with 1.9–4.1, same region and group."
+Salvesen_etal_2015_text,"mean within range, row 5",0,0,0,cm³,agrees,"1.9 compared with 1.2–2.6, same region and group."
+Salvesen_etal_2015_text,"mean within range, row 6",0,0,0,cm³,agrees,"1.6 compared with 0.9–2.4, same region and group."
+Salvesen_etal_2015_text,"mean within range, row 7",0,0,0,cm³,agrees,"114.4 compared with 84.7–192.6, same region and group."
+Salvesen_etal_2015_text,"mean within range, row 8",0,0,0,cm³,agrees,"128.8 compared with 102.5–177.4, same region and group."
+Salvesen_etal_2015_text,"mean within range, row 9",0,0,0,cm³,agrees,"193.2 compared with 128.8–275.8, same region and group."
+Salvesen_etal_2015_text,"mean within range, row 10",0,0,0,cm³,agrees,"222.2 compared with 143.3–308.5, same region and group."
+Seelke_etal_2016_Table2_sample_sizes,ten sex-by-treatment groups,64,64,0,animals,agrees,Five mutually exclusive treatments. Hemispheres are averaged within animals.
+Koay_etal_1998_b_ResultsText,mean minimum audible angle,13.666667,14,0.5,degrees,agrees,Three separate bats. Printed mean rounded to a whole degree.
+Heffner_etal_2001_a_ResultsText,mean minimum audible angle,10,10,0,degrees,agrees,Mean of three individual localization thresholds.
+Deegan_Jacobs_2001_TextResults,template weights,100,100,0,%,agrees,"Figure 2 caption, components of the fitted curve."
+Korbo__1999_Text,control glial composition,100,100,0,%,agrees,"Control astrocyte, oligodendrocyte and microglial shares reported in Results."
+Norbury_etal_1998_DenCensus,single occupied dens,39,39,0,dens,agrees,"41 excavated, two with another ferret. The difference is derived."
+Barks_etal_2014_unpublishedviaDeCasien,cohorts enumerated,36,36,0,specimens,agrees,"Abstract versus Table 1. Western lowland, mountain and Grauer’s."
+Barks_etal_2014_unpublishedviaDeCasien,DeCasien reference 65 records mapped,33,33,0,specimens,agrees,Each selected MOESM3 row has Barks reference 65 and an individual specimen mapping.
+Barks_etal_2014_unpublishedviaDeCasien,largest whole-brain volume difference,0.05,0,0.051,cm³,agrees,"33 paired individual records. Maximum absolute difference after mm³ to cm³ conversion, allowing rounding to one decimal."
+Jung_etal_2022_Reportedresults,central visual field / orientation pinwheel density,2.81,2.81,0.005,count per hypercolumn area,agrees,Mean of enumerated individual values versus reported mean. Values rounded at two decimal places.
+Jung_etal_2022_Reportedresults,central visual field / orientation column spacing,1.415,1.42,0.005,mm,agrees,Mean of enumerated individual values versus reported mean. Values rounded at two decimal places.
+Jung_etal_2022_Reportedresults,peripheral visual field / orientation pinwheel density,2.5325,2.53,0.005,count per hypercolumn area,agrees,Mean of enumerated individual values versus reported mean. Values rounded at two decimal places.
+Jung_etal_2022_Reportedresults,peripheral visual field / orientation column spacing,1.44,1.44,0.005,mm,agrees,Mean of enumerated individual values versus reported mean. Values rounded at two decimal places.
+Jung_etal_2022_Reportedresults,filter classes,100,100,0,%,agrees,Three mutually exclusive classes for 195 V1 units.
+Jacobs_Deegan_2001_TextResults,Ateles by species and mixed origin,47,47,0,animals,agrees,Same pooled genus; the separate counts partition the sample.
+Jacobs_Deegan_2001_TextResults,Ateles by sex,47,47,0,animals,agrees,Same pooled genus; the separate counts partition the sample.
+Jacobs_Deegan_2001_TextResults,Ateles by adaptation,47,47,0,animals,agrees,Same pooled genus; the separate counts partition the sample.
+Jacobs_Deegan_2001_TextResults,Lagothrix by subspecies,9,9,0,animals,agrees,Same pooled genus; the separate counts partition the sample.
+Jacobs_Deegan_2001_TextResults,template weights,100,100,0,%,agrees,Short- and long-wave templates from the same fit.
+Jacobs_Deegan_1993_TextResults,template weights,100,100,0,%,agrees,Fig. 7 fitted short- and long-wave templates.
+Mallavarapu__2001_ResultsText,infant play composition,100,100,0,%,agrees,"Denominator is all time in play, not all observation time."
+Ravizza_Masterton_1972_ResultsText,reported fivefold increase,5.23913043,5,0.5,fold,agrees,"Test II, decorticate versus normal at the same 0.5 performance criterion."
+Dooley_etal_2012_ResultsText,sex composition,6,6,0,animals,agrees,"Methods p. 2, same opossum cohort."
+Dooley_etal_2012_ResultsText,maximum observed mean in stated range,0,0,0,cycles/degree,agrees,Same maximum observed acuity variable at the individual and group levels.
+Wiafe__2019_GroupSizes,Olive Baboon mean within observed range,0,0,0,individuals per group,agrees,"Mean 10.8, observed groups 1 to 38."
+Wiafe__2019_GroupSizes,Patas Monkey mean within observed range,0,0,0,individuals per group,agrees,"Mean 12.2, observed groups 1 to 35."
+Wiafe__2019_GroupSizes,Green Monkey mean within observed range,0,0,0,individuals per group,agrees,"Mean 10, observed groups 1 to 25."
+Pettigrew_etal_1998_Text,threshold ratio lower bound,20,20,0,fold,agrees,Afferent mV/cm converted to µV/cm; compare with 50 µV/cm whole animal.
+Pettigrew_etal_1998_Text,threshold ratio upper bound,40,40,0,fold,agrees,Printed 20–40-fold difference between different thresholds.
+Kennedy_etal_1978_Text,oxygen-equivalent glucose consumption,27.5297619,28,0.5,µmol/100 g/min,agrees,"As in the Discussion: complete oxidation, 6 mol O2 per mol glucose, 22.4 mL/mmol at STP."

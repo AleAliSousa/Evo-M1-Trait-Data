@@ -6,7 +6,10 @@ folder<-dirname(.sp);item_name<-tools::file_path_sans_ext(basename(.sp));base<-l
 raw<-read.csv(file.path(folder,paste0(item_name,"_snapshot.csv")),stringsAsFactors=FALSE)
 append_flag<-function(x,flag)ifelse(!nzchar(x),flag,paste(x,flag,sep="|"))
 append_note<-function(x,note)ifelse(!nzchar(x),note,paste(x,note,sep=" "))
-total_by_age<-raw$mean_area_mm2[match(raw$age_group,raw$age_group[raw$structure=="total neocortex"])]
+totals <- raw[raw$structure == "total neocortex", c("age_group", "mean_area_mm2")]
+stopifnot(!anyDuplicated(totals$age_group), all(raw$age_group %in% totals$age_group),
+          all(is.finite(totals$mean_area_mm2) & totals$mean_area_mm2 > 0))
+total_by_age <- totals$mean_area_mm2[match(raw$age_group, totals$age_group)]
 clean<-data.frame(
   Species="Onychomys leucogaster",common_name="northern grasshopper mouse",
   age_group=raw$age_group,n=raw$n,structure=raw$structure,

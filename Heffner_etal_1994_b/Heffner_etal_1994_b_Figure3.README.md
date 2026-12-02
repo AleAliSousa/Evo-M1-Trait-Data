@@ -81,3 +81,7 @@ Sensitivity/threshold in dB SPL; frequency in Hz/kHz as printed.
    given, without accompanying dB values) -- it would require digitizing
    Fig. 2's curve to confirm, which was not attempted here per the house
    preference for text-stated values.
+
+## Text audit, 2026-12-01
+
+The frozen CSV contains unquoted commas within the two rat strain labels. The reader now quotes those complete labels on import. The four species, common names and figure keys match Results p. 246 and the Figure 3 caption on p. 247. The cotton rat and wood rat have their original citations and blank hearing limits. The albino upper limit of 76 kHz retains its printed qualifier in `high_limit_qualifier`. Ran `Rscript --vanilla Heffner_etal_1994_b/Heffner_etal_1994_b_Figure3.R` and compared all four rebuilt CSV and public TSV rows. The analysis values are prose endpoints. Figure 3 supplies the species keys and cited sources.

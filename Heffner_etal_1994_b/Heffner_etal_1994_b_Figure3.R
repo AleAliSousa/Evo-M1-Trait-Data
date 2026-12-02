@@ -57,9 +57,14 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE,
-                  na.strings = "NA", encoding = "UTF-8")
-stopifnot(nrow(snap) == 4)
+# The frozen CSV leaves the comma in each parenthesized strain label unquoted.
+# Quote that first field before parsing so R cannot infer an extra row-name column.
+lines <- readLines(snapshot_csv, encoding = "UTF-8")
+lines <- sub('^(Rattus norvegicus \\([^)]*\\)),', '"\\1",', lines)
+snap <- read.csv(text = lines, stringsAsFactors = FALSE, check.names = FALSE,
+                 row.names = NULL, na.strings = "NA")
+stopifnot(nrow(snap) == 4, identical(snap$`Figure key`, c("H", "A", "C", "W")),
+          all(!is.na(snap$Species)), all(nzchar(snap$Source)))
 
 ## 3. CLEAN -----------------------------------------------------------
 final.dataframe <- tibble(
@@ -72,6 +77,7 @@ final.dataframe <- tibble(
   best_hearing_point2_kHz_range = snap$`Best hearing point 2 (kHz range)`,
   hearing_range_low_60dBSPL_Hz = suppressWarnings(as.numeric(snap$`60-dB SPL range low (Hz)`)),
   hearing_range_high_60dBSPL_kHz = suppressWarnings(as.numeric(gsub(" \\(estimated\\)", "", snap$`60-dB SPL range high (kHz)`))),
+  high_limit_qualifier = ifelse(grepl("estimated", snap$`60-dB SPL range high (kHz)`), "estimated", NA_character_),
   quantified_in_text = grepl("^Yes", snap$`Quantified in text`),
   data_role = ifelse(snap$`Data role` == "this study", "primary", "secondary"),
   source = snap$Source

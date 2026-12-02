@@ -18,7 +18,18 @@ Values transcribed from the paper text/figures to `Collins_etal_2016_text_snapsh
 `Collins_etal_2016_Table1_snapshot.xlsx`. `Collins_etal_2016_Table1.R` →
 `Collins_etal_2016_Table1.csv` (**use this**): counts converted to absolute numbers
 (9.51 billion → 9.51e9), non-breaking spaces stripped, `% neurons` kept as a fraction. Columns in
-`reference_tables/Collins_etal_2016_Table1_definitions.csv`.
+`reference_tables/Collins_etal_2016_Table1_definitions.csv`. Rebuild the local CSV and the registered
+public TSV from the repository root with `Rscript Collins_etal_2016/Collins_etal_2016_Table1.R`.
+
+### Right prefrontal block, row 9 of Sheet1
+
+The count refers to the high-density dorsomedial block within presumptive granular frontal cortex in this animal's right hemisphere. On printed p. 742 (PDF p. 3), the final sentence under *Prefrontal Cortex* reads “515 cells and 181 million neurons.” Coauthor Emily Turner's dissertation reproduces the article in Chapter 2 and repeats that wording on printed p. 34 (PDF p. 49). Both local workbooks are curator transcriptions. Each retains the printed phrase in G9 and gives “515 million” in M9. The analysis carries 515,000,000 in `n_cells` with the inferred multiplier flagged in `note`. [Collins et al., Results and figures](https://pmc.ncbi.nlm.nih.gov/articles/PMC4725503/) · [Turner, Chapter 2](https://ir.vanderbilt.edu/handle/1803/11720)
+
+The block must contain at least its 181 million neurons and at most the whole hemisphere's 9.51 billion cells. If the printed digits 515 are correct, “million” is the only multiplier among one, thousand, million and billion that fits. Dividing the neuronal count by the reported 36% gives about 503 million cells. Multiplying the block's 13.11 cm² by the reported mean density of 30 million cells/cm² gives about 393 million cells. The authors measured individual pieces. A mean density across pieces need not equal the area-weighted density of the entire block. Neither calculation recovers the reported digits independently. [Collins et al., Results and Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC4725503/)
+
+Figure 1B maps density intervals, Figure 2B shows estimated marginal mean densities, and Figure 3B plots piece densities against position. None supplies the piece-level cell counts or the exact paired densities and areas needed to sum this block. Miller et al. measured V1 in this animal, and Young et al. measured M1 in a probable specimen match. [Collins et al., Figs. 1–3](https://pmc.ncbi.nlm.nih.gov/articles/PMC4725503/) · [Miller et al.](https://doi.org/10.3389/fnana.2014.00036) · [Young et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3583034/)
+
+The Vanderbilt deposit lists the thesis PDF alone. Europe PMC records no supplement or dataset, and the Crossref record lists no correction. Searches by linked DOI (DataCite and Figshare), DOI suffix (Dryad) and article title (DataCite) found no matching deposit. To verify the exact count, obtain the original right-hemisphere worksheet with prefrontal piece assignments and total cell counts, a dated author tabulation, or an author correction for this block. [Vanderbilt deposit](https://ir.vanderbilt.edu/handle/1803/11720) · [Europe PMC record](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A26729880&resultType=core&format=json) · [Crossref record](https://api.crossref.org/works/10.1073/pnas.1524208113) · [DataCite DOI search](https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1073%2Fpnas.1524208113%22) · [Figshare DOI search](https://api.figshare.com/v2/articles?resource_doi=10.1073%2Fpnas.1524208113) · [Dryad search](https://datadryad.org/api/v2/search?q=1524208113)
 
 ## Specimen flag — registered as `KAAS-PAN-11_38`
 

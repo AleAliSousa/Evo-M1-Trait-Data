@@ -51,14 +51,29 @@ library(tidyverse)
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
-snap <- read.csv(snapshot_csv, stringsAsFactors = FALSE, check.names = FALSE, encoding = "UTF-8")
-stopifnot(nrow(snap) == 1)
+# The frozen CSV has an unquoted comma in the trailing page locator.
+lines <- readLines(snapshot_csv, encoding = "UTF-8")
+stopifnot(length(lines) == 2L)
+lines[2] <- sub(',(Abstract and Discussion \\(p\\. [0-9]+, [0-9]+\\))$',
+                ',"\\1"', lines[2])
+snap <- read.csv(text = paste(lines, collapse = "\n"), stringsAsFactors = FALSE,
+                 check.names = FALSE, row.names = NULL)
+stopifnot(ncol(snap) == 4L, snap$Species == "Lemur catta",
+          snap$Location == "Abstract and Discussion (p. 365, 369)")
+quote <- snap[["Quoted text (verbatim)"]]
+capture <- function(pattern) {
+  groups <- regmatches(quote, regexec(pattern, quote))[[1]]
+  if (length(groups) < 2L) stop("Expected hearing statement missing from snapshot")
+  as.numeric(groups[-1L])
+}
+tested <- capture("frequency range ([0-9.]+) Hz to ([0-9.]+) kHz")
+limits <- capture("at least ([0-9.]+) dB below one dyne/cm2 from ([0-9.]+) kHz to ([0-9.]+) kHz")
 
 final.dataframe <- tibble(
-  species_sci = "Lemur catta", common_name = "Ring-tailed lemur",
-  sensitivity_criterion_db_below_1dyne_cm2 = 60,
-  range_low_khz = 1, range_high_khz = 32,
-  tested_range_low_khz = 0.1, tested_range_high_khz = 75,
+  species_sci = snap$Species, common_name = snap[["Common name"]],
+  sensitivity_criterion_db_below_1dyne_cm2 = limits[1],
+  range_low_khz = limits[2], range_high_khz = limits[3],
+  tested_range_low_khz = tested[1] / 1000, tested_range_high_khz = tested[2],
   data_role = "primary",
   source = "Gillette et al. (1973) Abstract/Discussion"
 )

@@ -9,10 +9,10 @@ import csv
 import re
 import unicodedata
 from pathlib import Path
+from figure_live_registry import FigureRegistry
 
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / "____TODO" / "figure_snapshot_audit_ledger.csv"
-REGISTRY = ROOT / "_checks" / "registry_snapshot.csv"
 EXTS = {".csv", ".tsv", ".xlsx", ".xls", ".docx", ".doc"}
 SOURCE_EXTS = {".pdf", ".tif", ".tiff", ".jpg", ".jpeg", ".png"}
 FIELDS = [
@@ -20,18 +20,13 @@ FIELDS = [
     "source_candidates", "source_availability", "source_locator",
     "source_snapshot_comparison", "comparison_evidence", "replot_script",
     "replot_png", "replot_review", "correction", "output_comparison",
-    "human_visual_signoff", "next_action",
+    "human_visual_signoff", "next_action", "text_audit_items",
 ]
 
 
 def canonical(value):
     """macOS filenames may be decomposed even when registry/CSV names are NFC."""
     return unicodedata.normalize("NFC", value)
-
-
-def registry_rows():
-    with REGISTRY.open(newline="", encoding="utf-8-sig") as f:
-        return {canonical(r["Item name"]): r for r in csv.DictReader(f) if r["Item name"]}
 
 
 def classify(item, fmt):
@@ -56,7 +51,12 @@ def classify(item, fmt):
 
 
 def main():
-    registry = registry_rows()
+    registry = FigureRegistry()
+    text_items = {}
+    with (ROOT / "____TODO" / "text_snapshot_figure_crosswalk.csv").open(newline="", encoding="utf-8-sig") as f:
+        for link in csv.DictReader(f):
+            if link["figure_ledger_item"]:
+                text_items.setdefault(canonical(link["figure_ledger_item"]), []).append(link["text_item"])
     prior = {}
     if LEDGER.exists():
         with LEDGER.open(newline="", encoding="utf-8-sig") as f:
@@ -71,7 +71,7 @@ def main():
                     and re.search(r"fig(?:ure)?s?\s*\d", path.stem, re.I)):
                 snapshots[canonical(path.stem[:-9])] = path
     # Add figure-derived snapshots whose item names do not contain Fig.
-    for item, reg in registry.items():
+    for item, reg in registry.rows.items():
         fmt = reg["Source format (table, figure, text; legibility notes)"]
         if not re.search(
             r"^(?:figure\b|table/figure\b|text/figure\b|"
@@ -89,7 +89,7 @@ def main():
     rows = []
     for item, snap in sorted(snapshots.items()):
         folder = snap.parent
-        reg = registry.get(item, {})
+        reg = registry.rows.get(item, {})
         fmt = reg.get("Source format (table, figure, text; legibility notes)", "")
         source_paths = sorted(p for p in folder.iterdir()
                               if p.is_file() and p.suffix.lower() in SOURCE_EXTS
@@ -120,7 +120,9 @@ def main():
                 if field == "classification" and prior[item][field] == "live figure-derived (provisional)":
                     continue
                 row[field] = prior[item][field]
+        row["text_audit_items"] = " | ".join(text_items.get(item, []))
         rows.append(row)
+    registry.check_unchanged()
     with LEDGER.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=FIELDS)
         writer.writeheader()

@@ -1,1 +1,7 @@
 Constructed data-from-text snapshot, Results and Discussion pp.27–28. Two Hylobates lar (one male and one female) are one species. Explicit measured responses are separated from assumed chimpanzee template peaks and fitted weights; weights are not cell proportions.
+
+Physical rows in Deegan_Jacobs_2001_TextResults_snapshot.csv count the header as row 1. Quoted phrases locate each passage in the paper.
+Rows 2–3. Printed p. 27 (PDF p. 2), Results, first paragraph. The two gibbons “had values of 0.073 and 0.14”. The authors do not assign these individual values to a sex.
+Rows 4–5. Printed p. 27, Materials and Methods, final paragraph. “A male (10 years old) and a female (14 years old)” identifies the subjects.
+Rows 6–7. Printed p. 27, Results, second paragraph. “about 560 nm” qualifies the peak. The following clause compares the 16 wavelengths shared by the two animals and gives their mean sensitivity difference and SD.
+Rows 8–11. Printed p. 28 (PDF p. 3), Figure 2 caption. “530 (44%) + 563 (56%)” gives the two peak wavelengths and the proportions in the fitted sum. The preceding Results paragraph on p. 27 identifies the peaks as chimpanzee inputs.

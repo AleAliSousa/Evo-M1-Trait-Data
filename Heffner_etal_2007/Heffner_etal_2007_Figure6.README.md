@@ -1,6 +1,47 @@
 # Heffner_etal_2007_Figure6
 
-## Local Wayback source review (2026-12-01; current)
+## Groundhog field of best vision (2026-12-02)
+
+**90.2° is traceable to the earlier Bath compilation.** Two archived versions
+of its hearing workbook record the value for *Marmota monax*. The version with
+dedicated primary and secondary visual-field reference cells leaves both blank.
+It cites Conesa et al. (1992) alongside the 27.8° sound-localization threshold.
+The earlier study's retinal specimen and exact numerical measurement remain
+unverified.
+
+Figure 6 on printed p. 7 uses the species identifiers themselves as plotting
+symbols. Its caption identifies **7** as groundhog. The midpoint of that vector
+glyph is at x = 517.559 PDF points. Calibrating against the x-axis decade ticks
+gives 90.16°. Using the neighboring 30° and 100° ticks gives 90.55°. These are
+alternative readings of the same graphic. The 3.31-point glyph spans about
+86–95° on either local calibration. Its placement supports approximately 90°.
+The decade calibration gives 49.27° for Ph and 110.47° for Cp, compared with
+the paper's exact text values of 51° and 110°. It gives 27.04°, 33.99° and
+141.15° for the comparators labelled 2, 4 and 16, whose primary reports give
+27°, 34° and 144°. The glyph midpoints do not reproduce a consistent decimal precision.
+The separately published 2026 value is 90.5° (Table 2); linkage of the underlying
+retinae between publications remains unresolved. [2007 article](https://pmc.ncbi.nlm.nih.gov/articles/PMC2141540/) · [2026 article](https://doi.org/10.1007/s00359-026-01841-1)
+
+The NLM catalog identifies a physical serial in its **Stacks, W1 AS483D**.
+Its electronic holdings begin at volume 28 (2005); the physical-title record
+does not by itself confirm issue 15. For a print check use the 15th Midwinter
+Research Meeting, St. Petersburg Beach, 2–6 February 1992, Conesa, Koay and
+R. S. Heffner, “Sound localization in a large rodent, Marmota monax,”
+candidate abstract 146, printed p. 51. The author's CV gives 51. A participant's
+CV gives distinct abstract numbers and pages for other presentations at that
+meeting. The ARO's 2007 front matter lists earlier print books back to 1978.
+Its current website advertises searchable abstracts back to 1993. [NLM catalog record](https://catalog.nlm.nih.gov/discovery/fulldisplay?docid=alma996701473406676&vid=01NLM_INST:01NLM_INST) · [Author CV, p. 11](https://www.utoledo.edu/al/psychology/pdfs/CV_RHeffner.pdf#page=11) · [1992 meeting participant's CV, p. 17](https://www.medschool.lsuhsc.edu/otorhinolaryngology/faculty/bobbin_CV.pdf#page=17) · [ARO front matter, p. ii](https://aro.org/wp-content/uploads/2020/09/07_Abstract_Book.pdf#page=3) · [ARO archive scope](https://aro.org/membership-benefits/)
+
+HathiTrust and CiNii returned zero records for print ISSN 0742-3152. Internet
+Archive searches by ISSN and by meeting title plus organization found no
+matching volume. The Wayback index returned just the previously inspected
+1992 entries 035 and 470 under the official archive path, and none for 146.
+WorldCat returned an access challenge. The next documentary check is a scan of
+the relevant page or a contemporaneous source recording the visual measurement.
+This item contains six reported or compiled widths; the graph check adds no
+localization measurements to them.
+
+## Local Wayback source review (2026-12-01; historical)
 
 Follow-up acquisition: all3 species-table links were pursued successfully. Exact April2005 author pages are preserved in `____TODO/reference_sources/heffner_wayback_2005/`, alongside15 literal SPL-range summary rows and their source/censoring caveats. Chipmunk and kangaroo60dB values corroborate the printed references; groundhog hearing limits supply no retinal width. No original figure coordinate was replaced.
 

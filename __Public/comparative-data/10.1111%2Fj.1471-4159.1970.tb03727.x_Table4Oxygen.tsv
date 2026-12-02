@@ -1,0 +1,6 @@
+"Species_as_printed"	"condition"	"measure"	"value"	"state"	"unit"	"statistic"	"uncertainty"	"uncertainty_type"	"n"	"source_record"	"source_column"	"as_printed"	"ref_key"	"data_role"	"Species"
+"cat"	"Blood flow disturbance: before"	"O₂ consumption"	2.24	""	"µmol O₂/g brain/min"	"group mean"	0.1	"SD"	4	2	"Blood flow disturbance: before"	"2.24 ± 0.10"	""	"primary"	"Felis catus"
+"cat"	"Blood flow disturbance: after"	"O₂ consumption"	1.53	""	"µmol O₂/g brain/min"	"group mean"	0.15	"SD"	4	2	"Blood flow disturbance: after"	"1.53 ± 0.15†"	""	"primary"	"Felis catus"
+"cat"	"Standard perfusion: high function"	"O₂ consumption"	2.17	""	"µmol O₂/g brain/min"	"group mean"	0.46	"SD"	3	2	"Standard perfusion: high function"	"2.17 ± 0.46"	""	"primary"	"Felis catus"
+"cat"	"Standard perfusion: intermediate function"	"O₂ consumption"	2.22	""	"µmol O₂/g brain/min"	"group mean"	0.71	"SD"	3	2	"Standard perfusion: intermediate function"	"2.22 ± 0.71"	""	"primary"	"Felis catus"
+"cat"	"Standard perfusion: low function"	"O₂ consumption"	2	""	"µmol O₂/g brain/min"	"group mean"	0.38	"SD"	6	2	"Standard perfusion: low function"	"2.00 ± 0.38"	""	"primary"	"Felis catus"

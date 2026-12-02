@@ -1,12 +1,12 @@
 ---
 name: build-dataset-item
-description: Build, snapshot, and register one dataset item (a paper's table) in the Evo-M1-Trait-Data repo. Use to build a dataset item, add a new paper folder, add a source/table, make a snapshot, or run the audit/build/validate tool layer in _tools/dataset_builder/. Triggers on "build a dataset item", "new paper folder", "add a source", "add a table", "snapshot", "frozen source", "public TSV", "__ReadMe.xlsx registry", "Item encoded", "Item name".
+description: Build, snapshot, and register a dataset item from a paper's table, figure, text, or digital supplement in the Evo-M1-Trait-Data repo. Use to build a dataset item, add a new paper folder, add a source/table, make a snapshot, or run the audit/build/validate tool layer in _tools/dataset_builder/. Triggers on "build a dataset item", "new paper folder", "add a source", "add a table", "snapshot", "frozen source", "public TSV", "__ReadMe.xlsx registry", "Item encoded", "Item name".
 ---
 
 # Build Dataset Item
 
-Turn one paper's table into a registered dataset item: frozen source → analysis
-CSV → public TSV → definitions → README → registry row. This file is the lean
+Build a registered item from a table, figure, text, or digital supplement.
+Every item follows **source → frozen representation → analysis CSV/TSV**. This file is the lean
 entry point; the two references carry every procedural detail and should be
 read (not re-derived) whenever a step below needs more than a sentence:
 
@@ -21,19 +21,17 @@ read (not re-derived) whenever a step below needs more than a sentence:
 The repo copies under `_skills/build-dataset-item/references/` are canonical;
 when the repo is mounted, read those — an installed bundle may lag behind them.
 
-## Mental model
+## Snapshot and analysis representations
 
-**Snapshot = published-table view for human audit. CSV/TSV = analysis view for
-software.** A reviewer should be able to open the snapshot beside the source and
-compare values easily because headings, row order, and column order remain aligned.
-The snapshot need not reproduce every decorative detail exactly. The R script then
-removes unnecessary presentation formatting, reshapes the data, converts units, and
-writes the analysis-ready CSV/TSV.
+Freeze the evidence needed to audit the extraction. Keep a published table's
+form or its untouched digital file. For figures retain the identified panels,
+series and extracted coordinates or values, then replot them. For text retain
+the relevant wording and location of each supporting passage.
 
-Context needed for interpretation but not printed in the table belongs in
-`reference_tables/`, the appropriate collection-specific `_keys/`, or a clearly
-named constructed source such as `<Paper>_data_from_text_snapshot.csv`. Keep these
-resources item-scoped and join-ready where practical.
+The reader writes a local analysis CSV and the corresponding public TSV. Give
+each observation interpretable identifiers, fields, units and definitions.
+Document any reshaping, conversions and metadata joins so each observation
+can be traced to its frozen evidence. [Repository convention](../../AGENTS.md#snapshot-and-analysis-representations)
 
 ## Tool layer
 
@@ -41,26 +39,26 @@ resources item-scoped and join-ready where practical.
 source("_tools/dataset_builder/load_dataset_builder.R")
 root <- repo_root()
 
-audit_dataset_item(item_dir)                                   # 1. pre-build audit
+audit_dataset_item(item_dir, item_name = item_name)              # 1. pre-build audit
 build_dataset_item(item_dir, item_name, dry_run = TRUE)         # 2. dry run
 build_dataset_item(item_dir, item_name, dry_run = FALSE)        # 3. build + validate
 ```
 
+For an existing paper with a documented shared reader, use its item command.
+To check frozen-input coverage and compare registered analysis exports across
+the repository, run `python3 _tools/audit_registered_frozen_inputs.py --check-exports`
+from the root. [Audit scope](../../_checks/open_build_or_source_decisions_2026-11-26.md#frozen-inputs-for-the-1297-registered-tabular-outputs-2026-12-02)
+
 ## Workflow
 
-1. **Audit** — `audit_dataset_item(item_dir)`. Confirms the 4-file convention
-   (snapshot / CSV / README / definitions) before you touch the build script,
-   and flags any `.tsv` sitting inside the paper folder — other than a
-   `*_snapshot.tsv` frozen source — as an orphan (public TSVs belong in
-   `__Public/comparative-data/`, never in the paper folder).
-2. **Snapshot** — transcribe only printed/scanned sources; a born-digital
-   download is either copy-renamed untouched, or — only when the data are
-   publicly available at a URL without a paywall — used without a snapshot,
-   listed in `__ReadMe.xlsx` and read by the `.R` (house rule below). Follow
-   `__HOWTO_make_a_snapshot.md`: freeze the table exactly as printed *before*
-   any cleaning — headers, footnote marks, `n.a.`/blank cells, row order, all
-   preserved.
-3. **Build** — write/extend `<Folder>_Table<N>.R` per §3 of the build HOWTO
+1. **Audit** — check the requested item’s frozen input, analysis CSV, README
+   and definitions. A registry-listed original can itself be a CSV or TSV.
+   Identify the file’s role before moving it. The public analysis TSV belongs
+   in `__Public/comparative-data/`.
+2. **Snapshot** — capture the evidence appropriate to the source using the
+   snapshot guide. For a digital-native item the untouched file serves as the
+   frozen input under the naming and registry rules below.
+3. **Build** — write/extend `<Item>.R` per §3 of the build HOWTO
    (one script per CSV/TSV, named like it; it only *reads* the snapshot):
    read the frozen source, clean, convert to project units, keep the printed
    species name, write the analysis CSV, look up `Item encoded` in
@@ -73,9 +71,10 @@ build_dataset_item(item_dir, item_name, dry_run = FALSE)        # 3. build + val
    check pass; mismatches are warned and kept as printed. Note the check and
    its result in the item's ReadMe (build HOWTO §7a). Keep printed totals in
    the snapshot so the check is possible.
-4. **RA visual and script check** — compare the snapshot side-by-side with the
-source; confirm that headings, row order, column order, values, units, and meaningful
-notes remain easy to match. Record who checked it, and when, in the last column of
+4. **RA visual and script check** — compare the evidence with its source.
+For a table, check cells, headings and notes. For a figure, check the extracted
+values and replot against the identified panels. For text, check wording,
+qualifiers and locations for each claim. Record who checked it, and when, in
 `__ReadMe.xlsx` (`Human visual check of snapshot`, e.g. `14102026_AAdS`). A
 born-digital source that the authors already tabulated (journal or repository
 CSV/XLSX) has no PDF-to-snapshot transcription to inspect: record
@@ -92,48 +91,23 @@ snapshot.
    If the reader reported `table_checks`, the builder attaches them as
    `attr(report, "table_checks")` and prints any that did not pass; they do
    not change the invariant statuses. No `table_checks` means not assessed.
-6. **Register** — emit `<Item>_registry_row.xlsx` in the paper folder, built
-   against the live Sheet1 header row of `__ReadMe.xlsx` (currently A–AJ;
-   read the header, never assume it).
-   Fill column A (citation), C (only if overriding the DOI), D
-   (`Item number`, e.g. "Table 1"), M (`Item full original title`: the
-   printed caption, a MANUAL column) and the descriptive columns N→AJ
-   (Source format, Source filetype, N.B., Progress stage, Snapshot filename,
-   Snapshot filetype, URLs, flags, Topic, Taxon, Main/Other Trait(s),
-   Material type, Method, Measure type, Team, Collection, Data role per §9
-   of the build HOWTO, Source (if secondary), recommendation, human visual
-   check). Keep format and filetype apart:
-   - N `Source format (table, figure, text; legibility notes)`: the form of
-     the source plus legibility/method notes, e.g.
-     `table; scanned; transcribed`. Never a file type.
-   - O `Source filetype (pdf, xlsx, csv…)`: the source file's type, lower
-     case, no dot.
-   - R `Snapshot filename (only if not <Item name>_snapshot)`: leave blank
-     when the snapshot has the standard name `<Item name>_snapshot.<ext>`.
-     Required for a digital-native source used without a snapshot: enter the
-     download's filename exactly as it sits in the paper folder, the file the
-     item's `.R` reads. That form needs the data to be publicly available at
-     a URL without a paywall.
-   - S `Snapshot filetype (csv, xlsx, tsv…)`: the snapshot's type, lower
-     case, no dot. A CSV source with a CSV snapshot has `csv` in both O and S.
-   These four headers were renamed on 2026-11-08 (before: `Source format`,
-   `Source file type`, `Snapshot (if filename is not Item name)`,
-   `Snapshot filetype`); a row file or change list written earlier uses the
-   old names. Only E–L are formulas
-   (1st Author, other author(s), year, Publication name, DOI (or Alt), Item
-   name, Item encoded, Public TSV match): leave them blank and grey; the
-   workbook and `_tools/file_list.R` fill them. B (`sequence`), C, D and M
-   are typed by the owner: when the row already exists, copy them VERBATIM
-   from the live registry and never leave them blank, because a blank pasted
-   over M erases the owner's title. (Until 2026-11-07 this step said "E–M",
-   which wrongly treated M as generated.)
-   Include a HOW_TO_PASTE sheet; for an update of an existing row it says to
-   paste M→AJ (or N→AJ) by Item name and never E–L. The **owner** pastes the row as values into
-   the first empty Sheet1 row, runs `file_list.R`, then verifies K/L: Item
-   name matches, Item encoded has no trailing `_` and equals the public TSV
-   stem (rename the TSV if not — the registry is the authority). Never
-   script-edit the workbook for routine registration; scripted edits are for
-   batch restoration only.
+6. **Register** — prepare `<Item>_registry_row.xlsx` against the live Sheet1
+   headers in `__ReadMe.xlsx`. Match fields by name as their positions can
+   change. Record the citation, item number, original title, data role, source
+   location, progress and applicable analytical metadata.
+   - `Source format (table, figure, text; legibility notes)` describes the
+     published form and any legibility or extraction notes.
+   - `Source filetype (pdf, xlsx, csv…)` is the original file extension.
+   - `Snapshot filename (only if not <Item name>_snapshot)` identifies the
+     frozen input when its filename differs from the item convention. Record
+     the exact filename of a digital-native download read under its own name.
+   - `Snapshot filetype (csv, xlsx, tsv…)` is the extension of the frozen input.
+
+   Include a HOW_TO_PASTE sheet. For an existing row, match by `Item name`,
+   retain the owner's sequence, DOI override, item number and original title,
+   and identify the manual fields being updated. Leave formula cells to the
+   workbook. The owner applies routine registrations, runs `_tools/file_list.R`
+   and verifies that `Item encoded` equals the public TSV stem.
 
 ## House rules (live only here)
 
@@ -141,8 +115,9 @@ snapshot.
   own `<Item>.R`, which only reads the snapshot. If an item needs a generated snapshot (scrape / PDF
   extract), it has `<Item>_snapshot.R` (same name + `_snapshot`) that writes only
   `<Item>_snapshot.<ext>`. Not every item has one. Never write the snapshot and the CSV/TSV from one
-  script, and never share one snapshot between items: give each item its own copy (and its own
-  `_snapshot.R` if one exists). Retire the `*_extract_snapshot.R` / `*_extract.R` names.
+  script. Give constructed snapshots item-specific names and identify each part when an item
+  spans multiple tables or passages. If several items use the same untouched digital file,
+  each item identifies its own sheet, range or records. Retire the `*_extract_snapshot.R` / `*_extract.R` names.
 
 - **Item scripts read only their own snapshot; cross-item checks go to `internal_checks/`.** A check
   that needs a sibling item's snapshot lives in `<Paper>/internal_checks/<Item>_internal_check.R` and
@@ -219,20 +194,15 @@ snapshot.
   directly, the untouched download *is* the frozen copy — never
   open-and-resave or convert; a re-save risks silent drift (type coercion,
   re-encoding). Either (a) copy-rename it to
-  `<Paper>_<locus>_snapshot.<original ext>`, bytes untouched, or (b) make no
-  snapshot: keep the download under its original filename, list that filename
+  `<Paper>_<locus>_snapshot.<original ext>`, bytes untouched, or (b) keep
+  the frozen download under its original filename, list that filename
   in `__ReadMe.xlsx` (`Snapshot filename (only if not <Item name>_snapshot)`),
   and ensure the item's `.R` reads that file. Form (b) is allowed only when
   the data used to make the CSV/TSV are publicly available at a URL without a
   paywall; a paywalled or otherwise non-public download takes form (a).
-  Under (b)
-  `audit_dataset_item()` reports the snapshot as MISSING and the
-  `frozen_source` invariant is skipped, so confirm the registry entry and the
-  `.R` read by hand. Transcribe only printed/scanned/OCR sources. In every case
-  the snapshot is **evidence, not product**: choose the capture that
-  minimizes transformation from the publication, and standardize downstream
-  in the build script (`references/__HOWTO_make_a_snapshot.md`,
-  §"Choosing the format").
+  The item builder resolves the registry-listed input. Check its source identity
+  and that the reader uses it. The [snapshot guide](references/__HOWTO_make_a_snapshot.md)
+  describes the appropriate capture for each source.
 - **Check disk state before building — `__ReadMe.xlsx` is edited concurrently.**
   Excel and an assistant session can both have the workbook open; whoever
   saves last wins silently, and columns can shift between edits (a flag set

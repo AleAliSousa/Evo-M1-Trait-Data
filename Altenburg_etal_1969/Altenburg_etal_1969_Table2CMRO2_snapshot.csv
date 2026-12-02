@@ -1,10 +1,15 @@
-Group,Time (min),CMRO₂ mean (ml/min/100 gm),SE
-Injection,0,4.38,0.14
-,1,4.01†,0.12
-,60,4.38,0.09
-Infusion,0,4.82,0.11
-,60,4.00†,0.21
-,120,2.89†,0.19
-Injection–infusion,0,4.75,0.19
-,60,4.48†,0.23
-,120,3.95†‡,0.20
+TABLE 2. Effects of Thiopental on Canine Cerebral Metabolism and Circulation,,,,,,,,,,,
+Group*,Time (min),CMRₒ₂ (ml/min/100 gm),,CBF (ml/min/100 gm),,Mean arterial pressure (mm Hg),,CVR (mm Hg/ml/min/100 gm),,Pₛₛₒ₂ (mm Hg),
+,,Mean,SE,Mean,SE,Mean,SE,Mean,SE,Mean,SE
+Injection,0,4.38,0.14,75,4,89,3,1.2,0.1,45,1
+,1,4.01†,0.12,59†,2,81,5,1.4,0.1,,
+,60,4.38,0.09,62†,3,102†,5,1.6†,0.1,41,2
+Infusion,0,4.82,0.11,74,5,104,2,1.4,0.1,45,3
+,60,4.00†,0.21,62,6,106,8,1.7,0.1,42,3
+,120,2.89†,0.19,36†,3,80†,8,2.3,0.3,37†,2
+Injection–infusion,0,4.75,0.19,73,7,92‡,4,1.3,0.1,43,3
+,60,4.48†,0.23,63,10,102,6,1.7†,0.2,42,2
+,120,3.95†‡,0.20,52†‡,5,84,7,1.6†,0.1,38,3
+* See table 1 for thiopental schedule.,,,,,,,,,,,
+"† Significantly different (P < 0.05) from control value (0 min) of each group by t test, paired data.",,,,,,,,,,,
+"‡ Significantly different (P < 0.05) from infusion group at equivalent times by t test, unpaired data.",,,,,,,,,,,

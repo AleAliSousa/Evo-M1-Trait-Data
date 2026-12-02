@@ -1,2 +1,2 @@
-ref_key,cited_in_column,citation,note
-Eklof1973,ref_key,"Eklöf, B., Lassen, N. A., Nilsson, L., Norberg, K., & Siesjö, B. K. (1973). Blood flow and metabolic rate for oxygen in the cerebral cortex of the rat. Acta Physiologica Scandinavica, 88, 587–589.",Group I only. Methods pp. 155 and Table III p. 159.
+ref_key,cited_in_column,citation,note,doi,original_table
+Eklof1973,ref_key,"Eklöf, B., Lassen, N. A., Nilsson, L., Norberg, K., & Siesjö, B. K. (1973). Blood flow and metabolic rate for oxygen in the cerebral cortex of the rat. Acta Physiologica Scandinavica, 88, 587–589.",Group I only. Methods pp. 155 and Table III p. 159.,10.1111/j.1748-1716.1973.tb05489.x,"Table I, p. 588, Normocapnic, six rats. All three means and standard errors checked against the original."

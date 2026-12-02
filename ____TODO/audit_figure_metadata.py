@@ -10,6 +10,7 @@ import re
 import unicodedata
 from collections import Counter
 from pathlib import Path
+from figure_live_registry import FigureRegistry
 
 ROOT = Path(__file__).resolve().parent.parent
 TODO = ROOT/'____TODO'
@@ -79,7 +80,7 @@ ADDITIONAL = {
     'Demirci_etal_2023_Fig.1': ('printed figure annotations; no coordinate digitization',
                               'Demirci 2023 Figure 1, printed SA/V labels; Table 1 supplies subject context; Fig1 and Table1 sheets in the existing snapshot workbook.'),
     'HerculanoHouzel_etal_2013_Figure2TopLeft': ('printed table and existing derivation; no graph digitization',
-                                              'Herculano-Houzel 2013 Table 1, Table1a sheet in HerculanoHouzel_etal_2013_Table1-a_snapshot.xlsx; Figure 2 top-left identifies the plotted area roster.'),
+                                              'Herculano-Houzel 2013 Table 1 (p. 3), sheet Table1, cells A2:J20 in HerculanoHouzel_etal_2013_Table1-a_snapshot.xlsx. Figure 2 top left (p. 5) identifies the plotted area labels and symbols.'),
     'Mayer_etal_2019_Fig6': ('Results text; Figure 6 is context only',
                            'Mayer 2019 PDF page 8, Results: Characterization of hand and foot movements; Figure 6A is visual context, not the numeric source.'),
     'Smaers_etal_2018_Figure2-data1': ('author-supplied digital-native figure source data',
@@ -109,7 +110,7 @@ def build(write=True):
     config = json.loads((ROOT/'_keys/figure_matrix_layout.json').read_text())
     annotations = json.loads((ROOT/'_keys/figure_metadata_annotations.json').read_text())
     ledger = {r['item']: r for r in read(TODO/'figure_snapshot_audit_ledger.csv')}
-    registry = {nfc(r['Item name']): r for r in read(ROOT/'_checks/registry_snapshot.csv') if r['Item name']}
+    registry = FigureRegistry()
     by_item = {}
     for path, schema in config['schemas'].items():
         by_item.setdefault(schema['item'], []).append((path, schema))
@@ -136,7 +137,7 @@ def build(write=True):
         supplied_paths = ([review['snapshot']] if review else []) + [p for p, s in schemas] + extras.get(item, [])
         folder = (ROOT/supplied_paths[0]).parent
         item_docs = documents(folder, item)
-        record = registry.get(item, {})
+        record = registry.rows.get(item, {})
         tables = []
         table_fields = []
         dictionaries = []
@@ -298,6 +299,7 @@ def build(write=True):
                'missing_metadata_policy': 'Unknown biological sample sizes remain unknown; extracted row/point counts are never substituted for n. Missing/unspecified statistical bar types are never assigned SEM/SD/CI from appearance. Reading uncertainty stays distinct from biological uncertainty. Pixel and PDF-point frames are source-specific. Source row order, numeric strings, units and taxon/identity caveats are preserved.',
                'sample_size_pointer_scope': 'Sample-size documentation pointers can describe biological sampling at different levels or analytical counts such as a correlation n. A pointer or field name does not establish the biological sample size of every row; consult its exact source context.',
                'items': items, 'supporting_files': supporting}
+    registry.check_unchanged()
     if write:
         INDEX.write_text(json.dumps(payload, ensure_ascii=False, indent=2)+'\n')
         dump(TODO/'figure_metadata_audit.csv', audit, list(audit[0]))

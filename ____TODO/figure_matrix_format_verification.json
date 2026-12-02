@@ -1,14 +1,15 @@
 {
   "audit_date": "2026-12-01",
+  "current_source_reviews_as_of": "2026-12-02",
   "registered_analysis_tables": 64,
   "constructed_snapshots": 63,
   "independent_reference_tables": 1,
   "matrices_checked": 128,
-  "rows_across_matrices": 4332,
+  "rows_across_matrices": 4334,
   "public_tsv_pairs_equal": 64,
   "original_local_matrices_cell_exact_at_format_stage": 128,
-  "unchanged_current_matrices_cell_exact": 126,
-  "subsequent_source_update_matrices": 2,
+  "unchanged_current_matrices_cell_exact": 120,
+  "subsequent_source_update_matrices": 8,
   "subsequent_source_update": {
     "audit_date": "2026-12-01",
     "before_rows": 242,
@@ -19,9 +20,44 @@
     "cohort_cells_unrepresented": 45,
     "human_visual_signoff": "pending"
   },
+  "temporal_ring_followup": {
+    "unchanged_prior_rows": 101,
+    "current_rows": 102,
+    "added_patient_unassigned": 1,
+    "distinct_white_basins": 2,
+    "new_basin_native_pixels": 106,
+    "human_visual_signoff": "pending"
+  },
+  "current_registry": {
+    "named_Sheet1_items": 1357,
+    "figure_ledger_items": 125,
+    "registered_figure_ledger_items": 123,
+    "figure_metadata_items": 130,
+    "registered_figure_metadata_items": 127,
+    "registered_export_comparisons": {
+      "missing token": 1,
+      "literal": 126
+    },
+    "historical_figure_registrations_compared_by_field": 127,
+    "reviewed_context_mentions": {
+      "Hevner_WongRiley_1990_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+      "Hevner_WongRiley_1992_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+      "Hevner_etal_1995_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+      "Kennedy_etal_1978_Table": "figure labels interleaved",
+      "Kennedy_etal_1978_Text": "figure labels interleaved",
+      "Schmidt_etal_1984_Text": "Fig. 2 not digitised",
+      "WongRiley_etal_1993_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+      "WongRiley_etal_1993_Text": "no figure is digitisable"
+    },
+    "unregistered_supporting_items": {
+      "Kochiyama_etal_2018_Figure3": "historical panel composite; the A and B panels have separate registrations",
+      "Kowiański_etal_1999_Figure7_morphotypes": "snapshot-only morphotype comparison from Figure 7 and Discussion",
+      "Kuzawa_etal_2014_FigureS1bc": "independent related-source comparison for the 1987 cohort"
+    }
+  },
   "before_captures_hash_verified": 192,
   "missing_tokens_standardized_to_empty": 197,
   "public_exports_preexisting_differences_aligned": 6,
   "human_signoffs_pending_unchanged": 125,
-  "scope": "Header/column layout, row identifiers and explicit missing-token representation only. Scientific cells reconstruct exactly at the frozen format end state. Two Chugani matrices subsequently gained two source-supported infant glyphs, verified independently; all other 126 matrices remain cell-exact. Published tables and source-native author files remain outside the constructed-snapshot migration."
+  "scope": "Header/column layout, row identifiers and explicit missing-token representation only. Scientific cells reconstruct exactly at the frozen format end state. Later source reviews use separately captured earlier matrices, with current headers, dimensions, row IDs and public exports also checked. Published tables and source-native author files remain outside the constructed-snapshot migration."
 }

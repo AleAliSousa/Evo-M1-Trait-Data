@@ -1,6 +1,12 @@
 # Feinberg et al. (1990) — Figure 1(c) (digitised), cerebral metabolic rate
 
-## Supplement and thesis follow-up (2026-12-01; current)
+## Original frontal-circle age coverage reviewed on 2026-12-02
+
+The original 1990 frontal panel on PDF p. 4 (printed p. 152) has **28 separable circle centres**. Its ten infant/toddler centres span measured abscissae −0.056 to 1.414 years, the next 12 span 3.174 to 8.432 years and the last six span 9.090 to 14.972 years. Gaps between these clusters also separate the 1987 Table 1 cohort into 11, 12 and six children. The difference in counts falls in the combined infant/toddler group if the 1990 panel represents the same 29 observations as its cited primary source. The youngest negative abscissa is a scan reading within digitisation error. This comparison establishes neither an individual age nor a metabolic value. Earlier notes attributing a hidden point to the peak-age cluster are superseded.
+
+The native infant, toddler and peak-age ring crops and the count comparison are in `reference_tables/Feinberg_etal_1990_Figure1c_child_clusters_2026-12-02.png` and `reference_tables/Feinberg_etal_1990_Figure1c_age_coverage_2026-12-02.csv`. The unresolved square/circle assignments in Chugani Figure 2A and Goyal’s age-aggregated Table S1 provide no independent centre for a 29th frontal observation. Preserve the 28 measured rows until original data or higher-resolution artwork resolve the remaining observation. Human scientific and visual signoff remain pending.
+
+## Supplement and thesis follow-up (2026-12-01; historical)
 
 Pursued the Muzik1999 frontal mathematical-model lead with focused full-text discovery; no original-observation table or different Feinberg artwork retrieved. Screened new local Chugani reviews for suitable cohort/figure scope.
 
@@ -56,7 +62,7 @@ Next: Obtain original1990 Figure1c artwork or the29 frontal-cortex observations 
 
 See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
 
-## PET supplement and source follow-up (2026-11-30; current)
+## PET supplement and source follow-up (2026-11-30; historical)
 
 Followed the 2010 Feinberg–Campbell author reprint, DOI10.1016/j.bandc.2009.09.008. Retrieved publisher-native Figure5 (348x395 JPEG): normalized fitted maturational curves only, with no individual circles. Other inspected publisher images concern EEG, Golgi anatomy and synaptic density. The UC Davis Sleep Lab bibliography links the publisher, not independent data. ResearchGate1990 request remains403.
 
@@ -70,7 +76,7 @@ Next: Obtain original1990 Figure1c artwork or the29 frontal-cortex observations 
 
 Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
 
-## ARO trail and further source leads (2026-11-30; latest pass)
+## ARO trail and further source leads (2026-11-30; historical)
 
 Public Semantic Scholar DOI metadata provides no open-access PDF. Compared the local EndNote copy with the working source: complete PDF SHA256 hashes are identical. Additional title searches yielded citations/reprints of fitted curves rather than original individual CMR observations.
 
@@ -84,7 +90,7 @@ Next: Obtain a different author original/artwork or the 29 frontal-cortex observ
 
 Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
 
-## Six-gap source follow-up (2026-11-30; latest pass)
+## Six-gap source follow-up (2026-11-30; historical)
 
 Found author-uploaded content on the Irwin Feinberg ResearchGate record, but the direct retrieval returned 403. Publisher figure endpoint probes returned 404; article-location metadata exposed no downloadable repository copy. These failures do not establish that author artwork/data do not exist.
 
@@ -159,11 +165,11 @@ from this paper's bibliography (p. 160).
   which recovers rings the fitted gamma curve has broken. `marker_detection` records which found
   each point. The `(a)` / `(c)` panel-letter box is excluded, because those letters enclose holes too.
 - **Estimated error in the figure's own units: ± 0.5 µmol/min/100 g and ± 0.2 y.**
-- **Points contained vs resolved: the panel contains 29 plotted points and 28 were individually
-  resolved.** The 29th could not be separated from its neighbour in the 3–8 year cluster; it is
-  **absent, not inferred**.
+- **Source coverage.** The paper reports a model sample of 29. The frozen capture contains 28 independently measured ring centres. The broad age-cluster comparison above places the count difference in the infant/toddler group, conditional on common cohort membership.
 
-## Cross-check against the primary source (actual R run, 2026‑10‑31)
+## Historical age-rank comparison from 2026‑10‑31
+
+The original check below assumed the missing point belonged to the 3–8 year group. The current reader dropped that assumption. The source-cluster count on 2026‑12‑02 supersedes this comparison.
 
 Chugani's Table 2 prints the frontal-cortex mean lCMRGlc of the very same patients in four age bins
 of n = 7 / 4 / 12 / 6. Bin membership is fixed by the patients' printed ages, so the resolved points

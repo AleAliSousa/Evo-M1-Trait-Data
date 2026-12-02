@@ -1,3 +1,30 @@
+# Snapshot and analysis representations
+
+Every dataset item follows **source → frozen representation → analysis CSV/TSV**.
+Use the source's form to decide what to freeze. Use the observation to decide
+how to organise the analysis table.
+
+- **Table.** Preserve the published headings, row and column order, original
+  units, footnotes and meaningful blanks as closely as practical. An untouched
+  digital-native data file can itself serve as the frozen representation.
+- **Figure.** Freeze the observations extracted from the specified figure.
+  Keep the panel, series, source order, axis scales and units, and the evidence
+  used to read values and error bars. Replot the extraction for a visual check.
+- **Text.** Keep each claim or observation with its source wording, qualifiers
+  and precise location. When several passages support an observation, retain
+  the wording and location of each and link them to that observation.
+
+The item reader builds the analysis CSV/TSV from the frozen evidence. Give
+each observation the identifiers, fields, units and definitions needed to
+interpret it, including its observation level and any stated uncertainty.
+The reader may rename fields, reshape rows, convert units and add documented
+metadata. Keep the route back to the source record clear through identifiers,
+source labels or a reproducible mapping. In the item README, identify the
+source location, frozen input, reader, outputs and any extraction omissions.
+
+See the [snapshot guide](_skills/build-dataset-item/references/__HOWTO_make_a_snapshot.md)
+and the [analysis build guide](_skills/build-dataset-item/references/__HOWTO_build_a_dataset_file.md).
+
 # Original sources in citation audits
 
 Prioritize original sources for comparative primate brain data. When a paper

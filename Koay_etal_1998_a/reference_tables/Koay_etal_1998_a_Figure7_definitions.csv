@@ -10,7 +10,7 @@
 "excluded_from_correlation","TRUE for the subterranean (filled triangles) and marine (open triangles) species: the caption states that neither group entered the regression lines","","","","note","","Koay_etal_1998_Figure7","",""
 "audiogram_source","Audiogram reference for the point, verbatim from the Figure 6 caption","","","","note","","Koay_etal_1998_Figure7","Join to ref_key in reference_tables/Koay_etal_1998_Figure7_references.csv (multi-citations are separated there as printed, with '; ' between the resolved entries).",""
 "value_origin","digitised_from_figure for every value: the paper prints no table of these numbers","","","","note","","Koay_etal_1998_Figure7","",""
-"read_method","How the marker centre was measured: disc_centroid, ring_template, bbox_centre, shared_merged_blob","","","","note","","Koay_etal_1998_Figure7","",""
+"read_method","How the marker centre was measured. overlapping_disc_edges fits the visible edges of two touching filled circles after masking the crossing dash. The individual label assignments are provisional.","","","","note","","Koay_etal_1998_Figure7","Other methods include disc_centroid, ring_template, bbox_centre and shared_merged_blob.",""
 "shared_marker_with","Other point label(s) whose marker is merged with this one in print; those points were inferred from the shared blob centre and are not independently resolved","","","","note","","Koay_etal_1998_Figure7","",""
 "note","Per-point notes from the digitisation and the caption key","","","","note","","Koay_etal_1998_Figure7","",""
 "record_id","Formatting row identifier in retained item order; not a patient, specimen or taxon identity.","","","","info","","Koay_etal_1998_a_Figure7","Common figure-matrix layout; see _keys/README_figure_matrix_format.md.",""

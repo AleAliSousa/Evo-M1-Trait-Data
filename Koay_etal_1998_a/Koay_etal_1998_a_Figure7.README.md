@@ -1,6 +1,48 @@
 # Koay, Heffner & Heffner (1998) — Figure 7
 
-## Local Wayback source review (2026-12-01; current)
+## Overlapping labels 24 and 32 (2026-12-02)
+
+Figure 7 on p. 380 contains two touching filled discs beside the printed
+dashed regression line. The old extractor searched a 29 × 29 rendered-pixel
+window for the strongest dark center. For label 24 it moved above the seed for
+label 32. The current reader uses the following figure-derived estimates.
+
+| Figure label and provisional assignment | High limit at 60 dB SPL | Low limit at 60 dB SPL |
+|---|---:|---:|
+| 24, eastern chipmunk, lower disc | 51.80 kHz | 0.0397 kHz |
+| 32, kangaroo rat, upper disc | 51.77 kHz | 0.0422 kHz |
+
+The printed labels and their initial extraction seeds place 24 below and 32 to
+the right near the upper disc. Neither has a leader line. Both analysis notes
+mark the individual assignments provisional. The separately reported chipmunk
+39 Hz and kangaroo rat 42 Hz are consistent with this assignment; the extraction
+uses only the ink and the printed axis ticks. The logged-out Internet Archive microfilm reader identified p. 380 (leaf 53) and displayed the Figure 7 caption. Its page image did not render the cluster at standard or enlarged zoom. [December 1998 microfilm preview](https://archive.org/details/sim_journal-of-comparative-psychology_1998-12_112_4/page/380/mode/1up)
+
+The two-disc calculation measures shape and edge blur on 25 isolated filled
+circles in the same figure. It excludes the neighboring numeral strokes and
+the band crossed by the dashed line. Four band widths and three control-marker
+sizes were tested on each of the two author/paper JPEGs. Across all 24
+comparisons, the mean absolute grayscale residual was 11.8–17.0 for two discs
+and 25.9–42.1 for a single disc. The upper center fell at y = 583.29–584.05
+native pixels and the lower at y = 588.01–588.17. These ranges describe
+sensitivity to those settings. The two similar images offer no independent
+specimen evidence. [Source detail and fitted centers](reference_tables/Koay_etal_1998_a_Figure7_overlap_source.png) · [Model comparisons](reference_tables/Koay_etal_1998_a_Figure7_overlap_audit.csv)
+
+From the repository root:
+
+```sh
+python3 Koay_etal_1998_a/Koay_etal_1998_a_Figure7_extract_snapshot.py --write
+Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure7.R
+Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure7_replot.R
+```
+
+The first command uses the two native source images and the earlier frozen
+capture to replace only the two reviewed records. The second reads the frozen
+snapshot and the caption/reference keys; the third plots the 58 data points
+on the original log scales. The published regressions, slope labels and
+shading are omitted. Human scientific and visual signoff is pending.
+
+## Local Wayback source review (2026-12-01; historical)
 
 Follow-up acquisition: all3 species-table links were pursued successfully. Exact April2005 author pages are preserved in `____TODO/reference_sources/heffner_wayback_2005/`, alongside15 literal SPL-range summary rows and their source/censoring caveats. Chipmunk and kangaroo60dB values corroborate the printed references; groundhog hearing limits supply no retinal width. No original figure coordinate was replaced.
 

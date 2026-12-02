@@ -8,6 +8,8 @@ analysis records while retaining their original layouts. Original author files,
 registry workbooks, taxon assignments, scientific values and source order are
 preserved. All 125 existing human signoffs remain pending.
 
+The [2 December current-registry verification](figure_pre_intake_verification_2026-12-02.md) checks updated entries against Sheet1 and records the scope of the 11 new registrations.
+
 ## Changes
 
 - Harmonized eight remaining coordinate/error-bar header aliases in five

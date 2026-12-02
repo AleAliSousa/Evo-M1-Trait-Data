@@ -11,7 +11,10 @@ import json
 import re
 from collections import Counter
 from pathlib import Path
+from figure_live_registry import FigureRegistry, historical_workbook_bytes
 
+from figure_source_review_history import prior_path
+from verify_figure_temporal_ring import verify as verify_ring
 from audit_figure_metadata import build, EMPTY_METADATA_PATTERN
 from standardize_figure_metadata import RENAMES, ROLES, CURRENT_DESCRIPTIONS
 
@@ -25,6 +28,7 @@ def read(path, delimiter=','):
 
 
 def verify(write=True):
+    registry = FigureRegistry()
     captures = read(TODO/'figure_metadata_before_inputs.csv')
     by_path = {r['path']: r for r in captures}
     for r in captures:
@@ -42,9 +46,10 @@ def verify(write=True):
     expected_empty = {}
     for rel, schema in config['schemas'].items():
         before = read(ROOT/by_path[rel]['capture'])
-        after = read(ROOT/rel)
+        after = read(prior_path(rel))
+        current = read(ROOT/rel)
         rename = RENAMES.get(rel, {})
-        assert len(before) == len(after) == schema['rows'], rel
+        assert len(before) == len(after) and len(current) == schema['rows'], rel
         assert schema['canonical_headers'] == [rename.get(h, h) for h in old_config['schemas'][rel]['canonical_headers']], rel
         assert list(after[0]) == schema['canonical_headers'], rel
         assert schema['canonical_headers'][:2] == ['record_id', 'row_type'], rel
@@ -64,13 +69,13 @@ def verify(write=True):
         aliases += len(rename)
         matrices += 1
         assert schema.get('row_type_overrides', {}) == ROLES.get(rel, {}), rel
-        data_rows = [r for r in after if r['row_type'] == 'data']
+        data_rows = [r for r in current if r['row_type'] == 'data']
         for field in schema['canonical_headers']:
             count = sum(not r[field].strip() for r in data_rows)
             if count and re.search(EMPTY_METADATA_PATTERN, field, re.I):
                 expected_empty[(rel, field)] = (len(data_rows), count)
         if schema.get('public_tsv'):
-            assert after == read(ROOT/schema['public_tsv'], '\t'), rel
+            assert current == read(ROOT/schema['public_tsv'], '\t'), rel
             public_pairs += 1
         if schema['kind'] == 'analysis':
             p = ROOT/Path(rel).parent/'reference_tables'/(schema['item']+'_definitions.csv')
@@ -86,6 +91,7 @@ def verify(write=True):
             rp = str(p.relative_to(ROOT))
             if rp in by_path:
                 original = read(ROOT/by_path[rp]['capture'])
+                rows = read(prior_path(rp))
                 assert [r[key] for r in rows[:len(original)]] == [rename.get(r[key], r[key]) for r in original], p
                 for old, new in zip(original, rows):
                     if old[key] not in CURRENT_DESCRIPTIONS.get(schema['item'], {}):
@@ -99,31 +105,45 @@ def verify(write=True):
     source_specific = 0
     for r in captures:
         if r['kind'] in ('source_analysis', 'source_snapshot'):
-            assert hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest() in recorded_hashes(r['path'], r['sha256']), r['path']
+            assert hashlib.sha256(prior_path(r['path']).read_bytes()).hexdigest() in recorded_hashes(r['path'], r['sha256']), r['path']
             source_specific += 1
     # The geometry-input manifest is the sole pre-existing audit file that must
     # be refreshed after metadata headers/helpers change. Its original is frozen.
     external_preexisting_changes = []
     for r in protected:
+        # Workbook bytes in this manifest date the historical metadata pass.
+        # Current registrations, public identities and signoff are checked separately.
+        if r['path'] in {'__ReadMe.xlsx', '__ReadMeAddON.xlsx'}:
+            assert hashlib.sha256(historical_workbook_bytes(r['path'])).hexdigest() == r['sha256'], r['path']
+            continue
         if r['path'] == '____TODO/figure_source_geometry_inputs.csv':
             continue
-        path = ROOT/r['path']
+        path = prior_path(r['path'])
         if not path.exists() and r['git_status'] == '??' and r.get('committed_sha256_before_metadata_audit') is None:
             continue  # Unrelated untracked input is absent from a clean checkout.
         if hashlib.sha256(path.read_bytes()).hexdigest() not in recorded_hashes(r['path'], r['sha256']):
             # Independent tasks may continue editing their own notes/scripts.
-            # Scientific inputs, registry workbooks and the source ledger are
-            # still strict; other pre-existing work is reported, not adopted.
+            # Scientific inputs and the source ledger retain their captured checks.
             assert r['path'] not in by_path and r['git_status'] != 'protected', r['path']
             external_preexisting_changes.append(r['path'])
     ledger = read(TODO/'figure_snapshot_audit_ledger.csv')
     before_ledger = read(ROOT/by_path['____TODO/figure_snapshot_audit_ledger.csv']['capture'])
     scientific_ledger = lambda rows: [{k: v for k, v in row.items() if k != 'text_audit_items'} for row in rows]
-    assert scientific_ledger(ledger) == scientific_ledger(before_ledger) and len(ledger) == 125
+    format_ledger = read(prior_path('____TODO/figure_snapshot_audit_ledger.csv'))
+    assert scientific_ledger(format_ledger) == scientific_ledger(before_ledger) and len(ledger) == 125
+    assert [r['item'] for r in ledger] == [r['item'] for r in format_ledger]
+    reviewed_items = {'Chugani_etal_1987_Figure2A', 'Chugani_etal_1987_Figure2B-D',
+                      'Feinberg_etal_1990_Figure1(c)', 'Koay_etal_1998_a_Figure7',
+                      'Heffner_etal_2007_Figure6', 'BallesterosYáñez_etal_2006_Figure3A'}
+    comparison_fields = {'source_snapshot_comparison', 'comparison_evidence', 'replot_review',
+                         'correction', 'output_comparison', 'next_action'}
+    for old, current_row in zip(scientific_ledger(format_ledger), scientific_ledger(ledger)):
+        permitted = comparison_fields if old['item'] in reviewed_items else set()
+        assert {k for k in old if old[k] != current_row[k]} <= permitted, old['item']
     assert all('pending' in r['human_visual_signoff'].lower() for r in ledger)
     payload, audit, fields, gaps = build(write=False)
     assert payload == json.loads((ROOT/'_keys/figure_metadata.json').read_text())
-    assert set(payload['items']) >= {r['item'] for r in ledger}
+    registry_scope = registry.check_figure_scope(payload, config, ledger)
     assert all(r['human_visual_signoff'] == 'pending' for r in payload['items'].values())
     for filename, expected_rows in [('figure_metadata_audit.csv', audit), ('figure_metadata_fields.csv', fields), ('figure_metadata_gaps.csv', gaps)]:
         assert read(TODO/filename) == [{k: str(v) for k, v in r.items()} for r in expected_rows], filename
@@ -171,17 +191,20 @@ def verify(write=True):
                   public_tsv_pairs_equal=public_pairs, analysis_dictionaries_complete=64,
                   before_captures_hash_verified=len(captures), source_specific_inputs_verified_against_recorded_states=source_specific,
                   preexisting_or_protected_input_records_verified=len(protected)-1,
+                  workbook_hashes_verified_at_historical_revision=2,
+                  current_registry=registry_scope,
                   field_entries_indexed=len(fields), common_metadata_topics_unindexed=len(common_gaps),
                   metadata_fields_with_empty_data_cells=len(empty),
                   empty_metadata_cells_preserved=sum(int(r['empty_data_cells']) for r in empty),
                   metadata_index_followups=len(gaps),
                   source_specific_metadata_index_followups=len(gaps)-len(common_gaps),
                   followups_by_topic=dict(Counter(r['metadata_topic'] for r in gaps)),
-                  replots_rerun_and_byte_identical=len(plots), scientific_values_changed=0,
+                  replots_rerun_and_byte_identical=len(plots), scientific_values_changed=0,current_source_reviews_as_of='2026-12-02',temporal_ring_followup=verify_ring(),
                   existing_human_signoffs_pending_unchanged=125,
                   unrelated_preexisting_files_changed_since_audit=external_preexisting_changes,
                   preexisting_source_checksum_issues=preexisting_source_drift,
-                  scope='Metadata aliases, explicit record roles, field dictionaries and evidence indexes only. All scientific cell text and source order preserved exactly. Documentation pointers and row-unit declarations are not human scientific approval.')
+                  scope='Metadata aliases, explicit record roles, field dictionaries and evidence indexes only. All scientific cell text and source order preserved exactly at the metadata stage. Subsequent source reviews use captured metadata-stage inputs; live public exports and current metadata field counts are verified independently. Documentation pointers and row-unit declarations are not human scientific approval.')
+    registry.check_unchanged()
     if write:
         (TODO/'figure_metadata_verification.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n')
     return report

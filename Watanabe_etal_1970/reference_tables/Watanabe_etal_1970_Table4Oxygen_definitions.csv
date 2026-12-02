@@ -1,2 +1,2 @@
 Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
-O₂ consumption,Cerebral oxygen consumption — O₂ consumption,,O₂ consumption,see statistic column,primary,cat,Watanabe_etal_1970_Table4Oxygen,Isolated perfused cat brain; before/after blood-flow reduction and separate standard perfusions by EEG functional group,"p. 1575, Table 4; p. 1572, group definitions"
+O₂ consumption,Oxygen consumption of the artificially perfused cat brain.,Perfused brain,O₂ consumption,"Group mean and SD, µmol O₂/g brain/min.",primary,cat,Watanabe_etal_1970_Table4Oxygen,"Four paired before/after cats. Twelve separate standard perfusions grouped by EEG function (3 high, 3 intermediate, 6 low).","p. 1575, Table 4; p. 1572, group definitions"

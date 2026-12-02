@@ -16,9 +16,9 @@ Source the single loader from any working directory:
 source("_tools/dataset_builder/load_dataset_builder.R")
 ```
 
-This resolves its own path regardless of `getwd()`, then sources
-`validate_dataset_item.R`, `audit_dataset_item.R`, and `build_dataset_item.R`
-in dependency order. It also exposes a convenience helper:
+The loader resolves its own path and loads the shared file-selection rules,
+audit, builder and validator. These tools use `readxl` for the registry,
+`stringi` for Unicode filename matching and `fs` for physical file identity.
 
 ```r
 root <- repo_root()   # walks up from getwd() to the __ReadMe.xlsx sentinel
@@ -29,7 +29,7 @@ root <- repo_root()   # walks up from getwd() to the __ReadMe.xlsx sentinel
 ```
 source("_tools/dataset_builder/load_dataset_builder.R")
 
-audit_dataset_item(item_dir)
+audit_dataset_item(item_dir, item_name = item_name)
     ↓
 build_dataset_item(item_dir, item_name, dry_run = TRUE)
     ↓
@@ -39,14 +39,40 @@ build_dataset_item(item_dir, item_name, dry_run = FALSE)
 # it can also be called directly for spot-checks.
 ```
 
+## Pre-build audit
+
+Use `audit_dataset_item(item_dir, item_name = item_name)` to check one item.
+The frozen input can be a conventional `<Item>_snapshot.*` or the file
+specified in the registry’s snapshot-filename column. A declared relative path
+selects that file within the paper folder. A bare filename must be unambiguous.
+The item CSV, frozen input and registered public TSV each have a distinct
+role. Two independent files can contain identical bytes.
+
+The returned `files` table identifies the paths counted as `frozen_source`
+and `analysis_csv`. The `source_status` entry explains a missing or ambiguous
+input, a multiple-file declaration or an input that resolves to an analysis
+output. These checks locate files. Source fidelity, extraction provenance,
+observation level, units and definitions require comparison with the evidence,
+item reader and dictionary.
+
+The existing `audit_dataset_item(item_dir)` call summarizes the paper folder.
+Its counts can combine several items. Alongside registered items, it can
+identify conventional snapshots and top-level item readers with matching CSVs.
+Supply `registry_file` for a registry stored elsewhere. Without a registry,
+a native file under an arbitrary name may require manual identification.
+Local TSVs matching registered public filenames are flagged as possible export
+copies. A declared frozen TSV is recorded as evidence. Other local TSVs are
+listed under `review_tsv` for their role to be checked in the item README.
+
 ## Hard invariants checked (validate_dataset_item)
 
 1. **csv** — analysis CSV exists inside the paper folder
 2. **tsv** — public TSV exists in `__Public/comparative-data/`
 3. **readme** — README.md (or *.README.md) exists inside the paper folder
 4. **definitions** — `reference_tables/*_definitions.csv` exists
-5. **frozen_source** — a `*_snapshot.(csv|xlsx|xls|tsv)` file exists inside the paper
-   folder; born-digital downloads are copy-renamed with bytes untouched, never converted
+5. **frozen_source** — the supplied frozen representation exists as a file
+   distinct from the local CSV and public TSV, including through symbolic and hard links.
+   A born-digital author download can keep its original filename and bytes.
 6. **registry_row** — item is found in `__ReadMe.xlsx` by `Item name` (never row number)
 7. **tsv_name_match** — TSV file name equals `paste0(Item encoded, ".tsv")`
    - includes **no_trailing_underscore** guard: an `Item encoded` ending with `_`
@@ -93,7 +119,8 @@ _skills/build-dataset-item/references/__HOWTO_make_a_snapshot.md
 |------|------|
 | `load_dataset_builder.R` | Entry point — source this |
 | `validate_dataset_item.R` | 7-invariant checker (called by build) |
-| `audit_dataset_item.R` | Pre-build 4-file convention + orphan-TSV scan |
+| `audit_dataset_item.R` | Item preflight and folder file-role inventory |
+| `dataset_item_paths.R` | Registry paths, frozen-input selection and output identity checks |
 | `build_dataset_item.R` | Runs the item build script then calls validate |
 | `render_errata.R` | Errata schema check + renderer: `<Paper>_errata.csv` -> README `## Errata` block + definitions notes (see `ERRATA_CONVENTION.md`) |
 | `ERRATA_CONVENTION.md` | The one-source / three-renderings errata convention |
@@ -122,6 +149,6 @@ _skills/build-dataset-item/references/__HOWTO_make_a_snapshot.md
   using this helper as a migration gate. Some registered items use shared or
   differently named builders; exact-name selection intentionally stops for those
   until an explicit reviewed mapping is available.
-- Public TSVs live in `__Public/comparative-data/`, not inside paper folders.
-  `audit_dataset_item()` flags any `.tsv` found inside a paper folder (other
-  than a `*_snapshot.tsv` frozen source) as an orphan.
+- Public TSVs belong in `__Public/comparative-data/`. Paper folders can also
+  contain native TSV evidence and support tables. Inspect their declared role
+  before moving a file.

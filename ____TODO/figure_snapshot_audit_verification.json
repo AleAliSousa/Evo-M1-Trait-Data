@@ -1,5 +1,5 @@
 {
-  "audit_date": "2026-12-01",
+  "audit_date": "2026-12-02",
   "ledger_rows": 125,
   "status_counts": {
     "complete at extracted precision": 106,
@@ -10,14 +10,14 @@
   "nonreplot_rows": 61,
   "human_signoffs_pending_unchanged": 125,
   "source_review_rows": 53,
-  "geometry_diagnostics": 2060,
+  "geometry_diagnostics": 2075,
   "geometry_diagnostic_results": {
-    "ink support only": 1477,
-    "matched": 564,
+    "ink support only": 1479,
+    "matched": 577,
     "edge within reading tolerance": 18,
     "resolved source omission": 1
   },
-  "hashed_geometry_inputs": 85,
+  "hashed_geometry_inputs": 86,
   "corrected_outputs": {
     "Heffner_etal_2020_Figure3": {
       "rows": 77,
@@ -58,15 +58,15 @@
       "rows": 56,
       "csv_tsv_equal": true,
       "output_diff_records": 102,
-      "csv_sha256": "bdf6b55c60df2dc22ae1eff0c03a221befd2b1e4c41cadacb05bca5eaae1d82a",
-      "tsv_sha256": "6c5dde63583892c5b7cdf98950b6ba320d351f13095694f0235059f8020a6b8f"
+      "csv_sha256": "0d5215e8ac908979ec38f80a801a26cfe904195b6e77cefd30fbd121b4844fa0",
+      "tsv_sha256": "db15041e0421e1aef96817638dda6baf6f1f7fc7b8cb664e05cb70f3b88f78c0"
     },
     "Chugani_etal_1987_Figure2A": {
-      "rows": 101,
+      "rows": 102,
       "csv_tsv_equal": true,
       "output_diff_records": 299,
-      "csv_sha256": "48cea46968301b5897bfeec50e7b217e047da1125d65f0875348c74ca0d036a4",
-      "tsv_sha256": "b4d282f2e6a91e515664bc1256c11aa00a3e233750055c20635ec8b3deb3f397"
+      "csv_sha256": "91ed59a903fa0c3617c1eeeab29d02d181a6b0160bf015f07e7aaf73dc10f0d2",
+      "tsv_sha256": "92716155303ea8c6df7e79d59bac24c202e6535fa336c4497f2088e9c9942806"
     },
     "Chugani_etal_1987_Figure2B-D": {
       "rows": 244,
@@ -79,15 +79,15 @@
       "rows": 6,
       "csv_tsv_equal": true,
       "output_diff_records": 4,
-      "csv_sha256": "97bd0a1d32a5e2d5245f0ce6c1ede36fbd31d3e52d6ca3ce56c223c268897cfa",
-      "tsv_sha256": "b2487a9455dd5e6c99d9d559b829dec0bbe73106d12ae325b8c19bd0e2a3b9f6"
+      "csv_sha256": "c34d2e9bb681e7668b20929f27680d6b66a024bb647daffa5440d6fafda161ec",
+      "tsv_sha256": "696263a5789737229b8342bb8743b6066b40d5593fad86b5c0751705d6f8f3a1"
     },
     "BallesterosYáñez_etal_2006_Figure3A": {
       "rows": 36,
       "csv_tsv_equal": true,
       "output_diff_records": 20,
-      "csv_sha256": "95e43e1920662e3118ccad153f449c0e7597048673a0ba9dfad251cebc8e7447",
-      "tsv_sha256": "8b29b03815129c0f43fc2db79419f01ed92ec371f0083dd80afcfe31092009c8"
+      "csv_sha256": "df17ff5c0ffcff3e4ea6a9c2705747b894ea11d8fa3ecdccc4a416edd35a4966",
+      "tsv_sha256": "095f4a514366426b3176f4a0bd9ca120ee714b04ee8ff280700b58588b8586cc"
     },
     "Heffner_etal_2007_Figure4": {
       "rows": 2,
@@ -100,8 +100,8 @@
       "rows": 70,
       "csv_tsv_equal": true,
       "output_diff_records": 336,
-      "csv_sha256": "5bdada2ff0d5922c928699d97c5e143a6e132e4c7f66d62aa9a75f103527cc32",
-      "tsv_sha256": "358fe1c5f611cf94423ebe46c861f713431b6671341d14fee172ef2533c53145"
+      "csv_sha256": "5e1eb5fd360ef541252b776d552596a6cbe55004c7fae632aaf60b766c218040",
+      "tsv_sha256": "f7c0deeee0cc2b4628c57e50719afee9c48632de5063e1891aa01c9f532fcb0b"
     },
     "Carlo_Stevens_2013_Figure2": {
       "rows": 24,
@@ -114,15 +114,15 @@
       "rows": 69,
       "csv_tsv_equal": true,
       "output_diff_records": 4,
-      "csv_sha256": "187f9a6f769c4ceede09b91dba7f4e33dc65bb8d1172226545ddba730bda2335",
-      "tsv_sha256": "71ea7cf3ceb4cbe91bbb8ab616d48942e646fff4ac8cd6728ba83cd20e72f57e"
+      "csv_sha256": "e2ed8eed6e40f50b5a067f5f60f1d9e110dd7cb173e84f13141025684fcd213c",
+      "tsv_sha256": "2fb8d7e5eceda07ca2d775f228ce10dbcbf3fd15ac7cc3988b6ab91014946070"
     },
     "Koay_etal_1998_a_Figure7": {
       "rows": 58,
       "csv_tsv_equal": true,
       "output_diff_records": 21,
-      "csv_sha256": "5704978f6c2714a4d672ac89e35795a5812f328c13856c02f3eea47f5050a2de",
-      "tsv_sha256": "e8d7930c047f1d0bdaf3cd542db86ccad5be3f8548a5d27e64f541986644698e"
+      "csv_sha256": "7f60ac1cec57e47e719ce829baaaae9a57f0992f6a83788817c3ac023e2ed4bf",
+      "tsv_sha256": "cbe29f535888b091a3ca69c05a6ab7be3fc2306af1b283d57727073e5a876084"
     },
     "Feinberg_etal_1990_Figure1(c)": {
       "rows": 28,
@@ -134,15 +134,16 @@
   },
   "matrix_format": {
     "audit_date": "2026-12-01",
+    "current_source_reviews_as_of": "2026-12-02",
     "registered_analysis_tables": 64,
     "constructed_snapshots": 63,
     "independent_reference_tables": 1,
     "matrices_checked": 128,
-    "rows_across_matrices": 4332,
+    "rows_across_matrices": 4334,
     "public_tsv_pairs_equal": 64,
     "original_local_matrices_cell_exact_at_format_stage": 128,
-    "unchanged_current_matrices_cell_exact": 126,
-    "subsequent_source_update_matrices": 2,
+    "unchanged_current_matrices_cell_exact": 120,
+    "subsequent_source_update_matrices": 8,
     "subsequent_source_update": {
       "audit_date": "2026-12-01",
       "before_rows": 242,
@@ -153,18 +154,57 @@
       "cohort_cells_unrepresented": 45,
       "human_visual_signoff": "pending"
     },
+    "temporal_ring_followup": {
+      "unchanged_prior_rows": 101,
+      "current_rows": 102,
+      "added_patient_unassigned": 1,
+      "distinct_white_basins": 2,
+      "new_basin_native_pixels": 106,
+      "human_visual_signoff": "pending"
+    },
+    "current_registry": {
+      "named_Sheet1_items": 1357,
+      "figure_ledger_items": 125,
+      "registered_figure_ledger_items": 123,
+      "figure_metadata_items": 130,
+      "registered_figure_metadata_items": 127,
+      "registered_export_comparisons": {
+        "missing token": 1,
+        "literal": 126
+      },
+      "historical_figure_registrations_compared_by_field": 127,
+      "reviewed_context_mentions": {
+        "Hevner_WongRiley_1990_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+        "Hevner_WongRiley_1992_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+        "Hevner_etal_1995_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+        "Kennedy_etal_1978_Table": "figure labels interleaved",
+        "Kennedy_etal_1978_Text": "figure labels interleaved",
+        "Schmidt_etal_1984_Text": "Fig. 2 not digitised",
+        "WongRiley_etal_1993_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+        "WongRiley_etal_1993_Text": "no figure is digitisable"
+      },
+      "unregistered_supporting_items": {
+        "Kochiyama_etal_2018_Figure3": "historical panel composite; the A and B panels have separate registrations",
+        "Kowiański_etal_1999_Figure7_morphotypes": "snapshot-only morphotype comparison from Figure 7 and Discussion",
+        "Kuzawa_etal_2014_FigureS1bc": "independent related-source comparison for the 1987 cohort"
+      }
+    },
     "before_captures_hash_verified": 192,
     "missing_tokens_standardized_to_empty": 197,
     "public_exports_preexisting_differences_aligned": 6,
     "human_signoffs_pending_unchanged": 125,
-    "scope": "Header/column layout, row identifiers and explicit missing-token representation only. Scientific cells reconstruct exactly at the frozen format end state. Two Chugani matrices subsequently gained two source-supported infant glyphs, verified independently; all other 126 matrices remain cell-exact. Published tables and source-native author files remain outside the constructed-snapshot migration."
+    "scope": "Header/column layout, row identifiers and explicit missing-token representation only. Scientific cells reconstruct exactly at the frozen format end state. Later source reviews use separately captured earlier matrices, with current headers, dimensions, row IDs and public exports also checked. Published tables and source-native author files remain outside the constructed-snapshot migration."
   },
+  "ballesteros_current_visible_tips": 14,
+  "ballesteros_corrected_source_and_output_cells": 40,
+  "heffner_groundhog_width_deg": 90.2,
+  "heffner_current_provenance_records": 10,
   "remaining11_cases_reviewed": 11,
   "remaining11_cases_resolved": 5,
   "remaining6_cases_revisited": 6,
   "remaining6_newly_resolved": 0,
   "remaining6_source_attempts": 18,
-  "chugani_child_replot_abscissae": 332,
+  "chugani_child_replot_abscissae": 333,
   "ARO_followup_cases": 6,
   "ARO_followup_retrievals": 37,
   "ARO_followup_historical_input_hashes_verified": 12,
@@ -197,13 +237,28 @@
     "cohort_cells_unrepresented": 45,
     "human_visual_signoff": "pending"
   },
+  "temporal_ring_followup": {
+    "unchanged_prior_rows": 101,
+    "current_rows": 102,
+    "added_patient_unassigned": 1,
+    "distinct_white_basins": 2,
+    "new_basin_native_pixels": 106,
+    "human_visual_signoff": "pending"
+  },
   "supplement_followup": {
     "review_date": "2026-12-01",
+    "current_source_reviews_as_of": "2026-12-02",
+    "current_companion_mean_checks": 18,
+    "current_companion_cap_checks": 7,
+    "current_max_absolute_mean_difference": 0.533333333333333,
     "cases_revisited": 6,
     "whole_cases_resolved": 0,
-    "unchanged_scientific_and_registry_hashes": 20,
+    "historical_scientific_and_registry_hashes_verified": 20,
     "source_cells": 90,
     "source_sholl_counts": 540,
+    "frozen_workbook": "BenavidesPiccione_etal_2006_Supplementary_Data.zip!bhj041supptab1.xls",
+    "frozen_workbook_sha256": "3d9ae84e61bf0d92a21f15143c90fc84602aa3b46cb1af716431c36e4b392ec8",
+    "loose_workbook_matches_frozen_source": false,
     "source_summary_means_reproduced": 18,
     "existing_3d_mean_comparisons": 18,
     "max_absolute_mean_difference": 0.533333333333333,
@@ -235,5 +290,5 @@
   },
   "Ballesteros_thesis_OCLC": "1025299143",
   "Ballesteros_thesis_holdings": 2,
-  "scope": "Recovered Benavides-Piccione author supplement and verified90-cell/540-count source with18 mean and7 existing-cap comparisons; no original measurements or uncertainty labels changed in the supplement pass. Prior B/C and format stages preserved as frozen evidence. Subsequently recovered two native infant B rings and shifted five provisional slots; all 242 earlier measurements preserved. Current B-D 244 rows; 45 total cohort cells unrepresented. Related thesis/companion sources reviewed without importing unverified uncertainty. All six whole cases remain partial and all 125 human signoffs pending."
+  "scope": "The December 2026 source review recovered one unassigned Chugani temporal ring and preserved 101 earlier A records. B–D retains 244 glyphs. The four panels have 45 unassigned synthetic slots, one additional measured glyph without a slot and a 44-row difference from the cohort ceiling. Feinberg has 28 separable centres; the same-cohort count difference falls in the combined infant/toddler interval. Ballesteros retains 36 rows with 12 revised stroke readings and 14 visible cap tips; 58 directions and the uncertainty statistic remain unresolved. The contemporary 3D companion still reproduces all 18 author means. Koay labels 24 and 32 have separately resolved disc centres and provisional label assignments. Groundhog width 90.2 degrees is traced to the Bath compilation; its primary numerical measurement remains unverified. Earlier supplement, Wayback and formatting stages are checked against captured inputs. All six cases remain partial and all 125 human signoffs are pending."
 }

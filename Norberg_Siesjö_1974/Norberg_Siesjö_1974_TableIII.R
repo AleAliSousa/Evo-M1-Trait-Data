@@ -13,26 +13,46 @@ script <- normalizePath(script, mustWork = TRUE)
 folder <- dirname(script)
 root <- dirname(folder)
 item_name <- tools::file_path_sans_ext(basename(script))
-s <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")), check.names=FALSE,
-              colClasses="character", na.strings=NULL, fileEncoding="UTF-8")
-observations <- list()
-emit <- function(i, j, species, condition, measure, value, unit, statistic,
-                 error=NA_real_, error_type="", n=NA_integer_, state="", ref="") {
-  observations[[length(observations)+1L]] <<- data.frame(
-    Species_as_printed=species, condition=condition, measure=measure,
-    value=as.numeric(value), state=state, unit=unit, statistic=statistic,
-    uncertainty=as.numeric(error), uncertainty_type=error_type, n=as.integer(n),
-    source_record=i, source_column=names(s)[j], as_printed=s[i,j], ref_key=ref,
-    data_role=if (i == 1) "previously reported group" else "primary", stringsAsFactors=FALSE)
-}
-numeric_cell <- function(x) as.numeric(gsub("[,*†‡±]", "", x))
+# The snapshot is a rectangular printed grid, including its caption, headers and notes.
+s <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")), header = FALSE,
+                     colClasses = "character", na.strings = NULL, fileEncoding = "UTF-8")
 
-for (i in seq_len(nrow(s))) for (j in 4:6) {
-  z <- strsplit(s[i,j], " ± ", fixed=TRUE)[[1]]
-  emit(i, j, "rats", paste(s[i,1], s[i,2]), c("Arteriovenous O₂ difference","CBF","CMRO₂")[j-3], numeric_cell(z[1]), c("vol %","mL/100 g/min","mL O₂/100 g/min")[j-3], "group mean", z[2], "SEM", s[i,3], ref=if (i == 1) "Eklof1973" else "")
-}
-final.dataframe <- do.call(rbind, observations)
-final.dataframe$Species <- "Rattus norvegicus"
+rows <- which(grepl("\nn = [0-9]+$", s[[1]]))
+groups <- sub("\n.*", "", s[[1]][rows])
+stopifnot(identical(groups, c("I", "II", "III")))
+# The three group descriptions are in the order given in the caption.
+caption_groups <- sub(".*normocapnic ", "", s[[1]][1])
+caption_groups <- sub(" rats\\..*", "", caption_groups)
+group_labels <- strsplit(caption_groups, ", | and ")[[1]]
+stopifnot(all(endsWith(group_labels, paste0("(", groups, ")"))))
+group_labels <- sub(" \\(.*", "", group_labels)
+record <- rep(rows, each = 3L)
+cols <- rep(2:4, times = length(rows))
+cells <- as.matrix(s)[cbind(record, cols)]
+limits <- strsplit(cells, "±", fixed = TRUE)
+stopifnot(all(lengths(limits) == 2L))
+central <- vapply(limits, `[[`, "", 1L)
+primary <- rep(groups != "I", each = 3L)
+final.dataframe <- data.frame(
+  Species_as_printed = "rats",
+  condition = rep(paste(groups, group_labels), each = 3L),
+  measure = rep(c("Arteriovenous O₂ difference", "CBF", "CMRO₂"), times = length(rows)),
+  value = as.numeric(gsub("*", "", central, fixed = TRUE)), state = "normocapnia",
+  unit = rep(c("vol %", "mL/100 g/min", "mL O₂/100 g/min"), times = length(rows)),
+  statistic = "group mean", uncertainty = as.numeric(vapply(limits, `[[`, "", 2L)),
+  uncertainty_type = "SEM", n = as.integer(sub(".*\nn = ", "", s[[1]][record])),
+  source_record = record, source_column = gsub("\n", " / ", as.character(s[2, cols])),
+  as_printed = cells, ref_key = ifelse(primary, "", "Eklof1973"),
+  data_role = ifelse(primary, "primary", "previously reported group"),
+  Species = "Rattus norvegicus", source_column_number = cols,
+  study_group = rep(paste("Norberg & Siesjö 1974 group", groups), each = 3L),
+  n_basis = "rats", primary_source_locator = ifelse(primary,
+    "Norberg & Siesjö 1974, Table III, p. 159",
+    "Eklöf et al. 1973, Table I, p. 588, Normocapnic"),
+  significance = ifelse(endsWith(central, "**"), "p < 0.01 vs group I",
+    ifelse(endsWith(central, "*"), "p < 0.05 vs group I", "")), stringsAsFactors = FALSE
+)
+stopifnot(!anyNA(final.dataframe$value), !anyNA(final.dataframe$n))
 registry <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet="Sheet1",
                               col_types="text", .name_repair="minimal")
 matches <- which(stringi::stri_trans_nfc(registry[["Item name"]]) == stringi::stri_trans_nfc(item_name))

@@ -1,0 +1,13 @@
+{
+  "article": "Goyal et al. (2014), Aerobic glycolysis in the human brain is associated with development and neotenous gene expression",
+  "article_url": "https://doi.org/10.1016/j.cmet.2013.11.020",
+  "publisher_table_url": "https://ars.els-cdn.com/content/image/1-s2.0-S1550413113004919-mmc2.xlsx",
+  "publisher_table_sha256": "4a1209ca3c32bbca25b05e4a1e52dbe330c6d698131c70f9c25626c8f317683a",
+  "publisher_supplement_notes_url": "https://ars.els-cdn.com/content/image/1-s2.0-S1550413113004919-mmc1.pdf",
+  "publisher_supplement_notes_sha256": "7567a99106b8af6c143912464a483622e9655f13a11960e8a78ea6b53512c681",
+  "review_date": "2026-12-02",
+  "review": "Workbook Table S1 has 184 rows including title and headers, 12 columns. Mean age, raw and normalized metabolic and flow outcomes are tabulated. No named cortical or subcortical region, patient identifier, or per-row Chugani study identifier. Companion PDF Table S1 description states that 15 studies were summarized by age from published charts and tables. This source cannot identify a missing individual from either original figure.",
+  "source_archive": "Goyal_etal_2014_TableS1_source.zip",
+  "publisher_table_member": "1-s2.0-S1550413113004919-mmc2.xlsx",
+  "publisher_supplement_notes_member": "1-s2.0-S1550413113004919-mmc1.pdf"
+}

@@ -312,7 +312,7 @@ def main():
     AUDITED_INPUTS.add(asset.resolve())
     a=np.array(Image.open(asset).convert('L'))
     assert a.shape==(1683,969)
-    assert len(caps)==11
+    assert len(caps)==12
     for c in caps:
         area=c['series_as_snapshot'].rsplit('_',1)[0].replace('V2L_TeA','V2L/TeA')
         dim=c['series_as_snapshot'].rsplit('_',1)[1][0]+'-D'
@@ -326,6 +326,21 @@ def main():
             assert r['uncertainty_type_as_published']=='unspecified'
             ink_point(item,c['distance_um']+'um',side+' cap',a,float(c['publisher_image_x_px']),y,
                       'Individually reviewed cap-stroke center in larger publisher source; calibration agrees with frozen reference. Ink proximity alone does not identify a cap.')
+
+    # Original connector strokes and exposed marker vertices disambiguate these series.
+    readings = table(folder/'reference_tables/Figure3A_native_stroke_readings.csv')
+    assert len(readings)==13 and sum(r['measurement']=='mean' for r in readings)==12
+    for stroke in readings:
+        series, radius = stroke['series_as_snapshot'], int(stroke['distance_um'])
+        cap = stroke['measurement'] == 'lower_endpoint'
+        area, dimension = series.rsplit('_', 1)
+        observation = next(r for r in built if r['area_as_published'] == area.replace('V2L_TeA','V2L/TeA')
+                           and r['analysis_dimension'] == dimension[0]+'-D' and int(r['distance_from_soma_um']) == radius)
+        column = 'source_uncertainty_lower_endpoint_approx' if cap else 'sholl_intersections_mean_approx'
+        value = round((419.5-float(stroke['source_y_px']))*30/(419.5-62.5), 1)
+        assert value == float(stroke['intersections_approx']) == float(observation[column]), (series,radius)
+        record(item, f'{series}, {radius} um', stroke['measurement']+' calibrated from native stroke',
+               0, 'intersections', 'matched', stroke['source_evidence'])
 
     # Reviewed original Kaskan vector objects replace the coarse raster capture.
     item='Kaskan_etal_2005_Figure3'

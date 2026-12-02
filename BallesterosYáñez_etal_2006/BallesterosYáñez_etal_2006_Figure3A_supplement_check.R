@@ -6,7 +6,16 @@ folder <- dirname(normalizePath(sub('^--file=', '', a)))
 ref <- file.path(folder,'reference_tables')
 item <- 'BallesterosYáñez_etal_2006_Figure3A'
 suppressPackageStartupMessages(library(readxl))
-raw <- suppressMessages(read_excel(file.path(ref,'BenavidesPiccione_etal_2006_bhj041supptab1.xls'),
+prefix <- 'BenavidesPiccione_etal_2006_'
+member <- 'bhj041supptab1.xls'
+archive <- file.path(ref, paste0(prefix, 'Supplementary_Data.zip'))
+workbook <- utils::unzip(archive, files=member, exdir=tempdir())
+manifest <- jsonlite::fromJSON(file.path(ref, paste0(prefix, 'supplement_source.json')))
+manifest_entry <- endsWith(names(manifest$source_files), paste0('/', prefix, member))
+stopifnot(sum(manifest_entry)==1L)
+expected <- manifest$source_files[manifest_entry][[1L]]$sha256
+stopifnot(identical(digest::digest(workbook, algo='sha256', file=TRUE), expected))
+raw <- suppressMessages(read_excel(workbook,
                                    sheet='Hoja1', col_types='list', .name_repair='unique'))
 # Readxl list cells preserve numeric/text source cell types, including the repeated header.
 cell_value <- function(x) if (length(x)==0L) NA else x[[1L]]

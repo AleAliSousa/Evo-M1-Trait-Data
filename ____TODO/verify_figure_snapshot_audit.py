@@ -16,13 +16,15 @@ from collections import Counter
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"_helpers"))
 from figure_matrix_format import legacy_text, schema_for
+from figure_source_review_history import CAPTURES, prior_legacy_path, prior_path, verify_recorded_edits
+from verify_figure_temporal_ring import verify as verify_ring
 from verify_figure_matrix_format import verify as verify_matrix_format
 from verify_figure_infant_followup import historical_format_text, verify as verify_infant, CAP as INFANT_CAP
 
 from verify_figure_wayback_followup import verify as verify_wayback
 from verify_figure_supplement_followup import verify as verify_supplement
 
-from openpyxl import load_workbook
+from figure_live_registry import FigureRegistry
 
 ROOT=Path(__file__).resolve().parent.parent
 TODO=ROOT/'____TODO'
@@ -36,13 +38,14 @@ def csv_rows(path,delimiter=','):
 
 
 def main():
+    registry = FigureRegistry()
     # Earlier unchanged-input assertions refer to earlier passes. Preserve their
     # exact captured bytes when a later, explicitly audited correction supersedes them.
     format_captures={r['path']:r for r in csv_rows(TODO/'figure_format_before_inputs.csv')}
     def before_format_hash(path):
         r=format_captures.get(path)
         if r is None:
-            return hashlib.sha256((ROOT/path).read_bytes()).hexdigest()
+            return hashlib.sha256(prior_path(path).read_bytes()).hexdigest()
         capture=ROOT/r['capture']
         assert hashlib.sha256(capture.read_bytes()).hexdigest()==r['sha256'],path
         # Require every old cell, header and row position to survive the layout adapter.
@@ -103,15 +106,12 @@ def main():
         assert {r['item'] for r in csv_rows(TODO/filename)}=={r['item'] for r in ledger if r['replot_script']}
 
     # Parse the real registry, rather than guessing encoded DOI filenames.
-    wb=load_workbook(ROOT/'__ReadMe.xlsx',read_only=True,data_only=True)
-    ws=wb['Sheet1'];values=ws.iter_rows(values_only=True);headers=next(values)
-    name_col=headers.index('Item name');code_col=headers.index('Item encoded')
-    codes={r[name_col]:r[code_col] for r in values if r[name_col]}
+    codes={item: row['Item encoded'] for item, row in registry.rows.items()}
     built={}
     for item,n in [('Heffner_etal_2020_Figure3',77),('Shultz_Dunbar_2010_Figure1',63),
                    ('Norlén_etal_2019_Figure1',91),('Wu_etal_2000_Figure21',20),
                    ('Buchanan_Johnson_2011_ResultsText',26),('Kaskan_etal_2005_Figure3',56),
-                   ('Chugani_etal_1987_Figure2A',101),('Chugani_etal_1987_Figure2B-D',244),
+                   ('Chugani_etal_1987_Figure2A',102),('Chugani_etal_1987_Figure2B-D',244),
                    ('Heffner_etal_2007_Figure6',6),('BallesterosYáñez_etal_2006_Figure3A',36),
                    ('Heffner_etal_2007_Figure4',2),('Heffner_etal_2003_Figure5',70),
                    ('Carlo_Stevens_2013_Figure2',24),('Koay_etal_1998_a_Figure6',69),
@@ -139,12 +139,19 @@ def main():
     labels={r['label_as_printed']:r['marker_id'] for r in assignment}
     assert all(labels[k]==v for k,v in {'Alpaca':'m069','Pig':'m068','Reindeer':'m070'}.items())
     assert 'PigReindeer' not in labels
-    ballesteros=csv_rows(ROOT/'BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.csv')
+    ballesteros=csv_rows(prior_legacy_path('BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.csv'))
     caps=[r for r in ballesteros if r['source_uncertainty_upper_endpoint_approx'] and r['source_uncertainty_lower_endpoint_approx']]
     assert len(caps)==2
     assert [(float(r['source_uncertainty_lower_endpoint_approx']),float(r['source_uncertainty_upper_endpoint_approx'])) for r in caps]==[(25.8,27.6),(22.4,24.2)]
     assert sum(bool(r['source_uncertainty_upper_endpoint_approx'])+bool(r['source_uncertainty_lower_endpoint_approx']) for r in ballesteros)==13
     assert sum(bool(r['source_uncertainty_upper_endpoint_approx'] or r['source_uncertainty_lower_endpoint_approx']) for r in ballesteros)==11
+    current_b=csv_rows(ROOT/'BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.csv')
+    ends = ['source_uncertainty_lower_endpoint_approx','source_uncertainty_upper_endpoint_approx']
+    nends = [sum(bool(r[k]) for k in ends) for r in current_b]
+    assert len(current_b)==36 and Counter(nends)=={0:24,1:10,2:2} and sum(nends)==14
+    assert all(r['uncertainty_type_as_published']=='unspecified' for r in current_b)
+    reported_stroke_edits=verify_recorded_edits(CAPTURES/'ballesteros_strokes_2026-12-02/changed_cells.csv')
+    assert reported_stroke_edits==40
     buchanan=csv_rows(ROOT/'Buchanan_Johnson_2011/Buchanan_Johnson_2011_ResultsText_snapshot.csv')
     assert next(r for r in buchanan if r['scientific_name_as_figure']=='Ailurus fulgens')['superior_triangular_claustral_expansion_observed']==''
     kaskan=csv_rows(ROOT/'Kaskan_etal_2005/Kaskan_etal_2005_Figure3_snapshot.csv')
@@ -182,8 +189,8 @@ def main():
             else:
                 assert float(r['replot_x'])==float(d['age_years_from_abscissa'])
                 child_abscissae+=1
-    assert child_abscissae==332
-    directions=csv_rows(ROOT/'BallesterosYáñez_etal_2006/reference_tables/BallesterosYáñez_etal_2006_Figure3A_sixgap_endpoint_coverage.csv')
+    assert child_abscissae==333
+    directions=csv_rows(prior_path('BallesterosYáñez_etal_2006/reference_tables/BallesterosYáñez_etal_2006_Figure3A_sixgap_endpoint_coverage.csv'))
     assert len(directions)==72 and sum(bool(r['source_tip_y_px']) for r in directions)==13
     assert all(r['human_visual_signoff']=='pending' for r in directions)
     aro_followup=csv_rows(TODO/'figure_ARO_and_source_leads_2026-11-30.csv')
@@ -342,13 +349,24 @@ def main():
     assert len({r['candidate_1987_point_ids'] for r in proximity})==47
     archive=json.loads((ROOT/'Heffner_etal_2007/reference_tables/Heffner_etal_2007_Figure6_ARO_archive_limit_evidence.json').read_text())
     assert len(archive)==2 and all(r['year']==1992 and not r['abstract_body_present'] for r in archive)
-    trail=csv_rows(ROOT/'Heffner_etal_2007/reference_tables/Heffner_etal_2007_Figure6_ARO_source_trail.csv')
+    trail=csv_rows(prior_path(ROOT/'Heffner_etal_2007/reference_tables/Heffner_etal_2007_Figure6_ARO_source_trail.csv'))
     assert len(trail)==6 and all(r['historical_90_2_verified']=='no' and r['human_visual_signoff']=='pending' for r in trail)
     retinal=csv_rows(ROOT/'Heffner_etal_2007/Heffner_etal_2007_Figure4.csv')
     assert [float(r['area_ge75pct_maxdensity_mm2']) for r in retinal]==[.439,.289]
     assert [int(r['n_fbv75_components']) for r in retinal]==[2,1]
     coverage=csv_rows(ROOT/'Chugani_etal_1987/reference_tables/Chugani_etal_1987_Figure2_source_slot_coverage.csv')
     assert len(coverage)==390 and sum(r['source_glyph_status']=='unresolved source glyph' for r in coverage)==45
+    live_trail = csv_rows(ROOT/'Heffner_etal_2007/reference_tables/Heffner_etal_2007_Figure6_ARO_source_trail.csv')
+    assert len(live_trail)==10 and all(r['human_visual_signoff']=='pending' for r in live_trail)
+    heffner_rel = 'Heffner_etal_2007/Heffner_etal_2007_Figure6.csv'
+    original_heffner = csv_rows(prior_path(heffner_rel))
+    current_heffner = csv_rows(ROOT/heffner_rel)
+    assert len(original_heffner)==len(current_heffner)==6
+    for earlier, current in zip(original_heffner, current_heffner):
+        changed = {k for k in earlier if earlier[k]!=current[k]}
+        assert changed==({'source'} if current['binomial']=='Marmota monax' else set())
+    groundhog = next(r for r in current_heffner if r['binomial']=='Marmota monax')
+    assert float(groundhog['field_of_best_vision_width_deg'])==90.2
     table1={r['patient_id']:r['age_as_printed'] for r in csv_rows(ROOT/'Chugani_etal_1987/Chugani_etal_1987_Table1.csv')}
     assert len(table1)==29 and table1['P22']=='8.5 years' and table1['P29']=='15.1 years'
     for r in coverage:
@@ -397,14 +415,14 @@ def main():
     inputs=csv_rows(TODO/'figure_source_geometry_inputs.csv')
     for r in inputs:
         assert hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest()==r['sha256'],r['path']
-    # The registry workbooks, including their human signoff fields, were not edited.
-    assert subprocess.run(['git','diff','--quiet','--','__ReadMe.xlsx','__ReadMeAddON.xlsx'],cwd=ROOT).returncode==0
     matrix_format=verify_matrix_format()
-    report={'audit_date':'2026-12-01','ledger_rows':len(ledger),'status_counts':dict(status),
+    report={'audit_date':'2026-12-02','ledger_rows':len(ledger),'status_counts':dict(status),
             'replot_pairs':replots,'nonreplot_rows':len(nonreplot),'human_signoffs_pending_unchanged':125,
             'source_review_rows':len(review),'geometry_diagnostics':len(geometry),
             'geometry_diagnostic_results':dict(Counter(r['result'] for r in geometry)),
             'hashed_geometry_inputs':len(inputs),'corrected_outputs':built,'matrix_format':matrix_format,
+            'ballesteros_current_visible_tips':sum(nends),'ballesteros_corrected_source_and_output_cells':reported_stroke_edits,
+            'heffner_groundhog_width_deg':90.2,'heffner_current_provenance_records':len(live_trail),
             'remaining11_cases_reviewed':11,'remaining11_cases_resolved':5,
             'remaining6_cases_revisited':len(six),'remaining6_newly_resolved':0,
             'remaining6_source_attempts':len(source_attempts),'chugani_child_replot_abscissae':child_abscissae,
@@ -423,11 +441,18 @@ def main():
             'BC_new_native_glyphs':len(bc_added),'BC_existing_assignment_rows_updated':len(bc_updates),
             'BC_existing_measurements_preserved':232,'BC_updated_output_cells':len(exact_diff),
             'BC_coverage_age_labels_corrected':len(age_fixes),'BC_total_cohort_cells_unrepresented_at_BC_stage':47,
-            'infant_followup':verify_infant(),
+            'infant_followup':verify_infant(write=False),'temporal_ring_followup':verify_ring(),
             'supplement_followup':verify_supplement(),
             'wayback_followup':verify_wayback(),
             'Ballesteros_thesis_OCLC':thesis['oclc'],'Ballesteros_thesis_holdings':len(thesis['holdings_observed']),
-            'scope':'Recovered Benavides-Piccione author supplement and verified90-cell/540-count source with18 mean and7 existing-cap comparisons; no original measurements or uncertainty labels changed in the supplement pass. Prior B/C and format stages preserved as frozen evidence. Subsequently recovered two native infant B rings and shifted five provisional slots; all 242 earlier measurements preserved. Current B-D 244 rows; 45 total cohort cells unrepresented. Related thesis/companion sources reviewed without importing unverified uncertainty. All six whole cases remain partial and all 125 human signoffs pending.'}
+            'scope': ('The December 2026 source review recovered one unassigned Chugani temporal ring and preserved 101 earlier A records. '
+                      'B–D retains 244 glyphs. The four panels have 45 unassigned synthetic slots, one additional measured glyph without a slot and a 44-row difference from the cohort ceiling. '
+                      'Feinberg has 28 separable centres; the same-cohort count difference falls in the combined infant/toddler interval. '
+                      'Ballesteros retains 36 rows with 12 revised stroke readings and 14 visible cap tips; 58 directions and the uncertainty statistic remain unresolved. '
+                      'The contemporary 3D companion still reproduces all 18 author means. Koay labels 24 and 32 have separately resolved disc centres and provisional label assignments. '
+                      'Groundhog width 90.2 degrees is traced to the Bath compilation; its primary numerical measurement remains unverified. '
+                      'Earlier supplement, Wayback and formatting stages are checked against captured inputs. All six cases remain partial and all 125 human signoffs are pending.')}
+    registry.check_unchanged()
     (TODO/'figure_snapshot_audit_verification.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n')
     print(json.dumps({k:v for k,v in report.items() if k!='corrected_outputs'},indent=2,ensure_ascii=False))
 

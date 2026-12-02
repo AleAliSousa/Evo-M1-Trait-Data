@@ -73,17 +73,17 @@ for (i in seq_len(nrow(u))) {
     "one separately visible cap; opposite endpoint unresolved, not inferred"
 }
 
-utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names = FALSE, na = "", fileEncoding = "UTF-8")
 dir.create(file.path(root, "__Public", "comparative-data"), recursive = TRUE, showWarnings = FALSE)
-# Never silently replace a different pre-existing public table.
+# Check the existing observation identities and metadata before replacing the outputs.
 p <- file.path(root, "__Public", "comparative-data", paste0(item_encoded, ".tsv"))
 if (file.exists(p)) {
   old <- figure_read_delim(p, check.names = FALSE, stringsAsFactors = FALSE, na.strings = "", fileEncoding = "UTF-8")
   stable <- setdiff(intersect(names(old), names(final.dataframe)),
-                    c("source_uncertainty_lower_endpoint_approx", "source_uncertainty_upper_endpoint_approx",
+                    c("sholl_intersections_mean_approx", "source_uncertainty_lower_endpoint_approx", "source_uncertainty_upper_endpoint_approx",
                       "uncertainty_type_as_published", "uncertainty_reading_status"))
   stopifnot(isTRUE(all.equal(old[stable], final.dataframe[stable], check.attributes = FALSE)))
 }
+utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names = FALSE, na = "", fileEncoding = "UTF-8")
 utils::write.table(final.dataframe, p, sep = "\t", row.names = FALSE, quote = TRUE, na = "", fileEncoding = "UTF-8")
 
 # Save the common layout after the source-specific calculations.

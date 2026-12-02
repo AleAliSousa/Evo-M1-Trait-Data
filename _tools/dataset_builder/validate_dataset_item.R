@@ -16,7 +16,7 @@ validate_dataset_item <- function(
     tsv_file,
     readme_file,
     definitions_file,
-    frozen_source_file = NULL,   ## *_snapshot.(csv|xlsx|xls|tsv) path
+    frozen_source_file = NULL,   ## independently stored frozen representation
     registry          = NULL,    ## data.frame already read from __ReadMe.xlsx
     item_name         = NULL,    ## character — looked up by name, never row number
     item_encoded      = NULL,    ## character — expected TSV stem; also guards trailing _
@@ -29,14 +29,14 @@ validate_dataset_item <- function(
 
   ## ---- invariant 5: frozen source exists ------------------------------------
   check_frozen <- if (.scalar(frozen_source_file)) {
-    .exists(frozen_source_file)
+    file_test("-f", frozen_source_file) && !.dataset_is_output(frozen_source_file, c(csv_file, tsv_file))
   } else {
     NA   ## not supplied — skip
   }
 
   ## ---- invariant 6: registry row found by Item name -------------------------
   check_registry_row <- if (!is.null(registry) && .scalar(item_name)) {
-    nrow(registry[registry[["Item name"]] == item_name, , drop = FALSE]) > 0L
+    any(.dataset_key(registry[["Item name"]]) == .dataset_key(item_name), na.rm = TRUE)
   } else {
     NA
   }

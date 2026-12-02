@@ -26,8 +26,8 @@ local({
 ## EVERY VALUE IS DIGITISED FROM THE FIGURE (value_origin = digitised_from_figure):
 ## the numbers appear nowhere in print. The digitisation is this repo's own, made by
 ## Koay_etal_1998_a_Figure7_extract_snapshot.py from a 300 dpi render of the page and
-## frozen as Koay_etal_1998_a_Figure7_snapshot.csv. 54 of the 58 points resolve to a
-## distinct marker; 4 share a merged blob with a neighbour (see shared_marker_with).
+## frozen as Koay_etal_1998_a_Figure7_snapshot.csv. The two-disc source check
+## retains provisional label assignments for 24 and 32 in each row's note.
 ## An older Bath-team digitisation of the same figure reads the low-frequency axis
 ## low for 57 of the 58 points, by up to 24% (median +8.5% here; one point reads
 ## 2.9% high). The high-frequency axis agrees to within 2.8%. See the README for the

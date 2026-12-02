@@ -2,7 +2,7 @@
 
 A guide for research apprentices **and** for Claude/AI assistants working in this dataset.
 It picks up where **`__HOWTO_make_a_snapshot.md`** leaves off (that one covers only the
-snapshot) and carries a single paper's table all the way to the shared database and the
+snapshot) and carries one dataset item all the way to the shared database and the
 cross-paper merge. The terse 11-step list on the `Pipeline` sheet of `__ReadMe.xlsx` is the
 ancestor of this document; this is the expanded, authoritative version.
 
@@ -11,41 +11,31 @@ ancestor of this document; this is the expanded, authoritative version.
 ## 0. The pipeline at a glance
 
 ```
-Source (PDF / journal Excel / Adobe export)
-  → frozen source   faithful copy that cleaning is reproducible from:
-                      digital-native → the untouched download itself: copy-renamed to ..._snapshot.<ext>,
-                                       or (public, non-paywalled data only) kept under its own name,
-                                       listed in __ReadMe.xlsx, read by the .R
-                      printed/scanned → a hand-verified ..._snapshot.xlsx | .csv
-  → reformat (R)    clean + type + convert units               (..._Table<N>.R)
-      + table check  same script: sums re-added and compared with the printed totals (§7a)
-  → analysis CSV    one tidy row per species (or individual)   (..._Table<N>.csv)
-  → public TSV      DOI/PMID-named, in __Public/comparative-data/   ← REQUIRED either way
-  → comparison      QA: frozen source ↔ curated data, 0 mismatches  (comparison/..._compare_to_*.R)
-  → definitions     data dictionary, one row per variable      (reference_tables/..._definitions.csv)
-  → README          source, steps, checks                      (..._Table<N>.README.md)
-  → merge           added to __merging_volumes / a cell-count merge chosen by counting method (if PRIMARY)
+Source            printed table, digital file, specified figure or passage(s)
+  → frozen input  source-layout table, untouched download, figure extraction or located claims
+  → item reader   <Item>.R reads the frozen input, reshapes and documents conversions
+  → analysis CSV  <Paper>/<Item>.csv
+  → public TSV    __Public/comparative-data/<Item encoded>.tsv
 ```
 
-## The two outputs have different jobs
+The item README identifies the source location, the frozen input and
+what the reader changes. Definitions in `reference_tables/` explain the fields
+and units. Record relevant checks and omissions alongside the item.
 
-**Snapshot = published-table view for human audit. CSV/TSV = analysis view for
-software.** The snapshot keeps the published organisation closely enough for a
-side-by-side comparison: headings, subheadings, row order, column order, original
-units, footnotes, and meaningful blanks. It need not reproduce every font, border,
-or difficult symbol exactly. The analysis CSV/TSV removes presentation formatting
-and reshapes or enriches the values as needed for R, Python, SPSS, or another
-analysis program. Every transformation between the two belongs in the R script.
+## Snapshot and analysis representations
 
-**One golden rule (inherited from the snapshot guide):** freeze the source *before* any cleaning;
-every change after that happens in the `.R` script, never silently in the frozen copy. What counts as
-the frozen copy depends on the source: for a **digital-native** source (a journal-supplied CSV/XLSX)
-the untouched download *is* the frozen copy — keep it verbatim, and either copy-rename it to
-`<Item name>_snapshot.<ext>` or, with no snapshot, list its filename in `__ReadMe.xlsx` and have the
-`.R` read it (allowed only when the data are publicly available at a URL without a paywall); only a
-**printed/scanned** source must have a separate hand-made `_snapshot` (see §0a invariant 1 and §2).
-**The public TSV (invariant 2) is required either way** — it is what gets databased, merged, and read
-by the Shiny app, and it does not depend on whether a snapshot exists.
+The snapshot preserves the provenance needed to audit the extraction. For a
+table, compare cells and headings with the publication or use the untouched
+digital file. For a figure, retain the panel, series, source scales and extracted
+values and check the replot. For prose, retain the wording, qualifiers and
+location of each contributing passage. [Snapshot guide](__HOWTO_make_a_snapshot.md)
+
+The CSV and public TSV represent the observations for analysis. State what a row
+represents and identify the measurement, units, relevant specimen or group,
+and meaning of any reported uncertainty. Include fields that distinguish
+observations in the data, and give stable keys for definitions or lookups kept
+separately. The reader may change shape or units and add analytical metadata.
+Keep each observation traceable to its source record or records.
 
 ---
 
@@ -62,14 +52,14 @@ the curator's judgement and the shape of the source table.
 **Hard invariants (must hold — the merge/registry/catalog break otherwise):**
 
 1. A **frozen source exists** and all cleaning is reproducible from it (golden rule). This is
-   satisfied one of two ways depending on the source:
+   satisfied according to the form of the published evidence:
    - **Digital-native source** (a journal-supplied CSV/XLSX/TSV you can download and script directly):
      the **untouched download itself is the frozen copy** — keep it in the folder verbatim and never
      edit, open-and-resave or convert it; a re-save can introduce drift (type coercion, re-encoding).
-     A `_snapshot` is **not always needed** here. Use one of two forms:
+     The frozen file may have either name:
      - **(a) Snapshot copy** — copy-rename the download to `<Item name>_snapshot.<original ext>`,
        bytes untouched; the `.R` reads the snapshot.
-     - **(b) No snapshot** — keep the download under its original filename. Then all three of these
+     - **(b) Original filename** — keep the download under its original filename. Then all three of these
        are required:
        1. **the data used to make the CSV/TSV are publicly available at a URL without a paywall** —
           if the download is paywalled or otherwise not publicly retrievable, use form (a). Give the
@@ -82,17 +72,14 @@ the curator's judgement and the shape of the source table.
 
        Name the file as the source in the README too.
 
-     A digital-native item with neither a `_snapshot` nor a public, registry-listed download that its
-     `.R` reads has no frozen source and fails this invariant. Tool-layer note: `audit_dataset_item()` and
-     `build_dataset_item()` find the frozen source only by the `_snapshot` suffix, so under form (b)
-     the audit reports the snapshot as MISSING and the `frozen_source` invariant is skipped — confirm
-     the registry entry and the `.R` read by hand.
-   - **Printed / scanned / OCR / Adobe-export source** (the source is a *picture* of the table, not
-     the data): a **`_snapshot` is required** — the hand-verified faithful capture is the only frozen,
-     auditable copy, and it may be hand-made or built by an `*_extract.R`/scrape saved as a hardcopy.
-
-   The dividing line is *"is the source already the machine-readable data, or a picture of it?"* — not
-   the file format. When in doubt (e.g. a messy multi-tier XLSX), a snapshot never hurts.
+     The item builder resolves a registry-listed original as the frozen input.
+     Confirm that the source is the untouched download and the reader uses it.
+   - **Printed / scanned table.** Preserve the table's form, original units,
+     headings, notes and meaningful blanks in a frozen transcription.
+   - **Figure.** Freeze the observations extracted from the specified panel or
+     series. Preserve the evidence used to read them and run the item replot.
+   - **Text.** Freeze the claims with source wording and locations. Keep links
+     between passages that support the same observation.
 2. The build writes **both** a local analysis CSV **and** a DOI/PMID-coded TSV into
    `__Public/comparative-data/`, with the code looked up from `__ReadMe.xlsx` (`Sheet1`,
    `Item encoded` matched on `Item name`). *(§4)*
@@ -120,14 +107,15 @@ the curator's judgement and the shape of the source table.
 - Every analysis CSV/TSV has its own script, `<Item>.R`, named exactly like the CSV. One script never
   writes two items.
 - The item script only **reads** the frozen source (the snapshot, or the registry-listed digital-native
-  download when no snapshot is used — invariant 1, form b); it never writes it.
+  file under its original name — invariant 1, form b); it never writes it.
 - If a snapshot has to be generated (scrape, PDF extract, `pdftools` regex), that is a separate script
   with the same name plus `_snapshot`: `<Item>_snapshot.R` -> `<Item>_snapshot.<ext>`. Not every item has
   one: a digital-native source (copy-renamed by hand, or read directly under its own name), or a hand
   transcription, has no snapshot script.
-- One snapshot per item. Items never share a snapshot file. If a paper table feeds two items, give each its
-  own copy (`<ItemA>_snapshot.<ext>`, `<ItemB>_snapshot.<ext>`) and, where a snapshot script exists, its
-  own `<Item>_snapshot.R`. Do not name scripts `*_extract_snapshot.R`, `*_extract.R` or `*_extract_snapshots.R`.
+- Give each constructed snapshot an item-specific name and describe its parts
+  if several source tables or passages feed one item. When several items use
+  one unchanged publisher file, identify each item's sheet, range or records.
+  Use `<Item>_snapshot.R` for new snapshot makers.
 - **Where species harmonisation happens.** Centrally via `_keys/Stephan/species_key.csv` (volumes
   default) **or** by sourcing that same key inside the per-paper script (the Bush pattern) — as long
   as the printed name is preserved (invariant 3) and the key file stays the single source of truth.
@@ -142,7 +130,7 @@ cell-count lineage and `__merging_cell_counts_isotropic_fractionator/README__mer
 
 ## 1. Folder layout & file naming
 
-One folder per publication; one set of files per **table** built. `<Folder>` is `Author_etal_YYYY`
+One folder per publication with one set of files per **dataset item**. The example below is a printed table. `<Folder>` is `Author_etal_YYYY`
 (or `Author1_Author2_YYYY`); `<N>` is the printed table number (set it **exactly as printed** —
 `Table1`, `Table 12-2`, `SupplementaryTable1`).
 
@@ -150,30 +138,28 @@ One folder per publication; one set of files per **table** built. `<Folder>` is 
 <Folder>/
   <rawfile>.pdf                              the publication (keep it)
   <rawfile>.xlsx                             Adobe "Export PDF → Excel" of the paper (provenance)
-  <Folder>_Table<N>_snapshot.xlsx            the snapshot (sheet "Table<N>"), this item's own, never shared
+  <Folder>_Table<N>_snapshot.xlsx            this printed table's frozen grid (sheet "Table<N>")
   <Folder>_Table<N>_snapshot.R               OPTIONAL: writes ONLY the snapshot above (scrape / PDF extract)
   <Folder>_Table<N>.R                        reformat: reads the snapshot → CSV (+ TSV); never writes the snapshot
   <Folder>_Table<N>.csv                      analysis-ready data ("use this")
   <Folder>_Table<N>.README.md                source + steps + checks
   reference_tables/
     <Folder>_Table<N>_definitions.csv        data dictionary
-  comparison/
-    <Source>.csv                             the curated/working table, audited only
-    <Folder>_Table<N>_compare_to_<Source>_csv.R   QA script
-    <Folder>_Table<N>_comparison_report_from_R.csv     (+ _mismatches_from_R.csv)
 ```
 
-The model folders to copy: **`Stephan_etal_1982`** (hierarchy in one species column),
+For a figure, also keep `<Item>_replot.R` and `<Item>_replot.png` beside the item reader. For text, identify the passages in the frozen input, even when several passages support one observation. See the [repository placement rules](../../../_REPO_BOUNDARY.md) for external comparison material.
+
+Printed-table examples: **`Stephan_etal_1982`** (hierarchy in one species column),
 **`Frahm_etal_1982`** (flat species list), **`Stephan_etal_1981`** (wide master table).
 
 ---
 
-## 2. Frozen source — snapshot required only when the source is printed/scanned — see `__HOWTO_make_a_snapshot.md`
+## 2. Freezing the input for a table item
 
 **First decide which case you are in (§0a invariant 1).** If the source is **digital-native** (a
 journal CSV/XLSX/TSV), there is nothing to transcribe: keep the download verbatim and either
 copy-rename it to `<Item name>_snapshot.<original ext>`, or — only when the data are publicly
-available at a URL without a paywall — make no snapshot, list the download's filename in
+available at a URL without a paywall — keep the original filename, list it in
 `__ReadMe.xlsx` (`Snapshot filename (only if not <Item name>_snapshot)`) and point the `.R` at it.
 Either way there is no PDF-to-snapshot visual check: record `Not applicable: tabulated and
 digital already` in the `Human visual check of snapshot` column of `__ReadMe.xlsx` (a check inside
@@ -186,11 +172,10 @@ grouping rows, and row order. Apply the side-by-side test: can a reviewer find a
 corresponding values easily? Exact fonts, borders, spacing, and difficult symbols are not required
 when they do not affect meaning or comparison.
 Don't impose a template — a species-as-rows table, a structure-as-rows single-specimen table
-(e.g. Zilles 1988), and a per-individual table (e.g. Bauernfeind 2013) each look different. Get the
-values from the curated `comparison/*.csv` when one exists (cleaner than OCR), but lay them out to
-match the PDF so the snapshot can be eyeballed against the page. If the only clean source is an
-Adobe export, write a small `*_extract.R` that builds the snapshot from it, so the
-source→snapshot step is reproducible rather than hand-typed (see `Smaers_etal_2011`).
+(e.g. Zilles 1988), and a per-individual table (e.g. Bauernfeind 2013) each look different. Transcribe values from the publication or its faithful export, recording the
+page or sheet used. Use an existing curated comparison for an independent check.
+A separate `<Item>_snapshot.R` can capture a table from the source before the
+item reader performs any analytical cleaning.
 
 ---
 
@@ -206,8 +191,9 @@ for multi-tier/footnote-heavy headers; a plain header read is fine for clean tab
 positional case (copy an existing `.R`):
 
 1. Read the snapshot by **position** (`col_names = FALSE`), skip the header rows, name columns.
-2. **Keep the data rows** — filter to rows that carry a numeric measure; this automatically drops
-   caption/group/family/Mean/footnote rows.
+2. **Identify observations** using the printed layout. Carry group headings
+   and footnotes forward where they qualify observations. Keep reported
+   categories, negative findings and group means when they are part of the item.
 3. **Clean names** → R-friendly (`Body weight (1)` → `Body_weight`).
 4. **Superscripts / parentheticals** → split out: a name superscript becomes `former_name_ref` +
    `former_name`; an `n` printed as "(2)" becomes its own `n` column; method markers become a note.
@@ -251,35 +237,26 @@ item_encoded <- filecodes$"Item encoded"[match(item_name, filecodes$"Item name")
 write.table(df, paste0(tsv_dir, item_encoded, ".tsv"), sep = "\t", row.names = FALSE)
 ```
 
-In `__ReadMe.xlsx` **Sheet1**, one row per table:
-- **You set** `Item number` (col D) — *exactly as printed* —, `Item full original title`
-  (col M: the printed caption, typed by hand) and the descriptive columns N–AJ
-  (Source format, Source filetype, N.B., Progress stage, Snapshot filename, Snapshot filetype,
-  Source URL link, the three Flags columns, Topic, Taxon, Main/Other Trait(s), Material type,
-  Method, Measure type, Team, Collection, Data role, Source (if secondary), recommendation,
-  Human visual check of snapshot). These are safe to edit. Keep format and filetype apart:
-  - **N** `Source format (table, figure, text; legibility notes)`: the form of the source plus
-    legibility/method notes, e.g. `table; scanned; transcribed`. Never a file type.
-  - **O** `Source filetype (pdf, xlsx, csv…)`: the source file's type, lower case, no dot.
-  - **R** `Snapshot filename (only if not <Item name>_snapshot)`: leave blank when the snapshot
-    has the standard name `<Item name>_snapshot.<ext>`. **Required** for a digital-native source
-    used without a snapshot: enter the download's filename exactly as it sits in the paper folder —
-    the file the item's `.R` reads (§0a invariant 1, form b). That form also needs the data to be
-    publicly available at a URL without a paywall.
-  - **S** `Snapshot filetype (csv, xlsx, tsv…)`: the snapshot's type, lower case, no dot. A CSV
-    source with a CSV snapshot has `csv` in both O and S.
-  (These four headers were renamed on 2026-11-08; before, they were `Source format`,
-  `Source file type`, `Snapshot (if filename is not Item name)` and `Snapshot filetype`.)
-  Col B (`sequence`) and col C (DOI override) are typed by hand too. A registry-row file
-  must carry B, C, D and M verbatim from the live row, never blanks.
-- **Never edit cols E–L** (1st Author, other author(s), year, Publication name, DOI (or Alt),
-  **Item name**, **Item encoded**, auto-generated public TSV lookup) — they are **formulas** that
-  build Item name/encoded from the other
-  cells. (Until 2026-11-07 this line said "E–M", which wrongly included the manual title column M.) Editing them by hand (or letting openpyxl rewrite the workbook) strips the cached values
-  the pipeline reads. If you must set a flag programmatically, edit the target cells at the XML
-  level so the formulas survive (see how the Smaers 2017 flag was set).
-- If the shared `__Public` folder isn't mounted, the reformat writes the TSV locally and warns —
-  copy it over later.
+Sheet1 has one row per registered item. Use the current field names when
+preparing a registry row. Keep the owner's `sequence`, DOI override, `Item
+number` and `Item full original title` when updating an existing item. Keep
+the calculated naming and public-file lookup fields intact.
+
+- `Source format (table, figure, text; legibility notes)` records the form of
+  the evidence. `Source filetype (pdf, xlsx, csv…)` gives its file extension.
+- `Snapshot filename (only if not <Item name>_snapshot)` identifies a frozen
+  input that uses another filename. For an original digital download, give
+  the exact local filename the reader uses and document its source URL.
+- `Snapshot filetype (csv, xlsx, tsv…)` gives the frozen file's extension.
+  The source and frozen filetypes may coincide.
+- Describe progress, taxon, trait, method, measure, data role and checks in
+  their named fields. Retain the current `Human visual check of snapshot`
+  entry when preparing unrelated updates.
+
+The public TSV belongs in `__Public/comparative-data/`. Verify it against the
+local CSV, including column names, number and order of observations and values.
+Use the writer's quoting convention when fields contain quotes or line breaks.
+Distinguish source text such as a printed `NA` from an analytical missing value.
 
 ---
 
@@ -574,17 +551,18 @@ applies this rubric.
 
 ---
 
-## 11. "Done" checklist (one table)
+## 11. Completion checklist for one dataset item
 
 - [ ] frozen source in place — digital-native: original download kept verbatim, either copy-renamed to
-      `_snapshot.<original ext>` or, with no snapshot, publicly available at a URL without a paywall,
-      its filename listed in `__ReadMe.xlsx` (`Snapshot filename`) and read by the `.R`;
-      printed/scanned: `_snapshot` frozen + reads like the PDF (caption, headers, footnotes, units, row order kept)
+      `_snapshot.<original ext>` or kept under its original registry-listed name for publicly
+      accessible data. The reader uses the frozen file.
+- [ ] for a printed table, the snapshot preserves the published layout, notes, blanks and units
+- [ ] for prose, the frozen evidence links each claim to source wording and location
+      for every supporting passage
 - [ ] the `.R` **reads** the frozen source — no table values hardcoded in the script, and the
       snapshot is not just the clean CSV under another name
-- [ ] snapshot passes the side-by-side test: headings, row order, and column order make values easy
-      to compare with the published table
-- [ ] the visual check is recorded in the last column of `__ReadMe.xlsx` (`DDMMYYYY_initials`), or
+- [ ] the source location and observation can be matched across the snapshot and analysis output
+- [ ] the visual check is recorded under `Human visual check of snapshot` in `__ReadMe.xlsx` (`DDMMYYYY_initials`), or
       `Not applicable: tabulated and digital already` for a born-digital source
 - [ ] where the table prints its own totals (or another checkable relation): the reader checks them
       into `table_checks` and the ReadMe has a `## Table checks` section (§7a)
@@ -596,7 +574,8 @@ applies this rubric.
 - [ ] cleaning reproducible from the frozen source; names cleaned; units converted + documented
 - [ ] observation level recorded (species / individual / intraspecific group) when rows are not
       species — definitions `Method:observation_level` row + README note
-- [ ] analysis CSV = right number of rows (species/individuals)
+- [ ] analysis CSV and TSV contain the expected observations at the documented level,
+      with identifiers, units, qualifiers and variable definitions sufficient to interpret them
 - [ ] **DOI/PMID TSV in `__Public/comparative-data/`**; `Item number` set in `__ReadMe.xlsx` *(invariant)*
 - [ ] printed species name preserved; rows added to `species_key.csv`
 - [ ] comparison = **0 value mismatches** *(when a curated source exists)*; `csv_only`/`snapshot_only` explained

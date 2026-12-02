@@ -1,6 +1,54 @@
 # BallesterosYáñez_etal_2006_Figure3A
 
-## Supplement and thesis follow-up (2026-12-01; current)
+## Source check on 2026-12-02
+
+The frozen item contains six distance rows and six plotted series. The reader produces 36 observations, one mean per cortical area, method and radius. The original source is Figure 3A on printed p. 406 (PDF p. 4). The 969 × 1683 publisher JPEG preserves line and marker detail used to read the crowded points. [Publisher image](reference_tables/BallesterosYanez_2006_Figure3_publisher_source.jpg)
+
+| Radius | What the original panel shows | Approximate mean intersections now in the snapshot |
+| --- | --- | --- |
+| 25 µm | The diagonal ending in the filled S2 diamond at 50 µm can be followed back beneath the overprinted 25-µm symbols. | S2 2-D 12.8 |
+| 50 µm | Six strokes separate before reaching the distinguishable 75-µm shapes. The M2 filled circle lies above the S2 filled diamond. The open V2L/TeA square lies above the filled square. | 3-D M2 23.1, S2 22.1, V2L/TeA 16.9. 2-D M2 22.3, S2 20.4, V2L/TeA 16.3. |
+| 100 µm | The S2 diamonds are offset sideways. Their exposed tips have the same ordinate within native pixel resolution. | S2 3-D and 2-D both 11.2 |
+| 125 µm | The filled S2 diamond is slightly higher than the open diamond. The exposed right edges of the open V2L/TeA square place its centre at y = 405. | S2 3-D 2.8, S2 2-D 3.0, V2L/TeA 3-D 1.2 |
+
+The source axis runs from 0 at y = 419.5 to 30 at y = 62.5. One native pixel is about 0.084 intersections. Rounding to tenths makes readings reproducible. It does not imply the authors supplied numbers to that precision. Three of the six 50-µm rereadings changed by only 0.1. The analysis retains all 36 record IDs. [Native readings and extraction loci](reference_tables/Figure3A_native_stroke_readings.csv) · [Exact changes to the snapshot and both exports](../____TODO/reference_captures/ballesteros_strokes_2026-12-02/changed_cells.csv)
+
+The horizontal lower cap beneath the filled S2 diamond at 50 µm is visible at y = 187, approximately **19.5 intersections**. The updated extraction has **14 of 72 possible endpoint directions** across 12 observations. Two observations have both tips and ten have one. The other 58 directions remain unresolved, including the 100-µm M2 filled-circle upper shoulder and the touching S2 caps near 75 and 100 µm. The source leaves the error statistic unspecified. An original measurement table or earlier figure artwork could resolve more tips. A source statement about Figure 3A is needed to identify the statistic. [All 72 endpoint directions](reference_tables/BallesterosYáñez_etal_2006_Figure3A_sixgap_endpoint_coverage.csv)
+
+From the paper folder, run the following commands in order. The first script reads the original JPEG and writes the native readings. The item reader uses the frozen means and cap readings to produce the local CSV and registered public TSV. The standalone replot reads that CSV. The final two commands rebuild the separate companion comparison.
+
+```sh
+python3 reference_tables/check_Figure3A_strokes.py
+Rscript --vanilla BallesterosYáñez_etal_2006_Figure3A.R
+Rscript --vanilla BallesterosYáñez_etal_2006_Figure3A_replot.R
+Rscript --vanilla BallesterosYáñez_etal_2006_Figure3A_supplement_check.R
+Rscript --vanilla BallesterosYáñez_etal_2006_Figure3A_supplement_check_replot.R
+```
+
+Both plots were inspected against Figure 3A. The item replot reproduces the six series, 25–150 µm abscissae, newly separated symbols and recovered cap. The three companion panels show only 3-D values. All 18 companion workbook means were reproduced and the seven previously legible 3-D caps remain within 1.55 native pixels of the companion cell-level SEM predictions. A separate comparison of 90 standardized NeuroMorpho traces reproduced 388 of 540 companion worksheet counts exactly. The largest difference was 17 intersections for one neuron and radius. The archive identifies the companion article. NeuroMorpho cell NMO_05603 lists a lab-original Neurolucida ASC and a separate standardized SWC. Its record describes slices parallel to the cortical surface but supplies no link to the Figure 3A projection or cell identifiers. Original cell correspondence, original 2-D orientation and the Figure 3A error statistic remain unverified. The reproducible trace comparison is in the restricted repository under `restricted_checks/_cross_table/Ballesteros2006_vs_BenavidesPiccione2006/`. Human scientific and visual signoff remains pending. [Companion article](https://doi.org/10.1093/cercor/bhj041) · [Cell NMO_05603](https://neuromorpho.org/api/neuron/id/5603) · [NeuroMorpho standardization](https://neuromorpho.org/myfaq.jsp)
+
+
+## Frozen input for the companion comparison before the native-stroke review
+
+The companion diagnostic reads `bhj041supptab1.xls` directly from the publisher
+archive in `reference_tables/BenavidesPiccione_etal_2006_Supplementary_Data.zip`.
+The script verifies the extracted member against the SHA-256 in
+`reference_tables/BenavidesPiccione_etal_2006_supplement_source.json`.
+On 2026-12-02, the archive member matched the recorded 180,736-byte workbook.
+The loose local XLS was 198,656 bytes and had a different checksum. Running
+the diagnostic with the archive as its workbook source reproduced both the
+18-row mean comparison and the 7-row cap comparison byte-for-byte. Running the
+companion replot reproduced the saved PNG pixel-for-pixel. Inspection against
+Figure 3A shows the M2 3-D peak at 75 µm and both S2 and V2L/TeA 3-D peaks
+at 50 µm. The companion comparison omits the 2-D series and displays its own
+cell-level SEM. The frozen Figure 3A measurements have their own source,
+described below.
+
+## Historical source checks
+
+The following dated entries describe the evidence and outputs available at each earlier review. Current readings, counts and commands appear above.
+
+### Supplement and thesis follow-up (2026-12-01)
 
 Retrieved official Benavides-Piccione2006 publisher ZIP via its actual public browser link: bhj041supptab1.pdf and.xls. The48-page PDF and3-sheet XLS provide90 cell records and156 variables, including540 Sholl counts. Retrieved all90 article-linked NeuroMorpho metadata records. The Docta title search now loads31 broad results, but the Ballesteros author query stalls; no thesis full text obtained. UCM CRIS search index supplies Teseo O130912 as an unverified catalog lead.
 
@@ -14,7 +62,7 @@ Next: Inspect the located UCM thesis (OCLC1025299143;T29057/T591.48BALcel), part
 
 Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
 
-Reproduce checks: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_supplement_check.R`. Replot: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_supplement_check_replot.R`. Both ran; inspected the PNG against Figure3A and supplementary PDF5-12. The separate replot reads the18-row check table directly, preserves area/radius order and units, and displays the calculated companion-cell SEM explicitly. It omits all2D series and the original unspecified bars; those are not supplied by this source. It performs no extraction, fitting, smoothing or merge. This is an unregistered comparison plot, outside the64 registered pairs. Source-native XLS/PDF/ZIP bytes are unchanged. The3-sheet source inventory, raw label/unit caveats and hashes are in `reference_tables/BenavidesPiccione_etal_2006_supplement_source.json`; the18-mean and7-cap check CSVs start with common `record_id`/`row_type` metadata. These are diagnostics, not extra observations or replacements for the item snapshot.
+Reproduce checks: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_supplement_check.R`. Replot: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_supplement_check_replot.R`. Both ran; inspected the PNG against Figure3A and supplementary PDF5-12. The separate replot reads the18-row check table directly, preserves area/radius order and units, and displays the calculated companion-cell SEM explicitly. It omits all2D series and the original unspecified bars; those are not supplied by this source. It performs no extraction, fitting, smoothing or merge. This is an unregistered comparison plot, outside the64 registered pairs. The3-sheet source inventory, raw label/unit caveats and hashes are in `reference_tables/BenavidesPiccione_etal_2006_supplement_source.json`; the18-mean and7-cap check CSVs start with common `record_id`/`row_type` metadata. These are diagnostics, not extra observations or replacements for the item snapshot.
 
 ## Infant and thesis source follow-up (2026-12-01; prior stage)
 

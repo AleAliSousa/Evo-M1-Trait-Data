@@ -18,9 +18,10 @@ dimensions <- c("3-D", "2-D")
 stopifnot(nrow(d) == 36)
 png(file.path(folder, paste0(item, "_replot.png")), width = 1450, height = 950, res = 150)
 par(mar = c(5, 6, 4, 2))
-plot(NA, xlim = c(20, 155), ylim = c(0, 30), xaxs = "i", yaxs = "i",
+plot(NA, xlim = c(20, 155), ylim = c(0, 30), xaxs = "i", yaxs = "i", xaxt = "n",
      xlab = "Distance from soma (micrometres)", ylab = "Number of intersections",
      main = "Ballesteros-Yanez et al. (2006), Figure 3A: Sholl analysis")
+axis(1, at = sort(unique(d$distance_from_soma_um)))
 symbols <- c(1, 5, 0)
 for (j in seq_along(dimensions)) for (i in seq_along(areas)) {
   z <- d[d$area_as_published == areas[i] & d$analysis_dimension == dimensions[j], ]
@@ -48,5 +49,8 @@ for (j in seq_along(dimensions)) for (i in seq_along(areas)) {
 legend("topright", paste(rep(areas, 2), rep(dimensions, each = 3)),
        lty = rep(c(1, 2), each = 3), col = rep(c("black", "grey35", "grey65"), 2),
        pch = c(symbols, 16, 18, 15), bty = "n", cex = 0.78)
-mtext("Two cap pairs and nine one-sided tips included; statistic unspecified; other tips unresolved.", 3, line = 0.2, cex = 0.75)
+tip_count <- sum(!is.na(d$source_uncertainty_lower_endpoint_approx)) +
+             sum(!is.na(d$source_uncertainty_upper_endpoint_approx))
+mtext(sprintf("%d error-bar tips are visible in the source. The caption leaves their statistic unspecified.", tip_count),
+      3, line = 0.2, cex = 0.75)
 dev.off()

@@ -2,7 +2,7 @@
 ## Run from the repository root: Rscript _tools/dataset_builder/test_build_dataset_item.R
 stopifnot(requireNamespace("readxl", quietly = TRUE),
           requireNamespace("openxlsx", quietly = TRUE))
-source("_tools/dataset_builder/build_dataset_item.R")
+source("_tools/dataset_builder/load_dataset_builder.R")
 
 root <- tempfile("dataset-builder-test-")
 dir.create(root)
@@ -50,6 +50,8 @@ tryCatch({
   writeLines("stop('wrong builder selected')", path("Paper_TableA.R"))
   writeLines("stop('snapshot maker must not run')", path("Paper_TableB_snapshot.R"))
 
+  # Preserve the direct validator for checks below, before substituting our spy.
+  check_paths <- validate_dataset_item
   # Capture the validation inputs to check what was actually selected.
   observed <- NULL
   validate_dataset_item <- function(...) {
@@ -138,6 +140,60 @@ tryCatch({
   file.copy(path("Paper_TableB.csv"), path("outputs/Paper_TableB.csv"))
   error_contains(run("Paper_TableB"), "Ambiguous analysis CSV")
   stopifnot(!file.exists(marker))
+
+  # Named digital sources, item-specific preflight, and output independence.
+  for (suffix in c("csv", "tsv")) {
+    native <- paste0("author-file.", suffix)
+    writeLines("digital data", path(native))
+    reg <- registry
+    field <- "Snapshot filename (only if not <Item name>_snapshot)"
+    reg[reg[["Item name"]] == "Paper_Digital", field] <- native
+    openxlsx::write.xlsx(list(Sheet1 = reg), workbook)
+    report <- audit_dataset_item(item_dir, FALSE, item_name = "Paper_Digital")
+    role <- report$files[report$files$relative_path == native, ]
+    stopifnot(role$frozen_source, !role$analysis_csv, !role$orphan_tsv, !role$review_tsv,
+              report$convention$found[report$convention$check == "csv"] == 1L)
+    folder_report <- audit_dataset_item(item_dir, FALSE)
+    stopifnot(folder_report$files$frozen_source[folder_report$files$relative_path == native],
+              !any(folder_report$files$analysis_csv[grepl("definitions.csv", folder_report$files$relative_path)]))
+    run("Paper_Digital")
+    check_frozen <- function(source, output = path("Paper_Digital.csv"), tsv = NA_character_) {
+      checked <- check_paths(output, tsv, NA_character_, NA_character_, source)
+      checked$status[checked$check == "frozen_source"]
+    }
+    stopifnot(check_frozen(path(native)) == "PASS",
+              check_frozen(path("Paper_Digital.csv")) == "FAIL",
+              check_frozen(path(native), tsv = path(native)) == "FAIL")
+    unlink(path(native))
+  }
+  dir.create(path("source_data"))
+  scoped <- "source_data/Paper_Digital.csv"
+  stopifnot(file.copy(path("Paper_Digital.csv"), path(scoped)))
+  reg[reg[["Item name"]] == "Paper_Digital", field] <- scoped
+  openxlsx::write.xlsx(list(Sheet1 = reg), workbook)
+  run("Paper_Digital")
+  stopifnot(observed$frozen_source_file == normalizePath(path(scoped)),
+            observed$csv_file == normalizePath(path("Paper_Digital.csv")))
+  report <- audit_dataset_item(item_dir, FALSE, item_name = "Paper_Digital")
+  stopifnot(report$files$frozen_source[report$files$relative_path == scoped],
+            report$convention$found[report$convention$check == "csv"] == 1L)
+  unlink(path(scoped))
+  unlink(marker)
+  for (bad in c("Paper_Digital.csv", "alias.csv")) {
+    if (bad == "alias.csv") stopifnot(file.link(path("Paper_Digital.csv"), path(bad)))
+    reg[reg[["Item name"]] == "Paper_Digital", field] <- bad
+    openxlsx::write.xlsx(list(Sheet1 = reg), workbook)
+    error_contains(run("Paper_Digital"), "resolves to an analysis output")
+    report <- audit_dataset_item(item_dir, FALSE, item_name = "Paper_Digital")
+    stopifnot(report$convention$status[report$convention$check == "snapshot"] == "REVIEW",
+              !file.exists(marker))
+  }
+  openxlsx::write.xlsx(list(Sheet1 = registry), workbook)
+  writeLines("metadata", path("support.tsv"))
+  writeLines("public TSV copy", path("source_Digital.tsv"))
+  report <- audit_dataset_item(item_dir, FALSE)
+  stopifnot(report$files$review_tsv[report$files$relative_path == "support.tsv"],
+            report$files$orphan_tsv[report$files$relative_path == "source_Digital.tsv"])
 
   cat("dataset item builder: targeted selection and fail-closed checks passed\n")
 }, finally = unlink(root, recursive = TRUE))

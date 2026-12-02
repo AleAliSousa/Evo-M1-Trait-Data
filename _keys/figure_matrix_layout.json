@@ -2329,8 +2329,8 @@
         "subject_assignment_basis": "subject_assignment_basis",
         "source_patient_identity_status": "source_patient_identity_status"
       },
-      "legacy_prefix": "# Chugani_etal_1987 FIG 2 constructed snapshot -- pixel digitisation of the embedded page bitmaps (2400 x 3449 px, 8-bit grey), panel(s) A.\n# Each series carries 29 individual patients (Table 1) + 1 adult mean = 30 plotted points; 120 points are plotted in total and 101 were individually resolved.\n# Unresolved points are ABSENT (never interpolated): they lie in the birth-to-1-year cluster and the 6.7-7.5 y cluster, where glyphs overprint.\n# panel A calibration: y-axis col 618 = age 0; x-axis row 1131 = 0 umol/min/100 g; y-axis top row 338 = 72; 66.841 px/year (fit on 19 1-year ticks); points resolved 101 of 120.\n",
-      "rows": 101,
+      "legacy_prefix": "# Chugani_etal_1987 FIG 2A: original source p. 492, from its 2400 x 3449 native bitmap.\n# 102 measured glyphs: 98 child measurements and 4 adult means within 120 possible cohort cells. Patient identity remains unresolved.\n# The new temporal ring at (1192,583) has no assigned Table 1 slot. The other 101 rows retain all previously captured values and identifiers.\n# Panel A: x=618 is age zero, with 66.841 native pixels/year. Row 1131 corresponds to zero and row 338 to 72 umol/min/100 g.\n",
+      "rows": 102,
       "snapshot_policy": "constructed matrix standardized",
       "uncertainty_pairs": {}
     },
@@ -2412,7 +2412,7 @@
         "source_patient_identity_status": "source_patient_identity_status"
       },
       "legacy_prefix": "",
-      "rows": 101,
+      "rows": 102,
       "snapshot_policy": "constructed matrix standardized",
       "public_tsv": "__Public/comparative-data/10.1002%2Fana.410220408_Figure2A.tsv",
       "uncertainty_pairs": {}

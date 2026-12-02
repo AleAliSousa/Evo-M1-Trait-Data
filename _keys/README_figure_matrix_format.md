@@ -1,10 +1,32 @@
 # Common layout for figure-derived matrices
 
-Constructed figure snapshots and their analysis CSV/TSV tables use the same
-layout conventions. A graph supplies the measurements and their meaning; its
-extraction matrix is our design. This policy applies to constructed figure
-matrices. A printed table or a source-native author download keeps its original
-snapshot layout and bytes.
+The path for a figure item is **source → frozen representation → analysis
+CSV/TSV**. The common field names and column blocks below apply wherever the
+corresponding fields occur. The two representations can have different columns,
+units, and numbers of rows.
+
+- **Frozen representation.** Identify the source figure, panel and page. Capture
+  the extracted observations in source order, with their printed labels, axis
+  units and scales, and any extracted error endpoints. For digitized values,
+  retain the evidence used to read them, such as the source image, coordinates,
+  and calibration. Link these files from the item README when they are stored
+  alongside the snapshot. Keep a deposited author file byte-for-byte when it
+  supplies the observations. For printed tables embedded in figures, preserve
+  the printed arrangement as closely as practical.
+- **Analysis CSV/TSV.** The item reader can reshape the extracted data, convert
+  units and add fields needed to interpret each observation. Preserve the link
+  to the source record using source labels, identifiers or a documented
+  mapping. Identify the observation level, define the measures and units, and
+  distinguish extraction precision from biological uncertainty.
+- **Replot.** Use the extracted item table to reproduce the shape of the
+  original figure. Record the command, source comparison and omissions in the
+  item README. Keep human visual signoff as a separate review step.
+
+For example, Itoh Figure 2 freezes 19 regions, each with three group means and
+their upper endpoints in µmol/g/min. The reader produces 57 region-by-group
+observations, retains the original rates and adds rates in µmol/100 g/min.
+Each row still represents a group mean. The replot shows the groups in the
+physical order of the printed bars. [Itoh Figure 2 worked example](../Itoh_etal_2001/Itoh_etal_2001_Figure2.README.md)
 
 ## Metadata index and missing information
 
@@ -55,10 +77,12 @@ start-of-pass inputs are listed in `____TODO/figure_metadata_before_inputs.csv`.
 
 ## Rows and columns
 
-Keep one record per extracted unit at the item's declared observation level.
-Retain source row, panel and series order. Preserve existing wide records when
-several measurements belong to the same source unit; do not split a species
-mean or join individuals simply to make two papers rectangular in the same way.
+In the snapshot, keep one record per extracted unit at the item's declared
+observation level. Retain source row, panel and series order. Keep a wide
+record when it reflects how several measurements belong to one source unit.
+The analysis reader can express these measurements in long form while
+preserving which ones refer to the same individual, group or summary.
+Retain the distinction between species means and individual measurements.
 For new captures, prefer one point, bar, bin or labelled observation per row,
 with panel, series and condition in columns rather than stacked header blocks.
 
@@ -140,11 +164,15 @@ python3 ____TODO/verify_figure_matrix_format.py
 python3 ____TODO/verify_figure_snapshot_audit.py
 ```
 
-The format check compares every former local cell and row position through the
-reversible mapping at the frozen format-only end state, verifies current common
-fields and missing tokens, and checks all64 CSV/public-TSV pairs. Subsequent
-scientific corrections need their own before captures and exact source-update
-checks; do not overwrite the formatting baseline. The Chugani242→244 infant
-update is checked independently by `____TODO/verify_figure_infant_followup.py`;
-126 other matrices still match the original formatting baseline directly. The source audit retains its scientific source checks
-and unresolved gaps. Neither check grants human visual/scientific signoff.
+The format check reconstructs each of the 128 matrices at the end of the
+formatting pass. It verifies current field order, row identifiers and all 64
+local CSV/public TSV pairs. The original missing-token conversions remain
+auditable through the captured matrices.
+
+Preserve the before-state separately whenever source review changes a
+measurement. The source checks cover the Chugani B infant rings and the later
+Chugani A temporal ring, Ballesteros Figure 3A stroke readings and Koay
+Figure 7 disc centres. Each of these four items has a snapshot and analysis
+matrix with a documented update. The other 120 common matrices still match
+the formatting baseline through the reversible field mapping. The six partial
+source reviews and all human visual signoffs remain open.

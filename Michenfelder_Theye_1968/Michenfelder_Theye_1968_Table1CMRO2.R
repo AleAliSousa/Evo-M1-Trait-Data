@@ -13,35 +13,34 @@ script <- normalizePath(script, mustWork = TRUE)
 folder <- dirname(script)
 root <- dirname(folder)
 item_name <- tools::file_path_sans_ext(basename(script))
-s <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")), check.names=FALSE,
-              colClasses="character", na.strings=NULL, fileEncoding="UTF-8")
-observations <- list()
-emit <- function(i, j, species, condition, measure, value, unit, statistic,
-                 error=NA_real_, error_type="", n=NA_integer_, state="", ref="") {
-  observations[[length(observations)+1L]] <<- data.frame(
-    Species_as_printed=species, condition=condition, measure=measure,
-    value=as.numeric(value), state=state, unit=unit, statistic=statistic,
-    uncertainty=as.numeric(error), uncertainty_type=error_type, n=as.integer(n),
-    source_record=i, source_column=names(s)[j], as_printed=s[i,j], ref_key=ref,
-    data_role="primary", stringsAsFactors=FALSE)
-}
-numeric_cell <- function(x) as.numeric(gsub("[,*†‡±]", "", x))
-
-for (i in seq_len(nrow(s))) {
-  id <- s[i,1]
-  level <- if (id %in% c("Mean","SD","SE")) id else "individual"
-  emit(i, 2, "dogs", id, "CMRO₂ corrected to 37 °C", numeric_cell(s[i,2]), "mL O₂/100 g/min", level)
-}
-individual <- as.numeric(s[!s[[1]] %in% c("Mean","SD","SE"),2])
+grid <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")), header = FALSE,
+                 colClasses = "character", na.strings = NULL, fileEncoding = "UTF-8")
+stopifnot(grid[2, 4] == "Brain", startsWith(grid[3, 4], "CMR"), ncol(grid) == 5L)
 summaries <- c("Mean", "SD", "SE")
-computed <- c(mean(individual), stats::sd(individual), stats::sd(individual)/sqrt(length(individual)))
-printed <- numeric_cell(s[match(summaries, s[[1]]), 2])
-table_checks <- data.frame(check_id=summaries, basis="Ten dog estimates at 37 °C",
+rows <- which(grepl("^[0-9]+$", grid[[1]]) | grid[[1]] %in% summaries)
+s <- grid[rows, ]
+labels <- s[[1]]
+dogs <- grepl("^[0-9]+$", labels)
+counts <- sum(dogs)
+value <- as.numeric(sub("^±", "", s[[4]]))
+stopifnot(!anyNA(value), !anyDuplicated(labels), all(summaries %in% labels))
+final.dataframe <- data.frame(
+  Species_as_printed = "dogs", condition = labels, measure = "CMRO₂ corrected to 37 °C",
+  value = value, state = "", unit = "mL O₂/100 g/min",
+  statistic = ifelse(dogs, "individual", labels), uncertainty = NA_real_, uncertainty_type = "",
+  n = ifelse(dogs, 1L, counts), source_record = seq_along(rows), source_column = grid[3, 4],
+  as_printed = s[[4]], ref_key = "", data_role = "primary", Species = "Canis lupus familiaris",
+  source_snapshot_row = rows, source_column_group = grid[2, 4],
+  dog_id = ifelse(dogs, labels, ""), observation_level = ifelse(dogs, "dog", "cohort summary"),
+  n_unit = "dogs", stringsAsFactors = FALSE)
+individual <- value[dogs]
+computed <- c(mean(individual), stats::sd(individual), stats::sd(individual)/sqrt(counts))
+printed <- value[match(summaries, labels)]
+table_checks <- data.frame(check_id=summaries, basis="Dog estimates at 37 °C",
   observed=computed, printed=printed, difference=computed-printed, tolerance=0.005,
   status=ifelse(abs(computed-printed) <= 0.005, "pass", "mismatch"),
   note="Half a unit of the last decimal printed in Table 1.")
-final.dataframe <- do.call(rbind, observations)
-final.dataframe$Species <- "Canis lupus familiaris"
+
 registry <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet="Sheet1",
                               col_types="text", .name_repair="minimal")
 matches <- which(stringi::stri_trans_nfc(registry[["Item name"]]) == stringi::stri_trans_nfc(item_name))

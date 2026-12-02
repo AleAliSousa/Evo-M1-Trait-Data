@@ -1,6 +1,14 @@
 # Chugani et al. (1987) — Figure 2B–D (digitised), lCMRGlc vs age
 
-## Supplement and thesis follow-up (2026-12-01; current)
+## Original composite marks reviewed on 2026-12-02
+
+Panel B’s calcarine cluster near native (1117, 1486) has two exposed ends and a continuous dark interior. Its middle does not locate an independently measurable third square. In panel C, a round lobe on the ordinate near (637, 2772) is visible. Seven infant lenticular entries already occupy the provisional infant slots. Its relation to the neighbouring entered marks is unresolved. The recorded C thalamic triangle near (645, 2808) sits on the right edge of a composite lobe. Better artwork or the regional observations are needed to determine its class and centre. The pending entries, native crop and source evidence are in `reference_tables/Chugani_etal_1987_Figure2_native_candidates_2026-12-02.csv` and `reference_tables/Chugani_etal_1987_Figure2_native_ring_review_2026-12-02.png`.
+
+The frozen snapshot and analysis retain **244 glyphs** (112 B, 83 C and 49 D) and six discrepancies across 45 group checks. The 26 unrepresented B–D positions count possible cohort cells. The 2014 republication independently supports the locations of all 47 child D glyphs. Patient labels, the count of actual measurements hidden by overlaps and human signoff remain unresolved.
+
+The publisher workbook for Goyal et al. (2014), Table S1, combines published whole-brain or cortical measurements by mean age. Its 12 columns contain no patient or regional-series identifiers. The downloaded workbook and its checksum are under `reference_tables/Goyal_etal_2014_TableS1*`. [Goyal et al. publisher Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S1550413113004919-mmc2.xlsx)
+
+## Supplement and thesis follow-up (2026-12-01; historical)
 
 Checked newly located local Chugani1998,1991 and2001 sources for missing B/C observations. Shared the1998 actual-chart review with A.
 
@@ -64,7 +72,7 @@ Commands from repository root: `Rscript --vanilla Chugani_etal_1987/Chugani_etal
 
 Native readings and limitations: `reference_tables/Chugani_etal_1987_Figure2D_unmatched_review.csv` and `_unmatched_native_review.png`. Six new centres use independent native geometry and original calibration. The S1c_05 infant is a low-confidence partial upper-right circle arc (approximately +/-2source pixels); its later-paper match corroborates series only. Blank NCC means manual geometry/no applicable template score. Ten existing rows change40 metadata cells, with six whole rows added; all226 old measured abscissae/uptakes remain unchanged. Full diff: `reference_tables/Chugani_etal_1987_Figure2B-D_unmatched_output_diff.csv`. Exact pre-pass captures: `____TODO/reference_captures/chugani_unmatched_before/`. Row IDs/Pnn slots are synthetic; the two1.5-year individuals cannot be distinguished, and labels must not be joined across regions as known people.
 
-## PET supplement and source follow-up (2026-11-30; current)
+## PET supplement and source follow-up (2026-11-30; historical)
 
 Retrieved and inspected the official 15-page Kuzawa–Chugani 2014 SI (PMC PDF SHA256 4ba285da20f78ad316d6c88961927641bafe615d585b3bc653daaf821a0a51b9). Figure S1 PDF3 has individual PET circles explicitly attributed to Chugani et al. 1987; SI Tables S1/S2 are predictions and S3 volume weights. Methods describe the 29-child/seven-adult cohort without patient-level data.
 
@@ -80,7 +88,7 @@ Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This sectio
 
 Commands: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R`; `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R`. Reader and replot ran; inspected against all native panels and the 8-year detail. Replot reads the updated item CSV directly. No points were inserted; missing/ambiguous observations remain omitted. No fit or merge ran. Four changed opaque row IDs and all16 changed output cells are recorded in `reference_tables/Chugani_etal_1987_Figure2B-D_PET2014_output_diff.csv`; pre-pass inputs are captured under `____TODO/reference_captures/pet2014_before/`. The old circle NCC is cleared for the square; synthetic Pnn slots remain non-identifying.
 
-## ARO trail and further source leads (2026-11-30; latest pass)
+## ARO trail and further source leads (2026-11-30; historical)
 
 Shared the new Kuzawa–Chugani 2014 primary-paper lineage check with Figure 2A. The article explicitly models cerebrum, brainstem and cerebellum PET data; the supplement may help assess the D-panel observation lineage, but access attempts did not deliver a readable supplementary PDF.
 
@@ -94,7 +102,7 @@ Next: Inspect the 2014 supplementary Figure S1 and its methods, with particular 
 
 Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
 
-## Six-gap source follow-up (2026-11-30; latest pass)
+## Six-gap source follow-up (2026-11-30; historical)
 
 Shared the renewed Wiley PDF, article/issue and DOI-location searches with Figure 2A. No usable higher-resolution copy or individual observation table was recovered; access failures were recorded separately from no-match results.
 

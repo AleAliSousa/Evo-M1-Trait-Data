@@ -29,16 +29,25 @@ Method (AI assistant, 2026-10-31):
    (sea lion in air) prints as a FILLED CIRCLE in Figure 6 but as an OPEN TRIANGLE in
    Figure 7, where the caption groups it with the marine mammals excluded from the
    regressions.
-Run:  python Koay_etal_1998_a_Figure7_extract_snapshot.py   (needs pymupdf, numpy, scipy)
-Refuses to overwrite an existing, differing snapshot unless --force.
+Run with --write to rebuild the current snapshot, including later source checks.
+The original pre-review digitisation can be reproduced separately with
+--historical-output /path/to/historical.csv (requires PyMuPDF, NumPy, SciPy).
 """
 import sys, os, csv, io
+
+if __name__ == "__main__" and "--historical-output" not in sys.argv:
+    from reference_tables.Koay_etal_1998_a_Figure7_overlap import main
+    main()
+    sys.exit(0)
+
 import numpy as np, pymupdf
 from scipy import ndimage
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PDF  = os.path.join(HERE, "koay_etal_1998.pdf")
-OUT  = os.path.join(HERE, "Koay_etal_1998_a_Figure7_snapshot.csv")
+OUT = os.path.abspath(sys.argv[sys.argv.index("--historical-output") + 1])
+if OUT == os.path.join(HERE, "Koay_etal_1998_a_Figure7_snapshot.csv"):
+    sys.exit("Choose a separate output for the historical digitisation.")
 PAGE, DPI = 10, 300
 
 ## printed label, seed pixel (x, y), printed marker, measurement method

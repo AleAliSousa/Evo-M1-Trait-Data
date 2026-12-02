@@ -13,26 +13,36 @@ script <- normalizePath(script, mustWork = TRUE)
 folder <- dirname(script)
 root <- dirname(folder)
 item_name <- tools::file_path_sans_ext(basename(script))
-s <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")), check.names=FALSE,
-              colClasses="character", na.strings=NULL, fileEncoding="UTF-8")
-observations <- list()
-emit <- function(i, j, species, condition, measure, value, unit, statistic,
-                 error=NA_real_, error_type="", n=NA_integer_, state="", ref="") {
-  observations[[length(observations)+1L]] <<- data.frame(
-    Species_as_printed=species, condition=condition, measure=measure,
-    value=as.numeric(value), state=state, unit=unit, statistic=statistic,
-    uncertainty=as.numeric(error), uncertainty_type=error_type, n=as.integer(n),
-    source_record=i, source_column=names(s)[j], as_printed=s[i,j], ref_key=ref,
-    data_role="primary", stringsAsFactors=FALSE)
-}
-numeric_cell <- function(x) as.numeric(gsub("[,*†‡±]", "", x))
+# The snapshot is a rectangular printed grid, including its caption, headers and notes.
+s <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")), header = FALSE,
+                     colClasses = "character", na.strings = NULL, fileEncoding = "UTF-8")
 
-for (j in 2:ncol(s)) {
-  z <- strsplit(s[2,j], " ± ", fixed=TRUE)[[1]]
-  emit(2, j, "cat", names(s)[j], "O₂ consumption", z[1], "µmol O₂/g brain/min", "group mean", numeric_cell(z[2]), "SD", s[1,j])
-}
-final.dataframe <- do.call(rbind, observations)
-final.dataframe$Species <- "Felis catus"
+row <- which(s[[1]] == "O₂ consumption")
+nrow_source <- which(s[[1]] == "No. of expts.")
+cols <- which(as.character(s[3, ]) != "")
+starts <- which(as.character(s[2, ]) != "")
+group <- sub("[*†]$", "", as.character(s[2, starts[findInterval(cols, starts)]]))
+level <- as.character(s[3, cols])
+stopifnot(length(row) == 1L, length(nrow_source) == 1L,
+          identical(level, c("Before", "After", "High function", "Intermediate function", "Low function")))
+cells <- as.character(s[row, cols])
+parts <- strsplit(chartr("·", ".", cells), " ± ", fixed = TRUE)
+stopifnot(all(lengths(parts) == 2L))
+final.dataframe <- data.frame(
+  Species_as_printed = "cat", condition = paste(group, level, sep = ": "),
+  measure = s[[1]][row], value = as.numeric(vapply(parts, `[[`, "", 1L)),
+  state = level, unit = "µmol O₂/g brain/min", statistic = "group mean",
+  uncertainty = as.numeric(sub("‡$", "", vapply(parts, `[[`, "", 2L))),
+  uncertainty_type = "SD", n = as.integer(s[nrow_source, cols]),
+  source_record = row, source_column = paste(group, level, sep = " / "),
+  as_printed = cells, ref_key = "", data_role = "primary", Species = "Felis catus",
+  source_column_number = cols, study_group = ifelse(group == "Blood flow disturbance",
+    "Disturbance (same cats before and after)", paste("Standard perfusion", level, sep = " / ")),
+  n_basis = "perfused cat brains (experiments)",
+  significance = ifelse(endsWith(cells, "‡"), "P < 0.1 (vs high function or before flow reduction, as printed)", ""),
+  stringsAsFactors = FALSE
+)
+stopifnot(!anyNA(final.dataframe$value), !anyNA(final.dataframe$n))
 registry <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet="Sheet1",
                               col_types="text", .name_repair="minimal")
 matches <- which(stringi::stri_trans_nfc(registry[["Item name"]]) == stringi::stri_trans_nfc(item_name))

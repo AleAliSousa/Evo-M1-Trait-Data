@@ -663,6 +663,7 @@ Chugani_etal_1987_Figure2A,98,frozen coordinate to nearest source ink,0.0,native
 Chugani_etal_1987_Figure2A,99,frozen coordinate to nearest source ink,0.0,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Chugani_etal_1987_Figure2A,100,frozen coordinate to nearest source ink,5.0,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Chugani_etal_1987_Figure2A,101,frozen coordinate to nearest source ink,0.0,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
+Chugani_etal_1987_Figure2A,102,frozen coordinate to nearest source ink,5.385165,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Chugani_etal_1987_Figure2B-D,1,frozen coordinate to nearest source ink,0.0,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Chugani_etal_1987_Figure2B-D,2,frozen coordinate to nearest source ink,0.0,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Chugani_etal_1987_Figure2B-D,3,frozen coordinate to nearest source ink,2.828427,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
@@ -929,7 +930,7 @@ Koay_etal_1998_a_Figure7,19,frozen coordinate to nearest source ink,0.0,native p
 Koay_etal_1998_a_Figure7,20,frozen coordinate to nearest source ink,0.447214,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Koay_etal_1998_a_Figure7,21,frozen coordinate to nearest source ink,0.360555,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Koay_etal_1998_a_Figure7,22,frozen coordinate to nearest source ink,0.223607,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
-Koay_etal_1998_a_Figure7,23,frozen coordinate to nearest source ink,0.360555,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
+Koay_etal_1998_a_Figure7,23,frozen coordinate to nearest source ink,0.447214,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Koay_etal_1998_a_Figure7,24,frozen coordinate to nearest source ink,0.5,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Koay_etal_1998_a_Figure7,25,frozen coordinate to nearest source ink,0.223607,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Koay_etal_1998_a_Figure7,26,frozen coordinate to nearest source ink,0.538516,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
@@ -937,7 +938,7 @@ Koay_etal_1998_a_Figure7,27,frozen coordinate to nearest source ink,0.707107,nat
 Koay_etal_1998_a_Figure7,28,frozen coordinate to nearest source ink,0.141421,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Koay_etal_1998_a_Figure7,29,frozen coordinate to nearest source ink,0.141421,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Koay_etal_1998_a_Figure7,30,frozen coordinate to nearest source ink,0.223607,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
-Koay_etal_1998_a_Figure7,31,frozen coordinate to nearest source ink,0.223607,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
+Koay_etal_1998_a_Figure7,31,frozen coordinate to nearest source ink,0.538516,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Koay_etal_1998_a_Figure7,32,frozen coordinate to nearest source ink,0.2,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Koay_etal_1998_a_Figure7,33,frozen coordinate to nearest source ink,0.5,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
 Koay_etal_1998_a_Figure7,34,frozen coordinate to nearest source ink,0.316228,native px,ink support only,"An open marker can have a white centre; nearby ink does not prove identity, calibration or completeness."
@@ -1958,6 +1959,20 @@ BallesterosYáñez_etal_2006_Figure3A,150um,lower cap,0.0,native px,ink support 
 BallesterosYáñez_etal_2006_Figure3A,75um,upper cap,0.5,native px,ink support only,Individually reviewed cap-stroke center in larger publisher source; calibration agrees with frozen reference. Ink proximity alone does not identify a cap.
 BallesterosYáñez_etal_2006_Figure3A,75um,lower cap,0.0,native px,ink support only,Individually reviewed cap-stroke center in larger publisher source; calibration agrees with frozen reference. Ink proximity alone does not identify a cap.
 BallesterosYáñez_etal_2006_Figure3A,100um,lower cap,0.0,native px,ink support only,Individually reviewed cap-stroke center in larger publisher source; calibration agrees with frozen reference. Ink proximity alone does not identify a cap.
+BallesterosYáñez_etal_2006_Figure3A,50um,lower cap,0.0,native px,ink support only,Individually reviewed cap-stroke center in larger publisher source; calibration agrees with frozen reference. Ink proximity alone does not identify a cap.
+BallesterosYáñez_etal_2006_Figure3A,"M2_3D, 50 um",mean calibrated from native stroke,0.0,intersections,matched,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+BallesterosYáñez_etal_2006_Figure3A,"M2_2D, 50 um",mean calibrated from native stroke,0.0,intersections,matched,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+BallesterosYáñez_etal_2006_Figure3A,"S2_3D, 50 um",mean calibrated from native stroke,0.0,intersections,matched,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+BallesterosYáñez_etal_2006_Figure3A,"S2_2D, 50 um",mean calibrated from native stroke,0.0,intersections,matched,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+BallesterosYáñez_etal_2006_Figure3A,"V2L_TeA_3D, 50 um",mean calibrated from native stroke,0.0,intersections,matched,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+BallesterosYáñez_etal_2006_Figure3A,"V2L_TeA_2D, 50 um",mean calibrated from native stroke,0.0,intersections,matched,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+BallesterosYáñez_etal_2006_Figure3A,"S2_2D, 25 um",mean calibrated from native stroke,0.0,intersections,matched,Native x176-236; diagonal to filled 50-µm diamond; the 25-µm centre is overprinted
+BallesterosYáñez_etal_2006_Figure3A,"V2L_TeA_3D, 125 um",mean calibrated from native stroke,0.0,intersections,matched,Open square; centre of upper and lower outlines y396 and 414 at native x577-578
+BallesterosYáñez_etal_2006_Figure3A,"S2_2D, 50 um",lower_endpoint calibrated from native stroke,0.0,intersections,matched,Horizontal right arm x254-257 below the filled diamond; opposite end obscured
+BallesterosYáñez_etal_2006_Figure3A,"S2_2D, 100 um",mean calibrated from native stroke,0.0,intersections,matched,Filled diamond; exposed left tip x445-446
+BallesterosYáñez_etal_2006_Figure3A,"S2_3D, 100 um",mean calibrated from native stroke,0.0,intersections,matched,Open diamond; exposed right tip x472-473
+BallesterosYáñez_etal_2006_Figure3A,"S2_2D, 125 um",mean calibrated from native stroke,0.0,intersections,matched,Filled diamond; exposed left tip x556-557
+BallesterosYáñez_etal_2006_Figure3A,"S2_3D, 125 um",mean calibrated from native stroke,0.0,intersections,matched,Open diamond; intersect the upper and lower right flanks outside the filled symbol; approximately two pixels
 Kaskan_etal_2005_Figure3,a_r44,whole glyph and axis calibration,0.0,PDF pt,matched,Reviewed source object; square fill/stroke counted once; no regression fitted.
 Kaskan_etal_2005_Figure3,a_r38,whole glyph and axis calibration,0.0,PDF pt,matched,Reviewed source object; square fill/stroke counted once; no regression fitted.
 Kaskan_etal_2005_Figure3,a_r42,whole glyph and axis calibration,0.0,PDF pt,matched,Reviewed source object; square fill/stroke counted once; no regression fitted.

@@ -1,2 +1,37 @@
-Measurement (cc/100 g/min),I: no. of men,I: air 1 atm (initial),I: air 1 atm (repeat),I: diff,II: no. of men,II: air 1 atm,II: O₂ 1 atm,II: diff,III: no. of men,III: air 1 atm,III: O₂ 3.5 atm,III: diff
-O₂ consumption,8,3.5,3.6,+0.1,8,3.4,3.5,+0.1,7,3.3,3.5,+0.2
+TABLE 1. AVERAGE VALUES OBTAINED DURING INHALATION OF AIR AND O₂ AT 1 ATM. AND OF O₂ AT 3.5 ATM.,,,,,,,,,,,,
+MEASUREMENT,GROUP I,,,,GROUP II,,,,GROUP III,,,
+CEREBRAL,NO OF MEN,AIR 1 ATM,AIR 1 ATM,DIFF,NO OF MEN,AIR 1 ATM,O₂ 1 ATM,DIFF,NO OF MEN,AIR 1 ATM,O₂ 3.5 ATMS.,DIFF
+Blood Flow (cc./100g/min),8,56,55.,-1.,8,55.,47.^†,-8.,7,57.,43.^*,-14.
+Vascular Resistance (mm Hg/cc/100g/min),8,1.3,1.4,+0.1,8,1.2,1.5,+0.3,7,1.1,1.7^*,+0.6
+O₂ Consumption (cc/100g/min.),8,3.5,3.6,+0.1,8,3.4,3.5,+0.1,7,3.3,3.5,+0.2
+CO₂ Production (cc/100g/min.),8,3.4,3.5,+0.1,8,3.4,3.4^†,0.0,7,3.2,3.6,+0.4
+Respiratory Quotient,8,0.97,0.96,-0.01,8,1.02,0.97,-0.05,12,0.95,1.02_†,+0.07
+ARTERIAL BLOOD,,,,,,,,,,,,
+O₂ Cont (vols %),8,18.5,18.9,+0.4,8,19.0,21.0^*,+2.0,12,18.7,26.0^*_*,+7.3
+CO₂ Cont (vols %),8,50.5,49.5,-1.0,8,51.1,50.4,-0.7,12,50.0,46.9^†_*,-3.1
+pO₂ (mm Hg),—,—,—,—,—,—,—,—,12,91,2100,+2000
+pCO₂ (mm Hg),8,40.,39.,-1.,8,40.,38.,-2.,12,39.,34.^†_†,-5.
+Hb Sat (%),8,94.3,95.1,+0.8,8,96.3,100.0^*,+3.7,12,96.1,100.0^*,+3.9
+pH,8,7.40,7.40,0.0,8,7.40,7.41,+0.01,12,7.40,7.43^†,+0.03
+INTERNAL JUGULAR BLOOD,,,,,,,,,,,,
+O₂ Cont (vols %),8,12.1,12.2,+0.1,8,12.8,13.4,+0.6,12,12.6,17.8^†_*,+5.2
+CO₂ Cont (vols %),8,56.7,55.9,-0.8,8,57.4,57.7^†,+0.3,12,55.7,55.2_†,-0.5
+pO₂ (mm Hg),8,35.,35.,0.,8,37.,40.,+3.,12,38.,75.^*_*,+37.
+pCO₂ (mm Hg),8,50.,48.,-2.,8,50.,51.^*,+1.,12,50.,53.^*_*,+3.
+Hb Sat (%),8,61.9,61.9,0.0,8,65.5,68.5,+3.0,12,65.2,89.3^†_†,+24.1
+pH,8,7.35,7.35,0.0,8,7.34,7.34,0.0,12,7.34,7.31^*_*,-0.03
+ARTERIOVENOUS DIFFERENCES,,,,,,,,,,,,
+A-V O₂ (vols %),8,6.4,6.7,+0.3,8,6.2,7.6^*,+1.4,12,6.1,8.1^*,+2.0
+A-V CO₂ (vols. %),8,6.2,6.4,+0.2,8,6.3,7.3^†,+1.0,12,5.7,8.3^*,+2.6
+A-V pO₂ (mm Hg),—,—,—,—,—,—,—,—,12,53.,2000.^*_*,+1900.
+A-V pCO₂ (mm. Hg),8,10.,9.,-1.,8,10.,13.^†,+3.,12,11.,19.^*_*,+8.
+A-V Hb Sat (%),8,32.4,33.2,+0.8,8,30.8,31.5,+0.7,12,30.9,10.7^*_*,-20.2
+A-V pH,8,0.05,0.05,0.0,8,0.06,0.07^*,+0.01,12,0.06,0.12^*_*,+0.06
+GENERAL,,,,,,,,,,,,
+Pulse Rate/min,8,70.,70.,0.,8,68.,61.,-7.,12,66.,58.^†,-8.
+Respiratory Rate/min,8,15.,15.,0.,8,13.,15.,+2.,12,15.,16.,+1.
+Mean Arterial BP (mm Hg),8,79.7,82.3,+2.6,8,78.4,78.8^†,+0.4,12,78.7,84.1^†_†,+5.4
+Mean Internal Jugular BP (mm Hg),8,10.7,10.7,0.0,8,9.8,8.9^†,-0.9,12,10.0,8.2^†,-1.8
+* Indicates highly significant change (P < 0.01).,,,,,,,,,,,,
+"† Indicates significant change (P < 0.05, > 0.01).",,,,,,,,,,,,
+One statistical evaluation of the changes produced by O₂ at 1 and 3.5 atm. (groups II and III) was performed by comparison with the normal variations encountered in the subjects of group I during 1 hour of air breathing at normal atmospheric pressure. Symbols indicating significant differences from the results obtained in group I appear as superscripts. In a similar manner the effects of O₂ inhalation at 1 and 3.5 atm. were compared. Significant differences encountered in this analysis are indicated by the presence of symbols written as subscripts.,,,,,,,,,,,,

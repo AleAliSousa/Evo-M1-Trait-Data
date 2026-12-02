@@ -46,6 +46,7 @@
 })
 
 ## ---- source the three component scripts in dependency order -----------------
+source(file.path(.ldb_dir, "dataset_item_paths.R"))
 source(file.path(.ldb_dir, "render_errata.R"))        # errata schema + renderer (validate depends on it)
 source(file.path(.ldb_dir, "validate_dataset_item.R"))
 source(file.path(.ldb_dir, "audit_dataset_item.R"))

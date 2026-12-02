@@ -1,5 +1,9 @@
 # Handoff: extend the source/snapshot audit to figures
 
+## Source comparisons on 2026-12-02
+
+The [source-check report](remaining_source_checks_2026-12-02.md) records the six figure comparisons, revised observations and evidence still needed for each item. The [current-registry verification](figure_pre_intake_verification_2026-12-02.md) covers all 127 registered figure-related analysis/export pairs. Earlier dated sections describe their own review stage.
+
 ## 2026-12-01 metadata consistency pass (current metadata note)
 
 Audited all125 figure-ledger items, the independent Kuzawa reference, and four
@@ -17,11 +21,11 @@ whole scientific source gaps remain partial. Metadata-only follow-ups and
 intentionally empty fields are separately indexed; unknown sample sizes or
 uncertainty types are not inferred.
 
-The complete source audit currently stops at a pre-existing local
-Benavides-Piccione supplement XLS byte/checksum mismatch. The original ZIP is
-preserved; this pass left the already-modified local XLS unchanged. Review the
-local XLS against that ZIP before changing either. The source assertion was not
-weakened; metadata/layout/preservation checks pass independently.
+The 2026-12-02 figure source check verifies the original Benavides-Piccione XLS
+inside the publisher ZIP. The diagnostic reproduces its 18 mean and seven cap
+comparisons from that member. The verifier reports the previously recorded
+loose-workbook checksum difference and rejects unrecognized changes.
+See the [Figure 3A item README](../BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.README.md).
 
 ## 2026-12-01 user-provided Heffner Wayback collections (current acquisition note)
 

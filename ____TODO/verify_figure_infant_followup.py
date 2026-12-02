@@ -8,6 +8,7 @@ ROOT=Path(__file__).resolve().parent.parent
 TODO=ROOT/'____TODO'
 sys.path.insert(0,str(ROOT/'_helpers'))
 from figure_matrix_format import legacy_text
+from figure_source_review_history import prior_legacy_path
 ITEM='Chugani_etal_1987_Figure2B-D'
 REL='Chugani_etal_1987/'+ITEM
 CAP=TODO/'reference_captures/figure_infant_before'
@@ -16,7 +17,10 @@ def read(p):
     with p.open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
 def historical_format_text(rel):
     """End state of the earlier format-only pass, before this scientific update."""
-    return (CAP/(Path(rel).name+'.legacy')).read_text() if rel in REVISED else legacy_text(ROOT/rel)
+    if rel in REVISED:
+        return (CAP/(Path(rel).name+'.legacy')).read_text()
+    captured = prior_legacy_path(rel)
+    return captured.read_text() if captured else legacy_text(ROOT/rel)
 def verify(write=True):
     captures={r['path']:r for r in read(TODO/'figure_infant_before_inputs.csv')}
     assert len(captures)==6

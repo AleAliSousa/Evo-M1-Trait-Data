@@ -20,14 +20,13 @@ local({
 ## Temporal cortex, filled triangle = Occipital cortex.
 ## Caption: in infants and children each point is ONE patient of Table 1 (29 of them);
 ## the rightmost point of each series is the mean of 7 normal adults aged 19-30 years,
-## plotted with the symbol size equal to its SEM. So each series carries 30 points.
+## plotted with the symbol size equal to its SEM. These are 30 possible cohort cells per series.
 ##
 ## The pages are grey SCANS; the points were pixel-digitised from the embedded page
 ## bitmaps by Chugani_etal_1987_Figure2_extract.py (axis calibration + glyph template
-## matching, constrained to the 29 printed patient ages), which wrote the frozen
-## Chugani_etal_1987_Figure2A_snapshot.csv. 101 of the 120 plotted points were
-## individually resolved; the rest overprint one another and are ABSENT from both the
-## snapshot and this CSV -- nothing is interpolated. See the README.
+## matching, constrained to the 29 printed patient ages). The current frozen snapshot
+## retains those 101 readings and one subsequently recovered temporal ring.
+## See the README for patient-identity limits and unresolved composite marks.
 ## value_origin = digitised_from_figure on every row; data_role = primary.
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -72,7 +71,7 @@ resolve_basis <- function(x) key$basis[match(tolower(trimws(x)), tolower(trimws(
 
 ## 2. LOAD (frozen snapshot -- the digitisation as captured) -----------------
 snap <- figure_read_csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
-stopifnot(nrow(snap) == 101, all(c("panel","series_as_printed","plot_symbol",
+stopifnot(nrow(snap) == 102, all(c("panel","series_as_printed","plot_symbol",
           "subject_slot","age_as_printed_Table1","lCMRGlc_umol_min_100g") %in% names(snap)))
 
 ## 3. CLEAN -------------------------------------------------------------
@@ -85,10 +84,15 @@ age_to_years <- function(x) {
   ifelse(grepl("month", x), n / 12,
   ifelse(grepl("year",  x), n, NA_real_)))))
 }
+# Existing observations retain capture order and stable keys. New glyphs without
+# a defensible patient slot have a source-coordinate key.
+slotted <- nzchar(snap$subject_slot)
+snap$point_id <- sprintf("%s_x%d_y%d", snap$panel, snap$px_x, snap$px_y)
+snap$point_id[slotted] <- sprintf("%s_%s_%s", snap$panel[slotted], snap$subject_slot[slotted],
+                                  abbreviate(gsub("[^A-Za-z]", "", snap$series_as_printed[slotted]), 6))
+stopifnot(!anyDuplicated(snap$point_id))
 final.dataframe <- snap %>%
-  arrange(panel, px_x, px_y) %>%
-  transmute(point_id   = sprintf("%s_%s_%s", panel, subject_slot,
-                                 abbreviate(gsub("[^A-Za-z]", "", series_as_printed), 6)),
+  transmute(point_id,
             panel,
             species_as_published = "human",
             Species       = resolve("human"),
@@ -110,14 +114,11 @@ final.dataframe <- snap %>%
 
 # Adult uncertainty is printed in Table2, explicitly linked by the figure caption.
 # Preserve every frozen digitized mean and age; append the independently printed mean/SEM.
-j <- match(final.dataframe$point_id, sprintf("%s_%s_%s", snap$panel, snap$subject_slot,
-            abbreviate(gsub("[^A-Za-z]", "", snap$series_as_printed), 6)))
-stopifnot(!anyNA(j))
-final.dataframe$adult_mean_Table2_umol_min_100g <- snap$adult_mean_Table2_umol_min_100g[j]
-final.dataframe$adult_sem_Table2_umol_min_100g <- snap$adult_sem_Table2_umol_min_100g[j]
-final.dataframe$adult_uncertainty_source <- snap$adult_uncertainty_source[j]
-final.dataframe$subject_assignment_basis <- snap$subject_assignment_basis[j]
-final.dataframe$source_patient_identity_status <- snap$source_patient_identity_status[j]
+final.dataframe$adult_mean_Table2_umol_min_100g <- snap$adult_mean_Table2_umol_min_100g
+final.dataframe$adult_sem_Table2_umol_min_100g <- snap$adult_sem_Table2_umol_min_100g
+final.dataframe$adult_uncertainty_source <- snap$adult_uncertainty_source
+final.dataframe$subject_assignment_basis <- snap$subject_assignment_basis
+final.dataframe$source_patient_identity_status <- snap$source_patient_identity_status
 
 ## 4. TABLE CHECKS (HOWTO 7a) -- digitised points vs this paper's own Table 2 --------
 ## Table 2 prints the mean lCMRGlc of the same patients, by the same four age bins
@@ -152,7 +153,7 @@ bin_of <- function(a, slot) ifelse(slot == "Adult", "Adult",
                             ifelse(a <= 2.5, "1-2 years",
                             ifelse(a <= 8.99, "3-8 years", "9-15 years"))))
 obs <- final.dataframe %>%
-  mutate(bin = bin_of(age_years, subject_slot)) %>%
+  mutate(bin = bin_of(coalesce(age_years, age_years_from_abscissa), subject_slot)) %>%
   group_by(structure_as_printed, bin) %>%
   summarise(observed = round(mean(lCMRGlc.umol_min_100g), 2), n_resolved = dplyr::n(),
             .groups = "drop")

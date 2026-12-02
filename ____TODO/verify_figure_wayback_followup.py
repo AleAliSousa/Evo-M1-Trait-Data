@@ -39,9 +39,12 @@ def verify(write=True):
         assert actual==reported
     assert all(r['human_visual_signoff']=='pending' for r in ranges)
     assert sum(r['low_frequency_limit_khz']=='—' for r in ranges)==1
-    data=read(ROOT/'Koay_etal_1998_a/Koay_etal_1998_a_Figure7.csv')
+    # This check dates the December 1 review. Later mark readings are compared
+    # with the live related-source table independently below.
+    earlier=TODO/'reference_captures/koay_overlap_2026-12-02/before/Koay_etal_1998_a'
+    data=read(earlier/'Koay_etal_1998_a_Figure7.csv')
     original={r['figure_id']:r for r in data}
-    ref=read(ROOT/'Koay_etal_1998_a/reference_tables/Koay_etal_1998_a_Figure7_wayback_reference.csv')
+    ref=read(earlier/'reference_tables/Koay_etal_1998_a_Figure7_wayback_reference.csv')
     assert [r['figure_id'] for r in ref]==['24','32']
     for i,r in enumerate(ref,1):
         assert r['record_id']==f'r{i:04d}' and r['row_type']=='related_source_check'
@@ -53,6 +56,17 @@ def verify(write=True):
         assert r['human_visual_signoff']=='pending' and r['original_figure_centre_status']=='label-occluded; low confidence retained'
         assert math.isclose(float(r['low_difference_khz']),float(r['figure_low_limit_khz'])-float(r['reported_low_limit_khz']),abs_tol=1e-12)
     assert ref[1]['reported_low_limit_basis']=='extrapolated; source-marked'
+    folder=ROOT/'Koay_etal_1998_a'
+    current={r['figure_id']:r for r in read(folder/'Koay_etal_1998_a_Figure7.csv')}
+    comparison=read(folder/'reference_tables/Koay_etal_1998_a_Figure7_wayback_reference.csv')
+    assert [r['figure_id'] for r in comparison]==['24','32']
+    for r,previous in zip(comparison,ref):
+        case=current[r['figure_id']]
+        for axis in ('high','low'):
+            assert r['figure_'+axis+'_limit_khz']==case[axis+'_freq_hearing_limit_60dB_kHz']
+            assert r['reported_'+axis+'_limit_khz']==previous['reported_'+axis+'_limit_khz']
+        assert 'provisional' in r['original_figure_centre_status']
+        assert math.isclose(float(r['low_difference_khz']),float(r['figure_low_limit_khz'])-float(r['reported_low_limit_khz']),abs_tol=1e-12)
     reviews=read(TODO/'figure_wayback_source_review_2026-12-01.csv')
     assert {r['item'] for r in reviews}=={'Koay_etal_1998_a_Figure7','Heffner_etal_2007_Figure6'}
     assert all(r['assistant_comparison']=='partial' and r['human_visual_signoff']=='pending' and r['unresolved'] for r in reviews)

@@ -1,48 +1,48 @@
 panel,source_x_px,source_y_px,field,before,after,human_visual_signoff
 B,639.0,1681.0,record_id,r0001,r0002,pending
 B,640.0,1788.0,record_id,r0002,r0003,pending
-B,640.0,1814.0,age_as_printed,8 weeks,5 weeks,pending
-B,640.0,1814.0,record_id,r0003,r0004,pending
-B,640.0,1814.0,point_id,B_P03_Antrrc,B_P02_Antrrc,pending
 B,640.0,1814.0,age_years,0.1533,0.0958,pending
+B,640.0,1814.0,point_id,B_P03_Antrrc,B_P02_Antrrc,pending
+B,640.0,1814.0,age_as_printed,8 weeks,5 weeks,pending
 B,640.0,1814.0,subject_slot,P03,P02,pending
 B,640.0,1814.0,subject_assignment_basis,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label,provisional ordinal Table1 slot within series; source abscissa preserved; not a printed patient label,pending
+B,640.0,1814.0,record_id,r0003,r0004,pending
 B,641.0,1778.0,record_id,r0004,r0005,pending
 B,642.0,1868.0,record_id,r0005,r0006,pending
 B,643.0,1833.0,record_id,r0006,r0007,pending
 B,644.0,1842.0,record_id,r0007,r0008,pending
-B,644.0,1855.0,age_as_printed,13.5 weeks,8 weeks,pending
-B,644.0,1855.0,record_id,r0008,r0009,pending
-B,644.0,1855.0,point_id,B_P04_Antrrc,B_P03_Antrrc,pending
 B,644.0,1855.0,age_years,0.2587,0.1533,pending
+B,644.0,1855.0,point_id,B_P04_Antrrc,B_P03_Antrrc,pending
+B,644.0,1855.0,age_as_printed,13.5 weeks,8 weeks,pending
 B,644.0,1855.0,subject_slot,P04,P03,pending
 B,644.0,1855.0,subject_assignment_basis,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label,provisional ordinal Table1 slot within series; source abscissa preserved; not a printed patient label,pending
+B,644.0,1855.0,record_id,r0008,r0009,pending
 B,645.0,1822.0,record_id,r0009,r0010,pending
 B,646.0,1816.0,record_id,r0010,r0011,pending
-B,649.0,1878.0,age_as_printed,4 months,13.5 weeks,pending
-B,649.0,1878.0,record_id,r0011,r0012,pending
-B,649.0,1878.0,point_id,B_P05_Antrrc,B_P04_Antrrc,pending
 B,649.0,1878.0,age_years,0.3333,0.2587,pending
+B,649.0,1878.0,point_id,B_P05_Antrrc,B_P04_Antrrc,pending
+B,649.0,1878.0,age_as_printed,4 months,13.5 weeks,pending
 B,649.0,1878.0,subject_slot,P05,P04,pending
 B,649.0,1878.0,subject_assignment_basis,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label,provisional ordinal Table1 slot within series; source abscissa preserved; not a printed patient label,pending
+B,649.0,1878.0,record_id,r0011,r0012,pending
 B,649.0,1886.0,record_id,r0012,r0013,pending
 B,655.0,1862.0,record_id,r0013,r0014,pending
 B,657.0,1805.0,record_id,r0014,r0015,pending
-B,658.0,1849.0,age_as_printed,6.25 months,4 months,pending
-B,658.0,1849.0,record_id,r0015,r0016,pending
-B,658.0,1849.0,point_id,B_P06_Antrrc,B_P05_Antrrc,pending
 B,658.0,1849.0,age_years,0.5208,0.3333,pending
+B,658.0,1849.0,point_id,B_P06_Antrrc,B_P05_Antrrc,pending
+B,658.0,1849.0,age_as_printed,6.25 months,4 months,pending
 B,658.0,1849.0,subject_slot,P06,P05,pending
 B,658.0,1849.0,subject_assignment_basis,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label,provisional ordinal Table1 slot within series; source abscissa preserved; not a printed patient label,pending
+B,658.0,1849.0,record_id,r0015,r0016,pending
 B,666.0,1679.0,record_id,r0016,r0017,pending
 B,666.0,1697.0,record_id,r0017,r0018,pending
 B,666.0,1709.0,record_id,r0018,r0019,pending
-B,666.0,1738.0,age_as_printed,7.6 months,6.25 months,pending
-B,666.0,1738.0,record_id,r0019,r0020,pending
-B,666.0,1738.0,point_id,B_P07_Antrrc,B_P06_Antrrc,pending
 B,666.0,1738.0,age_years,0.6333,0.5208,pending
+B,666.0,1738.0,point_id,B_P07_Antrrc,B_P06_Antrrc,pending
+B,666.0,1738.0,age_as_printed,7.6 months,6.25 months,pending
 B,666.0,1738.0,subject_slot,P07,P06,pending
 B,666.0,1738.0,subject_assignment_basis,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label,provisional ordinal Table1 slot within series; source abscissa preserved; not a printed patient label,pending
+B,666.0,1738.0,record_id,r0019,r0020,pending
 B,677.0,1810.0,record_id,r0020,r0021,pending
 B,698.0,1756.0,record_id,r0021,r0023,pending
 B,698.0,1785.0,record_id,r0022,r0024,pending

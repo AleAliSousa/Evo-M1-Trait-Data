@@ -11,22 +11,72 @@
   "before_captures_hash_verified": 372,
   "source_specific_inputs_verified_against_recorded_states": 121,
   "preexisting_or_protected_input_records_verified": 29,
-  "field_entries_indexed": 3238,
+  "workbook_hashes_verified_at_historical_revision": 2,
+  "current_registry": {
+    "named_Sheet1_items": 1357,
+    "figure_ledger_items": 125,
+    "registered_figure_ledger_items": 123,
+    "figure_metadata_items": 130,
+    "registered_figure_metadata_items": 127,
+    "registered_export_comparisons": {
+      "missing token": 1,
+      "literal": 126
+    },
+    "historical_figure_registrations_compared_by_field": 127,
+    "reviewed_context_mentions": {
+      "Hevner_WongRiley_1990_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+      "Hevner_WongRiley_1992_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+      "Hevner_etal_1995_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+      "Kennedy_etal_1978_Table": "figure labels interleaved",
+      "Kennedy_etal_1978_Text": "figure labels interleaved",
+      "Schmidt_etal_1984_Text": "Fig. 2 not digitised",
+      "WongRiley_etal_1993_OrdinalLaminar": "one row per printed qualitative laminar CO statement",
+      "WongRiley_etal_1993_Text": "no figure is digitisable"
+    },
+    "unregistered_supporting_items": {
+      "Kochiyama_etal_2018_Figure3": "historical panel composite; the A and B panels have separate registrations",
+      "Kowiański_etal_1999_Figure7_morphotypes": "snapshot-only morphotype comparison from Figure 7 and Discussion",
+      "Kuzawa_etal_2014_FigureS1bc": "independent related-source comparison for the 1987 cohort"
+    }
+  },
+  "field_entries_indexed": 3239,
   "common_metadata_topics_unindexed": 32,
   "metadata_fields_with_empty_data_cells": 12,
   "empty_metadata_cells_preserved": 328,
-  "metadata_index_followups": 93,
-  "source_specific_metadata_index_followups": 61,
+  "metadata_index_followups": 90,
+  "source_specific_metadata_index_followups": 58,
   "followups_by_topic": {
-    "panel_and_series": 22,
-    "observation_level": 21,
+    "panel_and_series": 20,
+    "observation_level": 20,
     "sample_size": 32,
     "measurement_units": 18
   },
   "replots_rerun_and_byte_identical": 9,
   "scientific_values_changed": 0,
+  "current_source_reviews_as_of": "2026-12-02",
+  "temporal_ring_followup": {
+    "unchanged_prior_rows": 101,
+    "current_rows": 102,
+    "added_patient_unassigned": 1,
+    "distinct_white_basins": 2,
+    "new_basin_native_pixels": 106,
+    "human_visual_signoff": "pending"
+  },
   "existing_human_signoffs_pending_unchanged": 125,
-  "unrelated_preexisting_files_changed_since_audit": [],
-  "preexisting_source_checksum_issues": [],
-  "scope": "Metadata aliases, explicit record roles, field dictionaries and evidence indexes only. All scientific cell text and source order preserved exactly. Documentation pointers and row-unit declarations are not human scientific approval."
+  "unrelated_preexisting_files_changed_since_audit": [
+    "____TODO/build_figure_snapshot_audit_ledger.py",
+    "____TODO/text_snapshot_audit_plan.md",
+    "____TODO/text_snapshot_audit_ledger.csv",
+    "____TODO/text_snapshot_claim_matrix.csv",
+    "____TODO/text_snapshot_output_diff.csv",
+    "____TODO/verify_text_snapshot_audit.py"
+  ],
+  "preexisting_source_checksum_issues": [
+    {
+      "path": "BallesterosYáñez_etal_2006/reference_tables/BenavidesPiccione_etal_2006_bhj041supptab1.xls",
+      "issue": "Pre-existing local source-byte change; original supplement ZIP/member hash differs. This pass preserves the local file and does not endorse the changed source.",
+      "next_action": "Review the local XLS against the preserved original ZIP before replacing either copy; source checksum signoff remains unresolved."
+    }
+  ],
+  "scope": "Metadata aliases, explicit record roles, field dictionaries and evidence indexes only. All scientific cell text and source order preserved exactly at the metadata stage. Subsequent source reviews use captured metadata-stage inputs; live public exports and current metadata field counts are verified independently. Documentation pointers and row-unit declarations are not human scientific approval."
 }

@@ -1,0 +1,14 @@
+series_as_snapshot,distance_um,measurement,marker_x_px,source_y_px,intersections_approx,source_evidence
+M2_3D,50,mean,251,144.88,23.1,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+M2_2D,50,mean,251,154.71,22.3,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+S2_3D,50,mean,251,156.87,22.1,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+S2_2D,50,mean,251,176.48,20.4,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+V2L_TeA_3D,50,mean,251,217.94,16.9,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+V2L_TeA_2D,50,mean,251,225.96,16.3,Native x265-345; six separate straight strokes traced to the six 75-µm shapes
+S2_2D,25,mean,144.5,267.18,12.8,Native x176-236; diagonal to filled 50-µm diamond; the 25-µm centre is overprinted
+V2L_TeA_3D,125,mean,569,405.00,1.2,Open square; centre of upper and lower outlines y396 and 414 at native x577-578
+S2_2D,50,lower_endpoint,251,187.00,19.5,Horizontal right arm x254-257 below the filled diamond; opposite end obscured
+S2_2D,100,mean,457,286.00,11.2,Filled diamond; exposed left tip x445-446
+S2_3D,100,mean,462,286.00,11.2,Open diamond; exposed right tip x472-473
+S2_2D,125,mean,568,384.00,3.0,Filled diamond; exposed left tip x556-557
+S2_3D,125,mean,570,385.99,2.8,Open diamond; intersect the upper and lower right flanks outside the filled symbol; approximately two pixels

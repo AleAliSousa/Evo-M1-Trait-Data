@@ -30,29 +30,20 @@ build_dataset_item <- function(
     stop("Package 'readxl' required.")
 
   item_dir <- normalizePath(item_dir, mustWork = TRUE)
+  item_name <- .dataset_key(item_name)
 
   ## ---- resolve __ReadMe.xlsx via repo-root walk ----------------------------
-  if (is.null(registry_file)) {
-    d <- item_dir
-    while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx")))
-      d <- dirname(d)
-    if (!file.exists(file.path(d, "__ReadMe.xlsx")))
-      stop(
-        "__ReadMe.xlsx not found walking up from item_dir: ", item_dir, "\n",
-        "Supply registry_file= explicitly if the repo root is elsewhere."
-      )
-    root_dir      <- d
-    registry_file <- file.path(d, "__ReadMe.xlsx")
-  } else {
-    registry_file <- normalizePath(registry_file, mustWork = TRUE)
-    root_dir      <- dirname(registry_file)
-  }
+  registry_file <- .dataset_registry_path(item_dir, registry_file)
+  if (is.null(registry_file))
+    stop("__ReadMe.xlsx not found walking up from item_dir: ", item_dir,
+         "\nSupply registry_file= explicitly if the repo root is elsewhere.")
+  root_dir <- dirname(registry_file)
 
   ## ---- load registry and look up item by name (never by row number) --------
   registry <- readxl::read_excel(registry_file, sheet = "Sheet1")
 
-  row <- registry[which(!is.na(registry[["Item name"]]) &
-                        registry[["Item name"]] == item_name), , drop = FALSE]
+  registered <- .dataset_key(registry[["Item name"]])
+  row <- registry[which(registered == item_name), , drop = FALSE]
 
   if (nrow(row) == 0L)
     stop(
@@ -73,6 +64,7 @@ build_dataset_item <- function(
 
   ## ---- resolve the requested item's files; never pick an arbitrary first ----
   files <- list.files(item_dir, recursive = TRUE, full.names = TRUE)
+  filenames <- .dataset_key(basename(files))
   exactly_one <- function(paths, description, required = TRUE) {
     if (length(paths) > 1L)
       stop("Ambiguous ", description, " for '", item_name, "': ",
@@ -83,35 +75,18 @@ build_dataset_item <- function(
     }
     paths[[1L]]
   }
-  build_script <- exactly_one(files[basename(files) == paste0(item_name, ".R")],
+  build_script <- exactly_one(files[filenames == paste0(item_name, ".R")],
                               "item builder")
 
-  # A source may be a named, born-digital file rather than <item>_snapshot.*.
-  # Honor an explicit registry filename only when it unambiguously names one
-  # existing file. Multiple source files need an explicit multi-source model.
-  override_col <- "Snapshot filename (only if not <Item name>_snapshot)"
-  override <- if (override_col %in% names(row)) as.character(row[[override_col]][[1L]]) else NA_character_
-  if (!is.na(override) && nzchar(trimws(override))) {
-    declared <- trimws(override)
-    # A real filename may itself contain parentheses or semicolons. Match it
-    # exactly first, then try removing a trailing explanatory parenthetical.
-    candidate <- files[basename(files) == basename(declared)]
-    if (!length(candidate)) {
-      filename <- sub("[[:space:]]+\\(.*\\)[[:space:]]*$", "", declared)
-      candidate <- files[basename(files) == basename(filename)]
-    }
-    if (!length(candidate) && length(strsplit(declared, ";", fixed = TRUE)[[1L]]) > 1L)
-      stop("Multiple declared snapshot/source files for '", item_name,
-           "' require explicit review.", call. = FALSE)
-  } else {
-    snapshot_names <- paste0(item_name, "_snapshot.",
-                             c("csv", "xlsx", "xls", "tsv", "txt", "doc", "docx", "nex"))
-    candidate <- files[basename(files) %in% snapshot_names]
-  }
-  snapshot_file <- exactly_one(candidate, "snapshot/source")
+  public_dir <- file.path(root_dir, "__Public", "comparative-data")
+  tsv_file <- file.path(public_dir, paste0(item_encoded, ".tsv"))
+  outputs <- c(files[filenames %in% paste0(registered, ".csv")], tsv_file)
+  frozen <- .dataset_source(item_dir, files, item_name, row, outputs)
+  if (nzchar(frozen$issue)) stop(frozen$issue, call. = FALSE)
+  snapshot_file <- exactly_one(frozen$paths, "snapshot/source")
   # Check for an existing duplicate before running, and resolve the output again
   # after the builder writes it. Its expected name may include dots.
-  exactly_one(files[basename(files) == paste0(item_name, ".csv")],
+  exactly_one(files[filenames == paste0(item_name, ".csv") & files != snapshot_file],
               "analysis CSV", required = FALSE)
 
   if (dry_run) {
@@ -139,23 +114,19 @@ build_dataset_item <- function(
   ## ---- gather output files for validation ----------------------------------
 
   files <- list.files(item_dir, recursive = TRUE, full.names = TRUE)
-  csv_file <- exactly_one(files[basename(files) == paste0(item_name, ".csv")],
+  filenames <- .dataset_key(basename(files))
+  csv_file <- exactly_one(files[filenames == paste0(item_name, ".csv") & files != snapshot_file],
                           "analysis CSV")
-
-  ## public TSV lives in __Public/comparative-data/, not inside the paper folder
-  public_dir <- file.path(root_dir, "__Public", "comparative-data")
-  tsv_expected <- paste0(item_encoded, ".tsv")
-  tsv_file <- file.path(public_dir, tsv_expected)
 
   readme_files <- list.files(
     item_dir,
     recursive = TRUE, pattern = "README\\.md$", full.names = TRUE, ignore.case = TRUE
   )
-  folder_name <- basename(item_dir)
+  folder_name <- .dataset_key(basename(item_dir))
   item_readme_names <- tolower(paste0(item_name, c(".README.md", "_README.md")))
   paper_readme_names <- tolower(c(paste0(folder_name, c(".README.md", "_README.md")), "README.md"))
-  item_readmes <- readme_files[tolower(basename(readme_files)) %in% item_readme_names]
-  paper_readmes <- readme_files[tolower(basename(readme_files)) %in% paper_readme_names]
+  item_readmes <- readme_files[tolower(.dataset_key(basename(readme_files))) %in% item_readme_names]
+  paper_readmes <- readme_files[tolower(.dataset_key(basename(readme_files))) %in% paper_readme_names]
   readme_file <- if (length(item_readmes)) {
     exactly_one(item_readmes, "item README")
   } else {
@@ -168,8 +139,8 @@ build_dataset_item <- function(
   )
   # A single unrelated item's file is not a paper-wide dictionary. Match only
   # the requested item or the explicitly paper-named shared dictionary.
-  item_definitions <- definitions_files[basename(definitions_files) == paste0(item_name, "_definitions.csv")]
-  paper_definitions <- definitions_files[basename(definitions_files) == paste0(folder_name, "_definitions.csv")]
+  item_definitions <- definitions_files[.dataset_key(basename(definitions_files)) == paste0(item_name, "_definitions.csv")]
+  paper_definitions <- definitions_files[.dataset_key(basename(definitions_files)) == paste0(folder_name, "_definitions.csv")]
   definitions_file <- if (length(item_definitions)) {
     exactly_one(item_definitions, "item definitions")
   } else {

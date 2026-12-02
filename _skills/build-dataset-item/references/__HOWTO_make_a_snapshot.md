@@ -1,41 +1,30 @@
 # How to make a snapshot — a guide for RAs
 
-This dataset compiles published trait tables from many papers into one
-comparable format. For every table we keep four files in the paper's folder:
+Each dataset item follows **source → frozen representation → analysis CSV/TSV**.
+The paper folder holds the evidence and the files that turn it into observations.
 
-| file | what it is |
+| File | Role |
 |---|---|
-| `..._snapshot.csv` *(or `.xlsx`, or a born-digital file's original extension)* | **the snapshot** — a frozen, faithful copy of the table *as published* |
-| `....csv` | the cleaned, analysis-ready data ("use this") |
-| `....R` | the script that turns the snapshot into the clean CSV |
-| `....ReadMe.md` | a short note on where the table came from and what was done |
+| `<Item>_snapshot.<ext>` or the registry-listed digital-native file | Evidence preserved before cleaning or harmonisation |
+| `<Item>.R` | Reads the frozen evidence and writes the local analysis CSV and corresponding public TSV |
+| `<Item>.csv` | Observations with the identifiers, units and metadata needed to analyse them |
+| `<Item>.README.md` | Source locations, files, extraction method, transformations, checks and omissions |
+| `reference_tables/<Item>_definitions.csv` | Definitions of the analysis fields |
 
-This guide is about the first one. (A born-digital download can stand in for
-it without a `_snapshot` copy, provided the data are publicly available at a
-URL without a paywall, its filename is listed in `__ReadMe.xlsx` and the `.R`
-reads it — see *Choosing the format*.)
+## Frozen evidence by source
 
-## The memorable distinction
+| Source | What a reviewer should be able to check |
+|---|---|
+| Printed table | Match a value to its printed row, column, unit and footnote. Keep the published arrangement as closely as practical. |
+| Digital-native table | Identify the exact untouched file and the sheet or range used. The original download itself can be the frozen representation. |
+| Figure | Locate each extracted series or mark in the specified panel. Preserve source order, scales, units and extraction evidence. Run the replot and compare it with the figure. |
+| Text | Find the wording and location supporting each claim. Keep qualifiers and link all contributing passages to their observation. |
 
-**The snapshot is for a person checking the paper; the cleaned CSV/TSV is for a
-computer analysing the data.**
+The analysis table may have different rows, fields or units. Keep a reproducible
+route from each analysis observation back to its frozen evidence.
+[Analysis build guide](__HOWTO_build_a_dataset_file.md)
 
-Use this side-by-side test: open the snapshot beside the published table. Can you
-find and compare corresponding values easily because the headings, row order, and
-column order remain in the same places? If not, the snapshot has probably been
-cleaned or rearranged too far.
-
-The snapshot does **not** need to reproduce every visual detail exactly. Fonts,
-borders, spacing, merged cells, and difficult symbols may differ when necessary.
-Preserve the published organisation and meaning closely enough for a reliable
-cell-by-cell comparison.
-
----
-
-## What a snapshot is
-
-> **A snapshot is a frozen, faithful digital copy of a published table, saved
-> before any cleaning.**
+## Preserving a printed table
 
 Think of it as the spreadsheet an author might have prepared for the publisher,
 or that a publisher might have formatted further for the page. It retains the
@@ -52,8 +41,8 @@ make comparison with the paper easier.
 
 The snapshot is the **audit anchor** between the paper and our analysis.
 
-- **Traceability.** Anyone can lay the snapshot next to the PDF and confirm,
-  cell by cell, that we copied the paper correctly.
+- **Traceability.** A reviewer can find the corresponding source cells,
+  figure marks or passages and check the extraction.
 - **Separation of "what the paper said" from "what we changed."** Every edit —
   renaming a column, dropping a unit, fixing a typo — happens *after* the
   snapshot, inside the `.R` script. So the changes are visible and reversible.
@@ -79,7 +68,10 @@ mistake came from the paper or from our cleaning.
 
 The snapshot only earns its keep when someone actually puts it next to the
 source and reads across. Do this before the item is signed off, and record the
-outcome in the `Human visual check of snapshot` column of `__ReadMe.xlsx`.
+outcome in the `Human visual check of snapshot` column of `__ReadMe.xlsx`. For a
+text item, read the supporting passages in context. For a figure, compare the
+replot and its extracted records with the published panels. For printed tables
+use the row checks below.
 
 **Read along rows, not down columns.** Take a printed row, read it left to
 right in the publication, and read the same row left to right in the snapshot.
@@ -128,13 +120,14 @@ or stripping symbols — then it no longer matches the paper, and the whole poin
 build script — with cleaned column names, split mean/SEM columns, markers
 already converted to flags — written out as `..._snapshot.csv` on every run is
 **not a snapshot**; it is the product wearing the snapshot's name, and it leaves
-nothing to audit the cleaning against. The tell: the "snapshot" and the clean
-CSV are the same file. A hand transcription is fine (that's method 5 below),
+nothing to audit the cleaning against. Identical values or layouts are possible
+when an untouched source already suits analysis. Trace the reader's input back
+to the publication to establish provenance. A hand transcription is fine (that's method 5 below),
 but it must be typed **as printed, into the frozen file**, and the `.R` must
 **read** that file — never regenerate it. A `<Item>_snapshot.R` that *builds* a
 snapshot from the PDF/HTML source is different and fine: it only saves the captured
 hardcopy, and the separate `<Item>.R` then cleans from that file. Snapshot script and item script are never
-combined, each item has its own snapshot, and snapshots are never shared between items.
+combined. Identify each item’s constructed snapshot or the specific records it uses in a shared original download.
 
 ## Choosing the format (evidence, not product)
 
@@ -155,7 +148,7 @@ source type:
    so a separate snapshot is not always needed. Either:
    - copy-rename it to `<Paper>_<locus>_snapshot.<original ext>`, bytes
      untouched; or
-   - make no snapshot: keep the download under its original filename, list
+   - keep the frozen download under its original filename, list
      that filename in `__ReadMe.xlsx`
      (`Snapshot filename (only if not <Item name>_snapshot)`), and make sure
      the item's `.R` script reads that file. This is allowed only when the
@@ -181,7 +174,7 @@ Never add a conversion step to make snapshots uniform: it duplicates the
 file — and worse, it leaves two frozen copies, and two frozen sources is one
 too many.
 
-## What the snapshot must keep (fidelity checklist)
+## What a printed-table snapshot must keep (fidelity checklist)
 
 Keep everything that is in the printed table, even if it looks messy:
 
@@ -225,9 +218,9 @@ published table. Keep it accessible elsewhere in the paper folder or collection:
   the item, not the paper's entire bibliography.
 - Collection-specific `_keys/` files disambiguate species names and anatomical
   terms. Preserve the name printed by the paper in the analysis data as well.
-- If useful information appears only in prose, create a clearly labelled file such
-  as `<Paper>_data_from_text_snapshot.csv` and record the section or passage and
-  extraction method in the README.
+- If the evidence for an observation comes from prose, freeze the source
+  wording and location of each contributing passage. Name that input in
+  the README and describe the extraction method.
 
 These resources should be join-ready where practical so species binomials, source
 references, definitions, or anatomical mappings can be bound to the analysis data
@@ -283,7 +276,9 @@ copy you can compare to the paper.
 For **new prose extractions**, use a consistent matrix in source order. Give each claim
 a record ID, source page or section, taxon or group as printed, structure, measure,
 value or state, unit, uncertainty and its stated type, sample size and basis,
-qualifier, and source wording or a precise locator. Add the citation and evidence
+qualifier, source wording and a precise locator. Where several passages support
+one observation, retain the wording and locator of each and link their record
+IDs to that observation. Add the citation and evidence
 role for comparisons or interpretations. Use separate fields for range bounds when
 reported. Preserve explicit negative results and unknowns. Link repeated statements
 to the same observation. The shared working example and per-item export are in
@@ -298,8 +293,8 @@ provenance and the ReadMe **must** record it:
 
 - **from a figure** — the tool (e.g. WebPlotDigitizer), the calibration
   points, and the axis assumptions;
-- **from text** — which section and sentences the values come from, quoted or
-  cited precisely.
+- **from text** — the source wording and the location of each supporting
+  passage, including section and page or another precise locator.
 
 The fidelity checklist still applies to the values themselves (units,
 footnote marks, `n.a.` as printed). Everything downstream is unchanged.
@@ -335,7 +330,7 @@ Inside the paper's folder (e.g. `JardimMesseder_etal_2017/`):
 
 `<Table>` is the **locus**: `Table1`, `TableS2`, `Figure2`, `text`, or the
 original dataset name for a born-digital download. A born-digital download
-used without a snapshot keeps its original filename; that filename is listed
+used directly as the frozen representation keeps its original filename; that filename is listed
 in `__ReadMe.xlsx` and is the file the `.R` reads (see *Choosing the format*).
 
 The ReadMe follows the team pipeline:
@@ -345,7 +340,7 @@ snapshot after this guide — is in **`__HOWTO_build_a_dataset_file.md`** (the o
 `Pipeline` sheet in `__ReadMe.xlsx` has been retired in favour of that file).
 Copy the format of any existing `*.README.md`.
 
-## Quick self-check before you move on
+## Quick self-check for a printed table
 
 - Could someone open my snapshot next to the PDF and compare values easily in the
   same row and column positions?
@@ -357,8 +352,8 @@ Copy the format of any existing `*.README.md`.
 - Is *every* change to the data written down in the `.R` script (and nothing
   baked silently into the snapshot)?
 - Did I save a local snapshot file, even though the data is online?
-- Does the `.R` **read** the snapshot (rather than write it from hardcoded
-  values), and does the snapshot actually differ from the clean CSV?
+- Does the `.R` read the independently captured snapshot and document any
+  transformation needed for analysis?
 - Does my snapshot have **the same number of rows as the printed table**,
   in the same order, blanks and section rows included — so row *n* of the
   snapshot is row *n* of the page?

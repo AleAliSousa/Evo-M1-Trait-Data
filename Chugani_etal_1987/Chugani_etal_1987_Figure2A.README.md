@@ -1,6 +1,18 @@
 # Chugani et al. (1987) — Figure 2A (digitised), lCMRGlc vs age
 
-## Supplement and thesis follow-up (2026-12-01; current)
+## Original temporal ring recovered on 2026-12-02
+
+The frozen snapshot and analysis CSV/TSV contain **102 source glyphs** (98 child measurements and four adult means). In the original PDF on p. 6, printed p. 492, the two upper temporal rings around 8.6 years touch but enclose separate white centres. The newly recorded right ring is at native pixel (1192, 583), within about one pixel. The printed axes give **8.588 years and 49.76 µmol/min/100 g**. A third temporal ring below this pair was already recorded. All 101 earlier rows retain their identifiers, order, series and measurements.
+
+The new row uses the stable glyph key `A_x1192_y583`. Its Table 1 slot and patient-derived age fields are empty. Its measured age is `age_years_from_abscissa`. The source does not link any of these three marks to a named patient. Of 120 possible cohort cells, 19 have no assigned glyph and one measured glyph has no assigned slot. The difference between the cohort ceiling and the 102 measurements is 18. The two upper/central filled-square candidates and a competing old square/circle assignment remain in the candidate file. The analysis retains the published legend order and the adult SEM.
+
+The original native crop, source coordinates and decisions are in `reference_tables/Chugani_etal_1987_Figure2_native_ring_review_2026-12-02.png` and `reference_tables/Chugani_etal_1987_Figure2_native_candidates_2026-12-02.csv`. The historical automated digitiser supplied the starting capture. `python3 ____TODO/verify_figure_temporal_ring.py` re-extracts the native PDF bitmap, measures the separate connected white components, checks axis conversion and compares both current matrices to their frozen 101-row versions.
+
+From the repository root, run `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A.R` and `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A_replot.R`. The rebuilt plot was inspected against panel A. All child x positions come from the printed axis, including the unassigned ring. The source-to-Table 2 group comparison has seven outstanding discrepancies in 20 checks. Human visual and scientific signoff remain pending.
+
+The publisher workbook for Goyal et al. (2014), Table S1, combines published whole-brain or cortical measurements by mean age. Its 12 columns contain no patient or regional-series identifiers. The downloaded workbook and its checksum are under `reference_tables/Goyal_etal_2014_TableS1*`. [Goyal et al. publisher Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S1550413113004919-mmc2.xlsx)
+
+## Supplement and thesis follow-up (2026-12-01; historical)
 
 Inspected locally held primary-author Chugani1998 review DOI10.1006/pmed.1998.0274, including actual Figure4 on PDF3/printed186. Screened local1991 and2001 sources by cohort.
 
@@ -56,7 +68,7 @@ Next: Obtain original four-region artwork/raw observations; source-labelled pati
 
 See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
 
-## PET supplement and source follow-up (2026-11-30; current)
+## PET supplement and source follow-up (2026-11-30; historical)
 
 Retrieved and inspected the official 15-page Kuzawa–Chugani 2014 SI (PMC PDF SHA256 4ba285da20f78ad316d6c88961927641bafe615d585b3bc653daaf821a0a51b9). Figure S1 PDF3 has individual PET circles explicitly attributed to Chugani et al. 1987; SI Tables S1/S2 are predictions and S3 volume weights. Methods describe the 29-child/seven-adult cohort without patient-level data.
 
@@ -70,7 +82,7 @@ Next: Obtain original four-region observations or original Figure2A artwork. Do 
 
 Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
 
-## ARO trail and further source leads (2026-11-30; latest pass)
+## ARO trail and further source leads (2026-11-30; historical)
 
 Located a new primary lineage lead: Kuzawa et al. 2014, DOI 10.1073/pnas.1323099111, coauthored by Chugani. Its methods reuse PET observations from 29 children and seven adults and link supplementary Figure S1. The linked supplement returned download-preparation HTML by HTTP; normal browser navigation encountered a reCAPTCHA access challenge, and publisher retrieval returned 403. The supplementary PDF itself was not inspected.
 
@@ -84,7 +96,7 @@ Next: Inspect pnas.1323099111.sapp.pdf through an accessible publisher/author/li
 
 Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
 
-## Six-gap source follow-up (2026-11-30; latest pass)
+## Six-gap source follow-up (2026-11-30; historical)
 
 Retried Wiley PDF access (403); article/issue metadata and DOI-location searches yielded no better downloadable primary figure or individual data table. The 300-dpi native scan remains the best available source. No corrective dataset was located by the targeted search; this is not a claim that none exists.
 
@@ -163,17 +175,13 @@ the **group means** (Table 2); the individual patient values appear nowhere else
 - **Slot constraint.** The abscissa of every point is known in advance, because **Table 1 prints the
   age of all 29 patients**. Detection is therefore constrained: each (patient age, glyph) pair is one
   slot and receives at most one detection, with the adult means sharing a wide slot to the right of
-  the 16‑year tick. `subject_slot` is an identification against Table 1, not a free measurement;
-  `age_years_from_abscissa` carries the glyph's own pixel‑implied age as a check.
+  the 16‑year tick. `subject_slot` is provisional bookkeeping and stays empty for the new ring.
+  `age_years_from_abscissa` is the age read from the glyph’s x coordinate.
 - **Estimated error in the figure's own units: ± 0.3 µmol/min/100 g.** The 13 adult group means
   across all four panels are isolated, uncrowded markers whose true values are printed in Table 2;
   they reproduce it to a mean of +0.03 and a maximum of 0.26 µmol/min/100 g. For this item the
   largest adult deviation is 0.22 µmol/min/100 g.
-- **Points contained vs resolved: the figure contains 120 plotted points and 101 were
-  individually resolved.** The 19 unresolved points are **absent from the snapshot and the
-  CSV — none was inferred or interpolated.** They lie where glyphs overprint: the birth‑to‑1‑year
-  cluster (7 patients spanning 0.014–0.63 y ≈ 41 px, with 15 px glyphs) and the 6.7–7.5 y cluster
-  (6 patients across ≈ 53 px). Low `ncc_score` marks a crowded glyph.
+- **Source coverage.** The snapshot has 102 measured glyphs within the 120-cell cohort ceiling. The source does not establish how many of the unrepresented measurements overlap or were never plotted. Dense clusters include infants and children around 6.7–7.5 years.
 - **Overprinting can also mis-assign a resolved point.** Where two glyphs touch, the match can land
   on the wrong series. That is visible in the cross‑check below as bins whose points were *all*
   resolved yet whose mean still departs from Table 2.
@@ -214,7 +222,7 @@ printed table is wrong.
 | `Chugani_etal_1987_Figure2_extract.py` | reproducible bitmap digitisation → the frozen snapshots of both Figure 2 items (one script, because the four panels share one calibration and one glyph set) |
 | `Chugani_etal_1987_Figure2A_snapshot.csv` | constructed snapshot: the digitisation as captured, in the figure's own axis units, with the printed series label |
 | `Chugani_etal_1987_Figure2A.R` | snapshot → analysis CSV + public TSV; `table_checks` against Table 2 |
-| `Chugani_etal_1987_Figure2A.csv` | analysis data, 101 rows |
+| `Chugani_etal_1987_Figure2A.csv` | analysis data, 102 rows |
 | `reference_tables/Chugani_etal_1987_Figure2A_definitions.csv` | data dictionary |
 | `reference_tables/Chugani_etal_1987_errata.csv` | errata (Table 2) |
 | public TSV | `__Public/comparative-data/10.1002%2Fana.410220408_Figure2A.tsv` |

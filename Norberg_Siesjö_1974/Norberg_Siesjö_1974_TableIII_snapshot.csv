@@ -1,4 +1,11 @@
-Group,Rats,n,AVD O₂ (vol %),CBF (ml/100 g/min),CMRO₂ (ml/100 g/min)
-I,Non-starved Wistar,6,10.3 ± 0.4,100 ± 3,10.2 ± 0.3
-II,Non-starved Sprague Dawley,7,8.5* ± 0.4,137* ± 10,11.4 ± 0.4
-III,Starved Sprague Dawley,8,7.13** ± 0.3,164** ± 8,11.6 ± 0.4
+"TABLE III. Arteriovenous oxygen differences, CBF and calculated CMRO₂ in normocapnic non-starved Wistar (I), non-starved Sprague Dawley (II) and starved Sprague Dawley (III) rats. Means±S.E.M. n = number of animals. The statistical figures refer to the following comparisons: II to I and III to I. p < 0.05 = *. p < 0.01 = **",,,
+Group,"AVDO₂
+vol %","CBF
+ml/(100 g·min)","CMRO₂
+ml/(100 g·min)"
+"I
+n = 6",10.3±0.4,100±3,10.2±0.3
+"II
+n = 7",8.5*±0.4,137*±10,11.4±0.4
+"III
+n = 8",7.13**±0.3,164**±8,11.6±0.4

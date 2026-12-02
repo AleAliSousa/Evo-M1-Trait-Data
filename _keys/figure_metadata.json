@@ -909,9 +909,9 @@
     "Baldoni_etal_2025_Figure2": {
       "item": "Baldoni_etal_2025_Figure2",
       "scope": "exclude: author-supplied deposited figure data",
-      "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "registry_source_format": "figure; deposited born-digital individual-count CSV plus plotted posterior summaries",
+      "source_citation": "Baldoni, C., Reisert, M., Smith, B., Lázaro, J., Zeng, Y., Thomas, W. R., Hertel, M., Dávalos, L. M., Nieland, J., Dechmann, D. K. N., & Von Elverfeldt, D. (2025). Programmed seasonal brain shrinkage in the common shrew via water loss without cell death. Current Biology. https://doi.org/10.1016/j.cub.2025.08.015",
+      "source_identifier": "10.1016%2Fj.cub.2025.08.015",
       "source_locator": "Baldoni 2025 PDF p. 6 (printed p. 5), Fig. 2 A/B; ZIP data/brain_cell_counts.csv",
       "source_locator_status": "recorded",
       "source_candidates": "Baldoni_etal_2025/Baldoni-2025-Programmed-seasonal-brain-shrinka.pdf; Baldoni_etal_2025/mmc1.pdf; Baldoni_etal_2025/mmc3.pdf",
@@ -1165,7 +1165,7 @@
           "documentation": [
             {
               "path": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.README.md",
-              "line": 13
+              "line": 28
             }
           ],
           "dictionary_entries": [],
@@ -1181,7 +1181,7 @@
           "documentation": [
             {
               "path": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.README.md",
-              "line": 17
+              "line": 5
             }
           ],
           "dictionary_entries": [],
@@ -1195,7 +1195,7 @@
           "documentation": [
             {
               "path": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.README.md",
-              "line": 17
+              "line": 9
             }
           ],
           "dictionary_entries": [],
@@ -1223,7 +1223,7 @@
           "documentation": [
             {
               "path": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.README.md",
-              "line": 7
+              "line": 5
             },
             {
               "path": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.R",
@@ -1241,7 +1241,7 @@
           "documentation": [
             {
               "path": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.README.md",
-              "line": 123
+              "line": 171
             }
           ],
           "dictionary_entries": [],
@@ -1260,7 +1260,7 @@
           "documentation": [
             {
               "path": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.README.md",
-              "line": 7
+              "line": 11
             }
           ],
           "dictionary_entries": [],
@@ -1276,7 +1276,7 @@
           "documentation": [
             {
               "path": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.README.md",
-              "line": 161
+              "line": 209
             }
           ],
           "dictionary_entries": [
@@ -1306,7 +1306,7 @@
           "documentation": [
             {
               "path": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.README.md",
-              "line": 165
+              "line": 213
             }
           ],
           "dictionary_entries": [],
@@ -1325,7 +1325,7 @@
           "documentation": [
             {
               "path": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.README.md",
-              "line": 7
+              "line": 5
             }
           ],
           "dictionary_entries": [],
@@ -1336,8 +1336,8 @@
       },
       "analysis_row_unit": "One cortical area by analysis dimension by distance: approximate mean Sholl intersections.",
       "source_comparison": "partial: recoverable repairs made; specific evidence gap retained",
-      "source_comparison_evidence": "Retrieved official Benavides-Piccione2006 publisher ZIP via its actual public browser link: bhj041supptab1.pdf and.xls. The48-page PDF and3-sheet XLS provide90 cell records and156 variables, including540 Sholl counts. Retrieved all90 article-linked NeuroMorpho metadata records. The Docta title search now loads31 broad results, but the Ballesteros author query stalls; no thesis full text obtained. UCM CRIS search index supplies Teseo O130912 as an unverified catalog lead. Read all six Sholl columns for90 cells and inspected supplementary PDF5-12. Reproduced all18 author summary means exactly from30 cells per area. Original18 approximate3D means differ by at most0.5334 intersections. Seven already-read3D cap tips lie within0.1301 intersections /1.548 source pixels of companion mean±cell-SEM predictions; three exceed nominal1-pixel reading precision. These are consistency checks, not proof of the original statistic or exact cell identity. Workbook temporal key reconciled to S2 using30 secondary-somatosensory metadata records; raw label retained. XLS25mm header checked against PDF/Methods25um. See ____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv.",
-      "source_next_action": "Inspect the located UCM thesis (OCLC1025299143;T29057/T591.48BALcel), particularly2D Sholl data and original error definition. Follow Teseo O130912 only after verifying its original record. Use recovered3D supplement/metadata as comparison evidence; retain original uncertainty fields and human signoff pending.",
+      "source_comparison_evidence": "Original publisher JPEG. Six separated connectors disambiguate the trajectories at 50 µm. Native strokes locate the 25-µm S2 2D mean; exposed diamond vertices and open-square outlines constrain the reviewed S2 and V2L/TeA readings at 100 and 125 µm.",
+      "source_next_action": "Use original artwork or underlying 2D measurements to resolve the remaining 58 endpoint directions and identify the uncertainty statistic. The companion data independently reproduce all 18 author 3D regional means.",
       "replot_script": "BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_replot.R",
       "human_visual_signoff": "pending"
     },
@@ -4959,9 +4959,9 @@
           "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A_snapshot.csv",
           "layout_policy": "common_constructed_matrix",
           "role": "snapshot",
-          "row_count": 101,
+          "row_count": 102,
           "row_roles": {
-            "data": 101
+            "data": 102
           },
           "dictionary": "Chugani_etal_1987/reference_tables/Chugani_etal_1987_Figure2A_definitions.csv",
           "public_tsv": "",
@@ -4971,9 +4971,9 @@
           "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.csv",
           "layout_policy": "common_constructed_matrix",
           "role": "analysis",
-          "row_count": 101,
+          "row_count": 102,
           "row_roles": {
-            "data": 101
+            "data": 102
           },
           "dictionary": "Chugani_etal_1987/reference_tables/Chugani_etal_1987_Figure2A_definitions.csv",
           "public_tsv": "__Public/comparative-data/10.1002%2Fana.410220408_Figure2A.tsv",
@@ -4991,7 +4991,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.README.md",
-              "line": 7
+              "line": 11
             }
           ],
           "dictionary_entries": [],
@@ -5009,7 +5009,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.README.md",
-              "line": 21
+              "line": 5
             }
           ],
           "dictionary_entries": [
@@ -5032,7 +5032,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.README.md",
-              "line": 129
+              "line": 5
             }
           ],
           "dictionary_entries": [],
@@ -5049,7 +5049,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.README.md",
-              "line": 13
+              "line": 5
             }
           ],
           "dictionary_entries": [
@@ -5068,7 +5068,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.README.md",
-              "line": 7
+              "line": 5
             },
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.R",
@@ -5086,7 +5086,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.README.md",
-              "line": 157
+              "line": 169
             },
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.R",
@@ -5107,11 +5107,11 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.README.md",
-              "line": 27
+              "line": 39
             },
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.R",
-              "line": 108
+              "line": 112
             }
           ],
           "dictionary_entries": [],
@@ -5129,7 +5129,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.README.md",
-              "line": 123
+              "line": 135
             }
           ],
           "dictionary_entries": [
@@ -5148,11 +5148,11 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.README.md",
-              "line": 75
+              "line": 87
             },
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2A.R",
-              "line": 81
+              "line": 80
             }
           ],
           "dictionary_entries": [],
@@ -5195,8 +5195,8 @@
       },
       "analysis_row_unit": "One resolved region-by-age source glyph; a synthetic subject_slot is not a confirmed patient identity.",
       "source_comparison": "partial: recoverable repairs made; specific evidence gap retained",
-      "source_comparison_evidence": "Inspected locally held primary-author Chugani1998 review DOI10.1006/pmed.1998.0274, including actual Figure4 on PDF3/printed186. Screened local1991 and2001 sources by cohort. Figure4 is a four-region A regraph with traced vector outlines; connected paths include overprinted glyphs/axes rather than one path per original observation. No independently defensible additional1987 centre or patient ID established. The1991 paper concerns cat ontogeny and2001 concerns Romanian orphans. See ____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv.",
-      "source_next_action": "Seek original regional observations or genuinely distinct A artwork. Do not infer hidden marker multiplicity from traced reprint paths or use different-cohort PET values. Human signoff pending.",
+      "source_comparison_evidence": "Original p. 492 native bitmap. Two touching temporal rings have separately enclosed interiors. The right-hand 106-pixel interior gives a centre of (1192,583), about one native pixel. Other conflicting peak-window classifications are in the native candidate review.",
+      "source_next_action": "Resolve competing peak-age solid marker classes and obscured infant marks with original regional data or independent artwork. Nineteen provisional slots are unfilled, one measured glyph lacks a slot, and the count difference from the 120-cell ceiling is 18.",
       "replot_script": "Chugani_etal_1987/Chugani_etal_1987_Figure2A_replot.R",
       "human_visual_signoff": "pending"
     },
@@ -5252,7 +5252,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.README.md",
-              "line": 13
+              "line": 7
             }
           ],
           "dictionary_entries": [],
@@ -5270,7 +5270,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.README.md",
-              "line": 13
+              "line": 5
             }
           ],
           "dictionary_entries": [],
@@ -5291,7 +5291,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.README.md",
-              "line": 73
+              "line": 81
             }
           ],
           "dictionary_entries": [],
@@ -5308,7 +5308,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.README.md",
-              "line": 13
+              "line": 5
             }
           ],
           "dictionary_entries": [],
@@ -5325,7 +5325,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.README.md",
-              "line": 31
+              "line": 39
             },
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R",
@@ -5343,7 +5343,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.README.md",
-              "line": 53
+              "line": 61
             },
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R",
@@ -5364,7 +5364,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.README.md",
-              "line": 31
+              "line": 39
             },
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R",
@@ -5386,7 +5386,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.README.md",
-              "line": 13
+              "line": 21
             }
           ],
           "dictionary_entries": [
@@ -5405,7 +5405,7 @@
           "documentation": [
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.README.md",
-              "line": 55
+              "line": 63
             },
             {
               "path": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R",
@@ -5454,17 +5454,17 @@
       },
       "analysis_row_unit": "One resolved region-by-age glyph in a source panel; synthetic subject_slot does not authorize patient joins across regions.",
       "source_comparison": "partial: recoverable repairs made; specific evidence gap retained",
-      "source_comparison_evidence": "Checked newly located local Chugani1998,1991 and2001 sources for missing B/C observations. Shared the1998 actual-chart review with A. The1998 chart is A only;1991 cat data and2001 orphan comparisons are different cohorts. No B/C numeric table or better infant thalamus centre was supplied. See ____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv.",
-      "source_next_action": "Seek original B/C regional data/artwork. Keep the six same-paper group discrepancies active; do not replace a flagged centre with a value selected from its group mean. Human signoff pending.",
+      "source_comparison_evidence": "Reinspected the p. 492 strip at (1117,1486) and C-axis shapes at (637,2772) and (638,2808). Independent class and patient assignment are unresolved. Goyal Table S1 has no region or patient columns.",
+      "source_next_action": "Resolve the B middle calcarine square and C infant class/centre conflicts with original observations or independent artwork. Six group checks and 26 possible cohort cells remain unresolved. See the dated native candidate review.",
       "replot_script": "Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R",
       "human_visual_signoff": "pending"
     },
     "ClippertonAllen_etal_2019_Figure1": {
       "item": "ClippertonAllen_etal_2019_Figure1",
       "scope": "live figure-derived digitization",
-      "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "registry_source_format": "figure; plotted group means in article",
+      "source_citation": "Clipperton-Allen, A. E., Cohen, O. S., Aceti, M., Zucca, A., Levy, J., Ellegood, J., Lerch, J. P., & Page, D. T. (2019). Pten haploinsufficiency disrupts scaling across brain areas during development in mice. Transl Psychiatry, 9(1), 329. https://doi.org/10.1038/s41398-019-0656-6",
+      "source_identifier": "10.1038%2Fs41398-019-0656-6",
       "source_locator": "Clipperton-Allen 2019 PDF p. 4, Fig. 1 A/B",
       "source_locator_status": "recorded",
       "source_candidates": "ClippertonAllen_etal_2019/41398_2019_656_MOESM2_ESM.jpg; ClippertonAllen_etal_2019/41398_2019_656_MOESM3_ESM.jpg; ClippertonAllen_etal_2019/41398_2019_656_MOESM4_ESM.jpg; ClippertonAllen_etal_2019/41398_2019_656_MOESM5_ESM.jpg; ClippertonAllen_etal_2019/41398_2019_656_MOESM6_ESM.jpg; ClippertonAllen_etal_2019/41398_2019_656_MOESM7_ESM.jpg; ClippertonAllen_etal_2019/41398_2019_656_MOESM8_ESM.jpg; ClippertonAllen_etal_2019/41398_2019_656_MOESM9_ESM.jpg; ClippertonAllen_etal_2019/Clipperton-Alle-2019-Pten haploinsufficiency d.pdf",
@@ -7066,7 +7066,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 13
+              "line": 7
             }
           ],
           "dictionary_entries": [],
@@ -7084,7 +7084,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 21
+              "line": 5
             }
           ],
           "dictionary_entries": [],
@@ -7102,7 +7102,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 125
+              "line": 131
             }
           ],
           "dictionary_entries": [],
@@ -7116,7 +7116,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 15
+              "line": 5
             }
           ],
           "dictionary_entries": [],
@@ -7133,7 +7133,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 61
+              "line": 67
             }
           ],
           "dictionary_entries": [],
@@ -7147,7 +7147,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 155
+              "line": 161
             }
           ],
           "dictionary_entries": [],
@@ -7163,7 +7163,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 152
+              "line": 7
             },
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).R",
@@ -7181,7 +7181,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 147
+              "line": 153
             }
           ],
           "dictionary_entries": [
@@ -7200,7 +7200,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 11
+              "line": 5
             },
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).R",
@@ -7218,7 +7218,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 125
+              "line": 131
             }
           ],
           "dictionary_entries": [],
@@ -7237,7 +7237,7 @@
           "documentation": [
             {
               "path": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).README.md",
-              "line": 9
+              "line": 5
             }
           ],
           "dictionary_entries": [],
@@ -7248,8 +7248,8 @@
       },
       "analysis_row_unit": "One resolved plotted age/glucose-uptake point, retaining secondary-source provenance.",
       "source_comparison": "partial: recoverable repairs made; specific evidence gap retained",
-      "source_comparison_evidence": "Pursued the Muzik1999 frontal mathematical-model lead with focused full-text discovery; no original-observation table or different Feinberg artwork retrieved. Screened new local Chugani reviews for suitable cohort/figure scope. No independently identifiable29th original circle recovered. Later regraphs and different-cohort observations cannot establish the hidden original centre. See ____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv.",
-      "source_next_action": "Obtain original1990 Figure1c artwork or underlying29-observation table. Muzik1999 remains a bibliographic lead without inspected full data. Human signoff pending.",
+      "source_comparison_evidence": "The 28 native circles lie in three separated age clusters with 10, 12 and 6 centres. The cited primary cohort has 11, 12 and 6 children across those same broad intervals. The one-count difference is in the infant/toddler interval, conditional on common cohort membership.",
+      "source_next_action": "Obtain the original 29 frontal observations or different artwork to distinguish the unlocated infant/toddler measurement. The count comparison cannot identify an age or value.",
       "replot_script": "Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c)_replot.R",
       "human_visual_signoff": "pending"
     },
@@ -10530,7 +10530,7 @@
           "documentation": [
             {
               "path": "Heffner_etal_2007/Heffner_etal_2007_Figure6.README.md",
-              "line": 5
+              "line": 12
             }
           ],
           "dictionary_entries": [],
@@ -10539,9 +10539,14 @@
           "declaration_evidence": []
         },
         "panel_and_series": {
-          "status": "not_indexed",
+          "status": "documentation_reference",
           "fields": [],
-          "documentation": [],
+          "documentation": [
+            {
+              "path": "Heffner_etal_2007/Heffner_etal_2007_Figure6.README.md",
+              "line": 13
+            }
+          ],
           "dictionary_entries": [],
           "reference_files": [],
           "declaration": "",
@@ -10555,7 +10560,7 @@
           "documentation": [
             {
               "path": "Heffner_etal_2007/Heffner_etal_2007_Figure6.README.md",
-              "line": 125
+              "line": 5
             }
           ],
           "dictionary_entries": [
@@ -10586,7 +10591,7 @@
           "documentation": [
             {
               "path": "Heffner_etal_2007/Heffner_etal_2007_Figure6.README.md",
-              "line": 81
+              "line": 13
             }
           ],
           "dictionary_entries": [],
@@ -10595,18 +10600,28 @@
           "declaration_evidence": []
         },
         "calibration": {
-          "status": "source_specific_scope",
+          "status": "documentation_reference",
           "fields": [],
-          "documentation": [],
+          "documentation": [
+            {
+              "path": "Heffner_etal_2007/Heffner_etal_2007_Figure6.README.md",
+              "line": 14
+            }
+          ],
           "dictionary_entries": [],
           "reference_files": [],
           "declaration": "",
           "declaration_evidence": []
         },
         "reading_precision": {
-          "status": "source_specific_scope",
+          "status": "documentation_reference",
           "fields": [],
-          "documentation": [],
+          "documentation": [
+            {
+              "path": "Heffner_etal_2007/Heffner_etal_2007_Figure6.README.md",
+              "line": 21
+            }
+          ],
           "dictionary_entries": [],
           "reference_files": [],
           "declaration": "",
@@ -10618,7 +10633,7 @@
           "documentation": [
             {
               "path": "Heffner_etal_2007/Heffner_etal_2007_Figure6.README.md",
-              "line": 209
+              "line": 250
             }
           ],
           "dictionary_entries": [],
@@ -10641,7 +10656,7 @@
           "documentation": [
             {
               "path": "Heffner_etal_2007/Heffner_etal_2007_Figure6.README.md",
-              "line": 178
+              "line": 219
             },
             {
               "path": "Heffner_etal_2007/Heffner_etal_2007_Figure6.R",
@@ -10661,7 +10676,7 @@
           "documentation": [
             {
               "path": "Heffner_etal_2007/Heffner_etal_2007_Figure6.README.md",
-              "line": 5
+              "line": 40
             }
           ],
           "dictionary_entries": [],
@@ -10672,8 +10687,8 @@
       },
       "analysis_row_unit": "",
       "source_comparison": "partial: recoverable repairs made; specific evidence gap retained",
-      "source_comparison_evidence": "Inspected archived author2007-labeled ASA presentation from supplied second folder, captured2010-08-02. Preserved original PPS and converted PDF. Inspected relevant slides8-10. Existing1992 visual-localization paper has an alternate scanned author copy but no newly verified groundhog numeric statement. Local PPS SHA1 differs from manifest CDX digest; exact capture attribution unverified. Four PDF copies match their manifest CDX digests. Followed the3 archived homepages-host species links and retrieved exact April2005 author tables; all3 match CDX SHA1. Slide9 shows dog/gerbil/pig retinal wholemounts. Slide10 is the localization-versus-best-vision graph with numbered species, including the approximate90-degree neighborhood; no explicit90.2-degree table/value or specimen provenance is supplied. The sole embedded OLE object is on high-frequency hearing slide4, not the vision graph. The five-rodent hearing paper reports audiograms, not retinal widths. Recovered groundhog author page gives hearing range0.040-27.5kHz at60dB; no retinal width. This does not establish historical90.2 degrees. See ____TODO/figure_wayback_source_review_2026-12-01.csv.",
-      "source_next_action": "Inspect1992 ARO abstract146/page51 and a hydrated Bath source annotation. The newly indexed archive is an available local acquisition source, but an audiogram or unlabeled coordinate is not retinal-width documentation.",
+      "source_comparison_evidence": "Two archived Bath workbooks record groundhog field-of-best-vision width 90.2°. The visual-field citation cells are blank, while Conesa et al. (1992) accompanies a sound-localisation threshold. Figure 6 glyph 7 independently lies near 90 degrees.",
+      "source_next_action": "Inspect the cited 1992 meeting abstract (candidate no. 146, printed p. 51) or a contemporaneous source that identifies the retinal measurement. Distinguish the modern 90.5° measurement from the historical compilation.",
       "replot_script": "",
       "human_visual_signoff": "pending"
     },
@@ -11908,13 +11923,15 @@
       "registry_source_format": "",
       "source_citation": "Herculano-Houzel, S., Watson, C., & Paxinos, G. (2013). Distribution of neurons in functional areas of the mouse cerebral cortex reveals quantitatively different cortical zones. Front Neuroanat, 7, 35. https://doi.org/10.3389/fnana.2013.00035",
       "source_identifier": "10.3389%2Ffnana.2013.00035",
-      "source_locator": "Herculano-Houzel 2013 Table 1, Table1a sheet in HerculanoHouzel_etal_2013_Table1-a_snapshot.xlsx; Figure 2 top-left identifies the plotted area roster.",
+      "source_locator": "Herculano-Houzel 2013 Table 1 (p. 3), sheet Table1, cells A2:J20 in HerculanoHouzel_etal_2013_Table1-a_snapshot.xlsx. Figure 2 top left (p. 5) identifies the plotted area labels and symbols.",
       "source_locator_status": "recorded",
       "source_candidates": "",
       "documentation": [
         "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft.README.md"
       ],
-      "dictionaries": [],
+      "dictionaries": [
+        "HerculanoHouzel_etal_2013/reference_tables/HerculanoHouzel_etal_2013_Figure2TopLeft_definitions.csv"
+      ],
       "tables": [
         {
           "path": "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft.csv",
@@ -11940,15 +11957,6 @@
           "declaration_evidence": []
         },
         "panel_and_series": {
-          "status": "not_indexed",
-          "fields": [],
-          "documentation": [],
-          "dictionary_entries": [],
-          "reference_files": [],
-          "declaration": "",
-          "declaration_evidence": []
-        },
-        "measurement_units": {
           "status": "documentation_reference",
           "fields": [],
           "documentation": [
@@ -11962,10 +11970,33 @@
           "declaration": "",
           "declaration_evidence": []
         },
-        "statistical_uncertainty": {
-          "status": "source_specific_scope",
+        "measurement_units": {
+          "status": "documentation_reference",
           "fields": [],
-          "documentation": [],
+          "documentation": [
+            {
+              "path": "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft.README.md",
+              "line": 4
+            }
+          ],
+          "dictionary_entries": [
+            "region",
+            "neurones",
+            "vol mm^3"
+          ],
+          "reference_files": [],
+          "declaration": "",
+          "declaration_evidence": []
+        },
+        "statistical_uncertainty": {
+          "status": "documentation_reference",
+          "fields": [],
+          "documentation": [
+            {
+              "path": "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft.README.md",
+              "line": 28
+            }
+          ],
           "dictionary_entries": [],
           "reference_files": [],
           "declaration": "",
@@ -11995,7 +12026,7 @@
           "documentation": [
             {
               "path": "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft.R",
-              "line": 22
+              "line": 18
             }
           ],
           "dictionary_entries": [],
@@ -12004,33 +12035,6 @@
           "declaration_evidence": []
         },
         "observation_level": {
-          "status": "not_indexed",
-          "fields": [],
-          "documentation": [],
-          "dictionary_entries": [],
-          "reference_files": [],
-          "declaration": "",
-          "declaration_evidence": []
-        },
-        "sample_size": {
-          "status": "source_specific_scope",
-          "fields": [],
-          "documentation": [],
-          "dictionary_entries": [],
-          "reference_files": [],
-          "declaration": "",
-          "declaration_evidence": []
-        },
-        "axis_scale": {
-          "status": "source_specific_scope",
-          "fields": [],
-          "documentation": [],
-          "dictionary_entries": [],
-          "reference_files": [],
-          "declaration": "",
-          "declaration_evidence": []
-        },
-        "provenance": {
           "status": "documentation_reference",
           "fields": [],
           "documentation": [
@@ -12043,21 +12047,63 @@
           "reference_files": [],
           "declaration": "",
           "declaration_evidence": []
+        },
+        "sample_size": {
+          "status": "documentation_reference",
+          "fields": [],
+          "documentation": [
+            {
+              "path": "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft.README.md",
+              "line": 6
+            }
+          ],
+          "dictionary_entries": [],
+          "reference_files": [],
+          "declaration": "",
+          "declaration_evidence": []
+        },
+        "axis_scale": {
+          "status": "documentation_reference",
+          "fields": [],
+          "documentation": [
+            {
+              "path": "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft.README.md",
+              "line": 27
+            }
+          ],
+          "dictionary_entries": [],
+          "reference_files": [],
+          "declaration": "",
+          "declaration_evidence": []
+        },
+        "provenance": {
+          "status": "documentation_reference",
+          "fields": [],
+          "documentation": [
+            {
+              "path": "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft.README.md",
+              "line": 13
+            }
+          ],
+          "dictionary_entries": [],
+          "reference_files": [],
+          "declaration": "",
+          "declaration_evidence": []
         }
       },
       "analysis_row_unit": "",
       "source_comparison": "not promoted by metadata audit",
       "source_comparison_evidence": "",
       "source_next_action": "Retain source-specific scientific review separately from this metadata inventory.",
-      "replot_script": "",
+      "replot_script": "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft_replot.R",
       "human_visual_signoff": "pending"
     },
     "Hevner_etal_1995_Figure31": {
       "item": "Hevner_etal_1995_Figure31",
       "scope": "live figure-derived digitization",
-      "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "registry_source_format": "Figure (bar chart, 3 panels, mean + S.E.M. caps) in a scanned journal page; no printed table. Constructed snapshot: bars digitised programmatically by Hevner_etal_1995_Figure31_snapshot.R from a 600-dpi pdftools render (frame, inner ticks, bar top, cap centre; linear tick fit with skew interpolation; 1 px = 0.23 / 2.5 / 0.00007 units in A / B / C), cross-checked against an independent pypdfium2 digitisation (agreement within 1 px). Four bars also printed in the text (158, 1760 whole brain; 157 ± 17 cerebellar cortex; 1760 ± 150 visual cortex) are carried as anchors and take precedence. Legible: sharp bars at 600 dpi; one printed N.D. position.",
+      "source_citation": "Hevner, R. F., Liu, S., & Wong-Riley, M. T. (1995). A metabolic map of cytochrome oxidase in the rat brain: histochemical, densitometric and biochemical studies. Neuroscience, 65(2), 313-342. https://doi.org/10.1016/0306-4522(94)00514-6",
+      "source_identifier": "10.1016%2F0306-4522(94)00514-6",
       "source_locator": "Hevner et al. 1995 PDF p. 24 / printed p. 336, Fig. 31 A-C",
       "source_locator_status": "recorded",
       "source_candidates": "Hevner_etal_1995/Hevner-1995-A metabolic map of cytochrome oxid.pdf",
@@ -12321,9 +12367,9 @@
     "Hevner_etal_1995_Figure32": {
       "item": "Hevner_etal_1995_Figure32",
       "scope": "live figure-derived digitization",
-      "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "registry_source_format": "Figure (horizontal bar chart, 11 bars, mean + S.E.M. caps) in a scanned journal page; no printed table. Constructed snapshot: bars digitised programmatically by Hevner_etal_1995_Figure32_snapshot.R from a 600-dpi pdftools render (frame, inner x ticks 0.1-0.6, bar right edge, cap centre; 1 px = 0.00043 OD), cross-checked against an independent pypdfium2 digitisation (within 1 px). CA3 (0.495 ± 0.017) and CA1 (0.357 ± 0.005) are also printed in the text (p. 337) and carried as anchors. Legible: sharp bars at 600 dpi.",
+      "source_citation": "Hevner, R. F., Liu, S., & Wong-Riley, M. T. (1995). A metabolic map of cytochrome oxidase in the rat brain: histochemical, densitometric and biochemical studies. Neuroscience, 65(2), 313-342. https://doi.org/10.1016/0306-4522(94)00514-6",
+      "source_identifier": "10.1016%2F0306-4522(94)00514-6",
       "source_locator": "Hevner et al. 1995 PDF p. 26 / printed p. 338, Fig. 32",
       "source_locator_status": "recorded",
       "source_candidates": "Hevner_etal_1995/Hevner-1995-A metabolic map of cytochrome oxid.pdf",
@@ -14063,8 +14109,8 @@
       "item": "Itoh_etal_2001_Figure2",
       "scope": "live figure-derived digitization",
       "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "source_citation": "Itoh, Y., Esaki, T., Kaneshige, M., Suzuki, H., Cook, M., Sokoloff, L., Cheng, S. Y., & Nunez, J. (2001). Brain glucose utilization in mice with a targeted mutation in the thyroid hormone alpha or beta receptor gene. Proc Natl Acad Sci U S A, 98(17), 9913-9918. https://doi.org/10.1073/pnas.171319498",
+      "source_identifier": "10.1073%2Fpnas.171319498",
       "source_locator": "Itoh 2001, printed p. 9916, PDF p. 4, Fig. 2",
       "source_locator_status": "recorded",
       "source_candidates": "Itoh_etal_2001/Itoh-2001-Brain glucose utilization in mice wi.pdf",
@@ -16570,7 +16616,7 @@
           "documentation": [
             {
               "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7.README.md",
-              "line": 5
+              "line": 13
             }
           ],
           "dictionary_entries": [],
@@ -16586,7 +16632,7 @@
           "documentation": [
             {
               "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7.README.md",
-              "line": 147
+              "line": 189
             }
           ],
           "dictionary_entries": [],
@@ -16605,7 +16651,7 @@
           "documentation": [
             {
               "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7.README.md",
-              "line": 9
+              "line": 10
             }
           ],
           "dictionary_entries": [],
@@ -16619,7 +16665,7 @@
           "documentation": [
             {
               "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7.README.md",
-              "line": 15
+              "line": 6
             }
           ],
           "dictionary_entries": [],
@@ -16636,7 +16682,7 @@
           "documentation": [
             {
               "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7.README.md",
-              "line": 53
+              "line": 6
             }
           ],
           "dictionary_entries": [],
@@ -16652,7 +16698,7 @@
           "documentation": [
             {
               "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7.README.md",
-              "line": 164
+              "line": 19
             }
           ],
           "dictionary_entries": [],
@@ -16668,7 +16714,7 @@
           "documentation": [
             {
               "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7.README.md",
-              "line": 73
+              "line": 115
             }
           ],
           "dictionary_entries": [],
@@ -16682,7 +16728,7 @@
           "documentation": [
             {
               "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7.README.md",
-              "line": 178
+              "line": 220
             }
           ],
           "dictionary_entries": [],
@@ -16708,7 +16754,7 @@
           "documentation": [
             {
               "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7.README.md",
-              "line": 146
+              "line": 188
             }
           ],
           "dictionary_entries": [],
@@ -16728,7 +16774,7 @@
           "documentation": [
             {
               "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7.README.md",
-              "line": 5
+              "line": 29
             }
           ],
           "dictionary_entries": [],
@@ -16739,8 +16785,8 @@
       },
       "analysis_row_unit": "One resolved source comparative marker; paired high and low hearing limits remain on the same row.",
       "source_comparison": "partial: recoverable repairs made; specific evidence gap retained",
-      "source_comparison_evidence": "Inspected user-provided Wayback PDFs for1980 Glires,1985 cricetid rodents,2001 five-rodent audiograms and2010 capture of1998 Koay paper. Recovered original public-source files where current live routes failed. Created missing Heffner_Masterton_1980 source folder; retained existing paper identities for1985/2001/1998. Followed the3 archived homepages-host species links and retrieved exact April2005 author tables; all3 match CDX SHA1. Primary2001 Results3.1/PDF4/printed141 gives chipmunk39Hz-52kHz. Primary1980 PDF10/printed1593 gives kangaroo-rat42Hz at60dB;1985 Table1/PDF8/printed282 gives0.042kHz-52kHz and marks low limit extrapolated. Current approximate Figure7 limits are chipmunk43.4Hz/51.72kHz and kangaroo41.9Hz/51.77kHz. Original24/32 ink/label overlap remains unresolved; printed39Hz is not a measured1998 source centre. The2005 author pages explicitly give chipmunk0.039/52 and kangaroo0.042/52kHz at60dB, corroborating source numbers without identifying the occluded1998 centres. Kangaroo threshold table combines1972/1980 sources and has a2-vs20uN/m2 header discrepancy; raw HTML preserved. See ____TODO/figure_wayback_source_review_2026-12-01.csv.",
-      "source_next_action": "Use the recovered author thresholds/ranges to investigate the chipmunk43.4-vs39Hz discrepancy and seek original Figure7 artwork for exact24/32 centres. Retain source-labelled pressure, mixed-source and partial-individual caveats; do not replace figure coordinates with website limits.",
+      "source_comparison_evidence": "Two touching filled discs beside the dashed line were compared with 25 isolated source discs, using both original/author scans. Two-disc image residuals were smaller in all 24 sensitivity comparisons. Neither label has a leader.",
+      "source_next_action": "Seek labelled original artwork or source observations identifying each disc directly. The measured disc geometry is separable; the two unled labels leave their assignments provisional.",
       "replot_script": "Koay_etal_1998_a/Koay_etal_1998_a_Figure7_replot.R",
       "human_visual_signoff": "pending"
     },
@@ -23162,9 +23208,9 @@
     "Sheridan_etal_2012_Figure1": {
       "item": "Sheridan_etal_2012_Figure1",
       "scope": "live figure-derived digitization",
-      "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "registry_source_format": "figure; embedded raster; approximate pixel reading of bar tops and SEM caps",
+      "source_citation": "Sheridan, M. A., Fox, N. A., Zeanah, C. H., McLaughlin, K. A., & Nelson, C. A. (2012). Variation in neural development as a result of exposure to institutionalization early in childhood. Proceedings of the National Academy of Sciences, 109, 12927–12932. https://doi.org/10.1073/pnas.1200041109",
+      "source_identifier": "10.1073%2Fpnas.1200041109",
       "source_locator": "Sheridan et al. 2012 PDF p. 2, Fig. 1",
       "source_locator_status": "recorded",
       "source_candidates": "Sheridan_etal_2012/Sheridan-2012-Variation in neural development.pdf",
@@ -23406,9 +23452,9 @@
     "Sheridan_etal_2012_Figure2": {
       "item": "Sheridan_etal_2012_Figure2",
       "scope": "live figure-derived digitization",
-      "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "registry_source_format": "figure; embedded raster; approximate pixel reading of bar tops and SEM caps",
+      "source_citation": "Sheridan, M. A., Fox, N. A., Zeanah, C. H., McLaughlin, K. A., & Nelson, C. A. (2012). Variation in neural development as a result of exposure to institutionalization early in childhood. Proceedings of the National Academy of Sciences, 109, 12927–12932. https://doi.org/10.1073/pnas.1200041109",
+      "source_identifier": "10.1073%2Fpnas.1200041109",
       "source_locator": "Sheridan et al. 2012 PDF p. 3, Fig. 2",
       "source_locator_status": "recorded",
       "source_candidates": "Sheridan_etal_2012/Sheridan-2012-Variation in neural development.pdf",
@@ -24862,9 +24908,9 @@
     "Titova_etal_2013_Figure1": {
       "item": "Titova_etal_2013_Figure1",
       "scope": "live figure-derived printed forest plot",
-      "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "registry_source_format": "figure; forest plot in article",
+      "source_citation": "Titova, O. E., Hjorth, O. C., Schioth, H. B., & Brooks, S. J. (2013). Anorexia nervosa is linked to reduced brain structure in reward and somatosensory regions: a meta-analysis of VBM studies. BMC Psychiatry, 13(1), 110. https://doi.org/10.1186/1471-244X-13-110",
+      "source_identifier": "10.1186%2F1471-244X-13-110",
       "source_locator": "Titova et al. 2013 PDF p. 6, Fig. 1",
       "source_locator_status": "recorded",
       "source_candidates": "Titova_etal_2013/12888_2012_1318_MOESM2_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM3_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM4_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM5_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM6_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM7_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM8_ESM.pdf; Titova_etal_2013/Titova-2013-Anorexia nervosa is linked to redu.pdf",
@@ -25062,9 +25108,9 @@
     "Titova_etal_2013_Figure2": {
       "item": "Titova_etal_2013_Figure2",
       "scope": "live figure-derived printed forest plot",
-      "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "registry_source_format": "figure; forest plot in article",
+      "source_citation": "Titova, O. E., Hjorth, O. C., Schioth, H. B., & Brooks, S. J. (2013). Anorexia nervosa is linked to reduced brain structure in reward and somatosensory regions: a meta-analysis of VBM studies. BMC Psychiatry, 13(1), 110. https://doi.org/10.1186/1471-244X-13-110",
+      "source_identifier": "10.1186%2F1471-244X-13-110",
       "source_locator": "Titova et al. 2013 PDF p. 6, Fig. 2",
       "source_locator_status": "recorded",
       "source_candidates": "Titova_etal_2013/12888_2012_1318_MOESM2_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM3_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM4_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM5_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM6_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM7_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM8_ESM.pdf; Titova_etal_2013/Titova-2013-Anorexia nervosa is linked to redu.pdf",
@@ -25262,9 +25308,9 @@
     "Titova_etal_2013_Figure3": {
       "item": "Titova_etal_2013_Figure3",
       "scope": "live figure-derived printed forest plot",
-      "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "registry_source_format": "figure; forest plot in article",
+      "source_citation": "Titova, O. E., Hjorth, O. C., Schioth, H. B., & Brooks, S. J. (2013). Anorexia nervosa is linked to reduced brain structure in reward and somatosensory regions: a meta-analysis of VBM studies. BMC Psychiatry, 13(1), 110. https://doi.org/10.1186/1471-244X-13-110",
+      "source_identifier": "10.1186%2F1471-244X-13-110",
       "source_locator": "Titova et al. 2013 PDF p. 7, Fig. 3",
       "source_locator_status": "recorded",
       "source_candidates": "Titova_etal_2013/12888_2012_1318_MOESM2_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM3_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM4_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM5_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM6_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM7_ESM.png; Titova_etal_2013/12888_2012_1318_MOESM8_ESM.pdf; Titova_etal_2013/Titova-2013-Anorexia nervosa is linked to redu.pdf",
@@ -26507,9 +26553,9 @@
     "Wu_etal_2000_Figure21": {
       "item": "Wu_etal_2000_Figure21",
       "scope": "live figure-derived digitization",
-      "registry_source_format": "",
-      "source_citation": "",
-      "source_identifier": "",
+      "registry_source_format": "figure; digitized from local EndNote PDF page 34 / printed page 173",
+      "source_citation": "Wu, C. W.-H., Bichot, N. P., & Kaas, J. H. (2000). Converging evidence from microstimulation, architecture, and connections for multiple motor areas in the frontal and cingulate cortex of prosimian primates. Journal of Comparative Neurology, 423(1), 140–177. https://doi.org/10.1002/1096-9861(20000717)423:1<140::AID-CNE12>3.0.CO;2-3",
+      "source_identifier": "10.1002%2F1096-9861(20000717)423%3A1%3C140%3A%3AAID-CNE12%3E3.0.CO;2-3",
       "source_locator": "Wu et al. 2000 Fig. 21 preserved source image",
       "source_locator_status": "recorded",
       "source_candidates": "",

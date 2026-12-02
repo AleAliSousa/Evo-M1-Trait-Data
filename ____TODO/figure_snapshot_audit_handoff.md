@@ -1,5 +1,28 @@
 # Handoff: extend the source/snapshot audit to figures
 
+## 2026-12-01 metadata consistency pass (current metadata note)
+
+Audited all125 figure-ledger items, the independent Kuzawa reference, and four
+additional figure-named printed/source-native datasets. The common metadata
+index is `_keys/figure_metadata.json`; workflow and exact validation details are
+in `____TODO/figure_metadata_audit_README.md`.
+
+Harmonized8 metadata header aliases and4 caption/note row roles, completed all64
+common analysis dictionaries, and replaced superseded extraction descriptions.
+All57,480 original non-format cells across128 common matrices are exact; all64
+CSV/public-TSV pairs agree. All9 affected replots ran, were inspected against
+preserved sources, and remain byte-identical. Scientific values, source order,
+identity caveats and all125 human signoffs (pending) are unchanged. The six
+whole scientific source gaps remain partial. Metadata-only follow-ups and
+intentionally empty fields are separately indexed; unknown sample sizes or
+uncertainty types are not inferred.
+
+The complete source audit currently stops at a pre-existing local
+Benavides-Piccione supplement XLS byte/checksum mismatch. The original ZIP is
+preserved; this pass left the already-modified local XLS unchanged. Review the
+local XLS against that ZIP before changing either. The source assertion was not
+weakened; metadata/layout/preservation checks pass independently.
+
 ## 2026-12-01 user-provided Heffner Wayback collections (current acquisition note)
 
 Indexed both user-provided archive roots in `figure_wayback_sources_2026-12-01.json`.

@@ -97,3 +97,11 @@ The constructed snapshot and analysis tables use the shared figure-matrix conven
 Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
 Commands: `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure6.R`; `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure6_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+## Metadata consistency audit (2026-12-01)
+
+Marked the Figure-7-only beluga roster row as caption context, retaining its blank Figure 6 values and blank value_origin. Updated the obsolete point-13 recovery description. The source regression is omitted from the replot.
+
+Scientific values, units, source row order and existing identity/quality caveats are unchanged. The metadata index in `_keys/figure_metadata.json` records the analysis row unit and evidence locations; item-field dictionaries describe every analysis column.
+
+Commands from the repository root: `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure6.R`; `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure6_replot.R`. The saved replot PNG is byte-identical to the pre-metadata version. Assistant inspection against the preserved source confirmed the same panels, series, axis scales, relative shape and available uncertainty. This is a metadata/shape check; human scientific/visual signoff remains pending.

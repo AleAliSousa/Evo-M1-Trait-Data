@@ -6,6 +6,53 @@ extraction matrix is our design. This policy applies to constructed figure
 matrices. A printed table or a source-native author download keeps its original
 snapshot layout and bytes.
 
+## Metadata index and missing information
+
+`figure_metadata.json` provides the same metadata envelope for all 125 items in
+the figure audit ledger, the independent Kuzawa reference, and four additional
+figure-named printed/source-native datasets. It links source identities and
+locators, item documentation, dictionaries, table roles, row units, taxon/series
+fields, units, uncertainty, source coordinates, calibration, axis scales,
+reading precision, biological sample-size evidence, and scientific review status.
+The extra filename candidates are classified from their existing READMEs:
+Demirci is printed figure labels; Herculano-Houzel uses printed Table 1 and an
+existing derivation; Mayer uses Results text; Smaers uses author source data.
+Their inclusion does not turn them into graph digitizations.
+
+Every one of the 64 common analysis tables has a dictionary entry for every
+column. `figure_metadata_annotations.json` records reviewed analysis-row units
+and scope/axis declarations from existing readers, replots and documentation.
+Snapshot field names and reversible original headers remain indexed separately;
+a descriptive header is not automatically a complete scientific definition.
+
+Metadata statuses distinguish a recorded field, a documentation pointer, an
+explicit declaration, an inapplicable topic, a source-specific layout, and
+information not yet indexed. A pointer means that relevant documentation was
+located; it does not establish that every row is complete or settle conflicting
+historical text. `____TODO/figure_metadata_empty_fields.csv` separately counts
+empty metadata cells in `data` rows. Those blanks may be intentional (anonymous
+glyph, unresolved identity, missing endpoint, unspecified sample size); they
+must not be filled by copying a neighboring row or guessing from appearance.
+`____TODO/figure_metadata_gaps.csv` keeps a concrete next action for unindexed
+topics. These metadata follow-ups are separate from the six scientific source
+gaps in the figure ledger and from human scientific/visual signoff.
+
+Retain the distinction between biological n, the number of plotted observations,
+and a local row count. An unspecified error bar stays unspecified, and reading
+precision stays separate from biological uncertainty. Existing source order,
+taxon assertions, units, numeric text and real zeros remain authoritative.
+Pixel/PDF-point centers use the common coordinate names; bar edges, label
+positions, contour vertices and calibration anchors retain their distinct roles.
+
+The reviewed metadata-only repairs are reproducible with
+`python3 ____TODO/standardize_figure_metadata.py --apply`. The formatter retains
+explicit `row_type_overrides` for source captions/notes so a reader rerun cannot
+silently turn them back into observations. Original source cells remain available
+through the compatibility mapping. Rebuild the metadata indexes with
+`python3 ____TODO/audit_figure_metadata.py` and verify exact scientific-cell
+preservation with `python3 ____TODO/verify_figure_metadata.py`. The immutable
+start-of-pass inputs are listed in `____TODO/figure_metadata_before_inputs.csv`.
+
 ## Rows and columns
 
 Keep one record per extracted unit at the item's declared observation level.

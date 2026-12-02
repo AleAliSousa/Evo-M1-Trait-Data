@@ -1,0 +1,32 @@
+{
+  "audit_date": "2026-12-01",
+  "metadata_items_indexed": 130,
+  "original_figure_ledger_items": 125,
+  "common_matrices_verified": 128,
+  "common_matrix_original_nonformat_cells_preserved": 57480,
+  "metadata_header_aliases": 8,
+  "source_context_row_roles_corrected": 4,
+  "public_tsv_pairs_equal": 64,
+  "analysis_dictionaries_complete": 64,
+  "before_captures_hash_verified": 372,
+  "source_specific_inputs_verified_against_recorded_states": 121,
+  "preexisting_or_protected_input_records_verified": 29,
+  "field_entries_indexed": 3238,
+  "common_metadata_topics_unindexed": 32,
+  "metadata_fields_with_empty_data_cells": 12,
+  "empty_metadata_cells_preserved": 328,
+  "metadata_index_followups": 93,
+  "source_specific_metadata_index_followups": 61,
+  "followups_by_topic": {
+    "panel_and_series": 22,
+    "observation_level": 21,
+    "sample_size": 32,
+    "measurement_units": 18
+  },
+  "replots_rerun_and_byte_identical": 9,
+  "scientific_values_changed": 0,
+  "existing_human_signoffs_pending_unchanged": 125,
+  "unrelated_preexisting_files_changed_since_audit": [],
+  "preexisting_source_checksum_issues": [],
+  "scope": "Metadata aliases, explicit record roles, field dictionaries and evidence indexes only. All scientific cell text and source order preserved exactly. Documentation pointers and row-unit declarations are not human scientific approval."
+}

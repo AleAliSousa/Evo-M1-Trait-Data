@@ -1,0 +1,182 @@
+[
+  {
+    "path": "BallesterosYáñez_etal_2006/reference_tables/BenavidesPiccione_etal_2006_bhj041supptab1.xls",
+    "sha256": "e840ee1cf74f4909975862017d7afa3d43aab9d9c1666b55c52777e83fd1cab6",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "3d9ae84e61bf0d92a21f15143c90fc84602aa3b46cb1af716431c36e4b392ec8"
+  },
+  {
+    "path": "Changizi__2001/Changizi__2001_Figure3.README.md",
+    "sha256": "8454ddb3800d6c274a5f40e9afe64891ab1496d890f2c788e5986f001d013de0",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "c6aae1cf5e5afd8f91a0f6f1d2ae318bc9221f0925f68ae1ead0e12061f25083"
+  },
+  {
+    "path": "Falcone_etal_2019/Falcone_variables.xlsx",
+    "sha256": "f873ff032557f3902e4afbe2fc2d05895870590f78ceca9f9bc538c4ea7b1934",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "c2651d0583c55ed75d36726b56b0e6ed1039173b68a6a5bb7f0fbb27f5c13a90"
+  },
+  {
+    "path": "Gillette_etal_1973/Gillette_etal_1973_ResultsText.R",
+    "sha256": "5c02c2b848b63846fdd4bf34b0ba289d27e73eed64419451c7586e1817dd3c72",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "7cb8e2b59f12c4d5f7c7f1bd34d34e04e1a40d9cf107da988c93cf8210b964bf"
+  },
+  {
+    "path": "Gillette_etal_1973/Gillette_etal_1973_ResultsText.README.md",
+    "sha256": "99fad7103c9afd9be098d99f30338986c3374a6a7885cefc1ca229e172edf283",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "5bbfefca6a2468fd5b5cf70a2f70626ac310150c03484d9f4064057ba249018a"
+  },
+  {
+    "path": "Heffner_etal_1994_b/Heffner_etal_1994_b_Figure3.R",
+    "sha256": "307ec2fb38e8152e47f80cd7e4e7319c691ec98d539f5fd531080de193f86a9b",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "a5a10b296b7d9d74eca0ac783653c6153627413d4c9380215ef9bf7e955006d1"
+  },
+  {
+    "path": "Heffner_etal_1994_b/Heffner_etal_1994_b_Figure3.README.md",
+    "sha256": "3d2a2729db688062f853fbdf9111a8af1add440ebedad54e5127aa7cdb5d5233",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "21b5ce54f37b3256f1cb588ab7cc6e561d2f16b63bc15863bbf7eca35b2b757d"
+  },
+  {
+    "path": "Heffner_etal_1994_b/Heffner_etal_1994_b_Figure3.csv",
+    "sha256": "500d228817ee38a229dfbc812405ab6d76d2d65c9275e6e52676fcc6a0db4a41",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "6679c91eb80c234364f4af1f6b13a623d55024f93c1a2d39fb81ac41fdfe8b75"
+  },
+  {
+    "path": "Heffner_etal_1994_b/reference_tables/Heffner_etal_1994_b_Figure3_definitions.csv",
+    "sha256": "667698d6d59b5073dceb8dac700142aad1ceccf8081061138d2807ebb4d1093b",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "22ffd281cf37e1d8f589a9d39c64867d21272de56c8a3ef54db9e507550195ea"
+  },
+  {
+    "path": "Iwaniuk_etal_2001/Iwaniuk_etal_2001_Table4_snapshot.xlsx",
+    "sha256": "553848c00265302af8fdb6ff4a46790f0aaf4087888ad2994799bb141bc25b88",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "a9d3b1e6cf130e62adb16bb202684286eb059b7f12df1056ca96bc6f7bec4d0b"
+  },
+  {
+    "path": "Sarko_etal_2011/Sarko_etal_2011_ResultsText.R",
+    "sha256": "e2ce55445861d4b17452833e5f34ff2b79ac5dbf8f97eff0b5061885068625ed",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "4ec1afb174c7e2a1dae59f873d0637fc14c4e6c81bc619076a09da7b3a33f5c7"
+  },
+  {
+    "path": "Sarko_etal_2011/Sarko_etal_2011_ResultsText.README.md",
+    "sha256": "789cc291cd5f06243ca53ad8ac60c40efdb89101e64a8a1aa359f96e13b25613",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "7dd5d306c920cea2fa8cd3379cc161950eef068138b1fea6ba53d1c4c9a8ea7b"
+  },
+  {
+    "path": "Sarko_etal_2011/Sarko_etal_2011_ResultsText.csv",
+    "sha256": "08fbf5bd4f352ccf56446192ad96fede14153215ecbf81b60682c554ded9cbac",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "d32074be1490057f5058ad3d505dd5eb3916bd7a1bd618e65a6ed2a655733093"
+  },
+  {
+    "path": "Smaers_etal_2017/Smaers_mmc1.xlsx",
+    "sha256": "de1fa552456a59241de807e1aa2e6733050449a809d3cb6ec72518399d511464",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "824b97adc24fe689d40f1007ea2ced76deaded02573bad4bb6399e73803671df"
+  },
+  {
+    "path": "__Public/comparative-data/10.1002%2Fcne.22504_ResultsText.tsv",
+    "sha256": "ec155d9d2f2630deaec32a3745b35e2895c2aedfa01036f1c370f80d4917f83f",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "a9101a65d43d73594788d761f5a747fc404c8d5203e6848b637d196c2c5a197b"
+  },
+  {
+    "path": "__Public/comparative-data/10.1016%2F0378-5955(94)90240-2_Figure3.tsv",
+    "sha256": "bc9bbefb1c6315f5a27b145d2e2d8da0320db473eafcf1e18afdfa80cfa46050",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "c89e33a43343c9948e9237ef4581987d4e0cea21ab308e48bc2036501ebd8bfe"
+  },
+  {
+    "path": "____TODO/build_figure_snapshot_audit_ledger.py",
+    "sha256": "a4dd9541c07d90425f38daddc42ff60cf81554df2d2186b13de7f09a815fd7cd",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "5fc1f38e588a88914f7dce9db060a460004f5278fdab95ec0522e62f9b0e16ff"
+  },
+  {
+    "path": "____TODO/figure_snapshot_audit_ledger.csv",
+    "sha256": "ebca92599de6208c634c70b8a650228cf98996611339eb588265e08a11a2a34b",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "f8b017b53bfc3fe92aaafcda7b48178e99882857f55c1e4f2244d3af92aaf645"
+  },
+  {
+    "path": "____TODO/figure_source_geometry_inputs.csv",
+    "sha256": "6c2ea47721be9f98d7941dd0e62a6bbb46aabe1c3508b41708743fea76976bd1",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "fc93fbe48c9f70f32925d7c89e44a7ad3b395db556f01ad1ea187818db5c06fb"
+  },
+  {
+    "path": "____TODO/text_snapshot_audit_plan.md",
+    "sha256": "d079f08ce6afff7f6469890edeffc602b9eb281ff68143c66d8b9cafbbdb74fd",
+    "git_status": " M",
+    "committed_sha256_before_metadata_audit": "1d737b7ffa3b3410dbee1d50e3ae566107ad936d76db59bdc39e4572228133b7"
+  },
+  {
+    "path": "Changizi__2001/Changizi__2001_Figure3.README 2.md",
+    "sha256": "c6aae1cf5e5afd8f91a0f6f1d2ae318bc9221f0925f68ae1ead0e12061f25083",
+    "git_status": "??",
+    "committed_sha256_before_metadata_audit": null
+  },
+  {
+    "path": "____TODO/text_snapshot_audit_ledger.csv",
+    "sha256": "74b8738a54f27478c7a461b3a893fe8ed25dfb6f9013903a2a223d87acf940c0",
+    "git_status": "??",
+    "committed_sha256_before_metadata_audit": null
+  },
+  {
+    "path": "____TODO/text_snapshot_claim_matrix.csv",
+    "sha256": "80a74236372ea1fc558b32f307765314bb75b8da934e8f82e0907ddb9736f381",
+    "git_status": "??",
+    "committed_sha256_before_metadata_audit": null
+  },
+  {
+    "path": "____TODO/text_snapshot_figure_crosswalk.csv",
+    "sha256": "a62ed2422b07f7d0baa03f8af569f37aa254a571fd028fc03b27e7ccbfddd907",
+    "git_status": "??",
+    "committed_sha256_before_metadata_audit": null
+  },
+  {
+    "path": "____TODO/text_snapshot_internal_checks.csv",
+    "sha256": "d475c08ea39370277c0544ac1df7859df47230a16178887b780c30eb95b14df8",
+    "git_status": "??",
+    "committed_sha256_before_metadata_audit": null
+  },
+  {
+    "path": "____TODO/text_snapshot_output_diff.csv",
+    "sha256": "1bd33b1f7a073e66e9bc3a74db6ce458e4a0ca01d9b48f052cc81fd4fbbe530b",
+    "git_status": "??",
+    "committed_sha256_before_metadata_audit": null
+  },
+  {
+    "path": "____TODO/verify_text_snapshot_audit.py",
+    "sha256": "ccc2922e755840f869f7f88a647accdd020c6fb5ec8f51b76aee928a838d81ab",
+    "git_status": "??",
+    "committed_sha256_before_metadata_audit": null
+  },
+  {
+    "path": "__ReadMe.xlsx",
+    "sha256": "c6bc9e7f0e8fecec38c6e30ae52a1633b5fc2ecfd34f6061110a0ebeaf73e169",
+    "git_status": "protected",
+    "committed_sha256_before_metadata_audit": "c6bc9e7f0e8fecec38c6e30ae52a1633b5fc2ecfd34f6061110a0ebeaf73e169"
+  },
+  {
+    "path": "__ReadMeAddON.xlsx",
+    "sha256": "9e60f9bc0fe80ccaf271773f7f6ef15e866371a5c58490d8e5c85260488bdcf7",
+    "git_status": "protected",
+    "committed_sha256_before_metadata_audit": "9e60f9bc0fe80ccaf271773f7f6ef15e866371a5c58490d8e5c85260488bdcf7"
+  },
+  {
+    "path": "Baldoni_etal_2025/Baldoni_etal_2025_Figure2_snapshot.csv",
+    "sha256": "1715a51863d74a806c8886e562a037e13fba5741c22a89b6255cb7f45ca1c7a3",
+    "git_status": "protected",
+    "committed_sha256_before_metadata_audit": "37d7ad7cc65c8041fac681bd4779a50d8e1cb456dc452d952afa13505acc87e3"
+  }
+]

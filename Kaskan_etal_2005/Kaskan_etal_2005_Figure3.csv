@@ -1,4 +1,4 @@
-"record_id","row_type","species_or_label","panel","group","y_variable","log_total_neocortex","log_y_value","source_page_x_pt","source_page_y_pt","source_marker_id"
+"record_id","row_type","species_or_label","panel","group","y_variable","log_total_neocortex","log_y_value","source_x_pt","source_y_pt","source_marker_id"
 "r0001","data","unidentified_01","a","nocturnal","log_V1","1.0021","-0.2877","394.293","184.5605","a_r44"
 "r0002","data","unidentified_02","a","nocturnal","log_V1","1.1003","0.4846","397.9975","165.805","a_r38"
 "r0003","data","unidentified_03","a","nocturnal","log_V1","1.1607","-0.0983","400.2755","179.961","a_r42"

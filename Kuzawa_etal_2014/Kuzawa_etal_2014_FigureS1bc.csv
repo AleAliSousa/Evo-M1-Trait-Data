@@ -1,4 +1,4 @@
-"record_id","row_type","point_id","source_order","panel","region_as_printed","age_years_from_abscissa","glucose_uptake_umol_100g_min","observation","human_visual_signoff","px_x","px_y"
+"record_id","row_type","point_id","source_order","panel","region_as_printed","age_years_from_abscissa","glucose_uptake_umol_100g_min","observation","human_visual_signoff","source_x_px","source_y_px"
 "r0001","data","S1b_01","1","b","Cerebellum","-0.007","19.67","visible child open-circle glyph; no patient identity","pending","152.61","431.72"
 "r0002","data","S1b_02","2","b","Cerebellum","0.054","20.47","visible child open-circle glyph; no patient identity","pending","156.04","422.7"
 "r0003","data","S1b_03","3","b","Cerebellum","0.164","17.27","visible child open-circle glyph; no patient identity","pending","162.2","458.8"

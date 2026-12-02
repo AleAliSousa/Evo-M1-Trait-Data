@@ -143,3 +143,11 @@ Capture context formerly above the snapshot header is retained below and in the 
 # caption n = 67 circles + 3 subterranean triangles = 70 plotted points;
 # 70 reviewed glyphs:59 open circles,8 filled circles,3 excluded triangles; eight ring-arc readings appended; human signoff pending.
 ```
+
+## Metadata consistency audit (2026-12-01)
+
+Aligned native center names to source_x_px/source_y_px and refreshed superseded extraction counts in the dictionary. Printed regression and source text labels remain omitted from the simple replot; anonymous glyphs remain anonymous.
+
+Scientific values, units, source row order and existing identity/quality caveats are unchanged. The metadata index in `_keys/figure_metadata.json` records the analysis row unit and evidence locations; item-field dictionaries describe every analysis column.
+
+Commands from the repository root: `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure5.R`; `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure5_replot.R`. The saved replot PNG is byte-identical to the pre-metadata version. Assistant inspection against the preserved source confirmed the same panels, series, axis scales, relative shape and available uncertainty. This is a metadata/shape check; human scientific/visual signoff remains pending.

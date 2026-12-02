@@ -1,0 +1,7 @@
+"record_id","row_type","source_order","behavior_as_published","significance_star","source_x_px","source_pixel_y_bar_top","source_pixel_y_zero","source_pixel_y_20","source_page","extraction_note"
+"r0001","data","1","Touch Mouth","yes","475","1135","1199","689","274","Bar top measured from 170-dpi rendered source PDF; approximate"
+"r0002","data","2","Touch Face","yes","504","1144","1199","689","274","Bar top measured from 170-dpi rendered source PDF; approximate"
+"r0003","data","3","Touch Body","no","534","1164","1199","689","274","Bar top measured from 170-dpi rendered source PDF; approximate"
+"r0004","data","4","Contingent Action","yes","563","1143","1199","689","274","Bar top measured from 170-dpi rendered source PDF; approximate"
+"r0005","data","5","Inactive Looking","yes","593","849","1199","689","274","Bar top measured from 170-dpi rendered source PDF; approximate"
+"r0006","data","6","Inactive Not Looking","no","623","1016","1199","689","274","Bar top measured from 170-dpi rendered source PDF; approximate"

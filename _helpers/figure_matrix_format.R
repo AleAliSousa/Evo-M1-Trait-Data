@@ -62,6 +62,12 @@ format_figure_outputs <- function(item) {
   for (m in schema$missing_value_cells) if (d[m$row+1L,m$column]==m$legacy) d[m$row+1L,m$column] <- ''
   d$record_id <- sprintf('r%04d',seq_len(nrow(d)))
   if (!'row_type' %in% names(d)) d$row_type <- 'data'
+  # Explicitly reviewed caption/note records are context, not observations.
+  # Overrides affect the added bookkeeping role only, never source cell text.
+  for (id in names(schema$row_type_overrides)) {
+    stopifnot(sum(d$record_id == id) == 1L)
+    d$row_type[d$record_id == id] <- schema$row_type_overrides[[id]]
+  }
   d <- d[,unlist(schema$canonical_headers),drop=FALSE]
   utils::write.csv(d,path,row.names=FALSE,na='',fileEncoding='UTF-8')
   utils::write.table(d,file.path(.figure_matrix_root,schema$public_tsv),sep='\t',row.names=FALSE,na='',quote=TRUE,qmethod='double',fileEncoding='UTF-8')

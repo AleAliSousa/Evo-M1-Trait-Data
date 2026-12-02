@@ -1,0 +1,7 @@
+"record_id"	"row_type"	"source_order"	"Species"	"n_subjects"	"behavior_as_published"	"relative_duration_difference_score"	"unit"	"significant_p_lt_0.05"	"extraction"	"source_page"
+"r0001"	"data"	"1"	"Pan paniscus"	"9"	"Touch Mouth"	"-4.1"	"percentage points of relative duration; mirror-on minus mirror-off"	"FALSE"	"approximate from plotted bar; 170-dpi PDF render"	"276"
+"r0002"	"data"	"2"	"Pan paniscus"	"9"	"Touch Face"	"0.3"	"percentage points of relative duration; mirror-on minus mirror-off"	"FALSE"	"approximate from plotted bar; 170-dpi PDF render"	"276"
+"r0003"	"data"	"3"	"Pan paniscus"	"9"	"Touch Body"	""	"percentage points of relative duration; mirror-on minus mirror-off"	"FALSE"	"no discernible bar; value not assigned"	"276"
+"r0004"	"data"	"4"	"Pan paniscus"	"9"	"Contingent Action"	"4.6"	"percentage points of relative duration; mirror-on minus mirror-off"	"TRUE"	"approximate from plotted bar; 170-dpi PDF render"	"276"
+"r0005"	"data"	"5"	"Pan paniscus"	"9"	"Inactive Looking"	"28.7"	"percentage points of relative duration; mirror-on minus mirror-off"	"TRUE"	"approximate from plotted bar; 170-dpi PDF render"	"276"
+"r0006"	"data"	"6"	"Pan paniscus"	"9"	"Inactive Not Looking"	"-27.3"	"percentage points of relative duration; mirror-on minus mirror-off"	"TRUE"	"approximate from plotted bar; 170-dpi PDF render"	"276"

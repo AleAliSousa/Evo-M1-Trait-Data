@@ -45,7 +45,9 @@ def canonical_bytes(path, original):
     out=io.StringIO(newline='');w=csv.DictWriter(out,fieldnames=s['canonical_headers'],quoting=csv.QUOTE_ALL,lineterminator='\n');w.writeheader()
     for i,row in enumerate(rows,1):
         d={s['mapping'][k]:v for k,v in row.items()}
-        d['record_id']=f'r{i:04d}';d.setdefault('row_type','data');w.writerow(d)
+        d['record_id']=f'r{i:04d}';d.setdefault('row_type','data')
+        d['row_type']=s.get('row_type_overrides',{}).get(d['record_id'],d['row_type'])
+        w.writerow(d)
     return out.getvalue().encode()
 
 

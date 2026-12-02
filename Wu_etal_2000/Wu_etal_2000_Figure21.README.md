@@ -73,3 +73,11 @@ Capture context formerly above the snapshot header is retained below and in the 
 ```text
 "Figure 21","Stimulation thresholds by cortical area and evoked movement category; mean and SEM digitized from 300-dpi source image","","","","","","","",""
 ```
+
+## Metadata consistency audit (2026-12-01)
+
+Reclassified the trailing snapshot note as context. Source area/series order and uncapped SEM stems remain present; hatching is simplified and neighboring Figure 22 is omitted. Approximate M1 endpoints retain their documented reading limits.
+
+Scientific values, units, source row order and existing identity/quality caveats are unchanged. The metadata index in `_keys/figure_metadata.json` records the analysis row unit and evidence locations; item-field dictionaries describe every analysis column.
+
+Commands from the repository root: `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21.R`; `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21_replot.R`. The saved replot PNG is byte-identical to the pre-metadata version. Assistant inspection against the preserved source confirmed the same panels, series, axis scales, relative shape and available uncertainty. This is a metadata/shape check; human scientific/visual signoff remains pending.

@@ -1,0 +1,4 @@
+"record_id","row_type","source_order","species_as_published","Species","group_as_printed","reference_group","structure_as_printed","volume_cc","lower_SEM_cap_cc","upper_SEM_cap_cc","error_bar_type","reading_method","source_pdf_page"
+"r0001","data","1","human","Homo sapiens","CAU","NIG","Total cortical grey matter","516.164383561644","507.397260273973","524.931506849315","±1 SEM","manual pixel calibration","2"
+"r0002","data","2","human","Homo sapiens","FCG","NIG","Total cortical grey matter","515.616438356164","505.753424657534","526.027397260274","±1 SEM","manual pixel calibration","2"
+"r0003","data","3","human","Homo sapiens","NIG","NIG","Total cortical grey matter","550.684931506849","538.082191780822","562.739726027397","±1 SEM","manual pixel calibration","2"

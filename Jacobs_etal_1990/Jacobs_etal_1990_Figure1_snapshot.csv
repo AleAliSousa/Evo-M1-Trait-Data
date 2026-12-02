@@ -7,4 +7,4 @@
 "r0006","data","Pine Vole","C","Female","40","20","mm3","240","966","951","981","610","1015"
 "r0007","data","Pine Vole","D","Male","0.06","0.04","plotted axis values; label includes x100","580","935","904","965","609","1015"
 "r0008","data","Pine Vole","D","Female","0.06","0.04","plotted axis values; label includes x100","723","897","851","944","609","1015"
-"r0009","data","","Caption: Means ± SE; n=10 for each species and sex. Pixel coordinates are estimates, not author numeric data.","","","","","","","","","",""
+"r0009","caption","","Caption: Means ± SE; n=10 for each species and sex. Pixel coordinates are estimates, not author numeric data.","","","","","","","","","",""

@@ -27,3 +27,11 @@ The1987 D-panel reinspection recovered six native glyphs and corrected the flagg
 ## Common figure-matrix layout (2026-12-01)
 
 The independent reference CSV uses the same `record_id`, `row_type` and column-block conventions as the registered figure tables. All 47 original point records, metadata, human-signoff values and row positions reconstruct exactly. Adult reference lines are unchanged. The frozen extraction writer applies layout before its refuse-overwrite comparison; it reproduced the same frozen data. The standalone replot ran and its pixels are identical to the pre-format PNG. See `_keys/README_figure_matrix_format.md` and `python3 ____TODO/verify_figure_matrix_format.py`. No 1987 measurement or human signoff changed.
+
+## Metadata consistency audit (2026-12-01)
+
+Aligned native center names to source_x_px/source_y_px. Only the reference replot ran; extraction was not rerun. Both source panels and adult reference lines remain present; the source fitted curves are omitted and patient identities remain unresolved.
+
+Scientific values, units, source row order and existing identity/quality caveats are unchanged. The metadata index in `_keys/figure_metadata.json` records the analysis row unit and evidence locations; item-field dictionaries describe every analysis column.
+
+Commands from the repository root: `Rscript --vanilla Kuzawa_etal_2014/Kuzawa_etal_2014_FigureS1bc_replot.R`. The saved replot PNG is byte-identical to the pre-metadata version. Assistant inspection against the preserved source confirmed the same panels, series, axis scales, relative shape and available uncertainty. This is a metadata/shape check; human scientific/visual signoff remains pending.

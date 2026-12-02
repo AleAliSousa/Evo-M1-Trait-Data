@@ -2059,7 +2059,10 @@
       "legacy_prefix": "\"Constructed snapshot: Figure 1. Manually selected marker centres, 400 dpi crop of PDF page 3, bbox (325,250,549,410) pt. Linear axes.\",,,,,,,,,,,\n",
       "rows": 16,
       "snapshot_policy": "constructed matrix standardized",
-      "uncertainty_pairs": {}
+      "uncertainty_pairs": {},
+      "row_type_overrides": {
+        "r0016": "caption"
+      }
     },
     "Burkart_etal_2014/Burkart_etal_2014_Figure1.csv": {
       "item": "Burkart_etal_2014_Figure1",
@@ -3526,8 +3529,8 @@
         "functional_interaural_distance_us",
         "highest_audible_frequency_60dB_kHz",
         "in_printed_correlation",
-        "px_x",
-        "px_y",
+        "source_x_px",
+        "source_y_px",
         "source_reading_basis",
         "label_confidence",
         "source_ref_key",
@@ -3538,8 +3541,8 @@
       "mapping": {
         "marker_id": "marker_id",
         "marker_type": "marker_type",
-        "px_x": "px_x",
-        "px_y": "px_y",
+        "px_x": "source_x_px",
+        "px_y": "source_y_px",
         "source_reading_basis": "source_reading_basis",
         "label_as_printed": "label_as_printed",
         "species_as_published": "species_as_published",
@@ -6513,7 +6516,10 @@
       "legacy_prefix": "\"Constructed snapshot: Figure 1. Manually selected points and SE caps; 200 dpi crop, PDF page 3; linear y axes.\",,,,,,,,,,,\n",
       "rows": 9,
       "snapshot_policy": "constructed matrix standardized",
-      "uncertainty_pairs": {}
+      "uncertainty_pairs": {},
+      "row_type_overrides": {
+        "r0009": "caption"
+      }
     },
     "Jacobs_etal_1990/Jacobs_etal_1990_Figure1.csv": {
       "item": "Jacobs_etal_1990_Figure1",
@@ -6652,8 +6658,8 @@
         "y_variable",
         "log_total_neocortex",
         "log_y_value",
-        "source_page_x_pt",
-        "source_page_y_pt",
+        "source_x_pt",
+        "source_y_pt",
         "source_marker_id"
       ],
       "mapping": {
@@ -6664,8 +6670,8 @@
         "log_total_neocortex": "log_total_neocortex",
         "log_y_value": "log_y_value",
         "source_marker_id": "source_marker_id",
-        "source_page_x_pt": "source_page_x_pt",
-        "source_page_y_pt": "source_page_y_pt"
+        "source_page_x_pt": "source_x_pt",
+        "source_page_y_pt": "source_y_pt"
       },
       "legacy_prefix": "",
       "rows": 56,
@@ -6749,7 +6755,10 @@
       "rows": 69,
       "snapshot_policy": "constructed matrix standardized",
       "public_tsv": "__Public/comparative-data/10.1037%2F0735-7036.112.4.371_Figure6.tsv",
-      "uncertainty_pairs": {}
+      "uncertainty_pairs": {},
+      "row_type_overrides": {
+        "r0066": "caption"
+      }
     },
     "Koay_etal_1998_a/Koay_etal_1998_a_Figure7_snapshot.csv": {
       "item": "Koay_etal_1998_a_Figure7",
@@ -7834,7 +7843,7 @@
         "volume_cc",
         "lower_SEM_cap_cc",
         "upper_SEM_cap_cc",
-        "error_bar_type",
+        "errorbar_type",
         "reading_method",
         "source_pdf_page"
       ],
@@ -7846,7 +7855,7 @@
         "volume_cc": "volume_cc",
         "lower_SEM_cap_cc": "lower_SEM_cap_cc",
         "upper_SEM_cap_cc": "upper_SEM_cap_cc",
-        "error_bar_type": "error_bar_type",
+        "error_bar_type": "errorbar_type",
         "reading_method": "reading_method",
         "source_pdf_page": "source_pdf_page",
         "species_as_published": "species_as_published",
@@ -7927,7 +7936,7 @@
         "volume_cc",
         "lower_SEM_cap_cc",
         "upper_SEM_cap_cc",
-        "error_bar_type",
+        "errorbar_type",
         "reading_method",
         "source_pdf_page"
       ],
@@ -7939,7 +7948,7 @@
         "volume_cc": "volume_cc",
         "lower_SEM_cap_cc": "lower_SEM_cap_cc",
         "upper_SEM_cap_cc": "upper_SEM_cap_cc",
-        "error_bar_type": "error_bar_type",
+        "error_bar_type": "errorbar_type",
         "reading_method": "reading_method",
         "source_pdf_page": "source_pdf_page",
         "species_as_published": "species_as_published",
@@ -8661,7 +8670,10 @@
       "legacy_prefix": "\"Figure 21\",\"Stimulation thresholds by cortical area and evoked movement category; mean and SEM digitized from 300-dpi source image\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"\n",
       "rows": 21,
       "snapshot_policy": "constructed matrix standardized",
-      "uncertainty_pairs": {}
+      "uncertainty_pairs": {},
+      "row_type_overrides": {
+        "r0021": "note"
+      }
     },
     "Wu_etal_2000/Wu_etal_2000_Figure21.csv": {
       "item": "Wu_etal_2000_Figure21",
@@ -8751,16 +8763,16 @@
         "glucose_uptake_umol_100g_min",
         "observation",
         "human_visual_signoff",
-        "px_x",
-        "px_y"
+        "source_x_px",
+        "source_y_px"
       ],
       "mapping": {
         "point_id": "point_id",
         "panel": "panel",
         "region_as_printed": "region_as_printed",
         "source_order": "source_order",
-        "px_x": "px_x",
-        "px_y": "px_y",
+        "px_x": "source_x_px",
+        "px_y": "source_y_px",
         "age_years_from_abscissa": "age_years_from_abscissa",
         "glucose_uptake_umol_100g_min": "glucose_uptake_umol_100g_min",
         "observation": "observation",

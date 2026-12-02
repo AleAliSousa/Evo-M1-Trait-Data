@@ -21,11 +21,12 @@ local({
 ## Heffner_etal_2003_Figure5_extract.py (tick calibration; ring / disc / triangle template
 ## matching), which wrote the frozen Heffner_etal_2003_Figure5_snapshot.csv.
 ##
-## 62 of the 70 plotted points were individually resolved (51 open circles + 8 filled
-## circles + 3 triangles); 8 circles overlap a neighbour too closely to separate and are
-## absent from this item. Only 21 of the resolved markers carry a printed label
-## (reference_tables/Heffner_etal_2003_Figure5_label_assignment.csv); the rest are
-## unidentified comparison points and keep species = NA.
+## Current capture: 70 reviewed glyphs (59 open circles + 8 filled circles + 3
+## triangles). The eight later source-arc recoveries supplement the original 62
+## centers; see the source-reading audit and current README. Printed-label
+## assignments remain in reference_tables/Heffner_etal_2003_Figure5_label_assignment.csv.
+## Unlabelled comparison glyphs retain unresolved species; no identity is inferred
+## merely because the full set of visible source glyphs is now represented.
 ##
 ## SECONDARY (the only point this paper measured itself is Aj, which the ResultsText item
 ## already carries as primary). Per-point sources, where the caption keys them, are in

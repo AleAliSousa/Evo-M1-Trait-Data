@@ -55,3 +55,11 @@ Capture context formerly above the snapshot header is retained below and in the 
 ```text
 "Constructed snapshot: Figure 1. Manually selected points and SE caps; 200 dpi crop, PDF page 3; linear y axes.",,,,,,,,,,,
 ```
+
+## Metadata consistency audit (2026-12-01)
+
+Reclassified the trailing snapshot caption as context. All four species-by-measure panels, male/female order and SE bars remain present.
+
+Scientific values, units, source row order and existing identity/quality caveats are unchanged. The metadata index in `_keys/figure_metadata.json` records the analysis row unit and evidence locations; item-field dictionaries describe every analysis column.
+
+Commands from the repository root: `Rscript --vanilla Jacobs_etal_1990/Jacobs_etal_1990_Figure1.R`; `Rscript --vanilla Jacobs_etal_1990/Jacobs_etal_1990_Figure1_replot.R`. The saved replot PNG is byte-identical to the pre-metadata version. Assistant inspection against the preserved source confirmed the same panels, series, axis scales, relative shape and available uncertainty. This is a metadata/shape check; human scientific/visual signoff remains pending.

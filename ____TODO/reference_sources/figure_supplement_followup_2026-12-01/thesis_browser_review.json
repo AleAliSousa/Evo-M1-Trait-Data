@@ -1,0 +1,12 @@
+{
+  "review_date": "2026-12-01",
+  "title_query_url": "https://docta.ucm.es/search?query=La%20c%C3%A9lula%20piramidal%20de%20la%20corteza%20cerebral%20de%20roedores",
+  "title_query_observation": "Docta search loaded31 broad matches; first10 unrelated records; not an exact-title negative result.",
+  "author_query_url": "https://docta.ucm.es/search?query=Ballesteros&spc.page=1",
+  "author_query_observation": "Search remained on loading placeholders through bounded wait; not no-match.",
+  "catalog_locator": "OCLC1025299143;T29057;T591.48BALcel",
+  "cris_metadata_lead": "https://produccioncientifica.ucm.es/documentos/5d1df64429995204f76669a3?lang=gl ; search-indexed CRIS gives Teseo O130912; original target not resolved.",
+  "full_thesis_retrieved": false,
+  "request_sent": false,
+  "human_visual_signoff": "pending"
+}

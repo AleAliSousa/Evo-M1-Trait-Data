@@ -1,6 +1,34 @@
 # Chugani et al. (1987) — Figure 2A (digitised), lCMRGlc vs age
 
-## B/C and thesis source follow-up (2026-12-01; current)
+## Supplement and thesis follow-up (2026-12-01; current)
+
+Inspected locally held primary-author Chugani1998 review DOI10.1006/pmed.1998.0274, including actual Figure4 on PDF3/printed186. Screened local1991 and2001 sources by cohort.
+
+Figure4 is a four-region A regraph with traced vector outlines; connected paths include overprinted glyphs/axes rather than one path per original observation. No independently defensible additional1987 centre or patient ID established. The1991 paper concerns cat ontogeny and2001 concerns Romanian orphans.
+
+Saved reviewed1998 chart and local-source hashes/scope assessments. Original101 A glyphs and all measurements unchanged.
+
+Remaining: 19 A cohort cells and source patient identities remain unresolved.
+
+Next: Seek original regional observations or genuinely distinct A artwork. Do not infer hidden marker multiplicity from traced reprint paths or use different-cohort PET values. Human signoff pending. **All human scientific/visual signoffs remain pending.**
+
+Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+
+## Infant and thesis source follow-up (2026-12-01; prior stage)
+
+Retrieved author reviews Chugani2004 Dana and ChuganiPhelps1991 JNM, plus official Skoyles2008 Nature Precedings PDF. Inspected their actual charts.
+
+Dana PDF3 reproduces the four A region labels but its chart is a370x256 JPEG. No independently separable new infant centre established. JNM1991 Figure1 is an illustrative cortical trajectory; Skoyles Figure4 is a frontal regraph with additional Muzik observations and fits, not the four original series.
+
+No Figure2A measurement changed. Saved retrieved PDFs and chart review pages with bounded scope assessments.
+
+Remaining: 19 A cohort-slot cells remain unrepresented; individual source patient identities unresolved.
+
+Next: Seek original four-region artwork/raw observations. The Dana image is a confirmed four-region reprint but insufficient resolution; the frontal/illustrative trajectories do not replace unresolved original A glyphs. Human signoff pending. **Human scientific/visual signoffs remain pending.**
+
+Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+
+## B/C and thesis source follow-up (2026-12-01; prior stage)
 
 The B/C source pass found a shared coverage-audit bug: continued Table 1 and column headings were counted as patient ages. Filtered the 29 genuine patient rows and repaired P22–P29 age labels across all 13 regional series (104 cells), including A. The Table 1 snapshot and Figure 2A scientific data are unchanged.
 
@@ -14,7 +42,7 @@ Next: Obtain original four-region artwork/raw observations; source-labelled pati
 
 Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
 
-## Unmatched-point and source follow-up (2026-12-01; current)
+## Unmatched-point and source follow-up (2026-12-01; prior stage)
 
 Followed Sterner et al. 2013 (DOI10.1002/ajhb.22394), coauthored by Chugani/Kuzawa. Its Figure1 was inspected directly in the author-uploaded copy: normalized schematic human/macaque curves, no individual PET markers. Dryad10.5061/dryad.fj8dm exposes five files described as gene-expression, association, GO/pathway and phenotype analyses; no PET table is listed. The file inventory was inspected, not the workbook contents. Elsevier TDM XML for Feinberg and Ballesteros returned core metadata only, despite HTTP200.
 

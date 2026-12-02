@@ -1,0 +1,129 @@
+[
+  {
+    "review_date": "2026-12-01",
+    "key": "thesis_old_eprints",
+    "source": "https://eprints.ucm.es/tesis/bio/ucm-t29057.pdf",
+    "status": "ConnectTimeout",
+    "error": "HTTPSConnectionPool(host='eprints.ucm.es', port=443): Max retries exceeded with url: /tesis/bio/ucm-t29057.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eprints.ucm.es', port=443) at 0x1101ab390>, 'Connection to eprints.ucm.es timed out. (connect timeout=12)'))",
+    "seconds": 12.4
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "thesis_biblioteca",
+    "source": "https://biblioteca.ucm.es/tesis/bio/ucm-t29057.pdf",
+    "status": "ReadTimeout",
+    "error": "HTTPConnectionPool(host='webs.ucm.es', port=80): Read timed out. (read timeout=30)",
+    "seconds": 34.1
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "thesis_webs",
+    "source": "https://webs.ucm.es/BUCM/tesis/bio/ucm-t29057.pdf",
+    "status": "ReadTimeout",
+    "error": "HTTPSConnectionPool(host='webs.ucm.es', port=443): Read timed out. (read timeout=30)",
+    "seconds": 31.0
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "thesis_docta_oai",
+    "source": "https://docta.ucm.es/oai/request?verb=Identify",
+    "status": "ConnectTimeout",
+    "error": "HTTPSConnectionPool(host='docta.ucm.es', port=443): Max retries exceeded with url: /oai/request?verb=Identify (Caused by ConnectTimeoutError(<HTTPSConnection(host='docta.ucm.es', port=443) at 0x1101ab110>, 'Connection to docta.ucm.es timed out. (connect timeout=12)'))",
+    "seconds": 12.4
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "skoyles_nature",
+    "source": "https://www.nature.com/articles/npre.2008.1856.1.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 759825,
+    "sha256": "ebb661907b799ca4d657fe5413904fb91f479009cfc3aa4c4a0506ab66b78855",
+    "final_url": "https://www.nature.com/articles/npre.2008.1856.1.pdf",
+    "seconds": 3.2,
+    "saved_file": "____TODO/reference_sources/figure_infant_followup_2026-12-01/skoyles_nature.pdf"
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "benavides_2006",
+    "source": "https://www.umassmed.edu/globalassets/zzz-archive/a-n3-lab/publications/pdfs/publications-11.full.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1117561,
+    "sha256": "dd854af6d1d5638ca5a874dbc31de595f4a7a41d54d7593a66e27419c11d869b",
+    "final_url": "https://www.umassmed.edu/globalassets/zzz-archive/a-n3-lab/publications/pdfs/publications-11.full.pdf",
+    "seconds": 0.9,
+    "saved_file": "____TODO/reference_sources/figure_infant_followup_2026-12-01/benavides_2006.pdf"
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "chugani_dana_2004",
+    "source": "https://www.sakkyndig.com/psykologi/artvit/chungani2004.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 273961,
+    "sha256": "69843a884b14d7f5906e75e4f1d8ccb94bda5145db82ecf2a0924cd7ed02dbb2",
+    "final_url": "https://www.sakkyndig.com/psykologi/artvit/chungani2004.pdf",
+    "seconds": 1.5,
+    "saved_file": "____TODO/reference_sources/figure_infant_followup_2026-12-01/chugani_dana_2004.pdf"
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "thesis_cdx",
+    "source": "https://web.archive.org/cdx/search/cdx?url=eprints.ucm.es%2Ftesis%2Fbio%2Fucm-t29057.pdf&output=json&filter=statuscode%3A200",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=eprints.ucm.es%2Ftesis%2Fbio%2Fucm-t29057.pdf&output=json&filter=statuscode%3A200",
+    "seconds": 0.4
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "chugani_1991",
+    "source": "https://jnm.snmjournals.org/content/jnumed/32/1/23.full.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1189334,
+    "sha256": "f49151c871253c8e57fdf431197b529ee8a229f41603dfae14c57ae203fb2a1d",
+    "final_url": "https://jnm.snmjournals.org/content/jnumed/32/1/23.full.pdf",
+    "seconds": 1.0,
+    "saved_file": "____TODO/reference_sources/figure_infant_followup_2026-12-01/chugani_1991.pdf"
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "benavides_html",
+    "source": "https://academic.oup.com/cercor/article/16/7/990/425668",
+    "status": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 5529,
+    "sha256": "1dfc6fdd35df9c4af818ab12d66c12c88da3fc41876becf70fc3b367fee88975",
+    "final_url": "https://academic.oup.com/cercor/article/16/7/990/425668",
+    "headers": {},
+    "seconds": 0.1
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "koay_nov_full",
+    "source": "https://web.archive.org/web/20201130150123id_/https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+    "status": 429,
+    "content_type": "text/html",
+    "bytes": 1867,
+    "sha256": "0321a4d4f9e15332215058a4f64bc9168a8465350efc6145114e30cce62cc6df",
+    "final_url": "https://web.archive.org/web/20201130150123id_/https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+    "headers": {},
+    "seconds": 1.2
+  },
+  {
+    "review_date": "2026-12-01",
+    "key": "koay_nov_tail",
+    "source": "https://web.archive.org/web/20201130150123id_/https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+    "status": 429,
+    "content_type": "text/html",
+    "bytes": 1867,
+    "sha256": "0321a4d4f9e15332215058a4f64bc9168a8465350efc6145114e30cce62cc6df",
+    "final_url": "https://web.archive.org/web/20211006043111id_/https://www.utoledo.edu/al/psychology/pdfs/comphearaudio/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+    "headers": {},
+    "seconds": 3.6
+  }
+]

@@ -1,0 +1,6 @@
+panel,source_x_px,source_y_px,decision,series_as_printed,reason,coordinate_reading_limit,human_visual_signoff
+B,633,1906,recovered native glyph,Anterior cingulate cortex,One complete open ring bisected by the y-axis; two white interiors are one glyph. Open ring is unique to this series in B.,approximately +/- 1 native pixel per axis; no confidence score assigned,pending
+B,677,1829,recovered native glyph,Anterior cingulate cortex,Complete isolated open ring immediately below an overlapping filled square; outer circumference identifies the centre independently of cohort means.,approximately +/- 1 native pixel per axis; no confidence score assigned,pending
+B,636,1824,remain deferred,,Small interior/partial arc does not independently establish another ring centre beyond existing adjacent captured glyph.,not measured,pending
+B,636,1849,remain deferred,,Small interior/partial arc does not independently establish another ring centre beyond existing adjacent captured glyph.,not measured,pending
+C,,,infant discrepancy retained,Thalamus,Seven provisional infant thalamus glyphs already captured. Dense triangle/circle/square overlap does not justify choosing a substitute centre from the printed group mean.,no new centre measured,pending

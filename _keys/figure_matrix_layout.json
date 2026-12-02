@@ -2471,7 +2471,7 @@
         "source_patient_identity_status": "source_patient_identity_status"
       },
       "legacy_prefix": "# Chugani_etal_1987 FIG 2 constructed snapshot -- pixel digitisation of the embedded page bitmaps (2400 x 3449 px, 8-bit grey), panel(s) B, C, D.\n# Table1 cohort gives270 theoretical B-D cells;242 glyphs captured: B110/C83/D49. Unrepresented cells are not proof of hidden plotted observations.\n# B/C source review adds10 native glyphs, reclassifies4 and repairs24 provisional slots; prior232 measured ages/uptakes unchanged. Human signoff pending.\n# panel B calibration: y-axis col 632 = age 0; x-axis row 2065 = 0 umol/min/100 g; y-axis top row 1266 = 72; 67.131 px/year (fit on 19 1-year ticks); points resolved 110 within120 cohort cells.\n# panel C calibration: y-axis col 637 = age 0; x-axis row 2987 = 0 umol/min/100 g; y-axis top row 2191 = 72; 66.863 px/year (fit on 15 1-year ticks); points resolved 83 within90 cohort cells.\n# panel D calibration: y-axis col 633 = age 0; x-axis row 1154 = 0 umol/min/100 g; y-axis top row 356 = 72; 67.123 px/year (fit on 19 1-year ticks); points resolved 49 within 60 cohort slots.\n",
-      "rows": 242,
+      "rows": 244,
       "snapshot_policy": "constructed matrix standardized",
       "uncertainty_pairs": {}
     },
@@ -2553,7 +2553,7 @@
         "source_patient_identity_status": "source_patient_identity_status"
       },
       "legacy_prefix": "",
-      "rows": 242,
+      "rows": 244,
       "snapshot_policy": "constructed matrix standardized",
       "public_tsv": "__Public/comparative-data/10.1002%2Fana.410220408_Figure2B-D.tsv",
       "uncertainty_pairs": {}

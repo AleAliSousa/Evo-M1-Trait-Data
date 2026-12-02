@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 1.8em;
+            margin-bottom: 0.5em;
+            color: #000;
+        }
+
+        h2 {
+            font-size: 1.4em;
+            margin: 1.5em 0 0.5em 0;
+            color: #222;
+        }
+
+        h3 {
+            font-size: 1.2em;
+            margin: 1.2em 0 0.5em 0;
+            color: #333;
+        }
+
+        p {
+            margin-bottom: 1em;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: underline;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1em 0;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f5f5f5;
+            font-weight: bold;
+        }
+
+        .wi-authors {
+            margin: 1em 0 1.5em 0;
+        }
+
+        .al-authors-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1em;
+        }
+
+        .al-author-name {
+            display: block;
+        }
+
+        .al-author-name > .linked-name {
+            display: none;
+        }
+
+        .al-author-info-wrap {
+            display: block !important;
+            position: static !important;
+            background: none;
+            border: none;
+            box-shadow: none;
+            padding: 0;
+        }
+
+        .info-card-author {
+            padding: 0.75em 1em;
+            background: #f8f8f8;
+            border-left: 3px solid #0066cc;
+            margin: 0;
+        }
+
+        .info-card-name {
+            font-weight: bold;
+            font-size: 1.05em;
+            color: #222;
+            margin-bottom: 0.25em;
+        }
+
+        .info-card-footnote {
+            font-weight: normal;
+            font-size: 0.9em;
+        }
+
+        .info-card-affilitation {
+            font-size: 0.95em;
+            color: #555;
+            margin: 0.25em 0;
+        }
+
+        .info-card-affilitation .aff {
+            margin: 0.15em 0;
+        }
+
+        .info-card-affilitation .aff * {
+            display: inline;
+            white-space: normal;
+        }
+
+        .info-card-affilitation .label {
+            display: none;
+        }
+
+        .info-author-correspondence {
+            font-size: 0.9em;
+            color: #555;
+            margin: 0.25em 0;
+        }
+
+        .info-author-correspondence .label {
+            display: none;
+        }
+
+        .info-card-search-label {
+            font-size: 0.85em;
+            color: #666;
+            margin-top: 0.5em;
+            margin-bottom: 0.25em;
+        }
+        
+        .delimiter-margin-left {
+            display: none;
+        }
+
+        .info-card-search {
+            display: inline-block;
+            font-size: 0.85em;
+            margin-right: 0.75em;
+        }
+
+        .info-card-search a {
+            color: #0066cc;
+        }
+
+        .ref-list {
+            margin-top: 1em;
+        }
+
+        .js-splitview-ref-item {
+            margin-bottom: 1em;
+            padding-left: 2em;
+            text-indent: -2em;
+        }
+
+        .ref-content {
+            line-height: 1.5;
+        }
+
+        .mixed-citation,
+        .mixed-citation p,
+        .mixed-citation .person-group,
+        .mixed-citation .name,
+        .mixed-citation .string-name,
+        .mixed-citation .surname,
+        .mixed-citation .given-names,
+        .mixed-citation .year,
+        .mixed-citation .article-title,
+        .mixed-citation .source,
+        .mixed-citation .volume,
+        .mixed-citation .fpage,
+        .mixed-citation .lpage,
+        .mixed-citation .publisher-name,
+        .mixed-citation .publisher-loc,
+        .mixed-citation .collab,
+        .mixed-citation .comment {
+            display: inline;
+            margin: 0;
+            padding: 0;
+        }
+
+        .citation-links {
+            display: block;
+            margin-top: 0.25em;
+            font-size: 0.85em;
+        }
+
+        .citation-links > div,
+        .citation-links > p {
+            display: inline;
+            margin-right: 0.5em;
+        }
+    </style>
+</head>
+<body>
+<div class="minimal-article-container">
+    <div class="article-header">
+    <div class="widget widget-ArticleTopInfo widget-instance-articleTopInfo_Minimal">
+        <div class="module-widget article-top-widget">
+
+    
+
+    
+        <div class="access-state-logos all-viewports">
+    <span class="journal-info__format-label">Journal Article</span>
+            </div>
+
+
+    <div class="widget-items">
+                <div class="title-wrap">
+                    <h1 class="wi-article-title article-title-main accessible-content-title at-articleTitle">
+                        Dendritic Size of Pyramidal Neurons Differs among Mouse Cortical Regions
+<i class='icon-availability_cart' title='Available for Purchase'><span class='screenreader-text'>Available for Purchase</span></i>                    </h1>
+
+                </div>
+                <div class="wi-authors at-ArticleAuthors">
+                    <div class="al-authors-list">
+        <div class="al-author-name js-flyout-wrap" style="display:inline">
+            <a href="javascript:;" class="linked-name js-linked-name-trigger btn-as-link"
+               aria-controls="author-flyout-12698136" aria-expanded="false">Ruth Benavides-Piccione</a>
+                <span class="delimiter-margin-left">, </span>
+            <span id="author-flyout-12698136" class="al-author-info-wrap arrow-up">
+<div class="info-card-author authorInfo_articleTopInfo_Minimal">
+    <div class="name-role-wrap">
+        <div class="info-card-name">
+    Ruth Benavides-Piccione
+            <span class="info-card-footnote"><span class="xrefLink" id="jumplink-d31884e122"></span><a href="javascript:;" reveal-id="d31884e122" data-open="d31884e122" class="link link-ref link-reveal xref-default"><!----></a></span>
+</div>
+
+    </div>
+
+
+    <div class="info-author-correspondence">
+        <div content-id="d31884e122">Address correspondence to Rafael Yuste, Department of Biological Sciences, Columbia University, 1212 Amsterdam Avenue, 1002 Fairchild, New York, NY 10027, USA. Email: <a href="mailto:rmy5@columbia.edu">rmy5@columbia.edu</a>.</div>
+    </div>
+    <div class="info-card-search-label">
+        Search for other works by this author on:
+    </div>
+
+<div class="info-card-search info-card-search-internal">
+    <a href="/cercor/search-results?f_Authors=Ruth+Benavides-Piccione" rel="nofollow">Oxford Academic</a>
+</div>
+
+    <div class="info-card-search info-card-search-pubmed">
+        <a href="http://www.ncbi.nlm.nih.gov/pubmed?cmd=search&amp;term=Benavides-Piccione R">PubMed</a>
+    </div>
+    <div class="info-card-search info-card-search-google">
+        <a href="http://scholar.google.com/scholar?q=author:%22Benavides-Piccione Ruth%22">Google Scholar</a>
+    </div>
+</div>            </span>
+
+        </div>
+        <div class="al-author-name js-flyout-wrap" style="display:inline">
+            <a href="javascript:;" class="linked-name js-linked-name-trigger btn-as-link"
+               aria-controls="author-flyout-12698137" aria-expanded="false">Farid Hamzei-Sichani</a>
+                <span class="delimiter-margin-left">, </span>
+            <span id="author-flyout-12698137" class="al-author-info-wrap arrow-up">
+<div class="info-card-author authorInfo_articleTopInfo_Minimal">
+    <div class="name-role-wrap">
+        <div class="info-card-name">
+    Farid Hamzei-Sichani
+</div>
+
+    </div>
+
+
+    <div class="info-card-search-label">
+        Search for other works by this author on:
+    </div>
+
+<div class="info-card-search info-card-search-internal">
+    <a href="/cercor/search-results?f_Authors=Farid+Hamzei-Sichani" rel="nofollow">Oxford Academic</a>
+</div>
+
+    <div class="info-card-search info-card-search-pubmed">
+        <a href="http://www.ncbi.nlm.nih.gov/pubmed?cmd=search&amp;term=Hamzei-Sichani F">PubMed</a>
+    </div>
+    <div class="info-card-search info-card-search-google">
+        <a href="http://scholar.google.com/scholar?q=author:%22Hamzei-Sichani Farid%22">Google Scholar</a>
+    </div>
+</div>            </span>
+
+        </div>
+        <div class="al-author-name js-flyout-wrap" style="display:inline">
+            <a href="javascript:;" class="linked-name js-linked-name-trigger btn-as-link"
+               aria-controls="author-flyout-12698138" aria-expanded="false">Inmaculada Ballesteros-Y&#225;&#241;ez</a>
+                <span class="delimiter-margin-left">, </span>
+            <span id="author-flyout-12698138" class="al-author-info-wrap arrow-up">
+<div class="info-card-author authorInfo_articleTopInfo_Minimal">
+    <div class="name-role-wrap">
+        <div class="info-card-name">
+    Inmaculada Ballesteros-Yáñez
+</div>
+
+    </div>
+
+
+    <div class="info-card-search-label">
+        Search for other works by this author on:
+    </div>
+
+<div class="info-card-search info-card-search-internal">
+    <a href="/cercor/search-results?f_Authors=Inmaculada+Ballesteros-Y%c3%a1%c3%b1ez" rel="nofollow">Oxford Academic</a>
+</div>
+
+    <div class="info-card-search info-card-search-pubmed">
+        <a href="http://www.ncbi.nlm.nih.gov/pubmed?cmd=search&amp;term=Ballesteros-Y&#225;&#241;ez I">PubMed</a>
+    </div>
+    <div class="info-card-search info-card-search-google">
+        <a href="http://scholar.google.com/scholar?q=author:%22Ballesteros-Y&#225;&#241;ez Inmaculada%22">Google Scholar</a>
+    </div>
+</div>            </span>
+
+        </div>
+        <div class="al-author-name js-flyout-wrap" style="display:inline">
+            <a href="javascript:;" class="linked-name js-linked-name-trigger btn-as-link"
+               aria-controls="author-flyout-12698139" aria-expanded="false">Javier DeFelipe</a>
+                <span class="delimiter-margin-left">, </span>
+            <span id="author-flyout-12698139" class="al-author-info-wrap arrow-up">
+<div class="info-card-author authorInfo_articleTopInfo_Minimal">
+    <div class="name-role-wrap">
+        <div class="info-card-name">
+    Javier DeFelipe
+</div>
+
+    </div>
+
+
+    <div class="info-card-search-label">
+        Search for other works by this author on:
+    </div>
+
+<div class="info-card-search info-card-search-internal">
+    <a href="/cercor/search-results?f_Authors=Javier+DeFelipe" rel="nofollow">Oxford Academic</a>
+</div>
+
+    <div class="info-card-search info-card-search-pubmed">
+        <a href="http://www.ncbi.nlm.nih.gov/pubmed?cmd=search&amp;term=DeFelipe J">PubMed</a>
+    </div>
+    <div class="info-card-search info-card-search-google">
+        <a href="http://scholar.google.com/scholar?q=author:%22DeFelipe Javier%22">Google Scholar</a>
+    </div>
+</div>            </span>
+
+        </div>
+        <div class="al-author-name js-flyout-wrap" style="display:inline">
+            <a href="javascript:;" class="linked-name js-linked-name-trigger btn-as-link"
+               aria-controls="author-flyout-12698140" aria-expanded="false">Rafael Yuste</a>
+            <span id="author-flyout-12698140" class="al-author-info-wrap arrow-up">
+<div class="info-card-author authorInfo_articleTopInfo_Minimal">
+    <div class="name-role-wrap">
+        <div class="info-card-name">
+    Rafael Yuste
+</div>
+
+    </div>
+
+
+    <div class="info-card-search-label">
+        Search for other works by this author on:
+    </div>
+
+<div class="info-card-search info-card-search-internal">
+    <a href="/cercor/search-results?f_Authors=Rafael+Yuste" rel="nofollow">Oxford Academic</a>
+</div>
+
+    <div class="info-card-search info-card-search-pubmed">
+        <a href="http://www.ncbi.nlm.nih.gov/pubmed?cmd=search&amp;term=Yuste R">PubMed</a>
+    </div>
+    <div class="info-card-search info-card-search-google">
+        <a href="http://scholar.google.com/scholar?q=author:%22Yuste Rafael%22">Google Scholar</a>
+    </div>
+</div>            </span>
+
+        </div>
+
+
+                    </div>
+                </div>
+<div class="pub-history-wrap clearfix js-history-dropdown-wrap">
+
+        <div class="pub-history-row clearfix">
+            <div class="ww-citation-primary"><em>Cerebral Cortex</em>, Volume 16, Issue 7, July 2006, Pages 990–1001, <a href='https://doi.org/10.1093/cercor/bhj041'>https://doi.org/10.1093/cercor/bhj041</a></div>
+        </div>
+        <div class="pub-history-row clearfix">
+            <div class="ww-citation-date-wrap">
+                <div class="citation-label">Published:</div>
+                <div class="citation-date">29 September 2005</div>
+            </div>
+                    </div>
+            </div>
+    </div>
+</div>
+
+
+
+ 
+    </div>
+
+    </div>
+
+    <div class="article-content">
+    <div class="widget widget-ArticleFulltext widget-instance-articleFulltext_Minimal">
+        <div class="module-widget">
+    <div class="widget-items" data-widgetname="ArticleFulltext">
+
+
+
+
+
+                    <h2 scrollto-destination=85975177 id="85975177" class="abstract-title js-splitscreen-abstract-title" >Abstract</h2>
+<section class="abstract" aria-label="Main abstract"><p class="chapter-para">Neocortical circuits share anatomical and physiological similarities among different species and cortical areas. Because of this, a ‘canonical’ cortical microcircuit could form the functional unit of the neocortex and perform the same basic computation on different types of inputs. However, variations in pyramidal cell structure between different primate cortical areas exist, indicating that different cortical areas could be built out of different neuronal cell types. In the present study, we have investigated the dendritic architecture of 90 layer II/III pyramidal neurons located in different cortical regions along a rostrocaudal axis in the mouse neocortex, using, for the first time, a blind multidimensional analysis of over 150 morphological variables, rather than evaluating along single morphological parameters. These cortical regions included the secondary motor cortex (M2), the secondary somatosensory cortex (S2), and the lateral secondary visual cortex and association temporal cortex (V2L/TeA). Confirming earlier primate studies, we find that basal dendritic morphologies are characteristically different between different cortical regions. In addition, we demonstrate that these differences are not related to the physical location of the neuron and cannot be easily explained assuming rostrocaudal gradients within the cortex. Our data suggest that each cortical region is built with specific neuronal components.</p></section>                    <div class="article-metadata-panel clearfix at-ArticleMetadata"></div>
+<div class="kwd-group"><a class="kwd-part kwd-main" href="javascript:;" data-keyword="Circuit">Circuit</a>, <a class="kwd-part kwd-main" href="javascript:;" data-keyword="&quot;Lucifer Yellow&quot;">Lucifer Yellow</a>, <a class="kwd-part kwd-main" href="javascript:;" data-keyword="PCA">PCA</a>, <a class="kwd-part kwd-main" href="javascript:;" data-keyword="&quot;cluster analysis&quot;">cluster analysis</a></div>    <!-- /foreach in Model.Sections -->
+    <div class="widget widget-ArticlePubStateInfo widget-instance-OUP_ArticlePubStateInfo">
+         
+    </div>
+
+
+
+        <div class="article-metadata-standalone-panel clearfix"></div>
+
+        
+<div class="copyright copyright-statement">© The Author 2005. Published by Oxford University Press. All rights reserved. For permissions, please e-mail: journals.permissions@oxfordjournals.org</div><!-- /foreach -->
+
+        <span id="UserHasAccess" data-userHasAccess="False"></span>
+
+    </div><!-- /.widget-items -->
+</div><!-- /.module-widget -->
+
+
+
+
+
+ 
+    </div>
+
+    </div>
+</div>
+
+
+
+
+<script type="text/javascript">
+    MathJax = {
+        tex: {
+            inlineMath: [['|$', '$|'], ['\\(', '\\)']]
+        }    };
+</script>
+<script id="MathJax-script" async src="//cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+</body>
+</html>

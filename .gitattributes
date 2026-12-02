@@ -68,3 +68,7 @@
 "/Wu_etal_2000/reference_tables/Wu_etal_2000_Figure21_M1_source_endpoint_audit.csv" -text whitespace=cr-at-eol
 "/Wu_etal_2000/reference_tables/Wu_etal_2000_Figure21_pixel_readings.csv" -text whitespace=cr-at-eol
 "/____TODO/figure_snapshot_audit_ledger.csv" -text whitespace=cr-at-eol
+
+# Source-audit HTTP bodies and archived native HTML are hashed as downloaded.
+/____TODO/reference_sources/**/*.response -text whitespace=cr-at-eol
+/____TODO/reference_sources/heffner_wayback_2005/*.html -text whitespace=cr-at-eol

@@ -17,6 +17,7 @@ ROOT=Path(__file__).resolve().parent.parent
 TODO=ROOT/'____TODO'
 sys.path.insert(0,str(ROOT/'_helpers'))
 from figure_matrix_format import legacy_text
+from verify_figure_infant_followup import verify as verify_infant, historical_format_text, REVISED
 
 
 def read(path,delimiter=','):
@@ -25,6 +26,7 @@ def read(path,delimiter=','):
 
 
 def verify(write=True):
+    infant=verify_infant()
     config=json.loads((ROOT/'_keys/figure_matrix_layout.json').read_text())
     captures={r['path']:r for r in read(TODO/'figure_format_before_inputs.csv')}
     ledger=read(TODO/'figure_snapshot_audit_ledger.csv')
@@ -49,7 +51,7 @@ def verify(write=True):
         # Compare all original cells, including identifiers, notes, zeros, blanks,
         # exact numeric strings and source row order. No tolerance is needed.
         before=list(csv.reader(io.StringIO((ROOT/captures[rel]['capture']).read_text(encoding='utf-8-sig'))))
-        after=list(csv.reader(io.StringIO(legacy_text(path))))
+        after=list(csv.reader(io.StringIO(historical_format_text(rel))))
         assert before==after,(rel,'original cell changed')
         for mean,endpoints in schema.get('uncertainty_pairs',{}).items():
             i=schema['canonical_headers'].index(mean)
@@ -70,11 +72,13 @@ def verify(write=True):
     assert all(r['human_visual_signoff']==before[r['item']] for r in ledger)
     report=dict(audit_date='2026-12-01',registered_analysis_tables=64,constructed_snapshots=63,
                 independent_reference_tables=1,matrices_checked=128,rows_across_matrices=records,
-                public_tsv_pairs_equal=64,original_local_matrices_cell_exact=128,
+                public_tsv_pairs_equal=64,original_local_matrices_cell_exact_at_format_stage=128,
+                unchanged_current_matrices_cell_exact=126,subsequent_source_update_matrices=2,
+                subsequent_source_update=infant,
                 before_captures_hash_verified=len(captures),missing_tokens_standardized_to_empty=missing,
                 public_exports_preexisting_differences_aligned=6,
                 human_signoffs_pending_unchanged=125,
-                scope='Header/column layout, row identifiers and explicit missing-token representation only. Scientific cell text and original row order reconstruct exactly. Published tables and source-native author files remain outside the constructed-snapshot migration.')
+                scope='Header/column layout, row identifiers and explicit missing-token representation only. Scientific cells reconstruct exactly at the frozen format end state. Two Chugani matrices subsequently gained two source-supported infant glyphs, verified independently; all other 126 matrices remain cell-exact. Published tables and source-native author files remain outside the constructed-snapshot migration.')
     if write:
         (TODO/'figure_matrix_format_verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     return report

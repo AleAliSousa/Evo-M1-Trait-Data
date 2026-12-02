@@ -26,7 +26,7 @@ local({
 ## The pages are grey SCANS; the points were pixel-digitised from the embedded page
 ## bitmaps by Chugani_etal_1987_Figure2_extract.py (axis calibration + glyph template
 ## matching, constrained to the 29 printed patient ages), which wrote the frozen
-## Chugani_etal_1987_Figure2B-D_snapshot.csv. 242 glyphs within 270 theoretical cohort/region slots were
+## Chugani_etal_1987_Figure2B-D_snapshot.csv. 244 glyphs within 270 theoretical cohort/region slots were
 ## individually resolved; the rest overprint one another and are ABSENT from both the
 ## snapshot and this CSV -- nothing is interpolated. See the README.
 ## value_origin = digitised_from_figure on every row; data_role = primary.
@@ -73,7 +73,7 @@ resolve_basis <- function(x) key$basis[match(tolower(trimws(x)), tolower(trimws(
 
 ## 2. LOAD (frozen snapshot -- the digitisation as captured) -----------------
 snap <- figure_read_csv(snapshot_csv, comment.char = "#", stringsAsFactors = FALSE, encoding = "UTF-8")
-stopifnot(nrow(snap) == 242, all(c("panel","series_as_printed","plot_symbol",
+stopifnot(nrow(snap) == 244, all(c("panel","series_as_printed","plot_symbol",
           "subject_slot","age_as_printed_Table1","lCMRGlc_umol_min_100g") %in% names(snap)))
 
 ## 3. CLEAN -------------------------------------------------------------

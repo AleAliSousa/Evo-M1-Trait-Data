@@ -1,6 +1,52 @@
 # Heffner_etal_2007_Figure6
 
-## B/C and thesis source follow-up (2026-12-01; current)
+## Local Wayback source review (2026-12-01; current)
+
+Follow-up acquisition: all3 species-table links were pursued successfully. Exact April2005 author pages are preserved in `____TODO/reference_sources/heffner_wayback_2005/`, alongside15 literal SPL-range summary rows and their source/censoring caveats. Chipmunk and kangaroo60dB values corroborate the printed references; groundhog hearing limits supply no retinal width. No original figure coordinate was replaced.
+
+Inspected archived author2007-labeled ASA presentation from supplied second folder, captured2010-08-02. Preserved original PPS and converted PDF. Inspected relevant slides8-10. Existing1992 visual-localization paper has an alternate scanned author copy but no newly verified groundhog numeric statement.
+
+Slide9 shows dog/gerbil/pig retinal wholemounts. Slide10 is the localization-versus-best-vision graph with numbered species, including the approximate90-degree neighborhood; no explicit90.2-degree table/value or specimen provenance is supplied. The sole embedded OLE object is on high-frequency hearing slide4, not the vision graph. The five-rodent hearing paper reports audiograms, not retinal widths.
+
+Added conference-source provenance and source views. Groundhog90.2 remains unchanged and unverified at exact primary-provenance level;2026 90.5 remains separate. No uncertainty or historical specimen identity inferred.
+
+Remaining: Exact primary numerical/specimen provenance of historical groundhog90.2 degrees remains unresolved.
+
+Next: Inspect1992 ARO abstract146/page51 and a hydrated Bath source annotation. The newly indexed archive is an available local acquisition source, but an audiogram or unlabeled coordinate is not retinal-width documentation. **Human scientific/visual signoff remains pending.**
+
+Integrity qualification: the local conference PPS does not match the manifest CDX digest; exact capture attribution is unverified. The four paper PDFs match their CDX digests. No scientific value is inferred from the mismatching presentation copy.
+
+Provenance: `____TODO/figure_wayback_sources_2026-12-01.json`; two-case review: `____TODO/figure_wayback_source_review_2026-12-01.csv`. No archive script or document instruction was executed.
+
+## Supplement and thesis follow-up (2026-12-01; prior stage)
+
+Re-read2026 primary Methods and acknowledgements(DOI10.1007/s00359-026-01841-1): project uses historical audiogram subjects and credits Jorge Conesa for groundhog testing. Rechecked Bath hearing workbook metadata; it remains compressed,dataless. Fresh publisher PDF HTTP200 contains HTML, not a PDF.
+
+The2026 90.5-degree publication is distinct from2007, but independence of its underlying observations is not established. Corrected prior current wording that called it an independent/different observation. It still does not establish the exact historical90.2-degree value or1992 abstract body.
+
+Updated provenance interpretation only; retained historical90.2 and newer90.5 separately. No claim that the cohorts/retinae are either identical or independent.
+
+Remaining: Primary numerical provenance of historical groundhog 90.2 degrees remains unverified. The recovered online 1992 entries contain no abstract bodies.
+
+Next: Inspect1992 ARO abstract146/page51 and a hydrated Bath annotation. Establish retinal specimen/measurement lineage between publications before treating2026 as independent evidence or replacing90.2. Human signoff pending. **All human scientific/visual signoffs remain pending.**
+
+Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+
+## Infant and thesis source follow-up (2026-12-01; prior stage)
+
+Rechecked exact Conesa/groundhog1992 retinal search trail against official Toledo Heffner CV. The1992 retinal-distribution title/page51 locator is confirmed bibliographically; no abstract body or90.2-degree numerical statement surfaced.
+
+The1992 ARO page51 acquisition target remains active. The2026 independent90.5-degree result remains a different observation and cannot validate historical90.2.
+
+No numerical value changed; retained explicit primary-provenance gap.
+
+Remaining: Primary numerical provenance of historical groundhog 90.2 degrees remains unverified. The recovered online 1992 entries contain no abstract bodies.
+
+Next: Acquire/read1992 ARO abstract146 / printed page51 using verified serial/title locator, checking retinal-width wording and methods. Do not substitute2026 data. Human signoff pending. **Human scientific/visual signoffs remain pending.**
+
+Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+
+## B/C and thesis source follow-up (2026-12-01; prior stage)
 
 Retrieved primary NLM catalog 8916568 summary via E-utilities. It confirms the serial starts with the 7th1984 meeting and carries ISSN0742-3152, but gives no item-level1992 holdings or groundhog abstract body. Preserved the metadata response, keeping bibliographic identity distinct from volume access.
 
@@ -14,7 +60,7 @@ Next: Seek1992 ARO abstract 146, likely printed page51 (inference from neighbori
 
 Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
 
-## Unmatched-point and source follow-up (2026-12-01; current)
+## Unmatched-point and source follow-up (2026-12-01; prior stage)
 
 Queried HathiTrust by OCLC10319377 (HTTP200, no item/record returned) and corrected OpenLibrary oclc query (HTTP200, no record). Internet Archive’s exact association-name metadata query returned six unrelated records; title:otolaryngology/year1992 returned15 clinical-journal items rather than the ARO book. A broader midwinter query had242 hits with only50 returned and is not an exhaustive no-match. These are bounded discovery results, not proof that the1992 volume is unavailable.
 

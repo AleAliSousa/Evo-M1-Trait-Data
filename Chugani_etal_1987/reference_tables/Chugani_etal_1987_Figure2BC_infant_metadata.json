@@ -1,0 +1,20 @@
+{
+  "review_date": "2026-12-01",
+  "source_pdf": "Chugani_etal_1987/Chugani-1987-Positron emission to.pdf",
+  "source_pdf_sha256": "7c6c52c975f8fa10100771beeb5c493453be2a5c442c4394f8294c4c1f9acbff",
+  "native_image_size": [
+    2400,
+    3449
+  ],
+  "native_image_sha256": "506bee17bf5549bdd10de84f354af9207da9d692aa0061ddf80553f27ae0383d",
+  "native_pdf_page": 6,
+  "calibration": {
+    "age_years": "(x - 632) / 67.131",
+    "uptake_umol_min_100g": "(2065 - y) * 72 / 799"
+  },
+  "new_rows": 2,
+  "old_measurements_preserved": 242,
+  "provisional_slot_rows_shifted": 5,
+  "patient_identity": "unresolved; no cross-region patient joins",
+  "human_visual_signoff": "pending"
+}

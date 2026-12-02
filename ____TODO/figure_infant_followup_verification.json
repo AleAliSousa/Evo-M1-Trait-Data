@@ -1,0 +1,10 @@
+{
+  "audit_date": "2026-12-01",
+  "before_rows": 242,
+  "after_rows": 244,
+  "old_measurements_preserved": 242,
+  "new_source_glyphs": 2,
+  "provisional_slot_rows_updated": 5,
+  "cohort_cells_unrepresented": 45,
+  "human_visual_signoff": "pending"
+}

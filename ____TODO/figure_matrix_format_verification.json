@@ -4,12 +4,24 @@
   "constructed_snapshots": 63,
   "independent_reference_tables": 1,
   "matrices_checked": 128,
-  "rows_across_matrices": 4328,
+  "rows_across_matrices": 4332,
   "public_tsv_pairs_equal": 64,
-  "original_local_matrices_cell_exact": 128,
+  "original_local_matrices_cell_exact_at_format_stage": 128,
+  "unchanged_current_matrices_cell_exact": 126,
+  "subsequent_source_update_matrices": 2,
+  "subsequent_source_update": {
+    "audit_date": "2026-12-01",
+    "before_rows": 242,
+    "after_rows": 244,
+    "old_measurements_preserved": 242,
+    "new_source_glyphs": 2,
+    "provisional_slot_rows_updated": 5,
+    "cohort_cells_unrepresented": 45,
+    "human_visual_signoff": "pending"
+  },
   "before_captures_hash_verified": 192,
   "missing_tokens_standardized_to_empty": 197,
   "public_exports_preexisting_differences_aligned": 6,
   "human_signoffs_pending_unchanged": 125,
-  "scope": "Header/column layout, row identifiers and explicit missing-token representation only. Scientific cell text and original row order reconstruct exactly. Published tables and source-native author files remain outside the constructed-snapshot migration."
+  "scope": "Header/column layout, row identifiers and explicit missing-token representation only. Scientific cells reconstruct exactly at the frozen format end state. Two Chugani matrices subsequently gained two source-supported infant glyphs, verified independently; all other 126 matrices remain cell-exact. Published tables and source-native author files remain outside the constructed-snapshot migration."
 }

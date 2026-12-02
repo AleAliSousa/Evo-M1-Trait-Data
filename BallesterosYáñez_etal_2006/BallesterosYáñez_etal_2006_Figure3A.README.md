@@ -1,6 +1,36 @@
 # BallesterosYáñez_etal_2006_Figure3A
 
-## B/C and thesis source follow-up (2026-12-01; current)
+## Supplement and thesis follow-up (2026-12-01; current)
+
+Retrieved official Benavides-Piccione2006 publisher ZIP via its actual public browser link: bhj041supptab1.pdf and.xls. The48-page PDF and3-sheet XLS provide90 cell records and156 variables, including540 Sholl counts. Retrieved all90 article-linked NeuroMorpho metadata records. The Docta title search now loads31 broad results, but the Ballesteros author query stalls; no thesis full text obtained. UCM CRIS search index supplies Teseo O130912 as an unverified catalog lead.
+
+Read all six Sholl columns for90 cells and inspected supplementary PDF5-12. Reproduced all18 author summary means exactly from30 cells per area. Original18 approximate3D means differ by at most0.5334 intersections. Seven already-read3D cap tips lie within0.1301 intersections /1.548 source pixels of companion mean±cell-SEM predictions; three exceed nominal1-pixel reading precision. These are consistency checks, not proof of the original statistic or exact cell identity. Workbook temporal key reconciled to S2 using30 secondary-somatosensory metadata records; raw label retained. XLS25mm header checked against PDF/Methods25um.
+
+Preserved original ZIP/PDF/XLS and90-record metadata with hashes. Added reproducible18-mean/7-cap diagnostics and a separate inspected comparison replot. Original36 means,13 extracted tips and unspecified uncertainty labels unchanged; no2D raw Sholl observations or missing endpoint invented.
+
+Remaining: 59 endpoint directions and original Figure3A uncertainty definition remain unresolved; exact original3D cell correspondence is strongly supported numerically but not explicitly documented. Full thesis and2D raw Sholl counts remain unavailable.
+
+Next: Inspect the located UCM thesis (OCLC1025299143;T29057/T591.48BALcel), particularly2D Sholl data and original error definition. Follow Teseo O130912 only after verifying its original record. Use recovered3D supplement/metadata as comparison evidence; retain original uncertainty fields and human signoff pending. **All human scientific/visual signoffs remain pending.**
+
+Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+
+Reproduce checks: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_supplement_check.R`. Replot: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_supplement_check_replot.R`. Both ran; inspected the PNG against Figure3A and supplementary PDF5-12. The separate replot reads the18-row check table directly, preserves area/radius order and units, and displays the calculated companion-cell SEM explicitly. It omits all2D series and the original unspecified bars; those are not supplied by this source. It performs no extraction, fitting, smoothing or merge. This is an unregistered comparison plot, outside the64 registered pairs. Source-native XLS/PDF/ZIP bytes are unchanged. The3-sheet source inventory, raw label/unit caveats and hashes are in `reference_tables/BenavidesPiccione_etal_2006_supplement_source.json`; the18-mean and7-cap check CSVs start with common `record_id`/`row_type` metadata. These are diagnostics, not extra observations or replacements for the item snapshot.
+
+## Infant and thesis source follow-up (2026-12-01; prior stage)
+
+Followed verified UCM call T 29057 to inferred legacy ucm-t29057.pdf routes; eprints connection and biblioteca/webs read requests timed out. Exact Wayback URL query returned []; Dialnet thesis194687 explicitly has no full text. Retrieved and inspected primary companion Benavides-Piccione2006 DOI10.1093/cercor/bhj041; publisher supplementary-data link exists but article access is403/inaccessible CDN.
+
+Companion Figure3K explicitly states mean ± SEM and compares90 cells in M2/S2/V2L–TeA. Exact sample/data identity with Ballesteros Figure3A is not established; some means differ visually. Companion Table2 SDs describe other parameters. The original Figure3A statistic is still unspecified.
+
+Saved companion PDF, source hash and rendered comparison pages. No uncertainty definition or endpoint transferred;36 existing means and13 assigned tips remain unchanged.
+
+Remaining: 59 of72 potential endpoint directions remain unassigned; thesis full text and exact source Figure3A uncertainty definition remain unresolved.
+
+Next: Inspect UCM thesis OCLC1025299143 / T29057 or T591.48BALcel, especially normal-mouse Sholl chapter; also inspect companion Supplementary Table1 and any explicit data-reuse statement. Do not transfer SEM unless exact Figure3A identity is established. Human signoff pending. **Human scientific/visual signoffs remain pending.**
+
+Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+
+## B/C and thesis source follow-up (2026-12-01; prior stage)
 
 Located and inspected the live UCM library holding record OCLC 1025299143. It identifies 2006 print/CD-ROM material, exact defense date 30 March 2006 and two available copies: Biblioteca de Ciencias Biológicas, T591.48BALcel; Servicio de Tesis Doctorales y Publicaciones académicas, T29057. No downloadable thesis was exposed. Public access options are shelf location, reservation and interlibrary loan. No request sent.
 
@@ -16,7 +46,7 @@ Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earl
 
 Holding evidence: `reference_tables/BallesterosYáñez_etal_2006_thesis_holdings_2026-12-01.json`. The catalog combines a149-page physical description with bibliography pages141–152; check pagination in the actual copy. No thesis PDF or chapter artwork was obtained, so this does not supply an error-bar definition or close an endpoint gap.
 
-## Unmatched-point and source follow-up (2026-12-01; current)
+## Unmatched-point and source follow-up (2026-12-01; prior stage)
 
 Located the author’s2006 UCM thesis, La célula piramidal de la corteza cerebral de roedores: alteraciones microanatómicas en modelos de drogadicción; defense30March2006, directors DeFelipe/Ambrosio. Official UCM/UNED metadata and Dialnet thesis194687 identify it, but Dialnet states full text unavailable and no downloadable thesis was recovered. Publisher XML is core metadata only; alternate figure GIF404.
 

@@ -1,0 +1,515 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:fn="http://omniupdate.com/XSL/Functions" xmlns:xs="http://www.w3.org/2001/XMLSchema" xml:lang="en" lang="en">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+      <title>Judith Herb College of Arts, Social Sciences and Education</title>
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <link rel="canonical" href="https://www.utoledo.edu/jhc" />
+      <meta name="description" content="Judith Herb College of Arts, Social Sciences and Education : The University of Toledo" />
+      <!-- com.omniupdate.div label="Headinc" group="Admin" button="hide" path="/_resources/inc/default/2024/head.inc" --><!-- Mobile-Specific Meta
+=============================================================== -->
+
+<meta name="viewport" content="initial-scale=1.0,width=device-width" />
+
+<!-- Fonts
+=============================================================== -->
+
+<!-- Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<!-- Source Sans Pro (Legacy) -->
+<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,900" rel="stylesheet">
+
+<!-- Jubilat (Legacy) -->
+<link rel="stylesheet" href="https://use.typekit.net/qey2srn.css" />
+
+<!-- Font Awesome Kit -->
+<script src="https://kit.fontawesome.com/50d557ba66.js" crossorigin="anonymous"></script> 
+
+<!-- Font Awesome Non-Kit Alternative (Enable if the Kit goes down. Only works for solid style icons.)
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css" crossorigin="anonymous"> -->
+
+<!-- Stylesheets
+=============================================================== -->
+
+<!-- Collection of site-wide styles -->
+<link rel="stylesheet" href="/_resources/css/2024/site-wide.css" />
+
+<!-- Accordion -->
+<link rel="stylesheet" href="/_resources/css/ut_2019/aria-accordion.css" />
+<link rel="stylesheet" href="/_resources/css/ut_2019/aria-accordion-style-light.css" />
+
+<!-- Formatting tweaks for printing -->
+<link rel="stylesheet" href="/_resources/css/ut_2019/print.css" type="text/css" media="print" />
+
+<!-- Slate form styles -->
+<link rel="stylesheet" href="/_resources/css/ut_2019/slate-form.css" />
+
+<!-- Scripts
+=============================================================== -->
+
+<!-- jQuery -->
+<script type="text/javascript" src="/_resources/js/jquery-1.11.2.min.js"></script>
+
+<!-- Miscellaneous structural scripts -->
+<script src="/_resources/js/ut-navigation.js" type="text/javascript" language="javascript"></script>
+
+<!-- Accordion -->
+<script src="/_resources/js/aria-accordion.js"></script>
+
+<!-- Slate Ping (Undergraduate) -->
+<script async="async" src="https://connect.utoledo.edu/ping">/**/</script>
+
+<!-- Slate Ping (Graduate) -->
+<script async="async" src="https://applygrad.utoledo.edu/ping">/**/</script>
+
+<!-- Favicon
+=============================================================== -->
+
+<link rel="icon" type="image/png" href="/favicon.png" /><!-- /com.omniupdate.div -->
+      <link rel="stylesheet" type="text/css" href="/_resources/css/ut_2019/slick-carousel.css" />
+      <link rel="stylesheet" type="text/css" href="/_resources/css/ut_2019/slick-carousel-themes/testimonials.css" /><script type="text/javascript" src="/_resources/js/slick-carousel.js"></script><script type="text/javascript">
+				$(document).ready(function(){
+					// Activate slider
+					$('.testimonialSlider').slick({
+					});
+				});
+			</script><script src="/_resources/js/omni-calendar-feed.js" async="async"></script>
+      				
+      
+      
+      	</head>
+   <body><!-- com.omniupdate.div label="Header" group="Admin" button="hide" path="/_resources/inc/default/2024/header.inc" --><div class="fullCanvasWrap"></div>
+<!-- Google Tag Manager --><noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-PLLRNH" height="0" width="0"
+          style="display:none;visibility:hidden"></iframe></noscript>
+<script type="text/javascript">
+     // <![CDATA[
+     (function (w, d, s, l, i) {
+          w[l] = w[l] || [];
+          w[l].push({
+               'gtm.start': new Date().getTime(),
+               event: 'gtm.js'
+          });
+          var f = d.getElementsByTagName(s)[0],
+               j = d.createElement(s),
+               dl = l != 'dataLayer' ? '&l=' + l : '';
+          j.async = true;
+          j.src =
+               '//www.googletagmanager.com/gtm.js?id=' + i + dl;
+          f.parentNode.insertBefore(j, f);
+     })(window, document, 'script', 'dataLayer', 'GTM-PLLRNH');
+     // ]]>
+</script>
+<!-- End Google Tag Manager -->
+<!--
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.2/TweenMax.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.2/utils/Draggable.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.2/plugins/CSSRulePlugin.min.js"></script>
+-->
+<script type="text/javascript" src="/_resources/js/TweenMax.min.js"></script>
+<script type="text/javascript" src="/_resources/js/CSSRulePlugin.min.js"></script>
+
+
+<header>
+	<div class="internetExplorerWarning" style="display: none;">Some parts of the website may not work in Internet Explorer. Please use Chrome, Safari, Edge, or Firefox instead.</div>
+     <div class="mobileWrap">
+          <div class="mobileMenuGrid">
+               <div class="mobileFauxBack"></div>
+               <div class="mobileLogo">
+				   <div class="theLogo"><a href="/"><img src="/images/UT_shield.svg" alt="The University of Toledo"></a></div>
+               </div>
+			  <div class="mobileMenuItem"><a class="globalNav" href="/admission/visit">Visit</a></div>
+			  <div class="mobileMenuItem"><a class="globalNav" href="/admission/apply">Apply</a></div>
+			  <div class="mobileMenuItem"><a class="globalNav" href="https://www.utfoundation.org/give/index.html" target="_blank">Give</a></div>
+			  <div class="mobile navigateContainPlaceholder">
+                    <!-- <div class="hamburgerContain">
+                         <div class="topLine hamburger"></div>
+                         <div class="middleLine hamburger"></div>
+                         <div class="bottomLine hamburger"></div>
+                    </div> -->
+               </div>
+
+          </div>
+          <div role="button" tabindex="0" aria-label="Menu" aria-pressed="false" aria-expanded="false" class="mobileNavigateContain">
+               <div class="hamburgerContain">
+                    <div class="topLine hamburger"></div>
+                    <div class="middleLine hamburger"></div>
+                    <div class="bottomLine hamburger"></div>
+               </div>
+          </div>
+          <div class="bottomBoxShadow"></div>
+
+     </div>
+     <div class="desktopWrap">
+          <div class="mainMenuGrid">
+               <div class="whitePadding"></div>
+               <div class="logoFauxBack"></div>
+               <div class="logoContain">
+                    <div class="theLogo">
+						<a tabindex="1" href="/"><img src="/images/utoledo-logo-horizontal-full-color.svg" alt="The University of Toledo" /></a>
+                    </div>
+               </div>
+               <div role="navigation" class="menuItemsContain">
+				   <div class="topItem"><a class="globalNav" tabindex="2" href="/admission/visit">Visit</a></div>
+				   <div class="topItem"><a class="globalNav" tabindex="3" href="/admission/apply">Apply</a></div>
+				   <div class="topItem"><a class="globalNav" tabindex="4" href="https://www.utfoundation.org/give/index.html" target="_blank">Give</a></div>
+                    <div role="button" aria-label="search" aria-pressed="false" aria-expanded="false" tabindex="5" class="topItem searchIcon"><img src="/images/2024-brand/magnifying-glass-blue.svg" alt="Search" /></div>
+                    <div tabindex="-1" class="navigateContainPlaceholder">
+                         <span class="theWordMenu">Menu</span>
+                         <div class="hamburgerContain">
+                              <div class="topLine hamburger"></div>
+                              <div class="middleLine hamburger"></div>
+                              <div class="bottomLine hamburger"></div>
+                         </div>
+               </div>
+                    </div>
+
+               <div class="whitePadding"></div>
+               <div class="bottomBoxShadow"></div>
+          </div>
+          <div role="button" aria-pressed="false" aria-expanded="false" tabindex="6" class="navigateContain">
+               <span class="theWordMenu">Menu</span>
+               <div class="hamburgerContain">
+                    <div class="topLine hamburger"></div>
+                    <div class="middleLine hamburger"></div>
+                    <div class="bottomLine hamburger"></div>
+               </div>
+          </div>
+     </div>
+</header><!-- end header -->
+
+<!-- /com.omniupdate.div -->
+      <nav>
+         <div role="dialog" aria-modal="true" aria-label="Navigation menu"><!-- com.omniupdate.div label="Nav" group="Admin" button="hide" path="/_resources/inc/default/2024/nav.inc" --><ouc:editor wysiwyg="no"/>
+<script>
+	(function () {
+		var cx = '014587672297183540272:mwtnq0cneby'; // Insert your own Custom Search engine ID here
+		var gcse = document.createElement('script');
+		gcse.type = 'text/javascript';
+		gcse.async = true;
+		gcse.src = 'https://cse.google.com/cse.js?cx=' + cx;
+		var s = document.getElementsByTagName('script')[0];
+		s.parentNode.insertBefore(gcse, s);
+	})();
+
+</script>
+<gcse:searchbox-only enableAutoComplete="true" resultsUrl="http://www.utoledo.edu/search.html"
+					 autoCompleteMaxCompletions="0" autoCompleteMaxPromotions="5" autoCompleteMatchType="any">
+</gcse:searchbox-only>
+<ul class="mainMenu" aria-label="Main Menu">
+	<li><span class="expanderTitle">Admission</span> 
+		
+		<button aria-label="Admission menu" aria-describedby="admission-menu" aria-controls="admission-menu" aria-expanded="false" class="plusButton" tabindex="0">
+			<div role="presentation" class="thePlus">+</div>
+		</button>
+	</li>
+	<div class="expander">
+		<ul id="admission-menu" aria-label="admission links menu">
+			<li><a href="/admission/">Admission</a></li>
+			<li><a href="/admission/undergraduate">Undergraduate</a></li>
+			<li><a href="https://online.utoledo.edu/">Online</a></li>
+			<li><a href="/admission/transfer-adult-student/">Transfer</a></li>
+			<li><a href="/admission/international">International</a></li>
+			<li><a href="/graduate">Graduate/Professional</a></li>
+			<li><a href="/admission/college-credit-plus/">College Credit Plus</a></li>
+			<li><a href="/admission/guests.html">Guest</a></li>
+			<li><a href="/admission/admitted-rocket/">Admitted/New Rocket</a></li>
+		</ul>
+	</div>
+	<li><span class="expanderTitle">Academics</span> 
+		<button aria-label="academics menu" aria-controls="academics-menu" aria-expanded="false" class="plusButton">
+			<div role="presentation" class="thePlus">+</div>
+		</button>
+	</li>
+	<div class="expander">
+		<ul id="academics-menu" aria-label="academics links menu">
+			<li><a href="https://www.utoledo.edu/programs/?utm_source=website&utm_medium=menu&utm_campaign=user-testing&utm_content=explore">Explore Majors and Programs</a></li>
+			<li><a href="https://utoledo.simplesyllabus.com/en-US/">Search Syllabus Library</a></li>
+			<li class="expanderHeading">Academic Colleges</li>
+			<li class="expanderIndented"><a href="/jhc">Arts, Social Sciences and Education</a></li>
+			<li class="expanderIndented"><a href="/business">Business and Innovation</a></li>
+			<li class="expanderIndented"><a href="/engineering">Engineering</a></li>
+			<li class="expanderIndented"><a href="/graduate">Graduate Studies</a></li>
+			<li class="expanderIndented"><a href="/hhs">Health and Human Services</a></li>
+			<li class="expanderIndented"><a href="/honors">Honors</a></li>
+			<li class="expanderIndented"><a href="/law">Law</a></li>
+			<li class="expanderIndented"><a href="/med">Medicine and Life Sciences</a></li>
+			<li class="expanderIndented"><a href="/nsm">Natural Sciences and Mathematics</a></li>
+			<li class="expanderIndented"><a href="/pharmacy">Pharmacy and Pharmaceutical Sciences</a></li>
+			<li class="expanderIndented"><a href="/uc">University College</a></li>
+		</ul>
+	</div>
+	<li><span class="expanderTitle">Research</span> 
+		<button aria-label="research menu" aria-controls="research-menu" aria-expanded="false" class="plusButton">
+			<div role="presentation" class="thePlus">+</div>
+		</button>
+	</li>
+	<div class="expander">
+		<ul id="research-menu" aria-label="research links menu">
+			<li><a href="https://www.utoledo.edu/research/">Research</a></li>
+			<li><a href="https://www.utoledo.edu/research/support/">Research Support</a></li>
+			<li><a href="https://www.utoledo.edu/research/compliance-and-integrity/">Compliance &amp; Integrity</a></li>
+			<li><a href="https://www.utoledo.edu/research/innovation-and-strategic-partnership/">Innovation &amp; Strategic Partnerships</a></li>
+			<li><a href="https://www.utoledo.edu/research/news-and-events/">News &amp; Events</a></li>
+			<li><a href="https://www.utoledo.edu/research/about/">About</a></li>
+			<li><a href="https://www.utoledo.edu/research/resources/">Resources</a></li>
+
+		</ul>
+	</div>
+	<li><span class="expanderTitle">About</span> 
+		<button aria-label="about menu" aria-controls="about-menu" aria-expanded="false" class="plusButton">
+			<div role="presentation" class="thePlus">+</div>
+		</button>
+	</li>
+	<div class="expander">
+		<ul id="about-menu" aria-label="about links menu">
+			<li><a href="/campus/about/">About UToledo</a></li>
+			<li><a href="/campus/about/mission.html">Mission</a></li>
+			<li><a href="/offices/president/">Administration</a></li>
+			<li><a href="/hlc/">Accreditation</a></li>
+			<li><a href="/campus/about/student-outcomes/">Student Outcomes</a></li>
+			<li><a href="/offices/legal/expression-on-campus.html">Expression on Campus</a></li>
+			<li><a href="/legislation/sb1/speakers/">Invited Speakers</a></li>
+		</ul>
+	</div>
+	<li><a href="https://utrockets.com" target="_blank">Athletics</a></li>
+	<li><a href="/alumni">Alumni</a></li>
+	<li><a href="https://health.utoledo.edu" target="_blank">UToledo Health</a></li>
+	<li><a href="https://www.utfoundation.org/" target="_blank">Giving</a></li>
+	<li><a href="https://myut.utoledo.edu">MyUT</a></li>
+</ul>
+
+<!-- end nav -->
+<!-- /com.omniupdate.div --></div>
+      </nav>
+      <div id="header_title">
+         <div class="container">
+            <h1>Judith Herb College of Arts, Social Sciences and Education</h1>
+         </div>
+      </div>
+      <div class="mobileAccordionMenu -college">
+         <div class="container">
+            <div data-aria-accordion="true" data-multi="true" data-default="none">
+               <h3 data-aria-accordion-heading="true" class="script-ignore">College Menu</h3>
+               <div data-aria-accordion-panel="true">
+                  <div class="accordion__content">
+                     <ul><li><a href="/jhc/index.html">College Home</a></li> 
+<li><a href="/jhc/future-students/">Future Students</a></li> 
+<li><a href="/jhc/current-students/">Current Students</a></li> 
+<li><a href="/jhc/about/departments/index.html">Departments, Faculty and Staff</a></li> 
+<li><a href="/jhc/about/">About</a></li> 
+<li><a href="/jhc/about/accreditation/">Accreditation</a></li> 
+</ul>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="desktopCollegeLinks">
+         <div class="container">
+            <ul><li><a href="/jhc/index.html">College Home</a></li> 
+<li><a href="/jhc/future-students/">Future Students</a></li> 
+<li><a href="/jhc/current-students/">Current Students</a></li> 
+<li><a href="/jhc/about/departments/index.html">Departments, Faculty and Staff</a></li> 
+<li><a href="/jhc/about/">About</a></li> 
+<li><a href="/jhc/about/accreditation/">Accreditation</a></li> 
+</ul>
+         </div>
+      </div><img class="bannerPageBannerImage" src="/jhc/images/commencement-spring-2025-05032025-9812.jpg" alt="Commencement Spring 2025" />
+      		
+      <div xmlns:ouc="http://omniupdate.com/XSL/Variables" class="programsBox">
+         			
+         <div class="container">
+            				
+            <div class="programsBox__layout"> 
+               					
+               <div class="programsBox__text">
+                  						
+                  <h2 class="script-ignore">
+                     							<span class="programsBox__headingTop">The Power To Do</span><br />
+                     							<span class="programsBox__headingBottom">What Fulfills You</span>
+                     						</h2>
+                  					</div>
+               					
+               <div class="programsBox__buttons">
+                  						<a class="link_button gold" href="https://www.utoledo.edu/programs/?filters=undergraduate,bachelors,oncampus,jhc">Undergraduate</a>
+                  						<a class="link_button gold" href="https://www.utoledo.edu/programs/?filters=graduate,masters,jhc">Master's</a>
+                  						<a class="link_button gold" href="https://www.utoledo.edu/programs/?filters=graduate,doctor,educationspecialist,jhc">Ph.D.</a>
+                  						<a class="link_button gold" href="https://www.utoledo.edu/programs/?filters=online,jhc">Online</a>
+                  					</div>
+               				</div>
+            			</div>
+         		</div>
+      	
+      <div id="content" class="container">
+         <div id="textHold">
+            		
+            <ouc:div xmlns:ouc="http://omniupdate.com/XSL/Variables" label="Main Content" group="Everyone">
+               <ouc:editor csspath="/_resources/ou/editor/utoledo_main.css" cssmenu="/_resources/ou/editor/utoledo_style.txt"></ouc:editor>
+               <h2>Creativity. Culture. Science. Education.</h2>
+               
+               <div>
+                  
+                  <p>When you build a career around your core strengths and interests, your future takes
+                     the shape of what matters most to you.</p>
+                  
+                  <p>Advance social progress. Promote mental well-being. Unleash your creative vision.
+                     Inspire the next generation.</p>
+                  
+                  <p>Whatever your goals, we’ve got the degree plan and active learning experiences to
+                     supercharge your ambition. With expert support from the Judith Herb College of Arts,
+                     Social Sciences and Education, you’ll be ready TO DO meaningful work on day one.</p>
+                  </div>
+               
+               <hr style="margin: 2.5rem 0 3.5rem;" />
+               
+               <div class="testimonialSlider component">
+                  	
+                  <div><!-- Necessary parent div to keep display: grid on headshotQuoteGrid -->
+                     	
+                     <div class="headshotQuoteGrid -quarters">
+                        		
+                        <div class="imageSide">
+                           			
+                           <div class="headshotQuoteGrid__image" style="background-image: url('/jhc/images/testimonials/crystal-smith-addy-awards.jpg');"></div>
+                           		</div>
+                        		
+                        <div class="textSide">
+                           			
+                           <div class="headshotQuoteGrid__text">
+                              				
+                              <h3 class="headshotQuoteGrid__name">Meet Crystal Smith</h3>
+                              				
+                              <p><strong>'24 Media Communication</strong></p>
+                              				
+                              <p>Crystal was recognized at the Toledo American Advertising Federation's 2025 American
+                                 Advertising Award for work she did as an intern in University of Toledo’s Office of
+                                 University Marketing and Communications. The recent UToledo alum is currently pursuing
+                                 a master's degree in strategic communications and social media, </p>
+                              				<a class="link_button" href="https://news.utoledo.edu/index.php/03_14_2025/utoledo-marketing-alumna-recognized-with-local-advertising-awards">Read More</a></div>
+                           		</div>
+                        	</div>
+                     </div>
+                  <div><!-- Necessary parent div to keep display: grid on headshotQuoteGrid -->
+                     	
+                     <div class="headshotQuoteGrid -quarters">
+                        		
+                        <div class="imageSide">
+                           			
+                           <div class="headshotQuoteGrid__image" style="background-image: url('/jhc/images/testimonials/kayla-kirk-art-alumni.png');"></div>
+                           		</div>
+                        		
+                        <div class="textSide">
+                           			
+                           <div class="headshotQuoteGrid__text">
+                              				
+                              <h3 class="headshotQuoteGrid__name">Meet Kayla Kirk</h3>
+                              				
+                              <p><strong>'17, Bachelor of Fine Arts in Sculpture, Art History</strong></p>
+                              				
+                              <p>Kayla Kirk knew that studying fine art at The University of Toledo would provide her
+                                 with the experience she needed. Now, less than a decade later, Kayla is bringing that
+                                 community back a little closer to home by providing a space for others to experience
+                                 art as she does.</p>
+                              				<a class="link_button" href="https://alumninews.utoledo.edu/2025/04/24/alumna-returns-to-toledo-to-cultivate-community-create-art/">Read More</a></div>
+                           		</div>
+                        	</div>
+                     </div>
+                  </div>
+               
+               
+               
+               <div class="row container-50-50">
+                  
+                  <div class="columns six">
+                     
+                     <h3>Upcoming College Events</h3>
+                     
+                     
+                     <ul class="rss-items omniCalendarFeed" data-feed="https://api.calendar.moderncampus.net/pubcalendar/602bf64e-2dad-4996-94d5-158c189ba52c/rss?category=4cf3fae8-92b8-4020-9303-4aeea3562c25&amp;url=https%3A%2F%2Fwww.utoledo.edu%2Fjhc%2Fcalendar%2F&amp;hash=true" data-number-of-items="5"><!-- Feed gets loaded here--></ul>
+                     
+                     <p><a class="link_button" href="">See More Events</a></p> 
+                     </div>
+                  
+                  <div class="columns six">
+                     
+                     <h3>College News Feed</h3>
+                     
+                     <div class="alternative-rss-feed-snippet"><!-- RSS Feed snippet START --> <!-- If there are multiple RSS feeds on the page, change unique-rss-feed-id to a unique id (in both places) -->
+                        
+                        <div id="unique-rss-feed-id" class="alternative-rss-feed"></div>
+                        <script type="text/javascript" src="/_resources/js/FeedEk.js"></script>
+                        <script type="text/javascript">
+		$("#unique-rss-feed-id").FeedEk({
+			FeedUrl: "https://news.utoledo.edu/index.php/category/colleges/colleges-arts-social-sciences-education/feed", // Insert your RSS feed URL here (don't delete quotation marks)
+			MaxCount : 3, // The number of items that will show in the feed
+			ShowPubDate: true, // Show publication dates? (set to true or false)
+			ShowDesc : false, // Show descriptions? (set to true or false)
+			DescCharacterLimit: 250, // The number of characters at which each description will get cut off
+			TitleLinkTarget: "_blank" // Should the links open in a new tab? (set to "_blank" if yes, "_self" if no) (usually the answer is yes)
+		});
+	</script>
+                        <!-- If you have a link to see more of the feed, put it here. Otherwise, delete this. --> <a class="rss_all" href="https://news.utoledo.edu/index.php/category/colleges/colleges-arts-social-sciences-education" target="_blank" rel="noopener">Read More Arts, Social Sciences and Education News</a></div>
+                     </div>
+                  </div>
+            </ouc:div>
+            	</div>
+      </div>
+      <div class="collegeContactFooter">
+         <div class="container">
+            <div class="collegeContactFooterGrid">
+               <div class="collegeContactFooterGrid__column -logo"><img class="collegeLogo" src="/jhc/images/college-contact-logo/utoledo-judith-herb-casse-horiz-reverse.svg" alt="Judith Herb College of Arts, Social Sciences and Education" /></div>
+               <div class="collegeContactFooterGrid__column -address">
+                  <div class="collegeAddress">Dean's Office<br /><span>Gillham Hall</span><br />Third Floor, Room <span>3100</span><br />Mail Stop 906<br />419.530.2164<br /><a href="mailto:jhcase@utoledo.edu?subject=">jhcase@utoledo.edu</a></div>
+               </div>
+               <div class="collegeContactFooterGrid__column -address">
+                  <div class="collegeAddress">Undergraduate Admission<br /><a class="c-link" href="mailto:enroll@utoledo.edu" target="_blank" rel="noopener noreferrer" data-stringify-link="mailto:enroll@utoledo.edu" data-sk="tooltip_parent" aria-haspopup="menu">enroll@utoledo.edu</a>
+                     
+                     <div class="c-message_kit__blocks c-message_kit__blocks--rich_text c-message_kit__blocks--inline">
+                        
+                        <div class="c-message__message_blocks c-message__message_blocks--rich_text c-message__message_blocks--inline" data-qa="message-text">
+                           
+                           <div class="p-block_kit_renderer p-block_kit_renderer--inline" data-qa="block-kit-renderer">
+                              
+                              <div class="p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first">
+                                 
+                                 <div class="p-rich_text_block p-rich_text_block--inline" dir="auto">
+                                    
+                                    <div class="p-rich_text_section"><a class="c-link" href="tel:4195308888" target="_blank" rel="noopener noreferrer" data-stringify-link="tel:4195308888" data-sk="tooltip_parent">419.530.8888</a><span> </span>(call)<br /><a class="c-link" href="tel:4193294567" target="_blank" rel="noopener noreferrer" data-stringify-link="tel:4193294567" data-sk="tooltip_parent">419.329.4567</a><span> </span>(text)<br />2801 W. Bancroft Street<br />Toledo, OH 43606</div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                  </div>
+               </div>
+               <div class="collegeContactFooterGrid__column -address">
+                  <div class="collegeAddress">Graduate Admission<br /><a href="mailto:graduateonlineapplication@utoledo.edu">graduateonlineapplication@utoledo.edu</a><br />419.530.GRAD (4723), Option 1<br />Stranahan Hall, Room 1048<br /><span>2801 W. Bancroft, MS 933</span><br /><span>Toledo, OH 43606</span></div>
+               </div>
+               <div class="collegeContactFooterGrid__column -socialMedia">
+                  <div class="footerSocialMedia"><a href="https://www.facebook.com/UToledoJHCASE" aria-label="UToledo on Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a><a href="https://www.instagram.com/utoledojhc/" aria-label="UToledo on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/judith-herb-college-of-arts-social-sciences-and-education-87421a23a/" aria-label="UToledo on LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a><a href="https://x.com/UToledoJHCASE" aria-label="UToledo on X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- com.omniupdate.div label="Footer" group="Admin" button="hide" path="/_resources/inc/default/2024/footer.inc" --><ouc:editor wysiwyg="no"/>
+<footer>
+	<div class="footerStripe"></div>
+	<div class="container">
+		<p class="footerSocialMedia">
+			<a href="https://www.facebook.com/utoledo" aria-label="UToledo on Facebook"><i class="fa-brands fa-facebook"></i></a>
+			<a href="https://www.instagram.com/uoftoledo" aria-label="UToledo on Instagram"><i class="fa-brands fa-instagram"></i></a>
+			<a href="https://www.tiktok.com/@utoledo" aria-label="UToledo on TikTok"><i class="fa-brands fa-tiktok"></i></a>
+			<a href="https://x.com/utoledo" aria-label="UToledo on X"><i class="fa-brands fa-x-twitter"></i></a>
+			<a href="https://www.youtube.com/@UToledo" aria-label="UToledo on YouTube"><i class="fa-brands fa-youtube"></i></a>
+		</p>
+		<p><a class="copyright">&copy;</a> <span id="copyrightYear">2020</span> THE UNIVERSITY OF TOLEDO &bull; 2801 W. Bancroft St. &bull; Toledo, OH 43606 &bull; 800.586.5336</p>
+		<p><a href="/menu/a-to-z/">A - Z List</a> | <a href="/jobs/">Careers</a> | <a href="/report/">Report a Concern</a> | <a href="/nondiscrimination">Nondiscrimination</a> | <a href="/accessibility/">Accessibility</a> | <a href="/it/gdpr/WebPrivacy.html">Web Privacy</a> | <a href="mailto:webmaster@utoledo.edu">Feedback</a> | <a href="/campus/directions/">Contact Us</a></p>
+	</div>
+</footer>
+<script type="text/javascript" src="/_resources/js/menu-2024.js"></script><!-- /com.omniupdate.div --><!-- ouc:button --><div id="hidden"><a id="de" href="https://a.cms.omniupdate.com/11/?skin=utoledo&amp;account=main&amp;site=www&amp;action=de&amp;path=/jhc/index.pcf" >Last Updated: 8/7/26</a></div><!-- /ouc:button --></body>
+</html>

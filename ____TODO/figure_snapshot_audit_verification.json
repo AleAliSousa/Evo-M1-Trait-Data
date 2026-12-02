@@ -10,9 +10,9 @@
   "nonreplot_rows": 61,
   "human_signoffs_pending_unchanged": 125,
   "source_review_rows": 53,
-  "geometry_diagnostics": 2058,
+  "geometry_diagnostics": 2060,
   "geometry_diagnostic_results": {
-    "ink support only": 1475,
+    "ink support only": 1477,
     "matched": 564,
     "edge within reading tolerance": 18,
     "resolved source omission": 1
@@ -69,11 +69,11 @@
       "tsv_sha256": "b4d282f2e6a91e515664bc1256c11aa00a3e233750055c20635ec8b3deb3f397"
     },
     "Chugani_etal_1987_Figure2B-D": {
-      "rows": 242,
+      "rows": 244,
       "csv_tsv_equal": true,
       "output_diff_records": 669,
-      "csv_sha256": "56df3290fea3b729c93682c9f2fabd3b7a2386ea3f76215ddf9e5d18727a2544",
-      "tsv_sha256": "611607c5a8ed3bb504593ab4c041b4e4e05a5fb330adb0f783ec7a91f5703972"
+      "csv_sha256": "740ce8f1b7536e06bd37c0f8d7a817cced38d4f33bd1f179b4abeb10aae0d703",
+      "tsv_sha256": "218f00ef790223be2c53323285112971fb901f6f35ca9e505f6d482e9ce7fe4a"
     },
     "Heffner_etal_2007_Figure6": {
       "rows": 6,
@@ -138,21 +138,33 @@
     "constructed_snapshots": 63,
     "independent_reference_tables": 1,
     "matrices_checked": 128,
-    "rows_across_matrices": 4328,
+    "rows_across_matrices": 4332,
     "public_tsv_pairs_equal": 64,
-    "original_local_matrices_cell_exact": 128,
+    "original_local_matrices_cell_exact_at_format_stage": 128,
+    "unchanged_current_matrices_cell_exact": 126,
+    "subsequent_source_update_matrices": 2,
+    "subsequent_source_update": {
+      "audit_date": "2026-12-01",
+      "before_rows": 242,
+      "after_rows": 244,
+      "old_measurements_preserved": 242,
+      "new_source_glyphs": 2,
+      "provisional_slot_rows_updated": 5,
+      "cohort_cells_unrepresented": 45,
+      "human_visual_signoff": "pending"
+    },
     "before_captures_hash_verified": 192,
     "missing_tokens_standardized_to_empty": 197,
     "public_exports_preexisting_differences_aligned": 6,
     "human_signoffs_pending_unchanged": 125,
-    "scope": "Header/column layout, row identifiers and explicit missing-token representation only. Scientific cell text and original row order reconstruct exactly. Published tables and source-native author files remain outside the constructed-snapshot migration."
+    "scope": "Header/column layout, row identifiers and explicit missing-token representation only. Scientific cells reconstruct exactly at the frozen format end state. Two Chugani matrices subsequently gained two source-supported infant glyphs, verified independently; all other 126 matrices remain cell-exact. Published tables and source-native author files remain outside the constructed-snapshot migration."
   },
   "remaining11_cases_reviewed": 11,
   "remaining11_cases_resolved": 5,
   "remaining6_cases_revisited": 6,
   "remaining6_newly_resolved": 0,
   "remaining6_source_attempts": 18,
-  "chugani_child_replot_abscissae": 330,
+  "chugani_child_replot_abscissae": 332,
   "ARO_followup_cases": 6,
   "ARO_followup_retrievals": 37,
   "ARO_followup_historical_input_hashes_verified": 12,
@@ -174,8 +186,54 @@
   "BC_existing_measurements_preserved": 232,
   "BC_updated_output_cells": 121,
   "BC_coverage_age_labels_corrected": 104,
-  "BC_total_cohort_cells_unrepresented": 47,
+  "BC_total_cohort_cells_unrepresented_at_BC_stage": 47,
+  "infant_followup": {
+    "audit_date": "2026-12-01",
+    "before_rows": 242,
+    "after_rows": 244,
+    "old_measurements_preserved": 242,
+    "new_source_glyphs": 2,
+    "provisional_slot_rows_updated": 5,
+    "cohort_cells_unrepresented": 45,
+    "human_visual_signoff": "pending"
+  },
+  "supplement_followup": {
+    "review_date": "2026-12-01",
+    "cases_revisited": 6,
+    "whole_cases_resolved": 0,
+    "unchanged_scientific_and_registry_hashes": 20,
+    "source_cells": 90,
+    "source_sholl_counts": 540,
+    "source_summary_means_reproduced": 18,
+    "existing_3d_mean_comparisons": 18,
+    "max_absolute_mean_difference": 0.533333333333333,
+    "existing_3d_cap_comparisons": 7,
+    "max_absolute_cap_difference": 0.130063194678144,
+    "max_absolute_cap_residual_native_pixels": 1.54775201666991,
+    "caps_beyond_nominal_one_pixel": 3,
+    "original_figure_uncertainty": "unspecified; no endpoints or statistic assigned",
+    "new_unregistered_comparison_replots": 1,
+    "source_retrieval_attempts": 27,
+    "thesis_full_text_retrieved": false,
+    "human_visual_signoff": "pending"
+  },
+  "wayback_followup": {
+    "review_date": "2026-12-01",
+    "source_copies_hash_verified": 5,
+    "source_copies_matching_manifest_cdx_digest": 4,
+    "conference_local_copy_capture_digest_unverified": 1,
+    "reference_comparisons": 2,
+    "new_source_only_paper_folders": 1,
+    "newly_retrieved_author_tables": 3,
+    "author_tables_matching_cdx_digests": 3,
+    "literal_spl_range_rows": 15,
+    "new_unregistered_reference_replots": 1,
+    "original_figure_measurements_changed": 0,
+    "whole_cases_resolved": 0,
+    "external_species_table_links_recorded": 3,
+    "human_visual_signoff": "pending"
+  },
   "Ballesteros_thesis_OCLC": "1025299143",
   "Ballesteros_thesis_holdings": 2,
-  "scope": "Recovered ten native B/C glyphs, corrected four series and 24 other provisional slots; all 232 earlier measured coordinates/uptakes preserved. Repaired 104 coverage age labels shifted by repeated headers. Thesis holdings located; full text unavailable. All six whole cases remain partial and all 125 human signoffs pending."
+  "scope": "Recovered Benavides-Piccione author supplement and verified90-cell/540-count source with18 mean and7 existing-cap comparisons; no original measurements or uncertainty labels changed in the supplement pass. Prior B/C and format stages preserved as frozen evidence. Subsequently recovered two native infant B rings and shifted five provisional slots; all 242 earlier measurements preserved. Current B-D 244 rows; 45 total cohort cells unrepresented. Related thesis/companion sources reviewed without importing unverified uncertainty. All six whole cases remain partial and all 125 human signoffs pending."
 }

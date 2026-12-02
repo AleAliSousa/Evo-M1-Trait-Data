@@ -1,6 +1,36 @@
 # Chugani et al. (1987) — Figure 2B–D (digitised), lCMRGlc vs age
 
-## B/C and thesis source follow-up (2026-12-01; current)
+## Supplement and thesis follow-up (2026-12-01; current)
+
+Checked newly located local Chugani1998,1991 and2001 sources for missing B/C observations. Shared the1998 actual-chart review with A.
+
+The1998 chart is A only;1991 cat data and2001 orphan comparisons are different cohorts. No B/C numeric table or better infant thalamus centre was supplied.
+
+No new B/C point inserted in this pass. Retained244 B-D rows(B112/C83/D49), six reader discrepancy flags and prior two-ring recovery; measured x and uncertainty fields unchanged.
+
+Remaining: 26 B-D cohort cells remain unrepresented(B8/C7/D11),45 across A-D. C infant thalamus, B infant overlaps/middle7.2-year square and patient identities remain unresolved.
+
+Next: Seek original B/C regional data/artwork. Keep the six same-paper group discrepancies active; do not replace a flagged centre with a value selected from its group mean. Human signoff pending. **All human scientific/visual signoffs remain pending.**
+
+Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+
+## Infant and thesis source follow-up (2026-12-01; prior stage)
+
+Fresh native-image inspection resolved two previously deferred open rings in B at633,1906 and677,1829. Chugani1991 and Dana2004 review charts supply no B/C observations.
+
+B open ring is unique to anterior cingulate. The ring at633,1906 is divided by the y-axis but is one glyph; the677,1829 ring has an independently visible circumference below a square. C infant thalamus overlap remains ambiguous; seven provisional infant glyphs already captured.
+
+244 rows: B112/C83/D49. Added two source-native rings; shifted five provisional infant slots down one ordinal place. All242 previous measured coordinates/ages-from-abscissa/uptakes preserved. Anterior-cingulate birth-bin mean20.42 vs printed20.53 after source selection. Reader still has six flags of45. Standalone reader/replot rerun and inspected; shared matrix layout retained.
+
+Remaining: 26 B-D cohort cells unrepresented (B8/C7/D11);45 across A-D. Counts are cohort ceilings, not proof of hidden points. Six group discrepancies, dense overlaps and source patient identities remain unresolved.
+
+Next: Target B middle7.2-year square, sensorimotor/transverse-temporal infant overlap and C thalamus infant discrepancy using better original artwork/raw observations. Retain measured source x and provisional identity caveats. Human signoff pending. **Human scientific/visual signoffs remain pending.**
+
+Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+
+Commands run: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R` and `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R`. Inspected the rebuilt PNG against the native source and infant overlays. The replot reads the item CSV directly, preserves measured x, panel/series and source legend order, and adult SEM symbol height; it omits unresolved glyphs/clinical annotations and performs no extraction, fit or merge. Native centre limits for the two new rings are approximately ±1 pixel. Before captures, independent exact-cell checks and metadata/ID changes are in `____TODO/figure_infant_before_inputs.csv`, `____TODO/verify_figure_infant_followup.py` and `reference_tables/*infant*`. Existing measured cells and snapshot record IDs are unchanged; analysis record IDs follow source-pixel order and therefore shift after insertions. Five corrected slots remain provisional, not patient identities.
+
+## B/C and thesis source follow-up (2026-12-01; prior stage)
 
 Re-inspected native B/C artwork, including 3.5/3.7-,6.7–7.5-,8.4–8.6- and 15.1-year neighborhoods. Used exposed native square corners, semicircles, ring interiors and triangle bases, not fitted curves or printed group means. Fresh PDF extraction matches the reviewed bitmap.
 
@@ -16,7 +46,7 @@ Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earl
 
 Commands: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D.R`; `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R`. Both ran; inspected all source-review sheets and the new PNG. The replot reads the item CSV directly, preserves measured abscissae and printed adult SEM symbol-height encoding, omits unresolved glyphs/clinical annotations and performs no extraction, fit or merge. Partial semicircles/bases retain approximately +/-2-source-pixel limitations. Ten added glyphs and28 reassigned rows are keyed by native pixels in `reference_tables/Chugani_etal_1987_Figure2BC_native_review.csv`; full121-cell metadata diff plus10added rows is in `_Figure2B-D_BC_thesis_output_diff.csv`. Exact pre-pass captures are indexed in `____TODO/figure_BC_thesis_before_inputs.csv`. B7.2 middle-square and infant candidates remain unmeasured, with reasons in `_Figure2BC_deferred_candidates.csv`. Source x/y and uptake for all232 old rows are preserved; source-labelled patient ages/IDs are not asserted.
 
-## Unmatched-point and source follow-up (2026-12-01; current)
+## Unmatched-point and source follow-up (2026-12-01; prior stage)
 
 Completed native1987 reinspection of all seven previously unmatched2014 points and the flagged infant capture. The flagged D_P02_Brnstm and unmatched S1b_02 identify the same physical glyph. Followed Sterner et al. 2013 (DOI10.1002/ajhb.22394), coauthored by Chugani/Kuzawa. Its Figure1 was inspected directly in the author-uploaded copy: normalized schematic human/macaque curves, no individual PET markers. Dryad10.5061/dryad.fj8dm exposes five files described as gene-expression, association, GO/pathway and phenotype analyses; no PET table is listed. The file inventory was inspected, not the workbook contents. Elsevier TDM XML for Feinberg and Ballesteros returned core metadata only, despite HTTP200.
 

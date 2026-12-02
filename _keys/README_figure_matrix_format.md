@@ -94,6 +94,10 @@ python3 ____TODO/verify_figure_snapshot_audit.py
 ```
 
 The format check compares every former local cell and row position through the
-reversible mapping, verifies common fields and missing tokens, and checks all
-64 CSV/public-TSV pairs. The source audit retains its scientific source checks
+reversible mapping at the frozen format-only end state, verifies current common
+fields and missing tokens, and checks all64 CSV/public-TSV pairs. Subsequent
+scientific corrections need their own before captures and exact source-update
+checks; do not overwrite the formatting baseline. The Chugani242→244 infant
+update is checked independently by `____TODO/verify_figure_infant_followup.py`;
+126 other matrices still match the original formatting baseline directly. The source audit retains its scientific source checks
 and unresolved gaps. Neither check grants human visual/scientific signoff.

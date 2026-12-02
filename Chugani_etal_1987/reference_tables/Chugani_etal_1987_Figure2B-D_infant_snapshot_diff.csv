@@ -1,0 +1,18 @@
+action,panel,source_x_px,source_y_px,field,before,after,human_visual_signoff
+updated field,B,640,1814,subject_slot,P03,P02,pending
+updated field,B,640,1814,age_as_printed_table1,8 weeks,5 weeks,pending
+updated field,B,640,1814,subject_assignment_basis,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label,provisional ordinal Table1 slot within series; source abscissa preserved; not a printed patient label,pending
+updated field,B,644,1855,subject_slot,P04,P03,pending
+updated field,B,644,1855,age_as_printed_table1,13.5 weeks,8 weeks,pending
+updated field,B,644,1855,subject_assignment_basis,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label,provisional ordinal Table1 slot within series; source abscissa preserved; not a printed patient label,pending
+updated field,B,649,1878,subject_slot,P05,P04,pending
+updated field,B,649,1878,age_as_printed_table1,4 months,13.5 weeks,pending
+updated field,B,649,1878,subject_assignment_basis,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label,provisional ordinal Table1 slot within series; source abscissa preserved; not a printed patient label,pending
+updated field,B,658,1849,subject_slot,P06,P05,pending
+updated field,B,658,1849,age_as_printed_table1,6.25 months,4 months,pending
+updated field,B,658,1849,subject_assignment_basis,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label,provisional ordinal Table1 slot within series; source abscissa preserved; not a printed patient label,pending
+updated field,B,666,1738,subject_slot,P07,P06,pending
+updated field,B,666,1738,age_as_printed_table1,7.6 months,6.25 months,pending
+updated field,B,666,1738,subject_assignment_basis,synthetic Table1 age-slot association inferred from glyph abscissa; not a printed patient label,provisional ordinal Table1 slot within series; source abscissa preserved; not a printed patient label,pending
+added native glyph,B,633,1906,native open-circle centre,,P01,pending
+added native glyph,B,677,1829,native open-circle centre,,P07,pending

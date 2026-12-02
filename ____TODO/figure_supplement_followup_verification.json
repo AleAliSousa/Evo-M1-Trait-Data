@@ -1,0 +1,20 @@
+{
+  "review_date": "2026-12-01",
+  "cases_revisited": 6,
+  "whole_cases_resolved": 0,
+  "unchanged_scientific_and_registry_hashes": 20,
+  "source_cells": 90,
+  "source_sholl_counts": 540,
+  "source_summary_means_reproduced": 18,
+  "existing_3d_mean_comparisons": 18,
+  "max_absolute_mean_difference": 0.533333333333333,
+  "existing_3d_cap_comparisons": 7,
+  "max_absolute_cap_difference": 0.130063194678144,
+  "max_absolute_cap_residual_native_pixels": 1.54775201666991,
+  "caps_beyond_nominal_one_pixel": 3,
+  "original_figure_uncertainty": "unspecified; no endpoints or statistic assigned",
+  "new_unregistered_comparison_replots": 1,
+  "source_retrieval_attempts": 27,
+  "thesis_full_text_retrieved": false,
+  "human_visual_signoff": "pending"
+}

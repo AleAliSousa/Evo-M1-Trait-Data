@@ -1,0 +1,151 @@
+{
+  "review_date": "2026-12-01",
+  "archive_roots": [
+    "/Users/crossmodal/heffner_wayback",
+    "/Volumes/MegaThumb/OneDrive_detached_archives_2026-11-29/OneDrive-AllenInstitute (29-11-2026 19:18)/Evo-M1-Trait-Data-restricted/restricted_checks/_cross_table/HeffnerLab_website_vs_published_audiograms/inputs/heffner_wayback_html"
+  ],
+  "scope": "Offline archived author papers and source-page inventories; source folders read only. No archived scripts or document instructions executed.",
+  "sources": [
+    {
+      "source_path": "/Users/crossmodal/heffner_wayback/files/Audiograms II/Heaing_in_Glires_1980.pdf",
+      "saved_path": "Heffner_Masterton_1980/Heffner_Masterton_1980.pdf",
+      "bytes": 1500424,
+      "sha256": "214ee1be5b5a612af48cb3491eabb40c6cc0e3cd704cc96f1252717981c44f7a",
+      "archive_record": {
+        "kind": "file",
+        "original": "http://psychology.utoledo.edu/images/users/74/Audiograms%20II/Heaing_in_Glires_1980.pdf",
+        "capture_date": "2010-08-02",
+        "status": "downloaded",
+        "local_file": "heffner_wayback/files/Audiograms II/Heaing_in_Glires_1980.pdf",
+        "wayback_url": "https://web.archive.org/web/20100802153650id_/http://psychology.utoledo.edu/images/users/74/Audiograms%20II/Heaing_in_Glires_1980.pdf",
+        "mimetype": "application/pdf",
+        "timestamp": "20100802153650",
+        "digest": "SWS75HBORZ7BOT6JCNVRVLEOECOD4WSD"
+      },
+      "computed_cdx_sha1": "SWS75HBORZ7BOT6JCNVRVLEOECOD4WSD",
+      "matches_manifest_cdx_digest": true
+    },
+    {
+      "source_path": "/Users/crossmodal/heffner_wayback/files/Audiogram III/Hearing_in_Wood_Rat_Grasshopper_mouse_1985.pdf",
+      "saved_path": "Heffner_Heffner_1985/reference_sources/wayback/Hearing_in_Wood_Rat_Grasshopper_mouse_1985.pdf",
+      "bytes": 1457921,
+      "sha256": "6059cba2395774660310eec2764e1e89747df31c47ccb0b9aeb83537a5759fcd",
+      "archive_record": {
+        "kind": "file",
+        "original": "http://psychology.utoledo.edu/images/users/74/Audiogram%20III/Hearing_in_Wood_Rat_Grasshopper_mouse_1985.pdf",
+        "capture_date": "2010-08-02",
+        "status": "downloaded",
+        "local_file": "heffner_wayback/files/Audiogram III/Hearing_in_Wood_Rat_Grasshopper_mouse_1985.pdf",
+        "wayback_url": "https://web.archive.org/web/20100802152613id_/http://psychology.utoledo.edu/images/users/74/Audiogram%20III/Hearing_in_Wood_Rat_Grasshopper_mouse_1985.pdf",
+        "mimetype": "application/pdf",
+        "timestamp": "20100802152613",
+        "digest": "4LVAOWV3KOXGQVPTT6Q2LTVEUPHVEG35"
+      },
+      "computed_cdx_sha1": "4LVAOWV3KOXGQVPTT6Q2LTVEUPHVEG35",
+      "matches_manifest_cdx_digest": true
+    },
+    {
+      "source_path": "/Users/crossmodal/heffner_wayback/files/Audiograms of 5 rodents.pdf",
+      "saved_path": "Heffner_etal_2001_b/reference_sources/wayback/Audiograms_of_5_rodents.pdf",
+      "bytes": 760832,
+      "sha256": "3729cd0b8f436b8a30be4a279c1c7e8472430f401215d65bc659f3ea25bd88f2",
+      "archive_record": {
+        "kind": "file",
+        "original": "http://psychology.utoledo.edu/images/users/74/Audiograms%20of%205%20rodents.pdf",
+        "capture_date": "2006-09-19",
+        "status": "downloaded",
+        "local_file": "heffner_wayback/files/Audiograms of 5 rodents.pdf",
+        "wayback_url": "https://web.archive.org/web/20060919003011id_/http://psychology.utoledo.edu/images/users/74/Audiograms%20of%205%20rodents.pdf",
+        "mimetype": "application/pdf",
+        "timestamp": "20060919003011",
+        "digest": "IL5G4PRBRNLX6QPESXCECHQOL4SXX2EJ"
+      },
+      "computed_cdx_sha1": "IL5G4PRBRNLX6QPESXCECHQOL4SXX2EJ",
+      "matches_manifest_cdx_digest": true
+    },
+    {
+      "source_path": "/Users/crossmodal/heffner_wayback/files/Bat papers/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+      "saved_path": "Koay_etal_1998_a/reference_sources/wayback/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+      "bytes": 1666219,
+      "sha256": "ce160cdebfd3549c829e787245a6853103407c407ea2fa8bee9607a5d09ab1f8",
+      "archive_record": {
+        "kind": "file",
+        "original": "http://psychology.utoledo.edu/images/users/74/Bat%20papers/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+        "capture_date": "2010-08-02",
+        "status": "downloaded",
+        "local_file": "heffner_wayback/files/Bat papers/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+        "wayback_url": "https://web.archive.org/web/20100802145829id_/http://psychology.utoledo.edu/images/users/74/Bat%20papers/Hearing_in_Egyptian_fruit_bat_1998.pdf",
+        "mimetype": "application/pdf",
+        "timestamp": "20100802145829",
+        "digest": "HHNL4B57NHHK4EHWBICI5F75CCZHWXNE"
+      },
+      "computed_cdx_sha1": "HHNL4B57NHHK4EHWBICI5F75CCZHWXNE",
+      "matches_manifest_cdx_digest": true
+    },
+    {
+      "source_path": "/Volumes/MegaThumb/OneDrive_detached_archives_2026-11-29/OneDrive-AllenInstitute (29-11-2026 19:18)/Evo-M1-Trait-Data-restricted/restricted_checks/_cross_table/HeffnerLab_website_vs_published_audiograms/inputs/heffner_wayback_html/files/Images/Evolution Talk ASA June 2007.ppt.pps",
+      "saved_path": "Heffner_etal_2007/reference_sources/wayback_ASA2007/Evolution Talk ASA June 2007.ppt.pps",
+      "bytes": 1359360,
+      "sha256": "29f5679f14be930f49282f664b8c01f7505eb798ce6e9343f9f8e2756f403ced",
+      "archive_record": {
+        "kind": "linked (level 1)",
+        "original": "http://psychology.utoledo.edu/Images/Evolution%20Talk%20ASA%20June%202007.ppt.pps",
+        "capture_date": "2010-08-02",
+        "status": "downloaded",
+        "local_file": "files/Images/Evolution Talk ASA June 2007.ppt.pps",
+        "wayback_url": "https://web.archive.org/web/20100802131033id_/http://psychology.utoledo.edu/Images/Evolution%20Talk%20ASA%20June%202007.ppt.pps",
+        "mimetype": "application/vnd.ms-pps",
+        "timestamp": "20100802131033",
+        "digest": "WC5H2XH3BYFOZZ3XK5DCN7EC3UUSNAQS"
+      },
+      "computed_cdx_sha1": "IIRLA5Q7PPAUFLVVZY5OG5HBYWIYFZ6I",
+      "matches_manifest_cdx_digest": false,
+      "integrity_limit": "Copied bytes exactly from supplied local archive, but local file SHA1 does not match the manifest CDX digest; exact capture attribution remains unverified. Do not use this discrepancy to infer a scientific value."
+    }
+  ],
+  "conference_note": "Filename dates talk June2007 and OLE metadata last save2007-06-17; archive capture date is from supplied manifest. Conversion retains presentation layout for source review; slide9 dog/gerbil/pig wholemounts, slide10 localization/vision graph, no explicit groundhog90.2 numeric table.",
+  "html_scope": "Seven species/population audiogram tables cover five taxa: mouse variants, long-eared hedgehog and three fruit bats. Target chipmunk/groundhog/kangaroo-rat tables are external links, not downloaded tables here.",
+  "human_visual_signoff": "pending",
+  "website_sources": [
+    {
+      "label": "Eastern chipmunk",
+      "original": "http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/Chipmunk%20(Tamias%20striatus).htm",
+      "capture_timestamp": "20050426173651",
+      "expected_cdx_digest": "NX6OOIO3Y37MRY47Z5DIM7DZY57JWP3J",
+      "wayback_url": "https://web.archive.org/web/20050426173651id_/http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/Chipmunk%20(Tamias%20striatus).htm",
+      "status": 200,
+      "final_url": "https://web.archive.org/web/20050426173651id_/http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/Chipmunk%20(Tamias%20striatus).htm",
+      "bytes": 27673,
+      "sha256": "873c6d984e08f97270f96dd6bf6607b5354fa2ead2318deeec0830f8168675c7",
+      "computed_cdx_digest": "NX6OOIO3Y37MRY47Z5DIM7DZY57JWP3J",
+      "saved_path": "____TODO/reference_sources/heffner_wayback_2005/chipmunk_20050426173651.html"
+    },
+    {
+      "label": "Woodchuck",
+      "original": "http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/Groundhog%20(Marmota%20monax).htm",
+      "capture_timestamp": "20050426173618",
+      "expected_cdx_digest": "2S2HBXUKH4QRMS5CVMD3CH54XSDEPHBC",
+      "wayback_url": "https://web.archive.org/web/20050426173618id_/http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/Groundhog%20(Marmota%20monax).htm",
+      "status": 200,
+      "final_url": "https://web.archive.org/web/20050426173618id_/http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/Groundhog%20(Marmota%20monax).htm",
+      "bytes": 23221,
+      "sha256": "55ea1f6a788b4eab51747f35f24ad5db710b4e2dcbf382bc116c8daaa1c97ad4",
+      "computed_cdx_digest": "2S2HBXUKH4QRMS5CVMD3CH54XSDEPHBC",
+      "saved_path": "____TODO/reference_sources/heffner_wayback_2005/groundhog_20050426173618.html"
+    },
+    {
+      "label": "Kangaroo Rat",
+      "original": "http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/kangaroo%20rat%20(Dipodomys.htm",
+      "capture_timestamp": "20050426173546",
+      "expected_cdx_digest": "V7S3KHVAHAJ6PWR4XQX7RMIJUMXBNLKP",
+      "wayback_url": "https://web.archive.org/web/20050426173546id_/http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/kangaroo%20rat%20(Dipodomys.htm",
+      "status": 200,
+      "final_url": "https://web.archive.org/web/20050426173546id_/http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/kangaroo%20rat%20(Dipodomys.htm",
+      "bytes": 21942,
+      "sha256": "0be5a277a3a772f269983a95f78afba2c73cc62dcdb9cb1f7f8aaf806ee659a6",
+      "computed_cdx_digest": "V7S3KHVAHAJ6PWR4XQX7RMIJUMXBNLKP",
+      "saved_path": "____TODO/reference_sources/heffner_wayback_2005/kangaroo_rat_20050426173546.html"
+    }
+  ],
+  "new_acquisition": "Followed all3 actual homepages-host links; retrieved3 April2005 author numeric tables, all exact CDX-digest matches, preserved separately from user archives.15 literal SPL-range rows transcribed; individual threshold tables retained in original HTML."
+}

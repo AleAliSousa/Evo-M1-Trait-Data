@@ -1,6 +1,52 @@
 # Koay, Heffner & Heffner (1998) — Figure 7
 
-## B/C and thesis source follow-up (2026-12-01; current)
+## Local Wayback source review (2026-12-01; current)
+
+Follow-up acquisition: all3 species-table links were pursued successfully. Exact April2005 author pages are preserved in `____TODO/reference_sources/heffner_wayback_2005/`, alongside15 literal SPL-range summary rows and their source/censoring caveats. Chipmunk and kangaroo60dB values corroborate the printed references; groundhog hearing limits supply no retinal width. No original figure coordinate was replaced.
+
+Inspected user-provided Wayback PDFs for1980 Glires,1985 cricetid rodents,2001 five-rodent audiograms and2010 capture of1998 Koay paper. Recovered original public-source files where current live routes failed. Created missing Heffner_Masterton_1980 source folder; retained existing paper identities for1985/2001/1998.
+
+Primary2001 Results3.1/PDF4/printed141 gives chipmunk39Hz-52kHz. Primary1980 PDF10/printed1593 gives kangaroo-rat42Hz at60dB;1985 Table1/PDF8/printed282 gives0.042kHz-52kHz and marks low limit extrapolated. Current approximate Figure7 limits are chipmunk43.4Hz/51.72kHz and kangaroo41.9Hz/51.77kHz. Original24/32 ink/label overlap remains unresolved; printed39Hz is not a measured1998 source centre.
+
+Saved archive provenance and5 unchanged source files, two-row related-source comparison and standalone inspected zoom replot. No original figure value, source coordinate, identity or uncertainty flag changed.
+
+Remaining: Labels24/32 remain low-confidence in Figure7; the11.3% chipmunk low-limit discrepancy needs original-centre/source-data reconciliation.
+
+Next: Use the archived primary PDFs and check the three actual homepages.utoledo.edu species-table links recorded from archive HTML. Their tables were absent from the supplied collections but have now been retrieved from their own exact2005 captures. Seek distinct original Figure7 artwork; do not replace figure coordinates with later reported limits. **Human scientific/visual signoff remains pending.**
+
+Provenance: `____TODO/figure_wayback_sources_2026-12-01.json`; two-case review: `____TODO/figure_wayback_source_review_2026-12-01.csv`. No archive script or document instruction was executed.
+
+Comparison command run: `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure7_wayback_reference_replot.R`. Inspected its PNG against the source2001 Results and1985 Table1. It reads the two-row comparison CSV directly, retains24/32 order, uses log axes and kHz, and explicitly zooms the two uncertain points. Source marks and approximate original readings remain separate; no error bars were supplied or invented. It omits all other species and fits, and does not extract, refit, smooth or merge. The original full Figure7 replot/data remain unchanged; this is an unregistered reference comparison.
+
+## Supplement and thesis follow-up (2026-12-01; prior stage)
+
+Followed original audiogram sources for labels24(eastern chipmunk;Heffner/Contos1989 ARO233-234) and32(kangaroo rat;Heffner/Masterton1980 DOI10.1121/1.385213). The1985 comparative-paper author PDF returned a college-homepage redirect, not the cited paper.
+
+Bibliographic audiogram leads identify the right taxa, but no inspected numerical table or new Figure7 artwork separated the touching24/32 labels. Cached search snippets are not a retrieved primary table.
+
+No plotted limit or source centre changed; both low-confidence flags remain. Recorded the non-paper redirect so HTTP200 cannot be mistaken for successful source retrieval.
+
+Remaining: Source discs 24/32 remain inseparable from touching labels in the available Figure 7 artwork.
+
+Next: Inspect1980 primary audiogram/table and1989 ARO233-234; seek original Figure7 artwork. Keep source figure readings separate from independent hearing-limit estimates until exact correspondence is checked. Human signoff pending. **All human scientific/visual signoffs remain pending.**
+
+Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+
+## Infant and thesis source follow-up (2026-12-01; prior stage)
+
+Followed the prior invalid November2020 archived author PDF with full-file and HTTP Range-tail requests. Both yielded HTTP429; the range request redirected to an October2021 capture.
+
+No authentic missing PDF tail recovered. The previously inspected valid archived Figure7 retains the same24/32 label occlusion. No different source centre identified.
+
+Recorded exact archive/range responses and hashes. No malformed-PDF reconstruction or source-point change.
+
+Remaining: Source discs 24/32 remain inseparable from touching labels in the available Figure 7 artwork.
+
+Next: Seek a genuinely different Figure7 original or numerical table. Revisit the archived payload only when authentic complete bytes are available; HTTP429 is an access failure. Human signoff pending. **Human scientific/visual signoffs remain pending.**
+
+Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+
+## B/C and thesis source follow-up (2026-12-01; prior stage)
 
 Wayback exact-URL index exposed two distinct archived official author PDFs. Retrieved a valid 12-page2020-01 copy and a 2020-11 payload that fails PDF parsing. APA direct DOI route returned403. Inspected actual Figure 7 from the valid copy on PDF10 rather than inferring improvement from PDF size or adjacent pages.
 
@@ -14,7 +60,7 @@ Next: Seek genuinely different original Figure 7 artwork or a numerical figure t
 
 Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
 
-## Unmatched-point and source follow-up (2026-12-01; current)
+## Unmatched-point and source follow-up (2026-12-01; prior stage)
 
 Followed the official Toledo URL again to its actual destination: HTTP200 HTML university JHC landing page, same30462-byte content hash as the prior redirect, not a PDF. Crossref metadata request was rate-limited429; this is an access failure, not a no-match. No genuinely different Figure7 artwork was recovered.
 

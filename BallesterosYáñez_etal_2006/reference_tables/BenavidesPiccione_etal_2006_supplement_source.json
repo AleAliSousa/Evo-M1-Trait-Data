@@ -1,0 +1,51 @@
+{
+  "review_date": "2026-12-01",
+  "doi": "10.1093/cercor/bhj041",
+  "publisher_page": "https://academic.oup.com/cercor/article-abstract/16/7/990/425668?redirectedFrom=fulltext",
+  "download_url": "https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/cercor/16/7/10.1093_cercor_bhj041/2/bhj041_Supplementary_Data.zip",
+  "access": "Public publisher supplement link; expiring CDN query omitted from saved provenance. No login or CAPTCHA performed.",
+  "zip_contents": [
+    "bhj041supptab1.pdf",
+    "bhj041supptab1.xls"
+  ],
+  "sheets": {
+    "Hoja1": "102 rows including header;157 columns: cell ID plus156 variables,90 cell records plus summaries/repeated header/key notes",
+    "claves": "3x2 key; overlapping boundary labels30-60/60-90 preserved",
+    "Hoja3": "31x3 frontal BDFA /2D convex-hull comparison; not2D Sholl counts"
+  },
+  "cell_records": 90,
+  "sholl_radii_um": [
+    25,
+    50,
+    75,
+    100,
+    125,
+    150
+  ],
+  "sholl_values": 540,
+  "reconciliations": [
+    "Hoja1/claves temporal key for cells61-90 reconciled to S2 by all30 NeuroMorpho secondary-somatosensory records; source label retained",
+    "XLS Intersections25mm header retained verbatim; primary Methods and supplementary PDF show25um"
+  ],
+  "comparability": "Related3D source consistency only; no explicit original-Figure3A cell-ID crosswalk and no2D Sholl dataset recovered.",
+  "uncertainty": "Original Figure3A statistic remains unspecified. Companion SEM calculated over30 cells per region, not2 animals; no missing original endpoint assigned.",
+  "human_visual_signoff": "pending",
+  "source_files": {
+    "BallesterosYáñez_etal_2006/reference_tables/BenavidesPiccione_etal_2006_Supplementary_Data.zip": {
+      "bytes": 747316,
+      "sha256": "d83f201b2543964204ce4fde379e62adc8c01161ca13f24e0d40fad1128d6851"
+    },
+    "BallesterosYáñez_etal_2006/reference_tables/BenavidesPiccione_etal_2006_bhj041supptab1.pdf": {
+      "bytes": 566334,
+      "sha256": "08da0e6c13e0a7d5e605e1968ad806adf53a344cd546aed5647b77e9f9d3bd5b"
+    },
+    "BallesterosYáñez_etal_2006/reference_tables/BenavidesPiccione_etal_2006_bhj041supptab1.xls": {
+      "bytes": 180736,
+      "sha256": "3d9ae84e61bf0d92a21f15143c90fc84602aa3b46cb1af716431c36e4b392ec8"
+    },
+    "BallesterosYáñez_etal_2006/reference_tables/BenavidesPiccione_etal_2006_NeuroMorpho_90_metadata.json": {
+      "bytes": 135873,
+      "sha256": "ac87c5e3b2777d3a5dfa226247bd96e6b9d757d1df341b63b74cb2c920e57e64"
+    }
+  }
+}

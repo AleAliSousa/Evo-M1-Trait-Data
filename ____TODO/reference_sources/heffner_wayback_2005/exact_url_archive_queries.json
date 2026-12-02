@@ -1,0 +1,86 @@
+[
+  {
+    "label": "Eastern chipmunk",
+    "original": "http://homepages.utoledo.edu/rheffne/Hearing in Mamm/Chipmunk (Tamias striatus).htm",
+    "index_url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fhomepages.utoledo.edu%2Frheffne%2FHearing+in+Mamm%2FChipmunk+%28Tamias+striatus%29.htm&output=json&filter=statuscode%3A200&collapse=digest",
+    "status": 200,
+    "bytes": 343,
+    "sha256": "792e5247c1b740262be1514bd4ee02323eaf4724ac38c970a1990fe7d0e9330b",
+    "index_rows": [
+      [
+        "urlkey",
+        "timestamp",
+        "original",
+        "mimetype",
+        "statuscode",
+        "digest",
+        "length"
+      ],
+      [
+        "edu,utoledo,homepages)/rheffne/hearing%20in%20mamm/chipmunk%20(tamias%20striatus).htm",
+        "20050426173651",
+        "http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/Chipmunk%20(Tamias%20striatus).htm",
+        "text/html",
+        "200",
+        "NX6OOIO3Y37MRY47Z5DIM7DZY57JWP3J",
+        "3189"
+      ]
+    ]
+  },
+  {
+    "label": "Woodchuck",
+    "original": "http://homepages.utoledo.edu/rheffne/Hearing in Mamm/Groundhog (Marmota monax).htm",
+    "index_url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fhomepages.utoledo.edu%2Frheffne%2FHearing+in+Mamm%2FGroundhog+%28Marmota+monax%29.htm&output=json&filter=statuscode%3A200&collapse=digest",
+    "status": 200,
+    "bytes": 341,
+    "sha256": "22dd5e490da519fc14263f1a00876aa56590d5f268603e4cfe9857bd17052a2b",
+    "index_rows": [
+      [
+        "urlkey",
+        "timestamp",
+        "original",
+        "mimetype",
+        "statuscode",
+        "digest",
+        "length"
+      ],
+      [
+        "edu,utoledo,homepages)/rheffne/hearing%20in%20mamm/groundhog%20(marmota%20monax).htm",
+        "20050426173618",
+        "http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/Groundhog%20(Marmota%20monax).htm",
+        "text/html",
+        "200",
+        "2S2HBXUKH4QRMS5CVMD3CH54XSDEPHBC",
+        "3143"
+      ]
+    ]
+  },
+  {
+    "label": "Kangaroo Rat",
+    "original": "http://homepages.utoledo.edu/rheffne/Hearing in Mamm/kangaroo rat (Dipodomys.htm",
+    "index_url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fhomepages.utoledo.edu%2Frheffne%2FHearing+in+Mamm%2Fkangaroo+rat+%28Dipodomys.htm&output=json&filter=statuscode%3A200&collapse=digest",
+    "status": 200,
+    "bytes": 337,
+    "sha256": "58fd736049a979fc59c742fa2321460abb7f005d3333b85cf21f898582bf256e",
+    "index_rows": [
+      [
+        "urlkey",
+        "timestamp",
+        "original",
+        "mimetype",
+        "statuscode",
+        "digest",
+        "length"
+      ],
+      [
+        "edu,utoledo,homepages)/rheffne/hearing%20in%20mamm/kangaroo%20rat%20(dipodomys.htm",
+        "20050426173546",
+        "http://homepages.utoledo.edu:80/rheffne/Hearing%20in%20Mamm/kangaroo%20rat%20(Dipodomys.htm",
+        "text/html",
+        "200",
+        "V7S3KHVAHAJ6PWR4XQX7RMIJUMXBNLKP",
+        "3187"
+      ]
+    ]
+  }
+]

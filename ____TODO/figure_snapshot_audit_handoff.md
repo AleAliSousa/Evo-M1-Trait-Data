@@ -1,6 +1,161 @@
 # Handoff: extend the source/snapshot audit to figures
 
-## 2026-12-01 common figure-matrix layout (current)
+## 2026-12-01 user-provided Heffner Wayback collections (current acquisition note)
+
+Indexed both user-provided archive roots in `figure_wayback_sources_2026-12-01.json`.
+The first contains downloaded author PDFs that now fail on the live Toledo site;
+the second also preserves species-page HTML and a2007-labeled ASA presentation.
+Added **Heffner_Masterton_1980** as a source-only paper folder, and preserved
+archived copies under the existing1985,2001,1998 and2007 paper folders. No
+registry entry, taxon identity, public export or original measurement was changed.
+
+Inspected primary2001 chipmunk Results: **39Hz–52kHz at60dB SPL**. The1980
+primary discussion gives kangaroo-rat42Hz;1985 Table1 gives **42Hz–52kHz**,
+with the low limit explicitly **extrapolated**. These corroborate the relevant
+audiogram lineage but do not locate the two touching Figure7 centres. The
+chipmunk's approximate original43.4Hz differs by11.3% from the reported39Hz;
+retain that discrepancy. Saved a separate two-row comparison and inspected
+base-R zoom replot; original24/32 measurements/low-confidence flags remain.
+
+Inspected conference slides8-10 after converting an unchanged local PPS copy.
+Slide9 has dog/gerbil/pig retinal maps; slide10 shows the vision/localization
+graph but supplies no explicit groundhog90.2° statement or specimen provenance.
+The supplied manifest attributes it to capture2010-08-02, but the local PPS
+SHA1 differs from the manifest CDX digest, so that exact attribution is
+unverified. Four archived PDFs match their CDX digests exactly. Filename/OLE
+2007 dates alone are not independent proof of presentation/publication date. The sole embedded
+OLE object is on high-frequency-hearing slide4, not the vision plot. Exact historical
+groundhog provenance remains pending; no2026 value was substituted.
+
+The HTML collection has seven table variants covering five taxa, with no local
+chipmunk, groundhog or kangaroo-rat table. All3 actual external links were followed: **recovered April2005 author tables**
+for chipmunk, groundhog and kangaroo rat, all matching their CDX digests.
+Preserved native HTML and15 literal SPL-range rows under
+`reference_sources/heffner_wayback_2005/`. At60dB these give0.039–52,
+0.040–27.5 and0.042–52kHz respectively. The latter page mixes1972/1980
+threshold sources and prints a2-vs20µN/m² pressure-header discrepancy; original
+text is preserved. Source absence in one host collection was not a global
+Wayback no-match. Link acquisition is recorded in
+`figure_wayback_additional_table_links.csv`. Its existing seven-table parameter check was inspected as
+context; no supplied script or attached-document instruction was executed.
+
+Two-case review: `figure_wayback_source_review_2026-12-01.csv`.
+Comparison command is in the Koay Figure7 README. Source copies are byte-hashed;
+all20 prior scientific/registry inputs remain unchanged. The six whole source
+gaps remain partial and **all125 human signoffs remain pending**. Earlier
+supplement and native-glyph work below remains current at its stated scope.
+
+## 2026-12-01 recovered Benavides-Piccione supplement (current)
+
+**Retrieved the official supplement ZIP**, containing the48-page PDF and original
+3-sheet XLS. It contains90 cell-level records and156 morphological variables,
+including540 Sholl counts at six radii. The source-native files are preserved
+unchanged under `BallesterosYáñez_etal_2006/reference_tables/` with ZIP-member and
+SHA-256 checks. The archived2007 index gave stale separate file routes; the live
+publisher page exposed the working version2 ZIP. No login or CAPTCHA was needed.
+
+Reproduced all18 source summary means from30 cells per area. The18 existing
+Ballesteros3D approximate means differ by at most0.5334 intersections. Seven
+already-extracted3D cap tips differ from companion mean±cell-SEM predictions by
+at most0.1301 intersections /1.548 native pixels; three exceed nominal1-pixel
+reading precision. This is strong numeric consistency evidence, not proof of
+the original figure's statistic or an explicit original-cell crosswalk. No
+missing endpoint was assigned and the original uncertainty remains unspecified.
+The workbook's misleading `temporal` key for cells61-90 is retained verbatim
+and reconciled to S2 through all30 article-linked NeuroMorpho records. Its25mm
+header is retained alongside the25µm definition in the PDF and primary Methods.
+
+Saved reproducible18-mean and7-cap diagnostics and a separate inspected
+comparison replot. Commands are in the Ballesteros Figure3A README. The plot
+reads its check table directly and shows calculated companion-cell SEM; it
+omits the unavailable2D observations and original unspecified bars. The original
+36 means/13 tips and all other six-case scientific tables remain unchanged.
+The59 missing endpoint directions and thesis full text remain unresolved.
+
+The Docta full-title search now rendered31 broad matches, but the author query
+stalled on loading placeholders. This is not a no-match. Located thesis copies
+remain OCLC1025299143, T29057 / T591.48BALcel; search-indexed Teseo O130912 is a
+new catalog lead awaiting original-record verification. No request was sent.
+
+Reviewed local Chugani1998 Figure4: a traced A-only regraph retaining merged
+outlines;1991 cat and2001 orphan data do not supply the missing human regional
+points. Pursued Koay24/32 original audiogram references; no new source centre
+was established. No distinct29th Feinberg circle was recovered. The2026
+retinal paper credits Conesa and historical audiogram subjects, so earlier
+wording that its groundhog90.5° observation was independent of the historical
+project is withdrawn; exact specimen/value lineage to90.2° remains unverified.
+Both numbers remain separate. The original Bath workbook is still dataless.
+
+**All six whole cases remain partial; all125 human signoffs remain pending.**
+Registered replot pairs remain64, plus the earlier2014 reference plot and this
+new supplementary comparison plot. Current Chugani B-D remains244 rows;
+45 A-D cohort cells remain unrepresented. Formatting and scientific inputs
+are unchanged in this pass. Checks cover20 pre-pass scientific/registry hashes,
+all64 public pairs, supplement provenance and diagnostics; original source
+geometry remains2,060 diagnostics. Source/format checks do not grant signoff.
+
+Current six-case review: `figure_supplement_and_thesis_leads_2026-12-01.csv`.
+Source manifest: `figure_supplement_source_retrievals_2026-12-01.json`.
+Check: `python3 ____TODO/verify_figure_supplement_followup.py`.
+The prior pass below records the earlier242→244 Chugani change.
+
+## 2026-12-01 infant and thesis source follow-up (prior stage)
+
+Recovered **two additional native anterior-cingulate open rings in Chugani B**,
+at source pixels (633,1906) and (677,1829). The first is one ring divided by
+the y-axis, not two observations. Figure 2B–D now has **244 rows:
+B112 / C83 / D49**. All 242 prior measured coordinates, measured ages and
+uptake values are preserved. Five provisional infant slot labels shifted down
+one ordinal position; source patient identities remain unknown. The new centres
+have approximately ±1 native-pixel reading limits and no invented NCC scores.
+The anterior-cingulate birth-bin mean is now 20.42 versus printed 20.53, checked
+after choosing the source centres. Six of 45 reader group checks remain flagged,
+including infant thalamus in C. No replacement C centre is justified by its
+ambiguous overlapping ink.
+
+The cohort-slot manifest now has **345 represented / 45 unrepresented cells**:
+19 A and 26 B–D (B8/C7/D11). These are bookkeeping ceilings, not evidence of
+45 independently drawn missing observations. The standalone reader and replot
+were run and the PNG inspected against the original source; measured x positions,
+panel/series identity, source legend order and adult SEM symbol-height encoding
+are retained. Unresolved glyphs and clinical annotations remain omitted.
+
+Pursued all six source gaps. The Ballesteros-Yáñez legacy thesis routes inferred
+from verified UCM call T29057 timed out; Dialnet explicitly has no full text,
+and an exact-URL Wayback query had no capture. These outcomes do not establish
+that a digital thesis does not exist. Retrieved the related primary
+Benavides-Piccione 2006 paper (DOI10.1093/cercor/bhj041): its Figure3K explicitly
+uses mean±SEM, but exact sample/data identity with Ballesteros Figure3A is not
+established and some means visibly differ. No SEM or endpoints were transferred;
+59 endpoint directions remain unresolved. The publisher lists supplementary
+data, but its article route is inaccessible; Supplementary Table1 remains a
+specific lead alongside the located thesis copies. No library/author request sent.
+
+Inspected Skoyles2008, Chugani/Phelps1991 and Chugani2004 review charts at their
+actual scope. They supply no defensible B/C additions or distinct29th Feinberg
+ring; the Dana A reprint is only370×256 pixels. The historical groundhog90.2°
+primary statement remains unverified. Full/range requests for the incomplete
+Koay archive PDF returned429, so no authentic missing tail was obtained;
+24/32 source centres remain low-confidence. All **six whole cases remain
+partial and all125 human scientific/visual signoffs remain pending**.
+
+Current six-case review: `figure_infant_thesis_and_source_leads_2026-12-01.csv`.
+Retrievals and PDF hashes: `figure_infant_source_retrievals_2026-12-01.json`;
+reviewed source PDFs/pages: `reference_sources/figure_infant_followup_2026-12-01/`.
+Native infant sheets, coordinate rationale and per-cell diffs are in
+`Chugani_etal_1987/reference_tables/*infant*`. Before inputs are frozen in
+`figure_infant_before_inputs.csv`. Prior format-only and scientific stages below
+are historical; current checks independently validate the242→244 update.
+The common layout still covers128 matrices /64 public pairs (now4,332 total
+rows);126 matrices remain cell-exact to the format baseline and the two updated
+Chugani matrices are verified against their own before captures.
+
+Validation: affected reader/replot completed; all64 CSV/public pairs equal;
+2,060 geometry diagnostics have no inspection flags;332 child replot abscissae
+use measured x values. Stage/cell checks, ledger rebuild and arithmetic screens
+passed. Assistant checks do not constitute human signoff.
+
+## 2026-12-01 common figure-matrix layout (prior format-only stage)
 
 Standardized **63 constructed numeric figure snapshots, 64 registered analysis
 CSV/public-TSV pairs and the separate Kuzawa 2014 reference CSV**. These are

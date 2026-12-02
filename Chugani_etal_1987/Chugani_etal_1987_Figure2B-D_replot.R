@@ -48,8 +48,11 @@ for (panel in c('B', 'C', 'D')) {
     points(z$x_replot[j], z$lCMRGlc.umol_min_100g[j], pch = symbols[s], cex = 0.7)
   }
   adult_symbols(z)
-  legend('topright', legend = unique(z$structure_as_printed),
-         pch = symbols[z$plot_symbol[match(unique(z$structure_as_printed), z$structure_as_printed)]],
+  source_order <- switch(panel, B=c('Calcarine cortex','Sensorimotor cortex','Anterior cingulate cortex','Transverse temporal cortex'),
+                         C=c('Caudate (head)','Lenticular nuclei','Thalamus'),
+                         D=c('Cerebellar cortex','Brainstem'))
+  legend('topright', legend = source_order,
+         pch = symbols[z$plot_symbol[match(source_order, z$structure_as_printed)]],
          bty = 'n', cex = 0.64)
 }
 dev.off()

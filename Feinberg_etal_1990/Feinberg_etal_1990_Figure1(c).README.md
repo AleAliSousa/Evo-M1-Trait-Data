@@ -1,6 +1,34 @@
 # Feinberg et al. (1990) — Figure 1(c) (digitised), cerebral metabolic rate
 
-## B/C and thesis source follow-up (2026-12-01; current)
+## Supplement and thesis follow-up (2026-12-01; current)
+
+Pursued the Muzik1999 frontal mathematical-model lead with focused full-text discovery; no original-observation table or different Feinberg artwork retrieved. Screened new local Chugani reviews for suitable cohort/figure scope.
+
+No independently identifiable29th original circle recovered. Later regraphs and different-cohort observations cannot establish the hidden original centre.
+
+Retained28 source-visible circles; no fitted or model-derived value substituted.
+
+Remaining: The individual centre/age of one observation contributing to model N=29 is not independently visible.
+
+Next: Obtain original1990 Figure1c artwork or underlying29-observation table. Muzik1999 remains a bibliographic lead without inspected full data. Human signoff pending. **All human scientific/visual signoffs remain pending.**
+
+Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+
+## Infant and thesis source follow-up (2026-12-01; prior stage)
+
+Inspected official Skoyles2008 Figure4 frontal regraph and primary ChuganiPhelps1991 cortical trajectory. Identified Muzik1999 DOI10.1016/S0278-5846(99)00018-4 as a frontal mathematical-model lead, but no full observation table or distinct Feinberg Figure1c artwork recovered.
+
+Later regraphs combine observations/series and fitted curves; none identifies an independent29th Feinberg ring centre. Retained28 source-visible original rings.
+
+Saved review PDFs/actual charts and documented their observation/fit scope. No Feinberg coordinate or model-derived observation inserted.
+
+Remaining: The individual centre/age of one observation contributing to model N=29 is not independently visible.
+
+Next: Obtain original1990 Figure1c artwork or29-observation frontal table. Muzik1999 full text is a bounded bibliographic lead, not a replacement data source until original observations and provenance are verified. Human signoff pending. **Human scientific/visual signoffs remain pending.**
+
+Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+
+## B/C and thesis source follow-up (2026-12-01; prior stage)
 
 Checked the primary publisher Figure 1 GIF format after earlier JPEG probes failed; it also returned404 XML. Existing full-text/source-ring review and same-team normalized trajectory reprints remain the only retrieved evidence. No different Figure 1c artwork or raw frontal table recovered.
 
@@ -14,7 +42,7 @@ Next: Obtain original 1990 Figure 1c artwork or the 29 frontal-cortex observatio
 
 Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
 
-## Unmatched-point and source follow-up (2026-12-01; current)
+## Unmatched-point and source follow-up (2026-12-01; prior stage)
 
 Followed Sterner et al. 2013 (DOI10.1002/ajhb.22394), coauthored by Chugani/Kuzawa. Its Figure1 was inspected directly in the author-uploaded copy: normalized schematic human/macaque curves, no individual PET markers. Dryad10.5061/dryad.fj8dm exposes five files described as gene-expression, association, GO/pathway and phenotype analyses; no PET table is listed. The file inventory was inspected, not the workbook contents. Elsevier TDM XML for Feinberg and Ballesteros returned core metadata only, despite HTTP200.
 

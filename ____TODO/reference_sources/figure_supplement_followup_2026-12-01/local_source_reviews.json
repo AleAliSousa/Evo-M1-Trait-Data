@@ -1,0 +1,23 @@
+[
+  {
+    "path": "/Users/crossmodal/Documents/References.Data/PDF/2403847588/chugani_1998.pdf",
+    "title": "Chugani1998 DOI10.1006/pmed.1998.0274",
+    "sha256": "b6130dd5bd70ebf8468ce1aa73ed32524409a730d770c3cbb058a09dd151e3b8",
+    "assessment": "Figure4 PDF3/printed186 regraphs A four-region observations; traced merged paths retain overprints. No B/C source series or newly justified1987 centre.",
+    "human_visual_signoff": "pending"
+  },
+  {
+    "path": "/Users/crossmodal/Documents/References.Data/PDF/2349503188/Chugani-1991-Metabolic maturation.pdf",
+    "title": "Chugani1991 Metabolic maturation",
+    "sha256": "36ba5fb27ef21597070573c0610e4cd1852009919c34129b6470081af6994a19",
+    "assessment": "Cat ontogeny study, not the29-child human cohort.",
+    "human_visual_signoff": "pending"
+  },
+  {
+    "path": "/Users/crossmodal/Documents/References.Data/PDF/3829176145/Chugani-2001-Local brain functional activity f.pdf",
+    "title": "Chugani2001",
+    "sha256": "7a70af6b89433b62d0dfea0b472a848d2d3dc253f68940fcfbe67b6de1b9a253",
+    "assessment": "Romanian postinstitutionalized-orphan PET study; distinct cohort and contrasts, not missing1987 regional observations.",
+    "human_visual_signoff": "pending"
+  }
+]

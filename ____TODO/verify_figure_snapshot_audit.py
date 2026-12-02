@@ -17,6 +17,10 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"_helpers"))
 from figure_matrix_format import legacy_text, schema_for
 from verify_figure_matrix_format import verify as verify_matrix_format
+from verify_figure_infant_followup import historical_format_text, verify as verify_infant, CAP as INFANT_CAP
+
+from verify_figure_wayback_followup import verify as verify_wayback
+from verify_figure_supplement_followup import verify as verify_supplement
 
 from openpyxl import load_workbook
 
@@ -43,7 +47,7 @@ def main():
         assert hashlib.sha256(capture.read_bytes()).hexdigest()==r['sha256'],path
         # Require every old cell, header and row position to survive the layout adapter.
         old=list(csv.reader(io.StringIO(capture.read_text(encoding='utf-8-sig'))))
-        restored=list(csv.reader(io.StringIO(legacy_text(ROOT/path))))
+        restored=list(csv.reader(io.StringIO(historical_format_text(path))))
         assert old==restored,(path,'formatting altered legacy cells')
         return r['sha256']
     captures={r['path']:r for r in csv_rows(TODO/'figure_PET2014_before_inputs.csv')}
@@ -107,7 +111,7 @@ def main():
     for item,n in [('Heffner_etal_2020_Figure3',77),('Shultz_Dunbar_2010_Figure1',63),
                    ('Norlén_etal_2019_Figure1',91),('Wu_etal_2000_Figure21',20),
                    ('Buchanan_Johnson_2011_ResultsText',26),('Kaskan_etal_2005_Figure3',56),
-                   ('Chugani_etal_1987_Figure2A',101),('Chugani_etal_1987_Figure2B-D',242),
+                   ('Chugani_etal_1987_Figure2A',101),('Chugani_etal_1987_Figure2B-D',244),
                    ('Heffner_etal_2007_Figure6',6),('BallesterosYáñez_etal_2006_Figure3A',36),
                    ('Heffner_etal_2007_Figure4',2),('Heffner_etal_2003_Figure5',70),
                    ('Carlo_Stevens_2013_Figure2',24),('Koay_etal_1998_a_Figure6',69),
@@ -178,7 +182,7 @@ def main():
             else:
                 assert float(r['replot_x'])==float(d['age_years_from_abscissa'])
                 child_abscissae+=1
-    assert child_abscissae==330
+    assert child_abscissae==332
     directions=csv_rows(ROOT/'BallesterosYáñez_etal_2006/reference_tables/BallesterosYáñez_etal_2006_Figure3A_sixgap_endpoint_coverage.csv')
     assert len(directions)==72 and sum(bool(r['source_tip_y_px']) for r in directions)==13
     assert all(r['human_visual_signoff']=='pending' for r in directions)
@@ -266,7 +270,7 @@ def main():
     assert len(unmatched_review)==6 and {r['item'] for r in unmatched_review}==partial
     assert all(r['human_visual_signoff']=='pending' and r['unresolved'] for r in unmatched_review)
     # Validate the new B/C pass independently from the historical D recovery.
-    bc_snapshot=snapshot_rows(ROOT/snapshot_path)
+    bc_snapshot=snapshot_rows(INFANT_CAP/(item+'_snapshot.csv.legacy'))
     bc_by_pixel={pixel_key(r):r for r in bc_snapshot}
     assert len(bc_snapshot)==len(bc_by_pixel)==242
     assert Counter(r['panel'] for r in bc_snapshot)=={'B':110,'C':83,'D':49}
@@ -302,7 +306,8 @@ def main():
     # Check output diff against snapshot pixel keys, rather than unstable synthetic IDs.
     old_output=csv_rows(ROOT/bc_captures['Chugani_etal_1987/'+item+'.csv']['capture'])
     before_output=dict(zip(sorted(current_by_pixel),old_output))
-    after_output=dict(zip(sorted(bc_by_pixel),current_data))
+    bc_output=csv_rows(INFANT_CAP/(item+'.csv.legacy'))
+    after_output=dict(zip(sorted(bc_by_pixel),bc_output))
     exact_diff={(key,k,a[k],after_output[key][k]) for key,a in before_output.items() for k in a if a[k]!=after_output[key][k]}
     reported_diff={((r['panel'],float(r['source_x']),float(r['source_y'])),r['field'],r['before'],r['after']) for r in bc_diff if r['action']=='updated field'}
     assert exact_diff==reported_diff
@@ -343,7 +348,7 @@ def main():
     assert [float(r['area_ge75pct_maxdensity_mm2']) for r in retinal]==[.439,.289]
     assert [int(r['n_fbv75_components']) for r in retinal]==[2,1]
     coverage=csv_rows(ROOT/'Chugani_etal_1987/reference_tables/Chugani_etal_1987_Figure2_source_slot_coverage.csv')
-    assert len(coverage)==390 and sum(r['source_glyph_status']=='unresolved source glyph' for r in coverage)==47
+    assert len(coverage)==390 and sum(r['source_glyph_status']=='unresolved source glyph' for r in coverage)==45
     table1={r['patient_id']:r['age_as_printed'] for r in csv_rows(ROOT/'Chugani_etal_1987/Chugani_etal_1987_Table1.csv')}
     assert len(table1)==29 and table1['P22']=='8.5 years' and table1['P29']=='15.1 years'
     for r in coverage:
@@ -417,9 +422,12 @@ def main():
             'BC_thesis_cases_reviewed':len(bc_review),
             'BC_new_native_glyphs':len(bc_added),'BC_existing_assignment_rows_updated':len(bc_updates),
             'BC_existing_measurements_preserved':232,'BC_updated_output_cells':len(exact_diff),
-            'BC_coverage_age_labels_corrected':len(age_fixes),'BC_total_cohort_cells_unrepresented':47,
+            'BC_coverage_age_labels_corrected':len(age_fixes),'BC_total_cohort_cells_unrepresented_at_BC_stage':47,
+            'infant_followup':verify_infant(),
+            'supplement_followup':verify_supplement(),
+            'wayback_followup':verify_wayback(),
             'Ballesteros_thesis_OCLC':thesis['oclc'],'Ballesteros_thesis_holdings':len(thesis['holdings_observed']),
-            'scope':'Recovered ten native B/C glyphs, corrected four series and 24 other provisional slots; all 232 earlier measured coordinates/uptakes preserved. Repaired 104 coverage age labels shifted by repeated headers. Thesis holdings located; full text unavailable. All six whole cases remain partial and all 125 human signoffs pending.'}
+            'scope':'Recovered Benavides-Piccione author supplement and verified90-cell/540-count source with18 mean and7 existing-cap comparisons; no original measurements or uncertainty labels changed in the supplement pass. Prior B/C and format stages preserved as frozen evidence. Subsequently recovered two native infant B rings and shifted five provisional slots; all 242 earlier measurements preserved. Current B-D 244 rows; 45 total cohort cells unrepresented. Related thesis/companion sources reviewed without importing unverified uncertainty. All six whole cases remain partial and all 125 human signoffs pending.'}
     (TODO/'figure_snapshot_audit_verification.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n')
     print(json.dumps({k:v for k,v in report.items() if k!='corrected_outputs'},indent=2,ensure_ascii=False))
 

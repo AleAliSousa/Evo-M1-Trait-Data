@@ -1,2 +1,2 @@
-Species,Structure,Source passage,Dimension 1 (µm),Dimension 2 (µm)
-macaque,supragranular layers of normal striate cortex,"were globular in shape, measuring ~262 µm × 377 µm",262,377
+Species,Structure,Source passage,Dimension 1 (µm),Dimension 2 (µm),source_id,source_locator,passage_ids
+macaque,supragranular layers of normal striate cortex,"The pattern of Cyt.Ox. staining in the normal striate cortex of the macaque was similar to that reported previously. In the supragranular layers, the Cyt.Ox.-rich zones or puffs were globular in shape, measuring ~262 µm × 377 µm (Fig. 3a).",262,377,dimension_pair,"p. 263 (PDF p. 2), Left column, normal striate cortex paragraph, sentences 1–2",dimensions|controls|layers

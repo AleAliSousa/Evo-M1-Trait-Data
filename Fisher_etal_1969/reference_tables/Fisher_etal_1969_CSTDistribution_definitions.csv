@@ -1,2 +1,12 @@
 Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
 Corticospinal distribution,Corticospinal tract distribution — Corticospinal distribution,,Corticospinal distribution,see statistic column,primary,nine-banded armadillo,Fisher_etal_1969_CSTDistribution,Cortical lesions and histological tracing of degenerating fibers,"p. 358, Discussion, first paragraph; pp. 347 and 350, lesion series"
+source_id,Stable identifier of the frozen observation or source series.,,,,info,,Fisher_etal_1969_CSTDistribution,,
+source_record,"One-based data-row number in the main frozen CSV, excluding the header.",,,,info,,Fisher_etal_1969_CSTDistribution,,
+source_column,Main frozen field used to produce the observation.,,,,info,,Fisher_etal_1969_CSTDistribution,,
+source_locator,"Printed page, PDF page and location of the primary observation.",,,,info,,Fisher_etal_1969_CSTDistribution,,
+passage_ids,Ordered passage IDs separated by vertical bars; resolve each ID in the item source-passages file.,,,,info,,Fisher_etal_1969_CSTDistribution,,
+observation_level,Biological or reporting level represented by this analytical row.,,,,info,,Fisher_etal_1969_CSTDistribution,,
+preparation,Source assay or specimen preparation relevant to this measurement.,,,,info,,Fisher_etal_1969_CSTDistribution,,
+selected_series_n,Total operated animals selected for the full lesion study.,,,,info,,Fisher_etal_1969_CSTDistribution,,
+lesion_group_n,Animals assigned to the rostral or caudal lesion subgroup; specific-finding denominator unspecified.,,,,info,,Fisher_etal_1969_CSTDistribution,,
+as_printed,The source wording for the anatomical finding; state holds the curated summary.,,,,info,,Fisher_etal_1969_CSTDistribution,,

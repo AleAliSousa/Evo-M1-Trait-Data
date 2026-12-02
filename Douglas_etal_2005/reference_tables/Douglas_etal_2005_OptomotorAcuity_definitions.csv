@@ -1,2 +1,11 @@
 Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
 Optomotor acuity,Optomotor spatial-frequency threshold — Optomotor acuity,,Optomotor acuity,see statistic column,primary,C57BL/6 mice; Long-Evans rats,Douglas_etal_2005_OptomotorAcuity,Virtual optokinetic stimuli; highest spatial frequency eliciting head tracking,"p. 680, Results paragraph comparing Fig. 2C and the visual water task"
+source_id,Stable identifier of the frozen observation or source series.,,,,info,,Douglas_etal_2005_OptomotorAcuity,,
+source_record,"One-based data-row number in the main frozen CSV, excluding the header.",,,,info,,Douglas_etal_2005_OptomotorAcuity,,
+source_column,Main frozen field used to produce the observation.,,,,info,,Douglas_etal_2005_OptomotorAcuity,,
+source_locator,"Printed page, PDF page and location of the primary observation.",,,,info,,Douglas_etal_2005_OptomotorAcuity,,
+passage_ids,Ordered passage IDs separated by vertical bars; resolve each ID in the item source-passages file.,,,,info,,Douglas_etal_2005_OptomotorAcuity,,
+observation_level,Biological or reporting level represented by this analytical row.,,,,info,,Douglas_etal_2005_OptomotorAcuity,,
+preparation,Source assay or specimen preparation relevant to this measurement.,,,,info,,Douglas_etal_2005_OptomotorAcuity,,
+n,"Animals in the head-tracking group, linked from Results to the panel A or B cohort.",,,,info,,Douglas_etal_2005_OptomotorAcuity,,
+uncertainty_type,Scope of the printed ± term. The text leaves its statistic unspecified.,,,,info,,Douglas_etal_2005_OptomotorAcuity,,

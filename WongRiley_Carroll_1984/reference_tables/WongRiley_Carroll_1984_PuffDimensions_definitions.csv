@@ -1,3 +1,11 @@
 Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
 Dimension 1 (µm),Striate cortical puff dimensions — Dimension 1 (µm),,Dimension 1 (µm),see statistic column,primary,macaque,WongRiley_Carroll_1984_PuffDimensions,Cytochrome oxidase histochemistry in tangential sections of normal macaque striate cortex,"p. 263, left column, paragraph describing normal striate cortex; p. 262, controls"
 Dimension 2 (µm),Striate cortical puff dimensions — Dimension 2 (µm),,Dimension 2 (µm),see statistic column,primary,macaque,WongRiley_Carroll_1984_PuffDimensions,Cytochrome oxidase histochemistry in tangential sections of normal macaque striate cortex,"p. 263, left column, paragraph describing normal striate cortex; p. 262, controls"
+source_id,Stable identifier of the frozen observation or source series.,,,,info,,WongRiley_Carroll_1984_PuffDimensions,,
+source_record,"One-based data-row number in the main frozen CSV, excluding the header.",,,,info,,WongRiley_Carroll_1984_PuffDimensions,,
+source_column,Main frozen field used to produce the observation.,,,,info,,WongRiley_Carroll_1984_PuffDimensions,,
+source_locator,"Printed page, PDF page and location of the primary observation.",,,,info,,WongRiley_Carroll_1984_PuffDimensions,,
+passage_ids,Ordered passage IDs separated by vertical bars; resolve each ID in the item source-passages file.,,,,info,,WongRiley_Carroll_1984_PuffDimensions,,
+observation_level,Biological or reporting level represented by this analytical row.,,,,info,,WongRiley_Carroll_1984_PuffDimensions,,
+preparation,Source assay or specimen preparation relevant to this measurement.,,,,info,,WongRiley_Carroll_1984_PuffDimensions,,
+component_order,Printed position of the dimension within one pair; anatomical axis unspecified.,,,,info,,WongRiley_Carroll_1984_PuffDimensions,,

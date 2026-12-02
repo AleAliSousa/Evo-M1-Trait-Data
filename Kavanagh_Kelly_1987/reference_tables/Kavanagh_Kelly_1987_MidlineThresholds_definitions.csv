@@ -1,2 +1,15 @@
 Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
 Midline threshold at 75% correct,Midline minimum audible angle — Midline threshold at 75% correct,,Midline threshold at 75% correct,see statistic column,primary,ferrets,Kavanagh_Kelly_1987_MidlineThresholds,Single-click localization around the midline at 75% correct,"pp. 1754–1757 and 1762, Behavioral results and Discussion; p. 1748, 75% criterion"
+source_id,Stable identifier of the frozen observation or source series.,,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+source_record,"One-based data-row number in the main frozen CSV, excluding the header.",,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+source_column,Main frozen field used to produce the observation.,,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+source_locator,"Printed page, PDF page and location of the primary observation.",,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+passage_ids,Ordered passage IDs separated by vertical bars; resolve each ID in the item source-passages file.,,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+observation_level,Biological or reporting level represented by this analytical row.,,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+preparation,Source assay or specimen preparation relevant to this measurement.,,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+animal_id,Individual ferret identifier; empty for a group mean.,,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+session,"Initial test, retest, preoperative or postoperative session.",,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+cohort_members,"Identifiers of the animals in this series, separated by slashes.",,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+cohort_n,Number of different ferrets in the source series.,,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+n,Animals contributing to this individual observation or group mean.,,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,
+criterion_pct_correct,Percentage correct that defines the published minimum audible angle.,,,,info,,Kavanagh_Kelly_1987_MidlineThresholds,,

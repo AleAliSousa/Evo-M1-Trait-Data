@@ -15,6 +15,10 @@ root <- dirname(folder)
 item_name <- tools::file_path_sans_ext(basename(script))
 s <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")), check.names=FALSE,
               colClasses="character", na.strings=NULL, fileEncoding="UTF-8")
+passages <- utils::read.csv(file.path(folder, "reference_tables",
+  paste0(item_name, "_source_passages.csv")), colClasses = "character", fileEncoding = "UTF-8")
+stopifnot(!anyDuplicated(passages$passage_id), !anyDuplicated(s$source_id),
+          all(unlist(strsplit(s$passage_ids, "|", fixed = TRUE)) %in% passages$passage_id))
 observations <- list()
 emit <- function(i, j, species, condition, measure, value, unit, statistic,
                  error=NA_real_, error_type="", n=NA_integer_, state="", ref="") {
@@ -29,6 +33,16 @@ emit <- function(i, j, species, condition, measure, value, unit, statistic,
 for (i in seq_len(nrow(s))) emit(i, 3, "nine-banded armadillo", s[i,1], "Corticospinal distribution", NA_real_, "", "qualitative finding", state=s[i,3])
 final.dataframe <- do.call(rbind, observations)
 final.dataframe$Species <- "Dasypus novemcinctus"
+rows <- final.dataframe$source_record
+final.dataframe$source_id <- s$source_id[rows]
+final.dataframe$source_locator <- s$source_locator[rows]
+final.dataframe$passage_ids <- s$passage_ids[rows]
+final.dataframe$observation_level <- "author-reported lesion-series finding"
+final.dataframe$selected_series_n <- as.integer(s[["Selected operated animals"]][rows])
+final.dataframe$lesion_group_n <- as.integer(s[["Lesion subgroup n"]][rows])
+final.dataframe$as_printed <- s[["Source wording"]][rows]
+final.dataframe$source_column <- "Source wording"
+final.dataframe$preparation <- "cortical lesions, histological tracing of degenerating fibers"
 registry <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet="Sheet1",
                               col_types="text", .name_repair="minimal")
 matches <- which(stringi::stri_trans_nfc(registry[["Item name"]]) == stringi::stri_trans_nfc(item_name))

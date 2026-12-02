@@ -15,6 +15,10 @@ root <- dirname(folder)
 item_name <- tools::file_path_sans_ext(basename(script))
 s <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")), check.names=FALSE,
               colClasses="character", na.strings=NULL, fileEncoding="UTF-8")
+passages <- utils::read.csv(file.path(folder, "reference_tables",
+  paste0(item_name, "_source_passages.csv")), colClasses = "character", fileEncoding = "UTF-8")
+stopifnot(!anyDuplicated(passages$passage_id), !anyDuplicated(s$source_id),
+          all(unlist(strsplit(s$passage_ids, "|", fixed = TRUE)) %in% passages$passage_id))
 observations <- list()
 emit <- function(i, j, species, condition, measure, value, unit, statistic,
                  error=NA_real_, error_type="", n=NA_integer_, state="", ref="") {
@@ -29,6 +33,14 @@ emit <- function(i, j, species, condition, measure, value, unit, statistic,
 for (j in 4:5) emit(1, j, s[1,1], s[1,2], names(s)[j], s[1,j], "µm", "approximate paired dimensions")
 final.dataframe <- do.call(rbind, observations)
 final.dataframe$Species <- "Macaca sp."
+rows <- final.dataframe$source_record
+final.dataframe$source_id <- s$source_id[rows]
+final.dataframe$source_locator <- s$source_locator[rows]
+final.dataframe$passage_ids <- s$passage_ids[rows]
+final.dataframe$observation_level <- "component of the same reported approximate dimension pair"
+final.dataframe$component_order <- match(final.dataframe$source_column,
+                                        c("Dimension 1 (µm)", "Dimension 2 (µm)"))
+final.dataframe$preparation <- "normal striate cortex, tangential sections, layers II–III"
 registry <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet="Sheet1",
                               col_types="text", .name_repair="minimal")
 matches <- which(stringi::stri_trans_nfc(registry[["Item name"]]) == stringi::stri_trans_nfc(item_name))

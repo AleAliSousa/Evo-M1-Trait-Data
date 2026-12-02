@@ -32,6 +32,10 @@ The 75 registry names containing “Text”, 275 registry format descriptions me
 
 Apply the [project guidance on original sources](../AGENTS.md#original-sources-in-citation-audits) when deciding which citations to pursue. Of the twelve outstanding requests, Schlenska (1974), pp. 401–408, Table 2, is the first priority for its primate brain measurements.
 
+The four December 2 intake items preserve 27 separately located excerpts for 20 observations. Wong-Riley and Carroll report one approximate dimension pair. Douglas reports two strain-specific acuities. Fisher reports five qualitative lesion-series findings. Kavanagh and Kelly report repeated individual thresholds, preoperative thresholds and two means for the same three lesioned animals. Figure captions supply context for some of these items. All extracted measurements come from printed prose. Each item README links its main frozen records to the supporting passages.
+
+The reconciliation checked all 27 excerpts against the supplied PDFs. The four readers reproduced the 20 audited values or qualitative findings in both exports. The claim matrix links each observation to the printed and PDF pages for its supporting passages. Human signoff remains pending for all four items.
+
 ### Reading the common matrix
 
 Each row has a stable `claim_id`, a measure or state, taxon and sample context, units, uncertainty, qualifiers and a source locator. `snapshot_record` is the one-based **physical row** of the named CSV or workbook sheet, including headers when counting. The Barks specimen links point to the mapping CSV and identify the corresponding MOESM3 Excel row separately. Three Barks cohort statements instead point directly to the paper’s abstract.

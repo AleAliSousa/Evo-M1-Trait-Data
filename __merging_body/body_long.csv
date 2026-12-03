@@ -11113,7 +11113,7 @@
 "Trichosurus vulpecula","metabolic (body)","BMR_massspecific","mL O2/h/g","0.3411","0.3411",4,1,0,FALSE,"Genoud","secondary","0.1689","0.47","Trichosurus vulpecula","Trichosurus vulpecula","verbatim",FALSE
 "Trichosurus vulpecula","metabolic (body)","BMR_wholeanimal","mL O2/h","701.95","701.95",4,1,0,FALSE,"Genoud","secondary","364.8","987","Trichosurus vulpecula","Trichosurus vulpecula","verbatim",FALSE
 "Trichys fasciculata","mass","Body_Mass","g","1623.3333","1607.5",6,6,0,FALSE,"Baker; Burger; Faurby; Herberstein; Jones; Wilman","secondary","1560","1750","Trichys fasciculata","Trichys fasciculata","unresolved",FALSE
-"Trigonodops lopesi","mass","Body_Mass","g","2294926.7","2294926.7",1,1,0,FALSE,"Faurby","secondary","2294926.7","2294926.7","Trigonodops lopesi","Trigonodops lopesi","unresolved",FALSE
+"Trigodonops lopesi","mass","Body_Mass","g","2294926.7","2294926.7",1,1,0,FALSE,"Faurby","secondary","2294926.7","2294926.7","Trigonodops lopesi","Trigodonops lopesi","spelling",FALSE
 "Trimerotropis sp.","mass","Body_Mass","g","0.1459","0.1459",2,1,0,FALSE,"Herberstein","secondary","0.0715","0.2203","Trimerotropis sp.","Trimerotropis sp.","unresolved",FALSE
 "Tringa brevipes","mass","Body_Mass","g","124.35","124.35",2,1,0,FALSE,"Herberstein","secondary","123.7","125","Tringa brevipes","Tringa brevipes","unresolved",FALSE
 "Tringa glareola","mass","Body_Mass","g","55","55",1,1,0,FALSE,"Herberstein","secondary","55","55","Tringa glareola","Tringa glareola","unresolved",FALSE

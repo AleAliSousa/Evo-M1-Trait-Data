@@ -119,14 +119,9 @@ GH <- list(
   brain_mass = feed_path("brain_mass"),
   brain_size = feed_path("brain_size"),
   behaviour  = feed_path("behaviour"),
-  # 2026-11-19: postcranial anatomy, hand use and limb function. Only the numeric, extant,
-  # species-level table is served; specimen, fossil, record-level and categorical tables stay in the
-  # merge folder. Same long schema as std_merge(); methods are separate Measure names, never pooled.
-  postcranial = feed_path("postcranial"),
   cmr        = feed_path("cmr"),
   ecv        = feed_path("ecv"),
   cortical_areas  = feed_path("cortical_areas"),
-  cell_morphology = feed_path("cell_morphology"),
   fossil_bgu = feed_path("fossil_bgu"),
   sensory    = feed_path("sensory"),
   # 2026-10-15: mapping-driven merge of built public tables no other merge
@@ -553,37 +548,6 @@ load_compiled <- function() {
       stringsAsFactors = FALSE)
   }
 
-  # Cell type x soma size x dendritic / spine morphology (soma volume, dendritic
-  # length, spine density, VEN counts, interlaminar astrocytes, ...). The merge is
-  # long over species x region x layer x cell_type x measure x statistic and is
-  # never pooled across methods (a Golgi soma AREA and a nucleator soma AREA are
-  # different quantities), so the merge itself supplies `variable_label` =
-  # region_cellType_measure[_variant] [method_class]; the app only appends the
-  # unit. Rows kept: merge_default (drops values already merged from their own
-  # table, e.g. Elston 2006 footnote-t re-reports), central statistics only
-  # (mean / estimate / value / category -- never sd, sem, min, max, cv, ce),
-  # species-level taxa (Hylobates sp. stays out). Individual-level rows
-  # (Armstrong 1979 specimens, Hakeem 2009 hemispheres) are kept because no
-  # species summary exists for them; the plot's per-species mean averages them.
-  # Categorical values (Falcone ILA presence) keep Value as text, Value_num NA.
-  # See __merging_cell_morphology/README__merging.md.
-  std_cell_morphology <- function(gh_rel, local, dataset) {
-    d <- read_csv_gh(gh_rel, local)
-    d <- d[!is.na(d$merge_default) & d$merge_default &
-             d$statistic %in% c("mean", "estimate", "value", "category") &
-             !is.na(d$taxon_level) & d$taxon_level == "species", ]
-    val <- ifelse(!is.na(d$value), as.character(d$value), as.character(d$value_text))
-    d <- d[!is.na(val) & nzchar(val), ]; val <- val[!is.na(val) & nzchar(val)]
-    lab <- paste0(d$variable_label, " (", d$unit, ")")
-    data.frame(
-      Species = d$Species, Dataset = dataset, Variable = lab,
-      Value = val, Value_num = suppressWarnings(as.numeric(d$value)),
-      Source = d$source,
-      Teams = as.character(d$source),
-      N_sources = NA_integer_,
-      Variable_raw = lab, Unit = d$unit, Unit_raw = d$unit,
-      stringsAsFactors = FALSE)
-  }
 
   # Fossil-hominin whole-brain glucose utilization (BGU): per specimen, per
   # estimator team -- rows are NOT averaged across teams, so each team's
@@ -651,14 +615,10 @@ load_compiled <- function() {
     std_merge(GH$ecv, file.path(data_dir, "endocranial_volume_long.csv"),
               "Endocranial volume"),
     std_merge(GH$behaviour,  file.path(data_dir, "behaviour_long.csv"),    "Behaviour"),
-    std_merge(GH$postcranial, file.path(data_dir, "postcranial_species_long.csv"),
-              "Postcranial & limb function"),
     std_cmr(GH$cmr, file.path(data_dir, "cerebral_metabolic_rate_long.csv"),
             "Cerebral metabolic rate"),
     std_cortical_areas(GH$cortical_areas, file.path(data_dir, "cortical_areas_long.csv"),
             "Cortical areas & surfaces"),
-    std_cell_morphology(GH$cell_morphology, file.path(data_dir, "cell_morphology_long.csv"),
-            "Cell type, size & morphology"),
     std_fossil_bgu(GH$fossil_bgu, file.path(data_dir, "fossil_brain_glucose_long.csv"),
             "Fossil brain glucose"),
     std_sensory(GH$sensory, file.path(data_dir, "sensory_long.csv"),

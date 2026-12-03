@@ -82,9 +82,13 @@ SKIP_PATTERNS <- c(
   ## Optional on-demand tool: joins two PUBLISHED trees the curator supplies by hand as
   ## _keys/phylo_placental.* + _keys/phylo_marsupial.*. Those inputs are deliberately not in the
   ## repo, so an unattended sweep can only ever hit its input guard and log a false FAILED. The
-  ## app's tree already exists (_keys/mammal_tree.nwk, built by __merging_trees/), so this runs
+  ## app's tree already exists (_keys/mammal_tree.nwk, built by __trees/), so this runs
   ## only when someone is deliberately rebuilding it. See __ShinyApp/PHYLO_SETUP.md.
   "(^|/)combine_trees\\.R$"     = "optional tool; needs hand-supplied published source trees",
+  ## The app's phylogeny (Upham et al. 2019): rebuilt deliberately, never in a sweep -- an unattended
+  ## rerun would rebuild _keys/mammal_tree*.nwk. Moved out of the merge folders in step 23
+  ## (owner, 26 November 2026); see __trees/README.md.
+  "^__trees/"                   = "the app's phylogeny; rebuilt deliberately (see __trees/README.md), not in a sweep",
   ## Web-lookup tool (NCBI/ITIS/GBIF, ~215 species): cannot finish inside TIMEOUT_SEC and
   ## rewrites _keys/species_reference.csv from live services. Run it deliberately.
   ## (Added 2026-09-27 after the 2026-09-26 sweep timed out at 185/215.)

@@ -187,11 +187,11 @@ evom1_paths <- function() {
   repo <- Sys.getenv("EVOM1_REPO", unset = "")
   if (!nzchar(repo)) {
     home <- "~/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data"
-    repo <- if (dir.exists("__merging_trees")) getwd() else if (dir.exists(home)) home else getwd()
+    repo <- if (dir.exists("__trees")) getwd() else if (dir.exists(home)) home else getwd()
   }
   out <- Sys.getenv("EVOM1_OUT", unset = "")
   if (!nzchar(out)) out <- repo
-  for (d in c("_keys", "__merging_trees"))
+  for (d in c("_keys", "__trees"))
     dir.create(file.path(out, d), recursive = TRUE, showWarnings = FALSE)
   list(repo = normalizePath(repo), out = normalizePath(out))
 }
@@ -213,8 +213,8 @@ upham_completed_taxa <- function(repo) {
 # A file the pipeline itself writes (crosswalk, universe): prefer the copy under
 # the write root, fall back to the read root.
 evom1_pipeline_file <- function(paths, name) {
-  f <- file.path(paths$out, "__merging_trees", name)
-  if (file.exists(f)) f else file.path(paths$repo, "__merging_trees", name)
+  f <- file.path(paths$out, "__trees", name)
+  if (file.exists(f)) f else file.path(paths$repo, "__trees", name)
 }
 
 # write.csv, but UTF-8 on disk whatever the session locale. Under a non-UTF-8

@@ -12,21 +12,21 @@ multiPhylo sample for PGLS-across-trees sensitivity analyses.
         frozen source: 100 trees drawn from Upham et al. 2019's 10k pseudoposterior
         (completed = no-DNA species placed by the AUTHORS' taxonomic imputation,
         different placement per tree; config.yaml in that folder records the job)
-    __merging_trees/tree_tip_crosswalk.csv
+    __trees/tree_tip_crosswalk.csv
         the same crosswalk the MCC build uses (auto_match gate, TREE_TIP_BRIDGES)
 
   OUTPUT
     _keys/mammal_trees_sample100.nwk
         100 Newick lines, tips = project accepted names -- read with
         ape::read.tree() (returns multiPhylo); subset per analysis with keep.tip()
-    __merging_trees/mammal_trees_sample100_sourcelabels.nwk
+    __trees/mammal_trees_sample100_sourcelabels.nwk
         same 100 pruned trees, PUBLISHED tip labels untouched
-    __merging_trees/tree_sample_ids.csv
+    __trees/tree_sample_ids.csv
         line number -> source tree ID (e.g. tree_9002), the provenance link back
         to Upham's posterior
-    __merging_trees/tree_coverage_report_completed100.csv
+    __trees/tree_coverage_report_completed100.csv
         one row per universe name, same columns as tree_coverage_report.csv
-    __merging_trees/tree_tip_provenance_completed100.csv
+    __trees/tree_tip_provenance_completed100.csv
         one row per tip: sequenced, or imputed_by_Upham_etal_2019 (in the completed
         set but not in the DNA-only tree). Any analysis on these trees must be able
         to drop the imputed tips.
@@ -36,7 +36,7 @@ Upham et al.'s own, published per tree. All 100 trees share one tip set (verifie
 so species resolution is done once and pruning applied per tree.
 
 Usage (from repo root):
-    python3 __merging_trees/build_mammal_trees_sample.py
+    python3 __trees/build_mammal_trees_sample.py
 """
 
 import csv
@@ -50,7 +50,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import resolve_tips as RT  # noqa: E402
 
 REPO = RT.REPO          # read root: $EVOM1_REPO, default this repo
-MERGE = os.path.join(REPO, "__merging_trees")
+MERGE = os.path.join(REPO, "__trees")
 SOURCE = os.path.join(REPO, "Upham_etal_2019",
                       "Completed100_topoCons_NDexp", "output.nex")
 
@@ -202,20 +202,20 @@ def main():
     with open(RT.out_path("_keys", "mammal_trees_sample100.nwk"),
               "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(app_lines) + "\n")
-    with open(RT.out_path("__merging_trees", "mammal_trees_sample100_sourcelabels.nwk"),
+    with open(RT.out_path("__trees", "mammal_trees_sample100_sourcelabels.nwk"),
               "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(src_lines) + "\n")
-    with open(RT.out_path("__merging_trees", "tree_sample_ids.csv"),
+    with open(RT.out_path("__trees", "tree_sample_ids.csv"),
               "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["line", "tree_id"], lineterminator="\n")
         w.writeheader()
         w.writerows(ids)
 
-    RT.write_report(report, RT.out_path("__merging_trees",
+    RT.write_report(report, RT.out_path("__trees",
                                         "tree_coverage_report_completed100.csv"))
 
     prov = sorted(((acc, lab) for lab, acc in keep), key=lambda t: t[0].encode("utf-8"))
-    with open(RT.out_path("__merging_trees", "tree_tip_provenance_completed100.csv"),
+    with open(RT.out_path("__trees", "tree_tip_provenance_completed100.csv"),
               "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, quoting=csv.QUOTE_MINIMAL, lineterminator="\n")
         w.writerow(["accepted_name", "tip_label", "source_tip", "provenance"])
@@ -233,10 +233,10 @@ def main():
           f"{worst_spread:.6g}  "
           f"({'ultrametric' if ultra else 'NOT ultrametric -- check the source'})")
     print("wrote _keys/mammal_trees_sample100.nwk")
-    print("wrote __merging_trees/mammal_trees_sample100_sourcelabels.nwk")
-    print("wrote __merging_trees/tree_sample_ids.csv")
-    print("wrote __merging_trees/tree_coverage_report_completed100.csv")
-    print("wrote __merging_trees/tree_tip_provenance_completed100.csv")
+    print("wrote __trees/mammal_trees_sample100_sourcelabels.nwk")
+    print("wrote __trees/tree_sample_ids.csv")
+    print("wrote __trees/tree_coverage_report_completed100.csv")
+    print("wrote __trees/tree_tip_provenance_completed100.csv")
     return 0
 
 

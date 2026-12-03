@@ -84,13 +84,13 @@ DS <- c("Brain-structure volumes"="__merging_volumes","Cell counts"="__merging_c
         "Brain mass"="__merging_brain_mass","Behaviour"="__merging_behaviour",
         "Brain-part weights"="__compiled/item_columns.csv","Endocranial volume"="__merging_endocranial_volume",
         "Cerebellar folding"="__compiled/item_columns.csv",  # data points since step 16
-        "Postcranial & limb function"="__merging_postcranial",  # added 2026-11-19
+        "Postcranial & limb function"="__compiled/item_columns.csv",  # data points since step 23
         "Cerebral metabolic rate"="__merging_cerebral_metabolic_rate","Grey-level index"="__compiled/item_columns.csv",
         "Cortical areas & surfaces"="__merging_cortical_areas",
         "Cortical layer thickness"="__compiled/item_columns.csv",
         "Fossil brain glucose"="__merging_fossil_brain_glucose","Gyrification (GI)"="__compiled/item_columns.csv",
         "Sensory performance"="__merging_sensory",
-        "Cell type, size & morphology"="__merging_cell_morphology",  # added 2026-09-27
+        "Cell type, size & morphology"="__compiled/item_columns.csv",  # data points since step 23
         "Supplementary sources"="__merging_supplementary",
         "Additional published datasets"="__merging_supplementary",
         "Sleep & torpor"="__compiled/item_columns.csv","Cerebral surface & folding (MRI)"="__compiled/item_columns.csv",  # added 2026-11-23

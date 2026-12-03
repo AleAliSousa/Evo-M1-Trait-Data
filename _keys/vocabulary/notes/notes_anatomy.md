@@ -30,7 +30,7 @@ So 113 terms have an `exact` candidate, 71 have `close` as their best, and 39 ar
 
 ## How the rows were made
 
-1. The project side was read first: `variable_definitions.csv` definitions, `glossary.csv`, `anatomy_reference.csv`, `anatomy_crosswalk.csv`, `Stephan/anatomy_key.csv` (code arithmetic such as 22 = 23 + 24), `variable_catalog.csv` definitions and source papers, `__merging_cell_morphology/region_crosswalk.csv`, `__merging_volumes/volumes_definitions.csv`, and the pilot `ontology_pilot/concept_links.csv`.
+1. The project side was read first: `variable_definitions.csv` definitions, `glossary.csv`, `anatomy_reference.csv`, `anatomy_crosswalk.csv`, `Stephan/anatomy_key.csv` (code arithmetic such as 22 = 23 + 24), `variable_catalog.csv` definitions and source papers, `_keys/vocabulary/cell_morphology/region_crosswalk.csv`, `__merging_volumes/volumes_definitions.csv`, and the pilot `ontology_pilot/concept_links.csv`.
 2. 290 OLS searches were run (`ontology=uberon`); raw responses are in `ols_cache/search/`. Each chosen id was then re-fetched by id (`ols_cache/terms/`), and the label in the table is the one OLS returned for that id. Uberon text definitions and synonyms were read before choosing.
 3. The choice, relation, confidence and reason are **curated judgements** written in the `DECISIONS` block of the script. They are not computed. The script adds the mechanical parts (counts, example label, qualifier summary, labels, version) and refuses to write an id that no cached search returned, that fails the by-id fetch, or that is obsolete.
 4. Automatic rows: 21 rows ("Qualifier row: ...") were added by rule for terms whose labels all sit in one cortical layer (cortical layer III: 15, cortical layer V: 6). They were not individually judged.

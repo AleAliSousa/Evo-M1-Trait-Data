@@ -10,17 +10,17 @@
 #     Upham_etal_2019/*.tre                     the untouched published download
 #                                               (frozen source; see that folder's
 #                                               README for which file and why)
-#     __merging_trees/tree_tip_crosswalk.csv    accepted_name -> candidate spellings
+#     __trees/tree_tip_crosswalk.csv    accepted_name -> candidate spellings
 #                                               (make_tip_crosswalk_seed.py)
-#     __merging_trees/species_universe.csv      the names to place
+#     __trees/species_universe.csv      the names to place
 #                                               (build_species_universe.py)
 #
 #   OUTPUT
 #     _keys/mammal_tree.nwk                     tips relabelled to accepted_name;
 #                                               this is what __ShinyApp/app.R reads
-#     __merging_trees/mammal_tree_sourcelabels.nwk
+#     __trees/mammal_tree_sourcelabels.nwk
 #                                               same topology, PUBLISHED tip labels
-#     __merging_trees/tree_coverage_report.csv  one row per universe name
+#     __trees/tree_coverage_report.csv  one row per universe name
 #
 # NOTHING IS GRAFTED OR IMPUTED HERE. Every tip of this tree is a sequenced
 # species in Upham et al.'s DNA-only tree. Species absent from it are reported
@@ -36,7 +36,7 @@
 # A Python mirror, build_mammal_tree.py, reproduces these outputs where R is not
 # available. Keep the two in step.
 #
-# Run from repo root:  Rscript __merging_trees/build_mammal_tree.R
+# Run from repo root:  Rscript __trees/build_mammal_tree.R
 # Paths: reads $EVOM1_REPO (default: this repo), writes $EVOM1_OUT (default: same).
 # Requires: ape
 # =============================================================================
@@ -45,13 +45,13 @@ suppressWarnings(suppressMessages(library(ape)))
 
 .here <- local({
   a <- commandArgs(FALSE); f <- sub("^--file=", "", a[grep("^--file=", a)])
-  if (length(f)) dirname(normalizePath(f)) else "__merging_trees"
+  if (length(f)) dirname(normalizePath(f)) else "__trees"
 })
 source(file.path(.here, "resolve_tips.R"))
 P <- evom1_paths()
 
 SOURCE_DIR <- file.path(P$repo, "Upham_etal_2019")
-MERGE_OUT  <- file.path(P$out, "__merging_trees")
+MERGE_OUT  <- file.path(P$out, "__trees")
 
 # ---- read the published source tree -----------------------------------------
 find_tree <- function(dir) {

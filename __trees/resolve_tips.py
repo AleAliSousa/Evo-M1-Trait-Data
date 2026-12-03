@@ -26,8 +26,8 @@ def out_path(*parts):
 
 def pipeline_file(name):
     """A file the pipeline writes: prefer the write root, fall back to the repo."""
-    p = os.path.join(OUT_ROOT, "__merging_trees", name)
-    return p if os.path.exists(p) else os.path.join(REPO, "__merging_trees", name)
+    p = os.path.join(OUT_ROOT, "__trees", name)
+    return p if os.path.exists(p) else os.path.join(REPO, "__trees", name)
 
 
 def read_csv(path):

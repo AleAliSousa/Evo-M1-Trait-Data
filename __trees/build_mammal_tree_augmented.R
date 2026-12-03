@@ -54,14 +54,14 @@
 #   OUTPUT
 #     _keys/mammal_tree_augmented.nwk                 deterministic, tips = accepted names
 #     _keys/mammal_trees_augmented100.nwk             100 randomised placements
-#     __merging_trees/tree_augmentation_log.csv       one row per candidate species:
+#     __trees/tree_augmentation_log.csv       one row per candidate species:
 #                                                     constraint, age, authority,
 #                                                     method, decided_by
-#     __merging_trees/tree_tip_provenance_augmented.csv  sequenced / grafted_local
-#     __merging_trees/tree_coverage_report_augmented.csv one row per universe name
+#     __trees/tree_tip_provenance_augmented.csv  sequenced / grafted_local
+#     __trees/tree_coverage_report_augmented.csv one row per universe name
 #
 # Run from repo root, AFTER build_mammal_tree.R and build_mammal_trees_sample.R:
-#   Rscript __merging_trees/build_mammal_tree_augmented.R
+#   Rscript __trees/build_mammal_tree_augmented.R
 # Paths: reads $EVOM1_REPO (default: this repo), writes $EVOM1_OUT (default: same).
 # Requires: ape.  No Python mirror.
 # =============================================================================
@@ -70,11 +70,11 @@ suppressWarnings(suppressMessages(library(ape)))
 
 .here <- local({
   a <- commandArgs(FALSE); f <- sub("^--file=", "", a[grep("^--file=", a)])
-  if (length(f)) dirname(normalizePath(f)) else "__merging_trees"
+  if (length(f)) dirname(normalizePath(f)) else "__trees"
 })
 source(file.path(.here, "resolve_tips.R"))
 P <- evom1_paths()
-MERGE_OUT <- file.path(P$out, "__merging_trees")
+MERGE_OUT <- file.path(P$out, "__trees")
 
 N_RANDOM <- 100L
 SEED     <- 20261119L

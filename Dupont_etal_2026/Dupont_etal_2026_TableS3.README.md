@@ -50,8 +50,8 @@ backfill and NCBI sync are separate steps.
 
 ## Not built
 - Table S2 (49 fossil/extinct taxa with per-specimen IDs) is a separate item, `Dupont_etal_2026_TableS2`. It is
-  skipped by the body_ecology body-mass pool and enters only the specimen-level fossil table of
-  `__merging_postcranial`.
+  skipped by the body_ecology body-mass pool and is not served (it entered only the specimen-level fossil table
+  of `__merging_postcranial`, which the apps did not load; the merge folder was retired in step 23).
 - Table S1 (specimen list), S4–S7 (statistics): not data for this repository.
 - `Item full original title` (registry col M) needs the printed Table S3 caption, which is not in the
   supplement; type it from the paper.

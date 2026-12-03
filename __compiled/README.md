@@ -110,7 +110,12 @@ sections (Munger et al. 2022), M1 cortical layer thickness (Jacobs et al. 2015 a
 brain-part weights (Latimer 1942 and 1956, Herculano-Houzel et al. 2015, Kverkova et al. 2018) and
 claustrum & cerebellar anatomy (Smaers et al. 2011 and 2013) in step 18; ecology (Wilman et al. 2014,
 EltonTraits; Galán-Acedo et al. 2019, diel activity) and sleep & torpor (Eagleman & Vaughn 2021,
-Herculano-Houzel 2015, Lyamin et al. 2008, Ruf & Geiser 2015) in step 19. A value the project
+Herculano-Houzel 2015, Lyamin et al. 2008, Ruf & Geiser 2015) in step 19; postcranial anatomy, hand use and
+limb function (Baker et al. 2025, Caspar et al. 2022, Dupont et al. 2026, Granatosky 2018, Heffner & Masterton
+1975 and 1983, Iwaniuk et al. 1999, Wimberly et al. 2021) and cell type, size & morphology (Armstrong 1979,
+Bianchi et al. 2012, Butti et al. 2009, Elston 2000, Elston et al. 2001 and 2006, Falcone et al. 2019, Hakeem
+et al. 2009, Jacobs et al. 2015 and 2018, Nguyen et al. 2019, Nimchinsky et al. 1999, Nudo et al. 1995, Raghanti
+et al. 2015, Sherwood et al. 2003; its vocabulary is in `_keys/vocabulary/cell_morphology/`) in step 23. A value the project
 computes from printed values (Sherwood's supragranular and infragranular means; Kverkova's part masses,
 brain mass times the printed volume fraction; milligrams printed, grams served) is marked `derived`
 in the data points and in `Source_details`; the printed values it comes from are served too.

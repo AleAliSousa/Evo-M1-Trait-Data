@@ -1,4 +1,8 @@
-# `__merging_trees` — the project phylogeny
+# `__trees` — the project phylogeny
+
+Moved from `__merging_trees/` in step 23 (3 December 2026; owner, 26 November 2026): it is not a trait
+merge. The sweep (`_run_all_scripts_v2.R`) skips this folder, so the tree is rebuilt only on purpose.
+`tree_names.R` and `verify_trees.R`, named below, are not in the repository.
 
 Source: Upham, Esselstyn & Jetz 2019 (PLoS Biol 17:e3000494), frozen in `Upham_etal_2019/`.
 This folder turns that source into the trees the Shiny app and offline analyses use for PGLS.
@@ -88,10 +92,10 @@ variables of a real analysis before relying on it (change the two `pick()` calls
 
 ```bash
 # from the repo root; needs R with ape, dplyr, readr (the resolver's own requirements)
-Rscript __merging_trees/build_mammal_tree.R
-Rscript __merging_trees/build_mammal_trees_sample.R
-Rscript __merging_trees/build_mammal_tree_augmented.R
-Rscript __merging_trees/verify_trees.R
+Rscript __trees/build_mammal_tree.R
+Rscript __trees/build_mammal_trees_sample.R
+Rscript __trees/build_mammal_tree_augmented.R
+Rscript __trees/verify_trees.R
 ```
 
 `EVOM1_OUT=<dir>` writes everything to a scratch folder instead of the repo, and

@@ -12,6 +12,7 @@ these files yet.
 | `vocabulary_term_labels.csv` | Which variable labels use which project term, so a link can be followed to the labels it describes. |
 | `units_variants.csv` | Unit spellings that denote the same unit (for example `%`, `pct`, `percent`). Nothing was changed. |
 | `notes/` | One note per slice: what was mapped, the least certain choices, what to look at first. |
+| `cell_morphology/` | The vocabulary of the dataset "Cell type, size & morphology" (labels, measures, region and cell-type crosswalks; since step 23). Read by `_keys/build_cell_morphology_domain.py`; see its README. |
 
 ## What was mapped
 

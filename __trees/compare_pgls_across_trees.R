@@ -26,20 +26,20 @@
 # log-likelihood agree to 5 decimals on tree A) in a fraction of a second, where
 # gls needs ~30 s per fit at 1,600 species.
 #
-#   OUTPUT  __merging_trees/pgls_method_comparison.csv            one row per variant
-#           __merging_trees/pgls_method_comparison_per_tree.csv   one row per fit
+#   OUTPUT  __trees/pgls_method_comparison.csv            one row per variant
+#           __trees/pgls_method_comparison_per_tree.csv   one row per fit
 #
 # To compare on another pair of variables, change the two `pick()` calls.
 #
 # Run from repo root, after the three tree builds:
-#   Rscript __merging_trees/compare_pgls_across_trees.R
+#   Rscript __trees/compare_pgls_across_trees.R
 # Requires: ape, phylolm (CRAN).
 # =============================================================================
 
 suppressWarnings(suppressMessages({library(ape); library(phylolm)}))
 .here <- local({
   a <- commandArgs(FALSE); f <- sub("^--file=", "", a[grep("^--file=", a)])
-  if (length(f)) dirname(normalizePath(f)) else "__merging_trees"
+  if (length(f)) dirname(normalizePath(f)) else "__trees"
 })
 source(file.path(.here, "resolve_tips.R"))
 P <- evom1_paths()
@@ -114,8 +114,8 @@ rownames(summ) <- NULL
 per_tree <- do.call(rbind, lapply(names(res), function(k)
   data.frame(variant = k, tree = seq_len(nrow(res[[k]])), res[[k]], row.names = NULL)))
 
-write.csv(summ, file.path(P$out, "__merging_trees", "pgls_method_comparison.csv"), row.names = FALSE)
-write.csv(per_tree, file.path(P$out, "__merging_trees", "pgls_method_comparison_per_tree.csv"),
+write.csv(summ, file.path(P$out, "__trees", "pgls_method_comparison.csv"), row.names = FALSE)
+write.csv(per_tree, file.path(P$out, "__trees", "pgls_method_comparison_per_tree.csv"),
           row.names = FALSE)
 print(format(summ[, c("variant", "n_trees", "n_species", "n_not_sequenced", "slope_median",
                       "slope_min", "slope_max", "slope_se_median", "lambda_median")], digits = 4),

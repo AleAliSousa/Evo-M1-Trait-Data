@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-make_tip_crosswalk_seed.py -- seed __merging_trees/tree_tip_crosswalk.csv
+make_tip_crosswalk_seed.py -- seed __trees/tree_tip_crosswalk.csv
 
 Enumerates the CANDIDATE NAMES for each name in the species universe, in priority
 order, so the tree builds can resolve each to a real tip in a published source
@@ -8,7 +8,7 @@ tree. It reads no tree file. Every candidate is a spelling recorded either in
 _keys/ or in the Mammal Diversity Database (MDD) names extract.
 
 2026-11 CHANGE: the species list is no longer _keys/species_reference.csv alone.
-It is __merging_trees/species_universe.csv (build_species_universe.py): every
+It is __trees/species_universe.csv (build_species_universe.py): every
 Species label the app loads plus the curated reference list. Names that are out
 of scope for a mammal tree (non-mammals, common names, placeholders, fossils) get
 ONE row with candidate_source = "out_of_scope" and are never matched.
@@ -58,8 +58,8 @@ truncations ("Daubentonia madagas."), and sp./spp. lumps.
 Paths: reads from $EVOM1_REPO (default: the repo this file sits in) and writes
 under $EVOM1_OUT (default: the same repo).
 
-Run from repo root:  python3 __merging_trees/build_species_universe.py
-                     python3 __merging_trees/make_tip_crosswalk_seed.py
+Run from repo root:  python3 __trees/build_species_universe.py
+                     python3 __trees/make_tip_crosswalk_seed.py
 """
 
 import csv
@@ -70,7 +70,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.environ.get("EVOM1_REPO") or os.path.dirname(HERE)
 OUT_ROOT = os.environ.get("EVOM1_OUT") or REPO
-OUT = os.path.join(OUT_ROOT, "__merging_trees", "tree_tip_crosswalk.csv")
+OUT = os.path.join(OUT_ROOT, "__trees", "tree_tip_crosswalk.csv")
 MDD = os.path.join(HERE, "reference_tables", "mdd_names_extract.csv")
 
 NA = {"", "NA", "NaN", "N/A", "None", "nan", None}
@@ -356,9 +356,9 @@ class MddIndex:
 
 def main():
     csv.field_size_limit(10 ** 9)
-    uni_path = os.path.join(OUT_ROOT, "__merging_trees", "species_universe.csv")
+    uni_path = os.path.join(OUT_ROOT, "__trees", "species_universe.csv")
     if not os.path.exists(uni_path):
-        uni_path = os.path.join(REPO, "__merging_trees", "species_universe.csv")
+        uni_path = os.path.join(REPO, "__trees", "species_universe.csv")
     if not os.path.exists(uni_path):
         sys.exit("species_universe.csv not found -- run build_species_universe.py first")
     ref_path = os.path.join(REPO, "_keys", "species_reference.csv")

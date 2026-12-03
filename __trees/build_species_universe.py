@@ -33,13 +33,13 @@ Out-of-scope names are listed, never silently dropped, and are NOT reported as
 
 INPUT   _keys/app_feeds.csv, the tables it names, _keys/species_display_aliases.csv,
         _keys/species_taxonomy.csv, _keys/species_reference.csv,
-        __merging_trees/reference_tables/mdd_names_extract.csv (genus list only)
-OUTPUT  __merging_trees/species_universe.csv
+        __trees/reference_tables/mdd_names_extract.csv (genus list only)
+OUTPUT  __trees/species_universe.csv
 
 Paths: reads from $EVOM1_REPO (default: the repo this file sits in) and writes
 under $EVOM1_OUT (default: the same repo).
 
-Run from repo root:  python3 __merging_trees/build_species_universe.py
+Run from repo root:  python3 __trees/build_species_universe.py
 """
 import csv
 import os
@@ -52,7 +52,7 @@ from make_tip_crosswalk_seed import MddIndex, strict_same_epithet  # noqa: E402
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.environ.get("EVOM1_REPO") or os.path.dirname(HERE)
 OUT_ROOT = os.environ.get("EVOM1_OUT") or REPO
-OUT = os.path.join(OUT_ROOT, "__merging_trees", "species_universe.csv")
+OUT = os.path.join(OUT_ROOT, "__trees", "species_universe.csv")
 MDD = os.path.join(HERE, "reference_tables", "mdd_names_extract.csv")
 
 # Orders of living mammals, current and legacy spellings seen in the keys.

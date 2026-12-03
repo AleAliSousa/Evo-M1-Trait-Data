@@ -48,7 +48,7 @@ for (field in c("Order", "Suborder", "Parvorder", "Family")) {
   }
 }
 for (field in names(tabledirectcsv)[7:10])
-  tabledirectcsv[[field]][tabledirectcsv[[field]] == "r"] <- "rudimetary"
+  tabledirectcsv[[field]][tabledirectcsv[[field]] == "r"] <- "rudimentary"
 tabledirectcsv$Parvorder[tabledirectcsv$Parvorder == "Catarhhini"] <- "Catarhini"
 tabledirectcsv$Suborder[tabledirectcsv$Suborder == "Whippo-morpha"] <- "Whippomorpha"
 tabledirectcsv[tabledirectcsv == ""] <- NA_character_

@@ -50,7 +50,7 @@ are one data set, and the two papers that name the species both say *Macaca fasc
    5.58 × 10³ with n = 37 and 21) are presumably SEMs too, but no independent SD exists to check.
 
 ## 6. What changes in the merge
-- `species_aliases_draft.csv`: `Elston__2000_Figure2` → *Macaca fascicularis*, `taxon_level = species`.
+- `_keys/General/species_key.csv` (since step 23, 3 December 2026; before that `species_aliases_draft.csv` of the retired `__merging_cell_morphology`): `Elston__2000` "macaque monkey" → *Macaca fascicularis*.
 - Because the 2001 Prefrontal macaque row and the 2006 gPFC *Macaca* row ARE the 2000 area-10 cells,
   the three rows are citation-dependent: 2000 is the primary tabulation of area 10 specifically
   (areas 11 and 12 exist only in 2000); 2001 pools "prefrontal" (area 10) and is the primary for its

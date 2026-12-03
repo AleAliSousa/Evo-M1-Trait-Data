@@ -44,7 +44,7 @@ A paper does not need a new team folder merely because it has a new author. Duri
   missing or unreadable, stops the build and names the feed. To move or rename a merge output, edit
   `path` here and rebuild. Since 2026-11-23 neither app reads this list: `traitexplorer`, `te_label`
   and `te_loader` are no longer used by anything, and `evo_m1_dataset_label`, `evo_m1_loader`,
-  `status` and `note` remain descriptive. Also read by `__merging_trees/build_species_universe.py`.
+  `status` and `note` remain descriptive. Also read by `__trees/build_species_universe.py`.
 
 ## Display names for source datasets (added 2026-11-24)
 

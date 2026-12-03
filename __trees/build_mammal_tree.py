@@ -18,9 +18,9 @@ WHAT IT DOES
        _keys/mammal_tree.nwk                        tips relabelled to the project's
                                                     accepted_name -- this is what
                                                     __ShinyApp/app.R matches against
-       __merging_trees/mammal_tree_sourcelabels.nwk same topology, PUBLISHED tip
+       __trees/mammal_tree_sourcelabels.nwk same topology, PUBLISHED tip
                                                     labels untouched
-       __merging_trees/tree_coverage_report.csv     one row per universe name
+       __trees/tree_coverage_report.csv     one row per universe name
 
 NOTHING IS GRAFTED OR IMPUTED HERE. Every tip is a sequenced species in the source
 tree; species absent from it are reported as absent. The wider products are
@@ -30,8 +30,8 @@ build_mammal_tree_augmented.R (locally added branches; R only, no mirror).
 Paths: reads $EVOM1_REPO (default: this repo), writes $EVOM1_OUT (default: same).
 
 Usage (from repo root):
-    python3 __merging_trees/build_mammal_tree.py
-    python3 __merging_trees/build_mammal_tree.py --tree path/to/tree.tre
+    python3 __trees/build_mammal_tree.py
+    python3 __trees/build_mammal_tree.py --tree path/to/tree.tre
 """
 
 import argparse
@@ -45,7 +45,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import resolve_tips as RT  # noqa: E402
 
 REPO = RT.REPO          # read root: $EVOM1_REPO, default this repo
-MERGE = os.path.join(REPO, "__merging_trees")
+MERGE = os.path.join(REPO, "__trees")
 
 TREE_EXTS = ("nwk", "tre", "newick", "nex", "tree")
 DEFAULT_SOURCE_DIR = os.path.join(REPO, "Upham_etal_2019")
@@ -290,7 +290,7 @@ def main():
         sys.exit(f"ERROR: only {len(keep_labels)} species matched; PGLS needs >= 4.")
 
     pruned_src = keep_tips(read_newick(src), keep_labels)
-    write_newick(pruned_src, RT.out_path("__merging_trees", "mammal_tree_sourcelabels.nwk"))
+    write_newick(pruned_src, RT.out_path("__trees", "mammal_tree_sourcelabels.nwk"))
 
     pruned = keep_tips(read_newick(src), keep_labels)
     relab = {lab: acc.replace(" ", "_") for lab, acc in keep}
@@ -302,7 +302,7 @@ def main():
     spread = (max(d) - min(d)) if d else 0.0
     ultra = spread <= 1e-3 * (max(d) if d else 1.0)
 
-    RT.write_report(report, RT.out_path("__merging_trees", "tree_coverage_report.csv"))
+    RT.write_report(report, RT.out_path("__trees", "tree_coverage_report.csv"))
 
     print(f"\nmatched {len(keep_labels)} / {len(order) - counts.get('out_of_scope', 0)} "
           f"in-scope names ({len(order)} universe names)")
@@ -311,8 +311,8 @@ def main():
     print(f"\nroot-to-tip spread: {spread:.6g}  "
           f"({'ultrametric' if ultra else 'NOT ultrametric -- check the source tree'})")
     print("wrote _keys/mammal_tree.nwk")
-    print("wrote __merging_trees/mammal_tree_sourcelabels.nwk")
-    print("wrote __merging_trees/tree_coverage_report.csv")
+    print("wrote __trees/mammal_tree_sourcelabels.nwk")
+    print("wrote __trees/tree_coverage_report.csv")
     return 0
 
 

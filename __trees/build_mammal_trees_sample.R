@@ -18,19 +18,19 @@
 #         the DNA-only MCC tree, read for its TIP SET only: a species in the
 #         completed set but not in the DNA-only tree has no sequence data and its
 #         placement is imputed.
-#     __merging_trees/tree_tip_crosswalk.csv, species_universe.csv
+#     __trees/tree_tip_crosswalk.csv, species_universe.csv
 #         the same crosswalk and universe build_mammal_tree.R uses.
 #
 #   OUTPUT
 #     _keys/mammal_trees_sample100.nwk         100 Newick lines, tips = accepted
 #                                              names; ape::read.tree() -> multiPhylo,
 #                                              subset per analysis with keep.tip()
-#     __merging_trees/mammal_trees_sample100_sourcelabels.nwk
+#     __trees/mammal_trees_sample100_sourcelabels.nwk
 #                                              same trees, PUBLISHED labels untouched
-#     __merging_trees/tree_sample_ids.csv      line number -> source tree ID
-#     __merging_trees/tree_coverage_report_completed100.csv
+#     __trees/tree_sample_ids.csv      line number -> source tree ID
+#     __trees/tree_coverage_report_completed100.csv
 #                                              one row per universe name
-#     __merging_trees/tree_tip_provenance_completed100.csv
+#     __trees/tree_tip_provenance_completed100.csv
 #                                              one row per tip: sequenced or
 #                                              imputed_by_Upham_etal_2019
 #
@@ -47,7 +47,7 @@
 # A Python mirror, build_mammal_trees_sample.py, reproduces these outputs where R
 # is not available. Keep the two in step.
 #
-# Run from repo root:  Rscript __merging_trees/build_mammal_trees_sample.R
+# Run from repo root:  Rscript __trees/build_mammal_trees_sample.R
 # Paths: reads $EVOM1_REPO (default: this repo), writes $EVOM1_OUT (default: same).
 # Requires: ape
 # =============================================================================
@@ -56,12 +56,12 @@ suppressWarnings(suppressMessages(library(ape)))
 
 .here <- local({
   a <- commandArgs(FALSE); f <- sub("^--file=", "", a[grep("^--file=", a)])
-  if (length(f)) dirname(normalizePath(f)) else "__merging_trees"
+  if (length(f)) dirname(normalizePath(f)) else "__trees"
 })
 source(file.path(.here, "resolve_tips.R"))
 P <- evom1_paths()
 
-MERGE_OUT <- file.path(P$out, "__merging_trees")
+MERGE_OUT <- file.path(P$out, "__trees")
 SOURCE <- file.path(P$repo, "Upham_etal_2019", "Completed100_topoCons_NDexp", "output.nex")
 if (!file.exists(SOURCE))
   stop("Source sample not found: ", SOURCE,

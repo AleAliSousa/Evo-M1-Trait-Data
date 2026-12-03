@@ -120,7 +120,7 @@ mistaken for a generated merge output:
 | --- | --- | --- |
 | `__merging_volumes/volumes_select_value_flags.csv`, `__merging_body_ecology/body_ecology_value_flags.csv`, `__merging_cell_counts_histology/value_flags.csv` | Hand-reviewed value flags used by merge code. | `__metadata/curation/`, with readers updated and exact-match checks retained. |
 | `__merging_volumes/laterality_known.csv`, `volumes_primary_DeCasien_curation.csv`, `volumes_primary_DeCasien_sources.csv` | Laterality and primary-source curation inputs. | Curated project authority, with source evidence and producer recorded. |
-| `__merging_cell_counts_histology/` and `__merging_cell_morphology/` vocabulary and crosswalk CSVs; `__merging_trees/tree_tip_crosswalk.csv` | Shared definitions, name mappings, and reviewed tree-tip matches. | A typed crosswalk/vocabulary area under `__metadata/`, with owner, scope, and checkpoint recorded. |
+| `__merging_cell_counts_histology/` vocabulary and crosswalk CSVs (those of `__merging_cell_morphology/` moved to `_keys/vocabulary/cell_morphology/` in step 23); `__trees/tree_tip_crosswalk.csv` (out of the merge folders since step 23) | Shared definitions, name mappings, and reviewed tree-tip matches. | A typed crosswalk/vocabulary area under `__metadata/`, with owner, scope, and checkpoint recorded. |
 | `__merging_volumes/volumes_flags.csv`, `__merging_brain_mass/brain_mass_vetoed_rows.csv`, cell-count `qa_*.csv` | Generated audit outputs. | Remain downstream products; do not edit as upstream authority. |
 
 The cerebral-metabolic-rate `primary_item_ingestion_manifest.csv` is a

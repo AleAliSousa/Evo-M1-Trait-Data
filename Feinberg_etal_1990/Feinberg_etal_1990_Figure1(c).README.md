@@ -237,3 +237,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 # the panel plots 29 points (Table 2, N); 28 were individually resolved.
 # A fitted-curve false detection removed; one missed ring recovered; crowded-ring center corrected.28 distinct visible rings; model N29 does not supply an unprinted coordinate.
 ```
+
+## Replot comparison for Figure1(c) on 2026-12-02
+
+Matched the tall boxed panel, exact axis endpoints and top-right panel letter. The extracted open circles are shown without the gamma curve. Run `Rscript --vanilla 'Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c)_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 4.

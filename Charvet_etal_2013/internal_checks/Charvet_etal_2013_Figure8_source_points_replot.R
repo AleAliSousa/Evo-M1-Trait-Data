@@ -6,8 +6,8 @@ d <- utils::read.csv(file.path(folder,'Charvet_etal_2013_Figure8_source_points.c
                      stringsAsFactors=FALSE)
 stopifnot(nrow(d)==27L)
 out <- file.path(folder,'Charvet_etal_2013_Figure8_source_points_replot.png')
-grDevices::png(out,width=1000,height=720,res=130)
-graphics::plot(NA,xlim=c(-2.6,4.15),ylim=c(0.95,7.5),
+grDevices::png(out,width=1150,height=660,res=130)
+graphics::plot(NA,bty="l",las=1,xlim=c(-2.6,4.15),ylim=c(0.95,7.5),
   xlab=expression(ln('Cortex volume (cm'^3*')')),
   ylab=expression(ln('Neuron numbers ('*10^6*')')),
   main='Charvet Figure 8: coordinates reconstructed from source tables')

@@ -16,7 +16,7 @@ item <- 'Braitenberg_Schüz_1998_Figure62'
 d <- figure_read_csv(file.path(folder, paste0(item, '.csv')), check.names = FALSE)
 d <- d[order(d$source_row), ]
 png(file.path(folder, paste0(item, '_replot.png')), width = 1200, height = 720, res = 150)
-par(mar = c(5, 5, 2, 1))
+par(bty = 'l', xaxs = 'i', yaxs = 'i', mar = c(5, 5, 2, 1))
 plot(NA, xlim = c(0, 10), ylim = c(0, max(d$count_digitized) * 1.08),
      xlab = 'Distance from injection site (mm)', ylab = 'Number of neurons',
      xaxt = 'n', yaxt = 'n')

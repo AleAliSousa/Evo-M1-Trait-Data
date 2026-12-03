@@ -27,3 +27,7 @@ V2M points below the main trend, were checked against the published panel.
 Both axes are linear. The authors' fitted line and dotted 95% confidence
 limits were not extracted. The panel has no pointwise error bars.
 Human visual signoff remains pending.
+
+## Replot comparison for Figure2TopLeft on 2026-12-02
+
+Restored the central regression from the source stroke over the 18 area means. The two curved 95% confidence limits have no extracted vertices and are omitted. Run `Rscript --vanilla 'HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 5. [Reference-line readings](reference_tables/HerculanoHouzel_etal_2013_Figure2TopLeft_reference_lines.csv) give the stroke endpoints and axis ticks in full-page pixels from `pdftoppm -scale-to 1500` with the origin at the upper left. These readings describe the printed line. The item CSV supplies the observations.

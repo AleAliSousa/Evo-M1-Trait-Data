@@ -79,3 +79,7 @@ Every former local cell and its row position reconstruct exactly through the exp
 The public TSV was aligned with the unchanged local analysis values. Its earlier differences (number formatting, missing tokens, quote escaping or missing existing uncertainty columns) are logged in `____TODO/figure_format_public_parity_repairs.csv`; pre-format files are preserved in the audit captures.
 
 Commands: `Rscript --vanilla Koay_etal_1998_b/Koay_etal_1998_b_Figure9.R`; `Rscript --vanilla Koay_etal_1998_b/Koay_etal_1998_b_Figure9_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure9 on 2026-12-02
+
+Restored the printed ascending correlation stroke and the open scatterplot frame. Numerals and discs retain their source roles. Run `Rscript --vanilla 'Koay_etal_1998_b/Koay_etal_1998_b_Figure9_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 10. [Reference-line readings](reference_tables/Koay_etal_1998_b_Figure9_reference_lines.csv) give the stroke endpoints and axis ticks in full-page pixels from `pdftoppm -scale-to 1500` with the origin at the upper left. These readings describe the printed line. The item CSV supplies the observations.

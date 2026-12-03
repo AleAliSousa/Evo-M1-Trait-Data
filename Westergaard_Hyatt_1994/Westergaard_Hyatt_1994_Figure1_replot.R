@@ -17,7 +17,9 @@ png(file.path(folder,'Westergaard_Hyatt_1994_Figure1_replot.png'),width=900,heig
 par(mar=c(10,6,3,1))
 bp <- barplot(d$adjusted_frequency_difference_score,names.arg=d$behavior_as_published,
               las=2,ylim=c(-5,20),ylab='Adjusted frequency score difference',
-              main='Bonobo mirror-on minus mirror-off: Figure 1',col='grey75',border='black')
+              space=0, main='Bonobo mirror-on minus mirror-off: Figure 1',col=c('black','black','grey55','grey40','white','grey20'),
+              density=c(NA,24,NA,18,NA,NA),border='black')
+box()
 abline(h=0,lwd=1.2)
 text(bp[d$significant_p_lt_0.05],d$adjusted_frequency_difference_score[d$significant_p_lt_0.05]+0.6,'*')
 dev.off()

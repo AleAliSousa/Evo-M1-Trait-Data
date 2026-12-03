@@ -30,7 +30,7 @@ The 75 registry names containing “Text”, 275 registry format descriptions me
 
 ### Which cited works to add next
 
-Apply the [project guidance on original sources](../AGENTS.md#original-sources-in-citation-audits) when deciding which citations to pursue. Of the twelve outstanding requests, Schlenska (1974), pp. 401–408, Table 2, is the first priority for its primate brain measurements.
+Apply the [project guidance on original sources](../AGENTS.md#original-sources-in-citation-audits) when deciding which citations to pursue. Of the twelve outstanding requests, Schlenska (1974), pp. 401–408, Table 2, is the first priority for its primate brain measurements. Check the original taxon, number of animals and measurement basis for the 11.5 cm³ *Callithrix* value credited to it in Hofman (1985), Table I, reference 9. This value also matches [Changizi’s plotted Marmoset](../Changizi__2001/Changizi__2001_Figure3.README.md#marmoset-brain-volume).
 
 The four December 2 intake items preserve 27 separately located excerpts for 20 observations. Wong-Riley and Carroll report one approximate dimension pair. Douglas reports two strain-specific acuities. Fisher reports five qualitative lesion-series findings. Kavanagh and Kelly report repeated individual thresholds, preoperative thresholds and two means for the same three lesioned animals. Figure captions supply context for some of these items. All extracted measurements come from printed prose. Each item README links its main frozen records to the supporting passages.
 

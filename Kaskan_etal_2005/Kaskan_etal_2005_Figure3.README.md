@@ -205,3 +205,7 @@ Aligned PDF center names to source_x_pt/source_y_pt and refreshed superseded cap
 Scientific values, units, source row order and existing identity/quality caveats are unchanged. The metadata index in `_keys/figure_metadata.json` records the analysis row unit and evidence locations; item-field dictionaries describe every analysis column.
 
 Commands from the repository root: `Rscript --vanilla Kaskan_etal_2005/Kaskan_etal_2005_Figure3.R`; `Rscript --vanilla Kaskan_etal_2005/Kaskan_etal_2005_Figure3_replot.R`. The saved replot PNG is byte-identical to the pre-metadata version. Assistant inspection against the preserved source confirmed the same panels, series, axis scales, relative shape and available uncertainty. This is a metadata/shape check; human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure3 on 2026-12-02
+
+Stacked panels a and b, restored the three group equations in each caption, and marked the four named comparisons in panel b. Lines use the printed coefficients; the source legend and coefficient-based line styles differ for the diurnal/nocturnal series. Run `Rscript --vanilla 'Kaskan_etal_2005/Kaskan_etal_2005_Figure3_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 5.

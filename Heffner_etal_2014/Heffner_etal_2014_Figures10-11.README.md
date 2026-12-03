@@ -133,3 +133,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 # Fig.10 linear scale [35, 30, 25, 20, 15, 10, 5, 0] deg at px rows [76.4, 227.5, 377.9, 531.6, 682.6, 833.2, 984.8, 1137.7]; fit residuals (deg): [-0.015, 0.001, 0.039, -0.031, -0.011, 0.021, 0.02, -0.024]
 # Fig.11 log scale [4000, 2000, 1000, 800, 400, 200, 100, 80, 40] us at px rows [85.5, 244.4, 403.2, 455.5, 613.5, 772.5, 931.7, 984.0, 1142.2]; fit residuals (%): [-0.05, 0.03, 0.15, -0.32, 0.15, 0.19, 0.13, -0.34, 0.04]
 ```
+
+## Replot comparison for Figures10-11 on 2026-12-02
+
+Restored the vertical strips, source-side label groups, shared ticks and separate attachment and text heights in both figures. Bold and italic cue types follow the item table. Run `Rscript --vanilla 'Heffner_etal_2014/Heffner_etal_2014_Figures10-11_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 10–11.

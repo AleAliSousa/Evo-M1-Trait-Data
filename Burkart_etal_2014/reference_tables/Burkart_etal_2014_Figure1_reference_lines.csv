@@ -1,0 +1,3 @@
+stroke,pdf_page,render_long_edge_px,x_scale,x_tick1_px,x_tick1,x_tick2_px,x_tick2,y_scale,y_tick1_px,y_tick1,y_tick2_px,y_tick2,x_start_px,y_start_px,x_end_px,y_end_px
+excluding Homo sapiens,3,1500,linear,637,0,1024,4,linear,747,0,499,100,702,733,1024,500
+including Homo sapiens,3,1500,linear,637,0,1024,4,linear,747,0,499,100,702,733,1005,500

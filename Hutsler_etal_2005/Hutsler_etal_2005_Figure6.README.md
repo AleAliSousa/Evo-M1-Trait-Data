@@ -29,3 +29,7 @@ Every former local cell and its row position reconstruct exactly through the exp
 24 documented legacy `NA` missing tokens are displayed as empty analysis cells. The original missing representations remain explicitly reversible; real zeros and source-snapshot missing symbols are retained.
 
 Commands: `Rscript --vanilla Hutsler_etal_2005/Hutsler_etal_2005_Figure6.R`; `Rscript --vanilla Hutsler_etal_2005/Hutsler_etal_2005_Figure6_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure6 on 2026-12-02
+
+Restored the source panel boxes, horizontal reading guides and region key. Run `Rscript --vanilla 'Hutsler_etal_2005/Hutsler_etal_2005_Figure6_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 7.

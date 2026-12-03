@@ -20,8 +20,9 @@ stopifnot(nrow(d) == 98L, nrow(p) == 28L)
 d <- d[d$figure2_plotted, , drop = FALSE]
 regions <- unique(d$Structure_as_published)
 cols <- c("#fa8072", "#c99a00", "#4cae2d", "#16b992", "#00b6df", "#a08bf0", "#ed57cf")
-png(file.path(folder, paste0(base, "_replot.png")), width = 2800, height = 950)
-par(mfrow = c(2, 7), mar = c(4, 4, 3, 1), cex = 0.85)
+png(file.path(folder, paste0(base, "_replot.png")), width = 1500, height = 2000, res = 140)
+layout(matrix(c(1:7, 0, 0, 8:14, 0, 0), ncol = 3, byrow = TRUE))
+par(mar = c(2, 4.5, 2, 0.5), mgp = c(2.8, 0.6, 0), cex = 0.82)
 for (panel in c("A", "B")) {
   field <- if (panel == "A") "AllCells.n" else "Neurons.n"
   for (j in seq_along(regions)) {
@@ -33,13 +34,14 @@ for (panel in c("A", "B")) {
     ymax <- max(z[[field]], q$CredibleInterval95_Upper_Cells.n, q$AxisHighTick_Cells.n)
     pad <- 0.03 * (ymax - ymin)
     plot(NA, xlim = c(0.5, 2.5), ylim = c(ymin - pad, ymax + pad), xaxt = "n",
-         xlab = "", ylab = "Cell count", main = paste(panel, region), las = 1)
+         xlab = "", ylab = if (panel == "A") "Total cell count" else "Neuron count", main = q$source_facet[1], las = 1)
+    abline(h = axTicks(2), col = "grey91")
     axis(1, at = 1:2, labels = c("Summer", "Winter"))
     for (k in 1:2) {
       season <- c("Summer", "Winter")[k]
       v <- z[[field]][z$season == season]
       stopifnot(length(v) == 5L)
-      points(k + seq(-0.16, 0.16, length.out = length(v)), v, pch = 15, cex = 0.75, col = cols[j])
+      points(k + seq(-0.16, 0.16, length.out = length(v)), v, pch = 16, cex = 0.75, col = cols[j])
       s <- q[q$season == season, , drop = FALSE]
       segments(k, s$CredibleInterval95_Lower_Cells.n, k, s$CredibleInterval95_Upper_Cells.n,
                col = cols[j], lwd = 2)

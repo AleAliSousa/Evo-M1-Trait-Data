@@ -1,5 +1,9 @@
 # Handoff: simple replots for previously extracted figures
 
+## Replot formatting and regression comparisons on 2026-12-02
+
+[Open the 69-figure review](figure_replot_format_review_2026-12-02.md) for links to each replot, its original figure and the comparison notes. The Changizi panel and caption disagree on Marmoset. The paired replot preserves both readings and the published regression. This review supersedes the earlier replot descriptions for current PNGs.
+
 ## Source comparisons on 2026-12-02
 
 The [source-check report](remaining_source_checks_2026-12-02.md) records the six figure comparisons, revised observations and evidence still needed for each item. The [current-registry verification](figure_pre_intake_verification_2026-12-02.md) covers all 127 registered figure-related analysis/export pairs. Earlier dated sections describe their own review stage.

@@ -20,8 +20,16 @@ y <- rev(seq_len(nrow(d)))
 png(file.path(folder, paste0(base,"_replot.png")), width=1100, height=700)
 par(mar=c(5,18,3,2))
 plot(NA, xlim=c(-4,2), ylim=c(0.5,9.5), xlab="Cohen's D (anorexia nervosa vs controls)", ylab="", yaxt="n", main="Global gray matter")
-abline(v=0, col="gray60")
-segments(d$CI_lower, y, d$CI_upper, y, col=ifelse(d$series_role=="pooled","firebrick","steelblue4"), lwd=2)
-points(d$CohenD, y, pch=ifelse(d$series_role=="pooled",18,15), col=ifelse(d$series_role=="pooled","firebrick","steelblue4"), cex=1.4)
+study <- d$series_role == "study"
+pooled <- d$series_role == "pooled"
+stopifnot(sum(pooled) == 1L)
+abline(v=0, col="lightsteelblue")
+segments(d$CohenD[pooled], min(y), d$CohenD[pooled], max(y)+.4, col="orangered3", lwd=2)
+segments(d$CI_lower[study], y[study], d$CI_upper[study], y[study], col="navy", lwd=1.4)
+points(d$CohenD[study], y[study], pch=22, bg="steelblue3", col="steelblue4",
+       cex=1.75*sqrt(d$Study_weight_pct[study]/max(d$Study_weight_pct[study])))
+m <- d$CohenD[pooled]
+polygon(c(d$CI_lower[pooled], m, d$CI_upper[pooled], m), y[pooled]+c(0,.20,0,-.20),
+        border="orangered3", col="white", lwd=2)
 axis(2, at=y, labels=d$source_study, las=2, tick=FALSE)
 dev.off()

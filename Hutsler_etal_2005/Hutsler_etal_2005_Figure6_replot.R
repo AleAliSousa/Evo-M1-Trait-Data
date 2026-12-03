@@ -31,6 +31,10 @@ cap_a <- make_matrix('upper_whisker_endpoint_um')
 mid_a <- barplot(mean_a, beside = TRUE, ylim = c(0, 1600),
                  col = c('gray35', 'gray65', 'white'), border = 'black',
                  ylab = 'Absolute thickness (µm)', main = 'A  Supragranular II/III')
+box()
+abline(h=seq(200,1600,200), col="grey88", lwd=.65)
+mid_a <- barplot(mean_a, beside=TRUE, add=TRUE, axes=FALSE, axisnames=FALSE,
+                 col=c("gray35","gray65","white"), border="black")
 segments(mid_a, mean_a, mid_a, cap_a)
 segments(mid_a - 0.08, cap_a, mid_a + 0.08, cap_a)
 legend('topright', legend = regions, fill = c('gray35', 'gray65', 'white'), bty = 'n', cex = 0.8)
@@ -39,6 +43,10 @@ cap_b <- make_matrix('upper_whisker_endpoint_proportion') * 100
 mid_b <- barplot(mean_b, beside = TRUE, ylim = c(0, 60),
                  col = c('gray35', 'gray65', 'white'), border = 'black',
                  ylab = 'Proportional thickness (%)', main = 'B  Supragranular II/III')
+box()
+abline(h=seq(10,60,10), col="grey88", lwd=.65)
+mid_b <- barplot(mean_b, beside=TRUE, add=TRUE, axes=FALSE, axisnames=FALSE,
+                 col=c("gray35","gray65","white"), border="black")
 segments(mid_b, mean_b, mid_b, cap_b)
 segments(mid_b - 0.08, cap_b, mid_b + 0.08, cap_b)
 dev.off()

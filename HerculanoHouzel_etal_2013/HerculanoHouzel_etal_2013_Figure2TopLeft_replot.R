@@ -16,6 +16,11 @@ plot(points$neurones, volume, pch = marker, xlab = "Neurons",
 axis(1, at = seq(0, 700000, 100000), labels = c("0", "100000", "", "300000", "", "500000", "", "700000"))
 axis(2, at = 0:8, las = 1)
 box()
+# Approximate published line read from the page; see pixel anchors beside the item.
+source(file.path(folder, "..", "_helpers", "figure_reference_lines.R"))
+draw_figure_reference_lines(file.path(folder, "reference_tables",
+                                      "HerculanoHouzel_etal_2013_Figure2TopLeft_reference_lines.csv"))
+points(points$neurones, volume, pch = marker)
 # Place labels either side of crowded points as in the published panel.
 side <- rep(4, nrow(points))
 side[points$region %in% c("orb", "pir", "m", "S1f")] <- 2

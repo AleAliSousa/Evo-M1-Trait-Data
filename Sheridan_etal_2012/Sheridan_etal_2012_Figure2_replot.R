@@ -17,12 +17,20 @@ d <- figure_read_csv(file.path(folder,paste0(item,".csv")),stringsAsFactors=FALS
 stopifnot(identical(d$group_as_printed,c("CAU","FCG","NIG")))
 png(file.path(folder,paste0(item,"_replot.png")),width=900,height=700,res=120)
 par(mar=c(5,6,3,1))
-plot(1:3,d$volume_cc,type="n",xlim=c(0.45,3.55),ylim=c(350,450),
-     xaxt="n",yaxt="n",xlab="",ylab="Total cortical white matter volume (cc)",
+plot(1:3,d$volume_cc,type="n",xlim=c(0.45,3.55),ylim=c(350,472),
+     xaxs="i", yaxs="i", xaxt="n",yaxt="n",xlab="",ylab="Total cortical white matter volume (cc)",
      main="Total Cortical White Matter",las=1)
+rect(par("usr")[1], par("usr")[3], par("usr")[2], par("usr")[4], col="grey94", border=NA)
+box()
 axis(1,at=1:3,labels=d$group_as_printed)
 axis(2,at=c(350,375,400,425,450),las=1)
 rect((1:3)-0.35,350,(1:3)+0.35,d$volume_cc,col="#dddddd",border="#444444")
 arrows(1:3,d$lower_SEM_cap_cc,1:3,d$upper_SEM_cap_cc,
        angle=90,code=3,length=0.08,lwd=2)
+# Group contrasts printed above the bars in Figure 2.
+for (j in 1:2) {
+  h <- c(461, 451)[j]
+  lines(c(j,j,3,3), c(h-5,h,h,h-5))
+  text((j+3)/2, h, c("*", "n.s.")[j], pos=3, offset=.1)
+}
 dev.off()

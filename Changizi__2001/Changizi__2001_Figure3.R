@@ -8,7 +8,7 @@ local({
   while (!file.exists(file.path(d,'_helpers','figure_matrix_format.R')) && dirname(d)!=d) d <- dirname(d)
   source(file.path(d,'_helpers','figure_matrix_format.R'),local=.GlobalEnv)
 })
-## Changizi 2001, Biol Cybern 82:207-215 — Figure 3 (log #cortical areas vs log neocortical grey-matter volume)
+## Changizi 2001, Biol Cybern 82:207-215 — Figure 3 (log #cortical areas vs log brain volume)
 ## Data are only given in the Fig. 3 caption (not a printed table), so a snapshot table was made by hand:
 ##   Changizi__2001_Figure3_snapshot.csv  (Species = COMMON NAME, log brain volume, log # areas)
 ## This script: unlog the two axes, and ADD a binomial `Species` column (common names -> binomials via
@@ -55,9 +55,9 @@ if (any(is.na(Species)))
 clean <- data.frame(
   Species          = Species,                            # canonical binomial (join key)
   common_name      = common_name,                        # printed common name (archival)
-  log_brain_volume = log_brain,                          # log10 neocortical grey-matter volume (mm3), as printed
+  log_brain_volume = log_brain,                          # log10 brain volume (mm3), as printed
   log_n_areas      = log_areas,                          # log10 number of cortical areas, as printed
-  brain_volume_mm3 = brain_volume_mm3,                   # unlogged neocortical grey-matter volume (mm3)
+  brain_volume_mm3 = brain_volume_mm3,                   # unlogged brain volume (mm3)
   n_areas          = n_areas,                            # unlogged number of cortical areas
   source           = item_name,
   stringsAsFactors = FALSE

@@ -262,3 +262,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 # Unresolved points are ABSENT (never interpolated): they lie in the birth-to-1-year cluster and the 6.7-7.5 y cluster, where glyphs overprint.
 # panel A calibration: y-axis col 618 = age 0; x-axis row 1131 = 0 umol/min/100 g; y-axis top row 338 = 72; 66.841 px/year (fit on 19 1-year ticks); points resolved 101 of 120.
 ```
+
+## Replot comparison for Figure2A on 2026-12-02
+
+Matched the source panels’ open axes, horizontal y tick labels and letter headings. The distinct adult glyphs retain the extraction’s group position. Run `Rscript --vanilla 'Chugani_etal_1987/Chugani_etal_1987_Figure2A_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 6.

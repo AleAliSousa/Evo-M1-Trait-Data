@@ -4802,7 +4802,7 @@
           "documentation": [
             {
               "path": "Changizi__2001/Changizi__2001_Figure3.README.md",
-              "line": 40
+              "line": 42
             }
           ],
           "dictionary_entries": [],
@@ -4816,15 +4816,6 @@
             "brain_volume_mm3",
             "log_brain_volume_mm3"
           ],
-          "documentation": [],
-          "dictionary_entries": [],
-          "reference_files": [],
-          "declaration": "",
-          "declaration_evidence": []
-        },
-        "statistical_uncertainty": {
-          "status": "documentation_reference",
-          "fields": [],
           "documentation": [
             {
               "path": "Changizi__2001/Changizi__2001_Figure3.README.md",
@@ -4836,10 +4827,29 @@
           "declaration": "",
           "declaration_evidence": []
         },
+        "statistical_uncertainty": {
+          "status": "documentation_reference",
+          "fields": [],
+          "documentation": [
+            {
+              "path": "Changizi__2001/Changizi__2001_Figure3.README.md",
+              "line": 42
+            }
+          ],
+          "dictionary_entries": [],
+          "reference_files": [],
+          "declaration": "",
+          "declaration_evidence": []
+        },
         "source_coordinates": {
           "status": "not_applicable",
           "fields": [],
-          "documentation": [],
+          "documentation": [
+            {
+              "path": "Changizi__2001/Changizi__2001_Figure3.README.md",
+              "line": 56
+            }
+          ],
           "dictionary_entries": [],
           "reference_files": [],
           "declaration": "Source caption/prose supplies numeric coordinates; no source-raster centers were extracted.",
@@ -4864,7 +4874,7 @@
           "documentation": [
             {
               "path": "Changizi__2001/Changizi__2001_Figure3.README.md",
-              "line": 15
+              "line": 17
             }
           ],
           "dictionary_entries": [],
@@ -4885,9 +4895,14 @@
           ]
         },
         "sample_size": {
-          "status": "not_indexed",
+          "status": "documentation_reference",
           "fields": [],
-          "documentation": [],
+          "documentation": [
+            {
+              "path": "Changizi__2001/Changizi__2001_Figure3.README.md",
+              "line": 58
+            }
+          ],
           "dictionary_entries": [],
           "reference_files": [],
           "declaration": "",
@@ -4903,7 +4918,7 @@
           "documentation": [
             {
               "path": "Changizi__2001/Changizi__2001_Figure3.README.md",
-              "line": 6
+              "line": 44
             },
             {
               "path": "Changizi__2001/Changizi__2001_Figure3.R",
@@ -4933,9 +4948,9 @@
         }
       },
       "analysis_row_unit": "One caption/prose coordinate pair with an existing source-label mapping; the hypothetical human coordinate is retained separately from the visible plotted scope.",
-      "source_comparison": "assistant printed-coordinate comparison complete; human review pending",
-      "source_comparison_evidence": "Caption prints 11 plotted coordinates and hypothetical human (6.13,1.70) that is off the drawn x=2.5-5.5 plot; replot correctly displays 11 markers. Internal inverse-log check: 12 rounded counts agree with printed log values within 0.004 log10.",
-      "source_next_action": "Human review; keep hypothetical human explicitly distinct from plotted points.",
+      "source_comparison": "caption transcription checked; drawn Marmoset disagrees with caption; human review pending",
+      "source_comparison_evidence": "Eleven caption pairs and the hypothetical human are transcribed. The eleven native panel diamonds were read separately. Marmoset x is about 4.06 in the artwork and 4.60 in the caption, while Cat is about 4.49 in both. Changing only Marmoset x to 4.06 gives slope 0.40329 and R² 0.82006 (published 0.4032 and 0.8197). Hofman 1985 Table I p. 30 reports 11.5 cm³ for Callithrix spec., equivalent to log10 4.06070 in mm³.",
+      "source_next_action": "Use 4.06 for Marmoset in analyses of the plotted relation. Preserve 4.60 in the caption transcription. Check Schlenska 1974 Table 2 for the original taxon",
       "replot_script": "Changizi__2001/Changizi__2001_Figure3_replot.R",
       "human_visual_signoff": "pending"
     },
@@ -7993,9 +8008,14 @@
           ]
         },
         "sample_size": {
-          "status": "not_indexed",
+          "status": "documentation_reference",
           "fields": [],
-          "documentation": [],
+          "documentation": [
+            {
+              "path": "Heffner_Heffner_1985/Heffner_Heffner_1985_Figure3.README.md",
+              "line": 31
+            }
+          ],
           "dictionary_entries": [],
           "reference_files": [],
           "declaration": "",
@@ -8156,6 +8176,10 @@
           ],
           "documentation": [
             {
+              "path": "Heffner_Heffner_1985/Heffner_Heffner_1985_Figure6.README.md",
+              "line": 31
+            },
+            {
               "path": "Heffner_Heffner_1985/Heffner_Heffner_1985_Figure6.R",
               "line": 24
             }
@@ -8169,6 +8193,10 @@
           "status": "documentation_reference",
           "fields": [],
           "documentation": [
+            {
+              "path": "Heffner_Heffner_1985/Heffner_Heffner_1985_Figure6.README.md",
+              "line": 31
+            },
             {
               "path": "Heffner_Heffner_1985/Heffner_Heffner_1985_Figure6.R",
               "line": 25
@@ -12003,18 +12031,28 @@
           "declaration_evidence": []
         },
         "source_coordinates": {
-          "status": "source_specific_scope",
+          "status": "documentation_reference",
           "fields": [],
-          "documentation": [],
+          "documentation": [
+            {
+              "path": "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft.README.md",
+              "line": 33
+            }
+          ],
           "dictionary_entries": [],
           "reference_files": [],
           "declaration": "",
           "declaration_evidence": []
         },
         "calibration": {
-          "status": "source_specific_scope",
+          "status": "documentation_reference",
           "fields": [],
-          "documentation": [],
+          "documentation": [
+            {
+              "path": "HerculanoHouzel_etal_2013/HerculanoHouzel_etal_2013_Figure2TopLeft.README.md",
+              "line": 33
+            }
+          ],
           "dictionary_entries": [],
           "reference_files": [],
           "declaration": "",
@@ -16455,7 +16493,12 @@
         "source_coordinates": {
           "status": "documentation_reference",
           "fields": [],
-          "documentation": [],
+          "documentation": [
+            {
+              "path": "Koay_etal_1998_a/Koay_etal_1998_a_Figure6.README.md",
+              "line": 111
+            }
+          ],
           "dictionary_entries": [],
           "reference_files": [
             "Koay_etal_1998_a/reference_tables/Koay_etal_1998_a_Figure6_native_center_audit.csv"

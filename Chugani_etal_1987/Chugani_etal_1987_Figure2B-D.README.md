@@ -290,3 +290,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 # panel C calibration: y-axis col 637 = age 0; x-axis row 2987 = 0 umol/min/100 g; y-axis top row 2191 = 72; 66.863 px/year (fit on 15 1-year ticks); points resolved 83 within90 cohort cells.
 # panel D calibration: y-axis col 633 = age 0; x-axis row 1154 = 0 umol/min/100 g; y-axis top row 356 = 72; 67.123 px/year (fit on 19 1-year ticks); points resolved 49 within 60 cohort slots.
 ```
+
+## Replot comparison for Figure2B-D on 2026-12-02
+
+Matched the source panels’ open axes, horizontal y tick labels and letter headings. The distinct adult glyphs retain the extraction’s group position. Run `Rscript --vanilla 'Chugani_etal_1987/Chugani_etal_1987_Figure2B-D_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 6–7.

@@ -28,3 +28,7 @@ The analysis CSV/TSV uses the shared figure-matrix conventions. The source-nativ
 Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
 Commands: `Rscript --vanilla Baldoni_etal_2025/Baldoni_etal_2025_Figure2.R`; `Rscript --vanilla Baldoni_etal_2025/Baldoni_etal_2025_Figure2_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure2 on 2026-12-02
+
+Total cells and neurons each occupy a three-column block in source region order, with seasonal observations shown as circles and posterior means and intervals in the region colour. Run `Rscript --vanilla 'Baldoni_etal_2025/Baldoni_etal_2025_Figure2_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 6.

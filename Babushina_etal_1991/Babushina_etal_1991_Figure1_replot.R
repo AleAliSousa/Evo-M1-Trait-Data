@@ -25,9 +25,9 @@ local({
   d <- figure_read_csv(file.path(folder, paste0(item_name, ".csv")))
 
   png(file.path(folder, paste0(item_name, "_replot.png")),
-      width = 1300, height = 850, res = 140)
+      width = 1300, height = 700, res = 140)
   on.exit(dev.off())
-  par(mar = c(5, 5, 5, 1))
+  par(bty = 'l', las = 1, mar = c(5, 5, 5, 1))
   # The table already holds log10(kHz): do not log-transform it again.
   plot(d$lg_f_kHz_as_plotted, d$threshold_as_plotted, pch = 16,
        xlim = c(-0.6, 2.1), ylim = c(-50, 50), xaxt = "n", yaxt = "n",

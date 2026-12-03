@@ -11,7 +11,8 @@
     "source_review_path": "Burkart_etal_2014/Burkart_etal_2014.pdf",
     "source_pdf_page": 3,
     "source_shape_review": "Assistant source/replot comparison: unchanged panels/series, scales and shape; prior source/extraction limits and omissions retained.",
-    "omissions_and_metadata_note": "Reclassified the trailing snapshot caption as context. The replot omits source regression lines; close labels can overlap."
+    "omissions_and_metadata_note": "Reclassified the trailing snapshot caption as context. The replot omits source regression lines; close labels can overlap.",
+    "sha256_after_format_review_2026_12_02": "d4a13bd6f68fe326a2d3f3f48460667c7f4ffd1b0a59bf83a389d50280ebb651"
   },
   {
     "item": "Heffner_etal_2003_Figure5",
@@ -25,7 +26,8 @@
     "source_review_path": "Heffner_etal_2003/Heffner_etal_2003.pdf",
     "source_pdf_page": 7,
     "source_shape_review": "Assistant source/replot comparison: unchanged panels/series, scales and shape; prior source/extraction limits and omissions retained.",
-    "omissions_and_metadata_note": "Aligned native center names to source_x_px/source_y_px and refreshed superseded extraction counts in the dictionary. Printed regression and source text labels remain omitted from the simple replot; anonymous glyphs remain anonymous."
+    "omissions_and_metadata_note": "Aligned native center names to source_x_px/source_y_px and refreshed superseded extraction counts in the dictionary. Printed regression and source text labels remain omitted from the simple replot; anonymous glyphs remain anonymous.",
+    "sha256_after_format_review_2026_12_02": "1c8abe58346bc5f54fff5a246bd4cf319e0348369581429a86b2333d64356c16"
   },
   {
     "item": "Jacobs_etal_1990_Figure1",
@@ -39,7 +41,8 @@
     "source_review_path": "Jacobs_etal_1990/Jacobs_etal_1990.pdf",
     "source_pdf_page": 3,
     "source_shape_review": "Assistant source/replot comparison: unchanged panels/series, scales and shape; prior source/extraction limits and omissions retained.",
-    "omissions_and_metadata_note": "Reclassified the trailing snapshot caption as context. All four species-by-measure panels, male/female order and SE bars remain present."
+    "omissions_and_metadata_note": "Reclassified the trailing snapshot caption as context. All four species-by-measure panels, male/female order and SE bars remain present.",
+    "sha256_after_format_review_2026_12_02": "84f502d511aa65fd2b302f379e6ed3e6f371e9703b2c8aa0f6ae2bdb399ca478"
   },
   {
     "item": "Kaskan_etal_2005_Figure3",
@@ -53,7 +56,8 @@
     "source_review_path": "Kaskan_etal_2005/Kaskan-2005-Peripheral variability and central.pdf",
     "source_pdf_page": 5,
     "source_shape_review": "Assistant source/replot comparison: unchanged panels/series, scales and shape; prior source/extraction limits and omissions retained.",
-    "omissions_and_metadata_note": "Aligned PDF center names to source_x_pt/source_y_pt and refreshed superseded capture descriptions. The replot retains source symbol classes and both panels; regression lines and text arrows remain omitted."
+    "omissions_and_metadata_note": "Aligned PDF center names to source_x_pt/source_y_pt and refreshed superseded capture descriptions. The replot retains source symbol classes and both panels; regression lines and text arrows remain omitted.",
+    "sha256_after_format_review_2026_12_02": "769133fa46b79f8595df770201dda5f2422b793f1ce97ffc8f6a17be6276b98b"
   },
   {
     "item": "Koay_etal_1998_a_Figure6",
@@ -67,7 +71,8 @@
     "source_review_path": "Koay_etal_1998_a/koay_etal_1998.pdf",
     "source_pdf_page": 9,
     "source_shape_review": "Assistant source/replot comparison: unchanged panels/series, scales and shape; prior source/extraction limits and omissions retained.",
-    "omissions_and_metadata_note": "Marked the Figure-7-only beluga roster row as caption context, retaining its blank Figure 6 values and blank value_origin. Updated the obsolete point-13 recovery description. The source regression is omitted from the replot."
+    "omissions_and_metadata_note": "Marked the Figure-7-only beluga roster row as caption context, retaining its blank Figure 6 values and blank value_origin. Updated the obsolete point-13 recovery description. The source regression is omitted from the replot.",
+    "sha256_after_format_review_2026_12_02": "ec6202886f7c2f1ebbc28702d78e10ee6853e3204ee062b6bcab0b8750e487d0"
   },
   {
     "item": "Kuzawa_etal_2014_FigureS1bc",
@@ -82,7 +87,8 @@
     "source_pdf_page": null,
     "source_shape_review": "Assistant source/replot comparison: unchanged panels/series, scales and shape; prior source/extraction limits and omissions retained.",
     "omissions_and_metadata_note": "Aligned native center names to source_x_px/source_y_px. Only the reference replot ran; extraction was not rerun. Both source panels and adult reference lines remain present; the source fitted curves are omitted and patient identities remain unresolved.",
-    "additional_source_review_path": "Kuzawa_etal_2014/S1-002.png"
+    "additional_source_review_path": "Kuzawa_etal_2014/S1-002.png",
+    "sha256_after_format_review_2026_12_02": "961090ad3abd8578527fa9100492fbaf3ad2ab845ba6517b335219100e8801cd"
   },
   {
     "item": "Sheridan_etal_2012_Figure1",
@@ -96,7 +102,8 @@
     "source_review_path": "Sheridan_etal_2012/Sheridan-2012-Variation in neural development.pdf",
     "source_pdf_page": 2,
     "source_shape_review": "Assistant source/replot comparison: unchanged panels/series, scales and shape; prior source/extraction limits and omissions retained.",
-    "omissions_and_metadata_note": "Aligned the error-bar metadata field to errorbar_type; its literal ±1 SEM meaning is unchanged. Source significance brackets and model coefficients remain omitted from the replot."
+    "omissions_and_metadata_note": "Aligned the error-bar metadata field to errorbar_type; its literal ±1 SEM meaning is unchanged. Source significance brackets and model coefficients remain omitted from the replot.",
+    "sha256_after_format_review_2026_12_02": "2fed1ea39fd14ae4a45d35e34e6100aa8cd4e68594c647d023c34078ba89f06b"
   },
   {
     "item": "Sheridan_etal_2012_Figure2",
@@ -110,7 +117,8 @@
     "source_review_path": "Sheridan_etal_2012/Sheridan-2012-Variation in neural development.pdf",
     "source_pdf_page": 3,
     "source_shape_review": "Assistant source/replot comparison: unchanged panels/series, scales and shape; prior source/extraction limits and omissions retained.",
-    "omissions_and_metadata_note": "Aligned the error-bar metadata field to errorbar_type; its literal ±1 SEM meaning is unchanged. Source significance brackets and model coefficients remain omitted from the replot."
+    "omissions_and_metadata_note": "Aligned the error-bar metadata field to errorbar_type; its literal ±1 SEM meaning is unchanged. Source significance brackets and model coefficients remain omitted from the replot.",
+    "sha256_after_format_review_2026_12_02": "6eff091de1779e10ea5b564f3958e989e702ba166baef0bed4a3667cd1aae00d"
   },
   {
     "item": "Wu_etal_2000_Figure21",
@@ -124,6 +132,7 @@
     "source_review_path": "Wu_etal_2000/reference_tables/Wu_etal_2000_Figure21_native_source.png",
     "source_pdf_page": null,
     "source_shape_review": "Assistant source/replot comparison: unchanged panels/series, scales and shape; prior source/extraction limits and omissions retained.",
-    "omissions_and_metadata_note": "Reclassified the trailing snapshot note as context. Source area/series order and uncapped SEM stems remain present; hatching is simplified and neighboring Figure 22 is omitted. Approximate M1 endpoints retain their documented reading limits."
+    "omissions_and_metadata_note": "Reclassified the trailing snapshot note as context. Source area/series order and uncapped SEM stems remain present; hatching is simplified and neighboring Figure 22 is omitted. Approximate M1 endpoints retain their documented reading limits.",
+    "sha256_after_format_review_2026_12_02": "d3274172f29904c692c90d50efccc168dc60fb773aa0186290508efa9c0f2741"
   }
 ]

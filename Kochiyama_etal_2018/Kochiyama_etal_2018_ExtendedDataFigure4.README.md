@@ -55,3 +55,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 ```text
 Extended Data Figure 4: relative volumes among NT/EH/MH assuming within-NT/EH variation equals MH's (4x1185 individual-brain reconstruction). MH=1.0. Means close to Figure 3; SDs much larger. Figure-digitized estimates (+/-0.02).
 ```
+
+## Replot comparison for ExtendedDataFigure4 on 2026-12-02
+
+Matched panel tick orientation and exact cropped volume scales, preserving each panel’s own 1.0 reference and extracted upper SD endpoints. Run `Rscript --vanilla 'Kochiyama_etal_2018/Kochiyama_etal_2018_ExtendedDataFigure4_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 5.

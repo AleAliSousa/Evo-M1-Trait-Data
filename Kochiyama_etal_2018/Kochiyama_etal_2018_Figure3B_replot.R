@@ -16,7 +16,7 @@ item <- 'Kochiyama_etal_2018_Figure3B'
 d <- figure_read_csv(file.path(folder, paste0(item, '.csv')), check.names = FALSE)
 regions <- unique(d$Region_code)
 png(file.path(folder, paste0(item, '_replot.png')), width = 1100, height = 680, res = 150)
-par(mfrow = c(1, 2), mar = c(5, 4, 2, 1))
+par(yaxs = "i", las = 1, mfrow = c(1, 2), mar = c(5, 4, 2, 1))
 for (region in regions) {
   x <- d[d$Region_code == region, ]
   groups <- c('NT', 'EH', 'MH')
@@ -25,11 +25,13 @@ for (region in regions) {
   top <- if (region == 'Ce A') 6.8 else 65
   plot(NA, xlim = c(0.4, 6.6), ylim = c(baseline, top), xaxt = 'n',
        xlab = 'Group and hemisphere', ylab = 'Volume (cc)', main = region)
-  axis(1, at = 1:6, labels = paste(x$Group_printed, substr(x$Hemisphere, 1, 1)),
-       las = 2, cex.axis = 0.75)
-  rect(1:6 - 0.34, baseline, 1:6 + 0.34, x$Volume_cc,
+  at <- c(.85, 1.55, 3.15, 3.85, 5.45, 6.15)
+  axis(1, at = c(1.2, 3.5, 5.8), labels = groups)
+  rect(at - 0.34, baseline, at + 0.34, x$Volume_cc,
        col = rep(c('gray65', 'black'), 3), border = NA)
-  arrows(1:6, x$Volume_cc, 1:6, x$Upper_1SD_cc,
+  text(at, baseline + .03*(top-baseline), substr(x$Hemisphere, 1, 1),
+       col=rep(c("black","white"),3), cex=.75)
+  arrows(at, x$Volume_cc, at, x$Upper_1SD_cc,
          angle = 90, code = 2, length = 0.035)
 }
 dev.off()

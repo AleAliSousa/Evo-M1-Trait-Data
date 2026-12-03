@@ -36,10 +36,10 @@ adult_symbols <- function(z) {
   }
 }
 png(file.path(folder, paste0(item, '_replot.png')), width = 1150, height = 750, res = 150)
-par(mar = c(5, 5, 2, 1))
+par(bty = 'l', las = 1, mar = c(5, 5, 2, 1))
 plot(NA, xlim = c(0, 18), ylim = c(0, 72), xaxt = 'n',
      xlab = 'Age (years; adult group at right)',
-     ylab = 'lCMRGlc (µmol/min/100 g)', main = 'Figure 2A')
+     ylab = 'lCMRGlc (µmol/min/100 g)', main = 'A')
 axis(1, at = c(seq(0, 16, 2), 17.3), labels = c(seq(0, 16, 2), 'Adult'))
 for (s in names(symbols)) {
   j <- d$plot_symbol == s & d$subject_slot != 'Adult'

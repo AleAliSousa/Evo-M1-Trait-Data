@@ -28,6 +28,10 @@ axis(2, las = 1)
 axis(1, at = c(0, .5, 1, 1.7, 2.3, 2.9, 3.5, 4.2, 4.8, 5.4, 6),
      labels = c('NB', '0.5', '1', '5', '10', '15', '20', '40', '60', '80', '100'))
 mtext('Age (years; broken source abscissa)', side = 1, line = 3)
-abline(v = c(1.35, 3.85), col = 'grey80', lty = 3)
-box()
+# Breaks mark changes in age scale on the baseline alone.
+break_x <- c(1.35, 3.85)
+bottom <- par("usr")[3]
+h <- diff(par("usr")[3:4]) * 0.015
+segments(break_x - .025, bottom - h, break_x + .025, bottom + h, xpd = NA)
+
 dev.off()

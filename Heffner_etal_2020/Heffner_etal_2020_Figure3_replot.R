@@ -16,9 +16,15 @@ png(file.path(dir, 'Heffner_etal_2020_Figure3_replot.png'), width = 1300, height
 shapes <- c(circle=21,square=22,triangle=24,diamond=23,star=8)
 bg <- c(black='black',grey='grey70',white='white')[d$source_marker_fill]
 plot(d$functional_interaural_distance_us,d$high_freq_hearing_limit_60dB_kHz,
-     log='xy',pch=shapes[d$source_marker_shape],bg=bg,cex=.9,
+     log='xy',type='n',bty='l',las=1,
      xlim=c(35,4000),ylim=c(4.5,200),xlab='Functional interaural distance (microseconds)',
      ylab='High-frequency hearing limit at 60 dB SPL (kHz)',main='Heffner et al. 2020, Fig. 3')
-legend('topright',legend=c('circle','bat','subterranean','rabbit','aquatic'),
+# Equation printed in Fig. 3 (p. 548); evaluate on its original µs and kHz scales.
+xx <- c(40, 4000)
+lines(xx, 10^(2.67 - 0.412 * log10(xx)), col='grey65', lwd=2.5)
+mtext(expression(log[10](y) == 2.67 - 0.412*log[10](x)), side=3, line=.2, cex=.8)
+points(d$functional_interaural_distance_us, d$high_freq_hearing_limit_60dB_kHz,
+       pch=shapes[d$source_marker_shape], bg=bg, cex=.9)
+legend('topright',legend=c('other mammal','bat','subterranean','rabbit','aquatic'),
        pch=c(21,22,23,8,24),pt.bg='white',bty='n',cex=.7)
 dev.off()

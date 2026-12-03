@@ -57,3 +57,7 @@ Reclassified the trailing snapshot caption as context. The replot omits source r
 Scientific values, units, source row order and existing identity/quality caveats are unchanged. The metadata index in `_keys/figure_metadata.json` records the analysis row unit and evidence locations; item-field dictionaries describe every analysis column.
 
 Commands from the repository root: `Rscript --vanilla Burkart_etal_2014/Burkart_etal_2014_Figure1.R`; `Rscript --vanilla Burkart_etal_2014/Burkart_etal_2014_Figure1_replot.R`. The saved replot PNG is byte-identical to the pre-metadata version. Assistant inspection against the preserved source confirmed the same panels, series, axis scales, relative shape and available uncertainty. This is a metadata/shape check; human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure1 on 2026-12-02
+
+Restored the solid nonhuman and dotted human-inclusive regression strokes, exact axis bounds, italic species names and leaders for close neighbours. Both strokes are approximate readings from the artwork. Run `Rscript --vanilla 'Burkart_etal_2014/Burkart_etal_2014_Figure1_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 3. [Reference-line readings](reference_tables/Burkart_etal_2014_Figure1_reference_lines.csv) give the stroke endpoints and axis ticks in full-page pixels from `pdftoppm -scale-to 1500` with the origin at the upper left. These readings describe the printed line. The item CSV supplies the observations.

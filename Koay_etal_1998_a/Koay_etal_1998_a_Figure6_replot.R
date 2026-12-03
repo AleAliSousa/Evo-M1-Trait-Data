@@ -22,7 +22,7 @@ symbol <- c(filled_circle = 16, open_circle_bat = 1,
             filled_triangle_subterranean = 17, open_triangle_marine = 2)
 png(file.path(folder, paste0(item, "_replot.png")), width = 1200, height = 900,
     res = 150)
-par(mar = c(5, 5, 3, 2))
+par(bty = 'l', las = 1, xaxs = 'i', yaxs = 'i', mar = c(5, 5, 3, 2))
 plot(x[keep], y[keep], type = "n", log = "xy", xlim = c(35, 4000),
      ylim = c(5, 160), xaxt = "n", yaxt = "n",
      xlab = "Functional interaural distance (µs)",
@@ -30,6 +30,10 @@ plot(x[keep], y[keep], type = "n", log = "xy", xlim = c(35, 4000),
      main = "Koay et al. 1998a — Figure 6 extracted points")
 axis(1, at = c(40, 50, 80, 100, 200, 300, 500, 1000, 2000, 4000))
 axis(2, at = c(5, 8, 10, 20, 40, 60, 80, 100, 160), las = 1)
+# Approximate published line read from the page; see pixel anchors beside the item.
+source(file.path(folder, "..", "_helpers", "figure_reference_lines.R"))
+draw_figure_reference_lines(file.path(folder, "reference_tables",
+                                      "Koay_etal_1998_a_Figure6_reference_lines.csv"))
 for (i in which(keep)) {
   points(x[i], y[i], pch = symbol[[d$marker[i]]], cex = 0.8)
   text(x[i], y[i], labels = d$figure_id[i], pos = 3, offset = 0.25, cex = 0.43)

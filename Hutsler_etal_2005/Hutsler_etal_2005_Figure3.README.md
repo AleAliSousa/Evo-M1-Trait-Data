@@ -34,3 +34,7 @@ Every former local cell and its row position reconstruct exactly through the exp
 13 documented legacy `NA` missing tokens are displayed as empty analysis cells. The original missing representations remain explicitly reversible; real zeros and source-snapshot missing symbols are retained.
 
 Commands: `Rscript --vanilla Hutsler_etal_2005/Hutsler_etal_2005_Figure3.R`; `Rscript --vanilla Hutsler_etal_2005/Hutsler_etal_2005_Figure3_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure3 on 2026-12-02
+
+Restored the stacked A/B layout and the distinct printed species order in B. V/VI and II/III use the item measurements. White shows the residual for I and IV together, with no separate estimate for either layer. Run `Rscript --vanilla 'Hutsler_etal_2005/Hutsler_etal_2005_Figure3_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 5.

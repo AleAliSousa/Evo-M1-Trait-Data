@@ -33,9 +33,12 @@ local({
   par(mar = c(5, 5, 5, 1))
   colours <- c("grey75", "grey55")
   barplot(heights, beside = FALSE, space = 0, col = colours,
-          border = "black", names.arg = d$month, ylim = c(0, 20),
+          border = "black", names.arg = substr(d$month, 1, 1), ylim = c(0, 20),
           yaxs = "i", yaxt = "n", ylab = "% of Activity", xlab = "Month",
           main = "Bartlett (2003), Figure 5 - replot from extracted CSV")
+  abline(h = seq(0, 20, 5), col = "grey82")
+  barplot(heights, space = 0, col = colours, border = "black", add = TRUE, axes = FALSE, axisnames = FALSE)
+  box()
   axis(2, at = seq(0, 20, 5), las = 1)
   legend("topright", legend = c("Play", "Groom"), fill = rev(colours), bty = "n")
   mtext("Digitized monthly activity budgets; February to January, as published.",

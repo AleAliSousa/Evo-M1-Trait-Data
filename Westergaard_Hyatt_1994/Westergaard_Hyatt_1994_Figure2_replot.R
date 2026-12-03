@@ -18,7 +18,9 @@ par(mar=c(10,6,3,1))
 v <- d$relative_duration_difference_score
 bp <- barplot(replace(v,is.na(v),0),names.arg=d$behavior_as_published,
               las=2,ylim=c(-40,40),ylab='Relative duration difference (percentage points)',
-              main='Bonobo mirror-on minus mirror-off: Figure 2',col='grey75',border='black')
+              space=0, main='Bonobo mirror-on minus mirror-off: Figure 2',col=c('black','black','grey55','grey40','white','grey20'),
+              density=c(NA,24,NA,18,NA,NA),border='black')
+box()
 abline(h=0,lwd=1.2)
 text(bp[!is.na(v)&d$significant_p_lt_0.05],v[!is.na(v)&d$significant_p_lt_0.05]+sign(v[!is.na(v)&d$significant_p_lt_0.05])*2,'*')
 text(bp[is.na(v)],2,'NA',cex=.75)

@@ -33,7 +33,7 @@ local({
   labels <- sub("Claustrum", "Claustrum area", labels)
 
   png(file.path(folder, paste0(item_name, "_replot.png")),
-      width = 2000, height = 1100, res = 140)
+      width = 2000, height = 970, res = 140)
   on.exit(dev.off())
   par(mar = c(12, 5, 5, 1))
   colours <- c("grey65", "black")
@@ -41,7 +41,7 @@ local({
           border = "black", names.arg = labels, las = 2, cex.names = 0.75,
           ylim = c(0, 45), yaxs = "i", yaxt = "n",
           ylab = expression("Mean volume (" * cm^3 * ")"),
-          main = "Barks et al. (2014), Figure 4A - absolute volumes, all subjects")
+          main = "Absolute volumes, all subjects")
   arrows(as.vector(mids), as.vector(heights), as.vector(mids), as.vector(upper),
          angle = 90, code = 2, length = 0.025, lwd = 1)
   axis(2, at = seq(0, 45, 5), las = 1)

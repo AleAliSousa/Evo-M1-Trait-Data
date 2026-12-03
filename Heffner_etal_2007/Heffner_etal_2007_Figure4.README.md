@@ -116,3 +116,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 ```text
 # Reviewed native906x444 contour-mask planimetry; source and editable traces in reference_tables; human signoff pending.
 ```
+
+## Replot comparison for Figure4 on 2026-12-02
+
+Restored the common and scientific names, four retinal orientations and direct density-zone labels on the two contour maps. Run `Rscript --vanilla 'Heffner_etal_2007/Heffner_etal_2007_Figure4_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 6.

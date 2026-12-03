@@ -22,7 +22,7 @@ symbol <- c(filled_circle = 16, open_circle_bat = 1,
             filled_triangle_subterranean = 17, open_triangle_marine = 2)
 png(file.path(folder, paste0(item, "_replot.png")), width = 1200, height = 900,
     res = 150)
-par(mar = c(5, 5, 3, 2))
+par(bty = 'l', las = 1, xaxs = 'i', yaxs = 'i', mar = c(5, 5, 3, 2))
 plot(x[keep], y[keep], type = "n", log = "xy", xlim = c(5, 150),
      ylim = c(0.01, 12), xaxt = "n", yaxt = "n",
      xlab = "High-frequency hearing limit at 60 dB SPL (kHz)",
@@ -30,6 +30,12 @@ plot(x[keep], y[keep], type = "n", log = "xy", xlim = c(5, 150),
      main = "Koay et al. 1998a — Figure 7 extracted points")
 axis(1, at = c(5, 8, 10, 20, 40, 80, 100, 120, 150))
 axis(2, at = c(0.01, 0.05, 0.1, 0.5, 1, 5, 10), las = 1)
+# Floor effect described in the Figure 7 caption, hearing at 60 Hz and below.
+rect(5, 0.01, 150, 0.060, col = "grey92", border = NA)
+# Approximate published line read from the page; see pixel anchors beside the item.
+source(file.path(folder, "..", "_helpers", "figure_reference_lines.R"))
+draw_figure_reference_lines(file.path(folder, "reference_tables",
+                                      "Koay_etal_1998_a_Figure7_reference_lines.csv"), lty=c(1, 2))
 for (i in which(keep)) {
   points(x[i], y[i], pch = symbol[[d$marker[i]]], cex = 0.8)
   text(x[i], y[i], labels = d$figure_id[i], pos = 3, offset = 0.25, cex = 0.43)

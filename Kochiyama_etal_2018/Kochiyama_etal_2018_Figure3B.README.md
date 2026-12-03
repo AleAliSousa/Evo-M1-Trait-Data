@@ -47,3 +47,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 ```text
 Figure 3(b): absolute cerebellar volumes (cc), Left/Right, digitized estimates.
 ```
+
+## Replot comparison for Figure3B on 2026-12-02
+
+Grouped the left and right bars within each NT, EH and MH pair and placed hemisphere letters on the bars as printed. Run `Rscript --vanilla 'Kochiyama_etal_2018/Kochiyama_etal_2018_Figure3B_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 4.

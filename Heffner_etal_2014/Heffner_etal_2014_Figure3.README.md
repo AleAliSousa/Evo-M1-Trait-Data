@@ -109,3 +109,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 # y ticks (px): [44.0, 107.0, 170.0, 234.0, 297.0, 362.0, 424.0, 487.0, 551.0] -> [80, 70, 60, 50, 40, 30, 20, 10, 0] dB SPL; x ticks (px): [123.0, 151.0, 230.0, 311.0, 392.0, 473.0, 554.0, 635.0, 716.0, 797.0, 880.0, 919.0, 961.0, 986.0]
 # 60-dB arrows at px columns [175, 966] -> [0.039, 33.632] kHz (text: 0.040 and 32.8 kHz)
 ```
+
+## Replot comparison for Figure3 on 2026-12-02
+
+Restored the frequency ticks and open-axis presentation of the printed audiogram. Individual A/B/C glyphs are centred on their measured coordinates. Run `Rscript --vanilla 'Heffner_etal_2014/Heffner_etal_2014_Figure3_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 6.

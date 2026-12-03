@@ -40,15 +40,15 @@
     }
   },
   "field_entries_indexed": 3239,
-  "common_metadata_topics_unindexed": 32,
+  "common_metadata_topics_unindexed": 30,
   "metadata_fields_with_empty_data_cells": 12,
   "empty_metadata_cells_preserved": 328,
-  "metadata_index_followups": 90,
+  "metadata_index_followups": 88,
   "source_specific_metadata_index_followups": 58,
   "followups_by_topic": {
     "panel_and_series": 20,
     "observation_level": 20,
-    "sample_size": 32,
+    "sample_size": 30,
     "measurement_units": 18
   },
   "replots_rerun_and_byte_identical": 9,
@@ -64,8 +64,10 @@
   },
   "existing_human_signoffs_pending_unchanged": 125,
   "unrelated_preexisting_files_changed_since_audit": [
+    "Changizi__2001/Changizi__2001_Figure3.README.md",
     "____TODO/build_figure_snapshot_audit_ledger.py",
     "____TODO/text_snapshot_audit_plan.md",
+    "Changizi__2001/Changizi__2001_Figure3.README 2.md",
     "____TODO/text_snapshot_audit_ledger.csv",
     "____TODO/text_snapshot_claim_matrix.csv",
     "____TODO/text_snapshot_output_diff.csv",

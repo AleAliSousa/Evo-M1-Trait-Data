@@ -63,3 +63,7 @@ Reclassified the trailing snapshot caption as context. All four species-by-measu
 Scientific values, units, source row order and existing identity/quality caveats are unchanged. The metadata index in `_keys/figure_metadata.json` records the analysis row unit and evidence locations; item-field dictionaries describe every analysis column.
 
 Commands from the repository root: `Rscript --vanilla Jacobs_etal_1990/Jacobs_etal_1990_Figure1.R`; `Rscript --vanilla Jacobs_etal_1990/Jacobs_etal_1990_Figure1_replot.R`. The saved replot PNG is byte-identical to the pre-metadata version. Assistant inspection against the preserved source confirmed the same panels, series, axis scales, relative shape and available uncertainty. This is a metadata/shape check; human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure1 on 2026-12-02
+
+Matched the tall boxed panels, A–D letters, source tick ranges and male–female series. Run `Rscript --vanilla 'Jacobs_etal_1990/Jacobs_etal_1990_Figure1_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 3.

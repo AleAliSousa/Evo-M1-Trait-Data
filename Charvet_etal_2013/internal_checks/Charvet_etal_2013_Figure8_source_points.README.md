@@ -36,3 +36,7 @@ Charvet points for lack of x values, as annotated on the PNG. The PNG was
 run and inspected against the published Figure 8 on 2026-11-24; it is an
 automated visual check, not human visual signoff. No source figure was
 digitized, smoothed or refitted.
+
+## Replot comparison for points on 2026-12-02
+
+Matched the wide plotting field and open axes of Figure 8. The legend identifies the two reconstructable series. Run `Rscript --vanilla 'Charvet_etal_2013/internal_checks/Charvet_etal_2013_Figure8_source_points_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 11.

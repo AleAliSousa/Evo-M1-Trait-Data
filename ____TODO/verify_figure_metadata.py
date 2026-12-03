@@ -9,6 +9,7 @@ import hashlib
 import io
 import json
 import re
+import subprocess
 from collections import Counter
 from pathlib import Path
 from figure_live_registry import FigureRegistry, historical_workbook_bytes
@@ -97,6 +98,13 @@ def verify(write=True):
                     if old[key] not in CURRENT_DESCRIPTIONS.get(schema['item'], {}):
                         expected = dict(old)
                         expected[key] = rename.get(old[key], old[key])
+                        # Figure 3 names brain volume; it uses proportionality to interpret grey-matter scaling.
+                        if schema['item'] == 'Changizi__2001_Figure3' and old[key] in ('log_brain_volume', 'brain_volume_mm3'):
+                            expected[desc] = {
+                                'log_brain_volume': 'log10 brain volume (mm3) as printed in the Fig. 3 caption',
+                                'brain_volume_mm3': 'brain volume (mm3) recovered from the caption log10 value',
+                            }[old[key]]
+                            expected['Structure'] = 'Brain'
                         assert expected == new, (p, old[key])
                     else:
                         allowed = {desc, next((k for k in ('notes', 'N.B.', 'Note') if k in new), None)}
@@ -138,7 +146,11 @@ def verify(write=True):
     comparison_fields = {'source_snapshot_comparison', 'comparison_evidence', 'replot_review',
                          'correction', 'output_comparison', 'next_action'}
     for old, current_row in zip(scientific_ledger(format_ledger), scientific_ledger(ledger)):
-        permitted = comparison_fields if old['item'] in reviewed_items else set()
+        permitted = set(comparison_fields) if old['item'] in reviewed_items else set()
+        if current_row['replot_script']:
+            permitted.add('replot_review')
+        if old['item'] == 'Changizi__2001_Figure3':
+            permitted.update({'source_snapshot_comparison', 'comparison_evidence', 'next_action'})
         assert {k for k in old if old[k] != current_row[k]} <= permitted, old['item']
     assert all('pending' in r['human_visual_signoff'].lower() for r in ledger)
     payload, audit, fields, gaps = build(write=False)
@@ -170,7 +182,11 @@ def verify(write=True):
     plots = json.loads((TODO/'figure_metadata_replot_checks.json').read_text())
     assert {r['item'] for r in plots} == {config['schemas'][p]['item'] for p in set(RENAMES)|set(ROLES)}
     for r in plots:
-        assert r['sha256_before'] == r['sha256_after'] == hashlib.sha256((ROOT/r['png']).read_bytes()).hexdigest(), r['item']
+        # Compare the metadata-only pass at its own revision and the revised live PNG separately.
+        revision = '433871a7cf6fad6a75315ebc7d952068afbfc841'
+        historical = subprocess.check_output(['git', 'show', revision + ':' + r['png']], cwd=ROOT)
+        assert r['sha256_before'] == r['sha256_after'] == hashlib.sha256(historical).hexdigest(), r['item']
+        assert r['sha256_after_format_review_2026_12_02'] == hashlib.sha256((ROOT/r['png']).read_bytes()).hexdigest(), r['item']
         assert r['human_visual_signoff'] == 'pending'
     # Diagnose known source-byte drift without restoring someone else's edit.
     native = ROOT/'BallesterosYáñez_etal_2006/reference_tables/BenavidesPiccione_etal_2006_bhj041supptab1.xls'

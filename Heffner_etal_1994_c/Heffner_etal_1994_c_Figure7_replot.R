@@ -12,7 +12,11 @@ args <- commandArgs(trailingOnly = FALSE)
 script <- sub('^--file=', '', grep('^--file=', args, value = TRUE)[1])
 dir <- dirname(normalizePath(script))
 d <- figure_read_csv(file.path(dir, 'Heffner_etal_1994_c_Figure7.csv'), stringsAsFactors = FALSE)
-png(file.path(dir, 'Heffner_etal_1994_c_Figure7_replot.png'), width = 1300, height = 820, res = 125)
-plot(d$interaural_distance_us,d$localization_threshold_deg,log='xy',pch=NA,xlab='Interaural distance (microseconds)',ylab='Localization threshold (degrees)',main='Heffner et al. 1994, Fig. 7 left panel')
+png(file.path(dir, 'Heffner_etal_1994_c_Figure7_replot.png'), width = 980, height = 780, res = 125)
+plot(d$interaural_distance_us,d$localization_threshold_deg,log='xy',bty='l',las=1,pch=NA,xlab='Interaural distance (microseconds)',ylab='Localization threshold (degrees)',main='Heffner et al. 1994, Fig. 7 left panel')
+# Approximate published line read from the page; see pixel anchors beside the item.
+source(file.path(dir, "..", "_helpers", "figure_reference_lines.R"))
+draw_figure_reference_lines(file.path(dir, "reference_tables",
+                                      "Heffner_etal_1994_c_Figure7_reference_lines.csv"))
 text(d$interaural_distance_us,d$localization_threshold_deg,labels=d$species_code_as_published,cex=.8)
 dev.off()

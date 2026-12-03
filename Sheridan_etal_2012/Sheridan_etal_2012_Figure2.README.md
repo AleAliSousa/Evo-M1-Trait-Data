@@ -45,3 +45,7 @@ Aligned the error-bar metadata field to errorbar_type; its literal ±1 SEM meani
 Scientific values, units, source row order and existing identity/quality caveats are unchanged. The metadata index in `_keys/figure_metadata.json` records the analysis row unit and evidence locations; item-field dictionaries describe every analysis column.
 
 Commands from the repository root: `Rscript --vanilla Sheridan_etal_2012/Sheridan_etal_2012_Figure2.R`; `Rscript --vanilla Sheridan_etal_2012/Sheridan_etal_2012_Figure2_replot.R`. The saved replot PNG is byte-identical to the pre-metadata version. Assistant inspection against the preserved source confirmed the same panels, series, axis scales, relative shape and available uncertainty. This is a metadata/shape check; human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure2 on 2026-12-02
+
+Restored the grey panel field and both printed group-comparison brackets. Whiskers still use the extracted SEM endpoints. Run `Rscript --vanilla 'Sheridan_etal_2012/Sheridan_etal_2012_Figure2_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 3.

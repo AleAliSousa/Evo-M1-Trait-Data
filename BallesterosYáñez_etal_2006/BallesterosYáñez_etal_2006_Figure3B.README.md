@@ -49,3 +49,7 @@ Every former local cell and its row position reconstruct exactly through the exp
 The public TSV was aligned with the unchanged local analysis values. Its earlier differences (number formatting, missing tokens, quote escaping or missing existing uncertainty columns) are logged in `____TODO/figure_format_public_parity_repairs.csv`; pre-format files are preserved in the audit captures.
 
 Commands: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3B.R`; `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3B_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure3B on 2026-12-02
+
+Restored the panel title, 20-µm tick spacing, black connecting strokes and the circular, diamond and grey square symbols. Run `Rscript --vanilla 'BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3B_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 4.

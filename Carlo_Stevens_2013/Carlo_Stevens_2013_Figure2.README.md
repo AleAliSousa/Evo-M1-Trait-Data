@@ -87,3 +87,7 @@ The constructed snapshot and analysis tables use the shared figure-matrix conven
 Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
 Commands: `Rscript --vanilla Carlo_Stevens_2013/Carlo_Stevens_2013_Figure2.R`; `Rscript --vanilla Carlo_Stevens_2013/Carlo_Stevens_2013_Figure2_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure2 on 2026-12-02
+
+The three caption equations use intercepts 121, 94 and 23 and slopes 18.8, −2.7 and 21.1 in plotted thousands. B also has a horizontal reference at the published mean of 94. The caption-based B regression sits slightly below the drawn dashed stroke. Run `Rscript --vanilla 'Carlo_Stevens_2013/Carlo_Stevens_2013_Figure2_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 2.

@@ -184,3 +184,11 @@ Every former local cell and its row position reconstruct exactly through the exp
 Commands: `Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig4A.R`; `Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig4A_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
 
 The same layout check also covers Figure 5A: `Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig5A.R`; `Rscript --vanilla Barks_etal_2014/Barks_etal_2014_Fig5A_replot.R`. Both ran, and Figure 5A replot pixels also remain identical to the pre-format version.
+
+## Replot comparison for Fig4A on 2026-12-02
+
+Matched the printed panel heading for all subjects and the wide proportions of the original. Run `Rscript --vanilla 'Barks_etal_2014/Barks_etal_2014_Fig4A_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 7.
+
+## Replot comparison for Fig5A on 2026-12-02
+
+Matched the printed adult-only heading and the wide proportions of the original. Run `Rscript --vanilla 'Barks_etal_2014/Barks_etal_2014_Fig5A_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 8.

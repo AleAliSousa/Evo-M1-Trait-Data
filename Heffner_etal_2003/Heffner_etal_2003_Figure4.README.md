@@ -106,3 +106,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 # y ticks [90, 80, 70, 60, 50, 40, 30, 20, 10, 0] dB SPL at px [14.5, 71.0, 125.0, 181.5, 235.0, 289.0, 346.0, 400.0, 453.5, 510.0]; linear-fit residuals (dB): [0.18, -0.11, 0.05, -0.24, 0.02, 0.18, -0.2, -0.03, 0.22, -0.07]
 # vertex frequencies are AS EXTRACTED, not snapped to nominal test frequencies.
 ```
+
+## Replot comparison for Figure4 on 2026-12-02
+
+Restored the frequency ticks and open-axis presentation of the printed audiogram. Run `Rscript --vanilla 'Heffner_etal_2003/Heffner_etal_2003_Figure4_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 5.

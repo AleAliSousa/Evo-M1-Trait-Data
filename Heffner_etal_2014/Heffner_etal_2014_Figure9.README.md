@@ -104,3 +104,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 # printed ticks [180, 100, 50, 20, 10, 5, 1] deg at px rows [171.5, 321.5, 501.0, 735.0, 914.5, 1093.5, 1506.5]; global log fit residuals (%): [-0.21, 0.26, -0.22, 0.44, -0.03, -0.31, 0.07]
 # detected scale ticks (left/right inner): [31.0, 146.0, 171.5, 321.5, 350.5, 379.5, 414.5, 453.5, 501.0, 558.5, 632.5, 735.0, 763.5, 792.5, 827.5, 866.0, 914.5, 940.0, 972.0, 1007.5, 1045.5, 1093.5, 1151.0, 1225.0, 1327.5, 1506.5, 1532.5] / [20.0, 29.0, 146.0, 171.5, 321.5, 350.5, 379.5, 415.0, 453.5, 501.0, 558.5, 632.5, 735.0, 763.5, 792.5, 827.5, 866.0, 914.5, 940.0, 972.0, 1007.5, 1045.5, 1093.5, 1151.0, 1225.0, 1327.5, 1507.0, 1532.5]
 ```
+
+## Replot comparison for Figure9 on 2026-12-02
+
+Restored the grey vertical degree scale, grouped printed labels and original leader offsets from the frozen label rows. Run `Rscript --vanilla 'Heffner_etal_2014/Heffner_etal_2014_Figure9_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 9.

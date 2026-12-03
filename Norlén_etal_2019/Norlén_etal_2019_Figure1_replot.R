@@ -17,8 +17,9 @@ png(file.path(folder,paste0(item,'_replot.png')),width=1100,height=1500,res=150)
 par(mfrow=c(3,2),mar=c(4,4,3,1))
 for (sugar in c('Sucrose','Fructose','Glucose','Maltose','Lactose')) {
   x <- d[d$sugar==sugar,]
-  plot(NA,NA,xlim=c(10,1000),ylim=c(40,100),log='x',
+  plot(NA,NA,xlim=c(10,1000),ylim=c(40,100),log='x', xaxt='n', xaxs='i', yaxs='i', las=1,
        xlab='Concentration (mM)',ylab=paste('Preference for',tolower(sugar),'(%)'),main=sugar)
+  axis(1, at=c(10,100,1000), labels=c(10,100,1000))
   abline(h=c(50,66.7),lty=3,col='gray50')
   for (symbol in c('circle','square','triangle')) {
     z <- x[x$series_symbol==symbol,]

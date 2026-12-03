@@ -39,8 +39,9 @@ for (panel in c("A", "B", "C")) {
   mids <- barplot(y, names.arg = names_arg, las = 2,
                   col = "black", border = "black", space = 0.25,
                   ylim = c(0, limits[panel]), ylab = units[panel],
-                  main = paste("Figure 31", panel), cex.names = 0.68,
+                  main = panel, cex.names = 0.68,
                   cex.lab = 0.8)
+  box()
   good <- !missing & !is.na(se)
   arrows(mids[good], y[good] - se[good], mids[good], y[good] + se[good],
          angle = 90, code = 3, length = 0.025, lwd = 1)

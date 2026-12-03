@@ -14,9 +14,18 @@ dir <- dirname(normalizePath(script))
 d <- figure_read_csv(file.path(dir, 'Koay_etal_1998_b_Figure8.csv'), stringsAsFactors = FALSE)
 png(file.path(dir, 'Koay_etal_1998_b_Figure8_replot.png'), width = 1300, height = 820, res = 125)
 x <- d$sound_localization_threshold_deg
-plot(NA,xlim=c(1,200),ylim=c(0,1),log='x',yaxt='n',xlab='Azimuthal localization threshold (degrees)',ylab='',main='Koay et al. 1998, Fig. 8')
-abline(h=.5)
-segments(x,.46,x,.54,col=ifelse(d$stimulus_over_100ms,'grey40','black'),lty=ifelse(d$stimulus_over_100ms,2,1))
-y <- ifelse(d$position_in_figure=='above',.67,.31)
-text(x,y,labels=d$label_as_printed,srt=90,adj=0,cex=.47,xpd=NA)
+par(mar=c(2,2,2,2))
+plot(NA, xlim=c(.7,250), ylim=c(0,1), log='x', axes=FALSE, xlab='', ylab='',
+     main='Azimuthal localization threshold')
+rect(.8, .47, 200, .53, col='grey89', border=NA)
+ticks <- c(1,2,5,10,20,50,100,180)
+text(ticks, .5, paste0(ticks, '°'), cex=.8)
+above <- d$position_in_figure == 'above'
+for (i in seq_along(x)) {
+  base <- if (above[i]) .53 else .47
+  tip <- if (above[i]) .59 else .41
+  segments(x[i], base, x[i], tip, lty=if (d$stimulus_over_100ms[i]) 2 else 1)
+  text(x[i], tip, d$label_as_printed[i], srt=48, adj=if (above[i]) 0 else 1,
+       cex=.71, xpd=NA)
+}
 dev.off()

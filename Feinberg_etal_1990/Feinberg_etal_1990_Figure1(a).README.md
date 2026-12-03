@@ -102,3 +102,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 # ordinate: label centres at rows [457.8, 610.5, 766.5, 921.5, 1077.5] -> [25, 20, 15, 10, 5] synapses mm^-3 x 10^8 (linear, max residual 0.039).
 # the panel plots 12 points (Table 2, N); 12 were individually resolved.
 ```
+
+## Replot comparison for Figure1(a) on 2026-12-02
+
+Matched the tall boxed panel, exact axis endpoints and top-right panel letter. The extracted open circles are shown without the gamma curve. Run `Rscript --vanilla 'Feinberg_etal_1990/Feinberg_etal_1990_Figure1(a)_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 4.

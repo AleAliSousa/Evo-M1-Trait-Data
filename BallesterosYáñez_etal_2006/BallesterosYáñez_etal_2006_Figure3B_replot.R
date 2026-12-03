@@ -16,16 +16,17 @@ d <- figure_read_csv(file.path(folder, paste0(item, ".csv")), check.names = FALS
 areas <- c("M2", "S2", "V2L/TeA")
 stopifnot(nrow(d) == 48)
 png(file.path(folder, paste0(item, "_replot.png")), width = 1450, height = 950, res = 150)
-par(mar = c(5, 6, 4, 2))
-plot(NA, xlim = c(10, 190), ylim = c(0, 25), xaxs = "i", yaxs = "i",
+par(bty = 'l', las = 1, mar = c(5, 6, 4, 2))
+plot(NA, xaxt = "n", xlim = c(5, 195), ylim = c(0, 25), xaxs = "i", yaxs = "i",
      xlab = "Distance from soma (micrometres)",
      ylab = "Spines per 10 micrometres",
-     main = "Ballesteros-Yanez et al. (2006), Figure 3B: spine density")
+     main = "B   Density of the spines")
+axis(1, at = seq(10, 190, 20))
 for (i in seq_along(areas)) {
   z <- d[d$area_as_published == areas[i], ]
   z <- z[order(z$distance_from_soma_um), ]
   lines(z$distance_from_soma_um, z$spines_per_10um_approx,
-        col = c("black", "grey35", "grey65")[i])
+        col = "black")
   points(z$distance_from_soma_um, z$spines_per_10um_approx,
          pch = c(16, 5, 15)[i], col = c("black", "grey35", "grey65")[i], cex = 1.1)
 }

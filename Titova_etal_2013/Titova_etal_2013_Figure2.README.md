@@ -33,3 +33,7 @@ The constructed snapshot and analysis tables use the shared figure-matrix conven
 Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
 Commands: `Rscript --vanilla Titova_etal_2013/Titova_etal_2013_Figure2.R`; `Rscript --vanilla Titova_etal_2013/Titova_etal_2013_Figure2_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure2 on 2026-12-02
+
+Restored the synthesis reference line and an open pooled diamond spanning its published CI. Study square area reflects the reported weight. Run `Rscript --vanilla 'Titova_etal_2013/Titova_etal_2013_Figure2_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 6.

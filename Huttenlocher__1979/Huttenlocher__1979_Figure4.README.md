@@ -120,3 +120,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 # abscissa (BROKEN, piecewise linear): NB=352.0 px; 0.5=428.0 px; 1=502.0 px; 2=652.0 px; 5=766.0 px; 10=956.0 px; Adult=1068.0 px; Aged (74-90)=1144.0 px
 # 14 markers resolved: {'open_circle': np.int64(10), 'filled_circle': np.int64(4)}
 ```
+
+## Replot comparison for Figure4 on 2026-12-02
+
+Replaced the full-height dotted dividers with small break marks on the age axis and matched the open frame. The source’s drawn developmental curve remains omitted. Run `Rscript --vanilla 'Huttenlocher__1979/Huttenlocher__1979_Figure4_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 6.

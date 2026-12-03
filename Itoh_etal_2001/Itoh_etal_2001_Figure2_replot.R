@@ -39,14 +39,24 @@ local({
       width = 2000, height = 1100, res = 140)
   on.exit(dev.off())
   par(mar = c(14, 5, 4, 1))
-  colours <- c("grey40", "white", "grey75")
-  x <- barplot(means, beside = TRUE, col = colours, border = "black",
+  colours <- c("grey65", "black", "black")
+  hatch <- c(NA, NA, 24)
+  wt <- d[d$genotype == "WT", ][match(regions, d$region_as_published[d$genotype == "WT"]), ]
+  starts <- c(TRUE, tail(wt$anatomical_group_as_published, -1) != head(wt$anatomical_group_as_published, -1))
+  gaps <- matrix(0, nrow = 3, ncol = length(regions))
+  gaps[1, ] <- ifelse(starts, 2.5, 0.55)
+  x <- barplot(means, beside = TRUE, col = colours, density = hatch, space = as.vector(gaps), border = "black",
                ylim = c(0, 1.2), names.arg = rep("", length(regions)),
-               ylab = "Local cerebral glucose utilization (umol/g/min)",
-               main = "Itoh et al. (2001), Figure 2 - replot from extracted CSV")
+               ylab = "Local cerebral glucose utilization (µmol/g/min)",
+               main = "")
   arrows(x, means, x, upper, angle = 90, code = 2, length = 0.025)
   text(colMeans(x), -0.025, regions, srt = 55, adj = 1, xpd = NA, cex = 0.85)
-  legend("topright", legend = groups, fill = colours, horiz = TRUE, bty = "n")
+  text(colMeans(x), apply(upper, 2, max) + .025,
+       labels = paste(wt$alpha_pct_as_printed, wt$significance_as_printed), srt = 90,
+       adj = 0, xpd = NA, cex = .65)
+  key <- c(1, 3, 2)
+  legend("topleft", legend = groups[key], fill = colours[key], density = hatch[key],
+         horiz = TRUE, bty = "n")
   mtext("Approximate digitized means; upper error endpoints retained, error type unspecified.",
         side = 3, line = 0.35, cex = 0.8)
 })

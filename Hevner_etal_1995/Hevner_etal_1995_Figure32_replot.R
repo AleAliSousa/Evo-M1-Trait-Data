@@ -26,5 +26,6 @@ mids <- barplot(d$mean[p], horiz = TRUE, names.arg = d$cell_type_as_printed[p],
                 xlab = "Optical density (arbitrary units)",
                 main = "Figure 32: neuronal cell types (S.E.M. bars)",
                 cex.names = 0.7)
+box()
 arrows(d$mean[p] - d$sem[p], mids, d$mean[p] + d$sem[p], mids,
        angle = 90, code = 3, length = 0.025, lwd = 1)

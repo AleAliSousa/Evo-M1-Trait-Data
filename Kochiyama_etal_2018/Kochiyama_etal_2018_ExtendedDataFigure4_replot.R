@@ -13,7 +13,7 @@ script <- sub('^--file=', '', grep('^--file=', args, value = TRUE)[1])
 dir <- dirname(normalizePath(script))
 d <- figure_read_csv(file.path(dir, 'Kochiyama_etal_2018_ExtendedDataFigure4.csv'), stringsAsFactors = FALSE)
 png(file.path(dir, 'Kochiyama_etal_2018_ExtendedDataFigure4_replot.png'), width = 1600, height = 1250, res = 150)
-par(mfrow = c(3, 5), mar = c(3, 3.5, 2, 0.5), oma = c(0, 2, 0, 0))
+par(las = 1, yaxs = 'i', xaxs = 'i', mfrow = c(3, 5), mar = c(3, 3.5, 2, 0.5), oma = c(0, 2, 0, 0))
 for (i in seq_len(nrow(d))) {
   vals <- as.numeric(d[i, c('NT_rel', 'EH_rel', 'MH_rel')])
   upper <- as.numeric(d[i, c('NT_upper_1SD_rel', 'EH_upper_1SD_rel', 'MH_upper_1SD_rel')])

@@ -135,3 +135,7 @@ Capture context formerly above the snapshot header is retained below and in the 
 # 29 species plotted; 13 located on 8 printed dots, 16 by their printed code.
 # the right panel (residuals after removing field of best vision) is NOT digitised.
 ```
+
+## Replot comparison for Figure7 on 2026-12-02
+
+Restored the first-order correlation stroke on the left-panel log axes. The partial-correlation panel is outside the extraction. Run `Rscript --vanilla 'Heffner_etal_1994_c/Heffner_etal_1994_c_Figure7_replot.R'` from the repository root for the adjacent PNG. Source comparison used PDF p. 8. [Reference-line readings](reference_tables/Heffner_etal_1994_c_Figure7_reference_lines.csv) give the stroke endpoints and axis ticks in full-page pixels from `pdftoppm -scale-to 1500` with the origin at the upper left. These readings describe the printed line. The item CSV supplies the observations.

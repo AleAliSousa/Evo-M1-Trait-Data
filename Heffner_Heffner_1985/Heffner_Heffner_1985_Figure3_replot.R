@@ -16,9 +16,20 @@ png(file.path(dir, 'Heffner_Heffner_1985_Figure3_replot.png'), width = 1300, hei
 d <- subset(d, is.finite(frequency_khz) & is.finite(value_db_spl))
 freq <- ifelse(grepl('digitised', d$frequency_basis),
                d$frequency_khz_digitised, d$frequency_khz)
-ss <- unique(d$series_as_printed)
-col <- setNames(c('black','steelblue4','firebrick3','grey55'), ss)
-plot(NA, xlim=range(freq), ylim=range(d$value_db_spl), log='x', xlab='Frequency (kHz)', ylab='Threshold / noise (dB SPL)', main='Heffner & Heffner 1985, Fig. 3')
-for (s in ss) {z <- d$series_as_printed==s; points(freq[z],d$value_db_spl[z],pch=if(s=='background noise (dots)') 20 else 16,col=col[s],cex=if(s=='background noise (dots)') .5 else .8)}
-legend('topright',legend=ss,col=col,pch=16,bty='n',cex=.8)
+plot(NA, xlim = c(0.013, 80), ylim = c(-20, 90), log = 'x', xaxt = 'n',
+     bty = 'l', las = 1, xlab = 'Frequency (kHz)', ylab = 'Intensity (dB re 20 µN/m²)',
+     main = 'Least Weasel')
+ticks <- 2^(-6:6)
+axis(1, at = ticks, labels = c(".016",".031",".062",".125",".250",".500","1","2","4","8","16","32","64"))
+for (s in unique(d$series_as_printed)) {
+  j <- which(d$series_as_printed == s)
+  j <- j[order(freq[j])]
+  if (s == 'mean (line)') {
+    lines(freq[j], d$value_db_spl[j], type = 'o', pch = 16, cex = 0.55)
+  } else if (s == 'background noise (dots)') {
+    points(freq[j], d$value_db_spl[j], pch = 16, cex = 0.45)
+  } else {
+    text(freq[j], d$value_db_spl[j], labels = s, cex = 0.8)
+  }
+}
 dev.off()

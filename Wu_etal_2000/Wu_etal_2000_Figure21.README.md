@@ -81,3 +81,7 @@ Reclassified the trailing snapshot note as context. Source area/series order and
 Scientific values, units, source row order and existing identity/quality caveats are unchanged. The metadata index in `_keys/figure_metadata.json` records the analysis row unit and evidence locations; item-field dictionaries describe every analysis column.
 
 Commands from the repository root: `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21.R`; `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21_replot.R`. The saved replot PNG is byte-identical to the pre-metadata version. Assistant inspection against the preserved source confirmed the same panels, series, axis scales, relative shape and available uncertainty. This is a metadata/shape check; human scientific/visual signoff remains pending.
+
+## Replot comparison for Figure21 on 2026-12-02
+
+Matched the horizontal anatomical labels, open axes and compact plot proportions. The source’s textured fills remain approximated in greyscale. Run `Rscript --vanilla 'Wu_etal_2000/Wu_etal_2000_Figure21_replot.R'` from the repository root for the adjacent PNG. Source comparison used the preserved native figure image.

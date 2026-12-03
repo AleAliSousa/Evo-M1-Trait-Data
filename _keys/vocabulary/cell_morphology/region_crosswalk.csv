@@ -10,11 +10,11 @@ Reference,region_printed,region,note
 *,Area10,PFC_area10,"Brodmann area 10 (frontopolar cortex), primates; never used for the frontal pole of species that lack area 10"
 *,Area11,PFC_area11,orbitofrontal area 11
 *,Area12,PFC_area12,orbitofrontal area 12
-*,gPFC,PFC_granular,granular prefrontal cortex (Elston 2006)
-*,Prefrontal,PFC,Elston 2001 regional label (area 10/12 material)
+*,gPFC,PFC_granular,granular prefrontal cortex (Elston 2006); values with footnote t are the Elston 2001 area-10 cells and are served as PFC_area10 (owner 3 December 2026)
+*,Prefrontal,PFC_area10,Elston 2001 regional label; its Methods: the anterior frontal lobe (Brodmann's area 10); owner 3 December 2026
 *,frontal cortex,frontal,Nguyen 2019 printed 'Frontal'
 *,Frontal,frontal,Nguyen 2019 printed label
-*,Occipital,occipital,Elston 2001 regional label (V1/V2 material)
+*,Occipital,V2,Elston 2001 regional label; its Methods: the second visual area (V2); owner 3 December 2026
 *,Temporal,temporal,Elston 2001 regional label (inferotemporal TE material)
 *,TE,temporal_TE,"inferotemporal cortex, cytoarchitectonic area TE"
 *,7a,parietal_7a,posterior parietal area 7a

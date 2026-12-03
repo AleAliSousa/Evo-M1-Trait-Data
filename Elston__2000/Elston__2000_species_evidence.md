@@ -58,5 +58,6 @@ are one data set, and the two papers that name the species both say *Macaca fasc
   marks the 2001 Macaque/Prefrontal BDFA and complexity rows as `dependency = Elston__2000_Figure2`
   (kept, `merge_default = TRUE`, since 2001 prints the SD the 2000 text lacks) — owner may prefer
   the reverse.
+- Since step 23b (3 December 2026; owner's rule (b) of that day: a later report that refers back to a well-documented original, the original counts), on the one route the area-10 cells of the three papers share the `PFC_area10_` labels: Elston 2000 serves the macaque field area (133,200 um2) and spine total (8766); Elston et al. 2001 Table 1 (13.3 x 10^4), its RESULTS text (8766) and Elston et al. 2006 Table 1 gPFC *Macaca* (133,000; 8766) are the same data (`__compiled/point_decisions.csv`). 2001's peak branching complexity (32.36) and maximum spine density (24) have no 2000 counterpart under the same label and are served from 2001; 2000's maximum branches at 75 um (32.35) keeps its own label.
 - Suggested copy of this note into `Elston__2000/Elston__2000_Figure2.README.md` (not done here;
   that is a paper folder, and this merge folder is the draft's only write target).

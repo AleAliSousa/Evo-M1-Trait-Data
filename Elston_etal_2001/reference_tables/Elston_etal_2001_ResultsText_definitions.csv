@@ -1,0 +1,12 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+Species,"species, in the words of Table 1 (Marmoset, Macaque, Human); the text prints humans / macaques / marmosets",,,info,,"Callithrix jacchus (marmoset), Macaca fascicularis (macaque), Homo sapiens",Elston_etal_2001_ResultsText,,RESULTS p. 3 of 5
+Region,"cortical region, in the words of Table 1 (Occipital, Temporal, Prefrontal); Methods: V2, area 21/TEa/ITr, Brodmann's area 10",,,info,,,Elston_etal_2001_ResultsText,"text prints PFC (humans, macaques), frontal lobe (marmosets), temporal lobe, occipital lobe",layer III pyramidal cells
+Total_spines_basal_arbor_avg_cell,"estimated number of spines in the basal dendritic arbor of the average layer III pyramidal cell (branching pattern x spine density, over the arbor)",Pyramidal_neuron_basal_dendritic_field,spine_count,mean,primary,,Elston_etal_2001_ResultsText,macaque prefrontal value = Elston 2000 (same 29 area-10 cells); all 9 re-printed in Elston et al. 2006 Table 1 (footnote t),"RESULTS, last paragraph; 6 of 9 also in the Figure 3 legend"
+species_as_printed,species word as printed in the sentence,,,info,,,Elston_etal_2001_ResultsText,,
+region_as_printed,region words as printed in the sentence,,,info,,,Elston_etal_2001_ResultsText,,
+value_printed,"value as printed, with its thousands comma",,,info,,,Elston_etal_2001_ResultsText,,
+also_in_figure3_legend,TRUE when the Figure 3 legend prints the same value,,,info,,,Elston_etal_2001_ResultsText,,
+text_row,row of the snapshot,,,info,,,Elston_etal_2001_ResultsText,,
+page,printed page,,,info,,,Elston_etal_2001_ResultsText,,
+location,where on the page,,,info,,,Elston_etal_2001_ResultsText,,
+passage_as_printed,the sentence that prints the value,,,info,,,Elston_etal_2001_ResultsText,,

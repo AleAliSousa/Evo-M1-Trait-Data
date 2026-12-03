@@ -89,14 +89,16 @@ M1_pyramidal_unspecified_soma_depth [golgi] (um),M1,not reported,pyramidal_unspe
 M1_pyramidal_unspecified_spine_count [golgi] (count),M1,not reported,pyramidal_unspecified,spine_count,count,golgi,Nguyen_etal_2019_Table2
 M1_pyramidal_unspecified_spine_density [golgi] (spines/um),M1,not reported,pyramidal_unspecified,spine_density,spines/um,golgi,Nguyen_etal_2019_Table2
 M1_pyramidal_unspecified_total_dendritic_length [golgi] (um),M1,not reported,pyramidal_unspecified,total_dendritic_length,um,golgi,Nguyen_etal_2019_Table2
-PFC_area10_pyramidal_L3_basal_dendritic_field_area [LYinj] (um2),PFC_area10,III,pyramidal_L3,basal_dendritic_field_area,um2,LYinj,Elston__2000_Figure2
+PFC_area10_pyramidal_L3_basal_dendritic_field_area [LYinj] (um2),PFC_area10,III,pyramidal_L3,basal_dendritic_field_area,um2,LYinj,Elston__2000_Figure2; Elston_etal_2001_Table1; Elston_etal_2006_Table1
 PFC_area10_pyramidal_L3_branches_at_75um [LYinj] (count),PFC_area10,III,pyramidal_L3,branches_at_75um,count,LYinj,Elston__2000_Figure2
 PFC_area10_pyramidal_L3_dendritic_segment_count [golgi] (count),PFC_area10,III,pyramidal_L3,dendritic_segment_count,count,golgi,Bianchi_etal_2012_Table2
 PFC_area10_pyramidal_L3_dendritic_tree_count [golgi] (count),PFC_area10,III,pyramidal_L3,dendritic_tree_count,count,golgi,Bianchi_etal_2012_Table2
+PFC_area10_pyramidal_L3_max_spine_density [LYinj] (spines/10um),PFC_area10,III,pyramidal_L3,max_spine_density,spines/10um,LYinj,Elston_etal_2001_Table1
 PFC_area10_pyramidal_L3_mean_segment_length [golgi] (um),PFC_area10,III,pyramidal_L3,mean_segment_length,um,golgi,Bianchi_etal_2012_Table2
+PFC_area10_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),PFC_area10,III,pyramidal_L3,peak_branching_complexity,intersections,LYinj,Elston_etal_2001_Table1
 PFC_area10_pyramidal_L3_soma_area [golgi] (um2),PFC_area10,III,pyramidal_L3,soma_area,um2,golgi,Bianchi_etal_2012_Table2
 PFC_area10_pyramidal_L3_soma_depth [golgi] (um),PFC_area10,III,pyramidal_L3,soma_depth,um,golgi,Bianchi_etal_2012_Table2
-PFC_area10_pyramidal_L3_spine_count [LYinj] (count),PFC_area10,III,pyramidal_L3,spine_count,count,LYinj,Elston__2000_Figure2
+PFC_area10_pyramidal_L3_spine_count [LYinj] (count),PFC_area10,III,pyramidal_L3,spine_count,count,LYinj,Elston__2000_Figure2; Elston_etal_2001_ResultsText; Elston_etal_2006_Table1
 PFC_area10_pyramidal_L3_spine_count [golgi] (count),PFC_area10,III,pyramidal_L3,spine_count,count,golgi,Bianchi_etal_2012_Table2
 PFC_area10_pyramidal_L3_spine_density [golgi] (spines/um),PFC_area10,III,pyramidal_L3,spine_density,spines/um,golgi,Bianchi_etal_2012_Table2
 PFC_area10_pyramidal_L3_total_dendritic_length [golgi] (um),PFC_area10,III,pyramidal_L3,total_dendritic_length,um,golgi,Bianchi_etal_2012_Table2
@@ -107,9 +109,6 @@ PFC_area12_pyramidal_L3_basal_dendritic_field_area [LYinj] (um2),PFC_area12,III,
 PFC_area12_pyramidal_L3_spine_count [LYinj] (count),PFC_area12,III,pyramidal_L3,spine_count,count,LYinj,Elston__2000_Figure2
 PFC_granular_pyramidal_L3_basal_dendritic_field_area [LYinj] (um2),PFC_granular,III,pyramidal_L3,basal_dendritic_field_area,um2,LYinj,Elston_etal_2006_Table1
 PFC_granular_pyramidal_L3_spine_count [LYinj] (count),PFC_granular,III,pyramidal_L3,spine_count,count,LYinj,Elston_etal_2006_Table1
-PFC_pyramidal_L3_basal_dendritic_field_area [LYinj] (um2),PFC,III,pyramidal_L3,basal_dendritic_field_area,um2,LYinj,Elston_etal_2001_Table1
-PFC_pyramidal_L3_max_spine_density [LYinj] (spines/10um),PFC,III,pyramidal_L3,max_spine_density,spines/10um,LYinj,Elston_etal_2001_Table1
-PFC_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),PFC,III,pyramidal_L3,peak_branching_complexity,intersections,LYinj,Elston_etal_2001_Table1
 S1_3b_pyramidal_L3_dendritic_segment_count [golgi] (count),S1_3b,III,pyramidal_L3,dendritic_segment_count,count,golgi,Bianchi_etal_2012_Table2
 S1_3b_pyramidal_L3_dendritic_tree_count [golgi] (count),S1_3b,III,pyramidal_L3,dendritic_tree_count,count,golgi,Bianchi_etal_2012_Table2
 S1_3b_pyramidal_L3_mean_segment_length [golgi] (um),S1_3b,III,pyramidal_L3,mean_segment_length,um,golgi,Bianchi_etal_2012_Table2
@@ -174,13 +173,15 @@ V1_pyramidal_unspecified_soma_depth [golgi] (um),V1,not reported,pyramidal_unspe
 V1_pyramidal_unspecified_spine_count [golgi] (count),V1,not reported,pyramidal_unspecified,spine_count,count,golgi,Nguyen_etal_2019_Table2
 V1_pyramidal_unspecified_spine_density [golgi] (spines/um),V1,not reported,pyramidal_unspecified,spine_density,spines/um,golgi,Nguyen_etal_2019_Table2
 V1_pyramidal_unspecified_total_dendritic_length [golgi] (um),V1,not reported,pyramidal_unspecified,total_dendritic_length,um,golgi,Nguyen_etal_2019_Table2
-V2_pyramidal_L3_basal_dendritic_field_area [LYinj] (um2),V2,III,pyramidal_L3,basal_dendritic_field_area,um2,LYinj,Elston_etal_2006_Table1
+V2_pyramidal_L3_basal_dendritic_field_area [LYinj] (um2),V2,III,pyramidal_L3,basal_dendritic_field_area,um2,LYinj,Elston_etal_2001_Table1; Elston_etal_2006_Table1
 V2_pyramidal_L3_dendritic_segment_count [golgi] (count),V2,III,pyramidal_L3,dendritic_segment_count,count,golgi,Bianchi_etal_2012_Table2
 V2_pyramidal_L3_dendritic_tree_count [golgi] (count),V2,III,pyramidal_L3,dendritic_tree_count,count,golgi,Bianchi_etal_2012_Table2
+V2_pyramidal_L3_max_spine_density [LYinj] (spines/10um),V2,III,pyramidal_L3,max_spine_density,spines/10um,LYinj,Elston_etal_2001_Table1
 V2_pyramidal_L3_mean_segment_length [golgi] (um),V2,III,pyramidal_L3,mean_segment_length,um,golgi,Bianchi_etal_2012_Table2
+V2_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),V2,III,pyramidal_L3,peak_branching_complexity,intersections,LYinj,Elston_etal_2001_Table1
 V2_pyramidal_L3_soma_area [golgi] (um2),V2,III,pyramidal_L3,soma_area,um2,golgi,Bianchi_etal_2012_Table2
 V2_pyramidal_L3_soma_depth [golgi] (um),V2,III,pyramidal_L3,soma_depth,um,golgi,Bianchi_etal_2012_Table2
-V2_pyramidal_L3_spine_count [LYinj] (count),V2,III,pyramidal_L3,spine_count,count,LYinj,Elston_etal_2006_Table1
+V2_pyramidal_L3_spine_count [LYinj] (count),V2,III,pyramidal_L3,spine_count,count,LYinj,Elston_etal_2001_ResultsText; Elston_etal_2006_Table1
 V2_pyramidal_L3_spine_count [golgi] (count),V2,III,pyramidal_L3,spine_count,count,golgi,Bianchi_etal_2012_Table2
 V2_pyramidal_L3_spine_density [golgi] (spines/um),V2,III,pyramidal_L3,spine_density,spines/um,golgi,Bianchi_etal_2012_Table2
 V2_pyramidal_L3_total_dendritic_length [golgi] (um),V2,III,pyramidal_L3,total_dendritic_length,um,golgi,Bianchi_etal_2012_Table2
@@ -255,9 +256,6 @@ frontal_pyramidal_unspecified_spine_density [golgi] (spines/um),frontal,not repo
 frontal_pyramidal_unspecified_total_dendritic_length [golgi] (um),frontal,not reported,pyramidal_unspecified,total_dendritic_length,um,golgi,Nguyen_etal_2019_Table2
 occipital_pole_fork_cell_fork_pct [nissl_count] (percent),occipital_pole,V,fork_cell,fork_pct,percent,nissl_count,Raghanti_etal_2015_Table1
 occipital_pole_ven_ven_pct [nissl_count] (percent),occipital_pole,V,ven,ven_pct,percent,nissl_count,Raghanti_etal_2015_Table1
-occipital_pyramidal_L3_basal_dendritic_field_area [LYinj] (um2),occipital,III,pyramidal_L3,basal_dendritic_field_area,um2,LYinj,Elston_etal_2001_Table1
-occipital_pyramidal_L3_max_spine_density [LYinj] (spines/10um),occipital,III,pyramidal_L3,max_spine_density,spines/10um,LYinj,Elston_etal_2001_Table1
-occipital_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),occipital,III,pyramidal_L3,peak_branching_complexity,intersections,LYinj,Elston_etal_2001_Table1
 parietal_7a_pyramidal_L3_spine_count [LYinj] (count),parietal_7a,III,pyramidal_L3,spine_count,count,LYinj,Elston__2000_Figure2
 pooled_multiregion_pyramidal_unspecified_soma_area [golgi] (um2),pooled_multiregion,not reported,pyramidal_unspecified,soma_area,um2,golgi,Jacobs_etal_2015_Table4
 pooled_multiregion_pyramidal_unspecified_soma_depth [golgi] (um),pooled_multiregion,not reported,pyramidal_unspecified,soma_depth,um,golgi,Jacobs_etal_2015_Table4
@@ -265,6 +263,7 @@ temporal_TE_pyramidal_L3_spine_count [LYinj] (count),temporal_TE,III,pyramidal_L
 temporal_pyramidal_L3_basal_dendritic_field_area [LYinj] (um2),temporal,III,pyramidal_L3,basal_dendritic_field_area,um2,LYinj,Elston_etal_2001_Table1
 temporal_pyramidal_L3_max_spine_density [LYinj] (spines/10um),temporal,III,pyramidal_L3,max_spine_density,spines/10um,LYinj,Elston_etal_2001_Table1
 temporal_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),temporal,III,pyramidal_L3,peak_branching_complexity,intersections,LYinj,Elston_etal_2001_Table1
+temporal_pyramidal_L3_spine_count [LYinj] (count),temporal,III,pyramidal_L3,spine_count,count,LYinj,Elston_etal_2001_ResultsText
 thal_LGN_magnocellular_thalamic_relay_soma_volume [nissl_perikaryal] (um3),thal_LGN_magnocellular,not applicable,thalamic_relay,soma_volume,um3,nissl_perikaryal,Armstrong__1979_Tables1-9
 thal_LGN_parvocellular_thalamic_relay_soma_volume [nissl_perikaryal] (um3),thal_LGN_parvocellular,not applicable,thalamic_relay,soma_volume,um3,nissl_perikaryal,Armstrong__1979_Tables1-9
 thal_MGN_parvocellular_thalamic_relay_soma_volume [nissl_perikaryal] (um3),thal_MGN_parvocellular,not applicable,thalamic_relay,soma_volume,um3,nissl_perikaryal,Armstrong__1979_Tables1-9

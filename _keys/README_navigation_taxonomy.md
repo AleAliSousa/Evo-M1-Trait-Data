@@ -91,6 +91,25 @@ taxid. Non-NCBI evidence stays explicitly non-NCBI in `Order_basis`. Existing
 resolved classifications are not silently replaced merely because a later
 database uses a different order circumscription.
 
+## Mammals in the Evo-M1 app (3 December 2026)
+
+The Evo-M1 app shows mammals only (owner's decision of 3 December 2026); the
+compiled table and TraitExplorer keep every animal. A species is shown when its
+Order here is an order of Class Mammalia in `order_class.csv`, which
+`python3 _tools/build_order_class.py` writes from PBDB (every record of the
+name, synonyms included), then the GBIF backbone. Order names are not unique
+across classes (PBDB also holds an insect "Proboscidea"), so where a name has
+more than one class, or one of them is Mammalia, the families filed under that
+order are looked up too and recorded in `Families_checked`; the order takes a
+class only when they agree. Run it after the key is rebuilt; it looks up only
+orders it has not recorded (`--refresh` looks up all). Labels with no order are
+left out of the app with the other non-mammals; `_checks/shiny_species_regression.R`
+lists them in `_checks/shiny_taxonomy_unresolved.csv`.
+
+PBDB writes `NO_ORDER_SPECIFIED` where it ranks no order. That is not an Order:
+`_tools/update_order_fallbacks.py` no longer accepts it (it had given
+*Plesiorycteropus madagascariensis* the order "NO ORDER SPECIFIED").
+
 ## Provider references
 
 - [MDD scope and current release](https://www.mammaldiversity.org/),

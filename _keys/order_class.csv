@@ -1,0 +1,207 @@
+Order,Class,Phylum,Authority,Matched_name,Families_checked,Source,Checked_on
+Accipitriformes,Aves,Chordata,PBDB,Accipitriformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Accipitriformes&show=class,2026-12-03
+Acipenseriformes,Osteichthyes,Chordata,PBDB,Acipenseriformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Acipenseriformes&show=class,2026-12-03
+Actinophryida,Raphidophyceae,Ochrophyta,GBIF,Actinophryida,,https://api.gbif.org/v1/species/match?name=Actinophryida&rank=ORDER&strict=true,2026-12-03
+Afrosoricida,Mammalia,Chordata,PBDB,Afrosoricida,2 of 2 families: Chrysochloridae=Mammalia; Tenrecidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Afrosoricida&show=class,2026-12-03
+Allogromiida,,,not found in PBDB or GBIF,,,,2026-12-03
+Amblypygi,Arachnida,Arthropoda,PBDB,Amblypygi,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Amblypygi&show=class,2026-12-03
+Amiiformes,Osteichthyes,Chordata,PBDB,Amiiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Amiiformes&show=class,2026-12-03
+Amoebida,Lobosa,Amoebozoa,GBIF,Amoebida,,https://api.gbif.org/v1/species/match?name=Amoebida&rank=ORDER&strict=true,2026-12-03
+Amphipoda,Malacostraca,Arthropoda,PBDB,Amphipoda,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Amphipoda&show=class,2026-12-03
+Anguilliformes,Osteichthyes,Chordata,PBDB,Anguilliformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Anguilliformes&show=class,2026-12-03
+Anseriformes,Aves,Chordata,PBDB,Anseriformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Anseriformes&show=class,2026-12-03
+Anura,Amphibia,Chordata,PBDB,Anura,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Anura&show=class,2026-12-03
+Aphragmophora,Sagittoidea,Chaetognatha,GBIF,Aphragmophora,,https://api.gbif.org/v1/species/match?name=Aphragmophora&rank=ORDER&strict=true,2026-12-03
+Apodiformes,Aves,Chordata,PBDB,Apodiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Apodiformes&show=class,2026-12-03
+Apterygiformes,Aves,Chordata,PBDB,Apterygiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Apterygiformes&show=class,2026-12-03
+Araneae,Arachnida,Arthropoda,PBDB,Araneae,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Araneae&show=class,2026-12-03
+Arcellinida,Lobosa,Amoebozoa,GBIF,Arcellinida,,https://api.gbif.org/v1/species/match?name=Arcellinida&rank=ORDER&strict=true,2026-12-03
+Artiodactyla,Mammalia,Chordata,PBDB,Artiodactyla,22 of 22 families: Antilocapridae=Mammalia; Balaenidae=Mammalia; Balaenopteridae=Mammalia; Bovidae=Mammalia; Camelidae=Mammalia; Cervidae=Mammalia; Delphinidae=Mammalia; Eschrichtiidae=Mammalia; Giraffidae=Mammalia; Hippopotamidae=Mammalia; Iniidae=Mammalia; Lipotidae=Mammalia; Monodontidae=Mammalia; Moschidae=Mammalia; Phocoenidae=Mammalia; Physeteridae=Mammalia; Platanistidae=Mammalia; Pontoporiidae=Mammalia; Suidae=Mammalia; Tayassuidae=Mammalia; Tragulidae=Mammalia; Ziphiidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Artiodactyla&show=class,2026-12-03
+Atheriniformes,Osteichthyes,Chordata,PBDB,Atheriniformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Atheriniformes&show=class,2026-12-03
+Beloniformes,Osteichthyes,Chordata,PBDB,Beloniformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Beloniformes&show=class,2026-12-03
+Beroida,Nuda,Ctenophora,GBIF,Beroida,,https://api.gbif.org/v1/species/match?name=Beroida&rank=ORDER&strict=true,2026-12-03
+Beryciformes,Osteichthyes,Chordata,PBDB,Beryciformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Beryciformes&show=class,2026-12-03
+Blattodea,Insecta,Arthropoda,PBDB,Blattodea,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Blattodea&show=class,2026-12-03
+Bucerotiformes,Aves,Chordata,PBDB,Bucerotiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Bucerotiformes&show=class,2026-12-03
+Calanoida,Hexanauplia,Arthropoda,PBDB,Calanoida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Calanoida&show=class,2026-12-03
+Caprimulgiformes,Aves,Chordata,PBDB,Caprimulgiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Caprimulgiformes&show=class,2026-12-03
+Carcharhiniformes,Chondrichthyes,Chordata,PBDB,Carcharhiniformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Carcharhiniformes&show=class,2026-12-03
+Carnivora,Mammalia,Chordata,PBDB,Carnivora,15 of 15 families: Ailuridae=Mammalia; Canidae=Mammalia; Eupleridae=Mammalia; Felidae=Mammalia; Herpestidae=Mammalia; Hyaenidae=Mammalia; Mephitidae=Mammalia; Mustelidae=Mammalia; Nandiniidae=Mammalia; Odobenidae=Mammalia; Otariidae=Mammalia; Phocidae=Mammalia; Procyonidae=Mammalia; Ursidae=Mammalia; Viverridae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Carnivora&show=class,2026-12-03
+Carybdeida,Cubozoa,Cnidaria,PBDB,Carybdeida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Carybdeida&show=class,2026-12-03
+Casuariiformes,Aves,Chordata,PBDB,Casuariiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Casuariiformes&show=class,2026-12-03
+Caudata,Amphibia,Chordata,PBDB,Caudata,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Caudata&show=class,2026-12-03
+Centrarchiformes,Osteichthyes,Chordata,PBDB,Centrarchiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Centrarchiformes&show=class,2026-12-03
+Cetacea,Mammalia,Chordata,PBDB,Cetacea,2 of 2 families: Delphinidae=Mammalia; Neobalaenidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Cetacea&show=class,2026-12-03
+Chaetocerotales,Bacillariophyceae,Ochrophyta,GBIF,Chaetocerotales,,https://api.gbif.org/v1/species/match?name=Chaetocerotales&rank=ORDER&strict=true,2026-12-03
+Characiformes,Osteichthyes,Chordata,PBDB,Characiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Characiformes&show=class,2026-12-03
+Charadriiformes,Aves,Chordata,PBDB,Charadriiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Charadriiformes&show=class,2026-12-03
+Chattonellales,Raphidophyceae,Ochrophyta,GBIF,Chattonellales,,https://api.gbif.org/v1/species/match?name=Chattonellales&rank=ORDER&strict=true,2026-12-03
+Chiroptera,Mammalia,Chordata,PBDB,Chiroptera,23 of 23 families: Craseonycteridae=Mammalia; Desmodontidae=Mammalia; Emballonuridae=Mammalia; Furipteridae=Mammalia; Hipposideridae=Mammalia; Megadermatidae=Mammalia; Miniopteridae=Mammalia; Molossidae=Mammalia; Mormoopidae=Mammalia; Mystacinidae=Mammalia; Myzopodidae=Mammalia; Natalidae=Mammalia; Noctilionidae=Mammalia; Nycteridae=Mammalia; Phyllostomatidae=Mammalia; Phyllostomidae=Mammalia; Pteropidae=Mammalia; Pteropodidae=Mammalia; Rhinolophidae=Mammalia; Rhinonycteridae=Mammalia; Rhinopomatidae=Mammalia; Thyropteridae=Mammalia; Vespertilionidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Chiroptera&show=class,2026-12-03
+Chlamydomonadales,Chlorophyceae,Chlorophyta,GBIF,Chlamydomonadales,,https://api.gbif.org/v1/species/match?name=Chlamydomonadales&rank=ORDER&strict=true,2026-12-03
+Chlorodendrales,Prasinophyceae,Chlorophyta,GBIF,Chlorodendrales,,https://api.gbif.org/v1/species/match?name=Chlorodendrales&rank=ORDER&strict=true,2026-12-03
+Chromulinales,Chrysophyceae,Ochrophyta,GBIF,Chromulinales,,https://api.gbif.org/v1/species/match?name=Chromulinales&rank=ORDER&strict=true,2026-12-03
+Cichliformes,Osteichthyes,Chordata,PBDB,Cichliformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Cichliformes&show=class,2026-12-03
+Ciconiiformes,Aves,Chordata,PBDB,Ciconiiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Ciconiiformes&show=class,2026-12-03
+Cingulata,Mammalia,Chordata,PBDB,Cingulata,4 of 4 families: Chlamyphoridae=Mammalia; Dasypodidae=Mammalia; Glyptodontidae=Mammalia; Pampatheriidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Cingulata&show=class,2026-12-03
+Clupeiformes,Osteichthyes,Chordata,PBDB,Clupeiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Clupeiformes&show=class,2026-12-03
+Coleoptera,Insecta,Arthropoda,PBDB,Coleoptera,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Coleoptera&show=class,2026-12-03
+Coliiformes,Aves,Chordata,PBDB,Coliiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Coliiformes&show=class,2026-12-03
+Colpodida,Colpodea,Ciliophora,GBIF,Colpodida,,https://api.gbif.org/v1/species/match?name=Colpodida&rank=ORDER&strict=true,2026-12-03
+Columbiformes,Aves,Chordata,PBDB,Columbiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Columbiformes&show=class,2026-12-03
+Copelata,,,not found in PBDB or GBIF,,,,2026-12-03
+Coraciiformes,Aves,Chordata,PBDB,Coraciiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Coraciiformes&show=class,2026-12-03
+Crocodylia,Reptilia,Chordata,PBDB,Crocodylia,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Crocodylia&show=class,2026-12-03
+Cryptomonadales,Cryptophyceae,Cryptophyta,GBIF,Cryptomonadales,,https://api.gbif.org/v1/species/match?name=Cryptomonadales&rank=ORDER&strict=true,2026-12-03
+Cuculiformes,Aves,Chordata,PBDB,Cuculiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Cuculiformes&show=class,2026-12-03
+Cumacea,Malacostraca,Arthropoda,PBDB,Cumacea,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Cumacea&show=class,2026-12-03
+Cyclopoida,Hexanauplia,Arthropoda,PBDB,Cyclopoida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Cyclopoida&show=class,2026-12-03
+Cydippida,Tentaculata,Ctenophora,GBIF,Cydippida,,https://api.gbif.org/v1/species/match?name=Cydippida&rank=ORDER&strict=true,2026-12-03
+Cypriniformes,Osteichthyes,Chordata,PBDB,Cypriniformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Cypriniformes&show=class,2026-12-03
+Cyprinodontiformes,Osteichthyes,Chordata,PBDB,Cyprinodontiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Cyprinodontiformes&show=class,2026-12-03
+Dasyuromorphia,Mammalia,Chordata,PBDB,Dasyuromorphia,3 of 3 families: Dasyuridae=Mammalia; Myrmecobiidae=Mammalia; Thylacinidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Dasyuromorphia&show=class,2026-12-03
+Decapoda,Malacostraca,Arthropoda,PBDB,Decapoda,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Decapoda&show=class,2026-12-03
+Dermoptera,Mammalia,Chordata,PBDB,Dermoptera,1 of 1 families: Cynocephalidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Dermoptera&show=class,2026-12-03
+Didelphimorphia,Mammalia,Chordata,PBDB,Didelphimorphia,1 of 1 families: Didelphidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Didelphimorphia&show=class,2026-12-03
+Dileptida,Litostomatea,Ciliophora,GBIF,Dileptida,,https://api.gbif.org/v1/species/match?name=Dileptida&rank=ORDER&strict=true,2026-12-03
+Diprotodontia,Mammalia,Chordata,PBDB,Diprotodontia,14 of 14 families: Acrobatidae=Mammalia; Burramyidae=Mammalia; Diprotodontidae=Mammalia; Hypsiprymnodontidae=Mammalia; Macropodidae=Mammalia; Palorchestidae=Mammalia; Petauridae=Mammalia; Phalangeridae=Mammalia; Phascolarctidae=Mammalia; Potoroidae=Mammalia; Pseudocheiridae=Mammalia; Tarsipedidae=Mammalia; Thylacoleonidae=Mammalia; Vombatidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Diprotodontia&show=class,2026-12-03
+Diptera,Insecta,Arthropoda,PBDB,Diptera,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Diptera&show=class,2026-12-03
+Ephippiformes,Osteichthyes,Chordata,PBDB,Ephippiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Ephippiformes&show=class,2026-12-03
+Esociformes,Osteichthyes,Chordata,PBDB,Esociformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Esociformes&show=class,2026-12-03
+Euamoebida,,,not found in PBDB or GBIF,,,,2026-12-03
+Eubodonida,Kinetoplastea,Euglenozoa,GBIF,Eubodonida,,https://api.gbif.org/v1/species/match?name=Eubodonida&rank=ORDER&strict=true,2026-12-03
+Euglenida,Euglenoidea,Euglenozoa,GBIF,Euglenida,,https://api.gbif.org/v1/species/match?name=Euglenida&rank=ORDER&strict=true,2026-12-03
+Eulipotyphla,Mammalia,Chordata,PBDB,Eulipotyphla,5 of 6 families: Erinaceidae=Mammalia; Nesophontidae=Mammalia; Solenodontidae=Mammalia; Soricidae=Mammalia; Talpidae=Mammalia; not resolved in PBDB: Erinnaceidae,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Eulipotyphla&show=class,2026-12-03
+Euphausiacea,Malacostraca,Arthropoda,PBDB,Euphausiacea,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Euphausiacea&show=class,2026-12-03
+Euplotida,Hypotrichea,Ciliophora,GBIF,Euplotida,,https://api.gbif.org/v1/species/match?name=Euplotida&rank=ORDER&strict=true,2026-12-03
+Falconiformes,Aves,Chordata,PBDB,Falconiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Falconiformes&show=class,2026-12-03
+Gadiformes,Osteichthyes,Chordata,PBDB,Gadiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Gadiformes&show=class,2026-12-03
+Galliformes,Reptilia,Chordata,PBDB,Galliformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Galliformes&show=class,2026-12-03
+Gasterosteiformes,Osteichthyes,Chordata,PBDB,Gasterosteiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Gasterosteiformes&show=class,2026-12-03
+Gaviiformes,Aves,Chordata,PBDB,Gaviiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Gaviiformes&show=class,2026-12-03
+Gonorynchiformes,Osteichthyes,Chordata,PBDB,Gonorynchiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Gonorynchiformes&show=class,2026-12-03
+Gonyaulacales,Dinophyceae,Dinozoa,PBDB,Gonyaulacales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Gonyaulacales&show=class,2026-12-03
+Gruiformes,Aves,Chordata,PBDB,Gruiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Gruiformes&show=class,2026-12-03
+Gymnodiniales,Dinophyceae,Myzozoa,GBIF,Gymnodiniales,,https://api.gbif.org/v1/species/match?name=Gymnodiniales&rank=ORDER&strict=true,2026-12-03
+Haplotaxida,Clitellata,Annelida,PBDB,Haplotaxida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Haplotaxida&show=class,2026-12-03
+Haptorida,Gymnostomatea,Ciliophora,GBIF,Haptorida,,https://api.gbif.org/v1/species/match?name=Haptorida&rank=ORDER&strict=true,2026-12-03
+Hemiptera,Insecta,Arthropoda,PBDB,Hemiptera,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Hemiptera&show=class,2026-12-03
+Heterodontiformes,Chondrichthyes,Chordata,PBDB,Heterodontiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Heterodontiformes&show=class,2026-12-03
+Heterotrichida,Heterotrichea,Ciliophora,GBIF,Heterotrichida,,https://api.gbif.org/v1/species/match?name=Heterotrichida&rank=ORDER&strict=true,2026-12-03
+Hymenoptera,Insecta,Arthropoda,PBDB,Hymenoptera,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Hymenoptera&show=class,2026-12-03
+Hymenostomatida,Oligohymenophorea,Ciliophora,GBIF,Hymenostomatida,,https://api.gbif.org/v1/species/match?name=Hymenostomatida&rank=ORDER&strict=true,2026-12-03
+Hyracoidea,Mammalia,Chordata,PBDB,Hyracoidea,1 of 1 families: Procaviidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Hyracoidea&show=class,2026-12-03
+Isochrysidales,Coccolithophyceae,Haptophyta,PBDB,Isochrysidales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Isochrysidales&show=class,2026-12-03
+Isopoda,Malacostraca,Arthropoda,PBDB,Isopoda,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Isopoda&show=class,2026-12-03
+Istiophoriformes,Osteichthyes,Chordata,PBDB,Istiophoriformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Istiophoriformes&show=class,2026-12-03
+Ixodida,Arachnida,Arthropoda,PBDB,Ixodida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Ixodida&show=class,2026-12-03
+Lagomorpha,Mammalia,Chordata,PBDB,Lagomorpha,2 of 3 families: Leporidae=Mammalia; Ochotonidae=Mammalia; not resolved in PBDB: Prolagidae,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Lagomorpha&show=class,2026-12-03
+Lamniformes,Chondrichthyes,Chordata,PBDB,Lamniformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Lamniformes&show=class,2026-12-03
+Lepidogalaxiiformes,Osteichthyes,Chordata,PBDB,Lepidogalaxiiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Lepidogalaxiiformes&show=class,2026-12-03
+Lepidoptera,Insecta,Arthropoda,PBDB,Lepidoptera,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Lepidoptera&show=class,2026-12-03
+Leptocylindrales,Bacillariophyceae,Ochrophyta,PBDB,Leptocylindrales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Leptocylindrales&show=class,2026-12-03
+Limnomedusae,Hydrozoa,Cnidaria,PBDB,Limnomedusae,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Limnomedusae&show=class,2026-12-03
+Lithodesmiales,Bacillariophyceae,Ochrophyta,PBDB,Lithodesmiales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Lithodesmiales&show=class,2026-12-03
+Lobata,Tentaculata,Ctenophora,GBIF,Lobata,,https://api.gbif.org/v1/species/match?name=Lobata&rank=ORDER&strict=true,2026-12-03
+Lophiiformes,Osteichthyes,Chordata,PBDB,Lophiiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Lophiiformes&show=class,2026-12-03
+Macroscelidea,Mammalia,Chordata,PBDB,Macroscelidea,1 of 1 families: Macroscelididae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Macroscelidea&show=class,2026-12-03
+Mantodea,Insecta,Arthropoda,PBDB,Mantodea,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Mantodea&show=class,2026-12-03
+Mesostigmata,Arachnida,Arthropoda,PBDB,Mesostigmata,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Mesostigmata&show=class,2026-12-03
+Microbiotheria,Mammalia,Chordata,PBDB,Microbiotheria,1 of 1 families: Microbiotheriidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Microbiotheria&show=class,2026-12-03
+Miliolida,Tubothalamea,Foraminifera,PBDB,Miliolida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Miliolida&show=class,2026-12-03
+Monotremata,Mammalia,Chordata,PBDB,Monotremata,2 of 2 families: Ornithorhynchidae=Mammalia; Tachyglossidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Monotremata&show=class,2026-12-03
+Mugiliformes,Osteichthyes,Chordata,PBDB,Mugiliformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Mugiliformes&show=class,2026-12-03
+Myctophiformes,Osteichthyes,Chordata,PBDB,Myctophiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Myctophiformes&show=class,2026-12-03
+Myliobatiformes,Chondrichthyes,Chordata,PBDB,Myliobatiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Myliobatiformes&show=class,2026-12-03
+Mysida,Malacostraca,Arthropoda,PBDB,Mysida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Mysida&show=class,2026-12-03
+Natomonadida,Peranemea,Euglenozoa,GBIF,Natomonadida,,https://api.gbif.org/v1/species/match?name=Natomonadida&rank=ORDER&strict=true,2026-12-03
+Naviculales,Bacillariophyceae,Ochrophyta,PBDB,Naviculales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Naviculales&show=class,2026-12-03
+Notoryctemorphia,Mammalia,Chordata,PBDB,Notoryctemorphia,1 of 1 families: Notoryctidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Notoryctemorphia&show=class,2026-12-03
+Notoungulata,Mammalia,Chordata,PBDB,Notoungulata,1 of 1 families: Toxodontidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Notoungulata&show=class,2026-12-03
+Octopoda,Cephalopoda,Mollusca,PBDB,Octopoda,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Octopoda&show=class,2026-12-03
+Odonata,Insecta,Arthropoda,PBDB,Odonata,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Odonata&show=class,2026-12-03
+Orectolobiformes,Chondrichthyes,Chordata,PBDB,Orectolobiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Orectolobiformes&show=class,2026-12-03
+Orthoptera,Insecta,Arthropoda,PBDB,Orthoptera,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Orthoptera&show=class,2026-12-03
+Osmeriformes,Osteichthyes,Chordata,PBDB,Osmeriformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Osmeriformes&show=class,2026-12-03
+Osteoglossiformes,Osteichthyes,Chordata,PBDB,Osteoglossiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Osteoglossiformes&show=class,2026-12-03
+Otidiformes,Aves,Chordata,PBDB,Otidiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Otidiformes&show=class,2026-12-03
+Oxytrichida,Hypotrichea,Ciliophora,GBIF,Oxytrichida,,https://api.gbif.org/v1/species/match?name=Oxytrichida&rank=ORDER&strict=true,2026-12-03
+Panameriungulata,Mammalia,Chordata,PBDB,Panameriungulata,2 of 2 families: Macraucheniidae=Mammalia; Proterotheriidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Panameriungulata&show=class,2026-12-03
+Passeriformes,Aves,Chordata,PBDB,Passeriformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Passeriformes&show=class,2026-12-03
+Paucituberculata,Mammalia,Chordata,PBDB,Paucituberculata,1 of 1 families: Caenolestidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Paucituberculata&show=class,2026-12-03
+Pavlovales,Pavlovophyceae,Haptophyta,GBIF,Pavlovales,,https://api.gbif.org/v1/species/match?name=Pavlovales&rank=ORDER&strict=true,2026-12-03
+Pectinida,Bivalvia,Mollusca,PBDB,Pectinida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Pectinida&show=class,2026-12-03
+Pelecaniformes,Aves,Chordata,PBDB,Pelecaniformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Pelecaniformes&show=class,2026-12-03
+Peniculida,Oligohymenophorea,Ciliophora,GBIF,Peniculida,,https://api.gbif.org/v1/species/match?name=Peniculida&rank=ORDER&strict=true,2026-12-03
+Peramelemorphia,Mammalia,Chordata,PBDB,Peramelemorphia,3 of 3 families: Chaeropodidae=Mammalia; Peramelidae=Mammalia; Thylacomyidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Peramelemorphia&show=class,2026-12-03
+Perciformes,Osteichthyes,Chordata,PBDB,Perciformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Perciformes&show=class,2026-12-03
+Peridiniales,Dinophyceae,Dinozoa,PBDB,Peridiniales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Peridiniales&show=class,2026-12-03
+Perissodactyla,Mammalia,Chordata,PBDB,Perissodactyla,3 of 3 families: Equidae=Mammalia; Rhinocerotidae=Mammalia; Tapiridae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Perissodactyla&show=class,2026-12-03
+Peritrichida,Oligohymenophorea,Ciliophora,GBIF,Peritrichida,,https://api.gbif.org/v1/species/match?name=Peritrichida&rank=ORDER&strict=true,2026-12-03
+Petromyzontiformes,Petromyzontida,Chordata,PBDB,Petromyzontiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Petromyzontiformes&show=class,2026-12-03
+Phaeocystales,Coccolithophyceae,Haptophyta,PBDB,Phaeocystales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Phaeocystales&show=class,2026-12-03
+Phaethontiformes,Aves,Chordata,PBDB,Phaethontiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Phaethontiformes&show=class,2026-12-03
+Phasmatodea,Insecta,Arthropoda,PBDB,Phasmatodea,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Phasmatodea&show=class,2026-12-03
+Philasterida,Oligohymenophorea,Ciliophora,GBIF,Philasterida,,https://api.gbif.org/v1/species/match?name=Philasterida&rank=ORDER&strict=true,2026-12-03
+Phoenicopteriformes,Aves,Chordata,PBDB,Phoenicopteriformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Phoenicopteriformes&show=class,2026-12-03
+Pholidota,Mammalia,Chordata,PBDB,Pholidota,1 of 1 families: Manidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Pholidota&show=class,2026-12-03
+Phyllodocida,Polychaeta,Annelida,PBDB,Phyllodocida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Phyllodocida&show=class,2026-12-03
+Piciformes,Aves,Chordata,PBDB,Piciformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Piciformes&show=class,2026-12-03
+Pilosa,Mammalia,Chordata,PBDB,Pilosa,8 of 8 families: Bradypodidae=Mammalia; Cyclopedidae=Mammalia; Megalonychidae=Mammalia; Megatheriidae=Mammalia; Mylodontidae=Mammalia; Myrmecophagidae=Mammalia; Nothrotheriidae=Mammalia; Scelidotheriidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Pilosa&show=class,2026-12-03
+Pleuronectiformes,Osteichthyes,Chordata,PBDB,Pleuronectiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Pleuronectiformes&show=class,2026-12-03
+Podicipediformes,Aves,Chordata,PBDB,Podicipediformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Podicipediformes&show=class,2026-12-03
+Porphyridiales,Porphyridiophyceae,Rhodophyta,PBDB,Porphyridiales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Porphyridiales&show=class,2026-12-03
+Primates,Mammalia,Chordata,PBDB,Primates,30 of 30 families: Adapidae=Mammalia; Aotidae=Mammalia; Atelidae=Mammalia; Callitrichidae=Mammalia; Carpolestidae=Mammalia; Cebidae=Mammalia; Cercopithecidae=Mammalia; Cheirogaleidae=Mammalia; Daubentoniidae=Mammalia; Galagidae=Mammalia; Hominidae=Mammalia; Hylobatidae=Mammalia; Indriidae=Mammalia; Lemuridae=Mammalia; Lepilemuridae=Mammalia; Lorisidae=Mammalia; Microchoeridae=Mammalia; Micromomyidae=Mammalia; Microsyopidae=Mammalia; Notharctidae=Mammalia; Oligopithecidae=Mammalia; Omomyidae=Mammalia; Palaeopropithecidae=Mammalia; Parapithecidae=Mammalia; Paromomyidae=Mammalia; Pitheciidae=Mammalia; Plesiadapidae=Mammalia; Pliopithecidae=Mammalia; Proconsulidae=Mammalia; Tarsiidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Primates&show=class,2026-12-03
+Proboscidea,Mammalia,Chordata,PBDB (name also in: Insecta),Proboscidea,5 of 5 families: Elephantidae=Mammalia; Gomphotheriidae=Mammalia; Mammutidae=Mammalia; Moeritheriidae=Mammalia; Stegodontidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Proboscidea&show=class,2026-12-03
+Procellariiformes,Aves,Chordata,PBDB,Procellariiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Procellariiformes&show=class,2026-12-03
+Prorocentrales,Dinophyceae,Myzozoa,GBIF,Prorocentrales,,https://api.gbif.org/v1/species/match?name=Prorocentrales&rank=ORDER&strict=true,2026-12-03
+Prorodontida,Gymnostomatea,Ciliophora,GBIF,Prorodontida,,https://api.gbif.org/v1/species/match?name=Prorodontida&rank=ORDER&strict=true,2026-12-03
+Prostomatida,Prostomatea,Ciliophora,GBIF,Prostomatida,,https://api.gbif.org/v1/species/match?name=Prostomatida&rank=ORDER&strict=true,2026-12-03
+Protostomatida,,,not found in PBDB or GBIF,,,,2026-12-03
+Pseudoscourfieldiales,Prasinophyceae,Chlorophyta,GBIF,Pseudoscourfieldiales,,https://api.gbif.org/v1/species/match?name=Pseudoscourfieldiales&rank=ORDER&strict=true,2026-12-03
+Psittaciformes,Aves,Chordata,PBDB,Psittaciformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Psittaciformes&show=class,2026-12-03
+Psocodea,Insecta,Arthropoda,PBDB,Psocodea,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Psocodea&show=class,2026-12-03
+Pteropoda,Gastropoda,Mollusca,PBDB,Pteropoda,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Pteropoda&show=class,2026-12-03
+Pyrosomatida,Thaliacea,Chordata,GBIF,Pyrosomatida,,https://api.gbif.org/v1/species/match?name=Pyrosomatida&rank=ORDER&strict=true,2026-12-03
+Rajiformes,Chondrichthyes,Chordata,PBDB,Rajiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Rajiformes&show=class,2026-12-03
+Rhinobatiformes,Chondrichthyes,Chordata,PBDB,Rhinobatiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Rhinobatiformes&show=class,2026-12-03
+Rhinopristiformes,Chondrichthyes,Chordata,PBDB,Rhinopristiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Rhinopristiformes&show=class,2026-12-03
+Rhynchocephalia,Reptilia,Chordata,PBDB,Rhynchocephalia,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Rhynchocephalia&show=class,2026-12-03
+Rodentia,Mammalia,Chordata,PBDB,Rodentia,35 of 36 families: Abrocomidae=Mammalia; Anomaluridae=Mammalia; Aplodontiidae=Mammalia; Bathyergidae=Mammalia; Calomyscidae=Mammalia; Capromyidae=Mammalia; Castoridae=Mammalia; Caviidae=Mammalia; Chinchillidae=Mammalia; Cricetidae=Mammalia; Ctenodactylidae=Mammalia; Ctenomyidae=Mammalia; Cuniculidae=Mammalia; Dasyproctidae=Mammalia; Dinomyidae=Mammalia; Dipodidae=Mammalia; Echimyidae=Mammalia; Erethizontidae=Mammalia; Geomyidae=Mammalia; Gliridae=Mammalia; Heptaxodontidae=Mammalia; Heteromyidae=Mammalia; Hydrochaeridae=Mammalia; Hystricidae=Mammalia; Laonastidae=Mammalia; Muridae=Mammalia; Myocastoridae=Mammalia; Nesomyidae=Mammalia; Octodontidae=Mammalia; Pedetidae=Mammalia; Petromuridae=Mammalia; Platacanthomyidae=Mammalia; Sciuridae=Mammalia; Spalacidae=Mammalia; Thryonomyidae=Mammalia; not resolved in PBDB: Heteromyodae,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Rodentia&show=class,2026-12-03
+Rotaliida,Globothalamea,Foraminifera,PBDB,Rotaliida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Rotaliida&show=class,2026-12-03
+Sabellida,Polychaeta,Annelida,GBIF,Sabellida,,https://api.gbif.org/v1/species/match?name=Sabellida&rank=ORDER&strict=true,2026-12-03
+Salmoniformes,Osteichthyes,Chordata,PBDB,Salmoniformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Salmoniformes&show=class,2026-12-03
+Salpida,Thaliacea,Chordata,PBDB,Salpida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Salpida&show=class,2026-12-03
+Sarcoptiformes,Arachnida,Arthropoda,PBDB,Sarcoptiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Sarcoptiformes&show=class,2026-12-03
+Scandentia,Mammalia,Chordata,PBDB,Scandentia,2 of 2 families: Ptilocercidae=Mammalia; Tupaiidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Scandentia&show=class,2026-12-03
+Scolopendromorpha,Chilopoda,Arthropoda,PBDB,Scolopendromorpha,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Scolopendromorpha&show=class,2026-12-03
+Scombriformes,Osteichthyes,Chordata,PBDB,Scombriformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Scombriformes&show=class,2026-12-03
+Scorpaeniformes,Osteichthyes,Chordata,PBDB,Scorpaeniformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Scorpaeniformes&show=class,2026-12-03
+Semaeostomeae,Scyphozoa,Cnidaria,PBDB,Semaeostomeae,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Semaeostomeae&show=class,2026-12-03
+Sepiida,Cephalopoda,Mollusca,PBDB,Sepiida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Sepiida&show=class,2026-12-03
+Siluriformes,Osteichthyes,Chordata,PBDB,Siluriformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Siluriformes&show=class,2026-12-03
+Siphonophorae,Hydrozoa,Cnidaria,GBIF,Siphonophorae,,https://api.gbif.org/v1/species/match?name=Siphonophorae&rank=ORDER&strict=true,2026-12-03
+Sirenia,Mammalia,Chordata,PBDB,Sirenia,2 of 2 families: Dugongidae=Mammalia; Trichechidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Sirenia&show=class,2026-12-03
+Sphenisciformes,Aves,Chordata,PBDB,Sphenisciformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Sphenisciformes&show=class,2026-12-03
+Squaliformes,Chondrichthyes,Chordata,PBDB,Squaliformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Squaliformes&show=class,2026-12-03
+Squamata,Reptilia,Chordata,PBDB (name also in: Mammalia),Squamata,28 of 32 families: Acrochordidae=Reptilia; Agamidae=Reptilia; Anguidae=Reptilia; Anniellidae=Reptilia; Anolidae=Reptilia; Boidae=Reptilia; Chamaeleonidae=Reptilia; Colubridae=Reptilia; Cordylidae=Reptilia; Elapidae=Reptilia; Eublepharidae=Reptilia; Gekkonidae=Reptilia; Gerrhosauridae=Reptilia; Helodermatidae=Reptilia; Iguanidae=Reptilia; Lacertidae=Reptilia; Mosasauridae=Reptilia; Natricidae=Reptilia; Opluridae=Reptilia; Phrynosomatidae=Reptilia; Phyllodactylidae=Reptilia; Pythonidae=Reptilia; Scincidae=Reptilia; Sphaerodactylidae=Reptilia; Teiidae=Reptilia; Tropiduridae=Reptilia; Varanidae=Reptilia; Viperidae=Reptilia; not resolved in PBDB: Dactyloidae; Diplodactylidae; Leiocephalidae; Liolaemidae,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Squamata&show=class,2026-12-03
+Stephanoberyciformes,Osteichthyes,Chordata,PBDB,Stephanoberyciformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Stephanoberyciformes&show=class,2026-12-03
+Stomiiformes,Osteichthyes,Chordata,PBDB,Stomiiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Stomiiformes&show=class,2026-12-03
+Strepsiptera,Insecta,Arthropoda,PBDB,Strepsiptera,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Strepsiptera&show=class,2026-12-03
+Strigiformes,Aves,Chordata,PBDB,Strigiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Strigiformes&show=class,2026-12-03
+Strombidiida,Oligotrichea,Ciliophora,GBIF,Strombidiida,,https://api.gbif.org/v1/species/match?name=Strombidiida&rank=ORDER&strict=true,2026-12-03
+Struthioniformes,Aves,Chordata,PBDB,Struthioniformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Struthioniformes&show=class,2026-12-03
+Stylommatophora,Gastropoda,Mollusca,PBDB,Stylommatophora,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Stylommatophora&show=class,2026-12-03
+Suctorida,Kinetofragminophora,Ciliophora,GBIF,Suctorida,,https://api.gbif.org/v1/species/match?name=Suctorida&rank=ORDER&strict=true,2026-12-03
+Suliformes,Aves,Chordata,PBDB,Suliformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Suliformes&show=class,2026-12-03
+Synbranchiformes,Osteichthyes,Chordata,PBDB,Synbranchiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Synbranchiformes&show=class,2026-12-03
+Synechococcales,Cyanobacteriia,Cyanobacteria,GBIF,Synechococcales,,https://api.gbif.org/v1/species/match?name=Synechococcales&rank=ORDER&strict=true,2026-12-03
+Syracosphaerales,Coccolithophyceae,Haptophyta,PBDB,Syracosphaerales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Syracosphaerales&show=class,2026-12-03
+Testudines,Reptilia,Chordata,PBDB,Testudines,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Testudines&show=class,2026-12-03
+Thalassiosirales,Bacillariophyceae,Ochrophyta,PBDB,Thalassiosirales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Thalassiosirales&show=class,2026-12-03
+Tintinnida,Spirotrichea,Ciliophora,PBDB,Tintinnida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Tintinnida&show=class,2026-12-03
+Trachymedusae,Hydrozoa,Cnidaria,GBIF,Trachymedusae,,https://api.gbif.org/v1/species/match?name=Trachymedusae&rank=ORDER&strict=true,2026-12-03
+Trombidiformes,Arachnida,Arthropoda,PBDB,Trombidiformes,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Trombidiformes&show=class,2026-12-03
+Tubulidentata,Mammalia,Chordata,PBDB,Tubulidentata,1 of 1 families: Orycteropodidae=Mammalia,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Tubulidentata&show=class,2026-12-03
+Urostylida,Hypotrichea,Ciliophora,GBIF,Urostylida,,https://api.gbif.org/v1/species/match?name=Urostylida&rank=ORDER&strict=true,2026-12-03
+Valvatida,Asteroidea,Echinodermata,PBDB,Valvatida,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Valvatida&show=class,2026-12-03
+Volvocales,Chlorophyceae,Chlorophyta,PBDB,Volvocales,,https://paleobiodb.org/data1.2/taxa/list.json?match_name=Volvocales&show=class,2026-12-03

@@ -246,6 +246,38 @@ compiled$Hemispheres[is.na(compiled$Hemispheres)] <- ""
 # variable, in the session's own collation; keep that order (ties as in the file).
 compiled <- compiled[order(compiled$Species, compiled$Variable), ]
 
+# ---- Mammals only (owner, 3 December 2026) ------------------------------------
+# This app shows mammals. A species stays when its navigation Order -- from
+# _keys/species_taxonomy.csv, found the way build_species_index() finds it below
+# (genus completion included) -- is an order of Class Mammalia in
+# _keys/order_class.csv (built by _tools/build_order_class.py from PBDB, then
+# GBIF; an order name that another class also uses, such as PBDB's insect
+# "Proboscidea", is settled by the families filed under it). The rest stays in
+# the compiled table and in TraitExplorer: other animals, and labels with no
+# order (brain structures, causes of death, notes), which are repaired where the
+# snapshot is made. `left_out_species` lists them, with their datasets.
+# Start-up stops if either key cannot be read, rather than show every animal.
+taxonomy <- read_csv_gh("_keys/species_taxonomy.csv",
+                        file.path(data_dir, "species_taxonomy.csv"))
+order_class <- read_csv_gh("_keys/order_class.csv", file.path(data_dir, "order_class.csv"))
+mammal_orders <- order_class$Order[order_class$Class == "Mammalia"]
+if (!length(mammal_orders))
+  stop("_keys/order_class.csv lists no order of Class Mammalia. ",
+       "Rebuild it: python3 _tools/build_order_class.py")
+left_out_species <- local({
+  ix <- build_species_index(unique(compiled$Species), taxonomy, unalias)
+  ix <- ix[!ix$Order %in% mammal_orders, , drop = FALSE]
+  d <- compiled[compiled$Species %in% ix$Species, c("Species", "Dataset")]
+  ds <- tapply(d$Dataset, d$Species, function(x) paste(sort(unique(x)), collapse = "; "))
+  ix$Datasets <- unname(ds[ix$Species])
+  rownames(ix) <- NULL
+  ix
+})
+compiled <- compiled[!compiled$Species %in% left_out_species$Species, ]
+message(sprintf("Mammals only: %d species shown; %d left out (%d with an order of another class, %d without an order).",
+                length(unique(compiled$Species)), nrow(left_out_species),
+                sum(left_out_species$Order != "Unknown"), sum(left_out_species$Order == "Unknown")))
+
 # ---- Labels that arrive from more than one dataset ---------------------------
 # A label served by two datasets is two routes to one trait. Some are deliberate
 # (the five PanTHERIA measures above, label_policy = shared); the rest are what
@@ -309,11 +341,8 @@ source_items <- function(tokens, catalogue = manifest) {
 source_url <- function(file) paste0("https://github.com/AleAliSousa/Evo-M1-Trait-Data/blob/main/", SRC_DIR, pct(file))
 
 # Species taxonomy (Order/Family) for the plot clade filter/colour. Taxonomy is
-# not a measurement, so it lives here, not among the variables.
-taxonomy <- tryCatch(
-  read_csv_gh("_keys/species_taxonomy.csv",
-              file.path(data_dir, "species_taxonomy.csv")),
-  error = function(e) NULL)
+# not a measurement, so it lives here, not among the variables. It is read above,
+# with the mammals-only filter, which needs it.
 tax_order <- if (!is.null(taxonomy)) {
   setNames(taxonomy$Order, taxonomy$Species)
 } else {
@@ -1146,7 +1175,8 @@ ui <- page_navbar(
         open = TRUE, # Keep the filters visible on narrow browser panes too.
         helpText("Find traits for one species or compare a set. Start with an ",
                  "order, a genus, or a species name. Blank species means all ",
-                 "species in the selected order / genera."),
+                 "species in the selected order / genera. Mammals only: other ",
+                 "animals in the compiled data are in TraitExplorer."),
         selectInput("e_order", "Order", choices = c("All orders" = "", setdiff(clade_choices, "All"))),
         selectizeInput("e_genus", "Genus (optional)", choices = NULL, multiple = TRUE,
                        options = list(placeholder = "e.g. Ctenomys")),

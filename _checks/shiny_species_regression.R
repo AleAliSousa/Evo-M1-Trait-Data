@@ -9,6 +9,12 @@ setwd(file.path(repo, "__ShinyApp"))
 app <- new.env(parent = globalenv())
 lines <- readLines("app.R")
 eval(parse(text = lines[seq_len(grep("^shinyApp\\(", lines) - 1L)]), app)
+# The app shows mammals only (owner, 3 December 2026). Taxonomy tests that look up
+# other animals or labels with no order read every compiled label: the species
+# shown plus those left out (app$left_out_species).
+full_index <- rbind(app$species_index[c("Species", "Order", "Order_basis")],
+                    app$left_out_species[c("Species", "Order", "Order_basis")])
+full_order <- setNames(full_index$Order, full_index$Species)
 
 test_that("taxonomy fallback is explicit and never resolves conflicting genera", {
   tx <- data.frame(Species = c("A one", "B one", "B two"), Order = c("First", "First", "Second"))
@@ -42,7 +48,9 @@ test_that("all Ctenomys records remain available under Rodentia", {
   expect_gte(length(sp), 60L)
   expect_true(all(app$tax_order[sp] == "Rodentia"))
   t <- app$trait_coverage(app$compiled, sp)
-  expect_gte(nrow(t), 41L)
+  # 41 until 24 November 2026: EltonTraits genus and family averages (13 diet labels
+  # for Ctenomys) are not served since then (owner's decision, commit 346a5cd).
+  expect_gte(nrow(t), 32L)
   expect_true(all(t$Species_with_data <= length(sp)))
   shared <- app$trait_coverage(app$compiled, sp, shared = TRUE)
   expect_true(all(shared$Species_with_data == length(sp)))
@@ -54,23 +62,28 @@ test_that("published taxonomy completes orders across mammals and other animals"
                 "Craseonycteris thonglongyai" = "Chiroptera", "Thyroptera tricolor" = "Chiroptera",
                 "Hirundo rustica" = "Passeriformes", "Camponotus herculeanus" = "Hymenoptera",
                 "Tree shrew" = "Scandentia", "Lepomis macrochirus" = "Centrarchiformes")
-  expect_equal(unname(app$tax_order[names(expected)]), unname(expected))
-  expect_true(all(nzchar(app$species_index$Order_basis[match(names(expected), app$species_index$Species)])))
+  expect_equal(unname(full_order[names(expected)]), unname(expected))
+  expect_true(all(nzchar(full_index$Order_basis[match(names(expected), full_index$Species)])))
 })
 
 test_that("NCBI gaps continue to other authorities and disambiguate full species", {
   expected <- c("Laonastes aenigmamus" = "Rodentia", "Nesophontes edithae" = "Eulipotyphla",
                 "Acanthaster planci" = "Valvatida", "Myomys daltoni" = "Rodentia")
-  expect_equal(unname(app$tax_order[names(expected)]), unname(expected))
+  # Myomys daltoni is served as Praomys daltoni (NCBI homotypic synonym, step 20):
+  # the printed name is looked up through the app's served-name map.
+  expect_equal(unname(full_order[app$unalias(names(expected))]), unname(expected))
   basis <- app$species_index$Order_basis[match("Laonastes aenigmamus", app$species_index$Species)]
   expect_match(basis, "https://www.ncbi.nlm.nih.gov/Taxonomy/")
-  expect_equal(unname(app$tax_order[c("Ariadne ariadne ariadne", "Sergia grandis")]),
+  expect_equal(unname(full_order[c("Ariadne ariadne ariadne", "Sergia grandis")]),
                c("Lepidoptera", "Decapoda"))
-  expect_equal(unname(app$tax_order[c("Adapis parisiensis", "L. chrysomelas", "Possum", "Aloutta palliata")]),
+  # The bare label "Aloutta palliata" is no longer in the compiled table; its subspecies
+  # label keeps the reviewed spelling query (_keys/navigation_label_queries.csv).
+  expect_equal(unname(app$tax_order[c("Adapis parisiensis", "L. chrysomelas", "Possum", "Aloutta palliata palliata")]),
                c("Primates", "Primates", "Diprotodontia", "Primates"))
   fallback <- app$species_index$Order_basis[match("Adapis parisiensis", app$species_index$Species)]
   expect_match(fallback, "GBIF")
-  expect_equal(unname(app$tax_order[c("Neocortex", "not specified")]), c("Unknown", "Unknown"))
+  expect_equal(unname(full_order[c("Neocortex", "not specified")]), c("Unknown", "Unknown"))
+  expect_false(any(c("Acanthaster planci", "Neocortex") %in% app$species_index$Species))
 })
 
 test_that("brain-mass references follow eligible reports, selected basis and primary teams", {
@@ -143,7 +156,7 @@ test_that("server selectors, species subsets and model comparison work together"
                       r_control = "body", r_body = "Body_Mass (g)", r_log = TRUE,
                       r_method = "OLS", r_clade = "All", r_cohort = "")
     expect_gte(length(e_selected()), 60L)
-    expect_gte(nrow(e_traits()), 41L)
+    expect_gte(nrow(e_traits()), 32L) # 41 until 24 November 2026 (see the Ctenomys test)
     session$setInputs(e_species = c("Ctenomys talarum", "Ctenomys australis"), e_coverage = "all")
     expect_equal(length(e_selected()), 2L)
     expect_true(all(e_traits()$Species_with_data == 2L))
@@ -202,8 +215,14 @@ test_that("PGLS uses the same eligible species for the unadjusted comparison", {
 
 # Passive curation report: preserve unresolved labels, including malformed
 # source labels, so they can be traced to the merge that supplied them.
-unknown <- app$species_index[app$species_index$Order == "Unknown", ]
-d <- app$compiled[app$compiled$Species %in% unknown$Species, ]
-datasets <- tapply(d$Dataset, d$Species, function(x) paste(sort(unique(x)), collapse = "; "))
-unknown$Datasets <- unname(datasets[unknown$Species])
+test_that("the app shows mammals only (owner, 3 December 2026)", {
+  expect_true(all(app$species_index$Order %in% app$mammal_orders))
+  expect_true(all(app$compiled$Species %in% app$species_index$Species))
+  expect_false(any(app$left_out_species$Species %in% app$compiled$Species))
+  expect_true(all(c("Homo sapiens", "Mus musculus", "Loxodonta africana") %in% app$compiled$Species))
+})
+# Since 3 December 2026 the app shows mammals only, so the labels with no order
+# are among the species it leaves out (app$left_out_species, with datasets).
+lo <- app$left_out_species
+unknown <- lo[lo$Order == "Unknown", c("Species", "Genus", "Order", "Order_basis", "Datasets")]
 write.csv(unknown, file.path(repo, "_checks/shiny_taxonomy_unresolved.csv"), row.names = FALSE)

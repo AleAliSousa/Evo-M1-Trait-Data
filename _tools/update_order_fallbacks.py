@@ -190,11 +190,14 @@ def lookup_pbdb(label):
     attempts = []
     for query in queries(label):
         result, url = get_json('https://paleobiodb.org/data1.2/taxa/list.json', name=query, show='class,ref')
-        hits = [r for r in result.get('records', []) if norm(r.get('nam', '')) == norm(query) and r.get('odl')]
+        # PBDB writes NO_ORDER_SPECIFIED / NO_FAMILY_SPECIFIED where it ranks none: not an Order.
+        hits = [r for r in result.get('records', []) if norm(r.get('nam', '')) == norm(query) and r.get('odl')
+                and not r['odl'].startswith('NO_')]
         if hits and len({r['odl'] for r in hits}) == 1:
             r = hits[0]
             attempts.append((query, 'matched', r.get('oid', '')))
-            return record(label, 'PBDB', r['nam'], r['odl'], r.get('fml', ''), r.get('gnl', ''),
+            family = '' if r.get('fml', '').startswith('NO_') else r.get('fml', '')
+            return record(label, 'PBDB', r['nam'], r['odl'], family, r.get('gnl', ''),
                 'exact name: ' + query, url, r.get('ref', '')), attempts
         attempts.append((query, 'ambiguous' if hits else 'no_match', 'exact classified records=' + str(len(hits))))
     return None, attempts

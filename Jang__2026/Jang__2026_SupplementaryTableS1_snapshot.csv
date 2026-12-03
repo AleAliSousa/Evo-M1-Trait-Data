@@ -1,0 +1,29 @@
+"Supplementary Table S1. Species cohort and per-species values. The table summarizes the Jacobs neocortical pyramidal neuron dataset, including brain mass, dendritic caliber, passive-cable outputs, and data sources. Values are reported as within-species mean ± SD; the final row shows the across-species mean ± SD for 25 species.",,,,,,,,
+Common name,Species,Order,Brain (g),Brain source,n,Caliber (µm),50% attenuation distance (µm),Electrotonic extent
+Rat,Rattus norvegicus,Rodentia,3,Jacobs et al. 2018,20,1.19 ± 0.20,77.2 ± 13.7,6.95 ± 1.56
+Banded mongoose,Mungos mungo,Carnivora,11,Jacobs et al. 2018,24,1.31 ± 0.35,70.7 ± 15.3,7.39 ± 1.66
+Lion tamarin,Leontopithecus rosalia,Primates,12,Jacobs et al. 2018,20,0.85 ± 0.25,62.4 ± 16.3,9.45 ± 2.25
+Rabbit,Oryctolagus cuniculus,Lagomorpha,12,Jacobs et al. 2018,37,1.29 ± 0.17,96.5 ± 32.2,5.13 ± 1.57
+Lemur,Lemur catta,Primates,25,Jacobs et al. 2018,10,1.09 ± 0.19,79.7 ± 16.9,6.97 ± 1.28
+Bennett's wallaby,Macropus rufogriseus,Diprotodontia,32,Jacobs et al. 2018,23,1.40 ± 0.54,85.5 ± 17.2,5.44 ± 1.89
+Caracal,Caracal caracal,Carnivora,58,Jacobs et al. 2018,19,1.34 ± 0.38,75.2 ± 14.2,7.63 ± 2.42
+Clouded leopard,Neofelis nebulosa,Carnivora,77.5,Johnson et al. 2016,84,1.64 ± 0.86,99.2 ± 21.5,5.14 ± 1.90
+Domestic dog,Canis lupus familiaris,Carnivora,80,Jacobs et al. 2018,20,1.72 ± 0.25,101.2 ± 18.4,4.79 ± 1.39
+Cheetah,Acinonyx jubatus,Carnivora,139.5,Nguyen et al. 2020,187,1.56 ± 0.43,93.8 ± 20.9,6.14 ± 2.04
+Leopard,Panthera pardus,Carnivora,143.2,Nguyen et al. 2020,228,1.67 ± 0.36,108.8 ± 25.0,4.98 ± 1.41
+Baboon,Papio ursinus,Primates,148,Jacobs et al. 2018,20,1.12 ± 0.24,72.1 ± 13.8,8.71 ± 1.56
+African wild dog,Lycaon pictus,Carnivora,162.5,Jacobs et al. 2018,73,1.49 ± 0.23,90.2 ± 16.5,6.04 ± 1.77
+Greater kudu,Tragelaphus strepsiceros,Artiodactyla,180,Jacobs et al. 2018,29,1.48 ± 0.21,90.8 ± 18.7,5.50 ± 1.21
+Lion,Panthera leo,Carnivora,188,Jacobs et al. 2018; Nguyen et al. 2020,159,1.79 ± 0.75,103.3 ± 30.6,5.38 ± 1.99
+Tiger,Panthera tigris,Carnivora,258,Johnson et al. 2016,39,1.72 ± 0.40,98.7 ± 20.6,6.30 ± 1.97
+Blue wildebeest,Connochaetes taurinus,Artiodactyla,315.5,Jacobs et al. 2018,32,1.62 ± 0.36,78.0 ± 13.7,7.18 ± 1.85
+Manatee,Trichechus manatus,Sirenia,316,Jacobs et al. 2014,34,2.08 ± 0.66,98.7 ± 22.2,4.75 ± 1.33
+Mountain zebra,Equus zebra,Perissodactyla,461,Jacobs et al. 2018,11,1.57 ± 0.31,82.0 ± 14.7,6.40 ± 1.65
+Giraffe,Giraffa camelopardalis,Artiodactyla,539,Jacobs et al. 2015,235,1.85 ± 0.39,93.1 ± 24.0,5.40 ± 1.48
+Plains zebra,Equus quagga,Perissodactyla,659,Jacobs et al. 2018,23,1.55 ± 0.26,87.1 ± 12.6,6.35 ± 1.61
+Bottlenose dolphin,Tursiops truncatus,Cetacea,1385,Butti et al. 2015,49,1.71 ± 0.23,109.5 ± 26.8,4.28 ± 1.53
+Human,Homo sapiens,Primates,1388,Jacobs et al. 2018,220,1.52 ± 0.35,102.4 ± 36.8,6.75 ± 2.49
+Minke whale,Balaenoptera acutorostrata,Cetacea,1810,Butti et al. 2015,57,2.08 ± 0.45,116.7 ± 32.9,4.23 ± 1.54
+Humpback whale,Megaptera novaeangliae,Cetacea,3603,Butti et al. 2015,80,2.18 ± 0.34,97.5 ± 21.6,5.53 ± 1.95
+All species,-,9 orders,-,-,"1,733",1.55 ± 0.32,90.8 ± 13.6,6.11 ± 1.31
+"Note. Brain mass is that of the animals from which the neurons were reconstructed, as reported in the source publication listed, with two exceptions (manatee and human, below); where several animals contributed, their mean is given. Manatee: the publication of the neurons (Reyes et al. 2016) reports no brain mass; the value is that of the Florida manatee described by the same laboratory in Jacobs et al. (2014), and the publications do not state whether it is the same animal. Human: brain mass was reported for one of the 6 individuals (Jacobs et al. 2018) and not for the 5 individuals of Warling et al. (2021); the reported value is used for the species.",,,,,,,,

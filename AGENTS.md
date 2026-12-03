@@ -103,3 +103,48 @@ ambiguous matches, and taxonomic conflicts. An API outage is not a no-match.
 These navigation classifications do not authorize changing species identity,
 pooling measurements, inventing an NCBI taxid, or assigning order to anatomical
 or clinical text accidentally occupying a Species field.
+
+# File size and GitHub
+
+Both repositories are pushed to GitHub. GitHub takes at most 25 MiB for a file
+added in the browser, Git warns above 50 MiB, and GitHub refuses a push that
+carries a file over 100 MiB. **Keep every file Git tracks at or below
+25 MiB**: sources, snapshots, analysis CSVs, public TSVs, workbooks, R objects
+and databases alike. Before a commit, run `python3 _checks/check_file_sizes.py`
+(give it the restricted repo's path to check that one too).
+
+For a larger file, use the first of these that fits:
+
+1. **Slice it into meaningful parts** of at most 25 MiB when the parts are
+   natural units, with a slice map giving each part's range, size and
+   SHA-256. Hayssen et al. 1993 is cut into one PDF per order
+   (`pdf_by_order/`, `Hayssen_etal_1993_pdf_slices.csv`) and built as one item
+   per order.
+2. **Keep it whole outside Git** in the OneDrive large-file folder
+   `Evo-M1-Trait-Data-large`, beside `Evo-M1-Trait-Data-restricted` in the
+   owner's OneDrive, at the same path (`Evo-M1-Trait-Data-large/<repo>/<path>`).
+   In the repo, leave `<file>.OUTSIDE_REPO.txt` with the location, size,
+   SHA-256, date and how to rebuild or re-obtain the file, and say the same in
+   the item README. Scripts find the folder through `EVOM1_LARGE` (set in
+   `~/.Renviron`), else beside the restricted repo. Use this when a file must
+   stay whole, such as a database download. Files already kept elsewhere in
+   OneDrive stay where they are: Hawrylycz et al. 2012's 118 MB expression
+   matrix (`Analysis_region_celltype_human/abagen_julich_v31/`) and Hayssen's
+   whole-book PDF.
+3. **Split it into 20 MiB byte parts** only when the whole file must travel
+   with the repo: `<file>.part_NN`, `<file>.sha256` and a README with the
+   reassembly commands, with the reassembled file git-ignored. The restricted
+   repo's `DeCasien_Higham_2019/.../pgls_fit_objects_split/` does this.
+
+Do not commit an intermediate that a script can rebuild. Git-ignore it and name
+the command that rebuilds it. A script whose output size is unknown before it
+runs, such as an API download, checks each file it writes and applies rule 2
+itself, as `Ascoli_etal_2007/Ascoli_etal_2007_database_snapshot.R` and its
+reader do. A public TSV belongs on GitHub and in the app, so slice that item
+rather than keep its TSV outside Git.
+
+A file kept only in OneDrive has no Git history. Keep its SHA-256 in the repo
+and do not delete it from OneDrive. `.gitignore` does not untrack a file Git
+already tracks. A file over 100 MiB in an unpushed commit blocks the push until
+that commit is rewritten. Ask the owner before rewriting history or adopting
+Git LFS.

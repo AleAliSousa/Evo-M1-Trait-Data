@@ -28,6 +28,7 @@ Consequences of the rule, and why it is worth keeping:
 | `check_compiled_current.R` | `__compiled/compiled_long.csv.gz`, the one table both apps read, is what the merges and keys produce today: rebuilds it into a temporary folder and fails if the committed file differs |
 | `check_cell_count_methods.R` | the counting-method tables in `_keys/cell_count_methods/`: ids resolve, values are in the vocabulary, accepted rows cite accepted reviews, exclusions carry a reason and evidence |
 | `shiny_taxonomy_sources.py` | traces every remaining Shiny Unknown label to its publication, extracted source table and original column; writes a full CSV and a paper-grouped HTML list without changing source data |
+| `check_file_sizes.py` | files Git tracks, or `git add -A` would add, that are over 25 MiB, GitHub's limit for a file added in the browser. It also marks Git's 50 MiB warning and GitHub's 100 MiB refusal, and lists the `.OUTSIDE_REPO.txt` notes of files kept in the OneDrive large-file folder (`AGENTS.md`, "File size and GitHub"). `--history` adds large files already in a commit. Give it the restricted repo's path to check that one. Python, so run it yourself before a commit; it writes nothing |
 
 Committed outputs worth knowing about:
 

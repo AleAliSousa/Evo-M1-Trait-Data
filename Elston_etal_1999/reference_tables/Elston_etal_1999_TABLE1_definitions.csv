@@ -1,0 +1,24 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+Reference,Item name of this dataset item.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+source_doi,DOI of the article.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+source_locus,Printed table label.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+source_page,Printed journal page.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+row_order,Printed row order (1 = first data row).,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+species_as_published,Animal name exactly as printed in the source row or sentence.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+case_label,"Animal (case) label printed as a group heading (CJ17, CJ715, BS10, ML7).",,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+visual_area,Visual area abbreviation as printed (footnote 1 gives the names).,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+layer,Cortical layer (layer III).,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+observation_level,What one row summarises (see Method:observation_level).,,,,method,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+n_cells,Number of analysed cells in the area and case.,,,n,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+mean_as_printed,Mean as printed.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+sd_as_printed,SD as printed.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+sem_as_printed,SEM as printed.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+minimum_as_printed,Minimum as printed.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+maximum_as_printed,Maximum as printed.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+scale_multiplier,Multiplier from the printed units to µm² (x 10000 (printed ×10⁴)).,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+basal_dendritic_field_area_mean_um2,Mean basal dendritic field area in µm² (printed value x 10000 (printed ×10⁴)).,basal dendritic field,Area.um2,mean,primary,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+basal_dendritic_field_area_sd_um2,SD basal dendritic field area in µm² (printed value x 10000 (printed ×10⁴)).,basal dendritic field,Area.um2,sd,primary,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+basal_dendritic_field_area_sem_um2,SEM basal dendritic field area in µm² (printed value x 10000 (printed ×10⁴)).,basal dendritic field,Area.um2,sem,primary,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+basal_dendritic_field_area_minimum_um2,Minimum basal dendritic field area in µm² (printed value x 10000 (printed ×10⁴)).,basal dendritic field,Area.um2,minimum,primary,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+basal_dendritic_field_area_maximum_um2,Maximum basal dendritic field area in µm² (printed value x 10000 (printed ×10⁴)).,basal dendritic field,Area.um2,maximum,primary,marmoset monkey (as printed),Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35
+Method:observation_level,One row per case (animal) and visual area: summary of the analysed layer III pyramidal cells in that area of that animal. Cells are technical replicates within an animal; pool cases before species-level use.,,,,method,marmoset monkey,Elston_etal_1999_TABLE1,,TABLE 1 p.38; Methods p.35

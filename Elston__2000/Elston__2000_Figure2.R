@@ -26,10 +26,21 @@
 
 options(scipen = 999)
 
+## Locate this script: source() or RStudio's Source button (source() keeps the path
+## in `ofile`), Rscript file.R (--file=), or lines run from the RStudio editor.
 .sp <- local({
+  for (f in rev(sys.frames())) {
+    p <- f$ofile
+    if (is.character(p) && length(p) == 1L && file.exists(p)) return(normalizePath(p))
+  }
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
-  stop("Run with Rscript file.R", call. = FALSE)
+  if (requireNamespace("rstudioapi", quietly = TRUE) && rstudioapi::isAvailable()) {
+    p <- rstudioapi::getSourceEditorContext()$path
+    if (nzchar(p)) return(normalizePath(p))
+  }
+  stop("Run with Rscript file.R, source() the file, or run it from the RStudio editor ",
+       "(save it first).", call. = FALSE)
 })
 
 folder <- dirname(.sp)

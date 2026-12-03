@@ -1,0 +1,20 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+Reference,Item name of this dataset item.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+source_doi,DOI of the article.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+source_locus,Printed table label.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+source_page,Printed journal page.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+row_order,Printed row order (1 = first data row).,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+species_as_published,Animal name exactly as printed in the source row or sentence.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+visual_area,Visual area as printed.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+surface_area_mm2,"Surface area of the visual area (mm²), cited from the study in surface_area_ref_key.",visual area (as printed),Area.mm2,value,secondary,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+surface_area_ref_key,Printed footnote number: 2 Fritsches and Rosa (1996); 3 Rosa et al. (1997); 4 Rosa and Elston (1998); 5 Rosa and Schmid (1995).,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+avg_dendritic_field_area_as_printed,Average dendritic field area as printed (×10³ µm²).,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+avg_dendritic_field_area_um2,Average basal dendritic field area in µm² (printed x 1000); this study's cells averaged across cases.,basal dendritic field,Area.um2,mean,primary,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+area_sampled_x1e-4_as_printed,"Printed 'percentage of visual area sampled by the average neurone (×10⁻⁴ %)'. Table check: the numbers equal the sampled fraction x 10^4 (dendritic field area / surface area), so as a percentage they would be 100 times larger.",,ratio,derived,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+sampling_ratio_rel_V1,Pyramidal neurone sampling ratio relative to V1 (derived).,,ratio,derived,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+avg_receptive_field_area_deg2,"Average receptive field area at 2.5° eccentricity (deg²), cited from the study in receptive_field_ref_key.",visual area (as printed),Area.deg2,mean,secondary,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+receptive_field_ref_key,Printed footnote number of the receptive-field source (as for surface area).,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+receptive_field_eccentricity_deg,Eccentricity of the receptive-field areas (footnote 6).,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+receptive_field_area_rel_V1,Receptive field area relative to V1 (derived).,,ratio,derived,info,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+observation_level,What one row summarises (see Method:observation_level).,,,,method,marmoset monkey (as printed),Elston_etal_1999_TABLE6,,TABLE 6 p.48
+Method:observation_level,One row per visual area. Dendritic field areas are this study's (averages across cases of TABLE 1); surface and receptive-field areas are compiled from the cited mapping studies (secondary).,,,,method,marmoset monkey,Elston_etal_1999_TABLE6,,TABLE 6 p.48

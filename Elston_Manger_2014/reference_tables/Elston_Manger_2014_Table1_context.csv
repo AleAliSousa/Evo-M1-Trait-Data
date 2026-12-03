@@ -1,0 +1,12 @@
+species_as_published,species_binomial_as_published,binomial_source_locus,context_note
+Striped mouse,Rhabdomys pumilio,Methods p.2: 'the four-striped mouse (Rhabdomys pumilio)',
+Highveld gerbil,Tatera branstii,Methods p.2: 'the bushveld gerbil (Tatera branstii)',"Binomial kept as printed. 'branstii' looks like a misspelling of Tatera brantsii (= Gerbilliscus brantsii, the highveld gerbil). Methods and Results call the animal the 'bushveld gerbil' (usually Gerbilliscus leucogaster); Table 1 calls it 'Highveld gerbil'. Species identity needs an owner decision."
+Cane rat,Thryonomys swinderianus,Methods p.2: 'the greater cane rat (Thryonomys swinderianus)',
+Cutia,,,"Secondary row (footnote b, Elston et al. 2006a, whose bibliography title names Dasyprocta aguti). The Discussion cites the cutia as Elston et al. 2006c, whose title names Dasyprocta primnolopha; both bibliography entries print the same Brain Res 1106 DOI. Resolve via the cited primary item."
+Tree shrew,,,"Secondary row (footnotes c, d). Peak branching complexity (22.8) and peak spine density (11.1) carry no footnote marker on the page."
+Galago,,,"Secondary row (footnotes c, e)."
+Marmoset,,,"Secondary row (footnotes c, f = Elston et al. 1999, built as Elston_etal_1999 items; that paper names no binomial in its own text)."
+Owl monkey,,,"Secondary row (footnotes c, g = Elston 2003b, whose title names Aotus trivirgatus)."
+Macaque monkey,,,"Secondary row (footnotes c, h)."
+Vervet monkey,,,"Secondary row (footnotes c, i = Elston et al. 2005d, whose title names Cercopithecus pygerythrus)."
+Chacma baboon,,,"Secondary row (footnotes c, j = Elston et al. 2005e, whose title names Papio ursinus)."

@@ -1,0 +1,13 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+Reference,Item name of this dataset item.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+source_doi,DOI of the article.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+source_locus,Printed table label.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+source_page,Printed journal page.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+row_order,Printed row order (1 = first data row).,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+species_as_published,Animal name exactly as printed in the source row or sentence.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+visual_area,Row area (printed 'X vs.').,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+relative_to_area,Column area the row is compared with.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+ratio_as_printed,Ratio as printed.,,,,info,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+branch_number_ratio,"Total number of basal dendritic branches in visual_area relative to relative_to_area (ratio of areas under the Sholl curves, averaged across cases; footnote 1).",basal dendritic field,ratio,ratio of means,primary,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+observation_level,What one row summarises (see Method:observation_level).,,,,method,marmoset monkey (as printed),Elston_etal_1999_TABLE4,,TABLE 4 p.40
+Method:observation_level,"Area-to-area ratios averaged across cases; derived from the Sholl data of Figures 6, 8 and 10.",,,,method,marmoset monkey,Elston_etal_1999_TABLE4,,TABLE 4 footnote 1

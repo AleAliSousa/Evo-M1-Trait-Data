@@ -1,0 +1,26 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+Reference,Item name of this dataset item.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+source_doi,DOI of the article.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+record_id,Snapshot record ID (one per printed value).,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+source_section,Section heading of the passage.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+source_page,Printed journal page of the value.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+species_as_published,Animal name exactly as printed in the source row or sentence.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+cortical_area,Visual area as printed (with the case in brackets where the sentence names one).,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+measure,Measure code (see Method:measures).,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+statistic,"Statistic wording as printed (mean, peak, maximum, count, estimate, range).",,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+qualifier,"Qualifier printed with the value (approximately, adult male).",,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+value_as_printed,"Value exactly as printed (words, thousands separators and ranges kept).",,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+value,Value in the unit column (scale and words converted; empty for ranges).,see measure,see unit,see statistic,primary,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+value_low,Lower end of a printed range.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+value_high,Upper end of a printed range.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+unit,Unit of value and uncertainty after conversion.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+uncertainty_as_printed,Uncertainty exactly as printed after ±.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+uncertainty,Uncertainty in the unit column.,,,see uncertainty_type,primary,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+uncertainty_type,SD or SE as printed; 'not stated' when the sentence does not say.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+distance_from_soma_as_printed,"Distance from the cell body at which the peak spine density occurred, as printed.",,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+unit_note,How the unit was decided where the sentence prints none or prints a wrong one.,,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+observation_level,What one row summarises (see Method:observation_level).,,,,method,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+data_role,primary: values from this study's own animals.,,,,method,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+source_wording,"The sentence that states the value (normalised: superscripts, ±, × restored).",,,,info,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+Method:measures,"n_animals, neurons_injected, neurons_included, spines_drawn (counts); v1_area (mm²); basal_dendritic_tree_area / basal_dendritic_field_area (µm², polygon joining distal dendritic tips); soma_area (µm²); peak_branching_complexity (Sholl intersections, 25 µm circles); peak_spine_density (spines per 10 µm); total_spines_basal_tree (spines on the 'average' cell's basal tree); total_spines_ratio (printed fold difference); age (months); body_mass (g).",,,,method,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41
+Method:observation_level,Rows summarise cells pooled across animals (or within one case where named); counts are study-level. Not individual cells.,,,,method,marmoset monkey (as printed),Elston_etal_1999_ResultsText,,Materials and Methods p.34; Results pp.38-41

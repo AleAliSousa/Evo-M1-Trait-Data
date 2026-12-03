@@ -58,6 +58,7 @@ Acartia pacifica,335913,species,Acartia pacifica,"Steuer, 1915",current,"Steuer,
 Acartia tonsa,136180,species,Acartia tonsa,"Dana, 1849",current,"Dana, 1849",crustaceans,1,2026-11-26,,in use
 Accipiter cirrocephalus,518695,species,Accipiter cirrocephalus,,current,,hawks & eagles,1,2026-11-26,,in use
 Accipiter fasciatus,387794,species,Accipiter fasciatus,,current,,hawks & eagles,1,2026-11-26,,in use
+Accipiter nisus,211598,species,Accipiter nisus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",hawks & eagles,1,2026-12-03,,in use
 Accipiter novaehollandiae,387801,species,Accipiter novaehollandiae,,current,,hawks & eagles,1,2026-11-26,,in use
 Accipiter striatus,56330,species,Accipiter striatus,"Vieillot, 1807",current,"Vieillot, 1807",hawks & eagles,1,2026-11-26,,in use
 Acerodon celebensis,58057,species,Acerodon celebensis,,current,,bats,1,2026-11-26,,in use
@@ -100,6 +101,7 @@ Acorn woodpecker,211600,species,Melanerpes formicivorus,,other,,birds,1,2026-11-
 Acraea terpsichore,1708493,species,Telchinia serena,"(Fabricius, 1775)",heterotypic_synonym,,butterflies,1,2026-11-26,,in use
 Acratocnus odontrigonus,,,,,not_found,,,0,2026-11-26,,in use
 Acratocnus ye,2546656,species,Acratocnus ye,"McPhee, White & Woods, 2000",current,"McPhee, White & Woods, 2000",placentals,1,2026-11-26,,in use
+Acridotheres cristatellus,451382,species,Acridotheres cristatellus,,current,,birds,1,2026-12-03,,in use
 Acridotheres tristis,279927,species,Acridotheres tristis,,current,,birds,1,2026-11-26,,in use
 Acris crepitans,317300,species,Acris crepitans,"Baird, 1854",current,"Baird, 1854",frogs & toads,1,2026-11-26,,in use
 Acrobates pygmaeus,190720,species,Acrobates pygmaeus,,current,,marsupials,1,2026-11-26,,in use
@@ -107,6 +109,8 @@ Acrocalanus gibber,1281423,species,Acrocalanus gibber,"Giesbrecht, 1888",current
 Acrocephalus arundinaceus,39621,species,Acrocephalus arundinaceus,,current,,birds,1,2026-11-26,,in use
 Acrocephalus bistrigiceps,68469,species,Acrocephalus bistrigiceps,"Swinhoe, 1860",current,"Swinhoe, 1860",birds,1,2026-11-26,,in use
 Acrocephalus orientalis,68483,species,Acrocephalus orientalis,,current,,birds,1,2026-11-26,,in use
+Acrocephalus palustris,68475,species,Acrocephalus palustris,"(Bechstein, 1798)",current,"(Bechstein, 1798)",birds,1,2026-12-03,,in use
+Acrocephalus schoenobaenus,52609,species,Acrocephalus schoenobaenus,,current,,birds,1,2026-12-03,,in use
 Acrochordus arafurae,803241,species,Acrochordus arafurae,"McDowell, 1979",current,"McDowell, 1979",snakes,1,2026-11-26,,in use
 Acrocinus longimanus,227548,species,Acrocinus longimanus,,current,,beetles,1,2026-11-26,,in use
 Acrocodia indica,,,,,not_found,,,0,2026-11-26,,in use
@@ -129,6 +133,8 @@ Aedes impiger,1386052,species,Ochlerotatus impiger,"(Walker, 1848)",homotypic_sy
 Aedes nearticus,,,,,not_found,,,0,2026-11-26,,in use
 Aegialomys galapagoensis,530170,species,Aegialomys galapagoensis,,current,,rodents,1,2026-11-26,,in use
 Aegialomys xanthaeolus,478562,species,Aegialomys xanthaeolus,"(Thomas, 1894)",current,"(Thomas, 1894)",rodents,1,2026-11-26,,in use
+Aegithalos caudatus,73327,species,Aegithalos caudatus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
+Aegolius acadicus,56265,species,Aegolius acadicus,"(Gmelin, 1788)",current,"(Gmelin, 1788)",birds,1,2026-12-03,,in use
 Aegotheles cristatus,48279,species,Aegotheles cristatus,,current,,birds,1,2026-11-26,,in use
 Aegyptopithecus sp.,,,,,not_found,,,0,2026-11-26,,in use
 Aegyptopithecus zeuxis,,,,,not_found,,,0,2026-11-26,,in use
@@ -202,6 +208,7 @@ Ailuropoda melanoleuca,9646,species,Ailuropoda melanoleuca,"(David, 1869)",curre
 Ailurops melanotis,,,,,not_found,,,0,2026-11-26,,in use
 Ailurops ursinus,165204,species,Ailurops ursinus,,current,,marsupials,1,2026-11-26,,in use
 Ailurus fulgens,9649,species,Ailurus fulgens,"Cuvier, 1825",current,"Cuvier, 1825",carnivores,1,2026-11-26,,in use
+Aix sponsa,8833,species,Aix sponsa,,current,,birds,1,2026-12-03,,in use
 Akodon aerosus,10070,species,Akodon aerosus,"Thomas, 1913",current,"Thomas, 1913",rodents,1,2026-11-26,,in use
 Akodon affinis,230186,species,Akodon affinis,,current,,rodents,1,2026-11-26,,in use
 Akodon albiventer,251311,species,Akodon albiventer,"Thomas, 1897",current,"Thomas, 1897",rodents,1,2026-11-26,,in use
@@ -259,6 +266,8 @@ Akodon varius,140762,species,Akodon varius,"Thomas, 1902",current,"Thomas, 1902"
 Akodon xanthorhinus,29098,species,Abrothrix olivacea,"(Waterhouse, 1837)",other,,rodents,1,2026-11-26,,in use
 Alactagulus pumilio,1041408,species,Pygeretmus pumilio,"(Kerr, 1792)",basionym,"Kerr, 1792",rodents,1,2026-11-26,,in use
 Alaskozeres antarcticus,,,,,not_found,,,0,2026-11-26,,in use
+Alauda arvensis,88112,species,Alauda arvensis,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
+Alcedo atthis,36245,species,Alcedo atthis,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Alcelaphus buselaphus,59517,species,Alcelaphus buselaphus,,current,,even-toed ungulates & whales,1,2026-11-26,,in use
 Alcelaphus caama,59519,species,Alcelaphus caama,"(E. Geoffroy Saint-Hilaire, 1803)",current,"(E. Geoffroy Saint-Hilaire, 1803)",even-toed ungulates & whales,1,2026-11-26,,in use
 Alcelaphus lichtensteini,59520,species,Alcelaphus lichtensteini,"(Peters, 1849)",current,"(Peters, 1849)",even-toed ungulates & whales,1,2026-11-26,,in use
@@ -342,6 +351,7 @@ Alouatta seniculus group,,,,,not_found,,,0,2026-11-26,,in use
 Alouatta sp.,9501,species,Alouatta sp.,,current,,primates,1,2026-11-26,,in use
 Alouatta spp,,,,,not_found,,,0,2026-11-26,,in use
 Alouatta ululata,2905218,species,Alouatta ululata,"Elliot, 1912",current,"Elliot, 1912",primates,1,2026-11-26,,in use
+Alouatta villosa,,,,,not_found,,,0,2026-12-03,,in use
 Aloutta palliata,,,,,not_found,,,0,2026-11-26,,in use
 Aloutta palliata palliata,,,,,not_found,,,0,2026-11-26,,in use
 Alpheus heterochaelis,195665,species,Alpheus heterochaelis,"Say, 1818",current,"Say, 1818",crustaceans,1,2026-11-26,,in use
@@ -384,6 +394,7 @@ Amblysomus julianae,745255,species,Neamblysomus julianae,"Meester, 1972",basiony
 Amblysomus marleyi,745234,species,Amblysomus marleyi,"Roberts, 1931",current,"Roberts, 1931",placentals,1,2026-11-26,,in use
 Amblysomus robustus,745240,species,Amblysomus robustus,"Bronner, 2000",current,"Bronner, 2000",placentals,1,2026-11-26,,in use
 Amblysomus septentrionalis,745241,species,Amblysomus septentrionalis,"Roberts, 1913",current,"Roberts, 1913",placentals,1,2026-11-26,,in use
+Ambystoma maculatum,43114,species,Ambystoma maculatum,"(Shaw, 1802)",current,"(Shaw, 1802)",salamanders,1,2026-12-03,,in use
 Ambystoma tigrinum,8305,species,Ambystoma tigrinum,"(Green, 1825)",current,"(Green, 1825)",salamanders,1,2026-11-26,,in use
 Ameiurus nebulosus,27778,species,Ameiurus nebulosus,"(Lesueur, 1819)",current,"(Lesueur, 1819)",ray-finned fishes,1,2026-11-26,,in use
 Ameiurus sp.,,,,,not_found,,,0,2026-11-26,,in use
@@ -403,6 +414,7 @@ Amia calva,7924,species,Amia calva,"Linnaeus, 1766",current,"Linnaeus, 1766",ray
 Ammelaphus imberbis,,,,,not_found,,,0,2026-11-26,,in use
 Ammodillus imbellis,2993827,species,Ammodillus imbellis,"(de Winton, 1898)",current,"(de Winton, 1898)",rodents,1,2026-11-26,,in use
 Ammodorcas clarkei,,,,,not_found,,,0,2026-11-26,,in use
+Ammodramus savannarum,135422,species,Ammodramus savannarum,,current,,birds,1,2026-12-03,,in use
 Ammoperdix heyi,388990,species,Ammoperdix heyi,,current,,birds,1,2026-11-26,,in use
 Ammospemnophitus leucurus,,,,,not_found,,,0,2026-11-26,,in use
 Ammospermophilus harrisii,45487,species,Ammospermophilus harrisii,,current,,rodents,1,2026-11-26,,in use
@@ -414,6 +426,8 @@ Ammotragus lervia,9899,species,Ammotragus lervia,"(Pallas, 1777)",current,"(Pall
 Amoeba proteus,5775,species,Amoeba proteus,,current,,eukaryotes,1,2026-11-26,,in use
 Amorphochilus schnablii,,,,,not_found,,,0,2026-11-26,,in use
 Amphinectomys savamis,218842,species,Amphinectomys savamis,"Malygin, 1994",current,"Malygin, 1994",rodents,1,2026-11-26,,in use
+Amphispiza bilineata,198939,species,Amphispiza bilineata,,current,,birds,1,2026-12-03,,in use
+Amphiuma means,8312,species,Amphiuma means,"Garden, 1821",current,"Garden, 1821",salamanders,1,2026-12-03,,in use
 Amygdaloid complex,,,,,not_found,,,0,2026-11-26,,in use
 Amytornis goyderi,722645,species,Amytornis goyderi,"(Gould, 1875)",current,"(Gould, 1875)",birds,1,2026-11-26,,in use
 Anabas scandens,,,,,not_found,,,0,2026-11-26,,in use
@@ -436,6 +450,7 @@ Anas plathyrhynchos,,,,,not_found,,,0,2026-11-26,,in use
 Anas platyrhynchos,8839,species,Anas platyrhynchos,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-11-26,,in use
 Anas querquedula,75856,species,Spatula querquedula,"(Linnaeus, 1758)",basionym,"Linnaeus, 1758",birds,1,2026-11-26,,in use
 Anas rhynchotis,45633,species,Spatula rhynchotis,"(Latham, 1802)",basionym,"Latham, 1801",birds,1,2026-11-26,,in use
+Anas rubripes,75857,species,Anas rubripes,"Brewster, 1902",current,"Brewster, 1902",birds,1,2026-12-03,,in use
 Anas strepera,75861,species,Mareca strepera,,basionym,"Linnaeus, 1758",birds,1,2026-11-26,,in use
 Anas superciliosa,45632,species,Anas superciliosa,"Gmelin, 1789",current,"Gmelin, 1789",birds,1,2026-11-26,,in use
 Anathana ellioti,320340,species,Anathana ellioti,,current,,placentals,1,2026-11-26,,in use
@@ -460,6 +475,7 @@ Anguilla anguilla,7936,species,Anguilla anguilla,"(Linnaeus, 1758)",current,"(Li
 Anguilla australis,7940,species,Anguilla australis,"Richardson, 1841",current,"Richardson, 1841",ray-finned fishes,1,2026-11-26,,in use
 Anguilla rostrata,7938,species,Anguilla rostrata,"(Lesueur, 1817)",current,"(Lesueur, 1817)",ray-finned fishes,1,2026-11-26,,in use
 Anguis fragilis,102178,species,Anguis fragilis,"Linnaeus, 1758",current,"Linnaeus, 1758",lizards & snakes,1,2026-11-26,,in use
+Anhinga anhinga,56067,species,Anhinga anhinga,"(Linnaeus, 1766)",current,"(Linnaeus, 1766)",birds,1,2026-12-03,,in use
 Anhinga novaehollandiae,9213,species,Anhinga novaehollandiae,,current,,birds,1,2026-11-26,,in use
 Anisomys imitator,332661,species,Anisomys imitator,"Thomas, 1904",current,"Thomas, 1904",rodents,1,2026-11-26,,in use
 Anniella pulchra,51957,species,Anniella pulchra,"Gray, 1852",current,"Gray, 1852",lizards & snakes,1,2026-11-26,,in use
@@ -550,6 +566,8 @@ Anthoscopus minutus,156561,species,Anthoscopus minutus,,current,,birds,1,2026-11
 Anthracothorax nigricollis,118180,species,Anthracothorax nigricollis,,current,,birds,1,2026-11-26,,in use
 Anthreptes orientalis,233788,species,Anthreptes orientalis,"Hartlaub, 1880",current,"Hartlaub, 1880",birds,1,2026-11-26,,in use
 Anthus novaeseelandiae,1108006,species,Anthus novaeseelandiae,"(Gmelin, 1789)",current,"(Gmelin, 1789)",birds,1,2026-11-26,,in use
+Anthus pratensis,45803,species,Anthus pratensis,,current,,birds,1,2026-12-03,,in use
+Anthus trivialis,45804,species,Anthus trivialis,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Antidorcas australis,,,,,not_found,,,0,2026-11-26,,in use
 Antidorcas bondi,,,,,not_found,,,0,2026-11-26,,in use
 Antidorcas marsupialis,59523,species,Antidorcas marsupialis,,current,,even-toed ungulates & whales,1,2026-11-26,,in use
@@ -666,6 +684,7 @@ Apteryx owenii,8824,species,Apteryx owenii,"Gould, 1847",current,"Gould, 1847",b
 Apus apus,8895,species,Apus apus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-11-26,,in use
 Aquarana catesbeiana,8400,species,Aquarana catesbeiana,(Shaw 1802),current,(Shaw 1802),frogs & toads,1,2026-11-26,,in use
 Aquila audax,8961,species,Aquila audax,,current,,hawks & eagles,1,2026-11-26,,in use
+Aquila chrysaetos,8962,species,Aquila chrysaetos,,current,,hawks & eagles,1,2026-12-03,,in use
 Aquila rapax,252781,species,Aquila rapax,"(Temminck, 1828)",current,"(Temminck, 1828)",hawks & eagles,1,2026-11-26,,in use
 Ara ararauna,9226,species,Ara ararauna,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-11-26,,in use
 Arabitragus jayakari,330465,species,Arabitragus jayakari,"(Thomas, 1894)",current,"(Thomas, 1894)",even-toed ungulates & whales,1,2026-11-26,,in use
@@ -682,6 +701,7 @@ Archboldomys luzonensis,237995,species,Archboldomys luzonensis,"Musser, 1982",cu
 Archboldomys maximus,1217594,species,Archboldomys maximus,"Balete, Rickart, Heaney, Alviola, Duya, Duya, Sosa & Jansa, 2012",current,"Balete, Rickart, Heaney, Alviola, Duya, Duya, Sosa & Jansa, 2012",rodents,1,2026-11-26,,in use
 Archboldomys musseri,1217603,species,Soricomys musseri,"(Rickart, Heaney, Tabaranza & Balete, 1998)",basionym,"Rickart, Heaney, Tabaranza & Balete, 1998",rodents,1,2026-11-26,,in use
 Archilochus alexandri,371906,species,Archilochus alexandri,"(Bourcier & Mulsant, 1846)",current,"(Bourcier & Mulsant, 1846)",birds,1,2026-11-26,,in use
+Archilochus colubris,190676,species,Archilochus colubris,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Arctic fox,494514,species,Vulpes lagopus,,other,,carnivores,1,2026-11-26,,in use
 Arctictis binturong,94180,species,Arctictis binturong,"(Raffles, 1821)",current,"(Raffles, 1821)",carnivores,1,2026-11-26,,in use
 Arctocebus aureus,300161,species,Arctocebus aureus,"de Winton, 1902",current,"de Winton, 1902",primates,1,2026-11-26,,in use
@@ -795,6 +815,7 @@ Asian house shrew,9378,species,Suncus murinus,"(Linnaeus, 1766)",other,,insectiv
 Asian palm civet,71117,species,Paradoxurus hermaphroditus,,other,,carnivores,1,2026-11-26,,in use
 Asiatic elephant,9783,species,Elephas maximus,"Linnaeus, 1758",other,,placentals,1,2026-11-26,,in use
 Asio flammeus,56267,species,Asio flammeus,"(Pontoppidan, 1763)",current,"(Pontoppidan, 1763)",birds,1,2026-11-26,,in use
+Asio otus,111810,species,Asio otus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Aspidites melanocephalus,51883,species,Aspidites melanocephalus,"Krefft, 1864",current,"Krefft, 1864",snakes,1,2026-11-26,,in use
 Aspidoscelis gularis,68351,species,Aspidoscelis gularis,"(Baird & Girard, 1852)",current,"(Baird & Girard, 1852)",lizards & snakes,1,2026-11-26,,in use
 Aspidoscelis hyperythrus,90907,species,Aspidoscelis hyperythrus,,current,,lizards & snakes,1,2026-11-26,,in use
@@ -811,6 +832,8 @@ Ateles belzebuth group,,,,,not_found,,,0,2026-11-26,,in use
 Ateles chamek,118643,species,Ateles chamek,"(Humboldt, 1812)",current,"(Humboldt, 1812)",primates,1,2026-11-26,,in use
 Ateles dariensis,,,,,not_found,,,0,2026-11-26,,in use
 Ateles fusciceps,9508,species,Ateles fusciceps,"Gray, 1866",current,"Gray, 1866",primates,1,2026-11-26,,in use
+Ateles fusciceps robustus,183327,subspecies,Ateles fusciceps robustus,"Allen, 1914",current,"Allen, 1914",primates,1,2026-12-03,,in use
+Ateles fuscipes,,,,,not_found,,,0,2026-12-03,,in use
 Ateles geoffroyi,9509,species,Ateles geoffroyi,"Kuhl, 1820",current,"Kuhl, 1820",primates,1,2026-11-26,,in use
 Ateles geoffroyi group,,,,,not_found,,,0,2026-11-26,,in use
 Ateles hybridus,129801,species,Ateles hybridus,"Geoffroy Saint-Hilaire, 1829",current,"Geoffroy Saint-Hilaire, 1829",primates,1,2026-11-26,,in use
@@ -1027,6 +1050,8 @@ Bombus edwardsii,207638,species,Bombus melanopygus,"Nylander, 1848",heterotypic_
 Bombus impatiens,132113,species,Bombus impatiens,"Cresson, 1863",current,"Cresson, 1863",bees,1,2026-11-26,,in use
 Bombus lucorum,30193,species,Bombus lucorum,"(Linnaeus, 1761)",current,"(Linnaeus, 1761)",bees,1,2026-11-26,,in use
 Bombus melanopygus,207638,species,Bombus melanopygus,"Nylander, 1848",current,"Nylander, 1848",bees,1,2026-11-26,,in use
+Bombycilla garrulus,125297,species,Bombycilla garrulus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
+Bonasa umbellus,9000,species,Bonasa umbellus,"(Linnaeus, 1766)",current,"(Linnaeus, 1766)",birds,1,2026-12-03,,in use
 Boneia bidens,270782,species,Boneia bidens,"Jentink, 1879",current,"Jentink, 1879",bats,1,2026-12-02,,served name
 Booralana tricarinata,,,,,not_found,,,0,2026-11-26,,in use
 Bootettix punctatus,,,,,not_found,,,0,2026-11-26,,in use
@@ -1052,6 +1077,7 @@ Bos sp.,29061,species,Bos sp.,,current,,even-toed ungulates & whales,1,2026-11-2
 Bos taurus,9913,species,Bos taurus,"Linnaeus, 1758",current,"Linnaeus, 1758",even-toed ungulates & whales,1,2026-11-26,,in use
 Bos taurus indicus,9915,species,Bos indicus,"Linnaeus, 1758",heterotypic_synonym,,even-toed ungulates & whales,1,2026-11-26,,in use
 Boselaphus tragocamelus,9917,species,Boselaphus tragocamelus,"(Pallas, 1766)",current,"(Pallas, 1766)",even-toed ungulates & whales,1,2026-11-26,,in use
+Botaurus lentiginosus,110661,species,Botaurus lentiginosus,,current,,birds,1,2026-12-03,,in use
 Botaurus poiciloptilus,2497796,species,Botaurus poiciloptilus,,current,,birds,1,2026-11-26,,in use
 Brachaelurus waddi,582434,species,Brachaelurus waddi,"(Bloch & Schneider, 1801)",current,"(Bloch & Schneider, 1801)",sharks & rays,1,2026-11-26,,in use
 Brachiones przewalskii,504102,species,Brachiones przewalskii,,current,,rodents,1,2026-11-26,,in use
@@ -1115,14 +1141,17 @@ Bubalus palaeokerabau,,,,,not_found,,,0,2026-11-26,,in use
 Bubalus quarlesi,56640,species,Bubalus quarlesi,"(Ouwens, 1910)",current,"(Ouwens, 1910)",even-toed ungulates & whales,1,2026-11-26,,in use
 Bublis cokei cokei,,,,,not_found,,,0,2026-11-26,,in use
 Bublis sp.,,,,,not_found,,,0,2026-11-26,,in use
+Bubo scandiacus,371907,species,Bubo scandiacus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Bubo virginianus,56268,species,Bubo virginianus,"(Gmelin, 1788)",current,"(Gmelin, 1788)",birds,1,2026-11-26,,in use
 Bubulcus ibis,110668,species,Bubulcus ibis,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-11-26,,in use
 Bucephala clangula,107022,species,Bucephala clangula,,current,,birds,1,2026-11-26,,in use
 Bucephala islandica,40833,species,Bucephala islandica,,current,,birds,1,2026-11-26,,in use
 Bucorvus leadbeateri,155086,species,Bucorvus leadbeateri,"(Vigors, 1825)",current,"(Vigors, 1825)",birds,1,2026-11-26,,in use
 Budorcas taxicolor,37181,species,Budorcas taxicolor,"Hodgson, 1850",current,"Hodgson, 1850",even-toed ungulates & whales,1,2026-11-26,,in use
+Bufo americanus,8389,species,Anaxyrus americanus,"(Holbrook, 1836)",homotypic_synonym,"Holbrook, 1836",frogs & toads,1,2026-12-03,,in use
 Bufo marinus,8386,species,Rhinella marina,"(Linnaeus, 1758)",homotypic_synonym,"(Linnaeus, 1758)",frogs & toads,1,2026-11-26,,in use
 Bufo sp,,,,,not_found,,,0,2026-11-26,,in use
+Bufo terrestris,47559,species,Anaxyrus terrestris,"(Bonnaterre, 1789)",homotypic_synonym,"(Bonnaterre, 1798)",frogs & toads,1,2026-12-03,,in use
 Bulbus olfactorius,,,,,not_found,,,0,2026-11-26,,in use
 Bullimus bagobus,349695,species,Bullimus bagobus,"Mearns, 1905",current,"Mearns, 1905",rodents,1,2026-11-26,,in use
 Bullimus gamay,349696,species,Bullimus gamay,"Rickart, Heaney & Tabaranza Jr., 2002",current,"Rickart, Heaney & Tabaranza Jr., 2002",rodents,1,2026-11-26,,in use
@@ -1143,6 +1172,7 @@ Bush rat,10119,species,Rattus fuscipes,,other,,rodents,1,2026-11-26,,in use
 Bushy-tailed jird,298884,species,Sekeetamys calurus,"(Thomas, 1892)",other,,rodents,1,2026-11-26,,in use
 Bushy-tailed woodrat,105147,species,Neotoma cinerea,"(Ord, 1815)",other,,rodents,1,2026-11-26,,in use
 Buteo buteo,30397,species,Buteo buteo,,current,,hawks & eagles,1,2026-11-26,,in use
+Buteo lineatus,223475,species,Buteo lineatus,,current,,hawks & eagles,1,2026-12-03,,in use
 Buteo vulpinus,115228,subspecies,Buteo buteo vulpinus,"(Gloger, 1833)",homotypic_synonym,,hawks & eagles,1,2026-11-26,,in use
 Butorides striata,433628,species,Butorides striata,,current,,birds,1,2026-11-26,,in use
 Byrsotria fumagata,,,,,not_found,,,0,2026-11-26,,in use
@@ -1159,6 +1189,7 @@ Cacajao melanocephalus,70825,species,Cacajao melanocephalus,,current,,primates,1
 Cacajao ouakary,70825,species,Cacajao melanocephalus,,heterotypic_synonym,,primates,1,2026-11-26,,in use
 Cacajao rubicundus,70927,species,Cacajao rubicundus,,current,,primates,1,2026-11-26,,in use
 Cacajao spp,,,,,not_found,,,0,2026-11-26,,in use
+Cacajo melanocephalus,,,,,not_found,,,0,2026-12-03,,in use
 Cacatua galerita,141274,species,Cacatua galerita,,current,,birds,1,2026-11-26,,in use
 Cacatua goffiniana,12983,species,Cacatua goffiniana,"Roselaar & Michaels, 2004",current,"Roselaar & Michaels, 2004",birds,1,2026-11-26,,in use
 Cacatua pastinator,986097,species,Cacatua pastinator,"(Gould, 1841)",current,"(Gould, 1841)",birds,1,2026-11-26,,in use
@@ -1244,6 +1275,7 @@ Callicebus regulus,,,,,not_found,,,0,2026-11-26,,in use
 Callicebus sp.,116962,species,Callicebus sp.,,current,,primates,1,2026-11-26,,in use
 Callicebus spp,,,,,not_found,,,0,2026-11-26,,in use
 Callicebus stephennashi,,,,,not_found,,,0,2026-11-26,,in use
+Callicebus torqatus,,,,,not_found,,,0,2026-12-03,,in use
 Callicebus torquatus,30592,species,Cheracebus torquatus,"(Hoffmannsegg, 1807)",homotypic_synonym,"(Hoffmannsegg, 1807)",primates,1,2026-11-26,,in use
 Callimico goeldii,9495,species,Callimico goeldii,"Thomas, 1904",current,"Thomas, 1904",primates,1,2026-11-26,,in use
 Calliope hummingbird,472914,species,Selasphorus calliope,"(Gould, 1847)",other,,birds,1,2026-11-26,,in use
@@ -1445,8 +1477,13 @@ Carchesium polypinum,168244,species,Carchesium polypinum,"Linnaeus, 1758",curren
 Cardellina rubrifrons,182912,species,Cardellina rubrifrons,,current,,birds,1,2026-11-26,,in use
 Cardiac arrhythmia,,,,,not_found,,,0,2026-11-26,,in use
 Cardiac arrythmia,,,,,not_found,,,0,2026-11-26,,in use
+Cardinalis cardinalis,98964,species,Cardinalis cardinalis,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
+Cardinalis sinuatus,371910,species,Cardinalis sinuatus,"Bonaparte, 1838",current,"Bonaparte, 1838",birds,1,2026-12-03,,in use
 Cardiocranius paradoxus,1041411,species,Cardiocranius paradoxus,"Satunin, 1903",current,"Satunin, 1903",rodents,1,2026-11-26,,in use
 Cardioderma cor,270764,species,Cardioderma cor,,current,,bats,1,2026-11-26,,in use
+Carduelis flammea,54769,species,Acanthis flammea,"(Linnaeus, 1758)",homotypic_synonym,,birds,1,2026-12-03,,in use
+Carduelis pinus,2201931,species,Spinus pinus,"(Wilson, 1810)",homotypic_synonym,"(Wilson, A, 1810)",birds,1,2026-12-03,,in use
+Carduelis tristis,54773,species,Spinus tristis,"(Linnaeus, 1758)",homotypic_synonym,,birds,1,2026-12-03,,in use
 Carenum sp.,3511150,species,Carenum sp.,,current,,beetles,1,2026-11-26,,in use
 Caretta caretta,8467,species,Caretta caretta,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",turtles,1,2026-11-26,,in use
 Carlito syrichta,1868482,species,Carlito syrichta,,current,,primates,1,2026-11-26,,in use
@@ -1460,6 +1497,9 @@ Carollia perspicullata,,,,,not_found,,,0,2026-11-26,,in use
 Carollia sowelli,208969,species,Carollia sowelli,"Baker, Solari & Hoffmann, 2002",current,"Baker, Solari & Hoffmann, 2002",bats,1,2026-11-26,,in use
 Carollia subrufa,138697,species,Carollia subrufa,,current,,bats,1,2026-11-26,,in use
 Carpitalpa arendsi,745245,species,Carpitalpa arendsi,"(Lundholm, 1955)",current,"(Lundholm, 1955)",placentals,1,2026-11-26,,in use
+Carpodacus cassinii,372289,species,Haemorhous cassinii,,basionym,"Baird, 1854",birds,1,2026-12-03,,in use
+Carpodacus erythrinus,175930,species,Carpodacus erythrinus,"(Pallas, 1770)",current,"(Pallas, 1770)",birds,1,2026-12-03,,in use
+Carpodacus mexicanus,30427,species,Haemorhous mexicanus,,homotypic_synonym,"(Statius Mueller, PL, 1776)",birds,1,2026-12-03,,in use
 Carpolestes simpsoni,,,,,not_found,,,0,2026-11-26,,in use
 Carpomys melanurus,2219198,species,Carpomys melanurus,"Thomas, 1895",current,"Thomas, 1895",rodents,1,2026-11-26,,in use
 Carpomys phaeurus,349723,species,Carpomys phaeurus,"Thomas, 1895",current,"Thomas, 1895",rodents,1,2026-11-26,,in use
@@ -1512,6 +1552,7 @@ Cebus albifrons,9514,species,Cebus albifrons,,current,,primates,1,2026-11-26,,in
 Cebus apella,9515,species,Sapajus apella,,homotypic_synonym,"(Linnaeus, 1758)",primates,1,2026-11-26,,in use
 Cebus apella group,,,,,not_found,,,0,2026-11-26,,in use
 Cebus brunneus,,,,,not_found,,,0,2026-11-26,,in use
+Cebus capuchinus,,,,,not_found,,,0,2026-12-03,,in use
 Cebus capucinus,9516,species,Cebus capucinus,,current,,primates,1,2026-11-26,,in use
 Cebus capucinus group,,,,,not_found,,,0,2026-11-26,,in use
 Cebus capucinus linnaeus,,,,,not_found,,,0,2026-11-26,,in use
@@ -1523,6 +1564,7 @@ Cebus imitator,2715852,species,Cebus imitator,"Thomas, 1903",current,"Thomas, 19
 Cebus kaapori,37294,species,Cebus kaapori,"Queiroz, 1992",current,"Queiroz, 1992",primates,1,2026-11-26,,in use
 Cebus leucocephalus,,,,,not_found,,,0,2026-11-26,,in use
 Cebus malitiosus,,,,,not_found,,,0,2026-11-26,,in use
+Cebus nigrivittatus,37295,species,Cebus olivaceus,"Schomburgk, 1848",heterotypic_synonym,,primates,1,2026-12-03,,in use
 Cebus olivaceus,37295,species,Cebus olivaceus,"Schomburgk, 1848",current,"Schomburgk, 1848",primates,1,2026-11-26,,in use
 Cebus sp.,9517,species,Cebus sp.,,current,,primates,1,2026-11-26,,in use
 Cebus spp,,,,,not_found,,,0,2026-11-26,,in use
@@ -1779,6 +1821,7 @@ Chanos chanos,29144,species,Chanos chanos,,current,,ray-finned fishes,1,2026-11-
 Chaos carolinense,160823,species,Chaos carolinense,"(Wilson, 1900) King & Jahn, 1948",current,"(Wilson, 1900) King & Jahn, 1948",eukaryotes,1,2026-11-26,,in use
 Charadrius australis,50393,species,Peltohyas australis,,homotypic_synonym,"Gould, 1841",birds,1,2026-11-26,,in use
 Charadrius bicinctus,50394,species,Anarhynchus bicinctus,"(Jardine & Selby, 1827)",homotypic_synonym,"Jardine & Selby, 1827",birds,1,2026-11-26,,in use
+Charadrius dubius,3905138,species,Thinornis dubius,"(Scopoli, 1786)",basionym,"Scopoli, 1786",birds,1,2026-12-03,,in use
 Charadrius hiaticula,371911,species,Charadrius hiaticula,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-11-26,,in use
 Charadrius leschenaultii,656192,species,Anarhynchus leschenaultii,"(Lesson, 1826)",homotypic_synonym,"Lesson, 1826",birds,1,2026-11-26,,in use
 Charadrius mongolus,171267,species,Anarhynchus mongolus,"(Pallas, 1776)",homotypic_synonym,"Pallas, 1776",birds,1,2026-11-26,,in use
@@ -1983,6 +2026,7 @@ Clethrionomys rutilus,537920,species,Clethrionomys rutilus,"(Pallas, 1779)",curr
 Clethrionomys spp,,,,,not_found,,,0,2026-11-26,,in use
 Climacteris erythrops,254447,species,Climacteris erythrops,"Gould, 1841",current,"Gould, 1841",birds,1,2026-11-26,,in use
 Climacteris melanura,1763894,species,Climacteris melanurus,"Gould, 1843",homotypic_synonym,,birds,1,2026-11-26,,in use
+Climacteris melanurus,1763894,species,Climacteris melanurus,"Gould, 1843",current,"Gould, 1843",birds,1,2026-12-03,,in use
 Climacteris picumnus,175000,species,Climacteris picumnus,"Temminck & Laugier, 1824",current,"Temminck & Laugier, 1824",birds,1,2026-11-26,,in use
 Climacteris rufa,47695,species,Climacteris rufus,"Gould, 1841",homotypic_synonym,,birds,1,2026-11-26,,in use
 Climacteris rufus,47695,species,Climacteris rufus,"Gould, 1841",current,"Gould, 1841",birds,1,2026-11-26,,in use
@@ -2011,6 +2055,7 @@ Cnephaeus pachyotis,,,,,not_found,,,0,2026-12-02,,served name
 Cnephaeus platyops,,,,,not_found,,,0,2026-12-02,,served name
 Cnephaeus serotinus,3371021,species,Cnephaeus serotinus,"(von Schreber, 1774)",current,"(von Schreber, 1774)",bats,1,2026-11-26,,in use
 Cnephaeus tatei,3371022,species,Cnephaeus tatei,"(Ellerman & Morrison-Scott, 1951)",current,"(Ellerman & Morrison-Scott, 1951)",bats,1,2026-11-26,,in use
+Coccothraustes vespertinus,670343,species,Hesperiphona vespertina,,homotypic_synonym,,birds,1,2026-12-03,,in use
 Coccymys albidens,,,,,not_found,,,0,2026-11-26,,in use
 Coccymys ruemmleri,442568,species,Coccymys ruemmleri,,current,,rodents,1,2026-11-26,,in use
 Coelodonta antiquitatis,222863,species,Coelodonta antiquitatis,,current,,odd-toed ungulates,1,2026-11-26,,in use
@@ -2053,6 +2098,7 @@ Colluricincla megarhyncha,156160,species,Colluricincla megarhyncha,,current,,bir
 Colobus angolensis,54131,species,Colobus angolensis,"Sclater, 1860",current,"Sclater, 1860",primates,1,2026-11-26,,in use
 Colobus angolensis palliatus,336983,subspecies,Colobus angolensis palliatus,"Peters, 1868",current,"Peters, 1868",primates,1,2026-11-26,,in use
 Colobus guereza,33548,species,Colobus guereza,"Rüppell, 1835",current,"Rüppell, 1835",primates,1,2026-11-26,,in use
+Colobus kirkii,591937,species,Piliocolobus kirkii,,basionym,"Gray, 1868",primates,1,2026-12-03,,in use
 Colobus polykomos,9572,species,Colobus polykomos,"(Zimmermann, 1780)",current,"(Zimmermann, 1780)",primates,1,2026-11-26,,in use
 Colobus polykomos group,,,,,not_found,,,0,2026-11-26,,in use
 Colobus satanas,517012,species,Colobus satanas,"Waterhouse, 1838",current,"Waterhouse, 1838",primates,1,2026-11-26,,in use
@@ -2109,6 +2155,7 @@ Connochaetes taurinus,9927,species,Connochaetes taurinus,"(Burchell, 1824)",curr
 Conopophila albogularis,266346,species,Conopophila albogularis,,current,,birds,1,2026-11-26,,in use
 Conopophila rufogularis,266347,species,Conopophila rufogularis,,current,,birds,1,2026-11-26,,in use
 Conticribra weissflogii,1577725,species,Conticribra weissflogii,"(Grunow) K.Stachura-Suchoples & D.M.Williams, 2009",current,"(Grunow) K.Stachura-Suchoples & D.M.Williams, 2009",diatoms,1,2026-11-26,,in use
+Contopus virens,183524,species,Contopus virens,,current,,birds,1,2026-12-03,,in use
 Copsychus saularis,343929,species,Copsychus saularis,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-11-26,,in use
 Coptodon rendalli,8129,species,Coptodon rendalli,"(Boulenger, 1897)",current,"(Boulenger, 1897)",ray-finned fishes,1,2026-11-26,,in use
 Coptodon zillii,8130,species,Coptodon zillii,"(Gervais, 1848)",current,"(Gervais, 1848)",ray-finned fishes,1,2026-11-26,,in use
@@ -2139,6 +2186,7 @@ Corvus capensis,1196224,species,Corvus capensis,"Lichtenstein, 1823",current,"Li
 Corvus caurinus,279967,species,Corvus caurinus,"Baird, 1858",current,"Baird, 1858",birds,1,2026-11-26,,in use
 Corvus corax,56781,species,Corvus corax,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-11-26,,in use
 Corvus cornix,181096,species,Corvus cornix,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-11-26,,in use
+Corvus corone,30422,species,Corvus corone,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Corvus coronoides,108826,species,Corvus coronoides,"Vigors & Horsfield, 1827",current,"Vigors & Horsfield, 1827",birds,1,2026-11-26,,in use
 Corvus crassirostris,1196271,species,Corvus crassirostris,"Rüppell, 1836",current,"Rüppell, 1836",birds,1,2026-11-26,,in use
 Corvus cryptoleucus,134906,species,Corvus cryptoleucus,"Couch, 1854",current,"Couch, 1854",birds,1,2026-11-26,,in use
@@ -2175,6 +2223,7 @@ Coryphopterus nicholsi,151723,species,Rhinogobiops nicholsii,"(Bean, 1882)",hete
 Cosmocalanus darwinii,184743,species,Cosmocalanus darwinii,"(Lubbock, 1860)",current,"(Lubbock, 1860)",crustaceans,1,2026-11-26,,in use
 Cossypha caffra,228317,species,Cossypha caffra,,current,,birds,1,2026-11-26,,in use
 Coturnix chinensis,46218,species,Excalfactoria chinensis,"(Linnaeus, 1766)",basionym,"(Linnaeus, 1766)",birds,1,2026-11-26,,in use
+Coturnix coturnix,9091,species,Coturnix coturnix,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Coturnix japonica,93934,species,Coturnix japonica,"Temminck & Schlegel, 1849",current,"Temminck & Schlegel, 1849",birds,1,2026-11-26,,in use
 Coturnix pectoralis,116989,species,Coturnix pectoralis,"Gould, 1837",current,"Gould, 1837",birds,1,2026-11-26,,in use
 Crab-eating fox,9620,species,Cerdocyon thous,"(Linnaeus, 1766)",other,,carnivores,1,2026-11-26,,in use
@@ -2444,6 +2493,7 @@ Crunomys rajah,907928,species,Crunomys rajah,"(Thomas, 1894)",current,"(Thomas, 
 Crunomys suncoides,349704,species,Crunomys suncoides,"Rickart, Heaney, Tabaranza Jand Balete, 1998",current,"Rickart, Heaney, Tabaranza Jand Balete, 1998",rodents,1,2026-11-26,,in use
 Crunomys whiteheadi,69127,species,Crunomys whiteheadi,"(Thomas, 1894)",current,"(Thomas, 1894)",rodents,1,2026-11-26,,in use
 Crypsirina temia,257851,species,Crypsirina temia,,current,,birds,1,2026-11-26,,in use
+Cryptobranchus alleganiensis,43048,species,Cryptobranchus alleganiensis,"(Daudin, 1803)",current,"(Daudin, 1803)",salamanders,1,2026-12-03,,in use
 Cryptochloris wintoni,745252,species,Cryptochloris wintoni,"(Broom, 1907)",current,"(Broom, 1907)",placentals,1,2026-11-26,,in use
 Cryptochloris zyli,1662290,species,Cryptochloris zyli,"Shortridge & Carter, 1938",current,"Shortridge & Carter, 1938",placentals,1,2026-11-26,,in use
 Cryptoglosa verrucosa,,,,,not_found,,,0,2026-11-26,,in use
@@ -2649,6 +2699,7 @@ Cynomys mexicanus,99826,species,Cynomys mexicanus,"Merriam, 1892",current,"Merri
 Cynomys parvidens,99827,species,Cynomys parvidens,"Allen, 1905",current,"Allen, 1905",rodents,1,2026-11-26,,in use
 Cynomys sp.,,,,,not_found,,,0,2026-11-26,,in use
 Cynomys spp,,,,,not_found,,,0,2026-11-26,,in use
+Cynopithecus niger,,,,,not_found,,,0,2026-12-03,,in use
 Cynopterus brachyotis,58060,species,Cynopterus brachyotis,,current,,bats,1,2026-11-26,,in use
 Cynopterus horsfieldii,298109,species,Cynopterus horsfieldii,"Gray, 1843",current,"Gray, 1843",bats,1,2026-11-26,,in use
 Cynopterus luzoniensis,,,,,not_found,,,0,2026-11-26,,in use
@@ -2791,6 +2842,7 @@ Delphinus capensis,103584,species,Delphinus capensis,"Gray, 1828",current,"Gray,
 Delphinus delphis,9728,species,Delphinus delphis,"Linnaeus, 1758",current,"Linnaeus, 1758",whales & dolphins,1,2026-11-26,,in use
 Delphinus sp.,,,,,not_found,,,0,2026-11-26,,in use
 Deltamys kempi,230084,species,Deltamys kempi,"Thomas, 1917",current,"Thomas, 1917",rodents,1,2026-11-26,,in use
+Dendragapus obscurus,90755,species,Dendragapus obscurus,,current,,birds,1,2026-12-03,,in use
 Dendrocitta cinerascens,2018475,species,Dendrocitta cinerascens,"Sharpe, 1879",current,"Sharpe, 1879",birds,1,2026-12-02,,served name
 Dendrocitta cinerascense,,,,,not_found,,,0,2026-11-26,,in use
 Dendrocitta formosae,257853,species,Dendrocitta formosae,"Swinhoe, 1863",current,"Swinhoe, 1863",birds,1,2026-11-26,,in use
@@ -2806,6 +2858,11 @@ Dendrohyrax dorsalis,42325,species,Dendrohyrax dorsalis,,current,,placentals,1,2
 Dendrohyrax sp.,3413537,species,Dendrohyrax sp.,,current,,placentals,1,2026-11-26,,in use
 Dendrohyrax spp,,,,,not_found,,,0,2026-11-26,,in use
 Dendrohyrax validus,358129,species,Dendrohyrax arboreus,,heterotypic_synonym,"True, 1890",placentals,1,2026-11-26,,in use
+Dendroica caerulescens,231566,species,Setophaga caerulescens,"(Gmelin, 1789)",homotypic_synonym,,birds,1,2026-12-03,,in use
+Dendroica coronata,111975,species,Setophaga coronata,,homotypic_synonym,"(Linnaeus, 1766)",birds,1,2026-12-03,,in use
+Dendroica dominica,65569,species,Setophaga dominica,"(Linnaeus, 1766)",homotypic_synonym,,birds,1,2026-12-03,,in use
+Dendroica palmarum,231567,species,Setophaga palmarum,"(Gmelin, 1789)",homotypic_synonym,,birds,1,2026-12-03,,in use
+Dendroica pinus,182907,species,Setophaga pinus,"(Wilson, A, 1811)",homotypic_synonym,,birds,1,2026-12-03,,in use
 Dendrolagus benettianus,,,,,not_found,,,0,2026-11-26,,in use
 Dendrolagus bennetianus,,,,,not_found,,,0,2026-11-26,,in use
 Dendrolagus bennettianus,168239,species,Dendrolagus bennettianus,"De Vis, 1886",current,"De Vis, 1886",marsupials,1,2026-11-26,,in use
@@ -2882,6 +2939,7 @@ Desmodus rotundus,9430,species,Desmodus rotundus,,current,,bats,1,2026-11-26,,in
 Desmodus rufus,,,,,not_found,,,0,2026-11-26,,in use
 Desmodus sp,,,,,not_found,,,0,2026-11-26,,in use
 Desmodus stocki,,,,,not_found,,,0,2026-11-26,,in use
+Desmognathus quadramaculatus,52105,species,Desmognathus quadramaculatus,,current,,salamanders,1,2026-12-03,,in use
 Desmomys harringtoni,121587,species,Desmomys harringtoni,,current,,rodents,1,2026-11-26,,in use
 Desmomys yaldeni,,,,,not_found,,,0,2026-11-26,,in use
 Dexiostoma campylum,5927,species,Dexiostoma campylum,"(Stokes, 1886) Jankowski, 1967",current,"(Stokes, 1886) Jankowski, 1967",ciliates,1,2026-11-26,,in use
@@ -3213,9 +3271,13 @@ Emballonura semicaudata,170234,species,Emballonura semicaudata,"(Peale, 1848)",c
 Emballonura serii,450945,species,Emballonura serii,"Flannery, 1994",current,"Flannery, 1994",bats,1,2026-11-26,,in use
 Emballonura tiavato,3371138,species,Paremballonura tiavato,"(Goodman, Cardiff, Ranivo, Russell & Yoder, 2006)",basionym,"Goodman, Cardiff, Ranivo, Russell & Yoder, 2006",bats,1,2026-11-26,,in use
 Emberiza capensis,504294,species,Emberiza capensis,"Linnaeus, 1766",current,"Linnaeus, 1766",birds,1,2026-11-26,,in use
+Emberiza citrinella,37595,species,Emberiza citrinella,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
+Emberiza hortulana,498208,species,Emberiza hortulana,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
+Emberiza schoeniclus,30425,species,Emberiza schoeniclus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Embiotoca lateralis,229144,species,Embiotoca lateralis,"Agassiz, 1854",current,"Agassiz, 1854",ray-finned fishes,1,2026-11-26,,in use
 Emiliania huxleyi,2903,species,Emiliania huxleyi,(Lohmann) W.W.Hay & H.P.Mohler,current,(Lohmann) W.W.Hay & H.P.Mohler,haptophytes,1,2026-11-26,,in use
 Empidonax occidentalis,209626,species,Empidonax occidentalis,"Nelson, 1897",current,"Nelson, 1897",birds,1,2026-11-26,,in use
+Empidonax virescens,209628,species,Empidonax virescens,,current,,birds,1,2026-12-03,,in use
 Emydoidea blandingii,85613,species,Emydoidea blandingii,,current,,turtles,1,2026-11-26,,in use
 Emys orbicularis,82168,species,Emys orbicularis,,current,,turtles,1,2026-11-26,,in use
 Enchisthenes hartii,27654,species,Artibeus hartii,,homotypic_synonym,,bats,1,2026-11-26,,in use
@@ -3349,6 +3411,7 @@ Eremiornis carteri,979578,species,Poodytes carteri,,basionym,"North, 1900",birds
 Eremitalpa granti,481707,species,Eremitalpa granti,,current,,placentals,1,2026-11-26,,in use
 Eremitalpa namibensis,1662291,subspecies,Eremitalpa granti namibensis,"Bauer & Niethammer, 1959",homotypic_synonym,,placentals,1,2026-11-26,,in use
 Eremodipus lichtensteini,35739,species,Eremodipus lichtensteini,,current,,rodents,1,2026-11-26,,in use
+Eremophila alpestris,135430,species,Eremophila alpestris,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Eremoryzomys polius,530169,species,Eremoryzomys polius,"(Osgood, 1913)",current,"(Osgood, 1913)",rodents,1,2026-11-26,,in use
 Eremotherium laurillardi,,,,,not_found,,,0,2026-11-26,,in use
 Erethizon dorsata,,,,,not_found,,,0,2026-11-26,,in use
@@ -3456,6 +3519,7 @@ Eulemur rufus,859983,species,Eulemur rufus,"(Audebert, 1799)",current,"(Audebert
 Eulemur sanfordi,122225,species,Eulemur sanfordi,"Archbold, 1932",current,"Archbold, 1932",primates,1,2026-11-26,,in use
 Eulemur sp.,,,,,not_found,,,0,2026-11-26,,in use
 Eulemur variegatus,,,,,not_found,,,0,2026-11-26,,in use
+Eumeces obsoletus,463535,species,Plestiodon obsoletus,"Baird & Girard, 1852",homotypic_synonym,,lizards & snakes,1,2026-12-03,,in use
 Eumeces schneiderii,273655,species,Eumeces schneiderii,,current,,lizards & snakes,1,2026-11-26,,in use
 Eumetopias jubatus,34886,species,Eumetopias jubatus,"(Schreber, 1776)",current,"(Schreber, 1776)",carnivores,1,2026-11-26,,in use
 Eumetopius jubatus,,,,,not_found,,,0,2026-11-26,,in use
@@ -3489,6 +3553,7 @@ Euphausia crystallorophias,48141,species,Euphausia crystallorophias,"Holt & Tatt
 Euphausia diomedeae,429154,species,Euphausia diomedeae,"Ortmann, 1894",current,"Ortmann, 1894",crustaceans,1,2026-11-26,,in use
 Euphausia distinguenda,290138,species,Euphausia distinguenda,"Hansen, 1911",current,"Hansen, 1911",crustaceans,1,2026-11-26,,in use
 Euphausia gibboides,290140,species,Euphausia gibboides,"Ortmann, 1893",current,"Ortmann, 1893",crustaceans,1,2026-11-26,,in use
+Euphausia krohni,150493,species,Euphausia krohni,,current,,crustaceans,1,2026-12-03,,in use
 Euphausia krohnii,150493,species,Euphausia krohni,,heterotypic_synonym,,crustaceans,1,2026-11-26,,in use
 Euphausia pacifica,102976,species,Euphausia pacifica,"Hansen, 1911",current,"Hansen, 1911",crustaceans,1,2026-11-26,,in use
 Euphausia superba,6819,species,Euphausia superba,"Dana, 1850",current,"Dana, 1850",crustaceans,1,2026-11-26,,in use
@@ -3573,6 +3638,7 @@ Falco cherrug,345164,species,Falco cherrug,"Gray, 1834",current,"Gray, 1834",bir
 Falco longipennis,321056,species,Falco longipennis,"Swainson, 1837",current,"Swainson, 1837",birds,1,2026-11-26,,in use
 Falco peregrinus,8954,species,Falco peregrinus,"Tunstall, 1771",current,"Tunstall, 1771",birds,1,2026-11-26,,in use
 Falco sparverius,56350,species,Falco sparverius,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-11-26,,in use
+Falco subbuteo,344233,species,Falco subbuteo,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Falco subniger,495978,species,Falco subniger,"Gray, 1843",current,"Gray, 1843",birds,1,2026-11-26,,in use
 Falco tinnunculus,100819,species,Falco tinnunculus,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-11-26,,in use
 Falcunculus frontatus,254539,species,Falcunculus frontatus,"(Latham, 1801)",current,"(Latham, 1801)",birds,1,2026-11-26,,in use
@@ -3649,6 +3715,8 @@ Frateromys fratrorum,3049460,species,Frateromys fratrorum,"(Thomas, 1896)",curre
 Fregata aquila,244445,species,Fregata aquila,,current,,birds,1,2026-11-26,,in use
 Fregata minor,57241,species,Fregata minor,,current,,birds,1,2026-11-26,,in use
 Fresno kangaroo rat,323374,species,Dipodomys nitratoides,"Merriam, 1894",other,,rodents,1,2026-11-26,,in use
+Fringilla coelebs,37598,species,Fringilla coelebs,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
+Fringilla montifringilla,36255,species,Fringilla montifringilla,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Frontinella pyramitela,329899,species,Frontinella communis,"(Hentz, 1850)",heterotypic_synonym,"(Walckenaer, 1842)",spiders,1,2026-11-26,,in use
 Frontonia leucas,326279,species,Frontonia leucas,"(Ehrenberg, 1834) Ehrenberg, 1838",current,"(Ehrenberg, 1834) Ehrenberg, 1838",ciliates,1,2026-11-26,,in use
 Fukomys amatus,423608,species,Fukomys amatus,,current,,rodents,1,2026-11-26,,in use
@@ -3730,6 +3798,7 @@ Galenomys garleppii,3369995,species,Galenomys garleppii,"(Thomas, 1898)",current
 Galeocerdo cuvier,7819,species,Galeocerdo cuvier,"(Peron & Lesueur, 1822)",current,"(Peron & Lesueur, 1822)",sharks & rays,1,2026-11-26,,in use
 Galeopterus variegates,,,,,not_found,,,0,2026-11-26,,in use
 Galeopterus variegatus,482537,species,Galeopterus variegatus,,current,,placentals,1,2026-11-26,,in use
+Galeopterus variegatus peninsulae,586975,subspecies,Galeopterus variegatus peninsulae,"Thomas, 1908",current,"Thomas, 1908",placentals,1,2026-12-03,,in use
 Galerella flavescens,1230392,species,Galerella flavescens,"(Bocage, 1889)",current,"(Bocage, 1889)",carnivores,1,2026-11-26,,in use
 Galerella ochracea,,,,,not_found,,,0,2026-11-26,,in use
 Galerella pulverulenta,3370054,species,Herpestes pulverulentus,"Wagner, 1839",homotypic_synonym,"(Wagner, 1839)",carnivores,1,2026-11-26,,in use
@@ -3811,6 +3880,7 @@ Geocapromys brownii,1543402,species,Geocapromys brownii,"(Fischer, 1830)",curren
 Geocapromys columbianus,2779808,species,Geocapromys columbianus,,current,,rodents,1,2026-11-26,,in use
 Geocapromys ingrahami,1543403,species,Geocapromys ingrahami,"(J. A. Allen, 1891)",current,"(J. A. Allen, 1891)",rodents,1,2026-11-26,,in use
 Geocapromys thoracatus,2220035,species,Geocapromys thoracatus,"(True, 1888)",current,"(True, 1888)",rodents,1,2026-11-26,,in use
+Geococcyx californianus,8947,species,Geococcyx californianus,,current,,birds,1,2026-12-03,,in use
 Geoffroyus geoffroyi,2301437,species,Geoffroyus geoffroyi,"(Bechstein, 1811)",current,"(Bechstein, 1811)",birds,1,2026-11-26,,in use
 Geogale aurita,176117,species,Geogale aurita,"Milne-Edwards & Grandidier, 1872",current,"Milne-Edwards & Grandidier, 1872",placentals,1,2026-11-26,,in use
 Geomys arenarius,108582,species,Geomys arenarius,"Merriam, 1895",current,"Merriam, 1895",rodents,1,2026-11-26,,in use
@@ -3830,9 +3900,11 @@ Geophaps plumifera,471128,species,Geophaps plumifera,"Gould, 1842",current,"Goul
 Geophaps smithii,471130,species,Geophaps smithii,,current,,birds,1,2026-11-26,,in use
 Georychus capensis,10177,species,Georychus capensis,,current,,rodents,1,2026-11-26,,in use
 Geosciurus inauris,3371099,species,Geosciurus inauris,"(von Zimmermann, 1780)",current,"(von Zimmermann, 1780)",rodents,1,2026-11-26,,in use
+Geothlypis trichas,135433,species,Geothlypis trichas,"(Linnaeus, 1766)",current,"(Linnaeus, 1766)",birds,1,2026-12-03,,in use
 Geoxus annectens,2819878,species,Geoxus annectens,"(Patterson, 1992)",current,"(Patterson, 1992)",rodents,1,2026-11-26,,in use
 Geoxus michaelseni,2819879,species,Geoxus michaelseni,"(Matschie, 1898)",current,"(Matschie, 1898)",rodents,1,2026-12-02,,served name
 Geoxus valdivianus,29111,species,Geoxus valdivianus,,current,,rodents,1,2026-11-26,,in use
+Geranoaetus melanoleucus,223773,species,Geranoaetus melanoleucus,,current,,hawks & eagles,1,2026-12-03,,in use
 Gerbilliscus afer,3370000,species,Gerbilliscus afer,"(Gray, 1830)",current,"(Gray, 1830)",rodents,1,2026-11-26,,in use
 Gerbilliscus afra,3370000,species,Gerbilliscus afer,"(Gray, 1830)",homotypic_synonym,,rodents,1,2026-11-26,,in use
 Gerbilliscus boehmi,2135276,species,Gerbilliscus boehmi,"(Noack, 1887)",current,"(Noack, 1887)",rodents,1,2026-11-26,,in use
@@ -3986,6 +4058,7 @@ Gonyaulax tamarensis,2926,species,Alexandrium tamarense,(Lebour) Balech 1995,bas
 Gopher tortoise,38773,species,Gopherus polyphemus,,other,,turtles,1,2026-11-26,,in use
 Gopherus agassizii,38772,species,Gopherus agassizii,,current,,turtles,1,2026-11-26,,in use
 Gopherus agassizzi,,,,,not_found,,,0,2026-11-26,,in use
+Gopherus polyphemus,38773,species,Gopherus polyphemus,,current,,turtles,1,2026-12-03,,in use
 Gorilla beringei,499232,species,Gorilla beringei,"Matschie, 1903",current,"Matschie, 1903",primates,1,2026-11-26,,in use
 Gorilla beringei graueri,46359,subspecies,Gorilla beringei graueri,"Matschie, 1914",current,"Matschie, 1914",primates,1,2026-11-26,,in use
 Gorilla gorilla,9593,species,Gorilla gorilla,"(Savage, 1847)",current,"(Savage, 1847)",primates,1,2026-11-26,,in use
@@ -4096,6 +4169,7 @@ Hadrosciurus igniventris,1473561,species,Hadrosciurus igniventris,"(Wagner, 1842
 Hadrosciurus pyrrhinus,1473562,species,Hadrosciurus pyrrhinus,"(Thomas, 1898)",current,"(Thomas, 1898)",rodents,1,2026-11-26,,in use
 Haematopus fuliginosus,2448686,species,Haematopus fuliginosus,"Gould, 1845",current,"Gould, 1845",birds,1,2026-11-26,,in use
 Haematopus longirostris,2963358,species,Haematopus longirostris,"Vieillot, 1817",current,"Vieillot, 1817",birds,1,2026-11-26,,in use
+Haematopus ostralegus,31908,species,Haematopus ostralegus,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Haeromys margarettae,,,,,not_found,,,0,2026-11-26,,in use
 Haeromys minahassae,2683856,species,Haeromys minahassae,"(Thomas, 1896)",current,"(Thomas, 1896)",rodents,1,2026-11-26,,in use
 Haeromys pusillus,,,,,not_found,,,0,2026-11-26,,in use
@@ -4260,6 +4334,7 @@ Hippidion saldiasi,216182,species,Hippidion saldiasi,"Roth, 1899",current,"Roth,
 Hippocamelus antisensis,371035,species,Hippocamelus antisensis,,current,,even-toed ungulates & whales,1,2026-11-26,,in use
 Hippocamelus bisulcus,397614,species,Hippocamelus bisulcus,,current,,even-toed ungulates & whales,1,2026-11-26,,in use
 Hippoglossus hippoglossus,8267,species,Hippoglossus hippoglossus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",ray-finned fishes,1,2026-11-26,,in use
+Hippolais icterina,68497,species,Hippolais icterina,"(Vieillot, 1817)",current,"(Vieillot, 1817)",birds,1,2026-12-03,,in use
 Hippopotamus amphibius,9833,species,Hippopotamus amphibius,"Linnaeus, 1758",current,"Linnaeus, 1758",even-toed ungulates & whales,1,2026-11-26,,in use
 Hippopotamus lemerlei,,,,,not_found,,,0,2026-11-26,,in use
 Hippopotamus madagascariensis,,,,,not_found,,,0,2026-11-26,,in use
@@ -4581,6 +4656,7 @@ Ichthyomys stolzmanni,2028560,species,Ichthyomys stolzmanni,"Thomas, 1893",curre
 Ichthyomys tweedii,2928172,species,Ichthyomys tweedii,"Anthony, 1921",current,"Anthony, 1921",rodents,1,2026-11-26,,in use
 Ictalurus nebulosus,27778,species,Ameiurus nebulosus,"(Lesueur, 1819)",homotypic_synonym,,ray-finned fishes,1,2026-11-26,,in use
 Icterine warbler,68497,species,Hippolais icterina,"(Vieillot, 1817)",other,,birds,1,2026-11-26,,in use
+Icterus galbula,105513,species,Icterus galbula,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Ictidomys mexicanus,99844,species,Ictidomys mexicanus,"(Erxleben, 1777)",current,"(Erxleben, 1777)",rodents,1,2026-11-26,,in use
 Ictidomys parvidens,99846,species,Ictidomys parvidens,"(Mearns, 1896)",current,"(Mearns, 1896)",rodents,1,2026-11-26,,in use
 Ictidomys tridecemlineatus,43179,species,Ictidomys tridecemlineatus,,current,,rodents,1,2026-11-26,,in use
@@ -4762,7 +4838,9 @@ Lampanyctus ritteri,319541,species,Nannobrachium ritteri,"(Gilbert, 1915)",basio
 Lampetra fluviatilis,7748,species,Lampetra fluviatilis,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",lampreys,1,2026-11-26,,in use
 Lampornis clemenciae,347501,species,Lampornis clemenciae,,current,,birds,1,2026-11-26,,in use
 Lampronycteris brachyotis,148063,species,Lampronycteris brachyotis,"(Dobson, 1879)",current,"(Dobson, 1879)",bats,1,2026-11-26,,in use
+Lanius collurio,56324,species,Lanius collurio,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Lanius cristatus,337178,species,Lanius cristatus,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-11-26,,in use
+Lanius excubitor,158049,species,Lanius excubitor,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Laonastes aenigmamus,340180,species,Laonastes aenigmamus,"Jenkins, Kilpatrick, Robinson & Timmins, 2005",current,"Jenkins, Kilpatrick, Robinson & Timmins, 2005",rodents,1,2026-11-26,,in use
 Large flying fox,132908,species,Pteropus vampyrus,,other,,bats,1,2026-11-26,,in use
 Large hairy armadillo,29080,species,Chaetophractus villosus,,other,,placentals,1,2026-11-26,,in use
@@ -4773,8 +4851,10 @@ Lariscus insignis,226558,species,Lariscus insignis,"(Cuvier, 1821)",current,"(Cu
 Lariscus niobe,1684327,species,Lariscus niobe,"(Thomas, 1898)",current,"(Thomas, 1898)",rodents,1,2026-11-26,,in use
 Lariscus obscurus,1684337,species,Lariscus obscurus,"(Miller, 1903)",current,"(Miller, 1903)",rodents,1,2026-11-26,,in use
 Larus argentatus,35669,species,Larus argentatus,"Pontoppidan, 1763",current,"Pontoppidan, 1763",birds,1,2026-11-26,,in use
+Larus canus,28681,species,Larus canus,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Larus delawarensis,126683,species,Larus delawarensis,"Ord, 1815",current,"Ord, 1815",birds,1,2026-11-26,,in use
 Larus dominicanus,37036,species,Larus dominicanus,"Lichtenstein, 1823",current,"Lichtenstein, 1823",birds,1,2026-11-26,,in use
+Larus occidentalis,126713,species,Larus occidentalis,"Audubon, 1839",current,"Audubon, 1839",birds,1,2026-12-03,,in use
 Larus pacificus,328040,species,Larus pacificus,"Latham, 1801",current,"Latham, 1801",birds,1,2026-11-26,,in use
 Larus philadelphia,3149563,species,Chroicocephalus philadelphia,"(Ord, 1815)",homotypic_synonym,,birds,1,2026-11-26,,in use
 Larvivora cyane,228306,species,Larvivora cyane,"(Pallas, 1776)",current,"(Pallas, 1776)",birds,1,2026-11-26,,in use
@@ -4851,6 +4931,8 @@ Lenomys meyeri,2683857,species,Lenomys meyeri,"(Jentink, 1879)",current,"(Jentin
 Lenothrix cana,3370147,species,Lenothrix cana,"Miller, 1903",current,"Miller, 1903",rodents,1,2026-12-02,,served name
 Lenothrix canus,,,,,not_found,,,0,2026-11-26,,in use
 Lenoxus apicalis,29115,species,Lenoxus apicalis,,current,,rodents,1,2026-11-26,,in use
+Leonthopithecus chrysomelas,,,,,not_found,,,0,2026-12-03,,in use
+Leonthopithecus rosalia,,,,,not_found,,,0,2026-12-03,,in use
 Leontocebus cruzlimai,1618156,species,Leontocebus cruzlimai,"(Hershkovitz, 1966)",current,"(Hershkovitz, 1966)",primates,1,2026-11-26,,in use
 Leontocebus fuscicollis,9487,species,Leontocebus fuscicollis,"(Spix, 1823)",current,"(Spix, 1823)",primates,1,2026-11-26,,in use
 Leontocebus fuscicollis fuscicollis,48018,subspecies,Leontocebus fuscicollis fuscicollis,"(Spix, 1823)",current,"(Spix, 1823)",primates,1,2026-11-26,,in use
@@ -4947,6 +5029,7 @@ Leptonycteris curasoae,55054,species,Leptonycteris curasoae,"Miller, 1900",curre
 Leptonycteris nivalis,59456,species,Leptonycteris nivalis,,current,,bats,1,2026-11-26,,in use
 Leptonycteris sanbomi,,,,,not_found,,,0,2026-11-26,,in use
 Leptonycteris yerbabuenae,700936,species,Leptonycteris yerbabuenae,"Martínez & Villa, 1940",current,"Martínez & Villa, 1940",bats,1,2026-11-26,,in use
+Leptoptilos crumenifer,3150064,species,Leptoptilos crumenifer,"(Lesson, 1831)",current,"(Lesson, 1831)",birds,1,2026-12-03,,in use
 Leptoptilos crumeniferus,3150064,species,Leptoptilos crumenifer,"(Lesson, 1831)",homotypic_synonym,,birds,1,2026-11-26,,in use
 Leptosciurus mimulus,2749092,species,Leptosciurus mimulus,"(Thomas, 1898)",current,"(Thomas, 1898)",rodents,1,2026-11-26,,in use
 Leptosciurus pucheranii,2749098,species,Leptosciurus pucheranii,"(Fitzinger, 1867)",current,"(Fitzinger, 1867)",rodents,1,2026-11-26,,in use
@@ -5089,6 +5172,7 @@ Lonchorhina orinocensis,249006,species,Lonchorhina orinocensis,"Linares & Ojasti
 Lonchothrix emiliae,176505,species,Lonchothrix emiliae,"Thomas, 1920",current,"Thomas, 1920",rodents,1,2026-11-26,,in use
 Lonchura maja,414889,species,Lonchura maja,,current,,birds,1,2026-11-26,,in use
 Lonchura malacca,357702,species,Lonchura malacca,,current,,birds,1,2026-11-26,,in use
+Lonchura striata,40157,species,Lonchura striata,"(Linnaeus, 1766)",current,"(Linnaeus, 1766)",birds,1,2026-12-03,,in use
 Long-eared hedgehog,217708,species,Hemiechinus auritus,,other,,insectivores,1,2026-11-26,,in use
 Long-eared owl,111810,species,Asio otus,"(Linnaeus, 1758)",other,,birds,1,2026-11-26,,in use
 Long-nosed bandicoot,9344,species,Perameles nasuta,"Geoffroy Saint-Hilaire, 1804",other,,marsupials,1,2026-11-26,,in use
@@ -5164,6 +5248,8 @@ Loris lydekkerianus,300163,species,Loris lydekkerianus,"Cabrera, 1908",current,"
 Loris tardigradus,9468,species,Loris tardigradus,,current,,primates,1,2026-11-26,,in use
 Loris tardigradus tardigradus,1738049,subspecies,Loris tardigradus tardigradus,,current,,primates,1,2026-11-26,,in use
 Lowland paca,108852,species,Cuniculus paca,"(Linnaeus, 1766)",other,,rodents,1,2026-11-26,,in use
+Loxia curvirostra,64802,species,Loxia curvirostra,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
+Loxia leucoptera,96539,species,Loxia leucoptera,"Gmelin, 1789",current,"Gmelin, 1789",birds,1,2026-12-03,,in use
 Loxodonta africana,9785,species,Loxodonta africana,,current,,placentals,1,2026-11-26,,in use
 Loxodonta africana knochenhaueri,691503,subspecies,Loxodonta africana knochenhaueri,,current,,placentals,1,2026-11-26,,in use
 Loxodonta cyclotis,99490,species,Loxodonta cyclotis,"(Matschie, 1900)",current,"(Matschie, 1900)",placentals,1,2026-11-26,,in use
@@ -5176,6 +5262,7 @@ Loxosceles laeta,58217,species,Loxosceles laeta,,current,,spiders,1,2026-11-26,,
 Loxosceles unicolor,,,,,not_found,,,0,2026-11-26,,in use
 Lucilia sericata,13632,species,Lucilia sericata,"(Meigen, 1826)",current,"(Meigen, 1826)",flies,1,2026-11-26,,in use
 Lugensa brevirostris,37064,species,Aphrodroma brevirostris,"(Lesson, 1831)",homotypic_synonym,,birds,1,2026-11-26,,in use
+Lullula arborea,215315,species,Lullula arborea,,current,,birds,1,2026-12-03,,in use
 Lumbricus terrestris,6398,species,Lumbricus terrestris,"Linnaeus, 1758",current,"Linnaeus, 1758",segmented worms,1,2026-11-26,,in use
 Lundomys molitor,218791,species,Lundomys molitor,,current,,rodents,1,2026-11-26,,in use
 Lupulella adusta,3371110,species,Lupulella adusta,"(Sundevall, 1847)",current,"(Sundevall, 1847)",carnivores,1,2026-11-26,,in use
@@ -5221,6 +5308,7 @@ Macaca arctoides,9540,species,Macaca arctoides,"Geoffroy Saint-Hilaire, 1830",cu
 Macaca assamensis,9551,species,Macaca assamensis,"(M'Clelland, 1840)",current,"(M'Clelland, 1840)",primates,1,2026-11-26,,in use
 Macaca brunnescens,90381,species,Macaca brunnescens,,current,,primates,1,2026-11-26,,in use
 Macaca cyclopis,78449,species,Macaca cyclopis,,current,,primates,1,2026-11-26,,in use
+Macaca cyclopsis,,,,,not_found,,,0,2026-12-03,,in use
 Macaca fascicularis,9541,species,Macaca fascicularis,"Raffles, 1821",current,"Raffles, 1821",primates,1,2026-11-26,,in use
 Macaca fascicularis group,,,,,not_found,,,0,2026-11-26,,in use
 Macaca fuscata,9542,species,Macaca fuscata,,current,,primates,1,2026-11-26,,in use
@@ -5243,11 +5331,13 @@ Macaca pileatus,,,,,not_found,,,0,2026-11-26,,in use
 Macaca radiata,9548,species,Macaca radiata,,current,,primates,1,2026-11-26,,in use
 Macaca rhesus,,,,,not_found,,,0,2026-11-26,,in use
 Macaca siberu,244255,species,Macaca siberu,"Fuentes & Olson, 1995",current,"Fuentes & Olson, 1995",primates,1,2026-11-26,,in use
+Macaca silensis,,,,,not_found,,,0,2026-12-03,,in use
 Macaca silenus,54601,species,Macaca silenus,,current,,primates,1,2026-11-26,,in use
 Macaca sinica,9552,species,Macaca sinica,,current,,primates,1,2026-11-26,,in use
 Macaca sinica group,,,,,not_found,,,0,2026-11-26,,in use
 Macaca sinica sinica,,,,,not_found,,,0,2026-12-02,,served name
 Macaca sp.,9549,species,Macaca sp.,,current,,primates,1,2026-11-26,,in use
+Macaca speciosa,9540,species,Macaca arctoides,"Geoffroy Saint-Hilaire, 1830",heterotypic_synonym,,primates,1,2026-12-03,,in use
 Macaca sylvanus,9546,species,Macaca sylvanus,,current,,primates,1,2026-11-26,,in use
 Macaca sylvanus group,,,,,not_found,,,0,2026-11-26,,in use
 Macaca thibetana,54602,species,Macaca thibetana,,current,,primates,1,2026-11-26,,in use
@@ -5319,6 +5409,7 @@ Makalata macrura,176508,species,Makalata macrura,"(Wagner, 1842)",current,"(Wagn
 Makalata obscura,,,,,not_found,,,0,2026-11-26,,in use
 Makalata occasius,2171666,species,Leiuromys occasius,"(Thomas, 1921)",homotypic_synonym,,rodents,1,2026-11-26,,in use
 Makalata rhipidura,1568924,species,Toromys rhipidurus,,homotypic_synonym,,rodents,1,2026-11-26,,in use
+Malaclemys terrapin,8485,species,Malaclemys terrapin,Schoepff 1793,current,Schoepff 1793,turtles,1,2026-12-03,,in use
 Malacomys cansdalei,1001554,species,Malacomys cansdalei,"Ansell, 1958",current,"Ansell, 1958",rodents,1,2026-11-26,,in use
 Malacomys edwardsi,333388,species,Malacomys edwardsi,"Rochebrune, 1885",current,"Rochebrune, 1885",rodents,1,2026-11-26,,in use
 Malacomys longipes,112226,species,Malacomys longipes,"Milne-Edwards, 1877",current,"Milne-Edwards, 1877",rodents,1,2026-11-26,,in use
@@ -5447,6 +5538,7 @@ Martes foina,9659,species,Martes foina,,current,,carnivores,1,2026-11-26,,in use
 Martes gwatkinsii,,,,,not_found,,,0,2026-11-26,,in use
 Martes martes,29065,species,Martes martes,,current,,carnivores,1,2026-11-26,,in use
 Martes melampus,36721,species,Martes melampus,,current,,carnivores,1,2026-11-26,,in use
+Martes melampus tsuensis,556881,subspecies,Martes melampus tsuensis,,current,,carnivores,1,2026-12-03,,in use
 Martes zibellina,36722,species,Martes zibellina,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",carnivores,1,2026-11-26,,in use
 Masked booby,56068,species,Sula dactylatra,"Lesson, 1831",other,,birds,1,2026-11-26,,in use
 Massoutiera mzabi,92483,species,Massoutiera mzabi,,current,,rodents,1,2026-11-26,,in use
@@ -5543,6 +5635,7 @@ Megascapheus nayarensis,1330538,species,Megascapheus nayarensis,"(Mathis, Hafner
 Megascapheus sheldoni,3780037,species,Megascapheus sheldoni,"(Bailey, 1915)",current,"(Bailey, 1915)",rodents,1,2026-12-02,,served name
 Megascapheus townsendii,10012,species,Megascapheus townsendii,"(Bachman, 1839)",current,"(Bachman, 1839)",rodents,1,2026-11-26,,in use
 Megascapheus umbrinus,3774385,species,Megascapheus umbrinus,"(Richardson, 1829)",current,"(Richardson, 1829)",rodents,1,2026-11-26,,in use
+Megascops asio,81905,species,Megascops asio,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Megasorex gigas,268775,species,Megasorex gigas,,current,,insectivores,1,2026-11-26,,in use
 Megatherium americanum,2546660,species,Megatherium americanum,"Cuvier, 1796",current,"Cuvier, 1796",placentals,1,2026-11-26,,in use
 Megatherium tarijense,,,,,not_found,,,0,2026-11-26,,in use
@@ -5728,6 +5821,7 @@ Micoureus constantiae,867190,species,Marmosa constantiae,"Thomas, 1904",homotypi
 Micoureus paraguayanus,225729,species,Marmosa paraguayana,"(Tate, 1931)",homotypic_synonym,"(Tate, 1931)",marsupials,1,2026-11-26,,in use
 Micoureus phaeus,,,,,not_found,,,0,2026-11-26,,in use
 Micrathena sagittata,1481434,species,Micrathena sagittata,"(Walckenaer, 1841)",current,"(Walckenaer, 1841)",spiders,1,2026-11-26,,in use
+Micrathene whitneyi,57441,species,Micrathene whitneyi,,current,,birds,1,2026-12-03,,in use
 Microakodontomys transitorius,548550,species,Microakodontomys transitorius,"Hershkovitz, 1993",current,"Hershkovitz, 1993",rodents,1,2026-11-26,,in use
 Microcarbo melanoleucos,146618,species,Microcarbo melanoleucos,"(Vieillot, 1817)",current,"(Vieillot, 1817)",birds,1,2026-11-26,,in use
 Microcavia australis,181541,species,Microcavia australis,,current,,rodents,1,2026-11-26,,in use
@@ -5736,6 +5830,7 @@ Microcavia shiptoni,3064687,species,Microcavia shiptoni,"(Thomas, 1925)",current
 Microcebus arnholdi,864580,species,Microcebus arnholdi,"Louis Jr., Engberg, McGuire, McCormick, Randriamampionona, Ranaivoarisoa, Bailey et al., 2008",current,"Louis Jr., Engberg, McGuire, McCormick, Randriamampionona, Ranaivoarisoa, Bailey et al., 2008",primates,1,2026-11-26,,in use
 Microcebus berthae,143352,species,Microcebus berthae,"Rasoloarison, Goodman & Ganzhorn, 2000",current,"Rasoloarison, Goodman & Ganzhorn, 2000",primates,1,2026-11-26,,in use
 Microcebus bongolavensis,412750,species,Microcebus bongolavensis,"Olivieri, Zimmermann, Randrianambinina, Rassoloharijaona, Rakotondravony, Gsuchanski et al., 2006",current,"Olivieri, Zimmermann, Randrianambinina, Rassoloharijaona, Rakotondravony, Gsuchanski et al., 2006",primates,1,2026-11-26,,in use
+Microcebus cocquereli,,,,,not_found,,,0,2026-12-03,,in use
 Microcebus coquereli,47180,species,Mirza coquereli,,homotypic_synonym,,primates,1,2026-11-26,,in use
 Microcebus danfossi,412751,species,Microcebus danfossi,"Olivieri, Zimmermann, Randrianambinina, Rassoloharijaona, Rakotondravony, Gsuchanski et al., 2006",current,"Olivieri, Zimmermann, Randrianambinina, Rassoloharijaona, Rakotondravony, Gsuchanski et al., 2006",primates,1,2026-11-26,,in use
 Microcebus ganzhorni,2483760,species,Microcebus ganzhorni,"Hotaling, Foley, Lawrence, Bocanegra, Blanco, Rasoloarison, Kappeler, Barrett, Yoder, & Weisrock, 2016",current,"Hotaling, Foley, Lawrence, Bocanegra, Blanco, Rasoloarison, Kappeler, Barrett, Yoder, & Weisrock, 2016",primates,1,2026-11-26,,in use
@@ -5950,6 +6045,7 @@ Miniopterus minor,221086,species,Miniopterus minor,Peters 1867,current,Peters 18
 Miniopterus mullatus,,,,,not_found,,,0,2026-11-26,,in use
 Miniopterus natalensis,291302,species,Miniopterus natalensis,,current,,bats,1,2026-11-26,,in use
 Miniopterus newtoni,442103,species,Miniopterus newtonii,"Bocage, 1889",heterotypic_synonym,,bats,1,2026-11-26,,in use
+Miniopterus newtonii,442103,species,Miniopterus newtonii,"Bocage, 1889",current,"Bocage, 1889",bats,1,2026-12-03,,in use
 Miniopterus pallidus,291299,subspecies,Miniopterus schreibersii pallidus,"Thomas, 1907",homotypic_synonym,,bats,1,2026-11-26,,in use
 Miniopterus paululus,2715946,species,Miniopterus paululus,"Hollister, 1913",current,"Hollister, 1913",bats,1,2026-11-26,,in use
 Miniopterus petersoni,647617,species,Miniopterus petersoni,"Goodman, Ramasindrazana, Maminirina, Schoeman & Appleton, 2011",current,"Goodman, Ramasindrazana, Maminirina, Schoeman & Appleton, 2011",bats,1,2026-11-26,,in use
@@ -5982,6 +6078,7 @@ Misumenoidea sp.,,,,,not_found,,,0,2026-11-26,,in use
 Mixotoxodon larensis,,,,,not_found,,,0,2026-11-26,,in use
 Mnemiopsis leidyi,27923,species,Mnemiopsis leidyi,"Agassiz, 1865",current,"Agassiz, 1865",comb jellies,1,2026-11-26,,in use
 Mnemiopsis mccradyi,27923,species,Mnemiopsis leidyi,"Agassiz, 1865",heterotypic_synonym,,comb jellies,1,2026-11-26,,in use
+Mniotilta varia,182936,species,Mniotilta varia,"(Linnaeus, 1766)",current,"(Linnaeus, 1766)",birds,1,2026-12-03,,in use
 Moduza procris milonia,1402288,subspecies,Moduza procris milonia,"Fruhstorfer, 1906",current,"Fruhstorfer, 1906",butterflies,1,2026-11-26,,in use
 Moeritherium lyonsi,,,,,not_found,,,0,2026-11-26,,in use
 Mogera etigo,2835209,species,Mogera etigo,"Yoshiyuki & Imaizumi, 1991",current,"Yoshiyuki & Imaizumi, 1991",insectivores,1,2026-11-26,,in use
@@ -6142,6 +6239,8 @@ Moschus leucogaster,68414,species,Moschus leucogaster,"Hodgson, 1839",current,"H
 Moschus moschiferus,68415,species,Moschus moschiferus,"Linnaeus, 1758",current,"Linnaeus, 1758",even-toed ungulates & whales,1,2026-11-26,,in use
 Moschus sifanicus,68412,species,Moschus chrysogaster,"Hodgson, 1839",heterotypic_synonym,,even-toed ungulates & whales,1,2026-11-26,,in use
 Mosia nigrescens,450944,species,Mosia nigrescens,"Gray, 1843",current,"Gray, 1843",bats,1,2026-11-26,,in use
+Motacilla alba,45807,species,Motacilla alba,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
+Motacilla flava,180448,species,Motacilla flava,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Motacilla sp.,,,,,not_found,,,0,2026-11-26,,in use
 Motor vehicle accident,,,,,not_found,,,0,2026-11-26,,in use
 Mountain degu,,,,,not_found,,,0,2026-11-26,,in use
@@ -6308,6 +6407,7 @@ Myiagra alecto,338447,species,Myiagra alecto,"(Temminck, 1827)",current,"(Temmin
 Myiagra cyanoleuca,107231,species,Myiagra cyanoleuca,,current,,birds,1,2026-11-26,,in use
 Myiagra inquieta,381032,species,Myiagra inquieta,,current,,birds,1,2026-11-26,,in use
 Myiagra rubecula,381033,species,Myiagra rubecula,,current,,birds,1,2026-11-26,,in use
+Myiarchus crinitus,238987,species,Myiarchus crinitus,,current,,birds,1,2026-12-03,,in use
 Myiopsitta monachus,176066,species,Myiopsitta monachus,"(Boddaert, 1783)",current,"(Boddaert, 1783)",birds,1,2026-11-26,,in use
 Mylio macrocephalus,72011,species,Acanthopagrus schlegelii,"(Bleeker, 1854)",heterotypic_synonym,,ray-finned fishes,1,2026-11-26,,in use
 Mylodon darwinii,48784,species,Mylodon darwinii,"Owen, 1839",current,"Owen, 1839",placentals,1,2026-11-26,,in use
@@ -7610,6 +7710,7 @@ Parocnus browni,,,,,not_found,,,0,2026-11-26,,in use
 Parocnus serus,2546659,species,Parocnus serus,"Miller, 1929",current,"Miller, 1929",placentals,1,2026-11-26,,in use
 Parotomys brantsii,3774386,species,Otomys brantsii,"(Smith, 1834)",homotypic_synonym,,rodents,1,2026-11-26,,in use
 Parotomys littledalei,121579,species,Parotomys littledalei,"Thomas, 1918",current,"Thomas, 1918",rodents,1,2026-11-26,,in use
+Parula americana,125947,species,Setophaga americana,"(Linnaeus, 1758)",homotypic_synonym,,birds,1,2026-12-03,,in use
 Paruromys dominator,3049457,species,Taeromys dominator,"(Thomas, 1921)",homotypic_synonym,"(Thomas, 1921)",rodents,1,2026-11-26,,in use
 Parus ater,156567,species,Periparus ater,"(Linnaeus, 1758)",basionym,"Linnaeus, 1758",birds,1,2026-11-26,,in use
 Parus caeruleus,156563,species,Cyanistes caeruleus,"Linnaeus, 1758",basionym,"Linnaeus, 1758",birds,1,2026-11-26,,in use
@@ -7674,6 +7775,7 @@ Perameles eremiana,1031274,species,Perameles eremiana,"Spencer, 1897",current,"S
 Perameles gunnii,37737,species,Perameles gunnii,"Gray, 1838",current,"Gray, 1838",marsupials,1,2026-11-26,,in use
 Perameles nasuta,9344,species,Perameles nasuta,"Geoffroy Saint-Hilaire, 1804",current,"Geoffroy Saint-Hilaire, 1804",marsupials,1,2026-11-26,,in use
 Perca flavescens,8167,species,Perca flavescens,"(Mitchill, 1814)",current,"(Mitchill, 1814)",ray-finned fishes,1,2026-11-26,,in use
+Perdix perdix,9052,species,Perdix perdix,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Pergamasus crassipes,2234139,species,Pergamasus crassipes,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",mites & ticks,1,2026-11-26,,in use
 Perigonia lusca,325909,species,Perigonia lusca,"(Fabricius, 1777)",current,"(Fabricius, 1777)",moths & butterflies,1,2026-11-26,,in use
 Perimyotis subflavus,27672,species,Perimyotis subflavus,"(Cuvier, 1832)",current,"(Cuvier, 1832)",bats,1,2026-11-26,,in use
@@ -7683,6 +7785,7 @@ Perisoreus canadensis,54573,species,Perisoreus canadensis,,current,,birds,1,2026
 Perisoreus infaustus,56787,species,Perisoreus infaustus,,current,,birds,1,2026-11-26,,in use
 Peristeptus sp.,,,,,not_found,,,0,2026-11-26,,in use
 Perithemis tenera,237670,species,Perithemis tenera,"(Say, 1839)",current,"(Say, 1839)",dragonflies & damselflies,1,2026-11-26,,in use
+Pernis apivorus,43551,species,Pernis apivorus,,current,,hawks & eagles,1,2026-12-03,,in use
 Perodicticus edwardsi,9473,subspecies,Perodicticus potto edwarsi,"Bouvier, 1879",heterotypic_synonym,,primates,1,2026-11-26,,in use
 Perodicticus ibeanus,261737,subspecies,Perodicticus potto ibeanus,"Thomas, 1910",homotypic_synonym,,primates,1,2026-11-26,,in use
 Perodicticus potto,9472,species,Perodicticus potto,"(Mueller, 1766)",current,"(Mueller, 1766)",primates,1,2026-11-26,,in use
@@ -7858,6 +7961,8 @@ Petromyzon marinus,7757,species,Petromyzon marinus,"Linnaeus, 1758",current,"Lin
 Petrophassa albipennis,444146,species,Petrophassa albipennis,"Gould, 1841",current,"Gould, 1841",birds,1,2026-11-26,,in use
 Petropseudes dahli,3370629,species,Pseudochirops dahlii,"(Collett, 1895)",homotypic_synonym,,marsupials,1,2026-11-26,,in use
 Petrosaltator rozeti,237658,species,Petrosaltator rozeti,,current,,placentals,1,2026-11-26,,in use
+Petterus coronatus,,,,,not_found,,,0,2026-12-03,,in use
+Petterus rubriventer,,,,,not_found,,,0,2026-12-03,,in use
 Peucetia longipalpis,1506263,species,Peucetia longipalpis,"F. O. P.-Cambridge, 1902",current,"F. O. P.-Cambridge, 1902",spiders,1,2026-11-26,,in use
 Peucetia viridans,593451,species,Peucetia viridans,"(Hentz, 1832)",current,"(Hentz, 1832)",spiders,1,2026-11-26,,in use
 Pezoporus wallicus,35540,species,Pezoporus wallicus,"Kerr, 1792",current,"Kerr, 1792",birds,1,2026-11-26,,in use
@@ -7869,6 +7974,7 @@ Phaethon lepturus,97097,species,Phaethon lepturus,"Daudin, 1802",current,"Daudin
 Phaethon rubricauda,57073,species,Phaethon rubricauda,"Boddaert, 1783",current,"Boddaert, 1783",birds,1,2026-11-26,,in use
 Phainopepla nitens,161653,species,Phainopepla nitens,,current,,birds,1,2026-11-26,,in use
 Phaiomys leucurus,399230,species,Neodon leucurus,,basionym,"Blyth, 1863",rodents,1,2026-11-26,,in use
+Phalacrocorax auritus,56069,species,Phalacrocorax auritus,"(Lesson, 1831)",current,"(Lesson, 1831)",birds,1,2026-12-03,,in use
 Phalacrocorax carbo,9209,species,Phalacrocorax carbo,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-11-26,,in use
 Phalacrocorax carbo sinensis,1522883,subspecies,Phalacrocorax carbo sinensis,"(Blumenbach, 1798)",current,"(Blumenbach, 1798)",birds,1,2026-11-26,,in use
 Phalacrocorax fuscescens,137255,species,Phalacrocorax fuscescens,,current,,birds,1,2026-11-26,,in use
@@ -7995,6 +8101,7 @@ Phylidonyris novaehollandiae,266418,species,Phylidonyris novaehollandiae,"(Latha
 Phylidonyris pyrrhoptera,3150323,species,Phylidonyris pyrrhopterus,"(Latham, 1801)",homotypic_synonym,,birds,1,2026-11-26,,in use
 Phylidonyris pyrrhopterus,3150323,species,Phylidonyris pyrrhopterus,"(Latham, 1801)",current,"(Latham, 1801)",birds,1,2026-11-26,,in use
 Phyllergates cuculatus,330749,species,Phyllergates cucullatus,"Temminck, 1836",homotypic_synonym,,birds,1,2026-12-02,,served name
+Phyllergates cucullatus,330749,species,Phyllergates cucullatus,"Temminck, 1836",current,"Temminck, 1836",birds,1,2026-12-03,,served name
 Phyllodactylus gerrophygus,,,,,not_found,,,0,2026-11-26,,in use
 Phylloderma stenops,148072,species,Phylloderma stenops,"Peters, 1865",current,"Peters, 1865",bats,1,2026-11-26,,in use
 Phyllomys blainvillii,466159,species,Phyllomys blainvillii,"(Jourdan, 1837)",current,"(Jourdan, 1837)",rodents,1,2026-11-26,,in use
@@ -8015,6 +8122,8 @@ Phyllonycteris major,,,,,not_found,,,0,2026-11-26,,in use
 Phyllonycteris poeyi,270774,species,Phyllonycteris poeyi,,current,,bats,1,2026-11-26,,in use
 Phyllops falcatus,270772,species,Phyllops falcatus,,current,,bats,1,2026-11-26,,in use
 Phyllops silvai,,,,,not_found,,,0,2026-11-26,,in use
+Phylloscopus collybita,48150,species,Phylloscopus collybita,"(Vieillot, 1817)",current,"(Vieillot, 1817)",birds,1,2026-12-03,,in use
+Phylloscopus trochilus,9182,species,Phylloscopus trochilus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Phyllosoma larva,,,,,not_found,,,0,2026-11-26,,in use
 Phyllostomus discolor,89673,species,Phyllostomus discolor,"Wagner, 1843",current,"Wagner, 1843",bats,1,2026-11-26,,in use
 Phyllostomus elongates,,,,,not_found,,,0,2026-11-26,,in use
@@ -8049,10 +8158,13 @@ Phytocoris nigripubescens,,,,,not_found,,,0,2026-11-26,,in use
 Phytocoris vanduzeei,237291,species,Phytocoris vanduzeei,,current,,true bugs,1,2026-12-02,,served name
 Phytoseiulus persimilis,44414,species,Phytoseiulus persimilis,"Athias-Henriot, 1957",current,"Athias-Henriot, 1957",mites & ticks,1,2026-11-26,,in use
 Phytotoma rara,357725,species,Phytotoma rara,"Molina, 1782",current,"Molina, 1782",birds,1,2026-11-26,,in use
+Pica hudsonia,158052,species,Pica hudsonia,"(Sabine, 1823)",current,"(Sabine, 1823)",birds,1,2026-12-03,,in use
 Pica nuttalli,114087,species,Pica nuttalli,,current,,birds,1,2026-11-26,,in use
 Pica pica,34924,species,Pica pica,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-11-26,,in use
+Picoides pubescens,118200,species,Dryobates pubescens,"(Linnaeus, 1766)",basionym,"(Linnaeus, 1766)",birds,1,2026-12-03,,in use
 Pierolapithecus catalaunicus,,,,,not_found,,,0,2026-11-26,,in use
 Piliocolobus badius,164648,species,Piliocolobus badius,,current,,primates,1,2026-11-26,,in use
+Piliocolobus badius temminckii,491853,subspecies,Piliocolobus badius temminckii,,current,,primates,1,2026-12-03,,in use
 Piliocolobus bouvieri,,,,,not_found,,,0,2026-11-26,,in use
 Piliocolobus epieni,,,,,not_found,,,0,2026-11-26,,in use
 Piliocolobus foai,591938,species,Piliocolobus foai,,current,,primates,1,2026-11-26,,in use
@@ -8076,7 +8188,9 @@ Pine siskin,2201931,species,Spinus pinus,"(Wilson, 1810)",other,,birds,1,2026-11
 Pine warbler,182907,species,Setophaga pinus,"(Wilson, A, 1811)",other,,birds,1,2026-11-26,,in use
 Pinyon mouse,89101,species,Peromyscus truei,,other,,rodents,1,2026-11-26,,in use
 Pipanacoctomys aureus,227730,species,Pipanacoctomys aureus,"Mares, Braun, Barquez & Diaz, 2000",current,"Mares, Braun, Barquez & Diaz, 2000",rodents,1,2026-11-26,,in use
+Pipilo aberti,1729114,species,Melozone aberti,"(Baird, 1852)",other,,birds,1,2026-12-03,,in use
 Pipilo chlorurus,40202,species,Pipilo chlorurus,,current,,birds,1,2026-11-26,,in use
+Pipilo fuscus,40205,species,Melozone fusca,"Swainson, 1827",other,,birds,1,2026-12-03,,in use
 Pipistreiius pipistreiius,,,,,not_found,,,0,2026-11-26,,in use
 Pipistrellus abramus,105295,species,Pipistrellus abramus,,current,,bats,1,2026-11-26,,in use
 Pipistrellus adamsi,,,,,not_found,,,0,2026-11-26,,in use
@@ -8269,6 +8383,8 @@ Plesiadapis insignis,,,,,not_found,,,0,2026-11-26,,in use
 Plesiadapis tricuspidens,,,,,not_found,,,0,2026-11-26,,in use
 Plesionika rossignoli,,,,,not_found,,,0,2026-11-26,,in use
 Plesiorycteropus madagascariensis,,,,,not_found,,,0,2026-11-26,,in use
+Plethodon cinereus,141976,species,Plethodon cinereus,"(Green, 1818)",current,"(Green, 1818)",salamanders,1,2026-12-03,,in use
+Plethodon glutinosus,43042,species,Plethodon glutinosus,"(Green, 1818)",current,"(Green, 1818)",salamanders,1,2026-12-03,,in use
 Pleurobrachia pileus,140457,species,Pleurobrachia pileus,"(Müller, 1776) Looss, 1899",current,"(Müller, 1776) Looss, 1899",comb jellies,1,2026-11-26,,in use
 Pleuromamma robusta,1644136,species,Pleuromamma robusta,"(Dahl, 1893)",current,"(Dahl, 1893)",crustaceans,1,2026-11-26,,in use
 Pleuromonas jaculans,,,,,not_found,,,0,2026-11-26,,in use
@@ -8291,6 +8407,7 @@ Podogymnura truei,48905,species,Podogymnura truei,"Mearns, 1905",current,"Mearns
 Podomys floridanus,56323,species,Podomys floridanus,,current,,rodents,1,2026-11-26,,in use
 Podophrya fixa,1974332,species,Podophrya fixa,"O.F.Muller, 1786",current,"O.F.Muller, 1786",ciliates,1,2026-11-26,,in use
 Podoxymys roraimae,1604870,species,Podoxymys roraimae,"Anthony, 1929",current,"Anthony, 1929",rodents,1,2026-11-26,,in use
+Poecile atricapillus,48891,species,Poecile atricapillus,,current,,birds,1,2026-12-03,,in use
 Poecile carolinensis,48892,species,Poecile carolinensis,"Audubon, 1834",current,"Audubon, 1834",birds,1,2026-11-26,,in use
 Poecile cinctus,371923,species,Poecile cinctus,"(Boddaert, 1783)",current,"(Boddaert, 1783)",birds,1,2026-11-26,,in use
 Poecile gambeli,156549,species,Poecile gambeli,,current,,birds,1,2026-11-26,,in use
@@ -8355,6 +8472,7 @@ Pomatostomus temporalis,9178,species,Pomatostomus temporalis,,current,,birds,1,2
 Pongo abelii,9601,species,Pongo abelii,"Lesson, 1827",current,"Lesson, 1827",primates,1,2026-11-26,,in use
 Pongo pigmaeus,,,,,not_found,,,0,2026-11-26,,in use
 Pongo pygmaeus,9600,species,Pongo pygmaeus,"(Linnaeus, 1760)",current,"(Linnaeus, 1760)",primates,1,2026-11-26,,in use
+Pongo pygmaeus abelii,9601,species,Pongo abelii,"Lesson, 1827",homotypic_synonym,,primates,1,2026-12-03,,in use
 Pongo pygmeaus,,,,,not_found,,,0,2026-11-26,,in use
 Pongo sp,,,,,not_found,,,0,2026-11-26,,in use
 Pongo sp.,9603,species,Pongo sp.,,current,,primates,1,2026-11-26,,in use
@@ -8364,6 +8482,7 @@ Pontella danae,,,,,not_found,,,0,2026-11-26,,in use
 Pontoporia blainvillei,48723,species,Pontoporia blainvillei,,current,,whales & dolphins,1,2026-11-26,,in use
 Poodytes carteri,979578,species,Poodytes carteri,,current,,birds,1,2026-11-26,,in use
 Poodytes gramineus,260106,species,Poodytes gramineus,,current,,birds,1,2026-11-26,,in use
+Pooecetes gramineus,198943,species,Pooecetes gramineus,,current,,birds,1,2026-12-03,,in use
 Popilius sp.,,,,,not_found,,,0,2026-11-26,,in use
 Porcellio laevis,262335,species,Porcellio laevis,"Latreille, 1804",current,"Latreille, 1804",isopods,1,2026-11-26,,in use
 Porcula salvania,476284,species,Porcula salvania,"Hodgson, 1847",current,"Hodgson, 1847",even-toed ungulates & whales,1,2026-11-26,,in use
@@ -8418,6 +8537,7 @@ Presbytis comata,78452,species,Presbytis comata,,current,,primates,1,2026-11-26,
 Presbytis comata group,,,,,not_found,,,0,2026-11-26,,in use
 Presbytis cristatus,,,,,not_found,,,0,2026-11-26,,in use
 Presbytis femoralis,78453,species,Presbytis femoralis,,current,,primates,1,2026-11-26,,in use
+Presbytis francoisi,54180,species,Trachypithecus francoisi,"(de Pousargues, 1898)",homotypic_synonym,,primates,1,2026-12-03,,in use
 Presbytis frontata,1046092,species,Presbytis frontata,(Mueller 1838),current,(Mueller 1838),primates,1,2026-11-26,,in use
 Presbytis frontata group,,,,,not_found,,,0,2026-11-26,,in use
 Presbytis geei,,,,,not_found,,,0,2026-11-26,,in use
@@ -8429,9 +8549,12 @@ Presbytis melalophos sumatranus,3370617,species,Presbytis sumatrana,"(Müller &
 Presbytis mitrata,272115,subspecies,Presbytis melalophos mitrata,"Eschscholtz, 1821",homotypic_synonym,,primates,1,2026-11-26,,in use
 Presbytis natunae,,,,,not_found,,,0,2026-11-26,,in use
 Presbytis obscurus,54181,species,Trachypithecus obscurus,"(Reid, 1837)",homotypic_synonym,,primates,1,2026-11-26,,in use
+Presbytis phayeri,,,,,not_found,,,0,2026-12-03,,in use
+Presbytis pileatus,,,,,not_found,,,0,2026-12-03,,in use
 Presbytis potenziani,1046098,species,Presbytis potenziani,"(Bonaparte, 1856)",current,"(Bonaparte, 1856)",primates,1,2026-11-26,,in use
 Presbytis rubicunda,1046101,species,Presbytis rubicunda,(Mueller 1838),current,(Mueller 1838),primates,1,2026-11-26,,in use
 Presbytis rubicunda group,,,,,not_found,,,0,2026-11-26,,in use
+Presbytis rubicundus,,,,,not_found,,,0,2026-12-03,,in use
 Presbytis sabana,,,,,not_found,,,0,2026-11-26,,in use
 Presbytis senex,66055,species,Presbytis senex,,current,,primates,1,2026-11-26,,in use
 Presbytis siamensis,,,,,not_found,,,0,2026-11-26,,in use
@@ -8540,6 +8663,8 @@ Propithecus diadema group,,,,,not_found,,,0,2026-11-26,,in use
 Propithecus edwardsi,543559,species,Propithecus edwardsi,"Grandidier, 1871",current,"Grandidier, 1871",primates,1,2026-11-26,,in use
 Propithecus perrieri,989338,species,Propithecus perrieri,"Lavauden, 1931",current,"Lavauden, 1931",primates,1,2026-11-26,,in use
 Propithecus tattersalli,30601,species,Propithecus tattersalli,"Simons, 1988",current,"Simons, 1988",primates,1,2026-11-26,,in use
+Propithecus vereauxi,,,,,not_found,,,0,2026-12-03,,in use
+Propithecus verrauxi,,,,,not_found,,,0,2026-12-03,,in use
 Propithecus verreauxi,34825,species,Propithecus verreauxi,"Grandidier, 1867",current,"Grandidier, 1867",primates,1,2026-11-26,,in use
 Propithecus verreauxi verreauxi,122229,subspecies,Propithecus verreauxi verreauxi,"Grandidier, 1867",current,"Grandidier, 1867",primates,1,2026-11-26,,in use
 Propleopus oscillans,,,,,not_found,,,0,2026-11-26,,in use
@@ -8564,6 +8689,7 @@ Protemnodon tumbuna,,,,,not_found,,,0,2026-11-26,,in use
 Prothonotary warbler,182944,species,Protonotaria citrea,"(Boddaert, 1783)",other,,birds,1,2026-11-26,,in use
 Protochromys fellowsi,,,,,not_found,,,0,2026-11-26,,in use
 Protocyon troglodytes,,,,,not_found,,,0,2026-11-26,,in use
+Protonotaria citrea,182944,species,Protonotaria citrea,"(Boddaert, 1783)",current,"(Boddaert, 1783)",birds,1,2026-12-03,,in use
 Protopithecus brasiliensis,,,,,not_found,,,0,2026-11-26,,in use
 Protopolybia exigua,91439,species,Protopolybia exigua,"(Saussure, 1854)",current,"(Saussure, 1854)","wasps, ants & bees",1,2026-11-26,,in use
 Protoxerus aubinnii,,,,,not_found,,,0,2026-11-26,,in use
@@ -8881,6 +9007,7 @@ Pyrrholaemus sagittatus,720578,species,Pyrrholaemus sagittatus,"(Latham, 1801)",
 Pyrrhula pyrrhula,37607,species,Pyrrhula pyrrhula,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",birds,1,2026-11-26,,in use
 Python bivittatus,176946,species,Python bivittatus,"Kuhl, 1820",current,"Kuhl, 1820",snakes,1,2026-11-26,,in use
 Python molurus,51750,species,Python molurus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",snakes,1,2026-11-26,,in use
+Python reticulatus,1496311,species,Malayopython reticulatus,,homotypic_synonym,"(Schneider, 1801)",snakes,1,2026-12-03,,in use
 Quemisia gravis,,,,,not_found,,,0,2026-11-26,,in use
 Quiscalus quiscula aeneus,,,,,not_found,,,0,2026-11-26,,in use
 Rachycentron canadum,141264,species,Rachycentron canadum,"(Linnaeus, 1766)",current,"(Linnaeus, 1766)",ray-finned fishes,1,2026-11-26,,in use
@@ -9314,6 +9441,7 @@ Sagmatias cruciger,3371154,species,Sagmatias cruciger,"(Quoy & Gaimard, 1824)",c
 Saguinus bicolor,37588,species,Saguinus bicolor,"(Spix, 1823)",current,"(Spix, 1823)",primates,1,2026-11-26,,in use
 Saguinus fuscicollis,9487,species,Leontocebus fuscicollis,"(Spix, 1823)",homotypic_synonym,"(Spix, 1823)",primates,1,2026-11-26,,in use
 Saguinus fuscus,3370753,species,Saguinus fuscus,"(Lesson, 1840)",current,"(Lesson, 1840)",primates,1,2026-11-26,,in use
+Saguinus fusicollis,,,,,not_found,,,0,2026-12-03,,in use
 Saguinus geoffroyi,43778,species,Saguinus geoffroyi,,current,,primates,1,2026-11-26,,in use
 Saguinus graellsi,9489,species,Leontocebus nigricollis,"(Spix, 1823)",heterotypic_synonym,"(Jimenez de la Espada, 1870)",primates,1,2026-11-26,,in use
 Saguinus illigeri,,,,,not_found,,,0,2026-12-02,,served name
@@ -9344,6 +9472,7 @@ Saguinus ursulus,2918763,species,Saguinus ursulus,"Hoffmannsegg, 1807",current,"
 Sahelanthropus tchadensis,,,,,not_found,,,0,2026-11-26,,in use
 Saiga borealis,,,,,not_found,,,0,2026-11-26,,in use
 Saiga tatarica,34875,species,Saiga tatarica,"(Linnaeus, 1766)",current,"(Linnaeus, 1766)",even-toed ungulates & whales,1,2026-11-26,,in use
+Saimiri bolivensis,,,,,not_found,,,0,2026-12-03,,in use
 Saimiri boliviensis,27679,species,Saimiri boliviensis,"(d'Orbigny, 1834)",current,"(d'Orbigny, 1834)",primates,1,2026-11-26,,in use
 Saimiri boliviensis boliviensis,39432,subspecies,Saimiri boliviensis boliviensis,,current,,primates,1,2026-11-26,,in use
 Saimiri boliviensis group,,,,,not_found,,,0,2026-11-26,,in use
@@ -9359,6 +9488,7 @@ Saimiri sciureus sciureus,190117,subspecies,Saimiri sciureus sciureus,,current,,
 Saimiri sp.,1561164,species,Saimiri sp.,,current,,primates,1,2026-11-26,,in use
 Saimiri ustus,66265,species,Saimiri ustus,"(Geoffroy Saint-Hilaire, 1843)",current,"(Geoffroy Saint-Hilaire, 1843)",primates,1,2026-11-26,,in use
 Saimiri vanzolinii,1561161,species,Saimiri vanzolinii,"Ayres, 1985",current,"Ayres, 1985",primates,1,2026-11-26,,in use
+Salamandra salamandra,57571,species,Salamandra salamandra,,current,,salamanders,1,2026-12-03,,in use
 Salanoia concolor,219105,species,Salanoia concolor,,current,,carnivores,1,2026-11-26,,in use
 Salanoia durrelli,868860,species,Salanoia durrelli,"Durbin, Funk, Hawkins, Hills, Jenkins, Moncrieff & Ralainasolo, 2010",current,"Durbin, Funk, Hawkins, Hills, Jenkins, Moncrieff & Ralainasolo, 2010",carnivores,1,2026-11-26,,in use
 Salinoctomys loschalchalerosorum,,,,,not_found,,,0,2026-11-26,,in use
@@ -9412,6 +9542,7 @@ Scapteromys aquaticus,241146,species,Scapteromys aquaticus,"Thomas, 1920",curren
 Scapteromys meridionalis,1394148,species,Scapteromys meridionalis,"Quintela, Gonçalves, Althoff, Sbalqueiro, Oliveira & Freitas, 2014",current,"Quintela, Gonçalves, Althoff, Sbalqueiro, Oliveira & Freitas, 2014",rodents,1,2026-11-26,,in use
 Scapteromys tumidus,89126,species,Scapteromys tumidus,,current,,rodents,1,2026-11-26,,in use
 Scaptochirus moschatus,446353,species,Scaptochirus moschatus,"Milne-Edwards, 1867",current,"Milne-Edwards, 1867",insectivores,1,2026-11-26,,in use
+Scaptonyx fusicauda,3370766,species,Scaptonyx fusicauda,"Milne-Edwards, 1871",current,"Milne-Edwards, 1871",insectivores,1,2026-12-03,,in use
 Scaptonyx fusicaudus,3370766,species,Scaptonyx fusicauda,"Milne-Edwards, 1871",other,,insectivores,1,2026-11-26,,in use
 Scarabaeus bacchus,,,,,not_found,,,0,2026-11-26,,in use
 Scarabaeus flavicornis,205310,species,Scarabaeus flavicornis,"Boheman, 1860",current,"Boheman, 1860",beetles,1,2026-11-26,,in use
@@ -9487,6 +9618,8 @@ Sciurus yucatanensis,2594271,species,Echinosciurus yucatanensis,"(Allen, 1877)",
 Scleronycteris ega,,,,,not_found,,,0,2026-11-26,,in use
 Scolomys melanops,211636,species,Scolomys melanops,"Anthony, 1924",current,"Anthony, 1924",rodents,1,2026-11-26,,in use
 Scolomys ucayalensis,211798,species,Scolomys ucayalensis,"Pacheco, 1991",current,"Pacheco, 1991",rodents,1,2026-11-26,,in use
+Scolopax minor,56299,species,Scolopax minor,"Gmelin, 1789",current,"Gmelin, 1789",birds,1,2026-12-03,,in use
+Scolopax rusticola,100826,species,Scolopax rusticola,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Scolopendra michelbacheri,,,,,not_found,,,0,2026-11-26,,in use
 Scolopendra polymorpha,109757,species,Scolopendra polymorpha,"Wood, 1861",current,"Wood, 1861",centipedes,1,2026-12-02,,served name
 Scopelengys tristis,123230,species,Scopelengys tristis,"Alcock, 1890",current,"Alcock, 1890",ray-finned fishes,1,2026-11-26,,in use
@@ -9546,6 +9679,8 @@ Scythrops novaehollandiae,30394,species,Scythrops novaehollandiae,"Latham, 1790"
 Sea otter,34882,species,Enhydra lutris,"(Linnaeus, 1758)",other,,carnivores,1,2026-11-26,,in use
 Sebastolobus altivelis,8110,species,Sebastolobus altivelis,"Gilbert, 1896",current,"Gilbert, 1896",ray-finned fishes,1,2026-11-26,,in use
 Sedge warbler,52609,species,Acrocephalus schoenobaenus,,other,,birds,1,2026-11-26,,in use
+Seiurus aurocapilla,182946,species,Seiurus aurocapilla,"(Linnaeus, 1766)",current,"(Linnaeus, 1766)",birds,1,2026-12-03,,in use
+Seiurus noveboracensis,182947,species,Parkesia noveboracensis,"(Gmelin, 1789)",homotypic_synonym,,birds,1,2026-12-03,,in use
 Sekeetamys calurus,298884,species,Sekeetamys calurus,"(Thomas, 1892)",current,"(Thomas, 1892)",rodents,1,2026-11-26,,in use
 Selasphorus platycercus,240704,species,Selasphorus platycercus,"(Swainson, 1827)",current,"(Swainson, 1827)",birds,1,2026-11-26,,in use
 Selasphorus rufus,29060,species,Selasphorus rufus,,current,,birds,1,2026-11-26,,in use
@@ -9925,6 +10060,7 @@ Spirostomum intermedium,,,,,not_found,,,0,2026-11-26,,in use
 Spirostomum minus,402029,species,Spirostomum minus,"(Roux, 1901)",current,"(Roux, 1901)",ciliates,1,2026-11-26,,in use
 Spirostomum teres,402028,species,Spirostomum teres,"Cláparéde & Lachmann, 1859",current,"Cláparéde & Lachmann, 1859",ciliates,1,2026-11-26,,in use
 Spizella arborea,40207,species,Spizelloides arborea,,homotypic_synonym,"(Wilson, 1810)",birds,1,2026-11-26,,in use
+Spizella passerina,40210,species,Spizella passerina,,current,,birds,1,2026-12-03,,in use
 Spizelloides arborea,40207,species,Spizelloides arborea,,current,,birds,1,2026-11-26,,in use
 Spotted flycatcher,1293958,species,Muscicapa striata,"(Pallas, 1764)",other,,birds,1,2026-11-26,,in use
 Spotted nutcracker,,,,,not_found,,,0,2026-11-26,,in use
@@ -9952,6 +10088,7 @@ Stegodon florensis,,,,,not_found,,,0,2026-11-26,,in use
 Stegodon insignis,,,,,not_found,,,0,2026-12-02,,served name
 Stegodon orientalis,,,,,not_found,,,0,2026-11-26,,in use
 Stegodon trigonocephalus,,,,,not_found,,,0,2026-11-26,,in use
+Stellula calliope,472914,species,Selasphorus calliope,"(Gould, 1847)",homotypic_synonym,,birds,1,2026-12-03,,in use
 Stenella attenuata,9735,species,Stenella attenuata,,current,,whales & dolphins,1,2026-11-26,,in use
 Stenella clymene,103589,species,Stenella clymene,,current,,whales & dolphins,1,2026-11-26,,in use
 Stenella coeruleoalba,9737,species,Stenella coeruleoalba,,current,,whales & dolphins,1,2026-11-26,,in use
@@ -10011,11 +10148,13 @@ Strepera fuliginosa,1120784,species,Strepera fuliginosa,"(Gould, 1837)",current,
 Strepera graculina,254663,species,Strepera graculina,,current,,birds,1,2026-11-26,,in use
 Strepera versicolor,1160849,species,Strepera versicolor,"(Latham, 1802)",current,"(Latham, 1802)",birds,1,2026-11-26,,in use
 Strepsiceros strepsiceros,,,,,not_found,,,0,2026-11-26,,in use
+Streptopelia turtur,177155,species,Streptopelia turtur,,current,,birds,1,2026-12-03,,in use
 Strigocuscus celebensis,293818,species,Strigocuscus celebensis,,current,,marsupials,1,2026-11-26,,in use
 Strigocuscus pelengensis,596271,species,Strigocuscus pelengensis,,current,,marsupials,1,2026-11-26,,in use
 Stripe-faced dunnart,9302,species,Sminthopsis macroura,,other,,marsupials,1,2026-11-26,,in use
 Striped field mouse,39030,species,Apodemus agrarius,"(Pallas, 1771)",other,,rodents,1,2026-11-26,,in use
 Striped hyena,95912,species,Hyaena hyaena,,other,,carnivores,1,2026-11-26,,in use
+Strix occidentalis,201991,species,Strix occidentalis,"(Xantus de Vesey, 1860)",current,"(Xantus de Vesey, 1860)",birds,1,2026-12-03,,in use
 Strombidium capitatum,1606869,species,Strombidium capitatum,"(Leegaard, 1915) Kahl, 1932",current,"(Leegaard, 1915) Kahl, 1932",ciliates,1,2026-11-26,,in use
 Strunira ludovici,,,,,not_found,,,0,2026-11-26,,in use
 Struthidea cinerea,181839,species,Struthidea cinerea,"Gould, 1837",current,"Gould, 1837",birds,1,2026-11-26,,in use
@@ -10061,6 +10200,7 @@ Subulo gouazoubira,52407,species,Subulo gouazoubira,"(Fischer, 1814)",current,"(
 Sugar glider,34899,species,Petaurus breviceps,"Waterhouse, 1838",other,,marsupials,1,2026-11-26,,in use
 Sugomel niger,2496572,species,Sugomel niger,"(Gould, 1838)",current,"(Gould, 1838)",birds,1,2026-11-26,,in use
 Sula bassanus,,,,,not_found,,,0,2026-11-26,,in use
+Sula dactylatra,56068,species,Sula dactylatra,"Lesson, 1831",current,"Lesson, 1831",birds,1,2026-12-03,,in use
 Sula leucogaster,57661,species,Sula leucogaster,,current,,birds,1,2026-11-26,,in use
 Sula sula,57662,species,Sula sula,,current,,birds,1,2026-11-26,,in use
 Sulphur-crested cockatoo,,,,,not_found,,,0,2026-11-26,,in use
@@ -10130,6 +10270,8 @@ Syconycteris crassa,,,,,not_found,,,0,2026-11-26,,in use
 Syconycteris hobbit,,,,,not_found,,,0,2026-11-26,,in use
 Syconycteris sp.,77224,species,Syconycteris sp.,,current,,bats,1,2026-11-26,,in use
 Sylvia atricapilla,48155,species,Sylvia atricapilla,,current,,birds,1,2026-11-26,,in use
+Sylvia borin,73324,species,Sylvia borin,"(Boddaert, 1783)",current,"(Boddaert, 1783)",birds,1,2026-12-03,,in use
+Sylvia curruca,43163,species,Curruca curruca,"(Linnaeus, 1758)",basionym,"(Linnaeus, 1758)",birds,1,2026-12-03,,in use
 Sylvia subcaerulea,3150901,species,Devioeca papuana,"(Meyer, 1875)",heterotypic_synonym,,birds,1,2026-11-26,,in use
 Sylvicapra grimmia,119562,species,Sylvicapra grimmia,,current,,even-toed ungulates & whales,1,2026-11-26,,in use
 Sylvietta rufescens,405088,species,Sylvietta rufescens,,current,,birds,1,2026-11-26,,in use
@@ -10302,6 +10444,7 @@ Tamiops mcclellandii,461710,species,Tamiops mcclellandii,"(Horsfield, 1840)",cur
 Tamiops rodolphii,1048688,species,Tamiops rodolphii,"(Milne-Edwards, 1867)",current,"(Milne-Edwards, 1867)",rodents,1,2026-11-26,,in use
 Tamiops swinhoei,226577,species,Tamiops swinhoei,"(Milne-Edwards, 1874)",current,"(Milne-Edwards, 1874)",rodents,1,2026-11-26,,in use
 Tammar wallaby,9315,species,Notamacropus eugenii,"(Desmarest, 1817)",other,,marsupials,1,2026-11-26,,in use
+Tanaocerus koebelei,1260746,species,Tanaocerus koebelei,"Bruner, 1906",current,"Bruner, 1906","grasshoppers, crickets & katydids",1,2026-12-03,,in use
 Tanaocerus koebeli,1260746,species,Tanaocerus koebelei,"Bruner, 1906",homotypic_synonym,,"grasshoppers, crickets & katydids",1,2026-11-26,,in use
 Tanysiptera sylvia,1961835,species,Tanysiptera sylvia,"Gould, 1850",current,"Gould, 1850",birds,1,2026-11-26,,in use
 Tanyuromys aphrastus,2304088,species,Tanyuromys aphrastus,"(Harris, 1932)",current,"(Harris, 1932)",rodents,1,2026-11-26,,in use
@@ -10338,6 +10481,7 @@ Tapirus spp,,,,,not_found,,,0,2026-11-26,,in use
 Tapirus terrestris,9801,species,Tapirus terrestris,,current,,odd-toed ungulates,1,2026-11-26,,in use
 Tapirus veroensis,,,,,not_found,,,0,2026-11-26,,in use
 Tarentola mauritanica,8569,species,Tarentola mauritanica,"Linnaeus, 1748",current,"Linnaeus, 1748",lizards & snakes,1,2026-11-26,,in use
+Taricha granulosa,8321,species,Taricha granulosa,,current,,salamanders,1,2026-12-03,,in use
 Tarletonbeania crenulari,,,,,not_found,,,0,2026-11-26,,in use
 Tarletonbeania crenularis,91660,species,Tarletonbeania crenularis,,current,,ray-finned fishes,1,2026-11-26,,in use
 Tarsipes rostratus,38632,species,Tarsipes rostratus,"Gervais & Verreaux, 1842",current,"Gervais & Verreaux, 1842",marsupials,1,2026-11-26,,in use
@@ -10410,6 +10554,7 @@ Tetrameryx shuleri,,,,,not_found,,,0,2026-11-26,,in use
 Tetramorium caespitum,255789,species,Tetramorium caespitum,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",ants,1,2026-11-26,,in use
 Tetramorium immigrans,2164160,species,Tetramorium immigrans,"Santschi, 1927",current,"Santschi, 1927",ants,1,2026-11-26,,in use
 Tetranychus cinnabarinus,93129,species,Tetranychus cinnabarinus,,current,,mites & ticks,1,2026-11-26,,in use
+Tetrao urogallus,100830,species,Tetrao urogallus,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-12-03,,in use
 Thainycteris aureocallaris,,,,,not_found,,,0,2026-11-26,,in use
 Thainycteris aureocollaris,867897,species,Thainycteris aureocollaris,"Kock & Storch, 1996",current,"Kock & Storch, 1996",bats,1,2026-11-26,,in use
 Thainycteris torquata,3371162,species,Thainycteris torquata,"(Csorba & Lee Lingling, 1999)",current,"(Csorba & Lee Lingling, 1999)",bats,1,2026-11-26,,in use
@@ -10557,6 +10702,7 @@ Tiger salamander,8305,species,Ambystoma tigrinum,"(Green, 1825)",other,,salamand
 Tilapia rendalli,8129,species,Coptodon rendalli,"(Boulenger, 1897)",homotypic_synonym,"(Boulenger, 1897)",ray-finned fishes,1,2026-11-26,,in use
 Tilapia zillii,8130,species,Coptodon zillii,"(Gervais, 1848)",homotypic_synonym,"(Gervais, 1848)",ray-finned fishes,1,2026-11-26,,in use
 Tiliqua rugosa,8527,species,Tiliqua rugosa,"(Gray, 1825)",current,"(Gray, 1825)",lizards & snakes,1,2026-11-26,,in use
+Tiliqua scincoides,71010,species,Tiliqua scincoides,,current,,lizards & snakes,1,2026-12-03,,in use
 Timon lepidus,399537,species,Timon lepidus,"(Daudin, 1802)",current,"(Daudin, 1802)",lizards & snakes,1,2026-11-26,,in use
 Tinca tinca,27717,species,Tinca tinca,,current,,ray-finned fishes,1,2026-11-26,,in use
 Tinimomys graybulliensis,,,,,not_found,,,0,2026-11-26,,in use
@@ -10714,6 +10860,7 @@ Trochilus scitulus,1364856,species,Trochilus scitulus,"Brewster & Bangs, 1901",c
 Trogloderus costatus,2682791,species,Trogloderus costatus,"LeConte, 1879",current,"LeConte, 1879",beetles,1,2026-11-26,,in use
 Troglodytes aedon,58211,species,Troglodytes aedon,"Vieillot, 1809",current,"Vieillot, 1809",birds,1,2026-11-26,,in use
 Troglodytes niger,,,,,not_found,,,0,2026-11-26,,in use
+Troglodytes troglodytes,36278,species,Troglodytes troglodytes,,current,,birds,1,2026-12-03,,in use
 Trogonophis wiegmanni,261506,species,Trogonophis wiegmanni,"Kaup, 1830",current,"Kaup, 1830",lizards & snakes,1,2026-11-26,,in use
 Trogopterus xanthipes,226819,species,Trogopterus xanthipes,,current,,rodents,1,2026-11-26,,in use
 Troposodon minor,,,,,not_found,,,0,2026-11-26,,in use
@@ -10746,8 +10893,10 @@ Tupaia tana,70687,species,Tupaia tana,"Raffles, 1821",current,"Raffles, 1821",pl
 Tupinambis teguinix,,,,,not_found,,,0,2026-11-26,,in use
 Tupinambis teguixin,8532,species,Tupinambis teguixin,,current,,lizards & snakes,1,2026-11-26,,in use
 Turdoides squamiceps,1156349,species,Argya squamiceps,,homotypic_synonym,"(Cretzschmar, 1827)",birds,1,2026-11-26,,in use
+Turdus iliacus,411526,species,Turdus iliacus,"Linnaeus, 1766",current,"Linnaeus, 1766",birds,1,2026-12-03,,in use
 Turdus merula,9187,species,Turdus merula,"Linnaeus, 1758",current,"Linnaeus, 1758",birds,1,2026-11-26,,in use
 Turdus migratorius,9188,species,Turdus migratorius,"Linnaeus, 1766",current,"Linnaeus, 1766",birds,1,2026-11-26,,in use
+Turdus philomelos,127946,species,Turdus philomelos,"Brehm, 1831",current,"Brehm, 1831",birds,1,2026-12-03,,in use
 Turkanapithecus kalakolensis,,,,,not_found,,,0,2026-11-26,,in use
 Turnix melanogaster,3121210,species,Turnix melanogaster,"(Gould, 1837)",current,"(Gould, 1837)",birds,1,2026-11-26,,in use
 Turnix pyrrhothorax,292130,species,Turnix pyrrhothorax,,current,,birds,1,2026-11-26,,in use
@@ -10758,6 +10907,7 @@ Tursiops australis,1086039,species,Tursiops australis,Charlton-Robb et al. 2011,
 Tursiops sp.,,,,,not_found,,,0,2026-11-26,,in use
 Tursiops truncatus,9739,species,Tursiops truncatus,"Gervais, 1855",current,"Gervais, 1855",whales & dolphins,1,2026-11-26,,in use
 Two-toed amphiuma,8312,species,Amphiuma means,"Garden, 1821",other,,salamanders,1,2026-11-26,,in use
+Tychaedon coryphoeus,614051,species,Tychaedon coryphoeus,"(Vieillot, 1817)",current,"(Vieillot, 1817)",birds,1,2026-12-03,,in use
 Tylomys bullaris,,,,,not_found,,,0,2026-11-26,,in use
 Tylomys fulviventer,,,,,not_found,,,0,2026-11-26,,in use
 Tylomys mirae,,,,,not_found,,,0,2026-11-26,,in use
@@ -10776,6 +10926,7 @@ Typhlogobius californien,,,,,not_found,,,0,2026-11-26,,in use
 Typhlomys cinereus,687455,species,Typhlomys cinereus,"Milne-Edwards, 1877",current,"Milne-Edwards, 1877",rodents,1,2026-11-26,,in use
 Typomys planifrons,2107262,species,Typomys planifrons,"(Miller, 1900)",current,"(Miller, 1900)",rodents,1,2026-11-26,,in use
 Typomys trivirgatus,2107264,species,Typomys trivirgatus,"(Temminck, 1853)",current,"(Temminck, 1853)",rodents,1,2026-11-26,,in use
+Tyrannus tyrannus,43165,species,Tyrannus tyrannus,,current,,birds,1,2026-12-03,,in use
 Tyrrhenicola henseli,,,,,not_found,,,0,2026-12-02,,served name
 Tyto alba,56313,species,Tyto alba,"(Scopoli, 1769)",current,"(Scopoli, 1769)",birds,1,2026-11-26,,in use
 Tyto javanica,1906754,species,Tyto javanica,"(Gmelin, JF, 1788)",current,"(Gmelin, JF, 1788)",birds,1,2026-11-26,,in use
@@ -10794,6 +10945,7 @@ Uria lomvia,28711,species,Uria lomvia,,current,,birds,1,2026-11-26,,in use
 Urocaridella antonbruunii,1169727,species,Urocaridella antonbruunii,"(Bruce, 1967)",current,"(Bruce, 1967)",crustaceans,1,2026-11-26,,in use
 Urocissa caerulea,752198,species,Urocissa caerulea,"Gould, 1863",current,"Gould, 1863",birds,1,2026-11-26,,in use
 Urocissa erythrorhyncha,56796,species,Urocissa erythroryncha,"(Boddaert, 1783)",homotypic_synonym,,birds,1,2026-11-26,,in use
+Urocissa erythroryncha,56796,species,Urocissa erythroryncha,"(Boddaert, 1783)",current,"(Boddaert, 1783)",birds,1,2026-12-03,,in use
 Urocitellus armatus,99832,species,Urocitellus armatus,,current,,rodents,1,2026-11-26,,in use
 Urocitellus beldingi,99835,species,Urocitellus beldingi,"(Merriam, 1888)",current,"(Merriam, 1888)",rodents,1,2026-11-26,,in use
 Urocitellus brunneus,53505,species,Urocitellus brunneus,"(Howell, 1928)",current,"(Howell, 1928)",rodents,1,2026-11-26,,in use
@@ -10910,8 +11062,11 @@ Varecia sp.,,,,,not_found,,,0,2026-11-26,,in use
 Varecia variegata,9455,species,Varecia variegata,,current,,primates,1,2026-11-26,,in use
 Varecia variegata rubra,554167,species,Varecia rubra,,homotypic_synonym,,primates,1,2026-11-26,,in use
 Varecia variegata variegata,87289,subspecies,Varecia variegata variegata,,current,,primates,1,2026-11-26,,in use
+Varecia variegatus,,,,,not_found,,,0,2026-12-03,,in use
 Variable flying fox,9405,species,Pteropus hypomelanus,"Temminck, 1853",other,,bats,1,2026-11-26,,in use
 Vauriella gularis,1214917,species,Vauriella gularis,"(Sharpe, 1888)",current,"(Sharpe, 1888)",birds,1,2026-11-26,,in use
+Vermivora celata,62259,species,Leiothlypis celata,,homotypic_synonym,,birds,1,2026-12-03,,in use
+Vermivora pinus,1871067,species,Vermivora cyanoptera,"Olson & Reveal, 2009",heterotypic_synonym,,birds,1,2026-12-03,,in use
 Vernaya fulva,2073147,species,Vernaya fulva,"(Allen, 1927)",current,"(Allen, 1927)",rodents,1,2026-11-26,,in use
 Vespadelus baverstocki,2689074,species,Vespadelus baverstocki,"Lumsden, Reardon & Ellis, 2008",current,"Lumsden, Reardon & Ellis, 2008",bats,1,2026-11-26,,in use
 Vespadelus caurinus,,,,,not_found,,,0,2026-11-26,,in use
@@ -11010,6 +11165,7 @@ Wilfredomys oenax,1609091,species,Wilfredomys oenax,"(Thomas, 1928)",current,"(T
 Wilfredomys pictipes,218789,species,Juliomys pictipes,"(Osgood, 1933)",homotypic_synonym,"(Osgood, 1933)",rodents,1,2026-11-26,,in use
 Willow ptarmigan,52650,species,Lagopus lagopus,"(Linnaeus, 1758)",other,,birds,1,2026-11-26,,in use
 Willow warbler,9182,species,Phylloscopus trochilus,"(Linnaeus, 1758)",other,,birds,1,2026-11-26,,in use
+Wilsonia citrina,1316271,species,Setophaga citrina,"(Boddaert, 1783)",homotypic_synonym,,birds,1,2026-12-03,,in use
 Winter wren,,,,,not_found,,,0,2026-11-26,,in use
 Wonga pigeon,115673,species,Leucosarcia melanoleuca,"Latham, 1801",other,,birds,1,2026-11-26,,in use
 Wood duck,8833,species,Aix sponsa,,other,,birds,1,2026-11-26,,in use
@@ -11088,6 +11244,7 @@ Zapus trinotatus,98661,species,Zapus trinotatus,"Rhoads, 1895",current,"Rhoads, 
 Zelotes rusticus,,,,,not_found,,,0,2026-11-26,,in use
 Zelotomys hildegardeae,209873,species,Zelotomys hildegardeae,"(Thomas, 1902)",current,"(Thomas, 1902)",rodents,1,2026-11-26,,in use
 Zelotomys woosnami,3148833,species,Zelotomys woosnami,"(Schwann, 1906)",current,"(Schwann, 1906)",rodents,1,2026-11-26,,in use
+Zenaida macroura,47245,species,Zenaida macroura,,current,,birds,1,2026-12-03,,in use
 Zenkerella insignis,101669,species,Zenkerella insignis,"Matschie, 1898",current,"Matschie, 1898",rodents,1,2026-11-26,,in use
 Ziphius cavirostris,9760,species,Ziphius cavirostris,"Cuvier, 1823",current,"Cuvier, 1823",whales & dolphins,1,2026-11-26,,in use
 Zoarces viviparus,48416,species,Zoarces viviparus,"(Linnaeus, 1758)",current,"(Linnaeus, 1758)",ray-finned fishes,1,2026-11-26,,in use
@@ -11095,6 +11252,7 @@ Zonosaurus maximus,1175494,species,Zonosaurus maximus,"Boulenger, 1896",current,
 Zonosaurus quadrilineatus,329866,species,Zonosaurus quadrilineatus,,current,,lizards & snakes,1,2026-11-26,,in use
 Zonotrichia albicollis,44394,species,Zonotrichia albicollis,"(Gmelin, 1789)",current,"(Gmelin, 1789)",birds,1,2026-11-26,,in use
 Zonotrichia leucophrys,44393,species,Zonotrichia leucophrys,"(Forster, 1772)",current,"(Forster, 1772)",birds,1,2026-11-26,,in use
+Zonotrichia querula,44390,species,Zonotrichia querula,,current,,birds,1,2026-12-03,,in use
 Zoothamnium carinogammari,,,,,not_found,,,0,2026-11-26,,in use
 Zoothera heinei,311347,species,Zoothera heinei,,current,,birds,1,2026-11-26,,in use
 Zoothera lunulata,46908,species,Zoothera lunulata,,current,,birds,1,2026-11-26,,in use

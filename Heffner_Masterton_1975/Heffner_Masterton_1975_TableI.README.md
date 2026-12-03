@@ -48,3 +48,15 @@ Measure: behavioural (digital dexterity) + corticospinal tract morphometry.
 
 Pipeline: Source → Snapshot ✅ → Data readable ✅ → Species note ✅ → Online database ✅
 (`10.1159%2F000124401_TableI.tsv` in `__Public/comparative-data/`)
+
+<!-- errata:begin -->
+## Errata
+
+Generated from `reference_tables/Heffner_Masterton_1975_errata.csv` by `_tools/dataset_builder/render_errata.R` -- edit the CSV, not this block. See `_tools/dataset_builder/ERRATA_CONVENTION.md`.
+
+| id | variable | where printed | printed | repo value before | issue | proposed | status | evidence | note |
+|---|---|---|---|---|---|---|---|---|---|
+| Heffner_Masterton_1975-E001 | Body weight kg | Table I, row 'Bat' (printed 'Tasarida cynocephala') | 1.3 | 1.3 | publication_error | 0.013 | proposed | Printed 1.3 kg (page image read). EltonTraits (Wilman et al. 2014) gives Tadarida brasiliensis 12.49 g (Tadarida genus median 23.62 g): the printed weight is 104 times that. 1.3 = 100 x 13 g, a probable two-place decimal slip (0.013 kg). Of 62 weights in this table comparable with EltonTraits, 51 are within a factor of 2 (median ratio 1.14); the bat is the only gross outlier. The row's anatomical source (Lassek & Shapiro 1956, Anat Rec 124:418) is an abstract not seen. | Not served: vetoed in __merging_body/body_value_flags.csv (owner, 3 December 2026: keep it out now); a point decision when Body moves to data points (step 26). The CSV keeps the printed 1.3. |
+
+1 recorded, 1 open (proposed), 0 confirmed, 0 withdrawn.
+<!-- errata:end -->

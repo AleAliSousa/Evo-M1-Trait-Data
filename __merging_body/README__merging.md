@@ -29,7 +29,8 @@ compilations are never double-counted (each team contributes one value — its o
 mean; if any team is primary, only primary teams are pooled). Includes PHYLACINE
 (Faurby et al. 2018, via the explicit `mass_g` column override) with its extinct
 taxa, as in the old merge. The single value veto (Nudo 1995 FSU specimen weights)
-lives in `body_value_flags.csv` and is enforced with an exact row-count check.
+lives in `body_value_flags.csv` and is enforced with an exact row-count check; four more since
+3 December 2026 (below).
 
 ## Values not served (2026-11-24)
 
@@ -52,6 +53,30 @@ Together: 323 species lose a body mass that was only a code or an imputation
 (150 of them leave the table, having nothing else served), and 1,626 pooled
 body masses lose a source (1,582 of them change value) because a code or an
 imputation no longer enters the mean.
+
+## Changes of 3 December 2026 (step 23c)
+
+The merge was rerun for the first time since 14 November; the owner's decisions of 3 December:
+
+- **Units the column name does not say.** Herberstein et al. 2022 (AnimalTraits) give `body mass` in kg (their
+  column `body mass - units` says kg on all 2,856 rows with a value; the build stops if one says otherwise). It was
+  read as g, so 1,169 species with only this source were served 1,000 times too small (`UNIT_OVERRIDE`).
+- **Male and female means** (owner): a source that prints both and no species mean gives the mean of the two as its
+  species value; where it prints one sex only for a species, it gives no value for that species (`SEX_MEAN`):
+  Smith & Jungers 1997 (255 values), Kamilar 2013 (171), Lindenfors 2002 (178), Harvey & Clutton-Brock 1985 (124),
+  Nunn 2018 (30). `raw_value` keeps both printed means. Before, the picker took the male mass (Smith & Jungers,
+  Kamilar, Nunn) or the neonate mass (Lindenfors, Harvey & Clutton-Brock).
+- **A number, not its printed copy.** Where a table gives a value both as printed text and as a number in a named
+  unit, the number is taken (UMI9901872 Table 2-1: the text copy holds kg and was read as g); a % of body weight
+  is never taken as a mass (Grande 1950 Tabla IX gave 4 such rows once the text copy was set aside).
+- **Team of a table the app's source manifest lacks**: author and year from `__ReadMe.xlsx` (175 public tables were
+  not in `__ShinyApp/data/source_manifest.csv`; each counted as its own team, e.g. AnAge 2009 apart from AnAge 2024).
+- **Four more value vetoes** in `body_value_flags.csv` (owner): Heffner & Masterton 1975 Table I, the bat's 1.3 kg
+  (an error in the paper; erratum `Heffner_Masterton_1975-E001`, proposed 0.013 kg); Elia 1992 Table 1 (24 organ rows;
+  the body masses of model reference persons; before, its % of body weight was read as grams), Elia 1997 Table 8 (6 model scenarios for children), Zilles et al. 2011 Table S3
+  (76 prenatal specimens). None of these is an adult body mass.
+- Nine body-mass tables registered since the last run enter (AnAge 2009, Smith & Jungers 1997, Lindenfors 2002,
+  Harvey & Clutton-Brock 1985, Pontzer et al. 2014, Frahm et al. 1997, Rilling 1998, Semendeferi 1994, Turner 2017).
 
 ## Body BMR (metabolic class)
 

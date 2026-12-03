@@ -132,6 +132,13 @@ pick_column <- function(headers) {
   cand <- cand[!vapply(cand, function(h) any(vapply(EXCLUDE, function(e) grepl(e, norm(h), fixed = TRUE), logical(1))), logical(1))]
   cand <- cand[!grepl("^n[ _]", norm(cand)) & !grepl("sample_size", norm(cand))]
   if (!length(cand)) return(list(col = NA_character_, unit = NA_character_))
+  # A printed-text column ("..._printed", "..._as_published", "..._text...") is the as-printed copy of a
+  # value the table also gives as a number; take the number (3 December 2026: the text copy in
+  # UMI9901872 Table 2-1 holds kilograms and was read as grams).
+  num <- cand[!grepl("printed|as_published|_text", norm(cand))]
+  if (length(num)) cand <- num
+  cand <- cand[!grepl("pct|percent", norm(cand))]   # % of body weight is not a mass (Elia 1992, Grande 1950)
+  if (!length(cand)) return(list(col = NA_character_, unit = NA_character_))
   if (any(grepl("(g)", norm(cand), fixed = TRUE))) cand <- cand[!grepl("(mg)", norm(cand), fixed = TRUE)]
   sp <- cand[grepl("species", norm(cand))]
   pick <- if (length(sp)) sp[1] else { c2 <- cand[!grepl("male|female", norm(cand))]; if (length(c2)) c2[1] else cand[1] }
@@ -223,10 +230,25 @@ keep_rows <- function(d) {                          # drop unusable species labe
   # NB is.na first: nzchar(NA_character_) is TRUE, so an NA species would otherwise survive.
   d[!is.na(d$Species) & nzchar(d$Species) & !(tolower(d$Species) %in% c("na", "none")), , drop = FALSE]
 }
+# Author and year: the app's source manifest (__ShinyApp/data/source_manifest.csv), else the registry
+# (__ReadMe.xlsx, by Item encoded). The manifest is written by __ShinyApp/build_data.R and lacked 175
+# public tables on 3 December 2026; without the fallback each such table counted as its own team.
+reg_meta <- tryCatch({
+  r <- as.data.frame(readxl::read_excel(file.path(repo, "__ReadMe.xlsx"), sheet = "Sheet1",
+                                        col_types = "text", .name_repair = "minimal"),
+                     stringsAsFactors = FALSE, check.names = FALSE)
+  r <- r[!is.na(r[["Item encoded"]]) & nzchar(r[["Item encoded"]]), , drop = FALSE]
+  data.frame(file = paste0(r[["Item encoded"]], ".tsv"), first_author = r[["1st Author"]], year = r[["year"]],
+             stringsAsFactors = FALSE)
+}, error = function(e) data.frame(file = character(), first_author = character(), year = character()))
 src_meta <- function(fn) {
   mi <- match(fn, manifest$file)
   author <- if (!is.na(mi)) manifest$first_author[mi] else ""
   year   <- if (!is.na(mi)) as.character(manifest$year[mi]) else ""
+  ri <- match(fn, reg_meta$file)
+  if (is.na(mi) && !is.na(ri) && !is.na(reg_meta$first_author[ri])) {
+    author <- reg_meta$first_author[ri]; year <- if (is.na(reg_meta$year[ri])) "" else reg_meta$year[ri]
+  }
   list(author = author, year = year, ay = paste(tolower(author), year))
 }
 
@@ -244,6 +266,20 @@ uf <- list(); colmap <- list(); not_served <- list()
 # cynocephalus via PanTHERIA), so its extinct species are wired too rather
 # than silently filtered out.
 COLUMN_OVERRIDE <- c("10.1002%2Fecy.2443_Traitdata.tsv" = "mass_g")
+# UNIT_OVERRIDE: a unit the column name does not say. Herberstein et al. 2022 (AnimalTraits) call the
+# column "body mass" and give its unit in their column "body mass - units": kg on every row (checked
+# below; the build stops if a row with a value says otherwise). Read as g before 3 December 2026.
+UNIT_OVERRIDE <- c("10.1038%2Fs41597-022-01364-9_Observations.tsv" = "kg")
+UNIT_COLUMN   <- c("10.1038%2Fs41597-022-01364-9_Observations.tsv" = "body mass - units")
+# SEX_MEAN (owner, 3 December 2026): a source that prints male and female means and no species mean
+# gives the mean of the two as its species value (derived; both stay in the source CSV, and raw_value
+# keeps them). Where it prints one sex only for a species, it gives no value for that species.
+SEX_MEAN <- list(
+  "10.1006%2Fjhev.1996.0122_Table5.tsv"             = c("male_body_mass_kg", "female_body_mass_kg", "kg"),  # Smith & Jungers 1997
+  "10.1098%2Frstb.2012.0341_S2.tsv"                 = c("Male_body_mass_g",  "Female_body_mass_g",  "g"),   # Kamilar 2013
+  "10.1046%2Fj.1420-9101.2002.00422.x_TableA2.tsv"  = c("male_body_mass_g",  "female_body_mass_g",  "g"),   # Lindenfors 2002
+  "10.1111%2Fj.1558-5646.1985.tb00395.x_Table1.tsv" = c("male_body_mass_g",  "female_body_mass_g",  "g"),   # Harvey & Clutton-Brock 1985
+  "10.1002%2Fajpa.23427_SupplementaryTable1.tsv"    = c("Male_body_mass_g",  "Female_body_mass_g",  "g"))   # Nunn 2018
 WILMAN_BODY <- "10.1890%2F13-1917.1_MamFuncDat.tsv"     # EltonTraits (Wilman et al. 2014)
 PANTHERIA_BODY <- "10.1890%2F08-1494.1_PanTHERIA1-0WR93Aug2008.txt.tsv"   # -999 = no value
 IMPUTED_BODY <- c("0" = "inferred from genus or family typical values (EltonTraits BodyMass-SpecLevel 0)",
@@ -256,6 +292,9 @@ for (path in sort(list.files(pub, pattern = "\\.tsv$", full.names = TRUE))) {
   pc <- if (fn %in% SKIP) list(col = NA_character_, unit = NA_character_)
         else if (fn %in% names(COLUMN_OVERRIDE)) list(col = COLUMN_OVERRIDE[[fn]], unit = "g")
         else pick_column(headers)
+  if (fn %in% names(SEX_MEAN))
+    pc <- list(col = paste0("mean(", SEX_MEAN[[fn]][1], ", ", SEX_MEAN[[fn]][2], ")"), unit = SEX_MEAN[[fn]][3])
+  if (fn %in% names(UNIT_OVERRIDE)) pc$unit <- UNIT_OVERRIDE[[fn]]
   m <- src_meta(fn)
   colmap[[length(colmap) + 1L]] <- data.frame(
     file = fn, first_author = m$author, year = m$year,
@@ -264,9 +303,23 @@ for (path in sort(list.files(pub, pattern = "\\.tsv$", full.names = TRUE))) {
     all_body_columns = paste(headers[grepl(body_rx, norm(headers), perl = TRUE)], collapse = "; "),
     stringsAsFactors = FALSE)
   if (is.na(pc$col)) next
-  ci <- match(pc$col, headers); drows <- rows[-1]; if (!length(drows)) next
-  raw <- cell(drows, ci); val <- suppressWarnings(as.numeric(raw))
+  drows <- rows[-1]; if (!length(drows)) next
+  if (fn %in% names(SEX_MEAN)) {
+    sx <- match(SEX_MEAN[[fn]][1:2], headers)
+    if (anyNA(sx)) stop("body: ", fn, " lacks ", paste(SEX_MEAN[[fn]][1:2], collapse = " or "), call. = FALSE)
+    mv <- cell(drows, sx[1]); fv <- cell(drows, sx[2])
+    val <- (suppressWarnings(as.numeric(mv)) + suppressWarnings(as.numeric(fv))) / 2
+    raw <- ifelse(is.na(val), NA_character_, paste0("male ", mv, "; female ", fv))
+  } else {
+    ci <- match(pc$col, headers)
+    raw <- cell(drows, ci); val <- suppressWarnings(as.numeric(raw))
+  }
   ok <- !is.na(val)
+  if (fn %in% names(UNIT_COLUMN)) {
+    ui <- match(UNIT_COLUMN[[fn]], headers)
+    if (is.na(ui) || any(cell(drows, ui)[ok] != UNIT_OVERRIDE[[fn]]))
+      stop("body: ", fn, ": column '", UNIT_COLUMN[[fn]], "' is not ", UNIT_OVERRIDE[[fn]], " on every row with a value", call. = FALSE)
+  }
   if (fn == "10.1159%2F000142809_TableI.tsv" && "merge_eligible" %in% headers)
     ok <- ok & toupper(cell(drows, match("merge_eligible", headers))) %in% c("TRUE", "1", "YES")
   if (!any(ok)) next

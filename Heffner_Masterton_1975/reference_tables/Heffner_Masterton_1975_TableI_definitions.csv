@@ -4,7 +4,7 @@ Species,resolved species binomial (typos corrected + genus-only/unspecified rows
 Species_as_printed,species name exactly as printed in Table I (NA where the paper left it unspecified),,Species,,info,Mammals,Heffner_Masterton_1975_TableI,"differs from Species for the 13 crosswalk rows",
 species_basis,"provenance of the Species value: as_printed / spelling_correction / Iwaniuk_etal_1999 / Iwaniuk_etal_1999_imputed / unspecified_in_source",,,info,Mammals,Heffner_Masterton_1975_TableI,"'imputed' = species not stated by Heffner, supplied from Iwaniuk 1999",
 Digital dexterity,digital dexterity rank (1-7); higher = greater dexterity,Behaviour,,rank,primary,Mammals,Heffner_Masterton_1975_TableI,,
-Body weight kg,body weight in kilograms,Body,BodyMass.kg,,primary,Mammals,Heffner_Masterton_1975_TableI,,
+Body weight kg,body weight in kilograms,Body,BodyMass.kg,,primary,Mammals,Heffner_Masterton_1975_TableI,"ERRATA Heffner_Masterton_1975-E001 (proposed, publication_error): printed 1.3, repo had 1.3, proposed 0.013 | ",
 Number of fibers per tract,number of fibres in the pyramidal (corticospinal) tract,CorticospinalTract,FiberCount,,primary,Mammals,Heffner_Masterton_1975_TableI,absolute count (e.g. 807000),
 Number of fibers per tract ref,source reference for number of fibres,,,info,Mammals,Heffner_Masterton_1975_TableI,,
 Largest fiber diameter µm,largest pyramidal-tract fibre diameter in micrometres,CorticospinalTract,FiberDiameter.um,max,primary,Mammals,Heffner_Masterton_1975_TableI,,

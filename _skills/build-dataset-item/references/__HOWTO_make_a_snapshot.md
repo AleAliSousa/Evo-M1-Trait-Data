@@ -281,6 +281,56 @@ without changing the faithful snapshot.
 Whatever the method, the result is the same kind of file: a faithful, frozen
 copy you can compare to the paper.
 
+## OCR misreadings of species names
+
+A scanned PDF carries an OCR text layer under the page image. Everything that
+reads the text layer — Acrobat's export to Excel, `pdftools::pdf_text` or
+`pdf_data`, copy and paste — inherits its misreadings. Numbers are usually
+caught by range and sum checks; misread letters in a species name are not. The
+name still looks like a binomial, and the record quietly becomes a species that
+does not exist.
+
+Seen in this repository (2 December 2026; the 20 names of Hayssen et al. 1993
+in `Hayssen_etal_1993_accounts.R`, `SPECIES_OCR_FIX`, wave 4):
+
+| The page prints | The text layer reads | Confusion |
+|---|---|---|
+| *Lepus californicus*, *Diceros bicornis*, *Pteronotus parnellii* | *califomicus*, *bicomis*, *pamellii* | `rn` → `m` |
+| *Aplodontia rufa*, *Ochotona rutila*, *Elephantulus rupestris* | *mfa*, *mtila*, *mpestris* | `ru` → `m` |
+| *Funisciurus lemniscatus*, *Tamias quadrimaculatus* | *iemniscatus*, *quadrimacuiatus* | `l` → `i` |
+| *Lemniscomys barbarus*, *Atherurus macrourus*, *Taphozous perforatus* | *barbarvs*, *macroums*, *perforates* | `u` → `v`, `ur` → `um`, `us` → `es` |
+
+Earlier Hayssen waves also found `ri` read as `h` or `n'`, `l` as `t`, `I` as `l`,
+`i` as `!` and `rv` as `n/`.
+
+What to do:
+
+1. **Read species names from the page image**, zoomed in, not from the text
+   layer. In a low-resolution scan `rn` can run together on the page itself.
+   Then read the word in context: the same name elsewhere in the source, an
+   index or a species list.
+2. **Use the name register.** After a build, `__compiled/species_name_register.csv`
+   marks a name "probably a typing error for …" when no taxonomic authority has
+   it (NCBI, MDD, PBDB, GBIF, ITIS) and it is one or two letters from a species
+   of its genus. Each such name is a page to look at. The known cases and their
+   outcome are in `_keys/species_name_misspellings.csv`.
+3. **The page prints the right name: an extraction error.** Correct it where the
+   snapshot is made, with the page and what the page prints. Use a declared
+   repair in the extraction script, asserted to apply (as in Hayssen's
+   `SPECIES_OCR_FIX`). In a hand-made snapshot, correct the cell and note it in
+   the README. The snapshot then matches the page.
+4. **The page prints the misspelling, or the authors' file has it: a source
+   error.** Keep it in the snapshot as printed. Correct the analysis name
+   outside the snapshot, through `_keys/species_display_aliases.csv` with the
+   note "as printed in <source>". Of the 80 names found on 2 December 2026,
+   60 are of this kind. Some are printed misspelt (Mace et al. 1981 *Neotoma
+   microps*, Hofman 1985 *Crocidura russala*, Patzke et al. 2015 *Murina
+   turbinaris*). The rest are in the authors' own files (de Castro 2025,
+   Boddy et al. 2012, Herberstein et al. 2022).
+5. **Record who looked, and how.** For example: "page image read at 400 dpi by
+   an AI assistant, 2 December 2026". A person's check is recorded separately
+   (*A human must do the comparison*).
+
 ## Constructed snapshots from figures or prose
 
 For **new prose extractions**, use a consistent matrix in source order. Give each claim
@@ -370,5 +420,9 @@ Copy the format of any existing `*.README.md`.
 - Did a human read a few rows **across** against the source, including some
   from the middle of the table, checking the species and column heading and
   not only the number? Is that recorded in `Human visual check of snapshot`?
+
+- Did I read every species name from the page image, not from the PDF's text
+  layer? Did I look at each name the build's name register lists as a
+  probable typing error (*OCR misreadings of species names*)?
 
 If yes to all of them, the snapshot is proper.

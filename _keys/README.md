@@ -119,3 +119,6 @@ name served for another (`asked_because`: `in use` or `served name`);
 taxon (see `__compiled/README.md`, *Species names*). For names NCBI does not have,
 `name_fallback_reports.csv` holds the answers of MDD, PBDB, GBIF and ITIS, one row per name and authority
 (`python3 _keys/fetch_name_fallbacks.py`).
+`species_name_misspellings.csv` lists the misspelt species names found in sources and transcriptions
+(OCR in our transcription, printed so by the source, or in the authors' file), with the evidence and
+what was done (`SPECIES_NAMING.md`).

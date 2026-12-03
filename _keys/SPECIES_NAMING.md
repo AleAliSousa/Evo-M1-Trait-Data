@@ -21,6 +21,11 @@ Epithets are compared however spelt (the variant spellings of ICZN Art. 58 and t
 Art. 34.2), so spellings of one name in one genus are served as one name: NCBI's current spelling
 first, MDD's valid spelling where NCBI has none. Probable typing errors are listed in
 `__compiled/species_name_register.csv`, not joined (`__compiled/README.md`, *Species names*).
+`species_name_misspellings.csv` records, for each such name and source, where the misspelling
+starts: OCR in our transcription (corrected where the snapshot is made, e.g. Hayssen's
+`SPECIES_OCR_FIX`), printed so by the source, or in the authors' own data file (both kept as
+printed in the snapshot; the analysis name is corrected through `species_display_aliases.csv`).
+See the snapshot guide, *OCR misreadings of species names*.
 The resolver's own accepted names (the hub) are unchanged.
 
 **Status:** v1 implemented 2026-09-28 — `_keys/resolve_species.R` (identity resolver, §3c), all

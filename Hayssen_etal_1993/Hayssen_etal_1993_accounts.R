@@ -564,6 +564,34 @@ SPECIES_OCR_FIX <- tribble(~section, ~ocr, ~printed,
   "Rodentia",     "Oryzomys palustn's", "Oryzomys palustris",    # Cricetidae p. 548
   "Chiroptera",   "Nyctinomops aun'spinosus", "Nyctinomops aurispinosus",   # Molossidae p. 168 ('ri' read as n')
   "Chiroptera",   "Pipistrellus kuhtii", "Pipistrellus kuhlii")           # Vespertilionidae (l read as t on the more frequent lines; p. 147 image reads kuhlii)
+## wave 4 (2026-12-02): OCR spellings that the table's name register (__compiled/species_name_register.csv,
+## "probably a typing error") flagged -- no taxonomic authority has them (NCBI, MDD, PBDB, GBIF, ITIS) and each is one or
+## two letters from a species name of its genus. The page image of every one was read at 400-600 dpi (PyMuPDF renders of
+## the pdf_by_order slices): the book prints the right name, the text layer misreads it ('rn' and 'ru' as 'm', 'l' as 'i',
+## 'u' as 'v', 'us' as 'es', 'ur' as 'um'). Where the scan runs 'rn' together the word is read in context (the same name
+## elsewhere in the book, the index). Visual check by an AI assistant during the 2026-12-02 session; not yet signed off by a person.
+SPECIES_OCR_FIX_W4 <- tribble(~section, ~ocr, ~printed, ~family, ~printed_pages,
+  "Artiodactyla", "Bubalus depressicomis", "Bubalus depressicornis", "Bovidae", "423, 437, 448",
+  "Artiodactyla", "Capra cylindricomis", "Capra cylindricornis", "Bovidae", "424, 430",
+  "Chiroptera", "Taphozous perforates", "Taphozous perforatus", "Emballonuridae", "100",
+  "Chiroptera", "Pteronotus pamellii", "Pteronotus parnellii", "Mormoopidae", "113, 114",
+  "Chiroptera", "Erophylla sezekomi", "Erophylla sezekorni", "Phyllostomidae", "118, 129",
+  "Chiroptera", "Macrotus califomicus", "Macrotus californicus", "Phyllostomidae", "118, 119, 121, 131",
+  "Chiroptera", "Rhinolophus comutus", "Rhinolophus cornutus", "Rhinolophidae", "104, 105, 107, 110",
+  "Chiroptera", "Myotis califomicus", "Myotis californicus", "Vespertilionidae", "144, 151, 152, 158",
+  "Lagomorpha", "Lepus califomicus", "Lepus californicus", "Leporidae", "684-686, 691-693, 695-697",
+  "Lagomorpha", "Ochotona mtila", "Ochotona rutila", "Ochotonidae", "682, 683",
+  "Macroscelidea", "Elephantulus mpestris", "Elephantulus rupestris", "Macroscelididae", "703",
+  "Marsupialia", "Trichosurus amhemensis", "Trichosurus arnhemensis", "Phalangeridae", "33, 34",
+  "Perissodactyla", "Diceros bicomis", "Diceros bicornis", "Rhinocerotidae", "369-372",
+  "Rodentia", "Aplodontia mfa", "Aplodontia rufa", "Aplodontidae", "462",
+  "Rodentia", "Dipodomys heemnanni", "Dipodomys heermanni", "Heteromyidae", "507",
+  "Rodentia", "Perognathus inomatus", "Perognathus inornatus", "Heteromyidae", "505",
+  "Rodentia", "Atherurus macroums", "Atherurus macrourus", "Hystricidae", "657",
+  "Rodentia", "Lemniscomys barbarvs", "Lemniscomys barbarus", "Muridae", "615",
+  "Rodentia", "Funisciurus iemniscatus", "Funisciurus lemniscatus", "Sciuridae", "488",
+  "Rodentia", "Tamias quadrimacuiatus", "Tamias quadrimaculatus", "Sciuridae", "476")
+SPECIES_OCR_FIX <- bind_rows(SPECIES_OCR_FIX, SPECIES_OCR_FIX_W4 %>% select(section, ocr, printed))
 SPECIES_OCR_FIX$applied <- 0L
 canon_species <- function(names_vec) {
   if(!length(names_vec)) return(setNames(character(0), character(0)))   # a family without data lines (resolve_species() rejects an empty vector)
@@ -1425,6 +1453,10 @@ sec <- c(marker, "",
   "  | section | token printed but not in the bibliography | where |", "  |---|---|---|",
   sprintf("  | %s | %s | %s |", PRINTED_NOT_IN_BIBLIOGRAPHY$section, PRINTED_NOT_IN_BIBLIOGRAPHY$token, PRINTED_NOT_IN_BIBLIOGRAPHY$where), "",
   sprintf("Positive controls for the wave-3 families: %d lines in `CONTROL_LINES` (read from the page-image bands), all asserted. Depth of the visual check for this wave: the bands around every declared repair site, the header strips of the pages whose number the text layer lacks, the TOC pages for the two contents-table name fixes, and whole-page renders of printed pp. 408, 409, 534, 604 (species-column check) and 634 (unusable page). Pages were NOT compared line by line beyond these sites; the structural guards (every page yields rows, running headers name the family, reference tokens resolve, species text is a binomial, values without a reference are reported) are what stands behind the other pages.", sum(CONTROL_LINES$family %in% c("Thylacinidae", "Phascolarctidae", "Peramelidae", "Pteropodidae", "Molossidae", "Vespertilionidae", "Physeteridae", "Elephantidae", "Orycteropodidae", "Camelidae", "Cervidae", "Leporidae", "Geomyidae", "Castoridae", "Arvicolidae", "Cricetidae"))), "",
+  "### Wave 4 (2026-12-02): species names the table's name register flagged", "",
+  sprintf("%d species names that no taxonomic authority has (NCBI, MDD, PBDB, GBIF, ITIS), each one or two letters from a species of its genus, were listed by `__compiled/species_name_register.csv` as probable typing errors. The page image of every one was read at 400-600 dpi: the book prints the right name and the OCR text layer misreads it, so each is declared in SPECIES_OCR_FIX (asserted to apply; %d lines corrected). Where the scan runs 'rn' together the word was read in context (the same name elsewhere in the book, the index). Visual check by an AI assistant during the session; human sign-off pending. The register of all such names, including those printed misspelt by their sources, is `_keys/species_name_misspellings.csv`.", nrow(SPECIES_OCR_FIX_W4), sum(SPECIES_OCR_FIX$applied[SPECIES_OCR_FIX$ocr %in% SPECIES_OCR_FIX_W4$ocr])), "",
+  "  | section | family | printed p. | OCR text layer | printed | lines |", "  |---|---|---|---|---|---|",
+  sprintf("  | %s | %s | %s | %s | %s | %d |", SPECIES_OCR_FIX_W4$section, SPECIES_OCR_FIX_W4$family, SPECIES_OCR_FIX_W4$printed_pages, SPECIES_OCR_FIX_W4$ocr, SPECIES_OCR_FIX_W4$printed, SPECIES_OCR_FIX$applied[match(SPECIES_OCR_FIX_W4$ocr, SPECIES_OCR_FIX$ocr)]), "",
   "### Known failure modes", "",
   "- Rotated pages: the reference column drifts ~15 pt in x down the page and sits up to 6 pt above/below its value line; handled by the per-column rebuild (a plain y grouping would pair a reference with the neighbouring line).",
   "- OCR letter/digit confusions in qualifiers (`nl`, `It`, `rl`, `sdl.25`, `nIO`): normalised for parsing only.",
@@ -1436,12 +1468,12 @@ sec <- c(marker, "",
   "- Reference numbers damaged in the text layer (`°` for a final 0, `/` for 7, `;`/`!` for a suffix letter, a list truncated to `7453, 7.`): caught by the token guard and declared from the page image.",
   "- A page whose only species name continues from the previous page has no species-column text; the margin then comes from the running header.",
   "- Values that end in numbers close to the reference column (`n595 cycles, 28 f`) pull the reference anchor left unless it is taken from line-final tokens.",
-  "- Species names: `rv` read as `n/`, `i` as `!`, `rn` as `m`, `ri` as `h`, `l` as `t`/`i`, words split by spaces; and the inverse risk — two real species within two edits (Canis rufus/lupus, Panthera uncia/onca) must not be merged, hence the glyph-aware rule.",
+  "- Species names: `rv` read as `n/`, `i` as `!`, `rn` and `ru` as `m`, `ri` as `h`, `l` as `t`/`i`, `u` as `v`, `us` as `es`, `ur` as `um`, words split by spaces (wave 4: `Lepus califomicus`, `Aplodontia mfa`, `Lemniscomys barbarvs`); a name that no authority has and that sits one or two letters from a species of its genus is listed in `__compiled/species_name_register.csv` as a probable typing error -- read the page image; and the inverse risk — two real species within two edits (Canis rufus/lupus, Panthera uncia/onca) must not be merged, hence the glyph-aware rule.",
   "- The OCR drops whole species names set in light italics (Cervidae p. 408: both names of the page): every line then inherits the previous species silently. Guarded since wave 3: a page with value lines and no species-column text stops the run until the page image is read and the page declared (species continues) or the names inserted.",
   "- A faint scan page (Muridae p. 634) yields a text layer of random glyphs that passes no guard individually; the running-header check caught it ('Oroer Rcvkaas. Familv Monoae'). Declared unusable; transcription from the image pending.",
   "- Specks and stray marks become one-character 'words' in a column (`_`, `•`, `♦`, `'`, `7`) and attach to the neighbouring line as a species, value or reference token; the token and binomial guards catch most, a digit speck (`7`) only shows as a wrong wrapped value.",
   "- The book itself prints things the grammar does not expect: a reference number in the value column (Phalangeridae p. 33), 'for range' after a number in the reference column (Cricetidae p. 539), numbers its bibliography lacks (8083a, 16052a, 19785, 0000, 10564a), values without any citation (Cricetidae p. 517). These are declared, not repaired.",
-  "- Two OCR spellings of one unresolved species are canonicalised by genus support, plain letters, then frequency; when both are plain and share the genus the more frequent spelling wins even if it is the damaged one ('Pipistrellus kuhtii' outnumbered 'kuhlii' -- declared in SPECIES_OCR_FIX after the page image). species_binomial_printed keeps each line's own OCR text, so such cases can be re-mapped once Hayssen variant rows enter the species key.",
+  "- Two OCR spellings of one unresolved species are canonicalised by genus support, plain letters, then frequency; when both are plain and share the genus the more frequent spelling wins even if it is the damaged one ('Pipistrellus kuhtii' outnumbered 'kuhlii'; wave 4: 'Taphozous perforates' 9 lines against 'perforatus' 5, 'Atherurus macroums' 2 against 'macrourus' 1 -- each declared in SPECIES_OCR_FIX after the page image). species_binomial_printed keeps each line's own OCR text, so such cases can be re-mapped once Hayssen variant rows enter the species key.",
   "- The keyword rule for population status is a heuristic over titles and journals: Henry 1968 'European wild hogs' (J Wildl Manage) classifies as wild although those are introduced populations; the production-journal cue (J Reprod Fert, Biol Reprod) fires on physiological studies of wild-caught mustelids (stoat, badger, spotted skunk) and marks them domestic_laboratory; the animal word `pig` fires on 'Common bush-pig' (5771, *Potamochoerus*) and on 'Pigs' (9607a, *Babyrousa*). The basis column names the reference and keyword for every classification so these can be audited or re-weighted.",
   "", "### How to re-run, and how a stop is handled", "",
   "`Rscript Hayssen_etal_1993_accounts.R` rebuilds every family (FAMILIES is the contents table; about 5 min). A stop names the family and the guard (page without rows, running header not naming the family, reference token not <number><letter?>, species text not a binomial, unexplained reference continuation, in-range line without a value, page with value lines and no species text, verbatim_only above 10%): render the page (`pdftools::pdf_convert`), read the printed line, and add one row to the matching declared table (REF_OCR_FIX, DECLARED_VALUE_LINES, DECLARED_REF_WORDS, DECLARED_SPECIES_WORDS, NOISE_WORDS, DECLARED_WORD_MOVES, KNOWN_WRAPS, SPECIES_OCR_FIX, DECLARED_PAGE_NUMBERS, DECLARED_HEADERS, NO_SPECIES_TEXT_PAGES, PRINTED_NOT_IN_BIBLIOGRAPHY, OCR_UNUSABLE_PAGES) with the reading; never silence a guard. `HAYSSEN_DEV=\"<family|order>,...\"` runs a subset, collects every stop instead of halting and writes nothing. The 27 wave-1/2 tables are asserted byte-identical across the wave-3 changes (SHA-256 compared in the 2026-10-24 session).",

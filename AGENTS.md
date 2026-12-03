@@ -29,6 +29,22 @@ source location, frozen input, reader, outputs and any extraction omissions.
 See the [snapshot guide](_skills/build-dataset-item/references/__HOWTO_make_a_snapshot.md)
 and the [analysis build guide](_skills/build-dataset-item/references/__HOWTO_build_a_dataset_file.md).
 
+# OCR misreadings in species names
+
+The text layer of a scanned PDF misreads letters in species names: `rn` and
+`ru` as `m`, `l` as `i`, `u` as `v` (Hayssen et al. 1993: *Lepus califomicus*
+for *californicus*, *Aplodontia mfa* for *rufa*). Read species names from the
+page image, not from the text layer. After a build, look at every name that
+`__compiled/species_name_register.csv` marks "probably a typing error".
+
+If the page prints the right name, correct it where the snapshot is made, as a
+declared repair with the page; Hayssen's is `SPECIES_OCR_FIX` in
+`Hayssen_etal_1993_accounts.R`. If the source itself prints the misspelling,
+keep it in the snapshot. Correct the analysis name through
+`_keys/species_display_aliases.csv`, noting "as printed". Known cases are in
+`_keys/species_name_misspellings.csv`. The method is in the snapshot guide,
+*OCR misreadings of species names*.
+
 # Original sources in citation audits
 
 Prioritize original sources for comparative primate brain data. When a paper

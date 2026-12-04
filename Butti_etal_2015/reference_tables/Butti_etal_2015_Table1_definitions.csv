@@ -1,0 +1,22 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data,text,
+snapshot_row,Row number in the snapshot CSV,integer,Links each value back to the printed row
+data_row,Sequence number of the printed data row,integer,45 data rows
+neuron_class,spiny or aspiny (printed section heading),text,
+species_as_published,Species heading as printed,text,
+Species,Binomial (title),text,
+specimen,The single brain per species (Methods p. 3341),text,One individual per species
+region_as_published,Region heading as printed,text,
+region,Region in words,text,"Visual = dorsal lateral gyrus (V1); Motor = anterior lateral gyrus to cruciate sulcus, minke only (Methods p. 3341); NeuroMorpho labels the minke motor neurons ""frontal"""
+neuron_type_as_published,Neuron type (row label),text,Definitions in Results
+n_neurons,Neurons traced in the row (column n),count,
+measure_code,Column heading code,text,"Vol, TDL, MSL, DSC, DSN, DSD, SoSize, SoDepth"
+measure,Measure in words,text,
+unit,Unit (table footnotes b-h),text,
+mean,Mean (or the single value when n = 1),see unit,
+dispersion,Value after the plus-minus,see unit,SD or SEM not stated in Table 1; figures use SEM. Blank when not printed
+dispersion_type,What the dispersion is,text,
+value_as_printed,Cell text as printed,text,"Keeps thousands separators and typesetting slips (e.g. ""0.57 ± 103"")"
+data_role,primary,text,
+source_location,Table and printed page,text,

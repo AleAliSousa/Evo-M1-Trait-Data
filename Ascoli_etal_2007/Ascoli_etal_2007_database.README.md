@@ -28,14 +28,14 @@ Pipeline: Source (online database) ✅ → Snapshot ⏳ (download pending) → D
 Until the snapshot exists, the sweep logs the snapshot script and the reader as FAILED, with the message "No snapshot yet". The sweep never starts the download, because a non-interactive run stops instead.
 
 ## File size: where each file goes
-The repo keeps files of at most 25 MiB, GitHub's limit for a file added in the browser (`AGENTS.md`, "File size and GitHub"). The Jacobs archive should stay well under that. Estimated from the saved 90-neuron reply, each file is about 1.6–2.4 MiB for Jang's 1,733 neurons, and a file would reach 25 MiB only at about 18,000 neurons. So all three files are expected in the repo:
+The repo keeps files of at most 100 MiB, the largest file GitHub accepts in a push (`AGENTS.md`, "File size and GitHub"). The Jacobs archive should stay far below that. Estimated from the saved 90-neuron reply, each file is about 1.6–2.4 MiB for Jang's 1,733 neurons, and a file would reach 100 MiB only at about 72,000 neurons or more. So all three files are expected in the repo:
 - snapshot: `Ascoli_etal_2007/Ascoli_etal_2007_database_snapshot.csv`
 - analysis CSV: `Ascoli_etal_2007/Ascoli_etal_2007_database.csv`
 - public TSV: `__Public/comparative-data/10.1523%2FJNEUROSCI.2055-07.2007_database.tsv`
 
 While the download runs, finished requests are kept in R's cache folder on the Mac, outside OneDrive and Git. That cache is deleted once the snapshot is written.
 
-Both scripts still check each file they write. A file over 25 MiB goes to the OneDrive large-file folder instead, at `Evo-M1-Trait-Data-large/Evo-M1-Trait-Data/<same path>`. The scripts find that folder through `EVOM1_LARGE`, or else beside `Evo-M1-Trait-Data-restricted`. In the repo, a note named `<file>.OUTSIDE_REPO.txt` is left in the file's place with its location, size and SHA-256. The reader and the restricted cross-check read a moved file through that note. A public TSV over 25 MiB would be missing from GitHub and the app, so the reader warns: slice the item instead.
+Both scripts still check each file they write. A file over 100 MiB goes to the OneDrive large-file folder instead, at `Evo-M1-Trait-Data-large/Evo-M1-Trait-Data/<same path>`. The scripts find that folder through `EVOM1_LARGE`, or else beside `Evo-M1-Trait-Data-restricted`. In the repo, a note named `<file>.OUTSIDE_REPO.txt` is left in the file's place with its location, size and SHA-256. The reader and the restricted cross-check read a moved file through that note. A public TSV over 100 MiB would be missing from GitHub, so the reader warns: slice the item instead.
 
 ## Snapshot: `Ascoli_etal_2007_database_snapshot.csv` (written by `Ascoli_etal_2007_database_snapshot.R`)
 Each row is one neuron, and the values are kept as the API sends them.
@@ -97,7 +97,7 @@ Nothing is averaged: one row is one reconstruction.
 
 ## Provenance
 - **API details.** The endpoints, the 500-record page limit and the record layout come from the official NeuroMorpho.Org API reference, read 3 Dec 2026 on its mirror (cng.gmu.edu:8080/neuroMorpho/apiReference.html). Field names and list fields were checked against a saved API reply of 90 neurons (`BallesterosYáñez_etal_2006/reference_tables/BenavidesPiccione_etal_2006_NeuroMorpho_90_metadata.json`).
-- **Who wrote it.** The scripts, definitions and this README were written by Microsoft Copilot (AI assistant) on 3 Dec 2026. The same day, after the owner asked for a file-size rule, the size check was added to both scripts and to the cross-check. **R NOT RUN.**
+- **Who wrote it.** The scripts, definitions and this README were written by Microsoft Copilot (AI assistant) on 3 Dec 2026. The same day, after the owner asked for a file-size rule, the size check was added to both scripts and to the cross-check; its limit was first 25 MiB and then 100 MiB (owner decision, same day). **R NOT RUN.**
 - **Who reads the values.** The download script will read the values from the API. No person or AI transcribes any value.
 
 ## For the owner

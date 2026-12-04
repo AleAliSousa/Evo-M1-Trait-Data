@@ -1,0 +1,26 @@
+# Sherwood_etal_2007_a_Table5
+
+Sherwood, C. C., Raghanti, M. A., Stimpson, C. D., Bonar, C. J., de Sousa, A. A., Preuss, T. M., & Hof, P. R. (2007). Scaling of inhibitory interneurons in areas V1 and V2 of anthropoid primates as revealed by calcium-binding protein immunohistochemistry. *Brain, Behavior and Evolution*, 69(3), 176–195. https://doi.org/10.1159/000096986
+
+**Item full original title:** Table 5. Mean cell soma volumes (µm3)
+
+## What this item is
+Table 5, printed p. 189 (PDF p. 14). Mean soma volume (µm³) of calretinin (CR) and parvalbumin (PV) immunoreactive interneurons in layer II/III of V1 and V2. There is one individual per species: 12 individuals, 4 per group (Methods p. 179). Volumes were measured with the nucleator on neurons sampled by optical disector, averaging 55 (range 32–90) neurons per type, area and individual. The analysis table has 48 rows.
+
+## Files
+| File | Role |
+|---|---|
+| `Sherwood_etal_2007_a_Table5_snapshot.csv` | Frozen transcription in the printed layout (CR V1, CR V2, PV V1, PV V2) |
+| `Sherwood_etal_2007_a_Table5.R` | Reader: snapshot → long CSV, checks and public TSV `10.1159%2F000096986_Table5.tsv` (frozen guard as in Table 2) |
+| `reference_tables/Sherwood_etal_2007_a_Table5_definitions.csv` | Column definitions |
+| `reference_tables/Sherwood_etal_2007_a_Table5_checks.csv` | Check results |
+
+## Checks (Python parity, 3 Dec 2026)
+- 12 individuals and 4 in each group, as in the Methods.
+- Paired t-tests from these values reproduce the Results (p. 188): PV V1 vs V2 gives t₁₁ = −3.79 (printed −3.80), and CR gives t₁₁ = −0.61, p = 0.55 (printed −0.61, p = 0.56).
+
+## Notes
+- Checked on 3 Dec 2026 against the PDF now in this folder: all 12 rows match its text layer.
+- In the PDF the table sits beside body text, so text-layer lines mix table rows and prose. The transcription was checked with the paired-t reproduction above.
+- The Saimiri individual here is *S. boliviensis*.
+- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**

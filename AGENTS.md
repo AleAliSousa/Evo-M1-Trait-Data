@@ -106,18 +106,18 @@ or clinical text accidentally occupying a Species field.
 
 # File size and GitHub
 
-Both repositories are pushed to GitHub. GitHub takes at most 25 MiB for a file
-added in the browser, Git warns above 50 MiB, and GitHub refuses a push that
-carries a file over 100 MiB. **Keep every file Git tracks at or below
-25 MiB**: sources, snapshots, analysis CSVs, public TSVs, workbooks, R objects
-and databases alike. Before a commit, run `python3 _checks/check_file_sizes.py`
-(give it the restricted repo's path to check that one too).
+Both repositories are pushed to GitHub with Git. GitHub refuses a push that
+carries a file over 100 MiB. Git warns about a file over 50 MiB but pushes
+it, and a file added through the GitHub website can be at most 25 MiB.
+**Keep every file Git tracks at or below 100 MiB.** Files of 50–100 MiB are
+allowed; the push only warns. Before a commit, run
+`python3 _checks/check_file_sizes.py` (give it the restricted repo's path to
+check that one too).
 
-For a larger file, use the first of these that fits:
+For a file over 100 MiB, use the first of these that fits:
 
-1. **Slice it into meaningful parts** of at most 25 MiB when the parts are
-   natural units, with a slice map giving each part's range, size and
-   SHA-256. Hayssen et al. 1993 is cut into one PDF per order
+1. **Slice it into meaningful parts**, with a slice map giving each part's
+   range, size and SHA-256. Hayssen et al. 1993 is cut into one PDF per order
    (`pdf_by_order/`, `Hayssen_etal_1993_pdf_slices.csv`) and built as one item
    per order.
 2. **Keep it whole outside Git** in the OneDrive large-file folder
@@ -131,20 +131,22 @@ For a larger file, use the first of these that fits:
    OneDrive stay where they are: Hawrylycz et al. 2012's 118 MB expression
    matrix (`Analysis_region_celltype_human/abagen_julich_v31/`) and Hayssen's
    whole-book PDF.
-3. **Split it into 20 MiB byte parts** only when the whole file must travel
-   with the repo: `<file>.part_NN`, `<file>.sha256` and a README with the
-   reassembly commands, with the reassembled file git-ignored. The restricted
-   repo's `DeCasien_Higham_2019/.../pgls_fit_objects_split/` does this.
+3. **Split it into byte parts** only when the whole file must travel with the
+   repo: `<file>.part_NN`, `<file>.sha256` and a README with the reassembly
+   commands, with the reassembled file git-ignored. The restricted repo's
+   `DeCasien_Higham_2019/.../pgls_fit_objects_split/` does this (20 MiB parts).
 
 Do not commit an intermediate that a script can rebuild. Git-ignore it and name
 the command that rebuilds it. A script whose output size is unknown before it
 runs, such as an API download, checks each file it writes and applies rule 2
 itself, as `Ascoli_etal_2007/Ascoli_etal_2007_database_snapshot.R` and its
-reader do. A public TSV belongs on GitHub and in the app, so slice that item
-rather than keep its TSV outside Git.
+reader do. A public TSV belongs on GitHub, so slice that item rather than keep
+its TSV outside Git.
 
-A file kept only in OneDrive has no Git history. Keep its SHA-256 in the repo
-and do not delete it from OneDrive. `.gitignore` does not untrack a file Git
-already tracks. A file over 100 MiB in an unpushed commit blocks the push until
-that commit is rewritten. Ask the owner before rewriting history or adopting
-Git LFS.
+Git keeps every committed version of a file, so a large file that is rebuilt
+often makes the repository grow each time. GitHub recommends repositories
+under 1 GB and strongly recommends under 5 GB. A file kept only in OneDrive has
+no Git history: keep its SHA-256 in the repo and do not delete it from
+OneDrive. `.gitignore` does not untrack a file Git already tracks. A file over
+100 MiB in an unpushed commit blocks the push until that commit is rewritten.
+Ask the owner before rewriting history or adopting Git LFS.

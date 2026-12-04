@@ -1,0 +1,25 @@
+variable,definition,units,notes
+record_id,Local row identifier in snapshot order (not an animal ID),text,
+row_type,Record role; data = one extracted letter,text,
+point_id,Point identifier P01... in snapshot order,text,
+species_as_published,Species label as printed in the figure title,text,
+Species,Binomial printed in the figure title,text,No hand mapping; species key rows proposed separately
+series_as_printed,"Plotted letter (animal identifier, or W for Webster and Webster)",text,
+animal_id,Animal label built from the letter (empty for W),text,"The paper names kangaroo rats KR-B, KR-C"
+plot_symbol,Glyph used in the figure,text,
+frequency_Hz,Tested frequency,Hz,= 1000 x frequency_kHz
+frequency_kHz,"Tested frequency: axis tick, or the value stated in caption/text for points between ticks",kHz,See frequency_basis
+frequency_basis,Where the tested frequency comes from,text,
+frequency_kHz_read_from_x,Frequency read from the letter centre with the log2 axis calibration (evidence only),kHz,Letters printed side by side are offset from the tick by design
+threshold_dB_SPL,Absolute pure-tone threshold read from the letter centre,dB SPL (re 20 µPa),Reading precision about +/-1 dB (letter height ~15 px = ~1.5-2.5 dB)
+measure,What the value is,text,
+observation_level,"individual animal, or published comparison value",text,
+n_individuals,Animals behind the value,integer,Empty for W rows (Webster and Webster sample not printed here)
+reading_precision_dB,Approximate reading precision of the digitisation (not biological uncertainty),dB,
+value_origin,How the value was obtained,text,digitised_from_figure
+data_role,primary = this study; secondary = Webster and Webster as plotted,text,
+source_reference,Who measured the value,text,
+digitisation_note,Notes on overlapping or merged glyphs and frequency assignment,text,
+source_page,PDF page of the 300-ppi scan,integer,
+source_x_px,"Letter centre, x, on the full 300-ppi page image",px,
+source_y_px,"Letter centre, y, on the full 300-ppi page image",px,

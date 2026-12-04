@@ -1,0 +1,93 @@
+fig,panel,action,x,y,kind,x2,y2,snap,note
+6,C,add,133,501,dot,,,1,dot touches area-border line (dark green tile)
+6,C,add,230.8,461.6,dot,,,0,dot half hidden under Sc border line; centre from registered 6D site
+6,C,add,213,478,x,,,1,X under area-border line
+6,C,add,107,643,x,,,1,X under area-border line
+6,C,add,272,627,x,,,1,X under area-border line
+6,C,add,435,607,x,,,1,X under area-border line
+6,D,add,629,504,dot,,,1,dot touches area-border line
+6,D,add,600,644,dot,,,1,dot under letter R and area-border line
+6,D,add,929,610,x,,,1,X under area-border line
+6,D,add,766,628,x,,,1,X under area-border line
+6,D,add,745.5,657.6,tile_only,,,0,Digits (dark green) tile printed with no white dot; position = registered 6C site (X there)
+6,E,add,433,955.7,dot,,,1,dot touches area-border line
+6,E,add,528.7,915.5,dot,,,0,dot half hidden under Sc border line; centre from registered 6C/6D site
+6,E,add,568,1083,x,,,1,X under area-border line
+6,E,add,729,1060,x,,,1,X under area-border line
+6,E,add,442,882,tile_only,,,2,white (not measured) tile; dot not visible white-on-white; position = registered 6D site
+6,E,add,459,920,tile_only,,,2,white (not measured) tile; dot not visible white-on-white; position = registered 6D site
+6,E,add,591,948,tile_only,,,2,white (not measured) tile; dot not visible white-on-white; position = registered 6D site
+6,E,add,603,996,tile_only,,,2,white (not measured) tile; dot not visible white-on-white; position = registered 6D site
+6,E,add,549,1111,tile_only,,,2,burgundy tile printed with no white dot; same site as unmarked Digits tile in 6D; position = registered site
+7,B,add,317.5,345,dot,,,0,dot half hidden under area-border line (Digits tile)
+7,B,add,392,311,x,,,1,X under area-border line
+7,B,add,420,313,x,,,1,X next to area-border line
+7,B,add,429.3,325.7,x,,,1,X next to area-border line
+7,B,add,295,411,x,,,1,X under area-border line
+7,B,add,321,421,x,,,1,X under area-border line
+7,B,add,330,437,x,,,1,X under area-border line
+7,B,add,376,472,dot,,,1,dot on striped tile (missed by template)
+7,B,add,418,447,x,,,1,X under S2/Pv border line
+7,B,add,467,553,x,,,1,X next to S2/Pv border line
+7,B,add,369.5,546,x_unclear,,,0,probable X hidden under area-border line (grey arm tips visible either side of line); site needed for 84-site total
+7,C,add,782.5,345,dot,,,0,dot half hidden under area-border line (Digits tile)
+7,C,add,757,411,dot,,,1,dot under area-border line
+7,C,add,838,406,dot,,,1,dot next to letter B
+7,C,add,893,325,x,,,1,X under area-border line
+7,C,add,840,472,dot,,,1,dot on striped tile
+7,C,add,893.3,506.7,x,,,1,X under S2/Pv border line
+7,C,add,932,553,x,,,1,X next to S2/Pv border line
+7,C,add,834.5,546,x_unclear,,,2,probable X hidden under area-border line (grey arm tips visible either side of line)
+7,B,add,372.5,520,dot,,,0,dot hidden under area-border line beside '3b' label (white fragment visible in all 4 panels; site within Jaw tile)
+7,B,add,469.5,485,dot,,,0,dot hidden under S2/Pv border line (white fragment visible in all 4 panels)
+7,C,add,837,520,dot,,,0,dot hidden under area-border line beside '3b' label (white fragment visible in all 4 panels)
+7,C,add,934,484,dot,,,0,dot hidden under S2/Pv border line (white fragment visible in all 4 panels)
+7,D,add,375.5,1024,dot,,,0,dot hidden under area-border line beside '3b' label (white fragment visible in all 4 panels)
+7,D,add,472,988,dot,,,0,dot hidden under S2/Pv border line (white fragment visible in all 4 panels)
+7,E,add,839,1024,dot,,,0,dot hidden under area-border line beside '3b' label (white fragment visible in all 4 panels)
+7,E,add,935.5,988,dot,,,0,dot hidden under S2/Pv border line (white fragment visible in all 4 panels)
+7,D,add,433,830,x,,,1,X touching area-border line
+7,D,add,320,849,tile_only,,,2,white (not measured) tile; white dot not distinguishable; position = registered site
+7,D,add,297,915,dot,,,2,dot touching area-border line
+7,D,add,251,935,tile_only,,,2,white (not measured) tile; white dot not distinguishable; position = registered site
+7,D,add,445,1041,tile_only,,,2,white (not measured) tile; white dot not distinguishable; position = registered site
+7,D,add,372,1050,x,,,1,X under area-border line
+7,D,add,471,1058,x,,,1,X next to S2/Pv border line
+7,D,add,273,1063,tile_only,,,2,white (not measured) tile; white dot not distinguishable; position = registered site
+7,E,add,859,815,dot,,,2,dot touching area-border line
+7,E,add,896,830,x,,,1,X touching area-border line
+7,E,add,784,849,dot,,,2,dot half hidden under area-border line
+7,E,add,760,915,dot,,,2,dot touching area-border line
+7,E,add,715,936,tile_only,,,2,white (not measured) tile; white dot not distinguishable; position = registered site
+7,E,add,908,1041,tile_only,,,2,white (not measured) tile; white dot not distinguishable; position = registered site
+7,E,add,836,1050,x,,,1,X under area-border line
+7,E,add,934,1058,x,,,1,X next to S2/Pv border line
+11,A,add,269.5,210.5,dot,,,0,dot inside lower bowl of letter B (confirmed by black threshold circle at same site in 11C)
+11,B,add,718,156,x,,,0,X crossed by dashed area-border line (also visible in 11D)
+11,B,add,716.5,311.5,dot,,,0,dot partly hidden by leg of letter R (confirmed by black threshold circle at same site in 11D)
+11,A,add,242,199.5,dot,,,0,dot inside lower bowl of letter B (confirmed by black threshold circle in 11C)
+11,A,add,298.5,143.5,dot,,,0,dot partly hidden by letter B (confirmed by black threshold circle in 11C)
+11,A,add,376.5,274.5,dot,,,0,dot half hidden under area-border line (confirmed by black threshold circle in 11C)
+12,A,add,427,180,dot,,,1,dot on striped tile (missed by template; confirmed by threshold circle in 12C)
+12,A,add,269,245,dot,,,1,dot below X-like mark (missed by template; confirmed by threshold circle in 12C)
+12,A,add,434,322,dot,,,1,dot touching 'S2/' label (confirmed by threshold circle in 12C)
+12,A,add,310,127,x,,,1,X under area-border line
+12,A,add,257.5,287,dot,,,1,dot next to X-shaped tile edge (missed by template; 12C shows open 'did not measure' circle here)
+12,B,add,690,239,x,,,1,X touching area-border line
+12,B,add,808,209,x,,,1,X touching dashed area-border line
+12,B,add,792,291,x,,,1,X touching area-border line
+12,B,add,838,330,x,,,1,X under area-border line
+12,B,remove,788.7,378.3,,,,,false positive: white counter of letter P in 'Pv' label
+11,C,add,424.1,495,x,,,1,X touching area-border line
+11,D,add,718.5,557.7,x,,,0,X crossed by dashed area-border line
+12,C,add,307.7,568.7,x,,,1,X under area-border line
+12,D,add,808.9,647.7,x,,,1,X touching dashed area-border line
+12,D,add,690.9,679.7,x,,,1,X touching dashed area-border line
+12,D,add,794.9,730.6,x,,,1,X touching area-border line
+12,D,add,835.9,769.6,x,,,1,X under area-border line
+12,A,add,268,236,x,,,0,X immediately beside a dot (template suppressed by neighbouring dot); also visible in 12C
+12,A,add,264.5,285.5,x,,,0,X immediately beside a dot (template suppressed by neighbouring dot); also visible in 12C
+12,C,add,268,677.5,x,,,0,X partly hidden by black threshold circle (registered 12A X)
+12,C,add,264.5,727,x,,,0,X partly hidden by open 'did not measure' circle (registered 12A X)
+11,A,add,524,159.5,x,,,0,X largely hidden under V2 border line (upper arms visible; also in 11C)
+11,C,add,524,559.5,x,,,0,X largely hidden under V2 border line (upper arms visible; also in 11A)

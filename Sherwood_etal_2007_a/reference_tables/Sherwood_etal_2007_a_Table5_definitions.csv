@@ -1,0 +1,18 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data,text,
+species_as_published,Row label as printed,text,"""Saimiri sp."" is the genus mean of S. boliviensis and S. sciureus (Table 1)"
+Species,Species as published (binomial); see reference_tables/Sherwood_etal_2007_a_species_key_proposed.csv,text,
+phylogenetic_group,Hominoid / Old World monkey / New World monkey (Fig. 1 tree; Table 4 groups),text,
+n_individuals,Individuals measured per species,integer,One per species; 12 in total
+cortical_area,V1 or V2,text,
+layer,Cortical layer sampled,text,II/III
+cell_class_as_published,CR or PV (column heading),text,
+marker,Calcium-binding protein,text,
+mean_soma_volume_um3,Mean cell soma volume,um3,Nucleator; average 55 (32-90) neurons per type per area per individual
+value_as_printed,Value text as printed,text,Keeps thousands separators
+summary,Summary level,text,
+method,Measurement method,text,
+measure,What the value is,text,
+data_role,primary,text,
+source_location,Table and printed page,text,

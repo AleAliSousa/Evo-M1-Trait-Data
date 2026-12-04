@@ -1,0 +1,13 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data,text,
+species_as_published,Row label as printed,text,
+Species,Binomial (from this paper's Methods/figure titles),text,
+animals_tested,Which animals the value comes from (Results text),text,"Cotton rat A (p. 1587); ""two of the mice"" (p. 1588)"
+n_individuals,Number of animals tested,integer,Mouse value: mean or pooled not stated
+standard_frequency_kHz,Frequency of the standard tone (column heading),kHz,
+delta_f_over_f,Frequency difference threshold as a Weber fraction,ratio (delta F / F),
+delta_f_over_f_as_printed,Value text as printed,text,Keeps trailing zeros
+measure,What the value is,text,
+data_role,primary,text,
+source_location,Table and printed page,text,

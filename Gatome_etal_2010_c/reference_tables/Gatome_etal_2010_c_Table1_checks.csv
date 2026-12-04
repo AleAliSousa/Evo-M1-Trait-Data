@@ -1,0 +1,6 @@
+"check_id","basis","observed","expected","difference","tolerance","status"
+"n_total","sum of group n vs 17 animals (Methods)",17,17,0,0,"pass"
+"n_young","young n vs PCNA young n in Table 2",8,8,0,0,"pass"
+"n_adult","adult n vs PCNA adult n in Table 2",9,9,0,0,"pass"
+"n_set1_young","Young1 n vs Table 2 DCX/GC n (7)",7,7,0,0,"pass"
+"n_set1_adult","Adult1 n vs Table 2 DCX/GC n (7)",7,7,0,0,"pass"

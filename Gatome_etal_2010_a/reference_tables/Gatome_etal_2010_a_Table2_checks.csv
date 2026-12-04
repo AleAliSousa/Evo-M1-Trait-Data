@@ -1,0 +1,7 @@
+"check_id","basis","observed","expected","difference","tolerance","status"
+"mean E. helvum","mean of 4 animals vs Results text",62022,62022,0,1,"pass"
+"sd E. helvum","SD (n-1) of 4 animals vs Results text",8469,8469,0,1,"pass"
+"ce_mean E. helvum","mean CE vs Results text (2 decimals)",0.08,0.08,0,0.005,"pass"
+"mean E. wahlbergi","mean of 4 animals vs Results text",30675,30675,0,1,"pass"
+"sd E. wahlbergi","SD (n-1) of 4 animals vs Results text",2471,2470,1,1,"pass"
+"ce_mean E. wahlbergi","mean CE vs Results text (2 decimals)",0.09,0.09,0,0.005,"pass"

@@ -1,0 +1,8 @@
+"record_id"	"row_type"	"species_as_published"	"Species"	"animals_tested"	"n_individuals"	"standard_frequency_kHz"	"delta_f_over_f"	"delta_f_over_f_as_printed"	"measure"	"data_role"	"source_location"
+"r0001"	"data"	"Cotton rat"	"Sigmodon hispidus"	"cotton rat A"	1	2	0.015	"0.015"	"frequency difference threshold (Weber fraction, delta F / F)"	"primary"	"Table I, printed p. 1587"
+"r0002"	"data"	"Cotton rat"	"Sigmodon hispidus"	"cotton rat A"	1	8	0.02	"0.020"	"frequency difference threshold (Weber fraction, delta F / F)"	"primary"	"Table I, printed p. 1587"
+"r0003"	"data"	"Cotton rat"	"Sigmodon hispidus"	"cotton rat A"	1	32	0.019	"0.019"	"frequency difference threshold (Weber fraction, delta F / F)"	"primary"	"Table I, printed p. 1587"
+"r0004"	"data"	"Cotton rat"	"Sigmodon hispidus"	"cotton rat A"	1	64	0.01	"0.010"	"frequency difference threshold (Weber fraction, delta F / F)"	"primary"	"Table I, printed p. 1587"
+"r0005"	"data"	"Feral mouse"	"Mus musculus"	"two mice (animals not named)"	2	4	0.056	"0.056"	"frequency difference threshold (Weber fraction, delta F / F)"	"primary"	"Table I, printed p. 1587"
+"r0006"	"data"	"Feral mouse"	"Mus musculus"	"two mice (animals not named)"	2	16	0.031	"0.031"	"frequency difference threshold (Weber fraction, delta F / F)"	"primary"	"Table I, printed p. 1587"
+"r0007"	"data"	"Feral mouse"	"Mus musculus"	"two mice (animals not named)"	2	64	0.023	"0.023"	"frequency difference threshold (Weber fraction, delta F / F)"	"primary"	"Table I, printed p. 1587"

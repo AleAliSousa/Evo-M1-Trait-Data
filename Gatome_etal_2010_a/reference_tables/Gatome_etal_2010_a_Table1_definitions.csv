@@ -1,0 +1,20 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data,text,
+species_as_published,Species label as printed,text,
+Species,Binomial (from this paper's keywords/Introduction),text,
+common_name,English name used in the paper,text,
+n_animals,Animals per species,integer,4 adult females (Methods)
+region,Entorhinal subdivision,text,MEA = fields ECL + EC
+layer,Layer,text,II
+cell_type_as_published,Morphological phenotype (row label; printed once per species pair),text,"Definitions in Results: ovoid stellate, polygonal stellate, pyramidal, oblique pyramidal, other (small tripolar/round/bipolar/fusiform and medium multipolar)"
+row_role,"cell type, or the printed All-cells total",text,Do not add the total to the cell-type rows
+n_cells_measured,Cells classified and measured (column N),count,Cells counted in the optical-fractionator disectors
+mean_profile_area_um2,Mean profile (sectional) area,um2,Nucleator
+sd_profile_area_um2,SD of profile area,um2,
+proportion_pct,Share of measured layer II cells,percent,= N / all-cells N x 100 (checked)
+proportion_as_printed,Proportion as printed,text,
+method,Method,text,
+measure,What the values are,text,
+data_role,primary,text,
+source_location,Table and printed page,text,"Springer PDF, printed p. 387 (values identical in the ZORA postprint)"

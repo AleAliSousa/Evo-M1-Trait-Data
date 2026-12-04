@@ -1,0 +1,20 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data,text,
+group_as_published,"Age group label as printed, with superscript",text,1 = full marker set + GMA estimates; 2 = PCNA and BrdU only
+age_group,young or adult,text,"By epiphyseal closure, body weight, forearm length and sexual maturity (Methods p. 117); young bats flew and fed independently"
+analysis_set,What the brains were used for (table footnotes),text,
+species_as_published,English name in the paper,text,
+Species,Binomial,text,
+n_male,Males,count,
+n_female,Females,count,
+sex_n_as_printed,Gender/n cell as printed,text,
+body_mass_mean_g,Mean body weight,g,Single animal for Young2
+body_mass_sd_g,SD of body weight,g,Blank when not printed
+brain_mass_mean_g,Mean brain weight,g,
+brain_mass_sd_g,SD of brain weight,g,
+cryosections_as_printed,Cryosections per animal: mean (range),text,Adult2 prints the two animals' values
+plastic_sections_as_printed,GMA (plastic) sections per animal: mean (range),text,
+data_role,primary,text,
+source_location,Table and printed page,text,
+n_animals,n_male + n_female,count,Computed

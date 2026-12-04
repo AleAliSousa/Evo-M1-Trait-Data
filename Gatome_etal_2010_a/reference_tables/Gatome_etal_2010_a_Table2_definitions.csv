@@ -1,0 +1,17 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data,text,
+species_as_published,Species label as printed,text,
+Species,Binomial (from this paper's keywords/Introduction),text,
+animal_as_published,Animal number within species (column heading),text,
+sex,Sex,text,All female (Methods)
+age_class,Age class,text,"Adult by epiphyses, weight, forearm and reproductive criteria (Methods)"
+region,Entorhinal subdivision,text,MEA
+layer,Layer,text,II
+total_neurons,Estimated total number of neurons in MEA layer II (one hemisphere),count,Optical fractionator; the GMA-embedded hemisphere was the left (Methods)
+coefficient_of_error,CE of the estimate,ratio,"Gundersen et al. 1999, m = 0"
+ce_as_printed,CE as printed,text,"Keeps ""0.1"""
+method,Method,text,
+measure,What the value is,text,
+data_role,primary,text,
+source_location,Table and version,text,ZORA postprint (accepted manuscript)

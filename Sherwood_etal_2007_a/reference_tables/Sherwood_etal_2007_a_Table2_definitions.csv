@@ -1,0 +1,19 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data,text,
+species_as_published,Row label as printed,text,"""Saimiri sp."" is the genus mean of S. boliviensis and S. sciureus (Table 1)"
+Species,Species as published (binomial); see reference_tables/Sherwood_etal_2007_a_species_key_proposed.csv,text,
+phylogenetic_group,Hominoid / Old World monkey / New World monkey (Fig. 1 tree; Table 4 groups),text,
+n_individuals,Individuals averaged into the genus mean (column N),integer,27 in total
+brain_weight_g,Brain weight (genus mean as printed),g,Fixed-brain weights; see Methods p. 177
+cortical_area,V1 or V2,text,V1: opercular calcarine cortex; V2: within 2 mm of the V1/V2 border (Methods)
+layer,Cortical layer sampled,text,II/III; in V1 down to the top of IVA (Brodmann)
+cell_class_as_published,Column heading as printed,text,"CB = CB ovoid + CB multipolar (checked, +/-1)"
+marker,Stain behind the class,text,Total neurons from Nissl
+density_cells_per_mm3,Genus mean numerical density,cells per mm3,z-shrinkage corrected; no x-y correction
+value_as_printed,Value text as printed,text,Keeps thousands separators
+summary,Summary level,text,genus mean
+method,Counting method,text,
+measure,What the value is,text,
+data_role,primary,text,
+source_location,Table and printed page,text,"V1 block p. 184, V2 block p. 185"

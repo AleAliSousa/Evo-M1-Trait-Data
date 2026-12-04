@@ -7,7 +7,7 @@
 ## Input : Ascoli_etal_2007_database_snapshot.csv, written once from the API by
 ##         Ascoli_etal_2007_database_snapshot.R (frozen; digital download, so no visual check applies)
 ## Output: Ascoli_etal_2007_database.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name). A file over 25 MiB goes to the
+##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name). A file over 100 MiB goes to the
 ##         OneDrive large-file folder instead, with <file>.OUTSIDE_REPO.txt left in the repo (AGENTS.md,
 ##         "File size and GitHub"); about 2 MiB each is expected for the Jacobs archive.
 ##
@@ -52,7 +52,7 @@ base <- local({                                                       # repo roo
   if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
 })
 repo_root      <- base
-size_limit_mib <- 25          # largest file kept in the repo (GitHub's browser limit); larger -> OneDrive
+size_limit_mib <- 100         # largest file kept in the repo (GitHub refuses larger); larger -> OneDrive
 
 ## 0b. FILE SIZE (AGENTS.md, "File size and GitHub") ---------------------------------
 ## A file over size_limit_mib is not kept in the repo. It goes to the OneDrive large-file folder at
@@ -372,8 +372,8 @@ if (!is.na(item_encoded) && nzchar(item_encoded)) {
   if (identical(placed, tsv_file)) {
     message("Wrote public file: ", item_encoded, ".tsv")
   } else {
-    warning("The public TSV is over ", size_limit_mib, " MiB, so it was kept outside the repo and GitHub and ",
-            "the app do not have it. Slice the item instead (AGENTS.md, \"File size and GitHub\").", call. = FALSE)
+    warning("The public TSV is over ", size_limit_mib, " MiB, so it was kept outside the repo and is not on ",
+            "GitHub. Slice the item instead (AGENTS.md, \"File size and GitHub\").", call. = FALSE)
   }
 } else {
   message("No registry row for ", item_name, " yet: analysis CSV only (no encoded name guessed).")

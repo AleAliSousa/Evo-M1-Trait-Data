@@ -33,7 +33,7 @@
 ## (tools::R_user_dir("EvoM1", "cache"), outside the repo) until the snapshot is written.
 ## If neuromorpho.org does not answer, set api_base to the documented alternative below and retry.
 ## Optional quick test: set test_n <- 5L below; it writes ..._snapshot_TEST.csv only (delete it after).
-## File size (AGENTS.md, "File size and GitHub"): a file over size_limit_mib (25 MiB) is written to the
+## File size (AGENTS.md, "File size and GitHub"): a file over size_limit_mib (100 MiB) is written to the
 ## OneDrive large-file folder instead of the repo, and <file>.OUTSIDE_REPO.txt is left here to say where.
 ## The Jacobs archive should give about 2 MiB (estimated from the 90-neuron reply), so this is a safeguard.
 ##
@@ -52,7 +52,7 @@ pause_s      <- 0.3                 # seconds between requests
 release_seen <- ""                  # optional: release shown on neuromorpho.org that day, e.g. "8.7.2"
 refresh      <- FALSE               # TRUE = download again and compare with the frozen snapshot
 test_n       <- NA_integer_         # e.g. 5L = fetch 5 neurons into ..._snapshot_TEST.csv only
-size_limit_mib <- 25                # largest file kept in the repo (GitHub's browser limit); larger -> OneDrive
+size_limit_mib <- 100               # largest file kept in the repo (GitHub refuses larger); larger -> OneDrive
 
 ## 0. PATHS (no setwd) ------------------------------------------------------------
 .sp <- local({

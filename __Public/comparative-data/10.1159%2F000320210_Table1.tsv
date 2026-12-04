@@ -1,0 +1,5 @@
+"record_id"	"row_type"	"group_as_published"	"age_group"	"analysis_set"	"species_as_published"	"Species"	"n_male"	"n_female"	"sex_n_as_printed"	"body_mass_mean_g"	"body_mass_sd_g"	"brain_mass_mean_g"	"brain_mass_sd_g"	"cryosections_as_printed"	"plastic_sections_as_printed"	"data_role"	"source_location"	"n_animals"
+"r0001"	"data"	"Young¹"	"young"	"PCNA, BrdU, DCX, PSA-NCAM + GMA granule/pyknotic estimates"	"Wahlberg's epauletted fruit bat"	"Epomophorus wahlbergi"	2	5	"2 M, 5 F"	53.5	11	1.7	0.2	"8.7 (7–10)"	"19.4 (18–21)"	"primary"	"Table 1, printed p. 118"	7
+"r0002"	"data"	"Young²"	"young"	"PCNA and BrdU only"	"Wahlberg's epauletted fruit bat"	"Epomophorus wahlbergi"	0	1	"1 F"	64.1		2		"10"	""	"primary"	"Table 1, printed p. 118"	1
+"r0003"	"data"	"Adult¹"	"adult"	"PCNA, BrdU, DCX, PSA-NCAM + GMA granule/pyknotic estimates"	"Wahlberg's epauletted fruit bat"	"Epomophorus wahlbergi"	1	6	"1 M, 6 F"	85.6	7	1.9	0.1	"8.8 (7–10)"	"19.7 (18–23)"	"primary"	"Table 1, printed p. 118"	7
+"r0004"	"data"	"Adult²"	"adult"	"PCNA and BrdU only"	"Wahlberg's epauletted fruit bat"	"Epomophorus wahlbergi"	0	2	"2 F"	88.3	6	2	0.02	"12, 11"	""	"primary"	"Table 1, printed p. 118"	2

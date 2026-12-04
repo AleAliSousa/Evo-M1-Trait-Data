@@ -1,0 +1,22 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data,text,
+marker_as_published,Row label as printed,text,GC = granule cells
+cell_population,What the marker counts,text,
+region,Where the cells were counted (Methods p. 119),text,
+hemisphere,Unilateral estimate,text,Table title: unilateral quantification
+species_as_published,English name in the paper,text,
+Species,Binomial,text,
+age_group,young or adult,text,See Table 1
+n_animals,Animals in the estimate (column n),count,
+cell_number_mean,Mean estimated cell number,cells,
+cell_number_sd,SD,cells,
+cell_number_as_printed,Mean +/- SD as printed,text,
+pct_of_granule_cells,Cell number as % of granule cells,percent,Footnote 1: calculated for 7 young and 7 adults; footnote 2: for 3 young and 2 adults
+pct_footnote,Superscript on the % value,text,
+pct_as_printed,% as printed,text,
+ce2_cv2,CE^2 / CV^2 ratio,ratio,"CV = SD / mean; CE by Gundersen et al. 1999, m = 0"
+age_difference_p_as_printed,p for young vs adult (general linear model),text,Same value on both age rows
+measure,What the value is,text,
+data_role,primary,text,
+source_location,Table and printed page,text,

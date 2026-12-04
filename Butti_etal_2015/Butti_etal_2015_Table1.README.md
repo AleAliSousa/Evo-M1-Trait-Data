@@ -1,0 +1,48 @@
+# Butti_etal_2015_Table1
+
+Butti, C., Janeway, C. M., Townshend, C., Wicinski, B. A., Reidenberg, J. S., Ridgway, S. H., Sherwood, C. C., Hof, P. R., & Jacobs, B. (2015). The neocortex of cetartiodactyls: I. A comparative Golgi analysis of neuronal morphology in the bottlenose dolphin (*Tursiops truncatus*), the minke whale (*Balaenoptera acutorostrata*), and the humpback whale (*Megaptera novaeangliae*). *Brain Structure and Function*, 220(6), 3339–3368. https://doi.org/10.1007/s00429-014-0860-3
+
+**Item full original title:** Table 1 Summary statistics for cetacean neurons
+
+## What this item is
+Table 1, printed pp. 3348–3349 (PDF pp. 10–11). The table is printed landscape over two pages, the second headed "Table 1 continued". It gives Golgi-traced neurons grouped by spiny/aspiny, species, cortical region and neuron type. Each printed row has n traced plus 8 measures:
+- dendritic volume (Vol, µm³)
+- total dendritic length (TDL, µm)
+- mean segment length (MSL, µm)
+- dendritic segment count (DSC)
+- dendritic spine number (DSN)
+- spine density (DSD, spines/µm)
+- soma size (µm²)
+- soma depth (µm)
+
+Values print as mean ± a dispersion. The table does not say whether that is SD or SEM; the paper's figures use SEM.
+
+There is one brain per species (Methods p. 3341):
+- Bottlenose dolphin: 39-year-old male, 1,385 g brain.
+- Minke whale: young female, 1,810 g brain.
+- Humpback whale: about 2-year-old male, 3,603 g brain.
+
+Regions are visual cortex (all three), anterior temporal (dolphin, humpback), motor (minke) and frontal and posterior temporal (humpback). The analysis table has 360 rows (45 printed rows × 8 measures).
+
+## Files
+| File | Role |
+|---|---|
+| `Butti_etal_2015_Table1_snapshot.csv` | Snapshot written from the PDF text layer and then frozen. It keeps every printed row in order: heading rows, the page-break header and footnotes a–h |
+| `Butti_etal_2015_Table1.R` | Writes the snapshot (only if missing or `refresh_snapshot <- TRUE`), then reads it → long CSV, checks and public TSV `10.1007%2Fs00429-014-0860-3_Table1.tsv` |
+| `reference_tables/Butti_etal_2015_Table1_definitions.csv` | Column definitions |
+| `reference_tables/Butti_etal_2015_Table1_checks.csv` | Check results |
+| `reference_tables/Butti_etal_2015_species_key_proposed.csv` | Proposed species-key rows |
+
+## Checks (Python parity, 3 Dec 2026): 28/38 pass; the 10 flags are printed inconsistencies, kept as printed
+- **Pass: single-neuron rows.** All 12 rows with n = 1 are internally consistent (24 checks): TDL/DSC equals MSL, and DSN/TDL equals DSD.
+- **Pass: counts for 3 of 8 regions and the minke total.** These match the Methods: minke visual 39 and motor 21 (60 in total), and dolphin anterior temporal 18.
+- **Flag: n does not sum to 210.** Table 1 sums to 192 neurons; the Methods and Abstract say 210. The missing 18 are short in dolphin visual (33 vs 35) and in all four humpback regions (81 vs 97).
+  - Cross-check against the NeuroMorpho snapshot (`Ascoli_etal_2007_database`; 209 neurons carry this DOI): every spiny count in Table 1 matches NeuroMorpho except humpback visual (25 vs 24).
+  - The gap is aspiny interneurons. NeuroMorpho holds 3 for dolphin visual (Table 1 lists 1) and 16 for the humpback (Table 1 lists none).
+  - So Table 1 appears to leave out 18 aspiny interneurons. Their measurements are only in NeuroMorpho.
+- **Flag: duplicated row.** The dolphin visual aspiny "Multipolar" row repeats the dolphin visual spiny "Multiapical" row exactly. A multipolar aspiny cell with 1,231 spines is implausible, so this is probably a typesetting copy error. It is kept as printed; do not use it as an interneuron value.
+- **Flag: dispersions larger than the mean.** Dolphin visual Flattened DSD prints "0.26 ± 0.4" and minke motor Flattened DSD prints "0.57 ± 103". Both are kept as printed.
+
+## Notes
+- **Count each neuron once.** NeuroMorpho holds the same neurons one by one (join on `original_article_doi` = 10.1007/s00429-014-0860-3). Do not pool these summaries with those neurons. NeuroMorpho labels the minke motor block "frontal".
+- **R NOT RUN** (Python parity). The snapshot-writing step uses pdftools in R; the Python version used the same pattern on the same text layer. **Human visual check of the snapshot: pending.**

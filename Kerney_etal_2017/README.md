@@ -7,7 +7,7 @@
 
 
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 ---
 
@@ -17,11 +17,11 @@ See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_n
 
 **PRIORITY — play-time compilation only**
 
-Relation to dissertations: Fran: explicitly named data source.
+Relation to restricted lab records: recorded in the restricted repository.
 
 Use Online Resources 1–2 for provenance and percentage time in play. Adult-adult ordinal play scores reuse Iwaniuk 2001 (already built); skip those repeated scores. Brain-volume columns also require overlap checks. Primary play papers remain gap/provenance follow-ups.
 
-Evidence checked: Francesca Hicks dissertation: Table 1 note, Behavioural Data and References (local final draft). https://doi.org/10.1007/s10329-017-0615-x (Methods); Iwaniuk_etal_2001 Tables 1–4.
+Evidence checked: restricted lab records (kept in the restricted repository). https://doi.org/10.1007/s10329-017-0615-x (Methods); Iwaniuk_etal_2001 Tables 1–4.
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 

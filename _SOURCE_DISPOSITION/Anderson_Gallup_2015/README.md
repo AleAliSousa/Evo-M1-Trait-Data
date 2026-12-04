@@ -4,7 +4,7 @@ Reference/source disposition only.
 
 - Review retained as interpretation/provenance; not an independent primary dataset.
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 ---
 
@@ -14,11 +14,11 @@ See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_n
 
 **REFERENCE ONLY — methodological review**
 
-Relation to dissertations: Nick: cited in introduction/discussion; not named data source.
+Relation to restricted lab records: recorded in the restricted repository.
 
 This was added during the mirror extension but is also cited in Nick’s dissertation. Use to trace evidence and assess training/controls. It contributes no independent experimental observations.
 
-Evidence checked: Nicholas Saddler dissertation: Methods, Table 2 note and References (local final dissertation). Nick introduction/discussion and Anderson & Gallup 2015 review.
+Evidence checked: restricted lab records (kept in the restricted repository). restricted lab-record introduction/discussion; Anderson & Gallup 2015 review.
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 
@@ -27,7 +27,7 @@ This decision supersedes generic extraction instructions below. This folder is a
 
 Anderson, J. R., & Gallup, G. G., Jr. (2015). Mirror self-recognition: A review and critique of attempts to promote and engineer self-recognition in primates. Primates, 56(4), 317–326. https://doi.org/10.1007/s10329-015-0488-9
 
-**Candidate source; extraction not started.** Added to the Nick/Fran source preparation on 2026-10-24. This review is cited in Nick’s introduction and discussion; it is not listed as his numerical data source.
+**Candidate source; extraction not started.** Added to the batch source preparation on 2026-10-24. This review is cited in a restricted lab record’s introduction and discussion; it is not listed there as a numerical data source.
 
 ## Potential contribution
 

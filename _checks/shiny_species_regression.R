@@ -77,9 +77,12 @@ test_that("NCBI gaps continue to other authorities and disambiguate full species
   expect_equal(unname(full_order[c("Ariadne ariadne ariadne", "Sergia grandis")]),
                c("Lepidoptera", "Decapoda"))
   # The bare label "Aloutta palliata" is no longer in the compiled table; its subspecies
-  # label keeps the reviewed spelling query (_keys/navigation_label_queries.csv).
-  expect_equal(unname(app$tax_order[c("Adapis parisiensis", "L. chrysomelas", "Possum", "Aloutta palliata palliata")]),
-               c("Primates", "Primates", "Diprotodontia", "Primates"))
+  # label keeps the reviewed spelling query (_keys/navigation_label_queries.csv). "L. chrysomelas"
+  # (Redin-Hurtado et al. 2023 Table 1's abbreviation) is filed under Leontopithecus chrysomelas
+  # since step 24 (a species-key row), so it is no longer a species of its own.
+  expect_equal(unname(app$tax_order[c("Adapis parisiensis", "Possum", "Aloutta palliata palliata")]),
+               c("Primates", "Diprotodontia", "Primates"))
+  expect_false("L. chrysomelas" %in% app$species_index$Species)
   fallback <- app$species_index$Order_basis[match("Adapis parisiensis", app$species_index$Species)]
   expect_match(fallback, "GBIF")
   expect_equal(unname(full_order[c("Neocortex", "not specified")]), c("Unknown", "Unknown"))

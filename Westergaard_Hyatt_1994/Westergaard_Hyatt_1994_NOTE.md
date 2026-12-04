@@ -9,7 +9,7 @@ Westergaard GC, Hyatt CW (1994). The responses of bonobos (*Pan paniscus*) to th
 |---|---|---|
 | `Westergaard_Hyatt_1994_Figure1` | `__ReadMe.xlsx` Sheet1, Progress stage **HOLD — primary evidence only for a demonstrated gap** | registry row; no files |
 | `Westergaard_Hyatt_1994_Figure2` | same, HOLD | registry row; no files |
-| `archive/Westergaard_Hyatt_1994_Figures1and2{.R, .csv, _snapshot.csv, .README.md}` + `archive/reference_tables/…_Figures1and2_{definitions,references}.csv`, `…_build.json` | built 2026-10-25 by the Nick/Fran batch (`_helpers/build_source_table.R`) | **no** |
+| `archive/Westergaard_Hyatt_1994_Figures1and2{.R, .csv, _snapshot.csv, .README.md}` + `archive/reference_tables/…_Figures1and2_{definitions,references}.csv`, `…_build.json` | built 2026-10-25 by the source batch (`_helpers/build_source_table.R`) | **no** |
 | `__Public/comparative-data/10.1007%2FBF02435514_Figures1and2.tsv` | public TSV (1 row) | **no** — orphan. It is listed in `AUTO_Public_TSV_FileList`, but no Sheet1 row has Item encoded `10.1007%2FBF02435514_Figures1and2` |
 
 The archive record is one constructed row: *Pan paniscus*, 9 subjects, 4 showing mirror-aided self-inspection (Bosondjo; Jill; Laura; Zalia), mark test not administered. Checked against the PDF text layer:

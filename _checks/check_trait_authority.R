@@ -81,7 +81,8 @@ DS <- c("Brain-structure volumes"="__merging_volumes","Cell counts"="__merging_c
         "Cell counts (histology)"="__compiled/item_columns.csv",
         "EvoM1 traits"="____EvoM1_TraitTable (melted)","Body & ecology"="__merging_body_ecology",
         "Ecology"="__compiled/item_columns.csv",  # data points since step 19
-        "Brain mass"="__merging_brain_mass","Behaviour"="__merging_behaviour",
+        "Brain mass"="__merging_brain_mass","Behaviour"="__compiled/item_columns.csv",  # data points since step 24
+       
         "Brain-part weights"="__compiled/item_columns.csv","Endocranial volume"="__merging_endocranial_volume",
         "Cerebellar folding"="__compiled/item_columns.csv",  # data points since step 16
         "Postcranial & limb function"="__compiled/item_columns.csv",  # data points since step 23
@@ -94,8 +95,8 @@ DS <- c("Brain-structure volumes"="__merging_volumes","Cell counts"="__merging_c
         "Supplementary sources"="__merging_supplementary",
         "Additional published datasets"="__merging_supplementary",
         "Sleep & torpor"="__compiled/item_columns.csv","Cerebral surface & folding (MRI)"="__compiled/item_columns.csv",  # added 2026-11-23
-        "Taste performance"="__merging_sensory",
-        "Social composition, mirror tests & play"="__merging_behaviour",
+        "Taste performance"="__compiled/item_columns.csv",  # data points since step 24
+        "Social composition, mirror tests & play"="__compiled/item_columns.csv",  # data points since step 24
         "Claustrum & cerebellar anatomy"="__compiled/item_columns.csv")
 pairs <- unique(compiled[, c("Variable", "Dataset")])
 pairs$folder <- unname(DS[pairs$Dataset])

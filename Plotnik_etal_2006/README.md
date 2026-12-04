@@ -6,7 +6,7 @@
 
 
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 ---
 
@@ -16,11 +16,11 @@ See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_n
 
 **HOLD — primary evidence only for a demonstrated gap**
 
-Relation to dissertations: Assistant mirror-literature addition; not found in dissertation references.
+Relation to restricted lab records: recorded in the restricted repository.
 
 Review/compilation coverage has not been checked at observation level. Keep as a reference pointer. Extract only a required species, individual, condition or endpoint absent from the chosen compilation, or to resolve a specific ambiguity. No primary extraction is queued.
 
-Evidence checked: Nick/Fran dissertation reference check; existing source citation and protocol notes.
+Evidence checked: restricted lab-record reference check; existing source citation and protocol notes.
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 
@@ -29,7 +29,7 @@ This decision supersedes generic extraction instructions below. This folder is a
 
 Plotnik, J. M., de Waal, F. B. M., & Reiss, D. (2006). Self-recognition in an Asian elephant. Proceedings of the National Academy of Sciences, 103(45), 17053–17057. https://doi.org/10.1073/pnas.0608062103
 
-**Candidate source; extraction not started.** Added to the Nick/Fran source preparation on 2026-10-24. This addition is a literature extension, not a claim that Nick or Fran used this paper.
+**Candidate source; extraction not started.** Added to the batch source preparation on 2026-10-24. This addition is a literature extension, not a claim that the restricted lab records used this paper.
 
 ## Potential contribution
 

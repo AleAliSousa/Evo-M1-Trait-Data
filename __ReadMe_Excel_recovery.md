@@ -50,7 +50,7 @@ Relative paths from this note:
 - [Workbook immediately before the cell-order repair](../../Evo-M1-Trait-Data-restricted/restricted_checks/Nick_Fran_build_2026-10-25/registry_before_cell_order_repair_20261025_223900.xlsx)
 - [Workbook before the status-note update](../../Evo-M1-Trait-Data-restricted/restricted_checks/Nick_Fran_build_2026-10-25/registry_before_status_20261025_215745.xlsx)
 - [Original registry before the 38-item batch](../../Evo-M1-Trait-Data-restricted/restricted_checks/Nick_Fran_build_2026-10-25/before/__ReadMe.xlsx)
-- [Batch coverage and intentional exclusions](____TODO/Nick_Fran_sources_2026-10-24/build_status.csv)
+- Batch coverage and intentional exclusions: kept in the restricted repository
 
 These backups are evidence, not automatic restore targets: an older version can omit later legitimate edits. Preserve the current file and compare differences before restoring anything.
 

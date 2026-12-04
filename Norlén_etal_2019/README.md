@@ -9,7 +9,7 @@
 
 - The five exact threshold endpoints repeat this study’s Table1. No duplicate dataset of the same endpoints.
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 The earlier source-selection notes below predate these four builds and are retained as history.
 
@@ -21,11 +21,11 @@ The earlier source-selection notes below predate these four builds and are retai
 
 **PRIORITY — compare compilation tables first**
 
-Relation to dissertations: Nick: explicitly named data source.
+Relation to restricted lab records: recorded in the restricted repository.
 
 Start with Table 1. Reconcile with Redin Hurtado 2023 by primary study, species, compound and endpoint; keep one copy of shared observations. Separate primary extraction only for required details absent from these tables.
 
-Evidence checked: Nicholas Saddler dissertation: Methods, Table 2 note and References (local final dissertation). https://doi.org/10.1007/s10329-018-0697-0
+Evidence checked: restricted lab records (kept in the restricted repository). https://doi.org/10.1007/s10329-018-0697-0
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 

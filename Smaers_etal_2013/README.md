@@ -6,7 +6,7 @@
 
 
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 ---
 
@@ -16,11 +16,11 @@ See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_n
 
 **HOLD — anatomy overlap review; not play extraction**
 
-Relation to dissertations: Fran: cited as play source; papers concern anatomy.
+Relation to restricted lab records: recorded in the restricted repository.
 
 These are anatomical sources, not independent play datasets. Compare with existing Smaers 2010/2011/2018 and volume-merge lineage first. Distinct DOI alone does not establish new measurements.
 
-Evidence checked: Francesca Hicks dissertation: Table 1 note, Behavioural Data and References (local final draft). Smaers_etal_2018_Figure2-data1.README.md and existing volume inputs.
+Evidence checked: restricted lab records (kept in the restricted repository). Smaers_etal_2018_Figure2-data1.README.md and existing volume inputs.
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 

@@ -6,7 +6,7 @@
 
 
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 ---
 
@@ -16,11 +16,11 @@ See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_n
 
 **PRIORITY — assess updated taste compilation**
 
-Relation to dissertations: Assistant addition; post-dissertation.
+Relation to restricted lab records: recorded in the restricted repository.
 
 Table 1 includes earlier carbohydrate thresholds and the new saki results. Compare with Norlen 2019 before choosing the base table and adding only gaps. Do not import both compilations wholesale as independent data. Row-level overlap audit pending.
 
-Evidence checked: https://doi.org/10.1371/journal.pone.0292175 (Table 1 and discussion); dissertation dates precede 2023.
+Evidence checked: https://doi.org/10.1371/journal.pone.0292175 (Table 1 and discussion); the restricted lab records precede 2023.
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 

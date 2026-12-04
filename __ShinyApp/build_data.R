@@ -70,11 +70,11 @@ trait_files <- c(
   "v1_synapses_karl.xlsx"            = "Karl et al. 2024 (V1 synapses & mitochondria)",
   "sleep.xlsx"                       = "Eagleman & Vaughn 2021 / Herculano-Houzel 2015 (sleep)"
   # NB: behavioural traits (vocal repertoire, dexterity, gait, locomotion,
-  # handedness, manipulation) are NOT melted here. They live in their own keyed
-  # merge, __merging_behaviour/behaviour_long.csv, loaded by the app via
-  # std_merge() like body_ecology / brain_mass. The dexterity_* and
-  # locomotion/gait/manipulation/handedness trait tables feed that merge, not the
-  # app melt.
+  # handedness, manipulation) are NOT melted here. They are the Behaviour dataset
+  # of the one route (__compiled/item_columns.csv, since step 24), which reads the
+  # source items themselves; the dexterity_* and locomotion/gait/manipulation/
+  # handedness trait tables are read neither by the app melt nor, since step 24,
+  # by any merge.
   #
   # NB 2026-09-25: diet_foraging.xlsx (Wilman et al. 2014 EltonTraits) is no
   # longer melted, for the same reason. __merging_body_ecology ingests Wilman

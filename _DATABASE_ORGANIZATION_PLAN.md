@@ -423,7 +423,7 @@ Rule books and READMEs of things in use are not plans and stay: `_REPO_BOUNDARY.
 
 ## 9. Not consolidated here
 
-- **Dataset build queue.** `_PROJECT_SCOPE_AND_DATASET_ROADMAP.md` Part 2 and its "Current order of work"; the two candidate workbooks at the root; `_other_sources_to_get/`; `____TODO/cell counts & surfaces to add.txt`; `____TODO/__ReadMe_SpinalCord.txt`; `____TODO/Nick_Fran_sources_2026-10-24/`; `HH_coverage_gaps_scaffold.md`; `__metadata/DATA_SOURCES_WEI_AHBA.md`.
+- **Dataset build queue.** `_PROJECT_SCOPE_AND_DATASET_ROADMAP.md` Part 2 and its "Current order of work"; the two candidate workbooks at the root; `_other_sources_to_get/`; `____TODO/cell counts & surfaces to add.txt`; `____TODO/__ReadMe_SpinalCord.txt`; `HH_coverage_gaps_scaffold.md`; `__metadata/DATA_SOURCES_WEI_AHBA.md`.
 - **Analysis plans.** `____TODO/Cell proportions.txt`.
 - **Per-merge open items** in each `__merging_*/README__merging.md`. Under W1 they become rows or annotations in the mapping.
 - **Reading limits.** Of the roadmap, lines 483–704, 734–1100 and 1176–1388 were not read. `_SOURCE_DISPOSITION_REGISTER.md`, `SPECIES_NAMING.md`, `COMPILATION_LESSONS.md`, `ERRATA_CONVENTION.md` and the files under `__metadata/pilot/` and `__measurements/pilot_*/` were read in part. `_bk2/` and `__Cytosplore_export/` were sized, not examined.

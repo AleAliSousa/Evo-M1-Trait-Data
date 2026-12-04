@@ -1,4 +1,4 @@
-# Reader shared by the Nick/Fran source batch. Frozen files are never rewritten here.
+# Reader shared by the source batch of 2026-10-25. Frozen files are never rewritten here.
 build_source_table <- function(folder, item_name, base, raw_transform=NULL) {
   source(file.path(base, '_helpers', 'figure_matrix_format.R'), local=environment())
   spec <- jsonlite::fromJSON(file.path(folder, 'reference_tables', paste0(item_name, '_build.json')), simplifyVector = FALSE)

@@ -6,7 +6,7 @@
 
 
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 ---
 
@@ -16,11 +16,11 @@ See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_n
 
 **HOLD — use only if Kerney lacks required observations**
 
-Relation to dissertations: Fran: explicitly named data source.
+Relation to restricted lab records: recorded in the restricted repository.
 
 Review Kerney Online Resources 1–2 first. Extract the thesis only for a demonstrated missing observation or needed age/type detail; do not duplicate its contribution to a compiled play-time value.
 
-Evidence checked: Francesca Hicks dissertation: Table 1 note, Behavioural Data and References (local final draft). Kerney Online Resources 1–2: exact overlap still unresolved.
+Evidence checked: restricted lab records (kept in the restricted repository). Kerney Online Resources 1–2: exact overlap still unresolved.
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 

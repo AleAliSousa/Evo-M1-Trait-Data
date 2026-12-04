@@ -4,7 +4,7 @@ Reference/source disposition only.
 
 - Review retained as interpretation/provenance; not an independent primary dataset.
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 ---
 
@@ -14,11 +14,11 @@ See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_n
 
 **REFERENCE ONLY — review and coding provenance**
 
-Relation to dissertations: Nick: explicitly named basis for mirror ratings.
+Relation to restricted lab records: recorded in the restricted repository.
 
 Start here to trace Nick’s evidence. His ordinal awareness score is a student construction, not a published Gallup numerical dataset. Review summaries and their primary studies must not count as separate observations.
 
-Evidence checked: Nicholas Saddler dissertation: Methods, Table 2 note and References (local final dissertation). Nick ethics appendix describes an original point scale.
+Evidence checked: restricted lab records (kept in the restricted repository). A restricted lab record describes an original point scale.
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 

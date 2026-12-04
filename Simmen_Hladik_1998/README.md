@@ -6,7 +6,7 @@
 
 
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 ---
 
@@ -16,11 +16,11 @@ See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_n
 
 **HOLD — primary source only for a demonstrated gap**
 
-Relation to dissertations: Nick: cited; direct data use not established.
+Relation to restricted lab records: recorded in the restricted repository.
 
 Check the Norlen 2019 and Redin Hurtado 2023 tables first. Re-extract only missing species/compounds/endpoints or protocol details; bitter/astringent endpoints may differ from compiled carbohydrate thresholds. Coverage not yet compared row by row.
 
-Evidence checked: Nicholas Saddler dissertation: Methods, Table 2 note and References (local final dissertation). Norlen 2019 Table 1/discussion; Redin Hurtado 2023 Table 1.
+Evidence checked: restricted lab records (kept in the restricted repository). Norlen 2019 Table 1/discussion; Redin Hurtado 2023 Table 1.
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 

@@ -106,8 +106,6 @@ feed_path <- function(feed) {
   p
 }
 GH <- list(
-  taste = feed_path("taste"),
-  social_mirror_play = feed_path("social_mirror_play"),
   volumes    = feed_path("volumes"),
   cellcounts = feed_path("cellcounts"),
   traits     = feed_path("traits"),
@@ -118,7 +116,6 @@ GH <- list(
   life_history = feed_path("life_history"),
   brain_mass = feed_path("brain_mass"),
   brain_size = feed_path("brain_size"),
-  behaviour  = feed_path("behaviour"),
   cmr        = feed_path("cmr"),
   ecv        = feed_path("ecv"),
   cortical_areas  = feed_path("cortical_areas"),
@@ -601,8 +598,6 @@ load_compiled <- function() {
         "EvoM1 traits", "Source")
   )
   merges <- bind_compiled(
-    std_merge(GH$taste, file.path(data_dir, "taste_long.csv"), "Taste performance"),
-    std_merge(GH$social_mirror_play, file.path(data_dir, "social_mirror_play_long.csv"), "Social composition, mirror tests & play"),
     std_merge(GH$body,       file.path(data_dir, "body_long.csv"), "Body"),
     std_life_history(GH$life_history, file.path(data_dir, "life_history_long.csv"), "Life history"),
     # Brain mass is emitted as PARALLEL variables, one per measurement basis
@@ -614,7 +609,6 @@ load_compiled <- function() {
     std_merge(GH$brain_size, file.path(data_dir, "brain_size_long.csv"), "Combined brain size"),
     std_merge(GH$ecv, file.path(data_dir, "endocranial_volume_long.csv"),
               "Endocranial volume"),
-    std_merge(GH$behaviour,  file.path(data_dir, "behaviour_long.csv"),    "Behaviour"),
     std_cmr(GH$cmr, file.path(data_dir, "cerebral_metabolic_rate_long.csv"),
             "Cerebral metabolic rate"),
     std_cortical_areas(GH$cortical_areas, file.path(data_dir, "cortical_areas_long.csv"),

@@ -25,12 +25,13 @@ def main():
     if_counts = Counter((r['Source'], r['Variable']) for r in if_rows)
     contributions = read('__merging_volumes/volumes_source_contributions.csv')
     volume_counts = Counter((r['Source'], r['Variable']) for r in contributions)
-    behavior_counts = Counter(r['Measure'] for r in read('__merging_behaviour/behaviour_long.csv'))
-    # sleep & torpor: data points of the one route since step 19 (__compiled/datapoints.csv.gz)
-    import gzip
+    # behaviour (since step 24) and sleep & torpor (since step 19): data points of the one route
+    # (__compiled/datapoints.csv.gz); behaviour is counted per measure, the label without its unit
+    import gzip, re
     with gzip.open(ROOT / '__compiled' / 'datapoints.csv.gz', 'rt', newline='', encoding='utf-8') as f:
-        sleep_counts = Counter(t for t, _ in {(r['trait'], r['species']) for r in csv.DictReader(f)
-                                              if r['dataset'] == 'Sleep & torpor' and r['status'] == 'served'})
+        served = {(r['dataset'], r['trait'], r['species']) for r in csv.DictReader(f) if r['status'] == 'served'}
+    behavior_counts = Counter(re.sub(r' \([^()]*\)$', '', t) for d, t, _ in served if d == 'Behaviour')
+    sleep_counts = Counter(t for d, t, _ in served if d == 'Sleep & torpor')
     ids = [r['mapping_id'] for r in rows]
     assert len(ids) == len(set(ids)), 'duplicate mapping_id'
     report = []

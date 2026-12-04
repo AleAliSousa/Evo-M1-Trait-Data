@@ -7,7 +7,7 @@
 
 
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 ---
 
@@ -17,11 +17,11 @@ See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_n
 
 **GAP CANDIDATE — verify claustrum coverage first**
 
-Relation to dissertations: Fran: explicit non-primate anatomy source; Nick: cited.
+Relation to restricted lab records: recorded in the restricted repository.
 
 Potential claustrum volume/density contribution. No net-new values established by folder creation; compare required species/structures against current volume and cell-density data before extraction.
 
-Evidence checked: Francesca Hicks dissertation: Table 1 note, Behavioural Data and References (local final draft). Nick References; current source folder is preparation only.
+Evidence checked: restricted lab records (kept in the restricted repository). Restricted lab-record references; current source folder is preparation only.
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 

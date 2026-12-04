@@ -77,7 +77,7 @@ DS <- c(
   "Ecology"                  = "__compiled/item_columns.csv",
   "Life history"             = "__merging_life_history",
   "Brain mass"               = "__merging_brain_mass",
-  "Behaviour"                = "__merging_behaviour",
+  "Behaviour"                = "__compiled/item_columns.csv",  # data points since step 24
   "Brain-part weights"       = "__compiled/item_columns.csv",
   "Endocranial volume"       = "__merging_endocranial_volume",
   "Cerebellar folding"       = "__compiled/item_columns.csv",  # data points since step 16
@@ -96,8 +96,8 @@ DS <- c(
   "Supplementary sources"    = "__merging_supplementary",
   "Additional published datasets" = "__merging_supplementary",
   ## added 2026-10-31: three app.R std_merge() tables whose long files live in existing merge folders
-  "Taste performance"        = "__merging_sensory",
-  "Social composition, mirror tests & play" = "__merging_behaviour",
+  "Taste performance"        = "__compiled/item_columns.csv",  # data points since step 24
+  "Social composition, mirror tests & play" = "__compiled/item_columns.csv",  # data points since step 24
   "Claustrum & cerebellar anatomy" = "__compiled/item_columns.csv",
   ## added 2026-11-23: two merges now served as their own datasets
   "Sleep & torpor"           = "__compiled/item_columns.csv",

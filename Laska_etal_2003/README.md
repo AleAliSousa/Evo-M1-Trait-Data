@@ -6,7 +6,7 @@
 
 
 
-See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_nick_fran_sources.R`. Human visual sign-off is not claimed.
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
 
 ---
 
@@ -16,11 +16,11 @@ See `____TODO/Nick_Fran_sources_2026-10-24/build_status.csv` and `_tools/build_n
 
 **HOLD — optional taste extension; gap required**
 
-Relation to dissertations: Assistant addition; not found in dissertation references.
+Relation to restricted lab records: recorded in the restricted repository.
 
 Sour-mixture tolerance, salt/umami discrimination and bitter avoidance are different endpoints from the sweet-threshold compilations. Not a confirmed duplicate, but outside the minimum dissertation-source ingestion. Select only a required, uncovered endpoint.
 
-Evidence checked: Source citation and endpoint in existing source notes; Nick/Fran dissertation reference check.
+Evidence checked: Source citation and endpoint in existing source notes; restricted lab-record reference check.
 
 Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
 

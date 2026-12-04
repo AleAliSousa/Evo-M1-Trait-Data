@@ -11,7 +11,9 @@
 #      column or an R expression over the table's columns may be given for species_col,
 #      value_col and n_col; a value computed by an expression is marked in `derived`.
 #      `label` may contain {column} placeholders, filled from the row (e.g. the area name).
-#      `value_type` is "number" (default) or "text" (a category, served as words).
+#      `value_type` is "number" (default), "text" (a category, served as words) or "interval"
+#      (a value printed as an interval or a bound, "10–20", ">1000": served as printed, not as a
+#      number, in a label whose other points may be numbers; owner, 3 December 2026).
 #   2. Data points: one row per mapped source cell that holds a value -- as printed, never
 #      averaged here. Written beside the table as datapoints.csv.gz (the provenance table).
 #   3. Rules, applied to every data point in the same order (owner's rules):
@@ -49,6 +51,11 @@
 #                       compilations that differ each count, named "<item> (source not given;
 #                       compilations differ)" (owner, 26 November 2026: their mean, marked).
 #                     Text values are the same when their words are (case and spacing aside).
+#                     A number and an interval are the same data when the number lies in the
+#                     interval (within 0.5 % of its bounds); two intervals when they print alike.
+#                     A species value from interval reports alone is the printed interval(s); with
+#                     numbers from other reports, every report's value is listed, "a; b", and
+#                     Source_details says "the reports differ" (owner, 3 December 2026).
 #        not served   point decisions with serve = no (reason and evidence in the file)
 #      A report's value is the mean over its source rows of the row means (the hemispheres of one
 #      specimen row are averaged first).
@@ -67,6 +74,25 @@ DP_ROLES <- c("primary", "secondary", "both")
 ## report of the species is not served.
 DP_SERVE_UNCITED_DIFFERING <- FALSE
 dp_close <- function(a, b) abs(a - b) <= 0.005 * pmax(abs(a), abs(b)) + 1e-12   # same value: within 0.5 %
+## An interval as printed -> its bounds (lo, hi): "10–20", "10-20", ">1000", ">=5", "≥5", "<0.1", "≤0.1".
+## NA bounds when the text is not an interval (dp_points stops on such a value).
+dp_interval <- function(s) {
+  s <- gsub("[[:space:]]+", "", as.character(s)); s <- gsub("\u2212", "-", s, fixed = TRUE)
+  num <- "([0-9]*\\.?[0-9]+(?:[eE][-+]?[0-9]+)?)"
+  lo <- hi <- rep(NA_real_, length(s))
+  r <- regmatches(s, regexec(paste0("^", num, "(?:\u2013|-)", num, "$"), s, perl = TRUE))
+  for (i in which(lengths(r) == 3L)) { lo[i] <- as.numeric(r[[i]][2]); hi[i] <- as.numeric(r[[i]][3]) }
+  r <- regmatches(s, regexec(paste0("^(>=|\u2265|>)", num, "$"), s, perl = TRUE))
+  for (i in which(lengths(r) == 3L)) { lo[i] <- as.numeric(r[[i]][3]); hi[i] <- Inf }
+  r <- regmatches(s, regexec(paste0("^(<=|\u2264|<)", num, "$"), s, perl = TRUE))
+  for (i in which(lengths(r) == 3L)) { lo[i] <- -Inf; hi[i] <- as.numeric(r[[i]][3]) }
+  cbind(lo = lo, hi = hi)
+}
+## a number lies in one of the printed intervals (within 0.5 % of a bound)
+dp_inside <- function(v, s) {
+  b <- dp_interval(s)
+  any(v >= b[, "lo"] - 0.005 * abs(b[, "lo"]) - 1e-12 & v <= b[, "hi"] + 0.005 * abs(b[, "hi"]) + 1e-12, na.rm = TRUE)
+}
 
 dp_read_decisions <- function(repo) {
   f <- file.path(repo, "__compiled", "point_decisions.csv")
@@ -118,14 +144,33 @@ dp_rules <- function(p, dec) {
   groups <- groups[!names(groups) %in% easy]
   for (k in names(groups)) {
     ix <- groups[[k]]; ix <- ix[p$status[ix] == "served"]; if (!length(ix)) next
-    q <- p[ix, ]; text <- identical(q$value_type[1], "text")
-    same <- function(v, w) if (text) any(norm(v) == norm(w)) else any(dp_close(v, w))
-    ## the value(s) a set of points of one item gives: text -> distinct values; numbers -> the report
-    ## mean followed by its row means (a copy may equal the mean or one of the rows)
-    ival <- function(j) if (text) sort(unique(norm(q$value_printed[j]))) else {
-      rv <- tapply(q$value[j], q$source_row[j], mean); c(mean(rv), unname(rv)) }
-    agree <- function(vals) if (text) length(unique(vapply(vals, paste, "", collapse = "\r"))) == 1L else
-      all(dp_close(vapply(vals, `[`, 0, 1), vals[[1]][1]))
+    q <- p[ix, ]; text <- identical(q$value_type[1], "text"); is_int <- q$value_type == "interval"
+    if (!any(is_int)) {
+      same <- function(v, w) if (text) any(norm(v) == norm(w)) else any(dp_close(v, w))
+      same_j <- function(jj, w) same(if (text) q$value_printed[jj] else q$value[jj], w)
+      ## the value(s) a set of points of one item gives: text -> distinct values; numbers -> the report
+      ## mean followed by its row means (a copy may equal the mean or one of the rows)
+      ival <- function(j) if (text) sort(unique(norm(q$value_printed[j]))) else {
+        rv <- tapply(q$value[j], q$source_row[j], mean); c(mean(rv), unname(rv)) }
+      agree <- function(vals) if (text) length(unique(vapply(vals, paste, "", collapse = "\r"))) == 1L else
+        all(dp_close(vapply(vals, `[`, 0, 1), vals[[1]][1]))
+      pool <- function(vals) unique(unlist(vals))
+    } else {
+      ## a key with interval points (owner, 3 December 2026): a report's values are its numbers (mean,
+      ## then row means) and its printed intervals; a number is the same as an interval it lies in
+      ival <- function(j) { jn <- j[!is_int[j]]; ji <- j[is_int[j]]
+        list(num = if (length(jn)) { rv <- tapply(q$value[jn], q$source_row[jn], mean); c(mean(rv), unname(rv)) } else numeric(0),
+             int = sort(unique(norm(q$value_printed[ji])))) }
+      same_j <- function(jj, w) if (is_int[jj]) {
+          s <- norm(q$value_printed[jj]); s %in% w$int || (length(w$num) > 0L && any(vapply(w$num, dp_inside, TRUE, s = s)))
+        } else (length(w$num) > 0L && any(dp_close(q$value[jj], w$num))) || (length(w$int) > 0L && dp_inside(q$value[jj], w$int))
+      agree <- function(vals) {
+        ints <- vapply(vals, function(x) paste(x$int, collapse = "\r"), ""); nums <- lapply(vals, `[[`, "num")
+        has <- lengths(nums) > 0L
+        length(unique(ints)) == 1L && (all(!has) || (all(has) && all(dp_close(vapply(nums, `[`, 0, 1), nums[[1]][1]))))
+      }
+      pool <- function(vals) list(num = unique(unlist(lapply(vals, `[[`, "num"))), int = sort(unique(unlist(lapply(vals, `[[`, "int")))))
+    }
     prim <- q$role %in% c("primary", "both"); rel <- !prim & nzchar(q$cites); unc <- !prim & !nzchar(q$cites)
     reps <- list()
     for (it in unique(q$item[prim])) {
@@ -137,13 +182,13 @@ dp_rules <- function(p, dec) {
       j <- which(rel & q$cites == cw)
       hit <- Filter(function(nm) cw %in% reps[[nm]]$origin, names(reps))
       if (length(hit)) {
-        for (jj in j) if (same(if (text) q$value_printed[jj] else q$value[jj], reps[[hit[1]]]$vals)) {
+        for (jj in j) if (same_j(jj, reps[[hit[1]]]$vals)) {
                         p$status[ix[jj]] <- "same_data"; p$same_as[ix[jj]] <- hit[1] }
                       else p$status[ix[jj]] <- "differs_from_cited_source"
       } else {
         its <- unique(q$item[j]); iv <- lapply(its, function(it) ival(j[q$item[j] == it]))
         if (agree(iv)) {
-          reps[[cw]] <- list(vals = unique(unlist(iv)), origin = cw); p$report[ix[j]] <- cw
+          reps[[cw]] <- list(vals = pool(iv), origin = cw); p$report[ix[j]] <- cw
         } else for (n in seq_along(its)) {
           nm <- paste0(cw, " via ", its[n], " (relays differ)"); jn <- j[q$item[j] == its[n]]
           reps[[nm]] <- list(vals = iv[[n]], origin = c(nm, cw)); p$report[ix[jn]] <- nm
@@ -152,7 +197,7 @@ dp_rules <- function(p, dec) {
     }
     left <- integer(0)
     for (jj in which(unc)) {
-      hit <- Filter(function(nm) same(if (text) q$value_printed[jj] else q$value[jj], reps[[nm]]$vals), names(reps))
+      hit <- Filter(function(nm) same_j(jj, reps[[nm]]$vals), names(reps))
       if (length(hit)) { p$status[ix[jj]] <- "same_data"; p$same_as[ix[jj]] <- paste(hit, collapse = "; ") }
       else left <- c(left, jj)
     }
@@ -180,8 +225,8 @@ dp_read_map <- function(repo) {
   ## value_type: "number" (default) or "text" (categories, served as words; owner, 26 November 2026)
   if (!"value_type" %in% names(m)) m$value_type <- ""
   m$value_type[!nzchar(m$value_type)] <- "number"
-  if (any(!m$value_type %in% c("number", "text")))
-    stop("__compiled/item_columns.csv: value_type must be number or text: ", paste(unique(m$value_type[!m$value_type %in% c("number", "text")]), collapse = ", "), call. = FALSE)
+  if (any(!m$value_type %in% c("number", "text", "interval")))
+    stop("__compiled/item_columns.csv: value_type must be number, text or interval: ", paste(unique(m$value_type[!m$value_type %in% c("number", "text", "interval")]), collapse = ", "), call. = FALSE)
   m
 }
 
@@ -246,11 +291,15 @@ dp_points <- function(repo, rename = identity) {
     }
     ok <- !is.na(vtxt) & nzchar(sp) & !sp %in% c("NA", "")
     if (!any(ok)) { message("  (no values) ", m$item, " / ", m$value_col); next }
+    if (m$value_type == "interval") {
+      bad <- ok & is.na(dp_interval(vtxt)[, "lo"])
+      if (any(bad)) stop(m$item, ": value_type interval, but not an interval: ", vtxt[bad][1], call. = FALSE)
+    }
     out[[i]] <- data.frame(
       item = m$item, team = m$team, dataset = m$dataset, source_publication = m$source_publication,
       source_row = row[ok], value_col = m$value_col, trait = labs[ok], unit = m$unit,
       species_printed = pr[ok], species_named = sp[ok], value_printed = vtxt[ok],
-      value = if (m$value_type == "text") NA_real_ else suppressWarnings(as.numeric(vtxt[ok])), n = n[ok], specimen = spec[ok], hemisphere = m$hemisphere,
+      value = if (m$value_type %in% c("text", "interval")) NA_real_ else suppressWarnings(as.numeric(vtxt[ok])), n = n[ok], specimen = spec[ok], hemisphere = m$hemisphere,
       role = role[ok], cites = cites[ok], derived = m$derived, value_type = m$value_type, stringsAsFactors = FALSE)
   }
   p <- do.call(rbind, out)
@@ -281,12 +330,12 @@ dp_points <- function(repo, rename = identity) {
 ## the one value the reports agree on, or every distinct value, listed (owner, 26 November 2026).
 dp_species_values <- function(p) {
   s <- p[p$status == "served", , drop = FALSE]
-  num <- s$value_type != "text"
+  num <- s$value_type == "number"
   if (anyNA(s$value[num])) stop("a served data point has a value that is not a number: ",
                                 s$point_id[num & is.na(s$value)][1], call. = FALSE)
   key <- paste(s$species, s$trait, sep = "\r")
   ## a species and trait with one data point is served as that point (most rows; done at once)
-  one <- !(duplicated(key) | duplicated(key, fromLast = TRUE)); a <- s[one, , drop = FALSE]; at <- a$value_type == "text"
+  one <- !(duplicated(key) | duplicated(key, fromLast = TRUE)); a <- s[one, , drop = FALSE]; at <- a$value_type %in% c("text", "interval")
   fast <- data.frame(Species = a$species, Dataset = a$dataset, Variable = a$trait,
                      Value = ifelse(at, trimws(a$value_printed), dp_fmt(a$value)),
                      Value_num = ifelse(at, NA_real_, suppressWarnings(as.numeric(dp_fmt(a$value)))),
@@ -296,10 +345,23 @@ dp_species_values <- function(p) {
                      Variable_raw = a$trait, Unit = a$unit, Unit_raw = a$unit, stringsAsFactors = FALSE)
   s <- s[!one, , drop = FALSE]; key <- key[!one]
   rows <- lapply(split(s, key), function(x) {
-    if (length(unique(x$dataset)) != 1L || length(unique(x$unit)) != 1L || length(unique(x$value_type)) != 1L)
+    vt <- unique(x$value_type)
+    if (length(unique(x$dataset)) != 1L || length(unique(x$unit)) != 1L ||
+        (length(vt) != 1L && !all(vt %in% c("number", "interval"))))
       stop("trait ", x$trait[1], " has more than one dataset, unit or value type in item_columns.csv", call. = FALSE)
     np <- nrow(x); roles <- paste(sort(unique(x$role)), collapse = "; ")
-    if (x$value_type[1] == "text") {
+    if (any(vt == "interval")) {
+      ## interval reports (with numbers from other reports, if any): each report's value as printed
+      ## (a number report: its mean), listed when they differ (owner, 3 December 2026)
+      rvals <- vapply(split(x, x$report), function(r) if (all(r$value_type == "interval"))
+        paste(unique(trimws(r$value_printed)), collapse = "; ") else
+        dp_fmt(mean(tapply(r$value[r$value_type == "number"], paste(r$item, r$source_row)[r$value_type == "number"], mean))), "")
+      words <- unique(rvals); words <- words[order(tolower(words), method = "radix")]
+      k <- length(rvals); v_chr <- paste(words, collapse = "; "); v_num <- NA_real_
+      det <- sprintf("%d data points in %d report%s%s (%s)%s", np, k, if (k > 1) "s" else "",
+                     if (k > 1) paste0(" (", paste(sort(names(rvals)), collapse = "; "), ")") else "",
+                     roles, if (length(words) < 2) "" else if (k > 1) "; the reports differ" else "; the values differ")
+    } else if (x$value_type[1] == "text") {
       tv <- trimws(x$value_printed); lv <- tolower(gsub("[[:space:]]+", " ", tv))
       words <- tv[!duplicated(lv)]; words <- words[order(tolower(words), method = "radix")]
       k <- length(unique(x$report)); v_chr <- paste(words, collapse = "; "); v_num <- NA_real_

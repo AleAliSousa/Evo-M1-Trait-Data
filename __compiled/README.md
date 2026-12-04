@@ -71,8 +71,12 @@ in a merge folder:
    data point keeps both (`species_printed`, `species_named`) and the resolver reads the second. `species_col`, `value_col` and `n_col` take a
    column name or an R expression over the table's columns; a value computed by an expression says
    so in `derived`. `label` may contain `{column}` placeholders. `dataset` keeps the old dataset name
-   for now, because both apps still offer it as a filter. `value_type` is `number` (the default) or
-   `text`: a category such as a diet or activity class, served as words.
+   for now, because both apps still offer it as a filter. `value_type` is `number` (the default),
+   `text` (a category such as a diet or activity class, served as words) or `interval` (a value the
+   source prints as an interval or a bound, `10–20`, `>1000`: served as printed, not as a number, in
+   a label whose other points may be numbers; owner, 3 December 2026). A compilation's numbered
+   references are mapped to one key per work in `cites` (from its `reference_tables/*_references.csv`),
+   so one work relayed by two compilations counts once.
 2. **Data points** (`datapoints.csv.gz`): one row per mapped source cell that holds a value, as
    printed. Nothing is averaged at this stage.
 3. **Rules**, the same for every data point, in this order:
@@ -90,13 +94,16 @@ in a merge folder:
      `differs_from_other_reports` and not served (owner, 25 November 2026). With no report here,
      compilations that agree form one report, and compilations that differ each count, named
      `<item> (source not given; compilations differ)` (owner, 26 November 2026: their mean, marked).
-     Text values are the same when their words are (case and spacing aside).
+     Text values are the same when their words are (case and spacing aside). A number and an
+     interval are the same data when the number lies in the interval (within 0.5 % of its bounds).
    - *Species value*: a report's value is the mean over its source rows of the row means (the
      hemispheres of one brain are averaged first); the served value is the **plain mean of the
      independent reports** (owner, 25 November 2026; arithmetic mean everywhere, 26 November 2026).
      A text trait is served as words: reports that agree give one value; reports that differ give
      all their values, sorted and joined by `; `, and `Source_details` says `the reports differ`
-     (`the values differ` when the values come from one report) (owner, 26 November 2026). `N_sources` is the number of reports.
+     (`the values differ` when the values come from one report) (owner, 26 November 2026). A species
+     value from interval reports alone is the printed interval; with numbers from other reports every
+     report's value is listed the same way (owner, 3 December 2026). `N_sources` is the number of reports.
    Every data point keeps its `status`, the `report` it belongs to and, for a copy, `same_as`.
 4. The rows join the merge rows and get the same treatment as every other row (display aliases,
    Hemispheres, subspecies rule, population verdict, keys).
@@ -115,7 +122,15 @@ limb function (Baker et al. 2025, Caspar et al. 2022, Dupont et al. 2026, Granat
 1975 and 1983, Iwaniuk et al. 1999, Wimberly et al. 2021) and cell type, size & morphology (Armstrong 1979,
 Bianchi et al. 2012, Butti et al. 2009, Elston 2000, Elston et al. 2001 and 2006, Falcone et al. 2019, Hakeem
 et al. 2009, Jacobs et al. 2015 and 2018, Nguyen et al. 2019, Nimchinsky et al. 1999, Nudo et al. 1995, Raghanti
-et al. 2015, Sherwood et al. 2003; its vocabulary is in `_keys/vocabulary/cell_morphology/`) in step 23. A value the project
+et al. 2015, Sherwood et al. 2003; its vocabulary is in `_keys/vocabulary/cell_morphology/`) in step 23;
+behaviour (Baker et al. 2025, Bortoff & Strick 1993, Caspar et al. 2022, Granatosky 2018, Heffner & Masterton
+1975, Heldstab et al. 2016, Iwaniuk et al. 1999, ManyPrimates 2022, Medina-González 2026, Reader et al. 2011,
+Schniter & Peñaherrera-Aguirre 2026, Wimberly et al. 2021), social composition, mirror tests & play (Bartlett
+2003, Carnes et al. 2011, Chang et al. 2015 and 2017, Gallup 1970, Inoue-Nakamura 1997, Kerney et al. 2017,
+Lindenfors et al. 2007, Mallavarapu 2001, Plotnik et al. 2006, Posada & Colell 2007, Povinelli et al. 1993, Reiss &
+Marino 2001, Suarez & Gallup 1981, Suddendorf & Collier-Baker 2009) and taste performance (Laska et al. 2003,
+2008 and 2009, Norlén et al. 2019, Redín-Hurtado et al. 2023, Simmen & Charlot 2003, Simmen & Hladik 1998) in
+step 24. A value the project
 computes from printed values (Sherwood's supragranular and infragranular means; Kverkova's part masses,
 brain mass times the printed volume fraction; milligrams printed, grams served) is marked `derived`
 in the data points and in `Source_details`; the printed values it comes from are served too.

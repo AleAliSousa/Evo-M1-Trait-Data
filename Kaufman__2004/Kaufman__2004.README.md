@@ -122,7 +122,7 @@ the dissertation bibliography and existing source-local catalog. Burns and Tyrre
 and De Volder et al. (1997), whose names were also misread in the bibliography OCR, were
 checked against [PubMed 1414666](https://pubmed.ncbi.nlm.nih.gov/1414666/) and
 [PubMed 9098549](https://pubmed.ncbi.nlm.nih.gov/9098549/). After rebuilding A1–A14,
-regenerate the catalog with `python3 __merging_cerebral_metabolic_rate/build_primary_reference_catalogs.py`
+regenerate the catalog with `python3 Kaufman__2004/Kaufman__2004_build_primary_reference_catalogs.py`
 from the repository root; its exact keys and occurrence counts refer to the prepared
 tables. Then run `Rscript Kaufman__2004/Kaufman__2004_build_source_matches.R` from the
 repository root to rebuild the per-table lists and measurement source matches. The

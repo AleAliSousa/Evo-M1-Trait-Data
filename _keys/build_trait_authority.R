@@ -79,17 +79,17 @@ DS <- c(
   "Brain mass"               = "__merging_brain_mass",
   "Behaviour"                = "__compiled/item_columns.csv",  # data points since step 24
   "Brain-part weights"       = "__compiled/item_columns.csv",
-  "Endocranial volume"       = "__merging_endocranial_volume",
+  "Endocranial volume"       = "__compiled/item_columns.csv",  # data points since step 25
   "Cerebellar folding"       = "__compiled/item_columns.csv",  # data points since step 16
   ## added 2026-11-19: app.R std_merge(GH$postcranial)
   "Postcranial & limb function" = "__compiled/item_columns.csv",  # data points since step 23
-  "Cerebral metabolic rate"  = "__merging_cerebral_metabolic_rate",
+  "Cerebral metabolic rate"  = "__compiled/item_columns.csv",  # data points since step 25
   "Grey-level index"         = "__compiled/item_columns.csv",  # data points since step 16
-  "Cortical areas & surfaces"= "__merging_cortical_areas",
+  "Cortical areas & surfaces"= "__compiled/item_columns.csv",  # data points since step 25
   "Cortical layer thickness" = "__compiled/item_columns.csv",
-  "Fossil brain glucose"     = "__merging_fossil_brain_glucose",
+  "Fossil brain glucose"     = "__compiled/item_columns.csv",  # data points since step 25
   "Gyrification (GI)"        = "__compiled/item_columns.csv",  # data points since step 17
-  "Sensory performance"      = "__merging_sensory",
+  "Sensory performance"      = "__compiled/item_columns.csv",  # data points since step 25
   ## added 2026-09-27: the app now serves __merging_cell_morphology (app.R std_cell_morphology)
   "Cell type, size & morphology" = "__compiled/item_columns.csv",  # data points since step 23
   ## added 2026-10-15: app.R std_merge(GH$supplementary)

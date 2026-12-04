@@ -16,8 +16,9 @@
 #      kept as printed (blank citation in the links file), never repaired.
 #   4. Also writes the three provenance files the Python script produced for this table:
 #      MacLean_etal_2014_SIReferences.csv, MacLean_etal_2014_TableS1_source_links.csv and
-#      MacLean_etal_2014_S1_vs_ECV_merge.csv (S1 ECV against the repository ECV merge,
-#      __merging_endocranial_volume/endocranial_volume_long.csv, exact printed binomial).
+#      MacLean_etal_2014_S1_vs_ECV_merge.csv (S1 ECV against the repository's endocranial volume,
+#      __compiled/compiled_long.csv.gz, dataset "Endocranial volume", label "Endocranial_volume (mL)",
+#      species rows, exact printed binomial; served from data points since step 25).
 #      The comparison with the ECV merge is a comparison with another dataset, not a check
 #      of the paper against itself; it is kept here because compare_sources.py did it.
 #
@@ -113,9 +114,13 @@ n_cited <- length(unique(links$si_reference_number))
 n_unresolved <- length(unique(links$si_reference_number[!links$si_reference_number %in% names(si_lookup)]))
 
 
-## ---- 3. S1 ECV against the repository ECV merge (comparison, not a check) -----------
-merge <- read_py_csv(file.path(base, "__merging_endocranial_volume", "endocranial_volume_long.csv"))
-merge <- merge[merge$measure_class == "endocranial_volume", ]
+## ---- 3. S1 ECV against the repository's endocranial volume (comparison, not a check) --
+## the one table (the dataset is served from data points since step 25): label
+## "Endocranial_volume (mL)", species rows (no Subspecies)
+merge <- read.csv(gzfile(file.path(base, "__compiled", "compiled_long.csv.gz")), colClasses = "character",
+                  na.strings = character(0), encoding = "UTF-8")
+merge <- merge[merge$Dataset == "Endocranial volume" & merge$Variable == "Endocranial_volume (mL)" &
+               !nzchar(merge$Subspecies), ]
 merge <- merge[!duplicated(merge$Species, fromLast = TRUE), ]       # dict comprehension: last row wins
 by_species <- merge[match(rows$species_as_published, merge$Species), ]
 hit <- !is.na(by_species$Species)

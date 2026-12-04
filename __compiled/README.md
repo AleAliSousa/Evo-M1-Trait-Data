@@ -12,6 +12,7 @@ the one exception; see its README).
 | `datapoints.R` | The one route: reads the map, makes the data points, applies the rules, returns one row per species and trait. Sourced by `build_compiled.R`. |
 | `point_decisions.csv` | Written by hand: decisions about single data points (role, cited work, not served), each with its reason, evidence, who decided and when. |
 | `trait_definitions.csv` | Definitions of traits the one route serves whose definitions lived in a merge folder (picked up by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
+| `derived_constants.csv` | Written by hand: the constants of values the project computes from printed numbers (fossil brain glucose, step 25), each with its kind (printed, fitted, derived, assumed), inputs and method; `_checks/check_fossil_bgu_constants.R` recomputes them. |
 | `datapoints.csv.gz` | Written by every build: every data point of the one route, as printed, with its species, trait, source row and status. The provenance table. |
 | `subspecies_register.csv` | Written by every build: each subspecies filed under a species, with counts, and the three-word labels that are not filed. |
 | `species_names.csv` | Written by every build: every name that is served under another name (the hand-kept aliases, NCBI's homotypic synonyms, the answers of MDD, PBDB, GBIF and ITIS for names NCBI does not have, and spellings of one name), with the name it is served as and why (`basis`). Both apps read it to match their own keys, the tree and the cohorts to the table. |
@@ -130,7 +131,19 @@ Schniter & Peñaherrera-Aguirre 2026, Wimberly et al. 2021), social composition,
 Lindenfors et al. 2007, Mallavarapu 2001, Plotnik et al. 2006, Posada & Colell 2007, Povinelli et al. 1993, Reiss &
 Marino 2001, Suarez & Gallup 1981, Suddendorf & Collier-Baker 2009) and taste performance (Laska et al. 2003,
 2008 and 2009, Norlén et al. 2019, Redín-Hurtado et al. 2023, Simmen & Charlot 2003, Simmen & Hladik 1998) in
-step 24. A value the project
+step 24; endocranial volume (Isler et al. 2008, Powell et al. 2017, Seymour et al. 2015, Caspar et al. 2022, Heldstab
+et al. 2016, Weisbecker et al. 2013), cerebral metabolic rate (Kaufman 2004 and Karbowski 2007, their cited works keyed
+per work; Heiss et al. 2004; the primary works Bouilleret et al. 2000, Buchsbaum et al. 1989, Chugani et al. 1987,
+Heiss et al. 1985, Kennedy et al. 1978, Nemoto et al. 1994, Noda et al. 2002, Palombo et al. 1990, Passero et al.
+1981), cortical areas & surfaces (Brodmann 1913, Campos & Welker 1976, Catania et al. 1999, Catania & Remple 2002,
+Changizi 2001, Changizi & Shimojo 2005, Collins et al. 2010 and 2016, Demirci et al. 2023, Huffman et al. 1999,
+Krubitzer & Kaas 1990, Krubitzer et al. 1997, Mota & Herculano-Houzel 2015, Mota et al. 2019, Preuss & Kaas 1996,
+Sarko et al. 2011, Smaers et al. 2017, Turner et al. 2016, Van Essen & Drury 1997, Young et al. 2013), fossil brain
+glucose (estimates the project computes from Seymour et al. 2017, Boyer & Harrington 2018, Kochiyama et al. 2018 and
+Heiss et al. 2004; species means, the specimens kept as data points; owner, 4 December 2026) and sensory performance
+(the Heffner laboratory's papers, Koay et al. 1998, Veilleux & Kirk 2014, van Haarlem et al. 2026) in step 25
+(`__merging_endocranial_volume/` keeps `endocranial_volume_unfiltered.csv` for Combined brain size until step 28).
+A value the project
 computes from printed values (Sherwood's supragranular and infragranular means; Kverkova's part masses,
 brain mass times the printed volume fraction; milligrams printed, grams served) is marked `derived`
 in the data points and in `Source_details`; the printed values it comes from are served too.

@@ -1,5 +1,5 @@
 # Generate item-scoped source-match inputs and checking tables for Appendix A1-A14.
-# Run after the per-table builds AND build_primary_reference_catalogs.py: the
+# Run after the per-table builds AND Kaufman__2004_build_primary_reference_catalogs.py: the
 # shared catalog is the authoritative citation/lineage lookup. Frozen snapshots
 # and the shared catalog are inputs, never edited here.
 args <- grep("^--file=", commandArgs(FALSE), value = TRUE)

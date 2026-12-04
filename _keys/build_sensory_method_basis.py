@@ -2,7 +2,8 @@
 """build_sensory_method_basis.py -- author _keys/sensory_method_basis.csv.
 
 The sibling of build_brain_size_basis.py, for sensory measures. One row per
-(registry item, source column) that feeds __merging_sensory, recording HOW the
+(registry item, source column) of the Sensory performance data points (__compiled/item_columns.csv;
+until step 25 __merging_sensory), recording HOW the
 value was obtained, so "which of these may be pooled or plotted against each
 other" is a lookup rather than a judgement call.
 

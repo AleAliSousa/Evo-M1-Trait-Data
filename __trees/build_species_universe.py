@@ -94,13 +94,16 @@ def name_form(n):
 
 def app_tables():
     """Relative paths of the long tables app.R loads (_keys/app_feeds.csv, evo_m1_app = TRUE)."""
+    # The merge feeds become fewer as their traits move to the data points (read below); step 25 leaves 8.
+    # So the guard checks the list's columns, not a count of feeds.
     with open(os.path.join(REPO, "_keys", "app_feeds.csv"), newline="", encoding="utf-8-sig") as f:
-        paths = [r["path"].strip() for r in csv.DictReader(f)
+        rd = csv.DictReader(f)
+        if not {"feed", "path", "evo_m1_app"} <= set(rd.fieldnames or []):
+            sys.exit("_keys/app_feeds.csv lacks the columns feed, path, evo_m1_app -- "
+                     "the feed list has changed; fix app_tables()")
+        paths = [r["path"].strip() for r in rd
                  if (r.get("evo_m1_app") or "").strip().upper() == "TRUE"
                  and (r.get("path") or "").strip().endswith("_long.csv")]
-    if len(paths) < 10:
-        sys.exit(f"only {len(paths)} *_long.csv tables with evo_m1_app = TRUE in _keys/app_feeds.csv -- "
-                 "the feed list has changed; fix app_tables()")
     return paths
 
 

@@ -83,14 +83,15 @@ DS <- c("Brain-structure volumes"="__merging_volumes","Cell counts"="__merging_c
         "Ecology"="__compiled/item_columns.csv",  # data points since step 19
         "Brain mass"="__merging_brain_mass","Behaviour"="__compiled/item_columns.csv",  # data points since step 24
        
-        "Brain-part weights"="__compiled/item_columns.csv","Endocranial volume"="__merging_endocranial_volume",
+        "Brain-part weights"="__compiled/item_columns.csv","Endocranial volume"="__compiled/item_columns.csv",  # data points since step 25
         "Cerebellar folding"="__compiled/item_columns.csv",  # data points since step 16
         "Postcranial & limb function"="__compiled/item_columns.csv",  # data points since step 23
-        "Cerebral metabolic rate"="__merging_cerebral_metabolic_rate","Grey-level index"="__compiled/item_columns.csv",
-        "Cortical areas & surfaces"="__merging_cortical_areas",
+        "Cerebral metabolic rate"="__compiled/item_columns.csv","Grey-level index"="__compiled/item_columns.csv",
+        "Cortical areas & surfaces"="__compiled/item_columns.csv",  # data points since step 25
         "Cortical layer thickness"="__compiled/item_columns.csv",
-        "Fossil brain glucose"="__merging_fossil_brain_glucose","Gyrification (GI)"="__compiled/item_columns.csv",
-        "Sensory performance"="__merging_sensory",
+        "Fossil brain glucose"="__compiled/item_columns.csv",  # data points since step 25
+        "Gyrification (GI)"="__compiled/item_columns.csv",
+        "Sensory performance"="__compiled/item_columns.csv",  # data points since step 25
         "Cell type, size & morphology"="__compiled/item_columns.csv",  # data points since step 23
         "Supplementary sources"="__merging_supplementary",
         "Additional published datasets"="__merging_supplementary",

@@ -116,11 +116,6 @@ GH <- list(
   life_history = feed_path("life_history"),
   brain_mass = feed_path("brain_mass"),
   brain_size = feed_path("brain_size"),
-  cmr        = feed_path("cmr"),
-  ecv        = feed_path("ecv"),
-  cortical_areas  = feed_path("cortical_areas"),
-  fossil_bgu = feed_path("fossil_bgu"),
-  sensory    = feed_path("sensory"),
   # 2026-10-15: mapping-driven merge of built public tables no other merge
   # consumed (PanTHERIA life history/ecology, deSousa 2022 acuity compilation,
   # Boyer & Harrington 2019 blood flow, Navarrete 2016 innovation, ...). Same
@@ -499,96 +494,6 @@ load_compiled <- function() {
       stringsAsFactors = FALSE)
   }
 
-  # The cerebral-metabolic-rate merge is keyed Species x REGION x Measure, so its
-  # label has to carry the region: "Neocortex_CMRgl", "Whole_brain_CMRO2". It also
-  # names its provenance columns differently from the other merges (n_studies /
-  # Compilations, because its sources are compilations resolved down to
-  # primary-study level), hence its own loader rather than std_merge().
-  std_cmr <- function(gh_rel, local, dataset) {
-    d <- read_csv_gh(gh_rel, local)
-    lab <- paste0(d$Region, "_", d$Measure, " (", d$Units, ")")
-    data.frame(
-      Species = d$Species, Dataset = dataset, Variable = lab,
-      Value = as.character(d$Value), Value_num = suppressWarnings(as.numeric(d$Value)),
-      Source = paste0("EvoM1 cerebral metabolic rate merge (", d$n_studies,
-                      " primary studies; ", d$Compilations, ")"),
-      Items = field(d, "Compilations_used"),
-      Source_details = field(d, "Primary_references"),
-      Teams = as.character(d$Compilations),
-      N_sources = suppressWarnings(as.integer(d$n_studies)),
-      Variable_raw = lab, Unit = d$Units, Unit_raw = d$Units,
-      stringsAsFactors = FALSE)
-  }
-
-  # ---- 2026-09-22: seven merges built but never wired into the app ----------
-  # Each has a schema that does not match std()/std_merge()/std_cmr(), so each
-  # gets its own small loader, following the same output-shape contract
-  # (Species, Dataset, Variable, Value, Value_num, Source, Teams, N_sources,
-  # Variable_raw, Unit, Unit_raw). `Teams` is the merge row's provenance tokens
-  # (its Teams / Sources / source column, ";"-separated), kept verbatim so the
-  # read-time pooling layer below can look each token up in population_status.csv.
-
-  # Cortical-area count / surface / thickness / folding-index merge. `status`
-  # marks rows superseded by a later source or held pending an unresolved
-  # check (e.g. Finlay 2006 vs Project Kaskan) -- only "active" rows are shown.
-  std_cortical_areas <- function(gh_rel, local, dataset) {
-    d <- read_csv_gh(gh_rel, local)
-    d <- d[!is.na(d$status) & d$status == "active", ]
-    lab <- d$Standardized_Term
-    data.frame(
-      Species = d$Species, Dataset = dataset, Variable = lab,
-      Value = as.character(d$value), Value_num = suppressWarnings(as.numeric(d$value)),
-      Source = d$source,
-      Teams = as.character(d$source),
-      N_sources = NA_integer_,
-      Variable_raw = lab, Unit = NA_character_, Unit_raw = NA_character_,
-      stringsAsFactors = FALSE)
-  }
-
-
-  # Fossil-hominin whole-brain glucose utilization (BGU): per specimen, per
-  # estimator team -- rows are NOT averaged across teams, so each team's
-  # estimate (and its modern-human-relative ratio) shows as its own point.
-  std_fossil_bgu <- function(gh_rel, local, dataset) {
-    d <- read_csv_gh(gh_rel, local)
-    lab_bgu   <- paste0("Fossil_", d$Measure, " (", d$Units, ") - ", d$Team)
-    lab_ratio <- paste0("Fossil_", d$Measure, "_Ratio_MH - ", d$Team)
-    rbind(
-      data.frame(
-        Species = d$Species, Dataset = dataset, Variable = lab_bgu,
-        Value = as.character(d$Value), Value_num = suppressWarnings(as.numeric(d$Value)),
-        Source = d$Source, Teams = as.character(d$Source), N_sources = NA_integer_,
-        Variable_raw = lab_bgu, Unit = d$Units, Unit_raw = d$Units,
-        stringsAsFactors = FALSE),
-      data.frame(
-        Species = d$Species, Dataset = dataset, Variable = lab_ratio,
-        Value = as.character(d$Ratio_MH), Value_num = suppressWarnings(as.numeric(d$Ratio_MH)),
-        Source = d$Source, Teams = as.character(d$Source), N_sources = NA_integer_,
-        Variable_raw = lab_ratio, Unit = "ratio to modern human", Unit_raw = "ratio",
-        stringsAsFactors = FALSE)
-    )
-  }
-
-  # Sensory psychophysics (percepts only -- see README__merging.md for what is
-  # deliberately excluded). Shape matches std_merge() except for its
-  # provenance columns (n_studies / Sources instead of n_sources / Teams).
-  std_sensory <- function(gh_rel, local, dataset) {
-    d <- read_csv_gh(gh_rel, local)
-    # Measure names here already carry the unit as a dot suffix (Visual_acuity.cdeg,
-    # Audible_freq_high_60dB.kHz, ...) -- unlike other merges' bare Measure names, so
-    # do NOT also append " (Units)" or the unit shows twice.
-    lab <- d$Measure
-    data.frame(
-      Species = d$Species, Dataset = dataset, Variable = lab,
-      Value = as.character(d$Value), Value_num = suppressWarnings(as.numeric(d$Value)),
-      Source = ifelse(!is.na(d$Sources) & nzchar(d$Sources), d$Sources,
-                      paste0("EvoM1 sensory merge (", d$n_studies, " studies)")),
-      Teams = as.character(d$Sources),
-      N_sources = suppressWarnings(as.integer(d$n_studies)),
-      Variable_raw = lab, Unit = d$Units, Unit_raw = d$Units,
-      stringsAsFactors = FALSE)
-  }
-
   base <- bind_compiled(
     std(GH$volumes,    file.path(data_dir, "volumes_long.csv"),
         "Brain-structure volumes", "Teams", "n_teams"),
@@ -603,20 +508,10 @@ load_compiled <- function() {
     # Brain mass is emitted as PARALLEL variables, one per measurement basis
     # (measured, excluding olfactory bulbs, or explicitly derived estimates);
     # unresolved mixed-basis records are held for review. Endocranial volume
-    # retains its own native-volume merge. The explicit combined view below
+    # is served from data points (step 25). The explicit combined view below
     # additionally uses ECV as a proxy under the AnimalTraits density convention.
     std_merge(GH$brain_mass, file.path(data_dir, "brain_mass_long.csv"),   "Brain mass"),
     std_merge(GH$brain_size, file.path(data_dir, "brain_size_long.csv"), "Combined brain size"),
-    std_merge(GH$ecv, file.path(data_dir, "endocranial_volume_long.csv"),
-              "Endocranial volume"),
-    std_cmr(GH$cmr, file.path(data_dir, "cerebral_metabolic_rate_long.csv"),
-            "Cerebral metabolic rate"),
-    std_cortical_areas(GH$cortical_areas, file.path(data_dir, "cortical_areas_long.csv"),
-            "Cortical areas & surfaces"),
-    std_fossil_bgu(GH$fossil_bgu, file.path(data_dir, "fossil_brain_glucose_long.csv"),
-            "Fossil brain glucose"),
-    std_sensory(GH$sensory, file.path(data_dir, "sensory_long.csv"),
-            "Sensory performance"),
     # Five PanTHERIA measures reuse the shared labels on purpose (Gestation,
     # Weaning_age, Litter_size, Maximum_longevity, BMR_wholeanimal: identical
     # quantities, label_policy = shared in supplementary_sources.csv); the app

@@ -70,3 +70,13 @@ build's TSV without any merged value changing — a deliberate follow-up, not do
 
 Pipeline: Source → Snapshot ✅ → Data readable ✅ → Comparison ✅ (0 mismatches) → Species note ✅ →
 Online database ✅
+
+## On the one route (step 25, 4 December 2026)
+
+`__merging_cortical_areas/` is retired. The one route reads this item's public TSV directly
+(`__compiled/item_columns.csv`, label `CorticalSurface_Area.mm2`, printed cm2 x 100); the curated copy
+`turner_2016_surface.csv` is gone. The two baboons are relays (Methods: "Young et al. [2013b] reported
+data for baboon cases 09-27 and 11-31, and those cell and neuron numbers are referenced and displayed in
+figures here for comparison"): case 9-27 cites Collins et al. 2010 (the same brain; 18,600 against
+18,577 mm2, counted once), case 11-31 Young et al. 2013b. The comparison script named in *Checks* is not
+in this folder.

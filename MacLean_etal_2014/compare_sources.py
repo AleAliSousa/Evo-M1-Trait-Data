@@ -1,4 +1,4 @@
-"""Extract the main-paper bibliography and compare S1 ECV to the ECV merge.
+"""Extract the main-paper bibliography and compare S1 ECV to the one table's endocranial volume.
 
 Python is kept only for the main-paper bibliography (MacLean_etal_2014_MainPaperReferences.csv):
 it needs pypdf's text layout, which an R PDF reader (poppler) does not reproduce (it finds 40 of
@@ -8,6 +8,7 @@ internal_checks/MacLean_etal_2014_TableS1_internal_check.R and ..._TableS2_inter
 byte-identical to the copies this script leaves in this folder.
 """
 import csv
+import gzip
 import re
 from pathlib import Path
 
@@ -61,8 +62,10 @@ for table, number_field in [("S1", "source_numbers_as_published"), ("S2", "refer
     write(f"MacLean_etal_2014_Table{table}_source_links.csv", links, list(links[0]))
 
 s1 = list(csv.DictReader((ROOT / "MacLean_etal_2014_TableS1.csv").open()))
-merge = list(csv.DictReader((REPO / "__merging_endocranial_volume/endocranial_volume_long.csv").open()))
-by_species = {row["Species"]: row for row in merge if row["measure_class"] == "endocranial_volume"}
+# the one table (the dataset "Endocranial volume" is served from data points since step 25); species rows
+merge = list(csv.DictReader(gzip.open(REPO / "__compiled/compiled_long.csv.gz", "rt", encoding="utf-8")))
+by_species = {row["Species"]: row for row in merge if row["Dataset"] == "Endocranial volume"
+              and row["Variable"] == "Endocranial_volume (mL)" and not row["Subspecies"]}
 comparison = []
 for row in s1:
     other = by_species.get(row["species_as_published"])

@@ -25,7 +25,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent   # Kaufman__2004/ (moved from __merging_cerebral_metabolic_rate/, step 25)
 BASE = HERE.parent
 KAUFMAN = BASE / "Kaufman__2004"
 KARBOWSKI = BASE / "Karbowski__2007"
@@ -33,7 +33,7 @@ KARBOWSKI = BASE / "Karbowski__2007"
 KAUF_BIBLIOGRAPHY = KAUFMAN / "reference_tables" / "Kaufman__2004_bibliography.csv"
 KAUF_OUT = KAUFMAN / "reference_tables" / "Kaufman__2004_TablesA1-A14_references.csv"
 KARB_OUT = KARBOWSKI / "reference_tables" / "Karbowski__2007_TablesS1-S23_references.csv"
-ISSUES_OUT = HERE / "cerebral_metabolic_rate_reference_resolution_issues.csv"
+ISSUES_OUT = KAUFMAN / "reference_tables" / "Kaufman__2004_Karbowski__2007_reference_resolution_issues.csv"
 
 YEAR_RX = re.compile(r"(?<!\d)((?:18|19|20)\d{2})([a-z]?)", re.I)
 

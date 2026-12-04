@@ -125,3 +125,16 @@ Pipeline: Source → Snapshot ✅ → Data readable ✅ → Species note ✅ →
 ## Snapshot layout audit (2026-11-27)
 
 Compared the 37 × 10 snapshot grid with the first sheet of publisher supplement `sd01.xls`. All blank positions match. Text cells match; 145 displayed numeric strings differ only by floating-point serialization (maximum relative difference 4.1 × 10⁻¹⁶). The source cell positions and order are retained. This is not human visual signoff.
+
+## Hemisphere surface totals (`Collins_etal_2010_hemisphere_surface.csv`; step 25, 4 December 2026)
+
+One row per flattened case: the per-hemisphere cortical surface the one route serves as
+`CorticalSurface_Area.mm2` (dataset "Cortical areas & surfaces"; map row
+`Collins_etal_2010_HemisphereSurface` in `__compiled/item_columns.csv`). Where the Results text prints a
+hemisphere total it is used (`basis = text`; `text_as_printed`, `text_where`), else the sum of the
+Dataset S1 samples (`basis = sum_of_samples`); `samples_sum_mm2`, `samples` and `samples_with_area` give
+the sum for every case (the internal check above). Case 07-104's text figure (2,261 mm2, 1.99 times the
+sum) is not served (owner, 24 November 2026, RV-2026-022; `__compiled/point_decisions.csv`). Case 07-78:
+the text prints no area and one of its 12 samples (Surr Ctx) has none, so its sum is short of the
+hemisphere. Moved here from `__merging_cortical_areas/collins_2010_surface_from_paper.csv` (written by
+hand on 25 August 2026; owl monkey 2036.5 there, the exact sum 2036.45 here).

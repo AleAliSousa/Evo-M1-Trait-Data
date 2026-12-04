@@ -22,13 +22,13 @@ test_that("source links distinguish exact items from publication candidates", {
 })
 
 test_that("fossil navigation uses documented classification without changing identity", {
-  sp <- c("Australopithecus afarensis", "Australopithecus africanus", "Australopithecus sediba", "Paranthropus boisei", "A. afarensis")
+  # step 25: "A. afarensis" (Seymour et al. 2017, printed) is served as Australopithecus afarensis since Fossil brain glucose moved to data points
+  sp <- c("Australopithecus afarensis", "Australopithecus africanus", "Australopithecus sediba", "Paranthropus boisei")
   x <- app$species_index[match(sp, app$species_index$Species), ]
   expect_equal(x$Species, sp)
   expect_true(all(x$Order == "Primates"))
   expect_true(all(nzchar(x$Order_basis)))
   expect_match(x$Order_basis[1], "Curated genus")
-  expect_match(x$Order_basis[5], "name key")
 })
 
 test_that("plot, audit and data table share species scope and keep provenance", {

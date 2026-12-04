@@ -1,0 +1,8 @@
+species,BGU_umol_min,BGU_source,ACA_mm2,ECV_cc,ECV_source,Neuron_count
+Homo sapiens,428.55,"Clarke and Sokoloff, 1994",159.81,1422.33,"Boyer et al., 2016",8.606E+10
+Macaca,35.98,"Kennedy et al., 1978",18.61,87.3,"H-H et al., 2007",6.376E+09
+Mus,0.32,"Bouilleret et al., 2000",0.32,0.402,"H-H et al., 2011",6.787E+07
+Oryctolagus,7.93,"Passero et al., 1981",9.66,9.132,"H-H et al., 2011",4.942E+08
+Rattus,1.52,"Nehlig et al., 1988",1.82,1.724,"H-H et al., 2011",1.889E+08
+Sciurus,3.88,"Frerichs et al., 1995",3.46,5.548,"H-H et al., 2011",4.537E+08
+Papio,60.4,"Meguro et al., 1999",38.27,152.5,"Boyer et al., 2016",1.095E+10

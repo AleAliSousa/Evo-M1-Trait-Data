@@ -2,11 +2,13 @@
 Run with a pandas-enabled Python; Rscript checks the R mirror when available.
 """
 import csv
+import gzip
 import os
 from pathlib import Path
 import shutil
 import subprocess
 import tempfile
+import unicodedata
 import unittest
 from resolve_species import resolve_species
 
@@ -55,15 +57,23 @@ class TaxonAttributes(unittest.TestCase):
                 for r in csv.DictReader(f):
                     self.assertEqual(r['ncbi_taxid'] or 'NA', hub[r['accepted_name']], str(p))
 
-    def test_fossil_merge_attributes(self):
-        p = ROOT.parent/'__merging_fossil_brain_glucose/fossil_brain_glucose_long.csv'
-        with p.open() as f: rows = list(csv.DictReader(f))
-        human = [r for r in rows if r['taxon_name'] == 'Homo sapiens']
+    def test_fossil_specimen_grades(self):
+        # Step 25: the fossil brain glucose merge is retired. Its specimen grades (early / recent /
+        # modern_reference H. sapiens) are kept in the specimen register; the data points carry the specimen.
+        nfc = lambda s: unicodedata.normalize('NFC', s)
+        with (ROOT/'specimen_crosswalk'/'fossil_bgu_specimens.csv').open(encoding='utf-8') as f: rows = list(csv.DictReader(f))
+        human = [r for r in rows if r['species'] == 'Homo sapiens']
         self.assertTrue(human)
-        self.assertEqual({r['ncbi_taxid'] for r in human}, {'9606'})
-        self.assertEqual({r['temporal_grade'] for r in human}, {'early','recent','modern_reference'})
-        self.assertTrue(all(r['temporal_grade'] == r['sapiens_grade'] for r in human))
-        self.assertTrue(any(r['Specimen'] == 'Mladeč 1' and r['temporal_grade'] == 'early' for r in rows))
+        self.assertEqual({r['temporal_grade'] for r in human}, {'early', 'recent', 'modern_reference'})
+        self.assertTrue(all(r['temporal_grade'] == '' for r in rows if r['species'] != 'Homo sapiens'))
+        self.assertTrue(any(nfc(r['printed_name']) == 'Mladeč 1' and r['temporal_grade'] == 'early' for r in rows))
+        r = resolve_species([x['printed_species'] for x in human], [x['source_publication'] for x in human]).fillna('')
+        self.assertEqual(set(r.ncbi_taxid), {'9606'})
+        with gzip.open(ROOT.parent/'__compiled'/'datapoints.csv.gz', 'rt', encoding='utf-8') as f:
+            pts = [x for x in csv.DictReader(f) if x['dataset'] == 'Fossil brain glucose' and x['species'] == 'Homo sapiens']
+        self.assertTrue(pts)
+        graded = {(x['source_publication'], nfc(x['printed_name'])) for x in human}
+        self.assertTrue(all((x['source_publication'], nfc(x['specimen'])) in graded for x in pts))
 
 
 if __name__ == '__main__':

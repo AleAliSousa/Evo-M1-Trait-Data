@@ -105,7 +105,11 @@ empty <- tibble(species = character(), measurement = character(), measurement_cl
                 merge_status = character(), flag_note = character(),
                 dataset_source = character(), build_script = character())
 
-ca <- with_accepted_name(rd("__merging_cortical_areas", "cortical_areas_long.csv"))
+## Cortical areas & surfaces: the data points of the one route (step 25: __compiled/datapoints.csv.gz).
+## Served points only; the merge's flagged rows (Finlay et al. 2006) are not mapped.
+ca <- rd("__compiled", "datapoints.csv.gz") |>
+  filter(dataset == "Cortical areas & surfaces", status == "served") |>
+  mutate(Species = species, accepted_name = species, Standardized_Term = trait, source = item, status = "active")
 read_cortical_areas <- function(term, pat) {
   d <- ca |> filter(Standardized_Term == term)
   if (nzchar(pat)) d <- d |> filter(str_detect(source, fixed(pat)))
@@ -121,8 +125,8 @@ read_cortical_areas <- function(term, pat) {
                  units = if_else(meas == "Surface area", "mm2", "mm"),
                  source, merge_status = status,
                  flag_note = if_else(status == "active", "", paste0("merge status: ", status)),
-                 dataset_source = "__merging_cortical_areas/cortical_areas_long.csv",
-                 build_script = "__merging_cortical_areas/cortical_areas_compiled.R")
+                 dataset_source = "__compiled/datapoints.csv.gz",
+                 build_script = "__compiled/datapoints.R")
 }
 
 vol <- with_accepted_name(rd("__merging_volumes", "volumes_long.csv"))
@@ -165,7 +169,16 @@ read_cellcounts <- function(term, pat) {
                  build_script = "__merging_cell_counts_isotropic_fractionator/cell_counts_isotropic_fractionator_compiled.R")
 }
 
-cmr <- with_accepted_name(rd("__merging_cerebral_metabolic_rate", "cerebral_metabolic_rate_long.csv"))
+## Cerebral metabolic rate: the data points of the one route (step 25: __compiled/datapoints.csv.gz). One record
+## per species, region and measure as served (as the merge's long file); region and measure are the label's
+## parts (<Region>_<Measure> (<Units>)); the sources are the publications of its served points.
+cmr <- rd("__compiled", "datapoints.csv.gz") |>
+  filter(status == "served", dataset == "Cerebral metabolic rate") |>
+  mutate(Region = sub("_(CMRgl|CMRO2|CBF) \\(.*$", "", trait),
+         Measure = sub("^.*_(CMRgl|CMRO2|CBF) \\(.*$", "\\1", trait)) |>
+  group_by(Species = species, Region, Measure, Units = unit) |>
+  summarise(Compilations = paste(sort(unique(source_publication)), collapse = "; "), .groups = "drop") |>
+  mutate(accepted_name = Species)
 CMR_MEASURE <- c(CMRgl = "Glucose utilization (CMRglc)", CMRO2 = "Oxygen consumption (CMRO2)",
                  CBF = "Blood flow (CBF)", Total_glucose_utilization = "Total glucose utilization",
                  Total_O2_consumption = "Total O2 consumption")
@@ -176,8 +189,8 @@ read_cmr <- function(term, pat) {
                  measurement = unname(CMR_MEASURE[Measure]), measurement_class = "Metabolism",
                  dimension = "rate", units = Units, source = Compilations, merge_status = "active",
                  flag_note = "",
-                 dataset_source = "__merging_cerebral_metabolic_rate/cerebral_metabolic_rate_long.csv",
-                 build_script = "__merging_cerebral_metabolic_rate/build_cerebral_metabolic_rate_merge.py")
+                 dataset_source = "__compiled/datapoints.csv.gz",
+                 build_script = "__compiled/datapoints.R")
 }
 
 ## Grey-level index: the data points of the one route (step 16: __compiled/datapoints.csv.gz, written

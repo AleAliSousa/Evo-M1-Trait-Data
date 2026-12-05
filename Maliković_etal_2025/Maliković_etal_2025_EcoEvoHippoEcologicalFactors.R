@@ -31,7 +31,7 @@
 ## The paper ran every test twice: on the 56 species with found values ("56 data", HomeRange printed) and on
 ## all 65 with the estimates added ("65 data", HomeRange_plus_estimate). in_56_species_set marks the 56.
 ##
-## Outputs of 2026-12-04 were written by a Python mirror of this script: R NOT RUN (Python parity).
+## Outputs of 2026-12-04 were written by a Python mirror of this script: R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 options(scipen = 999)
 .sp <- local({

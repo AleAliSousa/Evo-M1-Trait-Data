@@ -29,7 +29,7 @@
 ##   (read_me row 1; Methods "Definitions of neuron populations"); this script keeps both as printed. HIL + RB is
 ##   used only by the checks against the article text, in internal_checks/ (moved from section 4 on 2026-12-05).
 ##
-## Outputs of 2026-12-04 were written by a Python mirror of this script: R NOT RUN (Python parity).
+## Outputs of 2026-12-04 were written by a Python mirror of this script: R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 options(scipen = 999)
 .sp <- local({

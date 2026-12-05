@@ -17,7 +17,7 @@ Maliković, J., Cantalapiedra, J. L., Vinciguerra, L., Schönbächler, K., Destr
 | `reference_tables/` | definitions, reference lookups, proposed species-key rows |
 | `Maliković_etal_2025_registry_rows.csv` | the manual registry fields set on 4 Dec 2026 (rows already in `__ReadMe.xlsx`) |
 
-Built 4 Dec 2026 by the AI assistant (Copilot); R NOT RUN (Python parity). Registry rows: "EcoEvoHippo Neuron Numbers" and "EcoEvoHippo Ecological Factors".
+Built 4 Dec 2026 by the AI assistant (Copilot); R run 2026-12-05 (outputs byte-identical to the Python mirror). Registry rows: "EcoEvoHippo Neuron Numbers" and "EcoEvoHippo Ecological Factors".
 
 Not built: the article's Supplementary Tables S1-S5 (phylogenetic signal, model fits, ancestral state, species distances, PGLS outcomes: model statistics, not trait data); the Dryad interactive 3D graphs and R code (not downloaded).
 

@@ -28,12 +28,12 @@ Neuron numbers are converted from millions to neurons. `value_as_printed` keeps 
 | `internal_checks/West_Slomianka_1998_CorrigendumTable1_internal_check.csv` | Cross-item check results, one row per check |
 
 ## Table checks
-**In the reader** (`table_checks`, not written to a file; Python parity, 4 Dec 2026, R NOT RUN): 15 of 15 pass.
+**In the reader** (`table_checks`, not written to a file; Python parity, 4 Dec 2026; R run 2026-12-05): 15 of 15 pass.
 - Each donor's four layers add up to the printed total, within rounding (half a unit of the last printed digit per summed value).
 - The group means equal the mean of the five donors (tolerance 0.01).
 - The CVs equal SD (n − 1) / mean (tolerance 0.006).
 
-**Cross-item check in `internal_checks/West_Slomianka_1998_CorrigendumTable1_internal_check.R`** (writes `West_Slomianka_1998_CorrigendumTable1_internal_check.csv`): the corrigendum table against the article's superseded Table 3 (reference snapshot `reference_tables/West_Slomianka_1998_Table3_superseded_snapshot.csv`) and the factor stated in the corrigendum; 44 of 45 pass. R NOT RUN (Python mirror, 2026-12-05).
+**Cross-item check in `internal_checks/West_Slomianka_1998_CorrigendumTable1_internal_check.R`** (writes `West_Slomianka_1998_CorrigendumTable1_internal_check.csv`): the corrigendum table against the article's superseded Table 3 (reference snapshot `reference_tables/West_Slomianka_1998_Table3_superseded_snapshot.csv`) and the factor stated in the corrigendum; 44 of 45 pass. R run 2026-12-05 (outputs byte-identical to the Python mirror).
 - **Unchanged values (9 of 9 pass):** the corrected table repeats the article's CVs and mean CEs, as the corrigendum says.
 - **The correction (29 of 30 pass):** for each donor-by-layer value and each group mean, the article's value divided by the corrigendum's value fits 1.66 within the rounding of both printed values.
   - **One mismatch, kept as printed:** donor 1, layer VI (4.71 / 2.82). Rounding allows ratios from 1.6655 to 1.6750, just above 1.66.
@@ -43,4 +43,4 @@ Neuron numbers are converted from millions to neurons. `value_as_printed` keeps 
 ## Notes
 - **Source:** the corrigendum PDF is **not yet in this folder.** The snapshot was transcribed on 4 Dec 2026 from the text of the Wiley corrigendum PDF as served online. That text lists the table column by column, so the snapshot uses the layout of the article's Table 3. Check both against the corrigendum PDF.
 - **Abstract:** the article's abstract ("about 1 million layer II cells, 5 million layer III ... slightly more than 13 million") describes the uncorrected numbers. Its "5 million" for layer III does not match Table 3's 6.09 million either.
-- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

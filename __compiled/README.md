@@ -85,6 +85,15 @@ in a merge folder:
      per-source decisions); a subspecies keeps its printed name so the subspecies rule below files it.
    - *Point decisions* (`point_decisions.csv`): a role or cited work set for one point, or a point
      not served.
+   - *Which report counts* (owner, 26 November and 3 December 2026; step 26): a row of
+     `_keys/source_relationships.csv` adopted by a step (`route_step`) sets aside, in the cells its
+     `route_traits` (and `route_species`, if filled) cover and where the winner offers a value, the
+     report it replaces: `supersedes` the later report counts; `reprints` / `derives_from` the earlier,
+     primary report; `extends_sample` the more complete later report (proposed). The reports set aside
+     stay data points with status `superseded`, `reprinted`, `derived` or `extended` (`same_as` names
+     the report that counts and the pair), and `Source_details` names them. A point the map already
+     declares a relay of the winner (`cites`) is left to the same-data rule. A paper is matched to the
+     data points by the map's `source_publication` (and to relays by `cites`).
    - *Same data* (owner, 24-25 November 2026: a copy counts once). Values agree when they are within
      0.5 % of each other. A secondary point that cites a work with a report here is `same_data` if it
      agrees with that report or one of its specimens, else `differs_from_cited_source` (not served).
@@ -142,7 +151,9 @@ Sarko et al. 2011, Smaers et al. 2017, Turner et al. 2016, Van Essen & Drury 199
 glucose (estimates the project computes from Seymour et al. 2017, Boyer & Harrington 2018, Kochiyama et al. 2018 and
 Heiss et al. 2004; species means, the specimens kept as data points; owner, 4 December 2026) and sensory performance
 (the Heffner laboratory's papers, Koay et al. 1998, Veilleux & Kirk 2014, van Haarlem et al. 2026) in step 25
-(`__merging_endocranial_volume/` keeps `endocranial_volume_unfiltered.csv` for Combined brain size until step 28).
+(`__merging_endocranial_volume/` keeps `endocranial_volume_unfiltered.csv` for Combined brain size until step 28);
+body mass and basal metabolic rate (dataset Body; `__merging_body/` removed) in step 26, with the first rows of
+`_keys/source_relationships.csv` (`route_step` 26: the Stephan series' body weights).
 A value the project
 computes from printed values (Sherwood's supragranular and infragranular means; Kverkova's part masses,
 brain mass times the printed volume fraction; milligrams printed, grams served) is marked `derived`

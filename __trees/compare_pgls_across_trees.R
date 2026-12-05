@@ -15,10 +15,10 @@
 # and, for each of B and C, again with the non-sequenced tips dropped, and on the
 # species the two have in common. The provenance tables say which tips those are.
 #
-# Data: one value per species from the merges, as the app serves them --
-#   __merging_brain_mass/brain_mass_long.csv    Measure "Brain mass (measured or
-#                                               estimated from volume)"
-#   __merging_body_ecology/body_ecology_long.csv  Measure "Body_Mass"
+# Data: one value per species, as the app serves them (step 26: from the one table, under the
+# names it serves) -- __compiled/compiled_long.csv.gz
+#   Dataset "Brain mass", Variable "Brain mass (measured or estimated from volume) (g)"
+#   Dataset "Body", Variable "Body_Mass (g)" (the data points since step 26)
 # with _keys/species_display_aliases.csv applied, exactly as app.R does.
 #
 # Fitting uses phylolm::phylolm(model = "lambda"), which gives the same estimates
@@ -51,15 +51,24 @@ alias <- read_chr_csv(file.path(P$repo, "_keys", "species_display_aliases.csv"))
 unalias <- function(sp) { m <- setNames(trimws(alias$canonical), trimws(alias$variant))
   hit <- m[sp]; ifelse(is.na(hit), sp, unname(hit)) }
 pick <- function(file, measure) {
-  x <- read.csv(file.path(P$repo, file), stringsAsFactors = FALSE, check.names = FALSE)
+  x <- read.csv(if (file.exists(file)) file else file.path(P$repo, file), stringsAsFactors = FALSE, check.names = FALSE)
   x <- x[x$Measure == measure, c("Species", "Value")]
   x$Species <- unalias(trimws(gsub("[[:space:]_]+", " ", x$Species)))
   x$Value <- suppressWarnings(as.numeric(x$Value))
   x <- x[is.finite(x$Value) & x$Value > 0, ]
   aggregate(Value ~ Species, x, median)
 }
-y <- pick("__merging_brain_mass/brain_mass_long.csv", "Brain mass (measured or estimated from volume)")
-x <- pick("__merging_body_ecology/body_ecology_long.csv", "Body_Mass")
+## the one table (Body is served from the data points since step 26): its rows as pick() reads a long file
+pick_compiled <- function(dataset, variable) {
+  x <- read.csv(gzfile(file.path(P$repo, "__compiled", "compiled_long.csv.gz")), stringsAsFactors = FALSE,
+                check.names = FALSE, colClasses = "character", encoding = "UTF-8")
+  f <- tempfile(fileext = ".csv"); on.exit(unlink(f))
+  write.csv(data.frame(Species = x$Species, Measure = x$Variable, Value = x$Value)[x$Dataset == dataset, ],
+            f, row.names = FALSE)
+  pick(f, variable)
+}
+y <- pick_compiled("Brain mass", "Brain mass (measured or estimated from volume) (g)")
+x <- pick_compiled("Body", "Body_Mass (g)")
 d <- merge(setNames(y, c("Species", "y")), setNames(x, c("Species", "x")))
 d$ly <- log10(d$y); d$lx <- log10(d$x); d$tip <- gsub(" ", "_", d$Species)
 rownames(d) <- d$tip

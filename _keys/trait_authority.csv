@@ -94,9 +94,9 @@ Binocular_field_compiled_Heesy2004 (deg),__merging_supplementary,auto_single_pro
 Binocular_field.deg,__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
 Biogeographic_realm_Galan2019 (category),__merging_supplementary,auto_single_producer,active,1,__merging_supplementary,,
 Biomass_per_home-range_area_Chivers1984 (kg/km2),__merging_supplementary,auto_single_producer,active,1,__merging_supplementary,,
-BMR_massspecific (mL O2/h/g),__merging_body_ecology,auto_single_producer,active,1,__merging_body_ecology,,
-BMR_wholeanimal (mL O2/h),__merging_body_ecology,adopted_from_variable_canonical,active,3,____EvoM1_TraitTable (melted); __merging_body_ecology; __merging_supplementary,____EvoM1_TraitTable (melted); __merging_supplementary,authority already declared by superseded_by; adopted unchanged
-Body_Mass (g),__merging_body_ecology,adopted_from_variable_canonical,active,3,____EvoM1_TraitTable (melted); __merging_body_ecology; __merging_cell_counts_isotropic_fractionator,____EvoM1_TraitTable (melted); __merging_cell_counts_isotropic_fractionator,authority already declared by superseded_by; adopted unchanged
+BMR_massspecific (mL O2/h/g),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
+BMR_wholeanimal (mL O2/h),__compiled/item_columns.csv,adopted_from_variable_canonical,active,3,____EvoM1_TraitTable (melted); __compiled/item_columns.csv; __merging_supplementary,____EvoM1_TraitTable (melted); __merging_supplementary,authority already declared by superseded_by; adopted unchanged
+Body_Mass (g),__compiled/item_columns.csv,adopted_from_variable_canonical,active,3,____EvoM1_TraitTable (melted); __compiled/item_columns.csv; __merging_cell_counts_isotropic_fractionator,____EvoM1_TraitTable (melted); __merging_cell_counts_isotropic_fractionator,authority already declared by superseded_by; adopted unchanged
 Body_mass_dimorphism_Kamilar2013 (ratio),__merging_supplementary,auto_single_producer,active,1,__merging_supplementary,,
 Body_mass_Dunn2018 (g),__merging_supplementary,auto_single_producer,active,1,__merging_supplementary,,
 Body_mass_Galan2019 (g),__merging_supplementary,auto_single_producer,active,1,__merging_supplementary,,

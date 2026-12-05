@@ -25,6 +25,18 @@ one of the relationships below — with a rule per pair.
 `scope` limits the row ("non-hominoid rows of Supp. Table 2", "LGN only"); a
 pair may have several rows with different scopes.
 
+## In the route (`__compiled/datapoints.R`, since step 26)
+
+Four columns make a row usable by the route: `route_traits` (the trait labels the row covers, exactly as
+served, `;`-separated: the free-text `scope` made exact), `route_species` (optional, served species names,
+`;`-separated), `route_step` (the step that adopted the row; only rows with a step act) and `route_note`
+(why a row the route meets is or is not used). A row acts when its status is `drafted` or `confirmed`, its
+relationship is `supersedes`, `reprints`, `derives_from` or `extends_sample`, and its direction is
+`<winner> over <loser>`. The loser's points in the covered cells where the winner offers a value become
+`superseded` / `reprinted` / `derived` / `extended` data points; `Source_details` names them. Rows with
+direction `none` or `split`, and the other relationships, need no step (both count, or the map gives
+separate labels). A paper is matched to data points by the map's `source_publication`.
+
 ## Evidence
 
 `evidence_quote` is verbatim from the paper (Introduction, Methods, table

@@ -36,6 +36,16 @@
 #                     N_sources = number of reports.
 #        roles        primary / secondary / both, per data point: from the map (a literal, or an
 #                     expression over the row) or from __compiled/point_decisions.csv
+#        which report counts  (owner, 26 November 2026 "Same animals, which report counts"; 3 December
+#                     2026 "One report per team"; step 26) a row of _keys/source_relationships.csv
+#                     adopted by a step (route_step) sets aside, in the cells its route_traits and
+#                     route_species cover, the report it replaces: supersedes -> the later report
+#                     counts; reprints / derives_from -> the earlier, primary report; extends_sample ->
+#                     the more complete later report (proposed). The reports set aside stay data points
+#                     (status superseded / reprinted / derived / extended; same_as names the report that
+#                     counts and the pair) and Source_details names them. Other relationships: no step
+#                     (separate traits are the map's labels; independent reports both count).
+#                     Applied after the point decisions, before the same-data rule.
 #        same data    (owner, 24-25 November 2026) a copy counts once:
 #                     - a relay (secondary point that cites a work) whose cited work has a report
 #                       here for the species and trait: the same value (within 0.5 %, or equal to one
@@ -116,7 +126,7 @@ dp_read_decisions <- function(repo) {
 ##     values form one report if they agree, else each item is its own report, named
 ##     "<item> (source not given; compilations differ)" (owner, 26 November 2026: their mean, marked).
 ## Text values agree when they are the same words (case and spacing aside).
-dp_rules <- function(p, dec) {
+dp_rules <- function(p, dec, rel = NULL) {
   for (i in seq_len(nrow(dec))) {
     x <- dec[i, ]
     sel <- p$item == x$item & p$species_printed == x$species_printed & p$value_col == x$value_col &
@@ -127,6 +137,7 @@ dp_rules <- function(p, dec) {
     if (nzchar(x$cites)) p$cites[sel] <- x$cites
     if (tolower(x$serve) %in% c("no", "false")) p$status[sel] <- paste0("not_served: ", x$reason)
   }
+  p <- dp_relationships(p, rel)   # which report counts (_keys/source_relationships.csv; step 26)
   norm <- function(v) tolower(gsub("[[:space:]]+", " ", trimws(v)))
   key <- paste(p$species, p$trait, sep = "\r")
   ## A species and trait served by one item, with no relay and one kind of role, needs no comparison:
@@ -212,6 +223,79 @@ dp_rules <- function(p, dec) {
       }
     }
   }
+  p
+}
+
+## Which report counts (owner, 26 November 2026, "Same animals, which report counts"; 3 December 2026,
+## "One report per team"; step 26): the relationship two papers declare, from _keys/source_relationships.csv.
+##   supersedes      -> the later report supplies the value; the earlier one is "superseded"
+##   reprints        -> the earlier, primary report counts; the copy is "reprinted"
+##   derives_from    -> the primary report counts; the recalculation is "derived"
+##   extends_sample  -> the more complete later report counts (proposed); the earlier one is "extended"
+##   same_specimens_different_method, redefines_structure -> separate traits (the map's labels); no step here
+##   independent_remeasurement, unrelated_overlap, direction "none" or "split" -> both count; no step here
+## A row acts when its status is drafted or confirmed (drafted rows are used now), its direction is
+## "<winner> over <loser>" naming its two papers, route_traits lists the trait labels it covers (its scope
+## made exact, ";"-separated) and, with DP_REL_ADOPTED = "step", route_step names the step that adopted it
+## (every step lists the rows it used). route_species (";"-separated served names), when filled, limits it.
+## A paper is matched to data points by the map's source_publication, and to relays by their cites.
+DP_REL_STATUS <- c(supersedes = "superseded", reprints = "reprinted", derives_from = "derived",
+                   extends_sample = "extended")
+DP_REL_ADOPTED <- "step"   # "step": rows with route_step; "all": every row with route_traits
+dp_read_relationships <- function(repo) {
+  f <- file.path(repo, "_keys", "source_relationships.csv")
+  if (!file.exists(f)) return(NULL)
+  r <- read.csv(f, colClasses = "character", check.names = FALSE, na.strings = character(0), encoding = "UTF-8")
+  for (cl in c("route_traits", "route_species", "route_step")) if (!cl %in% names(r)) r[[cl]] <- ""
+  use <- r$relationship %in% names(DP_REL_STATUS) & r$status %in% c("drafted", "confirmed") &
+         nzchar(trimws(r$route_traits)) & (DP_REL_ADOPTED == "all" | nzchar(trimws(r$route_step)))
+  r <- r[use, , drop = FALSE]
+  if (!nrow(r)) return(NULL)
+  w <- sub("^([^ ]+) over .*$", "\\1", r$direction)
+  l <- ifelse(w == r$paper_a, r$paper_b, r$paper_a)
+  ok <- grepl("^[^ ]+ over [^ ]+", r$direction) & (w == r$paper_a | w == r$paper_b) &
+        startsWith(sub("^[^ ]+ over ", "", r$direction), l)
+  if (any(!ok)) stop("_keys/source_relationships.csv: a row the route uses needs direction \"<winner> over <loser>\" ",
+                     "naming its two papers: ", paste(r$pair_id[!ok], collapse = ", "), call. = FALSE)
+  data.frame(pair_id = r$pair_id, winner = w, loser = l, kind = unname(DP_REL_STATUS[r$relationship]),
+             traits = r$route_traits, species = r$route_species, stringsAsFactors = FALSE)
+}
+## Set aside the reports a relationship replaces, in the cells (species x trait) its scope covers where the
+## winner offers the cell (a point of its own, or a relay that cites it). Every row is read against the
+## points served after the point decisions. The loser's points (and relays that cite the loser) get the
+## row's status; same_as names the report that counts and the pair. A point the map already declares a
+## relay of the winner (cites = winner) is left to the same-data rule. Two rows that make each paper win
+## in one cell, or a cell left with no served point, stop the build.
+dp_relationships <- function(p, rel) {
+  if (is.null(rel) || !nrow(rel)) return(p)
+  key <- paste(p$species, p$trait, sep = "\r"); sv <- p$status == "served"
+  splt <- function(s) { v <- trimws(strsplit(s, ";", fixed = TRUE)[[1]]); v[nzchar(v)] }
+  hits <- list()
+  for (i in seq_len(nrow(rel))) {
+    x <- rel[i, ]; spp <- splt(x$species)
+    insc <- sv & p$trait %in% splt(x$traits) & (!length(spp) | p$species %in% spp)
+    if (!any(insc)) next
+    kw <- unique(key[insc & (p$source_publication == x$winner | p$cites == x$winner)])
+    lo <- insc & key %in% kw & ((p$source_publication == x$loser & p$cites != x$winner) |
+                                (p$cites == x$loser & p$source_publication != x$winner))
+    if (any(lo)) hits[[length(hits) + 1L]] <- data.frame(ix = which(lo), key = key[lo], pair = x$pair_id,
+      kind = x$kind, winner = x$winner, loser = x$loser, stringsAsFactors = FALSE)
+  }
+  if (!length(hits)) return(p)
+  h <- do.call(rbind, hits)
+  wl <- unique(h[, c("key", "winner", "loser", "pair")])
+  cy <- merge(wl, wl, by.x = c("key", "winner", "loser"), by.y = c("key", "loser", "winner"))
+  if (nrow(cy)) stop("_keys/source_relationships.csv: rows ", paste(unique(c(cy$pair.x, cy$pair.y)), collapse = ", "),
+                     " make each paper win over the other for ", sub("\r", " / ", cy$key[1]), call. = FALSE)
+  h <- h[order(h$ix, match(h$kind, DP_REL_STATUS), h$pair), ]
+  for (ix in unique(h$ix)) {
+    g <- h[h$ix == ix, ]
+    p$status[ix] <- g$kind[1]
+    p$same_as[ix] <- paste(unique(paste0(g$winner, " [", g$pair, "]")), collapse = "; ")
+  }
+  left <- tapply(p$status == "served", key, any); had <- tapply(sv, key, any)
+  if (any(had & !left)) stop("_keys/source_relationships.csv sets aside every report of ",
+                             sub("\r", " / ", names(left)[had & !left][1]), call. = FALSE)
   p
 }
 
@@ -320,7 +404,7 @@ dp_points <- function(repo, rename = identity) {
   p$point_id <- ifelse(nzchar(p$hemisphere), paste(p$point_id, p$hemisphere, sep = " # "), p$point_id)
   if (anyDuplicated(p$point_id)) stop("duplicate data point id: ", p$point_id[anyDuplicated(p$point_id)], call. = FALSE)
   p$status <- "served"; p$report <- ""; p$same_as <- ""
-  p <- dp_rules(p, dp_read_decisions(repo))
+  p <- dp_rules(p, dp_read_decisions(repo), dp_read_relationships(repo))
   p[, c("point_id", "item", "source_publication", "team", "dataset", "source_row", "value_col", "trait", "unit",
         "species_printed", "species_named", "species_resolved", "species", "species_basis", "species_accepted", "value_printed", "value",
         "value_type", "n", "specimen", "hemisphere", "role", "cites", "derived", "status", "report", "same_as")]
@@ -387,6 +471,16 @@ dp_species_values <- function(p) {
   })
   out <- do.call(rbind, c(list(fast), rows)); rownames(out) <- NULL
   out$N_sources <- as.integer(out$N_sources)
+  ## reports set aside by _keys/source_relationships.csv are named in Source_details (step 26)
+  ra <- p[p$status %in% DP_REL_STATUS, , drop = FALSE]
+  if (nrow(ra)) {
+    rk <- paste(ra$species, ra$trait, sep = "\r")
+    note <- tapply(seq_len(nrow(ra)), rk, function(j)
+      paste(unique(paste0(ra$item[j], " ", ra$status[j], " (counts: ", ra$same_as[j], ")")), collapse = "; "))
+    m <- match(paste(out$Species, out$Variable, sep = "\r"), names(note))
+    out$Source_details[!is.na(m)] <- paste0(out$Source_details[!is.na(m)],
+                                            "; set aside by source_relationships.csv: ", note[m[!is.na(m)]])
+  }
   out[order(out$Species, out$Variable, method = "radix"), ]
 }
 

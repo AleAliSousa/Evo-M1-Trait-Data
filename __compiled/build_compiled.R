@@ -109,7 +109,6 @@ GH <- list(
   volumes    = feed_path("volumes"),
   cellcounts = feed_path("cellcounts"),
   traits     = feed_path("traits"),
-  body       = feed_path("body"),
   # 2026-11-22: the five life-history measures that used to ride in
   # body_ecology were folded into the life-history merge (PR #97, Option A);
   # std_life_history() below surfaces them under their existing labels.
@@ -503,7 +502,6 @@ load_compiled <- function() {
         "EvoM1 traits", "Source")
   )
   merges <- bind_compiled(
-    std_merge(GH$body,       file.path(data_dir, "body_long.csv"), "Body"),
     std_life_history(GH$life_history, file.path(data_dir, "life_history_long.csv"), "Life history"),
     # Brain mass is emitted as PARALLEL variables, one per measurement basis
     # (measured, excluding olfactory bulbs, or explicitly derived estimates);

@@ -85,7 +85,10 @@ test_that("NCBI gaps continue to other authorities and disambiguate full species
   expect_false("L. chrysomelas" %in% app$species_index$Species)
   fallback <- app$species_index$Order_basis[match("Adapis parisiensis", app$species_index$Species)]
   expect_match(fallback, "GBIF")
-  expect_equal(unname(full_order[c("Neocortex", "not specified")]), c("Unknown", "Unknown"))
+  # "not specified" was a Body row whose species column held a note; since step 26 the route reads the table's species
+  # column, so the label is no longer in the compiled table.
+  expect_equal(unname(full_order["Neocortex"]), "Unknown")
+  expect_false("not specified" %in% app$species_index$Species)
   expect_false(any(c("Acanthaster planci", "Neocortex") %in% app$species_index$Species))
 })
 

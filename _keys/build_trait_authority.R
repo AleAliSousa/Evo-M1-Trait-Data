@@ -73,7 +73,7 @@ DS <- c(
   "Cell counts"              = "__merging_cell_counts_isotropic_fractionator",
   "Cell counts (histology)"  = "__compiled/item_columns.csv",
   "EvoM1 traits"             = "____EvoM1_TraitTable (melted)",
-  "Body"                     = "__merging_body",
+  "Body"                     = "__compiled/item_columns.csv",  # data points since step 26
   "Ecology"                  = "__compiled/item_columns.csv",
   "Life history"             = "__merging_life_history",
   "Brain mass"               = "__merging_brain_mass",

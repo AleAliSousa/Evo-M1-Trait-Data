@@ -5,6 +5,7 @@ Passive report only: reads current compiled products and public source tables;
 writes its own CSV/HTML reports. Does not edit taxonomy, source data or merges.
 """
 import csv
+import gzip
 import html
 from collections import defaultdict
 from pathlib import Path
@@ -28,8 +29,16 @@ def main():
     by_file = {r['file']: r for r in manifest}
     by_item = {r['item_name']: r for r in manifest}
     groups = defaultdict(list)
-    inputs = [('Body & ecology', '__merging_body_ecology/body_ecology_unfiltered.csv'),
-              ('Brain mass', '__merging_brain_mass/brain_mass_unfiltered.csv')]
+    # Body (step 26): the data points of the one route, as the merge's unfiltered rows were read
+    with gzip.open(ROOT / '__compiled/datapoints.csv.gz', 'rt', encoding='utf-8', newline='') as fh:
+        for r in csv.DictReader(fh):
+            if r['dataset'] == 'Body' and r['species'] in unresolved:
+                m = by_item.get(r['item'])
+                if m is None:
+                    raise SystemExit('Body item not in __ShinyApp/data/source_manifest.csv: ' + r['item'])
+                groups[(r['species'], m['file'])].append(('Body', '__compiled/datapoints.csv.gz',
+                    dict(r, Measure=r['trait'], _printed=r['species_printed'])))
+    inputs = [('Brain mass', '__merging_brain_mass/brain_mass_unfiltered.csv')]
     for dataset, relative in inputs:
         for r in read(ROOT / relative):
             if r['Species'] in unresolved:
@@ -49,8 +58,10 @@ def main():
         'speciesacceptedname', 'speciesverbatim', 'species_stephan1991', 'genus', 'population'}
     for (label, filename), harvested in sorted(groups.items()):
         m = by_file[filename]
-        matches = [(i, r) for i, r in enumerate(source_cache[filename], 1) if label in r.values()]
-        fields = joined(k for i, r in matches for k, v in r.items() if v == label)
+        # a Body data point is filed under its served name; its table prints species_printed (step 26)
+        names = {label} | {r.get('_printed', '') for d, path, r in harvested} - {''}
+        matches = [(i, r) for i, r in enumerate(source_cache[filename], 1) if names & set(r.values())]
+        fields = joined(k for i, r in matches for k, v in r.items() if v in names)
         context = joined(f'{k}={v}' for i, r in matches for k, v in r.items()
                          if k.lower() in taxon_fields and v and v != label)
         row = dict(Label=label, Datasets=joined(d for d, path, r in harvested),

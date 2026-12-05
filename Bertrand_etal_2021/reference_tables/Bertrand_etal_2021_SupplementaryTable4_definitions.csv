@@ -1,0 +1,22 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,One row per printed row (38 taxa)
+row_type,data,text,
+species_as_published,Species as printed in Supplementary Table 4,text,'Protosciurus cf. rachelae': the text layer reads 'Protosciuruscf.rachelae' (spaces restored as in Supp. Table 3)
+Species,Binomial ('cf.' dropped),text,Same names as the Species column of Bertrand_etal_2021_SupplementaryTable5
+status,Status as printed: Extinct (fossil) or Extant,text,"13 extinct, 25 extant (Methods p. 11; checked)"
+family,"Family as the article groups the taxa: Ischyromyidae, Sciuridae or Aplodontiidae",text,Cedromus is a squirrel; Prosciurus and Mesogaulus are aplodontiids (Methods p. 11)
+subfamily_as_published,Subfamily as printed,text,Sciurinae rows give the tribe in brackets
+specimens_as_published,Specimen number(s) as printed; ';' separates specimens,text,"Kept as printed, e.g. 'AMNH F: AM 144638' (Supp. Table 5: 'AMNH F:AM 144638') and 'AMNH114522'"
+n_specimens,Specimens (virtual endocasts) listed,count,42 in total (Methods p. 11)
+body_mass_specimen,Specimen whose cranial length gave the body mass,text,"The only specimen, or the one named in the caption (AMNH 128706, ROMV 1007, YPM 14736)"
+body_mass_g,Estimated body mass,g,Same values as Supp. Table 5 (checked)
+body_mass_as_printed,Body mass as printed,text,
+body_mass_method,Estimating equation,text,Cranial length; cheek-tooth area for Paramys copei (Methods p. 11)
+locomotion,Locomotor category as printed,text,Fossils: postcranial and semicircular-canal evidence; extant: natural-history sources (Methods p. 11)
+locomotion_reference_numbers_as_printed,Reference numbers as printed in the References (locomotion) column,text,"Numbers of the SI reference list (SI p. 13), not of the article"
+locomotion_references,"Short citations for those numbers (SI reference list, p. 13)",text,
+flag,Problems kept as printed,text,Duplicate specimen number USNM 294865; restored spaces in Protosciurus cf. rachelae
+method,How the values were obtained (Methods p. 11),text,
+measure,What the row holds,text,
+data_role,both,text,Authors' body-mass estimates and status with locomotor categories taken from the cited literature
+source_location,"Table, SI page and file",text,SI page from the page header in the text layer (p. 10)

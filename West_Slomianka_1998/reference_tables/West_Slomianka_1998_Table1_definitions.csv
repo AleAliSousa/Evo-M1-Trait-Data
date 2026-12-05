@@ -1,0 +1,18 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data,text,
+species_as_published,Species as described (human brains),text,
+Species,Binomial,text,Homo sapiens
+subject_as_published,Subject number as printed,text,"Same numbering as Table 3 and the corrigendum table, so the tables join"
+age_years,Age at death,years,
+sex,Sex,text,All male
+brain_weight_g,Brain weight as printed,g,Fresh or fixed weight not stated; brains immersion-fixed for 6-36 months
+body_weight_kg,Body weight as printed,kg,
+height_cm,Body height as printed,cm,
+cause_of_death,Cause of death as printed,text,"Methods: none of the subjects had histories of psychiatric disorders, neurological disease or long-term illness"
+sex_as_printed,Sex as printed,text,M
+hemisphere_counted,Hemisphere used for the neuron counts,text,Left (Methods)
+fixation,Fixation (Methods),text,
+measure,What the values are,text,
+data_role,primary,text,
+source_location,Table and printed page,text,"Wiley PDF, printed p. 70 (PDF p. 2)"

@@ -1,0 +1,28 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,"data = one layer of one subdivision; subtotal = all layers of one subdivision (printed Total); layer_total = one layer summed over the seven subdivisions (printed All subdivisions block); total = all layers, all subdivisions",text,"Subtotals and totals are printed values, kept for checks; do not add them to the data rows"
+species_as_published,Species as named in the Methods,text,Macaca mulatta
+Species,Binomial,text,
+n_animals,Animals averaged,integer,4 (Methods)
+sex,Sex of the animals,text,"two males (5.3 and 9.4 years), two females (7.7 and 9.3 years)"
+age_years,Age range,years,5.3-9.4
+hemisphere,Hemisphere sampled,text,"Left hemisphere in two animals, right in two; no left-right difference reported; values are unilateral"
+region,Brain region,text,entorhinal cortex
+subdivision_as_printed,Subdivision label as printed in Table 2,text,"Eo, Er, Ei, Elr, Elc, Ec, Ecl, All subdivisions"
+subdivision,Subdivision code,text,all = the printed All subdivisions block
+subdivision_name,"Subdivision name (Amaral et al. 1987 nomenclature, Results)",text,
+layer_as_printed,Layer label as printed,text,Eo prints layers V and VI together (V-VI); layer IV (lamina dissecans) is printed for Ei only
+layer,Layer code,text,all layers = the printed Total row
+measure,What the value is,text,layer volume; neuron number; neuron soma volume
+unit,Unit of mean and sd,text,mm3; neurons; um3
+summary,Summary statistic,text,mean and SD of 4 animals
+mean,Mean of the 4 animals (numeric),unit,"From mean_as_printed; one flagged correction (Elr layer II soma, see flag)"
+sd,Standard deviation of the 4 animals (numeric),unit,
+percent_of_total,Percent of the subdivision total (printed % column),%,Volume and neuron number only; blank for soma size
+mean_as_printed,Mean as printed,text,Thousands separators kept
+sd_as_printed,SD as printed,text,
+percent_as_printed,% as printed,text,
+flag,Flag for a corrected or questionable printed value,text,"Elr II soma 1.915 read as 1,915; Elc II neuron SD 593 kept as printed"
+method,Estimation method,text,"Volume: Cavalieri from the fractionator outlines (60-um sections, 240 um apart); neuron number: optical fractionator; soma: nucleator"
+data_role,primary,text,
+source_location,Table and printed page,text,"Journal PDF, Table 2, printed p. 2124 (PDF p. 10)"

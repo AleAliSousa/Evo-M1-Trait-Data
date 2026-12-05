@@ -1,0 +1,22 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,One row per printed value: 38 taxa x 14 values = 532 rows
+row_type,data,text,Every printed row is a taxon (no totals or means are printed)
+species_as_published,Species label as printed in Supplementary Table 5 (underscore kept),text,'Callosciurus_sp' = Callosciurus sp.; 'Protosciurus_rachelae' is printed 'Protosciurus cf. rachelae' in Supp. Tables 3-4
+Species,Binomial: printed label with the underscore replaced by a space,text,'Callosciurus sp.' for the genus-level row; see reference_tables/Bertrand_etal_2021_species_key_proposed.csv
+status,Extinct (fossil) or Extant,text,The 13 extinct species named in the Methods (p. 11); equals the printed Status of Supp. Table 4 (checked). Filter on it to keep fossil taxa apart from extant means
+family,"Family as the article groups the taxa: Ischyromyidae, Sciuridae or Aplodontiidae",text,From the printed subfamily/tribe and the Methods (p. 11): Cedromus is a squirrel; Prosciurus and Mesogaulus are aplodontiids
+subfamily_tribe_as_published,Subfamily or tribe as printed,text,Sciurini and Pteromyini are tribes of Sciurinae
+collection_number_as_published,Specimen number(s) as printed; ';' separates specimens,text,"AMNH, USNM, ROMV (Royal Ontario Museum), YPM. USNM 294865 is printed for two taxa (see flag)"
+n_specimens,Endocasts behind the row (number of specimen numbers),count,"42 in total; endocranial values of Rapamys (2), Ischyromys (3) and Protosciurus (2) are means (Methods p. 11)"
+locomotion,Locomotor category as printed,text,"Arboreal, Fossorial, Glider, Scansorial, Terrestrial; terrestrial = semi-fossorial of Samuels & Van Valkenburgh (Methods p. 11); sources in Supp. Table 4"
+measure_as_printed,Column heading as printed,text,"Superscripts flattened by the text layer: cm3, mm2, mm3"
+measure,What the value is,text,'Brain' in the printed headings = endocast (endocranial cavity); '% body mass' = 100 x volume (cm3) / body mass (g)
+unit,Unit of value,text,As printed in the headings; 'not stated' where the table gives none
+value,Numeric value,see unit,Empty (NA) where 'NA' is printed (Petinomys setosus petrosal lobule columns)
+value_as_printed,Value text as printed,text,Two decimals throughout
+value_type,"estimate, measured, derived or model output",text,"derived = computed by the authors from other columns (percentages and PEQ, checked); model output = Predicted and Residuals (not recomputable from the table)"
+flag,Problems kept as printed,text,Duplicate specimen number USNM 294865; printed NA
+taxon_note,What the Methods (pp. 11-13) and the Supp. Table 4 caption say about this taxon,text,"New data, averaged endocasts, special measurements. The SI prints newly generated values in blue; the colour is not captured here"
+method,How the value was obtained (Methods pp. 11-12),text,
+data_role,primary or both,text,"primary = Marmota marmota, Cynomys ludovicianus and Urocitellus richardsonii (endocasts presented for the first time); both = endocasts published before (article refs 22, 26, 46, 65, 86, 87) with values computed here"
+source_location,"Table, SI page and file",text,"SI page from the page header in the text layer (p. 11 of the Supplementary Figures, Tables and Code PDF)"

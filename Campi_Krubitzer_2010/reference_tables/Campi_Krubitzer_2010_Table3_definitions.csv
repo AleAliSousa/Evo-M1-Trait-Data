@@ -1,0 +1,32 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data = one hemisphere x one area (one printed cell); group_mean = the printed group Mean with its SEM,text,"group_mean rows are printed summaries, kept for checks; do not pool them with the data rows"
+species_as_published,Binomial as the paper gives it (Methods p. 4493; table headings),text,"Rattus norvegicus (laboratory and wild-caught groups), Spermophilus beecheyi, Sciurus carolinensis"
+Species,Binomial (the paper's name),text,Spermophilus beecheyi is now Otospermophilus beecheyi; the species key already maps it (synonym:NCBI rows from other papers)
+common_name,English name used in the paper,text,"Norway rat; California ground squirrel; Eastern gray squirrel (spelled ""gray"" in the paper)"
+group_as_printed,Group label as printed in this table,text,"""Laboratory Rats (Long Evans)"", ""Wild Rats (Rattus norvegicus)"", ""California Ground Squirrels (Spermophilus beecheyi)"", ""Eastern Gray Squirrel (Sciurus carolinensis)"""
+group,Study group,text,"Laboratory and wild-caught Norway rats are the same species; keep them apart (they differ significantly in S1 and A1 + AAF size, Table 4, and in brain-to-body ratio, Results p. 4496)"
+population,Laboratory strain or wild-caught,text,"laboratory (Long Evans strain); wild-caught (the three wild groups share ranges, diets and climate; Introduction)"
+n_animals,Animals in the group,count,"Methods: 6 laboratory rats, 6 wild rats, 5 California ground squirrels, 4 Eastern gray squirrels"
+males_in_group,Males among the animals of the group,text,"Methods: ""six (three male)"", ""six (three male)"", ""five (two male)"", ""four (one male)""; sex of each case not given"
+age,Age,text,"Laboratory rats 3-4 months; wild-caught animals adult by weight and size, age unknown (Methods)"
+case_as_printed,Case (animal) number as printed,text,En dash as printed (e.g. 07–16); blank on group_mean rows
+case_id,Case number with an ASCII hyphen,text,For filtering and joining (07-16)
+hemi_as_printed,Hemisphere code as printed,text,"LM, RM: L/R = left/right; the trailing M is not defined in the paper"
+hemisphere,"left or right; ""left and right pooled"" on group_mean rows",text,"Paired t-tests found no left-right difference, so the paper pools hemispheres (Methods); 06-134 contributes its left hemisphere only"
+area_as_printed,Column header as printed,text,"17, 18/18a, 19 (OT), TP, M1, S1, S2/PV, A1 + AAF, TA"
+area,Area code,text,"A1+AAF(R): A1 + AAF in rats, A1 + R in squirrels (Methods; Fig. 7C label ""A1+AAF(A1+R)""); 19 = OT, squirrels only (not identified in rats)"
+area_name,"Area name (Abbreviations list, Methods and Results)",text,"Area 18: the Results describe the measured area 18 as the strip lateral to area 17 (area 18a in rats, hence ""18/18a""), although one sentence says area 18b ""is simply termed area 18"". S2 and PV were combined because their border was not always visible in rats. Area 3a (squirrels) is not in the table"
+modality,"System the area belongs to, as grouped in the Results and Fig. 7",text,"visual: 17, 18, 19, TP; motor: M1; somatosensory: S1, S2/PV; auditory: A1+AAF(R), TA"
+measure,What the value is,text,cortical field size as a percentage of the dorsolateral cortex
+unit,Unit of value and sem,% of dorsolateral cortex,"Not an absolute area: the dorsolateral cortex area is not printed, so mm2 cannot be derived. The denominator excludes pyriform cortex, olfactory bulb and medial wall (medial wall not reflected, so squirrel area 17 may be underestimated; Methods). Not the same denominator as ""% of total neocortex"" items (e.g. Krubitzer_Kaas_1990_Table1): keep as its own measure"
+summary,one hemisphere; mean and SEM over hemispheres,text,
+value,Percentage (numeric),% of dorsolateral cortex,"From value_as_printed; NA where ""N/A"" is printed and for the flagged 0.00 of 06-134 LM, area 19 (see flag)"
+sem,Standard error of the mean over hemispheres (group_mean rows),% of dorsolateral cortex,SD / sqrt(n hemispheres); reproduced from the data rows (checks)
+n_hemispheres,Hemispheres behind the value,count,1 for a data row with a value (0 for N/A and the flagged 0.00); for a group_mean row the hemispheres with a value in that column (derived from the table; matches the Table 4 df)
+value_as_printed,Cell as printed,text,"""N/A"" and ""0.00"" kept"
+sem_as_printed,SEM as printed (group_mean rows),text,
+flag,Flag for a corrected or questionable value,text,06-134 LM area 19 printed 0.00 read as not measured; California ground squirrel area 19 mean of 5 hemispheres; wild-rat TP mean quoted as 1.8% in the Results
+method,Method,text,"Methods pp. 4493-4495: Gallyas myelin and CO on flattened, tangentially sectioned cortex; areas from summary reconstructions"
+data_role,primary,text,
+source_location,Table and printed page,text,"Journal PDF ""Campi-2010-Comparative studies.pdf"", Table 3, printed p. 4498 (PDF p. 8)"

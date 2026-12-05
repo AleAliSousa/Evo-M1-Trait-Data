@@ -1,0 +1,24 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data,text,one row per group x measure
+species_as_published,Binomial as the paper gives it (Methods p. 4493; table headings),text,"Rattus norvegicus (laboratory and wild-caught groups), Spermophilus beecheyi, Sciurus carolinensis"
+Species,Binomial (the paper's name),text,Spermophilus beecheyi is now Otospermophilus beecheyi; the species key already maps it (synonym:NCBI rows from other papers)
+common_name,English name used in the paper,text,"Norway rat; California ground squirrel; Eastern gray squirrel (spelled ""gray"" in the paper)"
+group_as_printed,Group label as printed in this table,text,"Row label as printed, e.g. ""Easter gray squirrel (Sciurus carolinensis)"" (sic, kept; flagged)"
+group,Study group,text,"Laboratory and wild-caught Norway rats are the same species; keep them apart (they differ significantly in S1 and A1 + AAF size, Table 4, and in brain-to-body ratio, Results p. 4496)"
+population,Laboratory strain or wild-caught,text,"laboratory (Long Evans strain); wild-caught (the three wild groups share ranges, diets and climate; Introduction)"
+n_animals,Animals in the group,count,"Methods: 6 laboratory rats, 6 wild rats, 5 California ground squirrels, 4 Eastern gray squirrels"
+males_in_group,Males among the animals of the group,text,"Methods: ""six (three male)"", ""six (three male)"", ""five (two male)"", ""four (one male)""; sex of each case not given"
+age,Age,text,"Laboratory rats 3-4 months; wild-caught animals adult by weight and size, age unknown (Methods)"
+measure,What the values are,text,brain weight; body weight
+unit,Unit of average and range,g,
+summary,Summary statistic,text,average and range (minimum-maximum) over the animals of the group; no SD or SEM printed
+average,Group average (numeric),g,From average_as_printed
+range_min,Smallest value in the group (numeric),g,From range_as_printed (left of the en dash)
+range_max,Largest value in the group (numeric),g,From range_as_printed (right of the en dash)
+average_as_printed,Average as printed,text,Wild-rat body weight is printed with two decimals (185.32); the others with 0-2
+range_as_printed,Range as printed,text,En dash kept (e.g. 1.4–1.9)
+flag,Flag for a questionable printed label or value,text,"Eastern gray squirrel rows: label printed ""Easter gray squirrel"" (sic)"
+method,Method,text,"Brain: weighed after transcardial perfusion (0.9% saline, then 4% paraformaldehyde) and extraction, blocked immediately caudal to the cerebellum at the foramen magnum (a fixed-brain weight of everything rostral to that cut; Fig. 1 shows the extracted brains with olfactory bulbs and cerebellum). Body: weighed per animal (timing not stated)"
+data_role,primary,text,
+source_location,Table and printed page,text,"Journal PDF ""Campi-2010-Comparative studies.pdf"", Table 2, printed p. 4495 (PDF p. 5)"

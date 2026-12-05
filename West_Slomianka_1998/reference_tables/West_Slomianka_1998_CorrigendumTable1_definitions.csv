@@ -1,0 +1,21 @@
+variable,definition,units,notes
+record_id,Local row identifier,text,
+row_type,data = one layer in one subject; subtotal = a subject's printed Total; group_mean = printed Group mean of a layer; total = Group mean of the Total; group_cv = printed CV (group); mean_ce = printed Mean CE,text,Do not add subtotals or totals to the data rows
+species_as_published,Species as described (human brains),text,
+Species,Binomial,text,Homo sapiens
+subject_as_published,Subject number as printed (blank for summary rows),text,"Joins West_Slomianka_1998_Table1 (age, brain weight)"
+summary,"individual, or the printed summary label",text,Group mean; CV (group); Mean CE
+sex,Sex,text,All male
+region,Brain region,text,"Rostral and caudal limits as defined in the article (Methods; about 50% longer rostrocaudally than in Gomez-Isla et al. 1996, Discussion)"
+hemisphere,Hemisphere counted,text,Left
+layer,Layer,text,II+III+V+VI = the printed Total; layers I and IV have no neuron counts
+layer_as_printed,Column heading as printed,text,
+measure,What the value is,text,total neuron number; coefficient of variation; mean coefficient of error
+unit,Unit of value,text,"neurons, or ratio for CV and CE"
+value,Value in units (neuron numbers converted from millions),unit,value_as_printed x 1e6 for neuron numbers
+value_as_printed,Value as printed in the corrigendum table,text,"Millions of neurons, two decimals"
+unit_as_printed,Unit as printed,text,millions
+supersedes,What the corrected value replaces,text,The article's Table 3 (printed p. 80) printed values 1.66 times too large
+method,Estimation method,text,Optical fractionator (Methods; corrected disector height from the corrigendum)
+data_role,primary,text,
+source_location,Table and source,text,"Corrigendum, Hippocampus 8(4):426; transcribed from the Wiley PDF text as served online (PDF not yet in the folder)"

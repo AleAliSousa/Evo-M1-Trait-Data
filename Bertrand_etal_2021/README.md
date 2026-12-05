@@ -19,7 +19,7 @@ This is a new folder. There are no other Bertrand 2021 items, so the folder has 
 
 The candidate asked for the species values of the virtual endocasts (brain, olfactory bulbs, petrosal lobules, neocortex surface) for the 38 taxa. Those are in Supplementary Table 5. Supplementary Table 1 is the ANOVA output and Supplementary Table 2 the node reconstructions.
 
-Both items keep fossil taxa separable: the `status` column marks 13 Extinct and 25 Extant species. Both are **R NOT RUN**: their CSVs, checks and public TSVs were written by a Python parity of the R scripts (`parity.py`).
+Both items keep fossil taxa separable: the `status` column marks 13 Extinct and 25 Extant species. Both are **R run 2026-12-05**: their CSVs, checks and public TSVs were written by a Python parity of the R scripts (`parity.py`).
 
 Checks:
 - **Supplementary Table 4:** no in-table checks in the reader; the internal check passes 23 of 23.
@@ -61,7 +61,7 @@ Checks:
 - [ ] Add the species-key rows from `reference_tables/Bertrand_etal_2021_species_key_proposed.csv`: 60 rows, 27 of them flagged FOSSIL. Decide between *Tamias minimus* and *Neotamias minimus*.
 - [ ] Specimen overlap: most endocasts were published in the authors' earlier papers (2016–2019). Check before pooling with any of those if they are added later.
 - [ ] Optional: compare with the authors' `squirrels_PEQ_res.csv` (GitHub), and build Supplementary Tables 3 and 6 if wanted.
-- [ ] Run `internal_checks/Bertrand_etal_2021_SupplementaryTable4_internal_check.R` (R NOT RUN).
-- [ ] Run `internal_checks/Bertrand_etal_2021_SupplementaryTable5_internal_check.R` (R NOT RUN).
+- [x] Run `internal_checks/Bertrand_etal_2021_SupplementaryTable4_internal_check.R` (R run 2026-12-05).
+- [x] Run `internal_checks/Bertrand_etal_2021_SupplementaryTable5_internal_check.R` (R run 2026-12-05).
 - [ ] Delete the superseded `reference_tables/Bertrand_etal_2021_SupplementaryTable4_checks.csv` (checks are no longer written to the paper folder).
 - [ ] Delete the superseded `reference_tables/Bertrand_etal_2021_SupplementaryTable5_checks.csv` (checks are no longer written to the paper folder).

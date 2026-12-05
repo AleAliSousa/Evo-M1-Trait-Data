@@ -32,8 +32,8 @@ The PDF text layer drops the ± sign (it reads as "8") and the spaces around it,
 
 **Cross-item check in `internal_checks/Gatome_etal_2010_c_Table2_internal_check.R` (writes `Gatome_etal_2010_c_Table2_internal_check.csv`):** 12 checks, 12 pass, 0 mismatch, 0 not evaluable.
 - The 12 mean ± SD cells match the text layer of PDF page 4 (`Gatome-2010-Hippocampal Neurogenesis and Corti.pdf`). The check needs pdftools and the PDF in this folder; without either, all 12 rows are `not_evaluable`.
-- R NOT RUN (Python mirror, 2026-12-05). The mirror read the text layer with pdfplumber; poppler's `pdftotext -layout`, the engine pdftools uses, gives the same table lines and the same 12 results.
+- R run 2026-12-05 (outputs byte-identical to the Python mirror). The mirror read the text layer with pdfplumber; poppler's `pdftotext -layout`, the engine pdftools uses, gives the same table lines and the same 12 results.
 
 ## Notes
 - Granule cells were slightly more numerous in adults (945,273 vs 819,674; p = 0.047). Markers of new neurons fall with age.
-- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

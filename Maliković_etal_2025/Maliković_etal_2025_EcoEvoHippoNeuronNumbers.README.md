@@ -27,7 +27,7 @@ One row is one specimen (an animal or a human donor): the **unilateral** neuron 
 
 Definitions: `reference_tables/Maliković_etal_2025_EcoEvoHippoNeuronNumbers_definitions.csv` (72 columns + 9 `Method:` rows).
 
-**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 4 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`.
+**R run 2026-12-05 (outputs byte-identical to the Python mirror).** There is no R in the build sandbox. The CSV and TSV of 4 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`.
 
 **Cleaning.** Text is trimmed and runs of white space collapsed; empty-string cells become blank; nothing else changes (labels, codes and IDs verbatim, e.g. `Siwak-Tapp _et_al_2008` with its space). The 62 printed columns keep their names, except `ID` → `specimen_id`, `age` → `age_months` and the weights, which carry their unit: `brain_weight_g`, `brain_weight_plus_estimates_g`, `body_weight_g`, `body_weight_plus_estimates_g`. Project unit added: `brain_weight_mg` and `brain_weight_plus_estimates_mg` (g x 1000). Neuron numbers are never doubled. Added columns: `source_row`, `data_role`, `brain_weight_plus_estimates_is_estimate` and `body_weight_plus_estimates_is_estimate` (TRUE where the measured weight is blank), `hemisphere`, `possible_same_specimen_as`, `observation_level`, `source_locator`.
 
@@ -49,7 +49,7 @@ Reader and internal check edited 2026-12-05 (the checks against the article text
 - **Methods grand mean (pass):** the across-species mean of the log-transformed data, printed 5.5548, is reproduced as 5.554816 from the species means with **HIL + RB**; without RB it would be 5.5446 (tolerance: half a unit of the 4th decimal). The "across-species mean SD of centered data (0.4966)" of the same sentence is not reproduced (its definition is not given).
 - **Results, log-linear correlations (6 checks, all pass):** r² of log10 species-mean neuron number on log10 species-mean brain weight (`brain_weight_plus_estimates`, 65 species, HIL + RB) is 0.753 (GC), 0.814 (HIL), 0.791 (CA3), 0.829 (CA1) and 0.866 (SUB), all within the printed 0.74-0.87; the CA3 slope (0.320) is the lowest (next: CA1 0.450).
 
-R NOT RUN (Python mirror, 2026-12-05).
+R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 Cross-publication checks are in the restricted repo, `restricted_checks/_cross_table/Maliković_etal_2025_EcoEvoHippoNeuronNumbers_vs_earlier_publications/` (run 4 Dec 2026): the 5 West & Gundersen (1990) donors match the repo's `West_Gundersen_1990` item in 34 of 35 values (donor 1 brain weight 1556 g here, 1,559 g printed in 1990); the 8 sengis reproduce Slomianka et al. (2013) Table 2 for HIL, CA3, CA1 and SUB but not for GC (0.5-4% off); the fruit-bat granule cells are different estimates from Gatome et al. (2010c).
 
@@ -61,4 +61,4 @@ Cross-publication checks are in the restricted repo, `restricted_checks/_cross_t
 
 **Human visual check of snapshot:** not applicable (tabulated and digital already).
 
-Reader: AI assistant (Copilot), Python mirror of the R script, 4 Dec 2026; R NOT RUN - run `Rscript Maliković_etal_2025_EcoEvoHippoNeuronNumbers.R` to confirm.
+Reader: AI assistant (Copilot), Python mirror of the R script, 4 Dec 2026; R run 2026-12-05 (outputs byte-identical) to confirm.

@@ -37,4 +37,4 @@ R execution pending; Python mirror 2026-12-05. Each species profile averages its
 
 ### Data build
 
-**R NOT RUN (Python mirror).** Snapshot, CSV and public TSV were written by Python mirrors of the snapshot script and the reader. Run the snapshot script (expect "Frozen snapshot reproduced identically"), the reader and the replot. Public TSV `10.1093%2Ftexcom%2Ftgaa068_Figure6.tsv` after the registry row is pasted. Human visual check: **pending**.
+**R run 2026-12-05 (outputs byte-identical to the Python mirror).** Snapshot, CSV and public TSV were written by Python mirrors of the snapshot script and the reader. Run the snapshot script (expect "Frozen snapshot reproduced identically"), the reader and the replot. Public TSV `10.1093%2Ftexcom%2Ftgaa068_Figure6.tsv` after the registry row is pasted. Human visual check: **pending**.

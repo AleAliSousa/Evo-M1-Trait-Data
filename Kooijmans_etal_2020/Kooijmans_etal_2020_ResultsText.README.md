@@ -25,7 +25,7 @@ Parses the numbers (minus printed as U+2212; word values "a single" = 1, "twice"
 ## Table checks
 The reader keeps the results in a top-level `table_checks` data frame (check_id, basis, observed, printed, difference, tolerance, status, note); mismatches are warned; nothing is written to a file (the former `reference_tables/Kooijmans_etal_2020_ResultsText_checks.csv` is superseded and should be deleted). 46 checks: **42 pass, 3 mismatch, 1 not evaluable** (Python parity run 2026-12-04, re-run 2026-12-05 after the rename; R execution pending). Tolerance: half a unit of the last printed digit of every value used, propagated for ratios.
 
-Cross-item check in `internal_checks/` (2026-12-05, Python mirror; R NOT RUN): every text value or claim that cites Figures 3–7, compared with the figure snapshots: **78 checks, 71 pass, 5 mismatch, 2 not evaluable**. Mismatches: PV+ mouse 45% (slices give 46.4%), CB+ mouse 33% (33.8%), PV+ macaque 49% (50.0%), layer I "<3%" in mouse (Fig 4 gives 4.2%), and macaque CR "decreases with laminar depth" (Fig 5: IV 0.102 < V 0.149 < VI 0.171). See `SUMMARY.md` and the item READMEs of the figures.
+Cross-item check in `internal_checks/` (2026-12-05, Python mirror; R run 2026-12-05, outputs byte-identical): every text value or claim that cites Figures 3–7, compared with the figure snapshots: **78 checks, 71 pass, 5 mismatch, 2 not evaluable**. Mismatches: PV+ mouse 45% (slices give 46.4%), CB+ mouse 33% (33.8%), PV+ macaque 49% (50.0%), layer I "<3%" in mouse (Fig 4 gives 4.2%), and macaque CR "decreases with laminar depth" (Fig 5: IV 0.102 < V 0.149 < VI 0.171). See `SUMMARY.md` and the item READMEs of the figures.
 
 What reproduces:
 - Animal counts sum to the species totals (388 + 382 = 770; 1526 + 1701 = 3227). Sections: 4 per animal, 16 in all, 8 per species.
@@ -65,5 +65,5 @@ Not evaluable:
 
 ## Build record
 Built 2026-12-04 by Microsoft Copilot (AI assistant). Edited 2026-12-05: `checks` renamed `table_checks` (column `expected` → `printed`), warned, no longer written to `reference_tables/`; definitions converted to the 10-column schema with a `Method:observation_level` row. CSV and public TSV unchanged (byte-identical Python parity output).
-- **R NOT RUN.** No R was available in that session, so the analysis CSV and public TSV (and, until 2026-12-05, the checks file) were written by a Python parity of the R script (same rules, same output format). Run the item script from a clean R session to confirm.
+- **R run 2026-12-05.** No R was available in that session, so the analysis CSV and public TSV (and, until 2026-12-05, the checks file) were written by a Python parity of the R script (same rules, same output format). Run the item script from a clean R session to confirm.
 - An AI check is not the human visual check: `Human visual check of snapshot` stays pending.

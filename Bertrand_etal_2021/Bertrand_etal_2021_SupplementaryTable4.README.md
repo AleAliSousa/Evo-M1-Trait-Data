@@ -32,7 +32,7 @@ The caption names the specimen whose cranial length gave the body mass for each 
 ## Table checks
 **In the reader** (`table_checks`): none. The table prints no totals and its caption is not in the snapshot, so every check needs something printed elsewhere in the paper (the Abstract and Methods, the caption, the SI reference list or Supplementary Table 5).
 
-**Cross-item check in `internal_checks/Bertrand_etal_2021_SupplementaryTable4_internal_check.R`** (writes `Bertrand_etal_2021_SupplementaryTable4_internal_check.csv`): Supplementary Table 4 against the Abstract and Methods (p. 11), its caption (SI p. 10), the SI reference list (SI p. 13) and the Supplementary Table 5 snapshot; 23 of 23 pass. R NOT RUN (Python mirror, 2026-12-05).
+**Cross-item check in `internal_checks/Bertrand_etal_2021_SupplementaryTable4_internal_check.R`** (writes `Bertrand_etal_2021_SupplementaryTable4_internal_check.csv`): Supplementary Table 4 against the Abstract and Methods (p. 11), its caption (SI p. 10), the SI reference list (SI p. 13) and the Supplementary Table 5 snapshot; 23 of 23 pass. R run 2026-12-05 (outputs byte-identical to the Python mirror).
 - **Methods (p. 11):**
   - 38 taxa, 13 Extinct and 25 Extant. The extinct rows are the 13 fossil species named in the Methods.
   - 42 specimens, 12 of them ischyromyids. The Methods N values match: *Rapamys* 2, *Ischyromys* 3, *Protosciurus* 2.
@@ -56,4 +56,4 @@ The caption names the specimen whose cranial length gave the body mass for each 
   - Fossil categories come from postcranial and semicircular-canal evidence.
   - Extant categories come from natural-history sources (refs 8–16).
   - "Terrestrial" means semi-fossorial in the sense of Samuels & Van Valkenburgh (Methods p. 11).
-- **R NOT RUN** (Python parity, `parity.py`). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

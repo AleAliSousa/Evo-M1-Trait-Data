@@ -40,10 +40,10 @@ Digitised letters compared with values stated in the text (observed = digitised,
 - [ ] Mouse 91 kHz: the text says A and B responded at 58 dB SPL; the letters read 56.2 dB (within the 2-dB tolerance, but low).
 - [ ] Cotton rat 8 kHz: only letters A and F are visible. The text's average of −6 dB SPL implies a third, hidden threshold near −8 dB.
 - [ ] Kangaroo rat: the text uses KR-C for the localization animal. Fig. 6 letters B and C are taken as KR-B and KR-C.
-- [ ] Run `internal_checks/Heffner_Masterton_1980_Figure1_internal_check.R` (R NOT RUN)
-- [ ] Run `internal_checks/Heffner_Masterton_1980_Figure2_internal_check.R` (R NOT RUN)
-- [ ] Run `internal_checks/Heffner_Masterton_1980_Figure3_internal_check.R` (R NOT RUN)
-- [ ] Run `internal_checks/Heffner_Masterton_1980_Figure6_internal_check.R` (R NOT RUN)
+- [x] Run `internal_checks/Heffner_Masterton_1980_Figure1_internal_check.R` (R run 2026-12-05)
+- [x] Run `internal_checks/Heffner_Masterton_1980_Figure2_internal_check.R` (R run 2026-12-05)
+- [x] Run `internal_checks/Heffner_Masterton_1980_Figure3_internal_check.R` (R run 2026-12-05)
+- [x] Run `internal_checks/Heffner_Masterton_1980_Figure6_internal_check.R` (R run 2026-12-05)
 
 ## Low-frequency limit note (2 Dec 2026)
 PDF p. 10 (printed p. 1593) defines low-frequency hearing at 60 dB SPL and gives 42 Hz for the kangaroo rat. Its abstract gives 50 Hz without the same criterion; do not substitute the abstract number for the 60-dB value. The related 1985 Table 1 reports 0.042 kHz and 52 kHz and marks the low limit as extrapolated. Both source contexts are kept in the Koay Figure 7 comparison. Fig. 6 here shows the 50-Hz threshold (55 dB SPL). The 42-Hz figure is an extrapolation below the tested range.

@@ -19,12 +19,12 @@ The analysis table is long: one row per printed mean, 115 rows (89 layer rows, 1
 | `internal_checks/Piguet_etal_2018_Table2_internal_check.csv` | Cross-item check results, one row per check |
 
 ## Table checks
-**In the reader** (`table_checks`, not written to a file; Python parity, 4 Dec 2026, R NOT RUN): 116 of 116 pass.
+**In the reader** (`table_checks`, not written to a file; Python parity, 4 Dec 2026; R run 2026-12-05): 116 of 116 pass.
 - Layers add up to the printed Total in all 16 blocks (volume and neuron number), within half a unit of the last printed digit per summed value. The largest differences are 1 neuron and 0.01 mm³.
 - All 72 printed percentages equal 100 × layer / Total within 0.2 points (tolerance 0.25), and each of the 16 % columns adds up to 100 (±0.1; tolerance 0.05 per summed %).
 - The "All subdivisions" block equals the sum of the seven subdivisions in all 12 rows, with Eo's V-VI counted under V as the printed row does.
 
-**Cross-item check in `internal_checks/Piguet_etal_2018_Table2_internal_check.R`** (writes `Piguet_etal_2018_Table2_internal_check.csv`): Table 2 against the Results text (pp. 2126–2127) and the monkey values of Tables 3–4; 60 of 62 pass. R NOT RUN (Python mirror, 2026-12-05).
+**Cross-item check in `internal_checks/Piguet_etal_2018_Table2_internal_check.R`** (writes `Piguet_etal_2018_Table2_internal_check.csv`): Table 2 against the Results text (pp. 2126–2127) and the monkey values of Tables 3–4; 60 of 62 pass. R run 2026-12-05 (outputs byte-identical to the Python mirror).
 - **Tables 3–4 (9 of 9 pass):** the monkey values the paper repeats there (layers II, III, V+VI and total, with SDs, and the two ratios 1.50 and 3.24) match this table.
 - **Results text (51 of 53 pass):** subdivision shares of volume and neurons, the layer II and III shares, layer I and III volume shares, and the superficial/deep and III/II ratios all match.
   - **Two mismatches, kept as printed:** the text says there are "between 2 and 2.5 times" more layer III than layer II neurons in the remaining subdivisions. From the printed means the ratio is 2.59 in Ec and 1.91 in Ecl; Elr (2.20) and Elc (2.19) fall inside. The text may describe per-animal ratios (Figure 5b), which this table cannot reproduce.
@@ -38,4 +38,4 @@ The analysis table is long: one row per printed mean, 115 rows (89 layer rows, 1
 - **Source:** the Wiley PDF in this folder (`Piguet-2018-Stereological analysis of the rhes.pdf`, added by the owner on 4 Dec 2026). The snapshot was transcribed from its text layer, and each cell was placed by its printed column position.
 - **Earlier reading:** the NIH author manuscript (PMC7304525) was read first. It differs from the journal table only in typography and slips: "1" for layer I, "Eel" for Ecl, hyphens for dashes, and a dash in Ec layer I's neuron % (blank in the journal).
 - **Not built here:** Table 1 (sampling parameters per subdivision and layer: sections, grids, counting frame, CE) and Tables 3–4 (rat and human values from other papers: secondary).
-- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

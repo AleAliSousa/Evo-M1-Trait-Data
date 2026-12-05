@@ -9,9 +9,9 @@
 ## home range printed for 56 species (Results), not found for 8 species besides humans (Methods), diet breadth
 ## 1-7 (Fig. 5 legend); the printed values are typed below as constants with their locus. Reads only; writes
 ## <item>_internal_check.csv here; never changes a value. Same columns as table_checks (sec. 7a).
-## Outputs of 2026-12-04 were written by a Python mirror of this script: R NOT RUN (Python parity).
+## Outputs of 2026-12-04 were written by a Python mirror of this script: R run 2026-12-05 (outputs byte-identical to the Python mirror).
 ## Outputs of 2026-12-05 (5 rows appended, earlier rows unchanged) were written by a Python mirror of this script
-## (R NOT RUN in Cowork).
+## (R run 2026-12-05: outputs byte-identical).
 
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)

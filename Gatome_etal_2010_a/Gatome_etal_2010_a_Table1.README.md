@@ -28,10 +28,10 @@ Table 1 (printed p. 387, PDF p. 13). For each of the two fruit bats it gives the
 - The mean of the two species matches 4 of the 5. Mismatch: polygonal stellate 8.9 vs ~8.
 - Pooled N matches 2 of the 5. Mismatches: ovoid stellate 37.46 vs ~38, polygonal stellate 7.49 vs ~8, other 31.07 vs ~29.
 - The abstract's basis is unclear, so use the table values.
-- R NOT RUN (Python mirror, 2026-12-05).
+- R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Notes
 - **Source version.** The source is the Springer PDF in this folder (`Gatome-2010-The entorhinal cortex of the Megac.pdf`, added by the owner on 3 Dec 2026). The values were first transcribed from the University of Zurich open postprint (ZORA eprint 34740). They were then checked against the typeset table the same day: all 48 numbers are identical. The only difference is the header, which reads "Mean area" in the published table and "Mean Area" in the postprint. The snapshot follows the published table. The PDF text layer shows µ as "l".
 - These are proportions of measured cells, not totals. Keep them as their own measure (candidate note). Table 2 has the total MEA layer II neuron numbers.
 - Sequence letter **_a**: published online 4 Feb 2010, before the Neuroscience rat/mouse paper (folder `Gatome_etal_2010`, which takes _b later). A third 2010 Gatome paper (Brain Behav Evol 76:116–127) would take _c. Owner decision, 3 Dec 2026.
-- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

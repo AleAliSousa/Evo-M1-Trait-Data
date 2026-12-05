@@ -38,10 +38,10 @@ Fig. 1, printed p. 1586 (PDF p. 3): one row per printed letter, i.e. one animal'
 | 60-dB high limit (kHz) | 49 | 48.66 | 2 | **pass** |
 | Freq of largest A-B difference (Hz) | 63 | 63.0 | 0.05 | **pass** |
 
-R NOT RUN (Python mirror, 2026-12-05).
+R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Status
-- **R NOT RUN.** The CSV, public TSV and replot PNG come from a Python parity of `Heffner_Masterton_1980_Figure1.R` / `_replot.R` (Cowork has no R). Run `Rscript Heffner_Masterton_1980/Heffner_Masterton_1980_Figure1.R` and `Rscript Heffner_Masterton_1980/Heffner_Masterton_1980_Figure1_replot.R`, then `_tools/file_list.R`.
+- **R run 2026-12-05.** The CSV, public TSV and replot PNG come from a Python parity of `Heffner_Masterton_1980_Figure1.R` / `_replot.R` (Cowork has no R). Run `Rscript Heffner_Masterton_1980/Heffner_Masterton_1980_Figure1.R` and `Rscript Heffner_Masterton_1980/Heffner_Masterton_1980_Figure1_replot.R`, then `_tools/file_list.R`.
 - The reader calls neither `format_figure_outputs()` nor the layout registry. It writes canonical column names directly. Add the item to `figure_matrix_layout.json` if the format check should cover it.
 - Species: the binomial is read from the figure title. Proposed `_keys/General/species_key.csv` rows are in `reference_tables/Heffner_Masterton_1980_species_key_proposed.csv`.
 - **Human visual check of the snapshot: pending.** Compare `reference_tables/Heffner_Masterton_1980_Figure1_digitisation_check.png` with the PDF page.

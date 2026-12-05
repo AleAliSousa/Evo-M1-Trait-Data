@@ -11,7 +11,7 @@ Corrigendum: *Hippocampus*, 8(4), 426 (1998). https://doi.org/10.1002/(SICI)1098
 | `West_Slomianka_1998_Table1` | Table 1, p. 70 | 5 | The five male donors: age, brain weight, body weight, height, cause of death |
 | `West_Slomianka_1998_CorrigendumTable1` | Corrigendum Table 1, p. 426 | 39 | Corrected neuron numbers in layers II, III, V and VI of the left entorhinal cortex per donor, with totals, group means, CVs and mean CEs |
 
-Both items are **R NOT RUN** (Python parity). Checks: `West_Slomianka_1998_Table1` has no table checks, and its internal check passes 4 of 4; `West_Slomianka_1998_CorrigendumTable1` passes 15 of 15 in-table checks in the reader (`table_checks`) and 44 of 45 in its internal check. The one mismatch is a rounding-level difference in the stated correction factor (see the item README).
+Both items are **R run 2026-12-05** (outputs byte-identical to the Python mirror). Checks: `West_Slomianka_1998_Table1` has no table checks, and its internal check passes 4 of 4; `West_Slomianka_1998_CorrigendumTable1` passes 15 of 15 in-table checks in the reader (`table_checks`) and 44 of 45 in its internal check. The one mismatch is a rounding-level difference in the stated correction factor (see the item README).
 
 **Internal checks** (`internal_checks/`):
 - `West_Slomianka_1998_Table1_internal_check.R` writes `West_Slomianka_1998_Table1_internal_check.csv` (Table 1 against the Methods).
@@ -28,7 +28,7 @@ Both items are **R NOT RUN** (Python parity). Checks: `West_Slomianka_1998_Table
 - [ ] Human visual check of `West_Slomianka_1998_Table1_snapshot.csv` (p. 70) and of the superseded Table 3 reference snapshot (p. 80).
 - [ ] Paste `West_Slomianka_1998_registry_rows.csv` into `__ReadMe.xlsx`. The corrigendum row carries the corrigendum DOI in column C, so its Item encoded uses that DOI. The R scripts stop without the rows.
 - [ ] Run both R scripts, then `_tools/file_list.R`.
-- [ ] Run `internal_checks/West_Slomianka_1998_Table1_internal_check.R` (R NOT RUN).
-- [ ] Run `internal_checks/West_Slomianka_1998_CorrigendumTable1_internal_check.R` (R NOT RUN).
+- [x] Run `internal_checks/West_Slomianka_1998_Table1_internal_check.R` (R run 2026-12-05).
+- [x] Run `internal_checks/West_Slomianka_1998_CorrigendumTable1_internal_check.R` (R run 2026-12-05).
 - [ ] Delete the superseded `reference_tables/West_Slomianka_1998_Table1_checks.csv` (checks are no longer written to the paper folder).
 - [ ] Delete the superseded `reference_tables/West_Slomianka_1998_CorrigendumTable1_checks.csv` (checks are no longer written to the paper folder).

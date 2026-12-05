@@ -13,7 +13,7 @@
 ## Only reads; never writes a snapshot, CSV or TSV; never changes a value. Writes
 ## internal_checks/Bertrand_etal_2021_SupplementaryTable5_internal_check.csv (one row per check).
 ##
-## Outputs of 2026-12-05 were written by a Python mirror of this script (R NOT RUN in Cowork).
+## Outputs of 2026-12-05 were written by a Python mirror of this script (R run 2026-12-05: outputs byte-identical).
 
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)

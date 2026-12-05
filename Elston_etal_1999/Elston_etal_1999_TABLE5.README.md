@@ -28,7 +28,7 @@ SEM = SD/√n per row and minimum ≤ mean ≤ maximum, as for TABLE 1. 32 pass,
 - **sem_BS10_ITc** — printed SEM vs printed SD / sqrt(printed n): printed 4.76, recomputed 4.752 (difference -0.008407; tolerance 0.00572). Kept as printed.
 Both mismatches are small (under 0.01 µm² beyond the rounding allowance) and may come from SDs rounded before printing.
 
-Cross-item checks that read this table's n (it has no internal check of its own): `internal_checks/Elston_etal_1999_TABLE1_internal_check.R` compares TABLE 1's n with this table's, row by row (16 pass, 1 mismatch: **n_CJ715_DM**, 22 vs 23), and `internal_checks/Elston_etal_1999_ResultsText_internal_check.R` compares the Results' “441 neurones” with this table's n sum (**included_vs_TABLE5_n_sum**: pass) (R NOT RUN; Python mirror 2026-12-05).
+Cross-item checks that read this table's n (it has no internal check of its own): `internal_checks/Elston_etal_1999_TABLE1_internal_check.R` compares TABLE 1's n with this table's, row by row (16 pass, 1 mismatch: **n_CJ715_DM**, 22 vs 23), and `internal_checks/Elston_etal_1999_ResultsText_internal_check.R` compares the Results' “441 neurones” with this table's n sum (**included_vs_TABLE5_n_sum**: pass) (R run 2026-12-05; outputs byte-identical to the Python mirror).
 
 ## Source issues kept as printed (owner review)
 - DM, case CJ715 has n = 23 here and n = 22 in TABLE 1; this table's n sum to 441, matching the Results (cross-item checks under Table checks).

@@ -32,11 +32,11 @@ The analysis CSV is long, with one row per printed value: 38 × 14 = 532 rows. C
 | `reference_tables/Bertrand_etal_2021_species_key_proposed.csv` | Proposed species-key rows (shared with Supplementary Table 4) |
 
 ## Table checks
-**In the reader** (`table_checks`, not written to a file; Python parity, 4 Dec 2026, R NOT RUN): 226 of 226 pass.
+**In the reader** (`table_checks`, not written to a file; Python parity, 4 Dec 2026; R run 2026-12-05): 226 of 226 pass.
 - **In-table percentages: 188 of 188 pass.** Each printed percentage equals component / total × 100 within rounding (half a unit of the printed last digit plus the relative rounding of the two printed inputs). That covers neocortex % (38 rows); petrosal lobule % of brain volume and of body mass (37 rows each; *Petinomys setosus* is printed NA); and olfactory bulb % of brain volume and of body mass (38 rows each). The "% body mass" columns are 100 × volume (cm³) / body mass (g).
 - **PEQ power law: 38 of 38 pass.** Every printed PEQ lies on one power law fitted to the printed rows, Ec = 0.4823 × BM^0.5303. The largest deviation is 0.0053, which is rounding (tolerance: PEQ and brain-volume rounding + 0.001).
 
-**Cross-item check in `internal_checks/Bertrand_etal_2021_SupplementaryTable5_internal_check.R`** (writes `Bertrand_etal_2021_SupplementaryTable5_internal_check.csv`): Supplementary Table 5 against Supplementary Table 1 (SI p. 7), article Table 1 (p. 4), the Methods PEQ equation (p. 12), sample statements (Abstract, Methods p. 11, Fig. 2–3 legends, SI code), the Status of the Supplementary Table 4 snapshot, and statements of the Results and Discussion; 51 of 53 pass. R NOT RUN (Python mirror, 2026-12-05).
+**Cross-item check in `internal_checks/Bertrand_etal_2021_SupplementaryTable5_internal_check.R`** (writes `Bertrand_etal_2021_SupplementaryTable5_internal_check.csv`): Supplementary Table 5 against Supplementary Table 1 (SI p. 7), article Table 1 (p. 4), the Methods PEQ equation (p. 12), sample statements (Abstract, Methods p. 11, Fig. 2–3 legends, SI code), the Status of the Supplementary Table 4 snapshot, and statements of the Results and Discussion; 51 of 53 pass. R run 2026-12-05 (outputs byte-identical to the Python mirror).
 - **Supplementary Table 1: 26 of 26 pass.** All Type I sums of squares of the six non-phylogenetic models (1.EB, 1.PB, 2.PE, 2.NE, 1.OB, 2.OE) were recomputed from the transcribed values as log10. They match the printed values, all to within 0.0005. This tests every body mass, volume, surface and locomotion cell.
 - **Article Table 1: 4 of 4 pass.** The Fisher–Pitman χ² by locomotion was recomputed from the printed columns. Neocortex % gives 19.879, petrosal lobule % 17.39 and olfactory bulb % 11.424, the same as printed. PEQ gives 17.43 against 17.166 printed. That gap is within what the 2-decimal rounding of PEQ allows (simulated central 99% range ±0.41).
 - **Sample statements: 16 of 16 pass.** These come from the Methods, the figure legends and the SI code:
@@ -72,4 +72,4 @@ The analysis CSV is long, with one row per printed value: 38 × 14 = 532 rows. C
   - *Callosciurus* sp. is a genus-level record.
   - The 13 fossil species are not in the species key. Proposed rows are flagged FOSSIL with their Supplementary Table 6 age bin, and ncbi_taxid is left blank.
 - **Independent data file.** The authors' GitHub repository (https://github.com/Bertrand-Ornella/Brain-evolution-Sciuroidea) holds `squirrels_PEQ_res.csv`, the analysis input: 38 taxa, likely unrounded. It could not be fetched here, so it was not compared.
-- **R NOT RUN** (Python parity, `parity.py`). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

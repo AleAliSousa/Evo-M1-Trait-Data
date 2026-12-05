@@ -26,7 +26,7 @@ The five ecological factors the paper tested against hippocampal neuron numbers:
 
 Definitions: `reference_tables/Maliković_etal_2025_EcoEvoHippoEcologicalFactors_definitions.csv` (24 columns + 7 `Method:` rows). References: `reference_tables/Maliković_etal_2025_EcoEvoHippoEcologicalFactors_references.csv` (the 53 numbered works, verbatim, with the species that cite each; join `ref_keys` on `ref_key`).
 
-**R NOT RUN (Python parity).** The CSV and TSV of 4 Dec 2026 were written by a Python mirror of the script (openpyxl for the colours). Run the R script once to confirm.
+**R run 2026-12-05 (outputs byte-identical to the Python mirror).** The CSV and TSV of 4 Dec 2026 were written by a Python mirror of the script (openpyxl for the colours). Run the R script once to confirm.
 
 **Cleaning.** Printed column names and values kept (units in the definitions); `TrophicLevel_label` spells out the category; `in_56_species_set` marks the 56 species; column `Reference` is kept as printed (`reference_as_printed`) and split into `ref_keys` ("1; 2; 3; 4") and `reference_note` (text printed in parentheses, e.g. "data canis_lupus", "aka Tatera brantsii", "home range of C. russola").
 
@@ -45,10 +45,10 @@ Reader and internal check edited 2026-12-05 (the checks against the article text
 - The 65 species of this workbook are exactly the analysed species of the neuron-number workbook, with the same order and family (133 of 133).
 - **Against the article text (5 checks, all pass; moved from the reader and appended after the 133 rows, which are unchanged):** 65 species, 11 orders (Abstract); HomeRange printed for 56 species (the "56 data", Results); blank home ranges for 8 species besides humans ("could not be found for eight species", Methods; humans are the ninth); DietBreadth printed 1-7, as the Fig. 5 legend says. Exact (tolerance 0); the printed values are typed in the script as constants with their locus.
 
-R NOT RUN (Python mirror, 2026-12-05).
+R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 Cross-publication check in the restricted repo, `restricted_checks/_cross_table/Maliković_etal_2025_EcoEvoHippoEcologicalFactors_vs_Jones_etal_2009/` (run 4 Dec 2026): of 325 values, 313 behave as their colour says against PanTHERIA. 5 unmarked values differ from PanTHERIA (home ranges of *Apodemus flavicollis*, *A. sylvaticus*, *Canis aureus* and the house mouse; habitat breadth of *Meles meles*), and 7 values marked as supplemented equal PanTHERIA (the dog rows carry wolf values, as the workbook notes; 3 values of *Myotis daubentonii*).
 
 **Human visual check of snapshot:** not applicable (tabulated and digital already).
 
-Reader: AI assistant (Copilot), Python mirror of the R script, 4 Dec 2026; R NOT RUN - run `Rscript Maliković_etal_2025_EcoEvoHippoEcologicalFactors.R` to confirm.
+Reader: AI assistant (Copilot), Python mirror of the R script, 4 Dec 2026; R run 2026-12-05 (outputs byte-identical) to confirm.

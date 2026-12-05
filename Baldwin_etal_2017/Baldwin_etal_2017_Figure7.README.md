@@ -18,7 +18,7 @@ Fig. 7B–E, PDF p. 8: one snapshot row per penetration site per panel (86 sites
 | `../tsv/10.1093_cercor_bhv329_Figure7.tsv` | Public TSV, saved locally under a safe name (no `%2F`); publish as `__Public/comparative-data/10.1093%2Fcercor%2Fbhv329_Figure7.tsv` |
 | `Baldwin_etal_2017_Figure7_replot.R` / `_replot.png` | Visual check: every panel redrawn in mm from the analysis CSV (pie glyph = striped tile, X = no movement, black discs at digitised diameter) |
 | `reference_tables/Baldwin_etal_2017_Figure7_calibration.csv` | Scale-bar calibration (px per 2 mm), panel registrations (affine, residuals) |
-| `reference_tables/Baldwin_etal_2017_Figure7_definitions.csv` | Column definitions (analysis CSV, snapshot-only columns, count checks) |
+| `reference_tables/Baldwin_etal_2017_Figure7_definitions.csv` | Column definitions (analysis CSV, snapshot-only columns) |
 | `reference_tables/Baldwin_etal_2017_Figure7_digitisation_check.png` | Source panels with every site outlined and numbered (panel_site_id), colour-coded by how found, for human sign-off |
 | `internal_checks/Baldwin_etal_2017_Figure7_internal_check.R` | Cross-item check: figure counts vs Tables 2 and 3 (reads their snapshots) |
 | `internal_checks/Baldwin_etal_2017_Figure7_internal_check.csv` | Its result, one row per check |
@@ -105,7 +105,7 @@ Ratio-class tallies (no table equivalent; reported only, `not_evaluable`):
 | C | striped tiles both multijoint and multibody-part | 4 | 4 | 0 | pass | Table 3 multibody-part + multijoint |
 
 - Site total 86 vs 84 tested (Tables 2 and 3): dots match exactly (7B 40 = Table 2 ST; 7C 58 = Tables 2 and 3). The two extra sites are Xs: 7B/7C have 45/27 clear Xs plus one probable X hidden under a border line (site 14-89_S80). Without that probable X the total is 85 (see Limitations).
-- R NOT RUN (Python mirror, 2026-12-05).
+- R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Limitations
 - **Site total 86 vs 84 tested** (Tables 2 and 3) in all four panels. Dots match exactly (7B 40 = Table 2 ST; 7C 58 = Tables 2 and 3). The two extra sites are Xs: 7B/7C have 45/27 clear Xs plus one probable X hidden under a border line (7B_80/7C_80, site 14-89_S80, marker `unclear`). Without that probable X the total is 85. Not balanced.
@@ -119,7 +119,7 @@ Ratio-class tallies (no table equivalent; reported only, `not_evaluable`):
 - Positions are penetration-site marks on a flattened-cortex drawing; mm are map distances at the printed scale.
 
 ## Status
-- **R NOT RUN (Python parity).** `Baldwin_etal_2017_Figure7.csv`, the TSV and `Baldwin_etal_2017_Figure7_replot.png` were written by `python_parity/parity_reader.py` and `python_parity/parity_replot.py`, which mirror `Baldwin_etal_2017_Figure7.R` and `Baldwin_etal_2017_Figure7_replot.R` (Cowork has no R). Run `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure7.R` and `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure7_replot.R` in the repository, then `_tools/file_list.R`.
+- **R run 2026-12-05 (outputs byte-identical to the Python mirror).** `Baldwin_etal_2017_Figure7.csv`, the TSV and `Baldwin_etal_2017_Figure7_replot.png` were written by `python_parity/parity_reader.py` and `python_parity/parity_replot.py`, which mirror `Baldwin_etal_2017_Figure7.R` and `Baldwin_etal_2017_Figure7_replot.R` (Cowork has no R). Run `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure7.R` and `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure7_replot.R` in the repository, then `_tools/file_list.R`.
 - The reader needs `__ReadMe.xlsx` (or `__ReadMeAddON.xlsx`) to list `Baldwin_etal_2017_Figure7` with Item encoded `10.1093%2Fcercor%2Fbhv329_Figure7`; it refuses to write a TSV otherwise. Species comes from `_keys/General/species_key.csv` (variant 'tree shrews'), as in the Table 2 reader.
 - The replot was inspected against the source panels (positions, colours, stripes, B/R, ratio and circle sizes agree).
 - **Human visual check of snapshot: pending.** Compare `reference_tables/Baldwin_etal_2017_Figure7_digitisation_check.png` with PDF p. 8; start with the `unclear` rows and the manual additions.

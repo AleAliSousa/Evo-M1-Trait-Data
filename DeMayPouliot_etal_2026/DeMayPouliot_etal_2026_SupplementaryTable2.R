@@ -27,7 +27,7 @@
 ##
 ## Outputs of 2026-12-04 were first written by a Python mirror of this script. R run 2026-12-04 on the owner's Mac:
 ##   CSV and public TSV byte-identical to the mirror's; table checks 105 pass, 3 mismatch (now 103 pass, 3 mismatch:
-##   the two Abstract checks moved to internal_checks/ on 2026-12-05, R NOT RUN since); validation 8 pass,
+##   the two Abstract checks moved to internal_checks/ on 2026-12-05, R run 2026-12-05 (outputs byte-identical)); validation 8 pass,
 ##   errata check skipped (no errata file).
 
 options(scipen = 999)

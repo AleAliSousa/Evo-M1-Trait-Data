@@ -31,11 +31,11 @@ Rats have no area 19 values (it is not identified in rats), so those blank cells
 | `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.csv` | Cross-item check results, one row per check |
 
 ## Table checks
-**In the reader** (`table_checks`, not written to a file; Python parity, 4 Dec 2026, R NOT RUN): 68 of 68 pass.
+**In the reader** (`table_checks`, not written to a file; Python parity, 4 Dec 2026; R run 2026-12-05): 68 of 68 pass.
 - All 34 printed group Means equal the mean of the block's hemisphere values within 0.01. The largest difference is 0.006 (lab-rat A1 + AAF).
 - All 34 printed SEMs equal SD/√n of the same values within 0.005 plus rounding. The largest difference is 0.005.
 
-**Cross-item check in `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.R`** (writes `Campi_Krubitzer_2010_Table3_internal_check.csv`): Table 3 against the Methods (hemispheres and animals per group, p. 4493), Table 4 (df and F, p. 4499) and the Results text (pp. 4500–4507); 104 of 115 pass. R NOT RUN (Python mirror, 2026-12-05).
+**Cross-item check in `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.R`** (writes `Campi_Krubitzer_2010_Table3_internal_check.csv`): Table 3 against the Methods (hemispheres and animals per group, p. 4493), Table 4 (df and F, p. 4499) and the Results text (pp. 4500–4507); 104 of 115 pass. R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 **Sample sizes and Table 4 df: 21 of 21 pass.**
 - The hemisphere rows (12, 12, 9, 8) and distinct case numbers (6, 6, 5, 4) match the Methods.
@@ -88,4 +88,4 @@ None of these mismatches involves a Table 3 value: the table passes every in-tab
 - **Laboratory and wild-caught Norway rats are one species.** The `population` column keeps them apart. Do not pool them without a decision: they differ in S1 and A1 + AAF (Table 4).
 - **Squirrel area 17 may be underestimated.** The medial wall was not reflected (Methods).
 - **Figure 7** plots these group means (not built).
-- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

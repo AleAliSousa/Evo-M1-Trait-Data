@@ -27,11 +27,11 @@ The printed table runs across two pages: species, N, brain weight and the V1 blo
 - **Sample:** N sums to 27 individuals and there are 18 genera, as in the Methods (printed p. 177).
 - **Cross-table (informational):** Table 3 regressions (printed p. 184) were recomputed from these genus means (log₁₀, RMA; tolerance 0.02 for r and 0.05 for slopes). Total-neuron, CB, CR and PV slopes match the printed slopes (for example V1 total neurons on brain weight −0.29, V1 CR 1.39 vs 1.38). Correlations run 0.005–0.02 higher than printed, except V1 CB ovoid (0.817 vs 0.788 printed, just outside the tolerance) and V1 CB multipolar (below). The CB ovoid and CB multipolar slopes do **not** match: recomputed V1 1.52 and 2.82 vs printed 3.47 and 1.55, and V2 1.72 and 2.88 vs printed 2.97 and 1.74. The printed slopes look swapped between the two rows, and the V1 multipolar r (0.69 recomputed vs 0.358 printed) also differs.
 - The 6 mismatches: `T3_r V1 CB ovoid`, `T3_slope V1 CB ovoid`, `T3_r V1 CB multipolar`, `T3_slope V1 CB multipolar`, `T3_slope V2 CB ovoid` and `T3_slope V2 CB multipolar`. These are Table 3 issues. The Table 2 values pass every in-table check and are kept as printed.
-- R NOT RUN (Python mirror, 2026-12-05).
+- R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Notes
 - The snapshot was transcribed on 3 Dec 2026 from the text layer of the Karger publisher PDF (the copy on your academia.edu page). The PDF is now in this folder (`Sherwood-2007-Scaling of inhibitory interneuro.pdf`, added by the owner on 3 Dec 2026), and all 36 row blocks match its text layer.
 - "Saimiri sp." is the genus mean of one *S. boliviensis* and one *S. sciureus* (Table 1).
 - Sequence letter **_a**: published online 13 Nov 2006, before the J Comp Neurol handedness paper (folder `Sherwood_etal_2007`, which takes _b later). Owner decision, 3 Dec 2026.
 - Specimen overlap: several individuals probably also appear in other Sherwood/Hof datasets (for example the Sherwood 2004 M1 interneuron set). Check before pooling.
-- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

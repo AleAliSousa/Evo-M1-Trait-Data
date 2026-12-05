@@ -7,7 +7,7 @@ Butti, C., Janeway, C. M., Townshend, C., Wicinski, B. A., Reidenberg, J. S., Ri
 |---|---|---|---|
 | `Butti_etal_2015_Table1` | Table 1, pp. 3348–3349 | 360 | Golgi neuron morphology by species × region × neuron type (n, Vol, TDL, MSL, DSC, DSN, DSD, soma size, soma depth) |
 
-**R NOT RUN** (Python parity).
+**R run 2026-12-05** (outputs byte-identical to the Python mirror).
 
 ## Internal checks (`internal_checks/`)
 | File | Compares |
@@ -26,5 +26,5 @@ Figures (Sholl analyses, species comparisons) and the ANCOVA results.
 - [ ] Run the reader in R, then run `_tools/file_list.R`.
 - [ ] Register in `__ReadMe.xlsx` (`Butti_etal_2015_registry_rows.csv`; Item encoded = `10.1007%2Fs00429-014-0860-3_Table1`).
 - [ ] Add the species-key rows in `reference_tables/Butti_etal_2015_species_key_proposed.csv`.
-- [ ] Run `internal_checks/Butti_etal_2015_Table1_internal_check.R` (R NOT RUN)
+- [x] Run `internal_checks/Butti_etal_2015_Table1_internal_check.R` (R run 2026-12-05)
 - [ ] Delete the superseded `reference_tables/Butti_etal_2015_Table1_checks.csv` (checks are no longer written to the paper folder)

@@ -14,7 +14,7 @@ Kooijmans, R. N., Sierhuis, W., Self, M. W., & Roelfsema, P. R. (2020). A quanti
 | `Kooijmans_etal_2020_Figure6` | Figure 6 A–B, p. 8 (lines) | 288 × 27 | PV, CB and CR depth profiles (mouse 11, macaque 21 vertices), per species and per animal |
 | `Kooijmans_etal_2020_Figure7` | Figure 7, p. 10 (violins) | 39 × 25 | Mean soma diameter (µm) per CBP, species and layer, with the drawn violin extents |
 
-All six items are **R NOT RUN** (Python mirrors; no R in the build sessions). Figure items built 2026-12-05 by Microsoft Copilot (AI assistant): snapshot script + frozen constructed snapshot + reader + replot script per item, reference tables (source bitmap, pixel points, axis calibration, review overlay, provenance, 10-column definitions) in `reference_tables/`. Each item README gives the method, calibration, reading precision, omissions and table checks.
+All six items are **R run 2026-12-05** (outputs byte-identical to the Python mirrors). Figure items built 2026-12-05 by Microsoft Copilot (AI assistant): snapshot script + frozen constructed snapshot + reader + replot script per item, reference tables (source bitmap, pixel points, axis calibration, review overlay, provenance, 10-column definitions) in `reference_tables/`. Each item README gives the method, calibration, reading precision, omissions and table checks.
 
 Table checks (in each reader; printed, not written): ResultsText 42 pass / 3 mismatch / 1 not evaluable; Figure3 35 / 1 / 2; Figure4 43 / 0 / 12; Figure5 69 / 0 / 31; Figure6 57 / 7 / 32; Figure7 47 / 0 / 1.
 

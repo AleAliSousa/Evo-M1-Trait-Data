@@ -46,8 +46,8 @@ Regions are visual cortex (all three), anterior temporal (dolphin, humpback), mo
   - Cross-check against the NeuroMorpho snapshot (`Ascoli_etal_2007_database`; 209 neurons carry this DOI): every spiny count in Table 1 matches NeuroMorpho except humpback visual (25 vs 24).
   - The gap is aspiny interneurons. NeuroMorpho holds 3 for dolphin visual (Table 1 lists 1) and 16 for the humpback (Table 1 lists none).
   - So Table 1 appears to leave out 18 aspiny interneurons. Their measurements are only in NeuroMorpho.
-- R NOT RUN (Python mirror, 2026-12-05).
+- R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Notes
 - **Count each neuron once.** NeuroMorpho holds the same neurons one by one (join on `original_article_doi` = 10.1007/s00429-014-0860-3). Do not pool these summaries with those neurons. NeuroMorpho labels the minke motor block "frontal".
-- **R NOT RUN** (Python parity). The snapshot-writing step uses pdftools in R; the Python version used the same pattern on the same text layer. **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). The snapshot-writing step uses pdftools in R; the Python version used the same pattern on the same text layer. **Human visual check of the snapshot: pending.**

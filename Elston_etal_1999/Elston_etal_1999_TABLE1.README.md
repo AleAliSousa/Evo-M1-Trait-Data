@@ -25,7 +25,7 @@ Carries the case heading onto each area row, keeps every printed string, and con
 ## Table checks
 The table prints n, SD and SEM, so SEM = SD/√n is recomputed per row (tolerance: half a unit of the SEM's last decimal plus the SD's rounding/√n); also minimum ≤ mean ≤ maximum. 34 pass, 0 mismatch, 0 not evaluable (Python parity run 2026-12-03; R execution pending).
 
-Cross-item check in `internal_checks/Elston_etal_1999_TABLE1_internal_check.R` (writes `Elston_etal_1999_TABLE1_internal_check.csv`): the n of each case × area row against the n TABLE 5 prints for the same case and area (same cells), read from both snapshots; counts, no rounding allowed. 16 pass, 1 mismatch (R NOT RUN; Python mirror 2026-12-05).
+Cross-item check in `internal_checks/Elston_etal_1999_TABLE1_internal_check.R` (writes `Elston_etal_1999_TABLE1_internal_check.csv`): the n of each case × area row against the n TABLE 5 prints for the same case and area (same cells), read from both snapshots; counts, no rounding allowed. 16 pass, 1 mismatch (R run 2026-12-05; outputs byte-identical to the Python mirror).
 - **n_CJ715_DM** — TABLE 1 n = 22, TABLE 5 n = 23 (difference +1; tolerance 0). Kept as printed.
 
 ## Source issues kept as printed (owner review)

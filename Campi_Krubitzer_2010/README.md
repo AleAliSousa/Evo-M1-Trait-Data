@@ -17,7 +17,7 @@ Campi, K. L., & Krubitzer, L. (2010). Comparative studies of diurnal and nocturn
 
 The candidate note asked for Table 3, the "percentage of dorsolateral cortex occupied by areas 17, 18, 19, S1, S2, PV, A1+AAF and TA". The printed table also has TP and M1, and gives every hemisphere (case) as well as the group means, so the per-case values behind the means are in the same item. Table 2 is built as its own item because it holds the species-level brain and body weights.
 
-Both items are **R NOT RUN**: their CSVs, checks and public TSVs were written by a Python parity of the R scripts (`parity.py`).
+Both items are **R run 2026-12-05**: their CSVs, checks and public TSVs were written by a Python parity of the R scripts (`parity.py`).
 
 **Checks.**
 - Table 3: 68 of 68 in-table checks pass in the reader (`table_checks`); the internal check passes 104 of 115.
@@ -51,7 +51,7 @@ Both items are **R NOT RUN**: their CSVs, checks and public TSVs were written by
 - [ ] **Move the PDF.** Move `Campi-2010-Comparative studies.pdf` from the repo root into `Campi_Krubitzer_2010/`.
 - [ ] **Register the items.** Paste `Campi_Krubitzer_2010_registry_rows.csv` into `__ReadMe.xlsx` (Item encoded = `10.1002%2Fcne.22466_Table3` and `10.1002%2Fcne.22466_Table2`). The R scripts stop without it.
 - [ ] **Run the R scripts.** Run `Campi_Krubitzer_2010_Table3.R` and `Campi_Krubitzer_2010_Table2.R`, then `_tools/file_list.R`.
-- [ ] **Decide: the 06–134 LM, 19 (OT) "0.00".** It is read here as not measured (NA; a flagged correction in R). The printed mean (4.81), SEM (0.44) and Table 4 df (1,7) all leave it out. To keep 0 instead, add `corrections <- corrections[0, ]` after the `corrections` table in the R script and in `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.R`; the OT mean, SEM and df checks will then mismatch.
+- [x] **Decide: the 06–134 LM, 19 (OT) "0.00".** Decided 2026-12-05 (owner): keep the correction — it is read as not measured (NA; a flagged correction in R), with "0.00" preserved in `value_as_printed`. The printed mean (4.81), SEM (0.44) and Table 4 df (1,7) all leave it out; keeping 0 would make those checks mismatch.
 - [ ] **Decide: laboratory vs wild-caught Norway rats.** Both are *Rattus norvegicus*; the `population` column keeps them apart. Decide whether the compile pools them or keeps them as two populations. They differ in S1 and A1 + AAF size and in brain-to-body ratio.
 - [ ] **Measure term.** Keep "% of dorsolateral cortex" as its own term, as the candidate note asks.
   - It cannot be converted to mm², because the dorsolateral cortex area is not printed.
@@ -67,7 +67,7 @@ Both items are **R NOT RUN**: their CSVs, checks and public TSVs were written by
 
   Decide whether a note is wanted in the compiled trait definitions.
 - [ ] **Optional:** build the Results-text ratios (hemispheres-to-brain %, brain-to-body %, EQ; p. 4496) as `Campi_Krubitzer_2010_ResultsText`.
-- [ ] Run `internal_checks/Campi_Krubitzer_2010_Table2_internal_check.R` (R NOT RUN).
-- [ ] Run `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.R` (R NOT RUN).
+- [x] Run `internal_checks/Campi_Krubitzer_2010_Table2_internal_check.R` (R run 2026-12-05).
+- [x] Run `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.R` (R run 2026-12-05).
 - [ ] Delete the superseded `reference_tables/Campi_Krubitzer_2010_Table2_checks.csv` (checks are no longer written to the paper folder).
 - [ ] Delete the superseded `reference_tables/Campi_Krubitzer_2010_Table3_checks.csv` (checks are no longer written to the paper folder).

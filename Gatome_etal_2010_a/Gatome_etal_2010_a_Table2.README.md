@@ -21,9 +21,9 @@ Table 2 (printed p. 387, PDF p. 13) gives the optical-fractionator estimate of t
 
 **Cross-item check in `internal_checks/Gatome_etal_2010_a_Table2_internal_check.R` (writes `Gatome_etal_2010_a_Table2_internal_check.csv`):** 6 checks, 6 pass, 0 mismatch.
 - The Results text (printed p. 387) gives *E. helvum* a mean of 62,022 (SD 8469, CE 0.08) and *E. wahlbergi* 30,675 (SD 2470, CE 0.09). The four animals reproduce these (mean and SD within 1, mean CE within 0.005). *E. wahlbergi* SD computes as 2471, within rounding.
-- R NOT RUN (Python mirror, 2026-12-05).
+- R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Notes
 - The source is the Springer PDF in this folder. The values were first taken from the ZORA postprint, where the table is transposed (animals as columns). They are identical, and the snapshot was re-laid out on 3 Dec 2026 to match the published table.
 - Body and brain weights are only means in the Methods: *E. helvum* 267 g and 4.0 g, *E. wahlbergi* 82 g and 1.9 g. They are not built as an item.
-- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

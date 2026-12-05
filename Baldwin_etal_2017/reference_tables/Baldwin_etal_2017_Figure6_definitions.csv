@@ -64,4 +64,3 @@ ratio_tile_rgb / ratio_nearest_legend / ratio_legend_distance / ratio_flag,"Snap
 threshold_diameter_px / threshold_rung_diameter_px,"Snapshot: site circle diameter and diameter of the nearest legend rung (anchored ray fit, edge at grey 128)",px,Same method on legend and sites
 threshold_fit_rays_used / threshold_fit_centre_shift_px / threshold_flag,Snapshot: circle-fit diagnostics; flag when a neighbouring circle or line overlaps,mixed,
 x_ref_px / y_ref_px,Snapshot: site position mapped into the reference panel pixel frame (affine registration),px,
-count_checks: check / figure_value / table_value / difference / result,reference_tables/<Item>_count_checks.csv written by the reader: figure counts vs Table 2 / Table 3 values,counts,"result = match, DIFFERS or reported (no table value); differences are reported, never balanced"

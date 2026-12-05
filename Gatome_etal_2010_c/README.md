@@ -10,7 +10,7 @@ Gatome, C. W., Mwangi, D. K., Lipp, H.-P., & Amrein, I. (2010). Hippocampal neur
 | `Gatome_etal_2010_c_Table1` | Table 1, p. 118 | 4 | Animal groups: sex/n, body and brain weight, sections |
 | `Gatome_etal_2010_c_Table2` | Table 2, p. 119 | 12 | Dentate gyrus cell numbers (PCNA, BrdU, DCX, PSA-NCAM, pyknotic, granule cells), young vs adult |
 
-Both items are **R NOT RUN**: their outputs were written by a Python parity of the R scripts.
+Both items are **R run 2026-12-05**: their outputs were written by a Python parity of the R scripts.
 
 ## Internal checks (`internal_checks/`)
 | File | Compares |
@@ -27,7 +27,7 @@ Both items are **R NOT RUN**: their outputs were written by a Python parity of t
 - [ ] Run both readers in R, then run `_tools/file_list.R`.
 - [ ] Register the items in `__ReadMe.xlsx` (`Gatome_etal_2010_c_registry_rows.csv`; Item encoded = `10.1159%2F000320210_<Item number>`).
 - [ ] Add the species-key row in `reference_tables/Gatome_etal_2010_c_species_key_proposed.csv`.
-- [ ] Run `internal_checks/Gatome_etal_2010_c_Table1_internal_check.R` (R NOT RUN)
-- [ ] Run `internal_checks/Gatome_etal_2010_c_Table2_internal_check.R` (R NOT RUN)
+- [x] Run `internal_checks/Gatome_etal_2010_c_Table1_internal_check.R` (R run 2026-12-05)
+- [x] Run `internal_checks/Gatome_etal_2010_c_Table2_internal_check.R` (R run 2026-12-05)
 - [ ] Delete the superseded `reference_tables/Gatome_etal_2010_c_Table1_checks.csv` (checks are no longer written to the paper folder)
 - [ ] Delete the superseded `reference_tables/Gatome_etal_2010_c_Table2_checks.csv` (checks are no longer written to the paper folder)

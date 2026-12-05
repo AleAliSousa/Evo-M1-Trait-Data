@@ -28,9 +28,9 @@ The analysis table has 4 rows.
 **Cross-item check in `internal_checks/Gatome_etal_2010_c_Table1_internal_check.R` (writes `Gatome_etal_2010_c_Table1_internal_check.csv`):** 5 checks, 5 pass, 0 mismatch. It reads this snapshot and `Gatome_etal_2010_c_Table2_snapshot.csv`.
 - The groups sum to 17 animals, as in the Methods (printed p. 117).
 - The groups match the Table 2 n: 8 young and 9 adults for PCNA, and 7 + 7 in the footnote-¹ set used for DCX, granule cells and pyknotic cells.
-- R NOT RUN (Python mirror, 2026-12-05).
+- R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Notes
 - Adult² prints the two animals' cryosection counts ("12, 11"). Young² is a single animal, so it has no SD.
 - These bats were captured in Nairobi. The 2010a entorhinal paper (`Gatome_etal_2010_a`) also used Wahlberg's epauletted fruit bats from Nairobi (4 adult females). Neither paper says whether the animals overlap.
-- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

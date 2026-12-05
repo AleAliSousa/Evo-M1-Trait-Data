@@ -86,7 +86,7 @@ numeric_check <- function(id, basis, observed, printed, tolerance, note = "") {
       if (abs(observed - printed) <= tolerance + 1e-9) "pass" else "mismatch", note)
 }
 ordinal <- function(id, basis, margin, tol, note) {
-  if (is.na(margin)) return(add(id, basis, NA_real_, 1, tol, "not_evaluable", note))
+  if (length(margin) == 0L || is.na(margin)) return(add(id, basis, NA_real_, 1, tol, "not_evaluable", note))
   obs <- if (margin > tol) 1 else if (margin < -tol) 0 else NA_real_
   add(id, basis, obs, 1, tol, if (is.na(obs)) "not_evaluable" else if (obs == 1) "pass" else "mismatch",
       paste0(note, "; margin ", g4(margin)))
@@ -223,7 +223,7 @@ for (z in list(list("Mouse", c("II/III", "IV", "V"), "\"In mouse, coexpressing c
 for (z in list(list("Mouse", c("II/III", "V")), list("Macaque", c("II/III", "IV")))) {
   sp <- z[[1]]; pick <- z[[2]]
   tot <- lapply(stats::setNames(LAYERS, LAYERS), function(L) sum4(sp, L, c("PV", "CB", "CR", COEXP4)))
-  ts <- sapply(tot, function(q) q$s)
+  ts <- sapply(tot, function(q) unname(q$s))
   others <- LAYERS[!LAYERS %in% pick]
   lo <- pick[which.min(ts[pick])]; hi <- others[which.max(ts[others])]
   ordinal(sprintf("fig4_%s_total_highest_%s", tolower(sp), paste(gsub("/", "", pick), collapse = "_")),

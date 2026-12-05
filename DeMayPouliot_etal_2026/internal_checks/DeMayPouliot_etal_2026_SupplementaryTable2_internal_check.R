@@ -16,7 +16,7 @@
 ##   check CSV byte-identical to the mirror's; 77 pass, 1 mismatch.
 ## Edited 2026-12-05: the two Abstract checks (text_specimens, text_species) appended after the Figure 1 rows, so the
 ##   first 78 rows are unchanged. Outputs of 2026-12-05 (80 rows: 79 pass, 1 mismatch) were written by a Python mirror
-##   of this script (R NOT RUN in Cowork).
+##   of this script (R run 2026-12-05: outputs byte-identical).
 
 options(scipen = 999)
 .sp <- local({

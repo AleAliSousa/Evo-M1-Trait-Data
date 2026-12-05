@@ -43,11 +43,26 @@ root_dir <- local({
 readme_xlsx <- file.path(root_dir, "__ReadMe.xlsx")
 file_dir    <- file.path(root_dir, "__Public", "comparative-data")
 filelist_sheet <- "AUTO_Public_TSV_FileList"
+## Column L looks a K value up in AUTO_Public_TSV_FileList!$A$1:$A$<lookup_rows>.
+## The bound was 1000 until 4 Dec 2026; once the list passed 1000 names, every item
+## whose TSV sorted after row 1000 showed "notfound" in Excel although the TSV was
+## there (387 rows on 4 Dec 2026). Existing L formulas with any other bound are
+## re-pointed below, so raising this number and re-running is the whole fix.
+lookup_rows <- 5000L
 source(file.path(root_dir, "_helpers", "openxlsx_compat.R"))
 openxlsx_input <- openxlsx_compatible_copy(readme_xlsx)
 
 # ---- .tsv files in the folder -----------------------------------------------
 tsv_files <- list.files(file_dir, pattern = "\\.tsv$", ignore.case = TRUE)
+if (length(tsv_files) > lookup_rows) {
+  stop(length(tsv_files), " .tsv files in __Public/comparative-data, but column L looks up only ",
+       lookup_rows, " rows of ", filelist_sheet, ". Raise lookup_rows near the top of ",
+       "_tools/file_list.R and re-run.", call. = FALSE)
+}
+if (length(tsv_files) > 0.9 * lookup_rows) {
+  warning(length(tsv_files), " .tsv files: column L looks up ", lookup_rows,
+          " rows; raise lookup_rows in _tools/file_list.R soon.", call. = FALSE)
+}
 
 # ---- Catalogued names from Sheet1's "Item encoded" column -------------------
 # Read Sheet1 keeping the exact column positions (skipEmptyCols = FALSE), then
@@ -237,8 +252,8 @@ formula_family <- function(r) {
   ),
   sprintf('TRIM(_xlfn.TEXTJOIN("_",FALSE(),H%d,(%s)))', r, item_for_j),  # J: Item name
   sprintf('I%d & "_" & %s', r, item_for_k),   # K: Item encoded
-  sprintf("IFERROR(INDEX('%s'!$A$1:$A$1000,MATCH(TRUE(),EXACT(K%d,IFERROR(_xlfn.TEXTBEFORE('%s'!$A$1:$A$1000,\".tsv\"),\"\")),0)),\"notfound\")",
-          filelist_sheet, r, filelist_sheet)                                           # L: Public TSV match
+  sprintf("IFERROR(INDEX('%s'!$A$1:$A$%d,MATCH(TRUE(),EXACT(K%d,IFERROR(_xlfn.TEXTBEFORE('%s'!$A$1:$A$%d,\".tsv\"),\"\")),0)),\"notfound\")",
+          filelist_sheet, lookup_rows, r, filelist_sheet, lookup_rows)                 # L: Public TSV match
   )
 }
 normalize_formula <- function(x) {
@@ -394,6 +409,28 @@ for (r in populated_rows) {
     sheet_data <- wb$worksheets[[sheet1_index]]$sheet_data
     message("Distinguished Melchionna brain-shape publication in H", r, ".")
   }
+}
+# Column L: re-point lookups written with another row bound (e.g. the old
+# $A$1:$A$1000) to $A$1:$A$<lookup_rows>. Only formulas that are otherwise exactly
+# canonical are rewritten; any other difference still fails the audit below.
+migrated_l <- character()
+for (r in populated_rows) {
+  hit <- which(sheet_data$rows == r & sheet_data$cols == 12L)
+  if (!length(hit) || is.na(sheet_data$f[hit[1]])) next
+  actual <- formula_text(sheet_data$f[hit[1]])
+  if (!nzchar(actual)) next
+  expected <- formula_family(r)[8]
+  rebound <- gsub("\\$A\\$1:\\$A\\$[0-9]+", sprintf("$A$1:$A$%d", lookup_rows), actual)
+  if (!identical(normalize_formula(actual), normalize_formula(expected)) &&
+      identical(normalize_formula(rebound), normalize_formula(expected))) {
+    writeFormula(wb, sheet = "Sheet1", x = expected, startRow = r, startCol = 12L, array = TRUE)
+    migrated_l <- c(migrated_l, sprintf("L%d", r))
+  }
+}
+if (length(migrated_l)) {
+  sheet_data <- wb$worksheets[[sheet1_index]]$sheet_data
+  message("Re-pointed ", length(migrated_l), " column-L lookup(s) to ", filelist_sheet,
+          "!$A$1:$A$", lookup_rows, ".")
 }
 # Formula audit
 missing_formulas <- list()

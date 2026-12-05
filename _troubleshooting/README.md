@@ -40,6 +40,7 @@ Scripts for a problem sit beside its note.
 | OneDrive conflict copies, `<name>-<device>.<ext>`, beside the original | [onedrive_conflict_copies.md](onedrive_conflict_copies.md) | `remove_onedrive_conflict_copies.sh` | 1 Dec 2026 |
 | OneDrive asks "Remove files from all locations?" | [onedrive_mass_delete_prompt.md](onedrive_mass_delete_prompt.md) | — | 1 Dec 2026 |
 | Excel's recovery warning, workbooks R cannot read, workbooks Git calls modified | [broken_xlsx_files.md](broken_xlsx_files.md) | `check_xlsx_structure.py`, `compare_xlsx_content.py` | 1 Dec 2026 |
+| `__ReadMe.xlsx` column L says `notfound` although the TSV exists | [registry_public_tsv_notfound.md](registry_public_tsv_notfound.md) | `check_public_tsv_matches.py` | 4 Dec 2026 |
 
 ## Related records elsewhere
 

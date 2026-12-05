@@ -22,10 +22,10 @@ Table 5, printed p. 189 (PDF p. 14). Mean soma volume (µm³) of calretinin (CR)
 **Cross-item check in `internal_checks/Sherwood_etal_2007_a_Table5_internal_check.R` (writes `Sherwood_etal_2007_a_Table5_internal_check.csv`):** 5 checks, 5 pass, 0 mismatch.
 - 12 individuals and 4 in each group, as in the Methods (printed p. 179).
 - Paired t-tests from these values reproduce the Results (p. 188): PV V1 vs V2 gives t₁₁ = −3.79 (printed −3.80), and CR gives t₁₁ = −0.61, p = 0.55 (printed −0.61, p = 0.56). Tolerance 0.02 for t and 0.015 for p.
-- R NOT RUN (Python mirror, 2026-12-05).
+- R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Notes
 - Checked on 3 Dec 2026 against the PDF now in this folder: all 12 rows match its text layer.
 - In the PDF the table sits beside body text, so text-layer lines mix table rows and prose. The transcription was checked with the paired-t reproduction above.
 - The Saimiri individual here is *S. boliviensis*.
-- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

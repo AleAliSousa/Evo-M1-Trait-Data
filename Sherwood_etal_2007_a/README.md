@@ -10,7 +10,7 @@ Sherwood, C. C., Raghanti, M. A., Stimpson, C. D., Bonar, C. J., de Sousa, A. A.
 | `Sherwood_etal_2007_a_Table2` | Table 2, pp. 184–185 | 216 | Genus-mean layer II/III densities in V1 and V2: total neurons, CB (ovoid, multipolar), CR, PV; N; brain weight |
 | `Sherwood_etal_2007_a_Table5` | Table 5, p. 189 | 48 | CR and PV soma volumes in V1 and V2, one individual per species |
 
-Both items are **R NOT RUN**: their CSVs, checks and public TSVs were written by a Python parity of the R scripts.
+Both items are **R run 2026-12-05**: their CSVs, checks and public TSVs were written by a Python parity of the R scripts.
 
 ## Internal checks (`internal_checks/`)
 | File | Compares |
@@ -31,7 +31,7 @@ Both items are **R NOT RUN**: their CSVs, checks and public TSVs were written by
 - [ ] Register the items in `__ReadMe.xlsx` (rows in `Sherwood_etal_2007_a_registry_rows.csv`; Item encoded = `10.1159%2F000096986_<Item number>`).
 - [ ] Add the species-key rows in `reference_tables/Sherwood_etal_2007_a_species_key_proposed.csv`.
 - [ ] Specimen overlap with other Sherwood/Hof interneuron datasets: check before pooling.
-- [ ] Run `internal_checks/Sherwood_etal_2007_a_Table2_internal_check.R` (R NOT RUN)
-- [ ] Run `internal_checks/Sherwood_etal_2007_a_Table5_internal_check.R` (R NOT RUN)
+- [x] Run `internal_checks/Sherwood_etal_2007_a_Table2_internal_check.R` (R run 2026-12-05)
+- [x] Run `internal_checks/Sherwood_etal_2007_a_Table5_internal_check.R` (R run 2026-12-05)
 - [ ] Delete the superseded `reference_tables/Sherwood_etal_2007_a_Table2_checks.csv` (checks are no longer written to the paper folder)
 - [ ] Delete the superseded `reference_tables/Sherwood_etal_2007_a_Table5_checks.csv` (checks are no longer written to the paper folder)

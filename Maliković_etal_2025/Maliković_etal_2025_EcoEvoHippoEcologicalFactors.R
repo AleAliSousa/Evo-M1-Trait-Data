@@ -190,27 +190,19 @@ i <- which(!is.na(fd$HomeRange))
 add_check(paste0("home_range_plus_estimate_", fd$species_as_published[i]),
           paste0("HomeRange_plus_estimate = HomeRange where HomeRange is printed, ", fd$species_as_published[i]),
           fd$HomeRange_plus_estimate[i], fd$HomeRange[i], 0, fd$HomeRange_plus_estimate[i] == fd$HomeRange[i])
-## 3c. The article's species sets.
-add_check("text_species_65", "species rows vs '65 species' ('65 data'; Results, Methods)", nrow(fd), 65, 0, nrow(fd) == 65L)
-add_check("text_orders_11", "orders vs '11 orders' (Abstract)", length(unique(fd$order)), 11, 0, length(unique(fd$order)) == 11L)
-add_check("text_species_56", "species with HomeRange printed vs 'available for 56 species' ('56 data'; Results)",
-          sum(fd$in_56_species_set), 56, 0, sum(fd$in_56_species_set) == 56L)
+## 3c. Home-range estimates: the blank HomeRange cells are the cells coloured as estimates, and no other column carries
+##     that colour. (The checks against the article text, formerly in 3c-3d, are in internal_checks/ since 2026-12-05.)
 est <- fd$HomeRange_plus_estimate_status == "estimated_from_distance_data"
 add_check("estimates_fill_blank_home_ranges", "rows whose HomeRange is blank vs rows whose HomeRange_plus_estimate is coloured as an estimate",
           sum(is.na(fd$HomeRange) & est %in% TRUE), sum(is.na(fd$HomeRange)), 0,
           identical(is.na(fd$HomeRange), est %in% TRUE))
-nh <- sum(is.na(fd$HomeRange) & fd$species_as_published != "homo_sapiens")
-add_check("text_eight_species_estimated", "species other than humans with an estimated home range vs 'could not be found for eight species' (Methods)",
-          nh, 8, 0, nh == 8L, "humans are the ninth species of the 65 data (Methods: any human value is an estimate)")
 other_est <- sum(vapply(setdiff(factors, "HomeRange_plus_estimate"), function(f) sum(fd[[paste0(f, "_status")]] == "estimated_from_distance_data", na.rm = TRUE), 0))
 add_check("estimate_colour_only_home_range", "cells outside HomeRange_plus_estimate coloured as a home-range estimate (expected none)",
           other_est, 0, 0, other_est == 0)
-## 3d. Value domains printed in 'read_me_references' and the article.
+## 3d. Value domains printed in 'read_me_references'.
 dbr <- fd$DietBreadth; hbr <- fd$HabitatBreadth; tl <- fd$TrophicLevel
 add_check("diet_breadth_1_to_8", "DietBreadth values that are whole numbers 1-8 ('max 8', read_me_references C7)",
           sum(dbr %in% 1:8), 65, 0, all(dbr %in% 1:8))
-add_check("text_diet_breadth_max_7", "largest DietBreadth vs 'across the range of diet breadth from 1 to 7' (Fig. 5 legend)",
-          max(dbr), 7, 0, max(dbr) == 7 && min(dbr) == 1)
 add_check("habitat_breadth_1_to_4", "HabitatBreadth values that are whole numbers 1-4 ('max 4', read_me_references C8)",
           sum(hbr %in% 1:4), 65, 0, all(hbr %in% 1:4))
 add_check("trophic_level_1_to_3", "TrophicLevel values in 1, 2, 3 (read_me_references C12)", sum(tl %in% 1:3), 65, 0, all(tl %in% 1:3))

@@ -24,12 +24,14 @@ Splits surface and receptive-field areas from their footnote numbers (`*_ref_key
 Three relations per row: sampled share = dendritic field area / surface area; sampling ratio = share / V1 share; RF ratio = RF area / V1 RF area (tolerances from the printed rounding). 15 pass, 0 mismatch, 0 not evaluable (Python parity run 2026-12-03; R execution pending).
 The first check passes only when the printed numbers are read as the sampled **fraction** × 10⁴ (V1: 0.0306 mm² / 204 mm² = 1.5 × 10⁻⁴). The heading says “×10⁻⁴ %”, which would be 100 times smaller. The column is kept as printed under the name `area_sampled_x1e-4_as_printed`, with this note in the definitions.
 
+Cross-item check in `internal_checks/Elston_etal_1999_TABLE6_internal_check.R` (writes `Elston_etal_1999_TABLE6_internal_check.csv`): each row's average dendritic field area against the unweighted mean of TABLE 1's case means for that area (× 10⁴ → × 10³ µm²), read from both snapshots; tolerance half a unit of this table's last digit plus half a unit of TABLE 1's. 5 pass, 0 mismatch (R NOT RUN; Python mirror 2026-12-05). V2 (TABLE 1 average 51.35) and DM (60.05) lie half a unit below the printed 51.4 and 60.1, within tolerance.
+
 ## Source issues kept as printed (owner review)
-- V2 average dendritic field area 51.4 here vs “51.1 × 10³” in the Results text (TABLE 1 V2 cases average 5.135 × 10⁴).
+- V2 average dendritic field area 51.4 here vs “51.1 × 10³” in the Results text (TABLE 1 V2 cases average 5.135 × 10⁴). Cross-item checks `dendritic_field_V2_vs_TABLE6` (`internal_checks/Elston_etal_1999_ResultsText_internal_check.R`; mismatch) and `avg_dendritic_field_V2_vs_TABLE1` (Table checks; pass).
 - Elston & Manger (2014) cite this paper for a marmoset V1 area of 341 mm²; this table prints 204 mm² (from Fritsches & Rosa 1996).
 
 ## Data role
-**Both.** Dendritic field areas are this study's (TABLE 1 areas averaged across cases: V1 30.6, MT 62.4, DM 60.1, DA 71.9 match). Surface areas and receptive-field areas are compiled from the four cited mapping studies (secondary); the derived columns combine the two.
+**Both.** Dendritic field areas are this study's (TABLE 1 areas averaged across cases: V1 30.6, MT 62.4, DM 60.1, DA 71.9 match; cross-item check under Table checks). Surface areas and receptive-field areas are compiled from the four cited mapping studies (secondary); the derived columns combine the two.
 
 ## Species
 The paper names the animal only as the marmoset (monkey); its own text prints no binomial. `species_as_published` = `marmoset monkey`. The same laboratory's marmoset papers cited here name *Callithrix jacchus* (Fritsches & Rosa 1996; Rosa & Elston 1998, in the reference list). The accepted name is proposed in `reference_tables/Elston_etal_1999_species_key_proposed.csv` for the owner to adopt; no central key was changed.

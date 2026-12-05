@@ -1,0 +1,4 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"50 Hz C","Threshold at 50 Hz (dB SPL)",54.3,55,-0.7,2,"pass","p. 1591: threshold at 50 Hz of 55 dB SPL"
+"62 kHz C","62 kHz heard at 70 dB SPL: C",69.9,70,-0.1,2,"pass","p. 1591: able to hear 62 kHz at 70 dB SPL"
+"62 kHz B","62 kHz heard at 70 dB SPL: B",69.8,70,-0.2,2,"pass","p. 1591: able to hear 62 kHz at 70 dB SPL"

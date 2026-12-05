@@ -35,7 +35,6 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen manual snapshot missing: re-transcribe Table 1 from the PDF in this folder (p. 387).", call. = FALSE)
@@ -78,10 +77,12 @@ final.dataframe <- cbind(record_id = sprintf("r%04d", seq_len(nrow(final.datafra
                          row_type = "data", final.dataframe, stringsAsFactors = FALSE)
 
 ## 4. CHECKS (keep printed values; flag, never balance) --------------------
+## Table checks only (build HOWTO sec. 7a); the Abstract '~%' comparison is in internal_checks/.
 ck <- list()
 add <- function(id, basis, obs, exp, tol) ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = obs, expected = exp, difference = round(obs - exp, 6),
-  tolerance = tol, status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), stringsAsFactors = FALSE)
+  check_id = id, basis = basis, observed = obs, printed = exp, difference = round(obs - exp, 6),
+  tolerance = tol, status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), note = "",
+  stringsAsFactors = FALSE)
 for (s in c("E. helvum", "E. wahlbergi")) {
   x <- final.dataframe[final.dataframe$species_as_published == s, ]
   ty <- x[x$row_role == "cell type", ]; tot <- x[x$row_role == "printed total", ]
@@ -94,24 +95,19 @@ for (s in c("E. helvum", "E. wahlbergi")) {
       round(sum(ty$n_cells_measured * ty$mean_profile_area_um2) / sum(ty$n_cells_measured), 2),
       tot$mean_profile_area_um2, 1)
 }
-## Abstract (informational): "ovoid ~38%, polygonal ~8%, pyramidal ~18%, oblique ~6%, other ~29%"
-ab <- c(38, 8, 18, 6, 29); ty <- final.dataframe[final.dataframe$row_role == "cell type", ]
-mean_prop <- tapply(ty$proportion_pct, factor(ty$cell_type_as_published, levels = types[1:5]), mean)
-pooled    <- tapply(ty$n_cells_measured, factor(ty$cell_type_as_published, levels = types[1:5]), sum) / sum(ty$n_cells_measured) * 100
-for (k in 1:5) {
-  add(paste("abstract_mean_of_species", types[k]), "mean of the two species' proportions vs abstract ~% (informational)", round(mean_prop[[k]], 2), ab[k], 0.5)
-  add(paste("abstract_pooled", types[k]), "pooled N proportion vs abstract ~% (informational)", round(pooled[[k]], 2), ab[k], 0.5)
+table_checks <- do.call(rbind, ck)
+if (exists("table_checks") && nrow(table_checks)) {
+  bad <- table_checks[table_checks$status != "pass", , drop = FALSE]
+  message("table_checks: ", sum(table_checks$status == "pass"), " pass, ",
+          sum(table_checks$status == "mismatch"), " mismatch, ",
+          sum(table_checks$status == "not_evaluable"), " not evaluable")
+  if (nrow(bad)) for (k in seq_len(nrow(bad)))
+    warning("Table check ", bad$check_id[k], ": printed ", bad$printed[k], ", observed ",
+            signif(bad$observed[k], 6), " (", bad$note[k], ")", call. = FALSE)
 }
-checks <- do.call(rbind, ck)
-core <- !grepl("^abstract", checks$check_id)
-if (any(checks$status[core] != "pass")) warning(sum(checks$status[core] != "pass"), " core checks mismatch; printed values kept.")
-cat("Core checks:", sum(checks$status[core] == "pass"), "pass /", sum(core), "; abstract cross-checks:",
-    sum(checks$status[!core] == "pass"), "pass /", sum(!core), "\n")
 
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

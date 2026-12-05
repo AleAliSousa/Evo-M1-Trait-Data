@@ -9,6 +9,11 @@ Butti, C., Janeway, C. M., Townshend, C., Wicinski, B. A., Reidenberg, J. S., Ri
 
 **R NOT RUN** (Python parity).
 
+## Internal checks (`internal_checks/`)
+| File | Compares |
+|---|---|
+| `internal_checks/Butti_etal_2015_Table1_internal_check.R` / `.csv` | Table 1 n sums vs the neurons traced per region and species (Methods) and the 210 neurons (Abstract, Methods) (12 checks: 4 pass, 8 mismatch) |
+
 ## Relation to NeuroMorpho
 `Ascoli_etal_2007_database` holds 209 tracings from this paper, one per neuron. Table 1 summarises 192 of them and leaves out 18 aspiny interneurons (see the item README). Use NeuroMorpho for neuron-level work, and count each neuron once.
 
@@ -21,3 +26,5 @@ Figures (Sholl analyses, species comparisons) and the ANCOVA results.
 - [ ] Run the reader in R, then run `_tools/file_list.R`.
 - [ ] Register in `__ReadMe.xlsx` (`Butti_etal_2015_registry_rows.csv`; Item encoded = `10.1007%2Fs00429-014-0860-3_Table1`).
 - [ ] Add the species-key rows in `reference_tables/Butti_etal_2015_species_key_proposed.csv`.
+- [ ] Run `internal_checks/Butti_etal_2015_Table1_internal_check.R` (R NOT RUN)
+- [ ] Delete the superseded `reference_tables/Butti_etal_2015_Table1_checks.csv` (checks are no longer written to the paper folder)

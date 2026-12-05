@@ -13,14 +13,15 @@ Fig. 6C–E, PDF p. 7: one snapshot row per penetration site per panel (43 sites
 | File | Role |
 |---|---|
 | `Baldwin_etal_2017_Figure6_snapshot.csv` | Frozen digitisation: 129 rows (site × panel), 52 columns; coordinates, marker, tile colours (stripe order), B/R, ratio/threshold class, how found, note |
-| `Baldwin_etal_2017_Figure6.R` | Reader: snapshot → `Baldwin_etal_2017_Figure6.csv` (long: one row per site × panel × movement category; 164 rows × 52 cols) + public TSV `10.1093%2Fcercor%2Fbhv329_Figure6.tsv` + `reference_tables/Baldwin_etal_2017_Figure6_count_checks.csv`; prints the Table 2/3 count checks |
+| `Baldwin_etal_2017_Figure6.R` | Reader: snapshot → `Baldwin_etal_2017_Figure6.csv` (long: one row per site × panel × movement category; 164 rows × 52 cols) + public TSV `10.1093%2Fcercor%2Fbhv329_Figure6.tsv`; panel-vs-panel count checks in `table_checks` |
 | `Baldwin_etal_2017_Figure6.csv` | Analysis CSV (Python parity output) |
 | `../tsv/10.1093_cercor_bhv329_Figure6.tsv` | Public TSV, saved locally under a safe name (no `%2F`); publish as `__Public/comparative-data/10.1093%2Fcercor%2Fbhv329_Figure6.tsv` |
 | `Baldwin_etal_2017_Figure6_replot.R` / `_replot.png` | Visual check: every panel redrawn in mm from the analysis CSV (pie glyph = striped tile, X = no movement, black discs at digitised diameter) |
 | `reference_tables/Baldwin_etal_2017_Figure6_calibration.csv` | Scale-bar calibration (px per 2 mm), panel registrations (affine, residuals) |
 | `reference_tables/Baldwin_etal_2017_Figure6_definitions.csv` | Column definitions (analysis CSV, snapshot-only columns, count checks) |
 | `reference_tables/Baldwin_etal_2017_Figure6_digitisation_check.png` | Source panels with every site outlined and numbered (panel_site_id), colour-coded by how found, for human sign-off |
-| `reference_tables/Baldwin_etal_2017_Figure6_count_checks.csv` | Figure counts vs Table 2/3 (written by the reader) |
+| `internal_checks/Baldwin_etal_2017_Figure6_internal_check.R` | Cross-item check: figure counts vs Tables 2 and 3 (reads their snapshots) |
+| `internal_checks/Baldwin_etal_2017_Figure6_internal_check.csv` | Its result, one row per check |
 | `reference_tables/Baldwin_etal_2017_legend_colours.csv` | Legend swatch RGB per category, ratio class and threshold rung (all four figures), plus observed tile-colour variants and their mapping |
 | `digitisation/` | Python digitisation pipeline that produced the snapshot (embedded-image extraction, template detection, registration, `manual_edits.csv`, `letters_manual.csv`, `thr_overrides.csv`) |
 | `python_parity/` | Python parity of the R reader and replot (`parity_reader.py`, `parity_replot.py`) used because R is not installed |
@@ -41,32 +42,19 @@ Fig. 6C–E, PDF p. 7: one snapshot row per penetration site per panel (43 sites
 | D | movement map | 14–88 | 500 | 43 | 31 | 11 | 0 | 0 | 1 | 20 | 4 | 2 | 38 | 5 | 0 |
 | E | threshold ratio map | 14–88 | 50:500 | 43 | 27 | 11 | 0 | 0 | 5 |  |  |  | 34 | 9 | 0 |
 
-## Count reconciliation against Tables 2 and 3
-The reader prints these checks and writes them to `reference_tables/Baldwin_etal_2017_Figure6_count_checks.csv`. Figure values are kept as seen; differences are reported, **never balanced**.
+## Table checks
+Figure values are kept as seen; differences are reported, **never balanced**.
 
-| panel | check | figure_value | table_value | difference | result | table_source |
+**In the reader** (`table_checks`, not written to a file): 14 checks: 4 pass, 0 mismatch, 10 not evaluable (Python parity, 3 Dec 2026; R execution pending). Panel-vs-panel counts inside the figure, tolerance 0; the ratio-class tallies have nothing printed to compare, so they are `not_evaluable`.
+
+| panel | check | figure_value | compared with | value | difference | result |
 |---|---|---|---|---|---|---|
-| C | white movement dots | 24 | 24 | 0 | match | Table 2 printed responsive total, 14–88 50 ms |
-| C | movement sites incl. coloured tiles without a visible dot | 24 | 24 | 0 | match | Table 2 printed responsive total |
-| C | grey X (no movement), incl. unclear probable X | 19 | 18 | 1 | **DIFFERS** | Table 2 area-cell sums: tested - responsive |
-| C | all sites (tested) | 43 | 52 | -9 | **DIFFERS** | Table 2 printed row total (tested) |
-| C | all sites (tested) | 43 | 42 | 1 | **DIFFERS** | Table 2 sum of six area cells (tested) |
-| D | white movement dots | 31 | 32 | -1 | **DIFFERS** | Table 2 printed responsive total, 14–88 500 ms |
-| D | movement sites incl. coloured tiles without a visible dot | 32 | 32 | 0 | match | Table 2 printed responsive total |
-| D | grey X (no movement), incl. unclear probable X | 11 | 10 | 1 | **DIFFERS** | Table 2 area-cell sums: tested - responsive |
-| D | all sites (tested) | 43 | 42 | 1 | **DIFFERS** | Table 2 printed row total (tested) |
-| D | all sites (tested) | 43 | 42 | 1 | **DIFFERS** | Table 3 total sites tested |
-| D | movement sites incl. tiles without dot | 32 | 32 | 0 | match | Table 3 sites with movements (LT) |
-| D | striped (multi-movement) tiles | 20 | 20 | 0 | match | Table 3 total complex movements |
-| D | striped tiles with >= 2 forelimb joints (multijoint) | 8 | 8 | 0 | match | Table 3 multijoint |
-| D | striped tiles with >= 2 body parts (forelimb = 1 part) | 14 | 14 | 0 | match | Table 3 multibody-part |
-| D | striped tiles both multijoint and multibody-part | 2 | 2 | 0 | match | Table 3 multibody-part + multijoint |
-| E | sites matched to both comparison panels by site_key | 43 | 43 | 0 | match | sites in this ratio panel |
-| E | grey ratio tiles at sites with no movement in the longer-train panel | 11 | 11 | 0 | match | no-movement sites in panel D |
-| E | coloured/white ratio tiles at sites with movement in the longer-train panel | 32 | 32 | 0 | match | movement sites in panel D |
-| E | burgundy tiles at sites with no movement in the short train and movement in the long train | 8 | 8 | 0 | match | X in C and movement in D |
+| E | sites matched to both comparison panels by site_key | 43 | sites in this ratio panel | 43 | 0 | pass |
+| E | grey ratio tiles at sites with no movement in the longer-train panel | 11 | no-movement sites in panel D | 11 | 0 | pass |
+| E | coloured/white ratio tiles at sites with movement in the longer-train panel | 32 | movement sites in panel D | 32 | 0 | pass |
+| E | burgundy tiles at sites with no movement in the short train and movement in the long train | 8 | X in C and movement in D | 8 | 0 | pass |
 
-Ratio-class tallies (no table equivalent; reported only):
+Ratio-class tallies (no table equivalent; reported only, `not_evaluable`):
 
 | panel | check | n |
 |---|---|---|
@@ -81,6 +69,30 @@ Ratio-class tallies (no table equivalent; reported only):
 | E | ratio tiles: no movement with ST-ICMS (burgundy) | 8 |
 | E | ratio tiles: not measured (white) | 4 |
 
+**Cross-item check in `internal_checks/Baldwin_etal_2017_Figure6_internal_check.R` (writes `Baldwin_etal_2017_Figure6_internal_check.csv`):** 15 checks: 8 pass, 7 mismatch. Figure counts against Tables 2 and 3, read from their snapshots `Baldwin_etal_2017_Table2_snapshot.csv` and `Baldwin_etal_2017_Table3_snapshot.csv` (tolerance 0).
+
+| panel | check | figure_value | table_value | difference | result | table_source |
+|---|---|---|---|---|---|---|
+| C | white movement dots | 24 | 24 | 0 | pass | Table 2 printed responsive total, 14–88 50 ms |
+| C | movement sites incl. coloured tiles without a visible dot | 24 | 24 | 0 | pass | Table 2 printed responsive total |
+| C | grey X (no movement), incl. unclear probable X | 19 | 18 | 1 | **mismatch** | Table 2 area-cell sums: tested - responsive |
+| C | all sites (tested) | 43 | 52 | -9 | **mismatch** | Table 2 printed row total (tested) |
+| C | all sites (tested) | 43 | 42 | 1 | **mismatch** | Table 2 sum of six area cells (tested) |
+| D | white movement dots | 31 | 32 | -1 | **mismatch** | Table 2 printed responsive total, 14–88 500 ms |
+| D | movement sites incl. coloured tiles without a visible dot | 32 | 32 | 0 | pass | Table 2 printed responsive total |
+| D | grey X (no movement), incl. unclear probable X | 11 | 10 | 1 | **mismatch** | Table 2 area-cell sums: tested - responsive |
+| D | all sites (tested) | 43 | 42 | 1 | **mismatch** | Table 2 printed row total (tested) |
+| D | all sites (tested) | 43 | 42 | 1 | **mismatch** | Table 3 total sites tested |
+| D | movement sites incl. tiles without dot | 32 | 32 | 0 | pass | Table 3 sites with movements (LT) |
+| D | striped (multi-movement) tiles | 20 | 20 | 0 | pass | Table 3 total complex movements |
+| D | striped tiles with >= 2 forelimb joints (multijoint) | 8 | 8 | 0 | pass | Table 3 multijoint |
+| D | striped tiles with >= 2 body parts (forelimb = 1 part) | 14 | 14 | 0 | pass | Table 3 multibody-part |
+| D | striped tiles both multijoint and multibody-part | 2 | 2 | 0 | pass | Table 3 multibody-part + multijoint |
+
+- Site total 43 vs 42 tested: all three panels show the same 43 site positions; Tables 2 and 3 give 42 tested (Table 2 prints 52 for 50 ms, a known printed discrepancy). The extra site is an X: 19 Xs in C and 11 in D, one more than the tables imply (see Limitations).
+- D white movement dots 31 vs 32: 6D also shows one Digits-coloured tile with no dot (6D_42, site 14-88_S42), so movement sites = 32, as in Tables 2 and 3 (see Limitations).
+- R NOT RUN (Python mirror, 2026-12-05).
+
 ## Limitations
 - **Site total 43 vs 42 tested.** All three panels show the same 43 site positions; Table 2/3 give 42 tested (Table 2 prints 52 for 50 ms, a known printed discrepancy). 6C shows 24 dots (= Table 2) and 6D 31 dots plus one Digits-coloured tile with no dot (6D_42, site 14-88_S42) = 32 (= Tables 2 and 3). The extra site is therefore an X: 19 Xs in C and 11 in D, one more than the tables imply. Not balanced.
 - **6D_42**: Digits tile printed without a white dot; the same site is an X in 6C and burgundy (no ST movement) in 6E, which is consistent with an LT-only movement site. Recorded as marker `unclear` and counted as a movement site only in the 'incl. tiles without dot' check.
@@ -92,7 +104,7 @@ Ratio-class tallies (no table equivalent; reported only):
 - Positions are penetration-site marks on a flattened-cortex drawing; mm are map distances at the printed scale.
 
 ## Status
-- **R NOT RUN (Python parity).** `Baldwin_etal_2017_Figure6.csv`, the TSV, the count checks and `Baldwin_etal_2017_Figure6_replot.png` were written by `python_parity/parity_reader.py` and `python_parity/parity_replot.py`, which mirror `Baldwin_etal_2017_Figure6.R` and `Baldwin_etal_2017_Figure6_replot.R` (Cowork has no R). Run `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure6.R` and `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure6_replot.R` in the repository, then `_tools/file_list.R`.
+- **R NOT RUN (Python parity).** `Baldwin_etal_2017_Figure6.csv`, the TSV and `Baldwin_etal_2017_Figure6_replot.png` were written by `python_parity/parity_reader.py` and `python_parity/parity_replot.py`, which mirror `Baldwin_etal_2017_Figure6.R` and `Baldwin_etal_2017_Figure6_replot.R` (Cowork has no R). Run `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure6.R` and `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure6_replot.R` in the repository, then `_tools/file_list.R`.
 - The reader needs `__ReadMe.xlsx` (or `__ReadMeAddON.xlsx`) to list `Baldwin_etal_2017_Figure6` with Item encoded `10.1093%2Fcercor%2Fbhv329_Figure6`; it refuses to write a TSV otherwise. Species comes from `_keys/General/species_key.csv` (variant 'tree shrews'), as in the Table 2 reader.
 - The replot was inspected against the source panels (positions, colours, stripes, B/R, ratio and circle sizes agree).
 - **Human visual check of snapshot: pending.** Compare `reference_tables/Baldwin_etal_2017_Figure6_digitisation_check.png` with PDF p. 7; start with the `unclear` rows and the manual additions.

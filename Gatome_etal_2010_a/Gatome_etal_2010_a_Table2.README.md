@@ -11,12 +11,17 @@ Table 2 (printed p. 387, PDF p. 13) gives the optical-fractionator estimate of t
 | File | Role |
 |---|---|
 | `Gatome_etal_2010_a_Table2_snapshot.csv` | Frozen manual transcription in the printed layout (one row per animal, species label once per group, thousands separators kept) |
-| `Gatome_etal_2010_a_Table2.R` | Reader: snapshot → CSV, checks and public TSV `10.1007%2Fs00429-010-0239-z_Table2.tsv` |
+| `Gatome_etal_2010_a_Table2.R` | Reader: snapshot → CSV and public TSV `10.1007%2Fs00429-010-0239-z_Table2.tsv` |
+| `internal_checks/Gatome_etal_2010_a_Table2_internal_check.R` | Cross-item check: per-animal values vs the Results text |
+| `internal_checks/Gatome_etal_2010_a_Table2_internal_check.csv` | Its result, one row per check |
 | `reference_tables/Gatome_etal_2010_a_Table2_definitions.csv` | Column definitions |
-| `reference_tables/Gatome_etal_2010_a_Table2_checks.csv` | Check results |
 
-## Checks (Python parity, 3 Dec 2026): 6/6 pass
-The Results text gives *E. helvum* a mean of 62,022 (SD 8469, CE 0.08) and *E. wahlbergi* 30,675 (SD 2470, CE 0.09). The four animals reproduce these. *E. wahlbergi* SD computes as 2471, within rounding.
+## Table checks
+**In the reader:** none. The table prints no total or other relation that its own cells can check, so the reader has no `table_checks`.
+
+**Cross-item check in `internal_checks/Gatome_etal_2010_a_Table2_internal_check.R` (writes `Gatome_etal_2010_a_Table2_internal_check.csv`):** 6 checks, 6 pass, 0 mismatch.
+- The Results text (printed p. 387) gives *E. helvum* a mean of 62,022 (SD 8469, CE 0.08) and *E. wahlbergi* 30,675 (SD 2470, CE 0.09). The four animals reproduce these (mean and SD within 1, mean CE within 0.005). *E. wahlbergi* SD computes as 2471, within rounding.
+- R NOT RUN (Python mirror, 2026-12-05).
 
 ## Notes
 - The source is the Springer PDF in this folder. The values were first taken from the ZORA postprint, where the table is transposed (animals as columns). They are identical, and the snapshot was re-laid out on 3 Dec 2026 to match the published table.

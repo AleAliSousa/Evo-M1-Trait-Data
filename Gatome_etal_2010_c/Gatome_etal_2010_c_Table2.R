@@ -10,8 +10,8 @@
 ## and age-difference p (general linear model, Methods p. 119). PCNA/BrdU counted in the subgranular
 ## layer; DCX/PSA-NCAM in SGL + granule cell layer; GC by optical fractionator (GMA sections).
 ## Snapshot transcribed 2026-12-03 from the 400-ppi rendered page: the PDF text layer drops the
-## plus-minus sign (it reads as an "8") and the spaces, e.g. "322 +/- 74" -> "322874". Section 4
-## re-checks every mean/SD cell against that text layer when pdftools and the PDF are available.
+## plus-minus sign (it reads as an "8") and the spaces, e.g. "322 +/- 74" -> "322874". The text-layer
+## re-check of every mean/SD cell (pdftools) is in internal_checks/; section 4 keeps the table checks.
 ## Superscripts on % of GC are kept: 1 = calculated for 7 young and 7 adults, 2 = for 3 young
 ## and 2 adults. Read as text and never edited here.
 
@@ -35,7 +35,6 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen manual snapshot missing: re-transcribe from the PDF in this folder.", call. = FALSE)
@@ -82,8 +81,9 @@ stopifnot(nrow(final.dataframe) == 12L)
 ## 4. CHECKS (keep printed values; flag, never balance) --------------------
 ck <- list()
 add <- function(id, basis, obs, exp, tol) ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = obs, expected = exp, difference = round(obs - exp, 6),
-  tolerance = tol, status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), stringsAsFactors = FALSE)
+  check_id = id, basis = basis, observed = obs, printed = exp, difference = round(obs - exp, 6),
+  tolerance = tol, status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), note = "",
+  stringsAsFactors = FALSE)
 y <- out$young; ad <- out$adult
 gc_y <- y$cell_number_mean[6]; gc_a <- ad$cell_number_mean[6]
 for (k in 1:5) {
@@ -103,28 +103,19 @@ for (k in 1:6) {                                     # two-group GLM = pooled tw
   else add(paste("p", markers[k]), "pooled t (= two-group GLM) from printed mean/SD/n vs printed p (rounded inputs)",
            round(p, 3), num(pr), 0.02)
 }
-if (requireNamespace("pdftools", quietly = TRUE)) {      # text-layer re-check of every mean +/- SD cell
-  pdfs <- list.files(folder, pattern = "[.]pdf$", full.names = TRUE)
-  if (length(pdfs) == 1L) {
-    tl <- gsub(",", "", strsplit(pdftools::pdf_text(pdfs)[4], "\n")[[1]], fixed = TRUE)
-    for (k in 1:6) for (cc in c(3, 7)) {
-      key <- gsub(",", "", paste0(trimws(sub("\u00b1.*", "", d[k, cc])), "8", trimws(sub(".*\u00b1", "", d[k, cc]))), fixed = TRUE)
-      ln  <- tl[grepl(paste0("^\\s*", markers[k], "\\s+[0-9]"), tl)]
-      add(paste("textlayer", markers[k], cc), "snapshot mean/SD cell found in the PDF text layer (plus-minus read as 8)",
-          as.numeric(length(ln) > 0 && grepl(key, gsub("\\s", "", ln[1]), fixed = TRUE)), 1, 0)
-    }
-  }
+table_checks <- do.call(rbind, ck)
+if (exists("table_checks") && nrow(table_checks)) {
+  bad <- table_checks[table_checks$status != "pass", , drop = FALSE]
+  message("table_checks: ", sum(table_checks$status == "pass"), " pass, ",
+          sum(table_checks$status == "mismatch"), " mismatch, ",
+          sum(table_checks$status == "not_evaluable"), " not evaluable")
+  if (nrow(bad)) for (k in seq_len(nrow(bad)))
+    warning("Table check ", bad$check_id[k], ": printed ", bad$printed[k], ", observed ",
+            signif(bad$observed[k], 6), " (", bad$note[k], ")", call. = FALSE)
 }
-checks <- do.call(rbind, ck)
-core <- !grepl("^pct_GC", checks$check_id)
-if (any(checks$status[core] != "pass")) warning(sum(checks$status[core] != "pass"), " core checks mismatch; printed values kept.")
-cat("Core checks:", sum(checks$status[core] == "pass"), "pass /", sum(core), "; % of GC (informational):",
-    sum(checks$status[!core] == "pass"), "pass /", sum(!core), "\n")
 
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

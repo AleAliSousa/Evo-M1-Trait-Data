@@ -11,13 +11,18 @@ Table 5, printed p. 189 (PDF p. 14). Mean soma volume (µm³) of calretinin (CR)
 | File | Role |
 |---|---|
 | `Sherwood_etal_2007_a_Table5_snapshot.csv` | Frozen transcription in the printed layout (CR V1, CR V2, PV V1, PV V2) |
-| `Sherwood_etal_2007_a_Table5.R` | Reader: snapshot → long CSV, checks and public TSV `10.1159%2F000096986_Table5.tsv` (frozen guard as in Table 2) |
+| `Sherwood_etal_2007_a_Table5.R` | Reader: snapshot → long CSV and public TSV `10.1159%2F000096986_Table5.tsv` (frozen guard as in Table 2) |
+| `internal_checks/Sherwood_etal_2007_a_Table5_internal_check.R` | Cross-item check: rows and groups vs the Methods; paired t-tests vs the Results |
+| `internal_checks/Sherwood_etal_2007_a_Table5_internal_check.csv` | Its result, one row per check |
 | `reference_tables/Sherwood_etal_2007_a_Table5_definitions.csv` | Column definitions |
-| `reference_tables/Sherwood_etal_2007_a_Table5_checks.csv` | Check results |
 
-## Checks (Python parity, 3 Dec 2026)
-- 12 individuals and 4 in each group, as in the Methods.
-- Paired t-tests from these values reproduce the Results (p. 188): PV V1 vs V2 gives t₁₁ = −3.79 (printed −3.80), and CR gives t₁₁ = −0.61, p = 0.55 (printed −0.61, p = 0.56).
+## Table checks
+**In the reader:** none. The table prints no total or other relation that its own cells can check, so the reader has no `table_checks`.
+
+**Cross-item check in `internal_checks/Sherwood_etal_2007_a_Table5_internal_check.R` (writes `Sherwood_etal_2007_a_Table5_internal_check.csv`):** 5 checks, 5 pass, 0 mismatch.
+- 12 individuals and 4 in each group, as in the Methods (printed p. 179).
+- Paired t-tests from these values reproduce the Results (p. 188): PV V1 vs V2 gives t₁₁ = −3.79 (printed −3.80), and CR gives t₁₁ = −0.61, p = 0.55 (printed −0.61, p = 0.56). Tolerance 0.02 for t and 0.015 for p.
+- R NOT RUN (Python mirror, 2026-12-05).
 
 ## Notes
 - Checked on 3 Dec 2026 against the PDF now in this folder: all 12 rows match its text layer.

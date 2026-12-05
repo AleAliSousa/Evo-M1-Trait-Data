@@ -1,0 +1,9 @@
+variant_name,accepted_name,source_publication,collection,ncbi_taxid,basis,note
+mouse,Mus musculus,Kooijmans_etal_2020,General,10090,our_judgment,"Methods: '2 adult male mice (C57BL/6)', a laboratory strain of the house mouse; no binomial printed"
+mice,Mus musculus,Kooijmans_etal_2020,General,10090,our_judgment,"Methods: '2 adult male mice (C57BL/6)', a laboratory strain of the house mouse; no binomial printed"
+mice (C57BL/6),Mus musculus,Kooijmans_etal_2020,General,10090,our_judgment,"Methods: '2 adult male mice (C57BL/6)', a laboratory strain of the house mouse; no binomial printed"
+macaque,Macaca mulatta,Kooijmans_etal_2020,General,9544,verbatim,"Methods: '2 adult male macaque monkey (Macaca mulatta) brains, monkeys A and R'"
+monkey,Macaca mulatta,Kooijmans_etal_2020,General,9544,verbatim,"Methods: '2 adult male macaque monkey (Macaca mulatta) brains, monkeys A and R'"
+monkeys,Macaca mulatta,Kooijmans_etal_2020,General,9544,verbatim,"Methods: '2 adult male macaque monkey (Macaca mulatta) brains, monkeys A and R'"
+the 2 macaques,Macaca mulatta,Kooijmans_etal_2020,General,9544,verbatim,"Methods: '2 adult male macaque monkey (Macaca mulatta) brains, monkeys A and R'"
+macaque monkey (Macaca mulatta),Macaca mulatta,Kooijmans_etal_2020,General,9544,verbatim,"Methods: '2 adult male macaque monkey (Macaca mulatta) brains, monkeys A and R'"

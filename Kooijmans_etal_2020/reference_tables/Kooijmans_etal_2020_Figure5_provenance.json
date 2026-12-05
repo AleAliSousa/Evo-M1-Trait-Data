@@ -1,0 +1,22 @@
+{
+  "item_name": "Kooijmans_etal_2020_Figure5",
+  "doi": "10.1093/texcom/tgaa068",
+  "figure": "Figure 5",
+  "pdf_filename": "Kooijmans-2020-A Quantitative Comparison of In.pdf",
+  "pdf_sha256": "2e1df447b44d06573401eb550bf43213a9cc0b1d9f910d9fc40eea2f3770d766",
+  "pdf_page": 7,
+  "printed_page": 7,
+  "native_bitmap_object": "Im5 (PDF object 191, DCTDecode JPEG, 300 dpi)",
+  "bitmap_width": 2000,
+  "bitmap_height": 1407,
+  "bitmap_sha256": "29a755f31534d60aebb69844051dd07611a0673af0fd4af5b387028293e64205",
+  "extraction": "pypdfium2 get_bitmap(render=False) of the embedded image, saved untouched as PNG (pixel-identical to a fresh decode); copied as reference_tables/Kooijmans_etal_2020_Figure5_source.png",
+  "coordinate_origin": "zero-based, upper-left; x to the right, y downwards; native bitmap pixels",
+  "reader": "Microsoft Copilot (AI assistant)",
+  "date": "2026-12-05",
+  "reading_uncertainty": "segment boundaries +/-0.5 px (+/-1 px at two wide separators): segments +/-0.0014 (upper stacks) or +/-0.003 (lower stacks); segments thinner than about 2 px are not visible; excludes biological sampling error",
+  "checks_independent": true,
+  "errorbar_type": "none plotted",
+  "calibration": "0 and 1 ticks of panel A (upper stacks) and of the Mouse 1/2 axis (lower stacks); panels without ticks use that spacing with their own x-axis line as zero",
+  "registry_source": "__ReadMe.xlsx, matched by Item name (row to be pasted from Kooijmans_etal_2020_figures_registry_rows.csv)"
+}

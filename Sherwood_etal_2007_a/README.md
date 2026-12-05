@@ -12,6 +12,12 @@ Sherwood, C. C., Raghanti, M. A., Stimpson, C. D., Bonar, C. J., de Sousa, A. A.
 
 Both items are **R NOT RUN**: their CSVs, checks and public TSVs were written by a Python parity of the R scripts.
 
+## Internal checks (`internal_checks/`)
+| File | Compares |
+|---|---|
+| `internal_checks/Sherwood_etal_2007_a_Table2_internal_check.R` / `.csv` | Table 2 N and genera vs the Methods; Table 3 r and RMA slopes recomputed from the Table 2 genus means (26 checks: 20 pass, 6 mismatch, all in the CB ovoid/multipolar rows of Table 3) |
+| `internal_checks/Sherwood_etal_2007_a_Table5_internal_check.R` / `.csv` | Table 5 rows and groups vs the Methods; paired t-tests vs the Results (5 checks: 5 pass) |
+
 ## Not built
 - **Table 1.** Sample: species, sex, age and fixation for 27 individuals. Build it if individual-level metadata are needed.
 - **Table 3.** Regression slopes. See the Table 2 README for the recomputation, which suggests swapped CB ovoid/multipolar slopes.
@@ -25,3 +31,7 @@ Both items are **R NOT RUN**: their CSVs, checks and public TSVs were written by
 - [ ] Register the items in `__ReadMe.xlsx` (rows in `Sherwood_etal_2007_a_registry_rows.csv`; Item encoded = `10.1159%2F000096986_<Item number>`).
 - [ ] Add the species-key rows in `reference_tables/Sherwood_etal_2007_a_species_key_proposed.csv`.
 - [ ] Specimen overlap with other Sherwood/Hof interneuron datasets: check before pooling.
+- [ ] Run `internal_checks/Sherwood_etal_2007_a_Table2_internal_check.R` (R NOT RUN)
+- [ ] Run `internal_checks/Sherwood_etal_2007_a_Table5_internal_check.R` (R NOT RUN)
+- [ ] Delete the superseded `reference_tables/Sherwood_etal_2007_a_Table2_checks.csv` (checks are no longer written to the paper folder)
+- [ ] Delete the superseded `reference_tables/Sherwood_etal_2007_a_Table5_checks.csv` (checks are no longer written to the paper folder)

@@ -1,0 +1,6 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"16 kHz lowest","16-kHz thresholds lie between -11 and -7 dB SPL: lowest",-10.6,-11,0.4,1,"pass","p. 1588: thresholds at 16 kHz ranging from -7 to -11 dB SPL"
+"16 kHz highest","16-kHz thresholds lie between -11 and -7 dB SPL: highest",-7,-7,0,1,"pass","p. 1588: thresholds at 16 kHz ranging from -7 to -11 dB SPL"
+"91 kHz A","Mice A and B at 91 kHz (dB SPL): A",56.2,58,-1.8,2,"pass","p. 1588: Mice A and B responded to 91 kHz at 58 dB SPL"
+"91 kHz B","Mice A and B at 91 kHz (dB SPL): B",56.2,58,-1.8,2,"pass","p. 1588: Mice A and B responded to 91 kHz at 58 dB SPL"
+"2 kHz C","Mouse C at 2 kHz (dB SPL; query-marked point)",71.5,70,1.5,2,"pass","p. 1588: mouse C could barely respond reliably to 2 kHz at a level of 70 dB SPL"

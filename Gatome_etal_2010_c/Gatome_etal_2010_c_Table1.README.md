@@ -16,14 +16,19 @@ The analysis table has 4 rows.
 | File | Role |
 |---|---|
 | `Gatome_etal_2010_c_Table1_snapshot.csv` | Frozen transcription in the printed layout, superscripts and footnotes kept |
-| `Gatome_etal_2010_c_Table1.R` | Reader: snapshot → CSV, checks and public TSV `10.1159%2F000320210_Table1.tsv` |
+| `Gatome_etal_2010_c_Table1.R` | Reader: snapshot → CSV and public TSV `10.1159%2F000320210_Table1.tsv` |
+| `internal_checks/Gatome_etal_2010_c_Table1_internal_check.R` | Cross-item check: group n vs the Methods and the Table 2 snapshot |
+| `internal_checks/Gatome_etal_2010_c_Table1_internal_check.csv` | Its result, one row per check |
 | `reference_tables/Gatome_etal_2010_c_Table1_definitions.csv` | Column definitions |
-| `reference_tables/Gatome_etal_2010_c_Table1_checks.csv` | Check results |
 | `reference_tables/Gatome_etal_2010_c_species_key_proposed.csv` | Proposed species-key row |
 
-## Checks (Python parity, 3 Dec 2026): 5/5 pass
-- The groups sum to 17 animals, as in the Methods.
+## Table checks
+**In the reader:** none. The table prints no total or other relation that its own cells can check, so the reader has no `table_checks`.
+
+**Cross-item check in `internal_checks/Gatome_etal_2010_c_Table1_internal_check.R` (writes `Gatome_etal_2010_c_Table1_internal_check.csv`):** 5 checks, 5 pass, 0 mismatch. It reads this snapshot and `Gatome_etal_2010_c_Table2_snapshot.csv`.
+- The groups sum to 17 animals, as in the Methods (printed p. 117).
 - The groups match the Table 2 n: 8 young and 9 adults for PCNA, and 7 + 7 in the footnote-¹ set used for DCX, granule cells and pyknotic cells.
+- R NOT RUN (Python mirror, 2026-12-05).
 
 ## Notes
 - Adult² prints the two animals' cryosection counts ("12, 11"). Young² is a single animal, so it has no SD.

@@ -23,12 +23,16 @@ The caption names the specimen whose cranial length gave the body mass for each 
 | File | Role |
 |---|---|
 | `Bertrand_etal_2021_SupplementaryTable4_snapshot.csv` | Frozen transcription: 1 header row and 38 rows × 7 columns |
-| `Bertrand_etal_2021_SupplementaryTable4.R` | Reader: snapshot → CSV, checks and public TSV `10.1038%2Fs42003-021-01887-8_SupplementaryTable4.tsv` |
+| `Bertrand_etal_2021_SupplementaryTable4.R` | Reader: snapshot → CSV and public TSV `10.1038%2Fs42003-021-01887-8_SupplementaryTable4.tsv` |
 | `reference_tables/Bertrand_etal_2021_SupplementaryTable4_definitions.csv` | Column definitions |
-| `reference_tables/Bertrand_etal_2021_SupplementaryTable4_checks.csv` | Check results |
+| `internal_checks/Bertrand_etal_2021_SupplementaryTable4_internal_check.R` | Cross-item check: Supplementary Table 4 against the Abstract and Methods, its caption, the SI reference list and Supplementary Table 5 |
+| `internal_checks/Bertrand_etal_2021_SupplementaryTable4_internal_check.csv` | Cross-item check results, one row per check |
 | `reference_tables/Bertrand_etal_2021_species_key_proposed.csv` | Proposed species-key rows (shared with Supplementary Table 5) |
 
-## Checks (Python parity, 4 Dec 2026): 23 of 23 pass
+## Table checks
+**In the reader** (`table_checks`): none. The table prints no totals and its caption is not in the snapshot, so every check needs something printed elsewhere in the paper (the Abstract and Methods, the caption, the SI reference list or Supplementary Table 5).
+
+**Cross-item check in `internal_checks/Bertrand_etal_2021_SupplementaryTable4_internal_check.R`** (writes `Bertrand_etal_2021_SupplementaryTable4_internal_check.csv`): Supplementary Table 4 against the Abstract and Methods (p. 11), its caption (SI p. 10), the SI reference list (SI p. 13) and the Supplementary Table 5 snapshot; 23 of 23 pass. R NOT RUN (Python mirror, 2026-12-05).
 - **Methods (p. 11):**
   - 38 taxa, 13 Extinct and 25 Extant. The extinct rows are the 13 fossil species named in the Methods.
   - 42 specimens, 12 of them ischyromyids. The Methods N values match: *Rapamys* 2, *Ischyromys* 3, *Protosciurus* 2.

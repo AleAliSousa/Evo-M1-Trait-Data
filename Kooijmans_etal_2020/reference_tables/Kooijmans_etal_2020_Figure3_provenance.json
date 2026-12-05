@@ -1,0 +1,22 @@
+{
+  "item_name": "Kooijmans_etal_2020_Figure3",
+  "doi": "10.1093/texcom/tgaa068",
+  "figure": "Figure 3",
+  "pdf_filename": "Kooijmans-2020-A Quantitative Comparison of In.pdf",
+  "pdf_sha256": "2e1df447b44d06573401eb550bf43213a9cc0b1d9f910d9fc40eea2f3770d766",
+  "pdf_page": 6,
+  "printed_page": 6,
+  "native_bitmap_object": "Im3 (PDF object 161, DCTDecode JPEG, 300 dpi)",
+  "bitmap_width": 1750,
+  "bitmap_height": 1430,
+  "bitmap_sha256": "2e68f1a47db7383af8abb559ddc6ee87453800c785b67ce2d50d55062a0b4214",
+  "extraction": "pypdfium2 get_bitmap(render=False) of the embedded image, saved untouched as PNG (pixel-identical to a fresh decode); copied as reference_tables/Kooijmans_etal_2020_Figure3_source.png",
+  "coordinate_origin": "zero-based, upper-left; x to the right, y downwards; native bitmap pixels",
+  "reader": "Microsoft Copilot (AI assistant)",
+  "date": "2026-12-05",
+  "reading_uncertainty": "slice boundaries +/-0.5 px of arc (+/-1 px for overlapping or wide separators) = +/-0.04 to 0.18 percent per slice; slices narrower than about 2 px of arc are not visible (0.09 percent large donuts, 0.18 percent small); excludes biological sampling error",
+  "checks_independent": true,
+  "errorbar_type": "none plotted",
+  "calibration": "donut centre = midpoint of the outer outline extremes (axis_calibration.csv); angle 0 = 12 o'clock, clockwise",
+  "registry_source": "__ReadMe.xlsx, matched by Item name (row to be pasted from Kooijmans_etal_2020_figures_registry_rows.csv)"
+}

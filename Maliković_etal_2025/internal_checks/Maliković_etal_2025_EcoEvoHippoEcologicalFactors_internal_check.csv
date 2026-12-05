@@ -132,3 +132,8 @@
 "family_trichosurus_vulpecula","family in both workbooks, trichosurus_vulpecula","Phalangeridae","Phalangeridae",,,"pass",""
 "order_vulpes_vulpes","order in both workbooks, vulpes_vulpes","Carnivora","Carnivora",,,"pass",""
 "family_vulpes_vulpes","family in both workbooks, vulpes_vulpes","Canidae","Canidae",,,"pass",""
+"text_species_65","species rows vs '65 species' ('65 data'; Results, Methods)","65","65",0,0,"pass",""
+"text_orders_11","orders vs '11 orders' (Abstract)","11","11",0,0,"pass",""
+"text_species_56","species with HomeRange printed vs 'available for 56 species' ('56 data'; Results)","56","56",0,0,"pass",""
+"text_eight_species_estimated","species other than humans with an estimated home range vs 'could not be found for eight species' (Methods)","8","8",0,0,"pass","humans are the ninth species of the 65 data (Methods: any human value is an estimate)"
+"text_diet_breadth_max_7","largest DietBreadth vs 'across the range of diet breadth from 1 to 7' (Fig. 5 legend)","7","7",0,0,"pass",""

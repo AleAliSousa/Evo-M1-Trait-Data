@@ -7,11 +7,16 @@
 ##   - "Supplementary material-SI_Figure_01.pdf": Supplementary Figure 1 prints, for each lobule panel (HVI,
 ##     Crus I, Crus II), the number of species and of individuals in each grade of the best-fit hypothesis
 ##     ("n = ..." above each grade). These printed n are typed below with their locus (constants, not data).
+##   - the article's Abstract, "51 primate species (103 specimens)": compared with the specimen rows and the printed
+##     species labels of Table 2 (typed below as constants; moved here from the reader on 2026-12-05).
 ## Only reads; never writes a snapshot, CSV or TSV; never changes a value. Writes
 ## internal_checks/DeMayPouliot_etal_2026_SupplementaryTable2_internal_check.csv (one row per check).
 ##
 ## Outputs of 2026-12-04 were first written by a Python mirror of this script. R run 2026-12-04 on the owner's Mac:
 ##   check CSV byte-identical to the mirror's; 77 pass, 1 mismatch.
+## Edited 2026-12-05: the two Abstract checks (text_specimens, text_species) appended after the Figure 1 rows, so the
+##   first 78 rows are unchanged. Outputs of 2026-12-05 (80 rows: 79 pass, 1 mismatch) were written by a Python mirror
+##   of this script (R NOT RUN in Cowork).
 
 options(scipen = 999)
 .sp <- local({
@@ -134,6 +139,16 @@ for (panel in names(grades)) for (g in seq_along(grades[[panel]])) {
               "grade membership inferred from the figure legend and the Abstract")
   }
 }
+
+## Abstract: "51 primate species (103 specimens)" vs the specimen rows and printed species labels of Supplementary
+## Table 2 (t2_species, rows 3-105). Moved from the reader on 2026-12-05; appended last so earlier rows keep their place.
+abstract_specimens <- 103                                                 # Abstract, "(103 specimens)"
+abstract_species   <- 51                                                  # Abstract, "51 primate species"
+add_check("text_specimens", "specimen rows vs '103 specimens' (Abstract)", length(t2_species), abstract_specimens, 0,
+          length(t2_species) == abstract_specimens)
+add_check("text_species", "printed species labels vs '51 primate species' (Abstract)",
+          length(unique(t2_species)), abstract_species, 0, length(unique(t2_species)) == abstract_species,
+          "labels counted as printed: 4 are trinomials (Gorilla_gorilla_gorilla, Pan_troglodytes_troglodytes, Eulemur_fulvus_albifrons, Varecia_variegata_variegata)")
 
 internal_check <- do.call(rbind, tc)
 write.csv(internal_check, file.path(check_dir, paste0(item_name, "_internal_check.csv")), row.names = FALSE, na = "",

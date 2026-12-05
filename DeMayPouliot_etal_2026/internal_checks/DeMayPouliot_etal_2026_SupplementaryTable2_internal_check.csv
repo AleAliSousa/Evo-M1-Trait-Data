@@ -77,3 +77,5 @@
 "fig1_CrusII_grade2_individuals","Supplementary Figure 1, lobule Crus II, grade 2: number of individuals (Supplementary Table 1 groups and N)","9","9",0,0,"pass","grade membership inferred from the figure legend and the Abstract"
 "fig1_CrusII_grade3_species","Supplementary Figure 1, lobule Crus II, grade 3: number of species (Supplementary Table 1 groups and N)","1","1",0,0,"pass","grade membership inferred from the figure legend and the Abstract"
 "fig1_CrusII_grade3_individuals","Supplementary Figure 1, lobule Crus II, grade 3: number of individuals (Supplementary Table 1 groups and N)","5","5",0,0,"pass","grade membership inferred from the figure legend and the Abstract"
+"text_specimens","specimen rows vs '103 specimens' (Abstract)","103","103",0,0,"pass",""
+"text_species","printed species labels vs '51 primate species' (Abstract)","51","51",0,0,"pass","labels counted as printed: 4 are trinomials (Gorilla_gorilla_gorilla, Pan_troglodytes_troglodytes, Eulemur_fulvus_albifrons, Varecia_variegata_variegata)"

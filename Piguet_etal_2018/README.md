@@ -9,7 +9,9 @@ Piguet, O., Chareyron, L. J., Banta Lavenex, P., Amaral, D. G., & Lavenex, P. (2
 |---|---|---|---|
 | `Piguet_etal_2018_Table2` | Table 2, p. 2124 | 115 | Rhesus monkey entorhinal cortex, 4 animals: layer volume, neuron number and neuron soma volume (mean, SD, %) by layer for the 7 subdivisions, with printed totals |
 
-The item is **R NOT RUN** (Python parity). Checks: 176 of 178 pass. The two mismatches are Results-text ratios (see the item README).
+The item is **R NOT RUN** (Python parity). Checks: 116 of 116 in-table checks pass in the reader (`table_checks`); the internal check passes 60 of 62. The two mismatches are Results-text ratios (see the item README).
+
+**Internal checks** (`internal_checks/`): `Piguet_etal_2018_Table2_internal_check.R` writes `Piguet_etal_2018_Table2_internal_check.csv` (Table 2 against the Results text and the monkey values of Tables 3–4).
 
 ## Not built
 - **Table 1.** Stereological sampling parameters per subdivision and layer (sections, scan grid, counting frame, section thickness, neurons counted, CE). It holds methods, not traits. Its label column has slips: Eo appears twice (the second block is Ec) and Ecl is printed "Eol".
@@ -22,3 +24,5 @@ The item is **R NOT RUN** (Python parity). Checks: 176 of 178 pass. The two mism
 - [ ] Paste `Piguet_etal_2018_registry_rows.csv` into `__ReadMe.xlsx`. Item encoded = `10.1002%2Fcne.24496_Table2`. The R script stops without it.
 - [ ] Run `Piguet_etal_2018_Table2.R`, then `_tools/file_list.R`.
 - [ ] Decide whether the Elc layer II SD of 593 should stay as printed (it may be 5,930).
+- [ ] Run `internal_checks/Piguet_etal_2018_Table2_internal_check.R` (R NOT RUN).
+- [ ] Delete the superseded `reference_tables/Piguet_etal_2018_Table2_checks.csv` (checks are no longer written to the paper folder).

@@ -1,0 +1,23 @@
+{
+  "item_name": "Kooijmans_etal_2020_Figure7",
+  "doi": "10.1093/texcom/tgaa068",
+  "figure": "Figure 7",
+  "pdf_filename": "Kooijmans-2020-A Quantitative Comparison of In.pdf",
+  "pdf_sha256": "2e1df447b44d06573401eb550bf43213a9cc0b1d9f910d9fc40eea2f3770d766",
+  "pdf_page": 10,
+  "printed_page": 10,
+  "native_bitmap_object": "Im7 (PDF object 280, DCTDecode JPEG, 300 dpi)",
+  "bitmap_width": 1500,
+  "bitmap_height": 2037,
+  "bitmap_sha256": "a94ac950d7a30297d704e1d07faeb65551fd8bdbda7ead232140d8b110093f5a",
+  "extraction": "pypdfium2 get_bitmap(render=False) of the embedded image, saved untouched as PNG (pixel-identical to a fresh decode); copied as reference_tables/Kooijmans_etal_2020_Figure7_source.png",
+  "coordinate_origin": "zero-based, upper-left; x to the right, y downwards; native bitmap pixels",
+  "reader": "Microsoft Copilot (AI assistant)",
+  "date": "2026-12-05",
+  "reading_uncertainty": "mean bars +/-1 native px (0.06 um A-B, 0.07 um C); violin tips +/-2 px (0.12-0.14 um), plot extents only; one tip not read (C CB mouse layer VI, detached piece); excludes biological sampling error",
+  "checks_independent": true,
+  "errorbar_type": "none plotted",
+  "calibration": "10 and 30 um ticks of each of the five y-axes (A, B, C-PV, C-CB, C-CR)",
+  "outline_stroke_px": 4.33,
+  "registry_source": "__ReadMe.xlsx, matched by Item name (row to be pasted from Kooijmans_etal_2020_figures_registry_rows.csv)"
+}

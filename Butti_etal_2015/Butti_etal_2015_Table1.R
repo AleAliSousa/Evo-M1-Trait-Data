@@ -40,7 +40,6 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 
@@ -123,22 +122,12 @@ final.dataframe <- cbind(record_id = sprintf("r%04d", seq_len(nrow(final.datafra
                          row_type = "data", final.dataframe, stringsAsFactors = FALSE)
 
 ## 4. CHECKS (keep printed values; flag, never balance) --------------------
+## Table checks only (build HOWTO sec. 7a); the n sums vs the Methods and Abstract are in internal_checks/.
 ck <- list()
 add <- function(id, basis, obs, exp, tol) ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = obs, expected = exp, difference = round(obs - exp, 6),
-  tolerance = tol, status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), stringsAsFactors = FALSE)
-rows <- final.dataframe[final.dataframe$measure_code == "Vol", ]
-methods_n <- data.frame(sp = c("Bottlenose dolphin", "Bottlenose dolphin", "Minke whale", "Minke whale",
-  "Humpback whale", "Humpback whale", "Humpback whale", "Humpback whale"),
-  rg = c("Visual", "Anterior temporal", "Visual", "Motor", "Visual", "Frontal", "Anterior temporal", "Posterior temporal"),
-  n = c(35, 18, 39, 21, 28, 27, 26, 16))
-for (k in seq_len(nrow(methods_n))) add(paste("n", methods_n$sp[k], methods_n$rg[k]),
-  "sum of Table 1 n (spiny + aspiny) vs neurons traced per region (Methods p. 3342)",
-  sum(rows$n_neurons[rows$species_as_published == methods_n$sp[k] & rows$region_as_published == methods_n$rg[k]]), methods_n$n[k], 0)
-spn <- c("Bottlenose dolphin" = 53, "Minke whale" = 60, "Humpback whale" = 97)
-for (s in names(spn)) add(paste("n", s), "sum of Table 1 n vs neurons traced per species (Methods)",
-                          sum(rows$n_neurons[rows$species_as_published == s]), spn[[s]], 0)
-add("n_total", "sum of Table 1 n vs 210 neurons (Abstract, Methods)", sum(rows$n_neurons), 210, 0)
+  check_id = id, basis = basis, observed = obs, printed = exp, difference = round(obs - exp, 6),
+  tolerance = tol, status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), note = "",
+  stringsAsFactors = FALSE)
 ## single-neuron rows: printed values must agree with each other
 w <- reshape(final.dataframe[, c("data_row", "n_neurons", "measure_code", "mean")], idvar = c("data_row", "n_neurons"),
              timevar = "measure_code", direction = "wide")
@@ -154,14 +143,19 @@ add("duplicate_rows", "number of data rows whose eight printed values repeat ano
 ## dispersion larger than the mean (informational plausibility flag)
 big <- final.dataframe[!is.na(final.dataframe$dispersion) & final.dataframe$dispersion > final.dataframe$mean, ]
 add("dispersion_gt_mean", "cells where the printed +/- exceeds the mean (possible typesetting slips)", nrow(big), 0, 0)
-checks <- do.call(rbind, ck)
-if (any(checks$status != "pass")) warning(sum(checks$status != "pass"), " checks flag printed inconsistencies; printed values kept.")
-cat("Checks:", sum(checks$status == "pass"), "pass /", nrow(checks), "\n")
+table_checks <- do.call(rbind, ck)
+if (exists("table_checks") && nrow(table_checks)) {
+  bad <- table_checks[table_checks$status != "pass", , drop = FALSE]
+  message("table_checks: ", sum(table_checks$status == "pass"), " pass, ",
+          sum(table_checks$status == "mismatch"), " mismatch, ",
+          sum(table_checks$status == "not_evaluable"), " not evaluable")
+  if (nrow(bad)) for (k in seq_len(nrow(bad)))
+    warning("Table check ", bad$check_id[k], ": printed ", bad$printed[k], ", observed ",
+            signif(bad$observed[k], 6), " (", bad$note[k], ")", call. = FALSE)
+}
 
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

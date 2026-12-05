@@ -13,15 +13,18 @@ The analysis table is long: one row per printed mean, 115 rows (89 layer rows, 1
 | File | Role |
 |---|---|
 | `Piguet_etal_2018_Table2_snapshot.csv` | Frozen transcription in the printed layout: two header rows, subdivision label once per block, en dashes and blanks as printed, thousands separators kept |
-| `Piguet_etal_2018_Table2.R` | Reader: snapshot → analysis CSV, checks and public TSV `10.1002%2Fcne.24496_Table2.tsv` |
+| `Piguet_etal_2018_Table2.R` | Reader: snapshot → analysis CSV and public TSV `10.1002%2Fcne.24496_Table2.tsv`; in-table checks in `table_checks` (not written to a file) |
 | `reference_tables/Piguet_etal_2018_Table2_definitions.csv` | Column definitions |
-| `reference_tables/Piguet_etal_2018_Table2_checks.csv` | Check results |
+| `internal_checks/Piguet_etal_2018_Table2_internal_check.R` | Cross-item check: Table 2 against the Results text and Tables 3–4 of the paper |
+| `internal_checks/Piguet_etal_2018_Table2_internal_check.csv` | Cross-item check results, one row per check |
 
-## Checks (Python parity, 4 Dec 2026): 176 of 178 pass
-- **In-table relations (all pass):**
-  - Layers add up to the printed Total in all 16 blocks (volume and neuron number), within rounding. The largest differences are 1 neuron and 0.01 mm³.
-  - All 72 printed percentages equal 100 × layer / Total within 0.2 points, and each % column adds up to 100 (±0.1).
-  - The "All subdivisions" block equals the sum of the seven subdivisions in all 12 rows, with Eo's V-VI counted under V as the printed row does.
+## Table checks
+**In the reader** (`table_checks`, not written to a file; Python parity, 4 Dec 2026, R NOT RUN): 116 of 116 pass.
+- Layers add up to the printed Total in all 16 blocks (volume and neuron number), within half a unit of the last printed digit per summed value. The largest differences are 1 neuron and 0.01 mm³.
+- All 72 printed percentages equal 100 × layer / Total within 0.2 points (tolerance 0.25), and each of the 16 % columns adds up to 100 (±0.1; tolerance 0.05 per summed %).
+- The "All subdivisions" block equals the sum of the seven subdivisions in all 12 rows, with Eo's V-VI counted under V as the printed row does.
+
+**Cross-item check in `internal_checks/Piguet_etal_2018_Table2_internal_check.R`** (writes `Piguet_etal_2018_Table2_internal_check.csv`): Table 2 against the Results text (pp. 2126–2127) and the monkey values of Tables 3–4; 60 of 62 pass. R NOT RUN (Python mirror, 2026-12-05).
 - **Tables 3–4 (9 of 9 pass):** the monkey values the paper repeats there (layers II, III, V+VI and total, with SDs, and the two ratios 1.50 and 3.24) match this table.
 - **Results text (51 of 53 pass):** subdivision shares of volume and neurons, the layer II and III shares, layer I and III volume shares, and the superficial/deep and III/II ratios all match.
   - **Two mismatches, kept as printed:** the text says there are "between 2 and 2.5 times" more layer III than layer II neurons in the remaining subdivisions. From the printed means the ratio is 2.59 in Ec and 1.91 in Ecl; Elr (2.20) and Elc (2.19) fall inside. The text may describe per-animal ratios (Figure 5b), which this table cannot reproduce.

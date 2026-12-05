@@ -12,7 +12,9 @@ Fig. 1, printed p. 1586 (PDF p. 3): one row per printed letter, i.e. one animal'
 |---|---|
 | `Heffner_Masterton_1980.pdf` | Source (author-hosted scan; provenance in the paper README) |
 | `Heffner_Masterton_1980_Figure1_snapshot.csv` | Frozen digitisation (constructed snapshot; canonical figure-matrix columns) |
-| `Heffner_Masterton_1980_Figure1.R` | Reader: snapshot → `Heffner_Masterton_1980_Figure1.csv` + public TSV `10.1121%2F1.385213_Figure1.tsv`; prints the text checks below |
+| `Heffner_Masterton_1980_Figure1.R` | Reader: snapshot → `Heffner_Masterton_1980_Figure1.csv` + public TSV `10.1121%2F1.385213_Figure1.tsv` |
+| `internal_checks/Heffner_Masterton_1980_Figure1_internal_check.R` | Cross-item check: digitised letters vs values stated in the text |
+| `internal_checks/Heffner_Masterton_1980_Figure1_internal_check.csv` | Its result, one row per check |
 | `Heffner_Masterton_1980_Figure1_replot.R` / `_replot.png` | Visual check: letters replotted from the analysis CSV (no extraction, no fitting) |
 | `reference_tables/Heffner_Masterton_1980_Figure1_calibration.csv` | Axis ticks used for calibration, fitted lines and residuals |
 | `reference_tables/Heffner_Masterton_1980_Figure1_digitisation_check.png` | Source crop with every extracted centre circled and labelled |
@@ -25,14 +27,18 @@ Fig. 1, printed p. 1586 (PDF p. 3): one row per printed letter, i.e. one animal'
 - Not extracted: the drawn mean line and its dots.
 - Reading precision is about ±1 dB. This is extraction precision, not biological uncertainty.
 
-## Checks against the paper's text
-These checks are printed by the reader; they are reported and do not stop it.
+## Table checks
+**In the reader:** none. The figure has no printed total or other relation that its own letters can check, so the reader has no `table_checks`.
+
+**Cross-item check in `internal_checks/Heffner_Masterton_1980_Figure1_internal_check.R` (writes `Heffner_Masterton_1980_Figure1_internal_check.csv`):** 3 checks, 3 pass, 0 mismatch. It compares the digitised letters with values stated in the text (p. 1586); observed = digitised, printed = stated. The checks are reported and do not stop the script.
 
 | Check | Stated | Digitised | Tolerance | Result |
 |---|---|---|---|---|
 | 60-dB low limit (Hz) | 96 | 97.56 | 10 | **pass** |
 | 60-dB high limit (kHz) | 49 | 48.66 | 2 | **pass** |
 | Freq of largest A-B difference (Hz) | 63 | 63.0 | 0.05 | **pass** |
+
+R NOT RUN (Python mirror, 2026-12-05).
 
 ## Status
 - **R NOT RUN.** The CSV, public TSV and replot PNG come from a Python parity of `Heffner_Masterton_1980_Figure1.R` / `_replot.R` (Cowork has no R). Run `Rscript Heffner_Masterton_1980/Heffner_Masterton_1980_Figure1.R` and `Rscript Heffner_Masterton_1980/Heffner_Masterton_1980_Figure1_replot.R`, then `_tools/file_list.R`.

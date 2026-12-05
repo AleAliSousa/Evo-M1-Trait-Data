@@ -1,0 +1,5 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"76 kHz A","All three rats at 76 kHz (dB SPL): A",80.1,80,0.1,2,"pass","p. 1587: able to respond to 76 kHz at 80 dB SPL"
+"76 kHz F","All three rats at 76 kHz (dB SPL): F",80.5,80,0.5,2,"pass","p. 1587: able to respond to 76 kHz at 80 dB SPL"
+"76 kHz I","All three rats at 76 kHz (dB SPL): I",80.3,80,0.3,2,"pass","p. 1587: able to respond to 76 kHz at 80 dB SPL"
+"8 kHz average","Average threshold at best frequency 8 kHz (dB SPL)",-4.9,-6,1.1,2,"pass","p. 1587: average sensitivity at this point is -6 dB SPL (only A and F letters are visible at 8 kHz)"

@@ -22,10 +22,14 @@ The candidate asked for the species values of the virtual endocasts (brain, olfa
 Both items keep fossil taxa separable: the `status` column marks 13 Extinct and 25 Extant species. Both are **R NOT RUN**: their CSVs, checks and public TSVs were written by a Python parity of the R scripts (`parity.py`).
 
 Checks:
-- **Supplementary Table 4:** 23 of 23 pass.
-- **Supplementary Table 5:** 277 of 279 pass. All 188 printed percentages check. The values also reproduce the 26 sums of squares of Supplementary Table 1 and the χ² values of article Table 1. The two mismatches are explained in the item README:
+- **Supplementary Table 4:** no in-table checks in the reader; the internal check passes 23 of 23.
+- **Supplementary Table 5:** 226 of 226 in-table checks pass in the reader (`table_checks`); the internal check passes 51 of 53. All 188 printed percentages check. The values also reproduce the 26 sums of squares of Supplementary Table 1 and the χ² values of article Table 1. The two mismatches are explained in the item README:
   - the Methods PEQ equation does not give the printed PEQs;
   - a Discussion claim about absolute petrosal lobule size fails for gliders.
+
+**Internal checks** (`internal_checks/`):
+- `Bertrand_etal_2021_SupplementaryTable4_internal_check.R` writes `Bertrand_etal_2021_SupplementaryTable4_internal_check.csv` (Supplementary Table 4 against the Abstract and Methods, its caption, the SI reference list and Supplementary Table 5).
+- `Bertrand_etal_2021_SupplementaryTable5_internal_check.R` writes `Bertrand_etal_2021_SupplementaryTable5_internal_check.csv` (Supplementary Table 5 against Supplementary Tables 1 and 4, article Table 1, the Methods, the figure legends, the SI code and the Results/Discussion).
 
 ## Not built
 - **Article Tables 1–3** (pp. 4–7). These are statistics. The Table 1 χ² values are used as cross-checks.
@@ -57,3 +61,7 @@ Checks:
 - [ ] Add the species-key rows from `reference_tables/Bertrand_etal_2021_species_key_proposed.csv`: 60 rows, 27 of them flagged FOSSIL. Decide between *Tamias minimus* and *Neotamias minimus*.
 - [ ] Specimen overlap: most endocasts were published in the authors' earlier papers (2016–2019). Check before pooling with any of those if they are added later.
 - [ ] Optional: compare with the authors' `squirrels_PEQ_res.csv` (GitHub), and build Supplementary Tables 3 and 6 if wanted.
+- [ ] Run `internal_checks/Bertrand_etal_2021_SupplementaryTable4_internal_check.R` (R NOT RUN).
+- [ ] Run `internal_checks/Bertrand_etal_2021_SupplementaryTable5_internal_check.R` (R NOT RUN).
+- [ ] Delete the superseded `reference_tables/Bertrand_etal_2021_SupplementaryTable4_checks.csv` (checks are no longer written to the paper folder).
+- [ ] Delete the superseded `reference_tables/Bertrand_etal_2021_SupplementaryTable5_checks.csv` (checks are no longer written to the paper folder).

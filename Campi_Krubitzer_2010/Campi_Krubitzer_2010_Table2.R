@@ -18,8 +18,8 @@
 ## ("Brain weight (g)" and "Body weight (g)" spanning "Average" and "Range"), ranges with en
 ## dashes, the row label "Easter gray squirrel" (sic) as printed. Read as text; never edited here.
 ## Handled below: the "Easter" typo is flagged (Eastern gray squirrel everywhere else).
-## Cross-checks: the Methods n per group, the Table 4 df of the brain/body ANOVAs, and the
-## brain-to-body ratios and EQs quoted in the Results (means of per-animal values, p. 4496).
+## Cross-checks (the Methods n per group, the Table 4 df of the brain/body ANOVAs, and the brain-to-body
+## ratios and EQs quoted in the Results, p. 4496) are in internal_checks/ (not in this reader).
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -41,7 +41,6 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen snapshot missing: re-transcribe Table 2 from the ",
@@ -124,67 +123,8 @@ final.dataframe <- data.frame(
   stringsAsFactors = FALSE)
 rownames(final.dataframe) <- NULL
 
-## 4. CHECKS (printed values are never changed by a check) ----------
-ck <- list()
-add <- function(id, basis, obs, exp, tol, note = "") ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = round(obs, 6), expected = exp,
-  difference = round(obs - exp, 6), tolerance = round(tol, 6),
-  status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), note = note,
-  stringsAsFactors = FALSE)
-half_unit <- function(s)                   # half a unit of the last printed digit of "1.65", "680"
-  0.5 * 10^(-ifelse(grepl(".", s, fixed = TRUE), nchar(sub("^[^.]*[.]", "", s)), 0))
-
-## 4a. average, range and n: if the printed extremes are two of the n animals, the average must lie
-## between (min + max + (n - 2) min) / n and (min + max + (n - 2) max) / n
-for (i in seq_len(nrow(long))) {
-  n  <- grp$n_animals[long$gi[i]]
-  lo <- long$range_min[i]
-  hi <- long$range_max[i]
-  L  <- (lo + hi + (n - 2) * lo) / n
-  U  <- (lo + hi + (n - 2) * hi) / n
-  add(paste("feasible", grp$group[long$gi[i]], long$measure[i]),
-      "printed average vs the averages possible for n animals spanning the printed range (midpoint +/- half-width)",
-      long$average[i], (L + U) / 2,
-      (U - L) / 2 + half_unit(long$average_as_printed[i]) + half_unit(long$range_min_as_printed[i]),
-      sprintf("n = %d (Methods); possible averages %.3f to %.3f; + half a unit of the average and of the range limits",
-              n, L, U))
-}
-## 4b. Table 4 (printed p. 4499) df of the per-animal ANOVAs vs the 21 animals of the Methods
-t4 <- data.frame(label = c("Brain-to-Body", "Hemispheres-to-brain", "EQ"),
-                 df1 = c(3, 3, 3), df2 = c(17, 17, 18), stringsAsFactors = FALSE)
-for (i in seq_len(nrow(t4)))
-  add(paste("t4 df", t4$label[i]), "animals in the four groups (Methods) vs Table 4 df (df1 + df2 + 1)",
-      sum(grp$n_animals), t4$df1[i] + t4$df2[i] + 1, 0,
-      if (t4$df2[i] != 17) "the EQ row prints (3,18), i.e. 22 animals; brain-to-body and hemispheres-to-brain print (3,17)" else "")
-## 4c. Results text (p. 4496): mean +/- SEM of per-animal brain-to-body ratios (%) and EQs.
-## Table 2 holds group averages only, so the ratio of the averages is compared, allowing 2 SEMs
-## (a mean of ratios is not a ratio of means). EQ = brain / (0.026 x body^(3/4)), weights in g.
-txt <- data.frame(gi = rep(1:4, 2), what = rep(c("brain-to-body ratio (%)", "EQ"), each = 4),
-                  mean = c("0.6", "0.9", "0.7", "1", "0.88", "1.21", "1.41", "1.96"),
-                  sem = c("0.1", "0.04", "0.07", "0.03", "0.12", "0.04", "0.10", "0.06"),
-                  stringsAsFactors = FALSE)       # as printed
-avg <- function(gi, m) long$average[long$gi == gi & long$measure == m]
-for (i in seq_len(nrow(txt))) {
-  br <- avg(txt$gi[i], "brain weight")
-  bo <- avg(txt$gi[i], "body weight")
-  obs <- if (txt$what[i] == "EQ") br / (0.026 * bo^0.75) else 100 * br / bo
-  add(paste("text", txt$what[i], grp$group[txt$gi[i]]),
-      paste0("Results p. 4496: mean ", txt$what[i], " ", txt$mean[i], " +/- ", txt$sem[i],
-             " (SEM) vs the same quantity from the Table 2 averages (cross-check)"),
-      obs, as.numeric(txt$mean[i]), 2 * as.numeric(txt$sem[i]),
-      "2 printed SEMs: the text averages per-animal values")
-}
-checks <- do.call(rbind, ck)
-core <- grepl("^(feasible|t4 df)", checks$check_id)
-if (any(checks$status[core] != "pass")) warning(sum(checks$status[core] != "pass"),
-  " range/sample-size check(s) mismatch; printed values kept (see ", basename(checks_csv), ").", call. = FALSE)
-cat("Range and sample-size checks:", sum(checks$status[core] == "pass"), "pass /", sum(core),
-    "; Results text cross-checks:", sum(checks$status[!core] == "pass"), "pass /", sum(!core), "\n")
-
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

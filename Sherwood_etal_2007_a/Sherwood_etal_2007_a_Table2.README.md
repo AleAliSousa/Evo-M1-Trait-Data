@@ -13,15 +13,21 @@ The printed table runs across two pages: species, N, brain weight and the V1 blo
 | File | Role |
 |---|---|
 | `Sherwood_etal_2007_a_Table2_snapshot.csv` | Frozen transcription in the printed layout (two header rows, thousands separators kept) |
-| `Sherwood_etal_2007_a_Table2.R` | Reader: snapshot → long CSV, checks and public TSV `10.1159%2F000096986_Table2.tsv`. Frozen guard: it rewrites the snapshot from the PDF in this folder only if `refresh_snapshot <- TRUE`. The pdftools path is not tested in R; a token-count bug was fixed on 3 Dec |
+| `Sherwood_etal_2007_a_Table2.R` | Reader: snapshot → long CSV, table checks (`table_checks`) and public TSV `10.1159%2F000096986_Table2.tsv`. Frozen guard: it rewrites the snapshot from the PDF in this folder only if `refresh_snapshot <- TRUE`. The pdftools path is not tested in R; a token-count bug was fixed on 3 Dec |
+| `internal_checks/Sherwood_etal_2007_a_Table2_internal_check.R` | Cross-item check: N and genera vs the Methods; Table 3 r and RMA slopes recomputed from the genus means |
+| `internal_checks/Sherwood_etal_2007_a_Table2_internal_check.csv` | Its result, one row per check |
 | `reference_tables/Sherwood_etal_2007_a_Table2_definitions.csv` | Column definitions |
-| `reference_tables/Sherwood_etal_2007_a_Table2_checks.csv` | Check results |
 | `reference_tables/Sherwood_etal_2007_a_species_key_proposed.csv` | Proposed species-key rows (shared with Table 5) |
 
-## Checks (Python parity, 3 Dec 2026)
+## Table checks
+**In the reader** (`table_checks`, not written to a file): 36 checks, 36 pass, 0 mismatch (Python parity, 3 Dec 2026; R execution pending).
 - **In-table relation:** CB = CB ovoid + CB multipolar holds within ±1 cell/mm³ in all 36 genus × area rows (genus means are rounded).
-- **Sample:** N sums to 27 individuals and there are 18 genera, as in the Methods.
-- **Cross-table (informational):** Table 3 regressions were recomputed from these genus means (log₁₀, RMA). Total-neuron, CB, CR and PV slopes match the printed slopes (for example V1 total neurons on brain weight −0.29, V1 CR 1.39 vs 1.38). Correlations run 0.005–0.02 higher than printed. The CB ovoid and CB multipolar slopes do **not** match: recomputed V1 1.52 and 2.82 vs printed 3.47 and 1.55, and V2 1.72 and 2.88 vs printed 2.97 and 1.74. The printed slopes look swapped between the two rows, and the V1 multipolar r (0.69 recomputed vs 0.358 printed) also differs. These are Table 3 issues. The Table 2 values pass every in-table check and are kept as printed.
+
+**Cross-item check in `internal_checks/Sherwood_etal_2007_a_Table2_internal_check.R` (writes `Sherwood_etal_2007_a_Table2_internal_check.csv`):** 26 checks, 20 pass, 6 mismatch.
+- **Sample:** N sums to 27 individuals and there are 18 genera, as in the Methods (printed p. 177).
+- **Cross-table (informational):** Table 3 regressions (printed p. 184) were recomputed from these genus means (log₁₀, RMA; tolerance 0.02 for r and 0.05 for slopes). Total-neuron, CB, CR and PV slopes match the printed slopes (for example V1 total neurons on brain weight −0.29, V1 CR 1.39 vs 1.38). Correlations run 0.005–0.02 higher than printed, except V1 CB ovoid (0.817 vs 0.788 printed, just outside the tolerance) and V1 CB multipolar (below). The CB ovoid and CB multipolar slopes do **not** match: recomputed V1 1.52 and 2.82 vs printed 3.47 and 1.55, and V2 1.72 and 2.88 vs printed 2.97 and 1.74. The printed slopes look swapped between the two rows, and the V1 multipolar r (0.69 recomputed vs 0.358 printed) also differs.
+- The 6 mismatches: `T3_r V1 CB ovoid`, `T3_slope V1 CB ovoid`, `T3_r V1 CB multipolar`, `T3_slope V1 CB multipolar`, `T3_slope V2 CB ovoid` and `T3_slope V2 CB multipolar`. These are Table 3 issues. The Table 2 values pass every in-table check and are kept as printed.
+- R NOT RUN (Python mirror, 2026-12-05).
 
 ## Notes
 - The snapshot was transcribed on 3 Dec 2026 from the text layer of the Karger publisher PDF (the copy on your academia.edu page). The PDF is now in this folder (`Sherwood-2007-Scaling of inhibitory interneuro.pdf`, added by the owner on 3 Dec 2026), and all 36 row blocks match its text layer.

@@ -22,7 +22,7 @@
 ##   * Elr layer II soma size is printed "1.915" (both versions): read as 1,915 um3 (corrections);
 ##   * Elc layer II neuron-number SD "593" (CV 1.6%) is kept as printed and flagged.
 ## Tables 3-4 relay rat and human numbers from other papers (secondary; not built). Their
-## monkey values repeat this table and are used below as cross-checks.
+## monkey values and the Results text are checked in internal_checks/ (not in this reader).
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -44,7 +44,6 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen snapshot missing: re-transcribe Table 2 from the ",
@@ -191,7 +190,7 @@ final.dataframe <- data.frame(
 ## 4. CHECKS (printed values are never changed by a check) ----------
 ck <- list()
 add <- function(id, basis, obs, exp, tol, note = "") ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = round(obs, 6), expected = exp,
+  check_id = id, basis = basis, observed = round(obs, 6), printed = exp,
   difference = round(obs - exp, 6), tolerance = tol,
   status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), note = note,
   stringsAsFactors = FALSE)
@@ -232,91 +231,19 @@ for (k in c("vol", "n")) {
         if (l == "V") "Eo prints V-VI as one layer; counted under V, as the printed All row does" else "")
   }
 }
-## 4d. Results text (whole-% and "about" statements, computed from the table means)
-tot_v <- v("all", "all layers", "vol")
-tot_n <- v("all", "all layers", "n")
-text_vol_share <- c(Eo = 11, Er = 15, Elr = 7, Ei = 28, Elc = 6, Ec = 17, Ecl = 16)
-for (s in names(text_vol_share))
-  add(paste("text vol share", s), "Results: subdivision % of the entorhinal volume (whole %)",
-      round(100 * v(s, "all layers", "vol") / tot_v), text_vol_share[[s]], 0)
-text_n_share <- c(Eo = 11, Er = 14, Elr = 6, Ei = 30, Elc = 6, Ec = 16, Ecl = 15)
-for (s in names(text_n_share))
-  add(paste("text neuron share", s), "Results: subdivision % of entorhinal neurons (whole %)",
-      round(100 * v(s, "all layers", "n") / tot_n), text_n_share[[s]], 0,
-      if (s == "Ecl") "the text prints 'Elc' twice; the second (15%) is Ecl" else "")
-add("text layer III share all", "Results: layer III holds almost half (46%) of all neurons (whole %)",
-    round(100 * v("all", "III", "n") / tot_n), 46, 0)
-for (s in c("Eo", "Er"))
-  add(paste("text layer III share", s), "Results: layer III share of neurons, Eo 74% and Er 56% (whole %)",
-      round(100 * v(s, "III", "n") / v(s, "all layers", "n")), c(Eo = 74, Er = 56)[[s]], 0)
-for (s in c("Ei", "Elr", "Elc", "Ec", "Ecl"))
-  add(paste("text layer III share", s),
-      "Results: layer III share 38-42% in the other subdivisions (whole %; midpoint +/- half-range)",
-      round(100 * v(s, "III", "n") / v(s, "all layers", "n")), 40, 2)
-for (s in c("Eo", "Er"))
-  add(paste("text layer II share", s), "Results: layer II share 10% in Eo and Er (whole %)",
-      round(100 * v(s, "II", "n") / v(s, "all layers", "n")), 10, 0)
-for (s in c("Ei", "Elr", "Elc", "Ec", "Ecl"))
-  add(paste("text layer II share", s),
-      "Results: layer II share 13-21% in the other subdivisions (whole %; midpoint +/- half-range)",
-      round(100 * v(s, "II", "n") / v(s, "all layers", "n")), 17, 4)
-add("text layer I vol Eo", "Results: layer I is 7.5% of the Eo volume",
-    v("Eo", "I", "vol", "percent_of_total"), 7.5, 0)
-add("text layer I vol Er", "Results: layer I is 9.2% of the Er volume",
-    v("Er", "I", "vol", "percent_of_total"), 9.2, 0)
-for (s in c("Ei", "Elr", "Elc", "Ec", "Ecl"))
-  add(paste("text layer I vol", s),
-      "Results: layer I is 14.5-18.6% of the volume of the other subdivisions (midpoint +/- half-range)",
-      v(s, "I", "vol", "percent_of_total"), 16.55, 2.05)
-add("text layer III vol Eo", "Results: layer III is 67.1% of the Eo volume",
-    v("Eo", "III", "vol", "percent_of_total"), 67.1, 0)
-add("text layer III vol Er", "Results: layer III is 50.9% of the Er volume",
-    v("Er", "III", "vol", "percent_of_total"), 50.9, 0)
-for (s in c("Ei", "Elr", "Elc", "Ec", "Ecl"))
-  add(paste("text layer III vol", s),
-      "Results: layer III is 33.0-37.2% of the volume of the other subdivisions (midpoint +/- half-range)",
-      v(s, "III", "vol", "percent_of_total"), 35.1, 2.1)
-sup_deep <- function(s) {                # (II + III) / (V + VI); Eo prints V-VI as one layer
-  deep <- if (s == "Eo") v(s, "V-VI", "n") else v(s, "V", "n") + v(s, "VI", "n")
-  (v(s, "II", "n") + v(s, "III", "n")) / deep
+table_checks <- do.call(rbind, ck)
+if (exists("table_checks") && nrow(table_checks)) {
+  bad <- table_checks[table_checks$status != "pass", , drop = FALSE]
+  message("table_checks: ", sum(table_checks$status == "pass"), " pass, ",
+          sum(table_checks$status == "mismatch"), " mismatch, ",
+          sum(table_checks$status == "not_evaluable"), " not evaluable")
+  if (nrow(bad)) for (k in seq_len(nrow(bad)))
+    warning("Table check ", bad$check_id[k], ": printed ", bad$printed[k], ", observed ",
+            signif(bad$observed[k], 6), " (", bad$note[k], ")", call. = FALSE)
 }
-add("text sup/deep Eo", "Results: about five times more neurons in layers II-III than in V-VI in Eo",
-    sup_deep("Eo"), 5, 0.5)
-add("text sup/deep Er", "Results: about two times more in Er", sup_deep("Er"), 2, 0.5)
-add("text sup/deep others", "Results: about 25% more on average in the other five subdivisions (mean of the five ratios)",
-    mean(sapply(c("Ei", "Elr", "Elc", "Ec", "Ecl"), sup_deep)), 1.25, 0.05)
-iii_ii <- function(s) v(s, "III", "n") / v(s, "II", "n")
-add("text III/II Eo", "Results: about 7.5 times more layer III than layer II neurons in Eo",
-    iii_ii("Eo"), 7.5, 0.5)
-add("text III/II Er", "Results: about six times in Er", iii_ii("Er"), 6, 0.5)
-add("text III/II Ei", "Results: about three times in Ei", iii_ii("Ei"), 3, 0.5)
-for (s in c("Elr", "Elc", "Ec", "Ecl"))
-  add(paste("text III/II", s),
-      "Results: between 2 and 2.5 times in the remaining subdivisions (midpoint +/- half-range)",
-      iii_ii(s), 2.25, 0.25,
-      "ratio of the printed means; the paper's Figure 5b may average per-animal ratios")
-## 4e. Tables 3 and 4 print the monkey values of this table
-deep_all <- v("all", "V", "n") + v("all", "VI", "n")
-add("t3 monkey II mean", "Table 3/4 monkey layer II", v("all", "II", "n"), 499784, 0)
-add("t3 monkey II sd", "Table 3 monkey layer II SD", v("all", "II", "n", "sd"), 64505, 0)
-add("t3 monkey III mean", "Table 3/4 monkey layer III", v("all", "III", "n"), 1621012, 0)
-add("t3 monkey III sd", "Table 3 monkey layer III SD", v("all", "III", "n", "sd"), 102823, 0)
-add("t3 monkey V+VI mean", "Table 3/4 monkey layers V+VI (= V + VI here)", deep_all, 1411615, 0)
-add("t3 monkey total mean", "Table 3/4 monkey, all layers", v("all", "all layers", "n"), 3532411, 0)
-add("t3 monkey total sd", "Table 3 monkey, all layers SD", v("all", "all layers", "n", "sd"), 252997, 0)
-add("t4 monkey (II+III)/(V+VI)", "Table 4 monkey ratio (2 decimals)",
-    round((v("all", "II", "n") + v("all", "III", "n")) / deep_all, 2), 1.50, 0)
-add("t4 monkey III/II", "Table 4 monkey ratio (2 decimals)",
-    round(v("all", "III", "n") / v("all", "II", "n"), 2), 3.24, 0)
-checks <- do.call(rbind, ck)
-if (any(checks$status != "pass")) warning(sum(checks$status != "pass"),
-  " check(s) mismatch; printed values kept (see ", basename(checks_csv), ").", call. = FALSE)
-cat("Checks:", sum(checks$status == "pass"), "pass /", nrow(checks), "\n")
 
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

@@ -1,0 +1,4 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"60-dB low limit (Hz)","60-dB low-frequency limit of the mean audiogram (Hz)",97.56,96,1.56,10,"pass","p. 1586, Results: range at 60 dB SPL extends from 96 Hz"
+"60-dB high limit (kHz)","60-dB high-frequency limit of the mean audiogram (kHz)",48.66,49,-0.34,2,"pass","p. 1586: to about 49 kHz"
+"Freq of largest A-B difference (Hz)","Frequency of the largest A-B difference (Hz)",63,63,0,0.05,"pass","p. 1586: largest difference occurring at 63 Hz"

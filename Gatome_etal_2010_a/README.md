@@ -14,6 +14,12 @@ Gatome, C. W., Slomianka, L., Mwangi, D. K., Lipp, H.-P., & Amrein, I. (2010). T
 
 The candidate list proposed the item name `Gatome_etal_2010_a_MEClayerIIproportions`. These items use the printed table numbers instead, following the repo convention. Both are **R NOT RUN** (Python parity).
 
+## Internal checks (`internal_checks/`)
+| File | Compares |
+|---|---|
+| `internal_checks/Gatome_etal_2010_a_Table1_internal_check.R` / `.csv` | Table 1 proportions vs the Abstract's approximate shares (10 checks: 6 pass, 4 mismatch, informational) |
+| `internal_checks/Gatome_etal_2010_a_Table2_internal_check.R` / `.csv` | Table 2 per-animal values vs the Results-text means, SDs and CEs (6 checks: 6 pass) |
+
 ## Not built
 - **Table 3.** Qualitative cytoarchitecture comparison with primates and rodents.
 - **Table 4.** Encephalisation, neocortex, hippocampus and schizocortex indices. These are secondary, from Baron et al. 1996b and Stephan et al.
@@ -25,3 +31,7 @@ The candidate list proposed the item name `Gatome_etal_2010_a_MEClayerIIproporti
 - [ ] Run both readers in R, then run `_tools/file_list.R`.
 - [ ] Register the items in `__ReadMe.xlsx` (`Gatome_etal_2010_a_registry_rows.csv`; Item encoded = `10.1007%2Fs00429-010-0239-z_<Item number>`).
 - [ ] Add the species-key rows in `reference_tables/Gatome_etal_2010_a_species_key_proposed.csv`.
+- [ ] Run `internal_checks/Gatome_etal_2010_a_Table1_internal_check.R` (R NOT RUN)
+- [ ] Run `internal_checks/Gatome_etal_2010_a_Table2_internal_check.R` (R NOT RUN)
+- [ ] Delete the superseded `reference_tables/Gatome_etal_2010_a_Table1_checks.csv` (checks are no longer written to the paper folder)
+- [ ] Delete the superseded `reference_tables/Gatome_etal_2010_a_Table2_checks.csv` (checks are no longer written to the paper folder)

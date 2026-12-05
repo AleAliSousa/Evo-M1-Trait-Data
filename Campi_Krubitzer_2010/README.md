@@ -20,10 +20,14 @@ The candidate note asked for Table 3, the "percentage of dorsolateral cortex occ
 Both items are **R NOT RUN**: their CSVs, checks and public TSVs were written by a Python parity of the R scripts (`parity.py`).
 
 **Checks.**
-- Table 3: 172 of 183 pass.
-  - All 89 in-table and sample-size checks pass: every printed Mean and SEM reproduces from the hemisphere values, and the hemisphere counts match the Methods and the Table 4 df.
+- Table 3: 68 of 68 in-table checks pass in the reader (`table_checks`); the internal check passes 104 of 115.
+  - All 89 in-table and sample-size checks pass (68 in the reader, 21 in the internal check): every printed Mean and SEM reproduces from the hemisphere values, and the hemisphere counts match the Methods and the Table 4 df.
   - The 11 mismatches are Results-text values and one Table 4 F; see the item README.
-- Table 2: 18 of 19 pass. The mismatch is the Table 4 EQ df, which imply 22 animals instead of 21.
+- Table 2: no in-table checks in the reader; the internal check passes 18 of 19. The mismatch is the Table 4 EQ df, which imply 22 animals instead of 21.
+
+**Internal checks** (`internal_checks/`):
+- `Campi_Krubitzer_2010_Table2_internal_check.R` writes `Campi_Krubitzer_2010_Table2_internal_check.csv` (Table 2 against the Methods, the Table 4 df and the Results text).
+- `Campi_Krubitzer_2010_Table3_internal_check.R` writes `Campi_Krubitzer_2010_Table3_internal_check.csv` (Table 3 against the Methods, Table 4 and the Results text).
 
 ## Not built
 - **Table 1** (lifestyle information by rodent group): habitat, diel pattern, mating pattern, gestation, weaning, sexual maturity, lifespan and diet. These are background descriptors with no sources cited, not measured in this study, and the laboratory-rat habitat cell is blank. The dataset already holds activity pattern and life history from compilations.
@@ -47,7 +51,7 @@ Both items are **R NOT RUN**: their CSVs, checks and public TSVs were written by
 - [ ] **Move the PDF.** Move `Campi-2010-Comparative studies.pdf` from the repo root into `Campi_Krubitzer_2010/`.
 - [ ] **Register the items.** Paste `Campi_Krubitzer_2010_registry_rows.csv` into `__ReadMe.xlsx` (Item encoded = `10.1002%2Fcne.22466_Table3` and `10.1002%2Fcne.22466_Table2`). The R scripts stop without it.
 - [ ] **Run the R scripts.** Run `Campi_Krubitzer_2010_Table3.R` and `Campi_Krubitzer_2010_Table2.R`, then `_tools/file_list.R`.
-- [ ] **Decide: the 06–134 LM, 19 (OT) "0.00".** It is read here as not measured (NA; a flagged correction in R). The printed mean (4.81), SEM (0.44) and Table 4 df (1,7) all leave it out. To keep 0 instead, add `corrections <- corrections[0, ]` after the `corrections` table in the R script; the OT mean, SEM and df checks will then mismatch.
+- [ ] **Decide: the 06–134 LM, 19 (OT) "0.00".** It is read here as not measured (NA; a flagged correction in R). The printed mean (4.81), SEM (0.44) and Table 4 df (1,7) all leave it out. To keep 0 instead, add `corrections <- corrections[0, ]` after the `corrections` table in the R script and in `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.R`; the OT mean, SEM and df checks will then mismatch.
 - [ ] **Decide: laboratory vs wild-caught Norway rats.** Both are *Rattus norvegicus*; the `population` column keeps them apart. Decide whether the compile pools them or keeps them as two populations. They differ in S1 and A1 + AAF size and in brain-to-body ratio.
 - [ ] **Measure term.** Keep "% of dorsolateral cortex" as its own term, as the candidate note asks.
   - It cannot be converted to mm², because the dorsolateral cortex area is not printed.
@@ -63,3 +67,7 @@ Both items are **R NOT RUN**: their CSVs, checks and public TSVs were written by
 
   Decide whether a note is wanted in the compiled trait definitions.
 - [ ] **Optional:** build the Results-text ratios (hemispheres-to-brain %, brain-to-body %, EQ; p. 4496) as `Campi_Krubitzer_2010_ResultsText`.
+- [ ] Run `internal_checks/Campi_Krubitzer_2010_Table2_internal_check.R` (R NOT RUN).
+- [ ] Run `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.R` (R NOT RUN).
+- [ ] Delete the superseded `reference_tables/Campi_Krubitzer_2010_Table2_checks.csv` (checks are no longer written to the paper folder).
+- [ ] Delete the superseded `reference_tables/Campi_Krubitzer_2010_Table3_checks.csv` (checks are no longer written to the paper folder).

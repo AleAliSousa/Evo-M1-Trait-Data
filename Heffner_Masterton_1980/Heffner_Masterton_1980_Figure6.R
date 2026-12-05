@@ -84,31 +84,6 @@ final.dataframe <- data.frame(
   source_y_px = as.numeric(snap$source_y_px),
   stringsAsFactors = FALSE)
 
-## 4. CHECKS AGAINST THE PAPER'S TEXT (reported, not enforced) -------
-mean_curve <- aggregate(threshold_dB_SPL ~ frequency_kHz,
-                        data = final.dataframe[final.dataframe$data_role == "primary", ], FUN = mean)
-limit60 <- function(mc, side) {
-  mc <- mc[order(mc$frequency_kHz), ]
-  y <- mc$threshold_dB_SPL; x <- log2(mc$frequency_kHz)
-  i <- if (side == "low") which(y[-length(y)] >= 60 & y[-1] < 60)[1] else rev(which(y[-length(y)] < 60 & y[-1] >= 60))[1]
-  if (is.na(i)) return(NA_real_)
-  2^(x[i] + (60 - y[i]) * (x[i + 1] - x[i]) / (y[i + 1] - y[i]))
-}
-pick <- function(f, a = NULL) {
-  r <- final.dataframe[abs(final.dataframe$frequency_kHz - f) < 1e-9, ]
-  if (!is.null(a)) r <- r[r$series_as_printed %in% a, ]
-  r$threshold_dB_SPL
-}
-checks <- data.frame(
-  check = c("Threshold at 50 Hz (dB SPL)", "62 kHz heard at 70 dB SPL: C", "B"),
-  stated = c(55, 70, 70),
-  digitised = c(pick(0.05, "C"), pick(62, "C"), pick(62, "B")),
-  tolerance = c(2, 2, 2),
-  source = c("p. 1591: threshold at 50 Hz of 55 dB SPL", "p. 1591: able to hear 62 kHz at 70 dB SPL", ""))
-checks$result <- ifelse(is.na(checks$digitised), "not evaluable",
-                  ifelse(abs(checks$digitised - checks$stated) <= checks$tolerance, "pass", "differs"))
-print(checks, row.names = FALSE)
-
 ## 5. WRITE CSV + PUBLIC TSV ------------------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {

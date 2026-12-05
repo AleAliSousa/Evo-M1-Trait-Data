@@ -1,0 +1,23 @@
+{
+  "item_name": "Kooijmans_etal_2020_Figure6",
+  "doi": "10.1093/texcom/tgaa068",
+  "figure": "Figure 6",
+  "pdf_filename": "Kooijmans-2020-A Quantitative Comparison of In.pdf",
+  "pdf_sha256": "2e1df447b44d06573401eb550bf43213a9cc0b1d9f910d9fc40eea2f3770d766",
+  "pdf_page": 8,
+  "printed_page": 8,
+  "native_bitmap_object": "Im6 (PDF object 202, DCTDecode JPEG, 300 dpi)",
+  "bitmap_width": 2000,
+  "bitmap_height": 1952,
+  "bitmap_sha256": "26ba120af47aa72ebc88cbd7fae5897d0ad5f255e1e55d01fc314e0a8caee1b9",
+  "extraction": "pypdfium2 get_bitmap(render=False) of the embedded image, saved untouched as PNG (pixel-identical to a fresh decode); copied as reference_tables/Kooijmans_etal_2020_Figure6_source.png",
+  "coordinate_origin": "zero-based, upper-left; x to the right, y downwards; native bitmap pixels",
+  "reader": "Microsoft Copilot (AI assistant)",
+  "date": "2026-12-05",
+  "reading_uncertainty": "vertex line centres +/-1 to 1.5 px (1 px + half the difference of the two adjacent segment fits; 1.5 px from one fit): about +/-0.0005 to 0.0009 (Mouse), 0.0003 to 0.0005 (Macaque), 0.0012 to 0.0019 (Mouse 1, 2), 0.0006 to 0.0010 (Monkey A, R); 52 of 288 vertices not read (hidden); excludes biological sampling error",
+  "checks_independent": true,
+  "errorbar_type": "SEM (shaded bands, caption); not read",
+  "calibration": "two labelled y ticks per panel; vertices on an equal grid between the y-axis line and the right-end tick",
+  "omissions": "coexpression lines (faint, overlapping, near zero), SEM bands (translucent, overlapping), panel C (enlarged repeat)",
+  "registry_source": "__ReadMe.xlsx, matched by Item name (row to be pasted from Kooijmans_etal_2020_figures_registry_rows.csv)"
+}

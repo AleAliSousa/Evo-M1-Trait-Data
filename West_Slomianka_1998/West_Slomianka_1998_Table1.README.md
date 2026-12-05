@@ -11,12 +11,15 @@ Table 1 (printed p. 70, PDF p. 2) lists the five male donors whose left entorhin
 | File | Role |
 |---|---|
 | `West_Slomianka_1998_Table1_snapshot.csv` | Frozen transcription; the wrapped column headings are joined into one header row |
-| `West_Slomianka_1998_Table1.R` | Reader: snapshot → analysis CSV, checks and public TSV `10.1002%2F(SICI)1098-1063(1998)8%3A1%3C69%3A%3AAID-HIPO7%3E3.0.CO;2-2_Table1.tsv` |
+| `West_Slomianka_1998_Table1.R` | Reader: snapshot → analysis CSV and public TSV `10.1002%2F(SICI)1098-1063(1998)8%3A1%3C69%3A%3AAID-HIPO7%3E3.0.CO;2-2_Table1.tsv` |
 | `reference_tables/West_Slomianka_1998_Table1_definitions.csv` | Column definitions |
-| `reference_tables/West_Slomianka_1998_Table1_checks.csv` | Check results |
+| `internal_checks/West_Slomianka_1998_Table1_internal_check.R` | Cross-item check: Table 1 against the Methods text |
+| `internal_checks/West_Slomianka_1998_Table1_internal_check.csv` | Cross-item check results, one row per check |
 
-## Checks (Python parity, 4 Dec 2026): 4 of 4 pass
-The table prints no totals. The Methods agree with it: five males, aged 19 to 58 years.
+## Table checks
+**In the reader** (`table_checks`): none. The table prints no totals and nothing in it is derived, so the reader has no table check.
+
+**Cross-item check in `internal_checks/West_Slomianka_1998_Table1_internal_check.R`** (writes `West_Slomianka_1998_Table1_internal_check.csv`): Table 1 against the Methods ("Cortical Material", pp. 69–70); 4 of 4 pass. The Methods agree with the table: five males, aged 19 to 58 years. R NOT RUN (Python mirror, 2026-12-05).
 
 ## Notes
 - **Methods:** the brains were immersion-fixed in 4% phosphate-buffered formalin for 6–36 months. The material was collected in Denmark. None of the subjects had a history of psychiatric disorder, neurological disease or long-term illness. The paper does not say whether brain weight is fresh or fixed.

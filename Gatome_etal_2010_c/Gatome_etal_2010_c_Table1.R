@@ -32,7 +32,6 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen manual snapshot missing: re-transcribe from the PDF in this folder.", call. = FALSE)
@@ -68,24 +67,8 @@ final.dataframe$n_animals <- final.dataframe$n_male + final.dataframe$n_female
 final.dataframe <- cbind(record_id = sprintf("r%04d", seq_len(nrow(final.dataframe))),
                          row_type = "data", final.dataframe, stringsAsFactors = FALSE)
 
-## 4. CHECKS ----------------------------------------------------------
-ck <- list()
-add <- function(id, basis, obs, exp, tol) ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = obs, expected = exp, difference = round(obs - exp, 6),
-  tolerance = tol, status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), stringsAsFactors = FALSE)
-add("n_total", "sum of group n vs 17 animals (Methods)", sum(final.dataframe$n_animals), 17, 0)
-add("n_young", "young n vs PCNA young n in Table 2", sum(final.dataframe$n_animals[final.dataframe$age_group == "young"]), 8, 0)
-add("n_adult", "adult n vs PCNA adult n in Table 2", sum(final.dataframe$n_animals[final.dataframe$age_group == "adult"]), 9, 0)
-add("n_set1_young", "Young1 n vs Table 2 DCX/GC n (7)", final.dataframe$n_animals[1], 7, 0)
-add("n_set1_adult", "Adult1 n vs Table 2 DCX/GC n (7)", final.dataframe$n_animals[3], 7, 0)
-checks <- do.call(rbind, ck)
-if (any(checks$status != "pass")) warning(sum(checks$status != "pass"), " checks mismatch; printed values kept.")
-cat("Checks:", sum(checks$status == "pass"), "pass /", nrow(checks), "\n")
-
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

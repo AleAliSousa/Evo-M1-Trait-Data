@@ -11,7 +11,7 @@
 ## layout (one row per animal, species label once per group, thousands separators kept). The
 ## values were first taken from the ZORA postprint (animals as columns there) and are identical.
 ## Results text (p. 387): E. helvum mean 62,022 (SD 8,469, CE = 0.08); E. wahlbergi 30,675
-## (SD 2,470, CE = 0.09). Read as text and never edited here.
+## (SD 2,470, CE = 0.09); compared in internal_checks/. Read as text and never edited here.
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -33,7 +33,6 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen manual snapshot missing: re-transcribe Table 2 from the PDF in this folder (p. 387).", call. = FALSE)
@@ -64,26 +63,8 @@ final.dataframe <- data.frame(
 final.dataframe <- cbind(record_id = sprintf("r%04d", seq_len(nrow(final.dataframe))),
                          row_type = "data", final.dataframe, stringsAsFactors = FALSE)
 
-## 4. CHECKS: Results text means/SD/CE ----------------------------------
-ck <- list()
-add <- function(id, basis, obs, exp, tol) ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = obs, expected = exp, difference = round(obs - exp, 6),
-  tolerance = tol, status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), stringsAsFactors = FALSE)
-txt <- list("E. helvum" = c(62022, 8469, 0.08), "E. wahlbergi" = c(30675, 2470, 0.09))
-for (s in names(txt)) {
-  x <- final.dataframe[final.dataframe$species_as_published == s, ]
-  add(paste("mean", s), "mean of 4 animals vs Results text", round(mean(x$total_neurons)), txt[[s]][1], 1)
-  add(paste("sd", s), "SD (n-1) of 4 animals vs Results text", round(sd(x$total_neurons)), txt[[s]][2], 1)
-  add(paste("ce_mean", s), "mean CE vs Results text (2 decimals)", round(mean(x$coefficient_of_error), 2), txt[[s]][3], 0.005)
-}
-checks <- do.call(rbind, ck)
-if (any(checks$status != "pass")) warning(sum(checks$status != "pass"), " checks mismatch; printed values kept.")
-cat("Checks:", sum(checks$status == "pass"), "pass /", nrow(checks), "\n")
-
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

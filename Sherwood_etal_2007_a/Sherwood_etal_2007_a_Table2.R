@@ -38,7 +38,6 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 
@@ -115,9 +114,10 @@ final.dataframe <- cbind(record_id = sprintf("r%04d", seq_len(nrow(final.datafra
                          row_type = "data", final.dataframe, stringsAsFactors = FALSE)
 
 ## 4. CHECKS (keep printed values; flag, never balance) --------------------
+## Table checks only (build HOWTO sec. 7a); N and genera vs the Methods and the Table 3 recomputation are in internal_checks/.
 ck <- list()
 add <- function(id, basis, obs, exp, tol, note = "") ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = obs, expected = exp, difference = obs - exp,
+  check_id = id, basis = basis, observed = obs, printed = exp, difference = obs - exp,
   tolerance = tol, status = ifelse(abs(obs - exp) <= tol, "pass", "mismatch"), note = note,
   stringsAsFactors = FALSE)
 for (i in seq_len(nrow(d))) for (a in c("V1", "V2")) {
@@ -125,33 +125,19 @@ for (i in seq_len(nrow(d))) for (a in c("V1", "V2")) {
   add(paste("CB_sum", d[i, 1], a), "CB ovoid + CB multipolar vs printed CB (in-table relation)",
       num(d[i, o + 3]) + num(d[i, o + 4]), num(d[i, o + 2]), 1, "+/-1 allowed for rounding of genus means")
 }
-add("N_total", "sum of N vs 27 individuals (Methods; Table 1 rows)", sum(as.integer(d[, 2])), 27, 0)
-add("genera", "rows vs 18 genera (Methods)", nrow(d), 18, 0)
-## Table 3 (printed p. 184) recomputed from these genus means: RMA slope = sign(r) sd(log y)/sd(log x)
-lg <- function(j) log10(num(d[, j]))
-t3 <- data.frame(x = c(3, 3, 4, 4, 4, 4, 4, 10, 10, 10, 10, 10), y = c(4, 10, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15),
-  lab = c("BW~V1 total", "BW~V2 total", "V1 CB", "V1 CB ovoid", "V1 CB multipolar", "V1 CR", "V1 PV",
-          "V2 CB", "V2 CB ovoid", "V2 CB multipolar", "V2 CR", "V2 PV"),
-  r = c(-0.586, -0.562, 0.815, 0.788, 0.358, 0.757, 0.561, 0.745, 0.716, 0.600, 0.824, 0.768),
-  slope = c(-0.29, -0.31, 1.68, 3.47, 1.55, 1.38, 1.12, 1.74, 2.97, 1.74, 1.10, 1.07))
-for (k in seq_len(nrow(t3))) {
-  x <- lg(t3$x[k]); y <- lg(t3$y[k]); r <- cor(x, y)
-  add(paste("T3_r", t3$lab[k]), "Pearson r of log10 genus means vs printed Table 3 r (cross-table, informational)",
-      round(r, 3), t3$r[k], 0.02)
-  add(paste("T3_slope", t3$lab[k]), "RMA slope of log10 genus means vs printed Table 3 slope (cross-table, informational)",
-      round(sign(r) * sd(y) / sd(x), 2), t3$slope[k], 0.05)
+table_checks <- do.call(rbind, ck)
+if (exists("table_checks") && nrow(table_checks)) {
+  bad <- table_checks[table_checks$status != "pass", , drop = FALSE]
+  message("table_checks: ", sum(table_checks$status == "pass"), " pass, ",
+          sum(table_checks$status == "mismatch"), " mismatch, ",
+          sum(table_checks$status == "not_evaluable"), " not evaluable")
+  if (nrow(bad)) for (k in seq_len(nrow(bad)))
+    warning("Table check ", bad$check_id[k], ": printed ", bad$printed[k], ", observed ",
+            signif(bad$observed[k], 6), " (", bad$note[k], ")", call. = FALSE)
 }
-checks <- do.call(rbind, ck)
-core <- checks[grepl("^(CB_sum|N_total|genera)", checks$check_id), ]
-if (any(core$status != "pass")) warning(sum(core$status != "pass"), " core table checks mismatch; printed values kept.")
-cat("Core checks:", sum(core$status == "pass"), "pass /", nrow(core), "; Table 3 cross-checks:",
-    sum(checks$status[!checks$check_id %in% core$check_id] == "pass"), "pass /",
-    sum(!checks$check_id %in% core$check_id), "\n")
 
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

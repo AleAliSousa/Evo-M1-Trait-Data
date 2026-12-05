@@ -33,13 +33,19 @@ Definitions: `reference_tables/Maliković_etal_2025_EcoEvoHippoEcologicalFactors
 **Species.** `species_as_published` keeps the printed labels (the same 65 labels as the analysed rows of the neuron-number item); accepted names are proposed in `reference_tables/Maliković_etal_2025_species_key_proposed.csv`.
 
 ## Table checks
-The reader's section 3 runs 78 checks: 77 pass, 1 mismatch. Values are kept as printed.
+Reader and internal check edited 2026-12-05 (the checks against the article text moved from the reader to the end of the internal check; the reader's CSV/TSV unchanged; the internal-check CSV gains 5 rows, written by a Python mirror; R NOT RUN).
+
+**(1) In the reader** (`table_checks`, not written to a file): section 3 runs 73 checks: 72 pass, 1 mismatch. All exact (tolerance 0); values are kept as printed.
 - `data` and `data_annotated` hold the same values in all 9 columns (9 checks).
-- 65 species, 11 orders; HomeRange printed for 56 species (the "56 data"); the 9 blank home ranges are exactly the 9 values coloured as estimates in `HomeRange_plus_estimate`, 8 species plus humans ("could not be found for eight species", Methods); no other column carries the estimate colour (6 checks).
-- Value domains: DietBreadth 1-8 (printed 1-7, as the Fig. 5 legend says), HabitatBreadth 1-4, TrophicLevel 1-3, no blank outside HomeRange; every printed reference number is in the list 1-53, and all 53 are cited (7 checks).
+- The 9 blank home ranges are exactly the 9 values coloured as estimates in `HomeRange_plus_estimate`; no other column carries the estimate colour (2 checks).
+- Value domains: DietBreadth 1-8, HabitatBreadth 1-4, TrophicLevel 1-3, no blank outside HomeRange; every printed reference number is in the list 1-53, and all 53 are cited (6 checks).
 - **HomeRange_plus_estimate = HomeRange where HomeRange is printed (56 checks, 55 pass):** *Glis glis* prints 0.029775 km² in HomeRange and 0.29775 in HomeRange_plus_estimate (10 times larger; both cells coloured as corrected). The 56-species and the 65-species analyses therefore used different home ranges for this species. Kept as printed.
 
-Cross-item check (`internal_checks/Maliković_etal_2025_EcoEvoHippoEcologicalFactors_internal_check.R`, build HOWTO §7b): the 65 species of this workbook are exactly the analysed species of the neuron-number workbook, with the same order and family (133 of 133).
+**(2) Cross-item check in `internal_checks/Maliković_etal_2025_EcoEvoHippoEcologicalFactors_internal_check.R` (writes `Maliković_etal_2025_EcoEvoHippoEcologicalFactors_internal_check.csv`; build HOWTO §7b):** 138 checks, all pass.
+- The 65 species of this workbook are exactly the analysed species of the neuron-number workbook, with the same order and family (133 of 133).
+- **Against the article text (5 checks, all pass; moved from the reader and appended after the 133 rows, which are unchanged):** 65 species, 11 orders (Abstract); HomeRange printed for 56 species (the "56 data", Results); blank home ranges for 8 species besides humans ("could not be found for eight species", Methods; humans are the ninth); DietBreadth printed 1-7, as the Fig. 5 legend says. Exact (tolerance 0); the printed values are typed in the script as constants with their locus.
+
+R NOT RUN (Python mirror, 2026-12-05).
 
 Cross-publication check in the restricted repo, `restricted_checks/_cross_table/Maliković_etal_2025_EcoEvoHippoEcologicalFactors_vs_Jones_etal_2009/` (run 4 Dec 2026): of 325 values, 313 behave as their colour says against PanTHERIA. 5 unmarked values differ from PanTHERIA (home ranges of *Apodemus flavicollis*, *A. sylvaticus*, *Canis aureus* and the house mouse; habitat breadth of *Meles meles*), and 7 values marked as supplemented equal PanTHERIA (the dog rows carry wolf values, as the workbook notes; 3 values of *Myotis daubentonii*).
 

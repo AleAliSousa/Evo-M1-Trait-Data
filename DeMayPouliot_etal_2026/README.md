@@ -10,7 +10,7 @@ DeMay-Pouliot, L., Rothman, R. S., Mathew, V., McNamara, M., Berrios, A., Parks,
 | `Supplementary material-SI_Figure_01.pdf` | within- vs between-species variation per grade for HVI, Crus I and Crus II; its printed n per grade are used by the internal check |
 | `Supplementary material-SI_Figure_02.pdf` | relative HVI, Crus I and Crus II size vs behavioural measures (species points; not built) |
 | `DeMayPouliot_etal_2026_SupplementaryTable2.*` | cerebellar lobule volumes per specimen: R reader, CSV (103 rows), README |
-| `internal_checks/` | Supplementary Table 1 and Figure 1 vs Table 2 (77/78) |
+| `internal_checks/` | `DeMayPouliot_etal_2026_SupplementaryTable2_internal_check.R` and its `.csv`: Supplementary Table 1, Supplementary Figure 1 and the Abstract vs Table 2 (79/80) |
 | `reference_tables/` | definitions; proposed species-key rows for `_keys/Stephan/species_key.csv` |
 | `DeMayPouliot_etal_2026_registry_rows.csv` | the manual registry fields set on 4 Dec 2026 (row added to `__ReadMe.xlsx`) |
 
@@ -20,6 +20,7 @@ Not built: Supplementary Table 1 as its own item (species list and N only; offer
 
 ## Open checks (owner)
 - [x] R run on the Mac, 4 Dec 2026: reader 105/108 and internal check 77/78, as built; CSV, public TSV and check CSV byte-identical to the Python mirror; `_tools/file_list.R` matched the public TSV (column L).
+- [ ] Re-run the reader and `internal_checks/DeMayPouliot_etal_2026_SupplementaryTable2_internal_check.R` (checks moved 5 Dec: the two Abstract checks; expected reader 103/106, internal check 79/80; R NOT RUN since the edit).
 - [ ] **Article PDF:** add it to the folder and confirm from the Methods: units (mm³ inferred), side (whole structures inferred), how the volumes were estimated, and the lobule limits (what "Anterior" and "CII-HVIIb" include).
 - [ ] **Specimen code 1532** is printed for *Aotus trivirgatus* (row 9) and *Saguinus oedipus* (row 78); in the Zilles collection catalogue 1532 is a *Saguinus oedipus*. Which code belongs to the *Aotus*?
 - [ ] **Copied cells?** *Microcebus murinus* M87: HVI = CII-HVIIb = 13.41782657; *Cebus apella* 1347 and 196062: the same Vermal VI-IX, 1207.413.

@@ -16,7 +16,7 @@
 ## viewer was available). The text layer runs some neighbouring cells together (e.g. "856.236.43",
 ## "550.88148.86206.31", "AMNH 179092353.90"); they were split by the printed 2-decimal format and
 ## by the specimen numbers printed in Supplementary Tables 3-4. Every row passes the in-table checks
-## below, and the values reproduce the sums of squares of Supplementary Table 1 and the permutation
+## below; internal_checks/ reproduces the sums of squares of Supplementary Table 1 and the permutation
 ## statistics of the article's Table 1. Species keep the printed underscores. The blue colouring
 ## (newly generated data) is NOT in the text layer: taxon_note gives what the Methods (p. 11) say
 ## is new; confirm the blue cells on the PDF during the human visual check.
@@ -43,8 +43,6 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
-t4_snapshot  <- file.path(folder, "Bertrand_etal_2021_SupplementaryTable4_snapshot.csv")
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen manual snapshot missing: re-transcribe Supplementary ",
@@ -90,7 +88,7 @@ binomial <- sub("_", " ", body$species, fixed = TRUE)
 binomial[binomial == "Callosciurus sp"] <- "Callosciurus sp."
 
 ## Fossil vs extant: the 13 extinct species named in the Methods (article p. 11); the same split is
-## printed as "Status" in Supplementary Table 4 (checked below when that snapshot is present).
+## printed as "Status" in Supplementary Table 4 (checked in internal_checks/).
 extinct <- c("Paramys copei", "Paramys delicatus", "Pseudotomus horribilis", "Pseudotomus oweni",
   "Pseudotomus petersoni", "Pseudotomus hians", "Reithroparamys delicatissimus",
   "Rapamys atramontis", "Ischyromys typus", "Cedromus wilsoni", "Protosciurus rachelae",
@@ -206,7 +204,7 @@ stopifnot(nrow(final.dataframe) == 532L)
 ## 4. CHECKS (printed values are never changed by a check) ----------
 ck <- list()
 add <- function(id, basis, obs, exp, tol, note = "") ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = round(obs, 6), expected = exp,
+  check_id = id, basis = basis, observed = round(obs, 6), printed = exp,
   difference = round(obs - exp, 6), tolerance = round(tol, 6),
   status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), note = note,
   stringsAsFactors = FALSE)
@@ -232,17 +230,10 @@ for (j in seq_len(nrow(pct_def))) for (i in seq_len(nrow(w))) {
       0.005 + est * (0.005 / x + 0.005 / den), "in-table relation; rounding of the printed values")
 }
 
-## 4b. PEQ. (i) The Methods equation (article p. 12: Ec = 0.42 x body mass^0.57) does not give the
-## printed PEQ; (ii) the printed PEQ follows one power law fitted to the 38 printed rows (row-wise
+## 4b. PEQ: the printed PEQ follows one power law fitted to the 38 printed rows (row-wise
 ## internal-consistency check; it would expose a misread PEQ, brain volume or body mass).
+## The Methods equation (article p. 12) is compared in internal_checks/.
 peq_tol <- 0.005 + w$peq * 0.005 / w$bv
-peq_methods <- w$bv / (0.42 * w$bm^0.57)
-dm <- w$peq - peq_methods
-add("peq methods equation", "rows where Ec = 0.42 x BM^0.57 (Methods p. 12) reproduces the printed PEQ (rounding)",
-    sum(abs(dm) <= peq_tol), nrow(w), 0,
-    sprintf(paste("printed PEQ minus Methods-equation PEQ: %.3f to %.3f; the printed PEQ reproduces the",
-                  "Table 1 permutation statistic (below), so the printed equation looks inconsistent; values kept"),
-            min(dm), max(dm)))
 fit <- lm(log10(w$bv / w$peq) ~ log10(w$bm))
 pa <- 10^unname(coef(fit)[1]); pb <- unname(coef(fit)[2])
 for (i in seq_len(nrow(w)))
@@ -251,140 +242,19 @@ for (i in seq_len(nrow(w)))
       w$bv[i] / (pa * w$bm[i]^pb), w$peq[i], peq_tol[i] + 0.001,
       sprintf("fitted Ec = %.4f x BM^%.4f; tolerance = PEQ and brain-volume rounding + 0.001", pa, pb))
 
-## 4c. Supplementary Table 1 (SI p. 7): Type I sums of squares of the six non-phylogenetic models on
-## log10 values, recomputed from this table. Tolerance: half a unit of the printed last digit plus
-## an allowance for the 2-decimal rounding of the inputs (99.5% range from simulated rounding).
-d <- data.frame(lbm = log10(w$bm), lbv = log10(w$bv), lbs = log10(w$bs), lns = log10(w$ns),
-                lpl = log10(w$pl), lob = log10(w$ob), loco = factor(body$locomotion))
-type1 <- function(fml) { a <- anova(lm(fml, data = d)); s <- a[["Sum Sq"]]; c(s, sum(s)) }
-st1 <- list(
-  "1.EB" = list(ss = type1(lbv ~ lbm + loco + lbm:loco), allow = 0.007,
-    terms = c("Body mass", "Locomotion", "Body mass * Locomotion", "Residuals", "Total"),
-    printed = c("3.126", "0.169", "0.1119", "0.1023", "3.509")),
-  "1.PB" = list(ss = type1(lpl ~ lbm + loco + lbm:loco), allow = 0.0005,
-    terms = c("Body mass", "Locomotion", "Body mass * Locomotion", "Residuals", "Total"),
-    printed = c("0.894", "0.812", "0.33514", "0.43719", "2.47851")),
-  "2.PE" = list(ss = type1(lpl ~ lbv + loco), allow = 0.0015,
-    terms = c("Endocranial volume", "Locomotion", "Residuals", "Total"),
-    printed = c("1.401", "0.507", "0.57039", "2.47851")),
-  "2.NE" = list(ss = type1(lns ~ lbs + loco), allow = 0.0001,
-    terms = c("Endocranial volume", "Locomotion", "Residuals", "Total"),
-    printed = c("1.064", "0.145", "0.18525", "1.39425")),
-  "1.OB" = list(ss = type1(lob ~ lbm + loco), allow = 0.0005,
-    terms = c("Body mass", "Locomotion", "Residuals", "Total"),
-    printed = c("3.965", "0.033", "0.512", "4.51")),
-  "2.OE" = list(ss = type1(lob ~ lbv + loco), allow = 0.0015,
-    terms = c("Endocranial volume", "Locomotion", "Residuals", "Total"),
-    printed = c("3.831", "0.208", "0.4713", "4.51")))
-for (m in names(st1)) {
-  x <- st1[[m]]
-  stopifnot(length(x$ss) == length(x$printed))
-  for (k in seq_along(x$printed)) {
-    half <- 0.5 * 10^-nchar(sub("^[^.]*[.]", "", x$printed[k]))
-    add(paste("supp_table1", m, x$terms[k]),
-        "Type I sum of squares recomputed from this table (log10 values) vs printed Supplementary Table 1",
-        x$ss[k], as.numeric(x$printed[k]), half + x$allow,
-        if (m == "2.NE" && k == 1) "printed label 'Endocranial volume'; the 2.NE predictor is endocranial surface area" else "")
-  }
+table_checks <- do.call(rbind, ck)
+if (exists("table_checks") && nrow(table_checks)) {
+  bad <- table_checks[table_checks$status != "pass", , drop = FALSE]
+  message("table_checks: ", sum(table_checks$status == "pass"), " pass, ",
+          sum(table_checks$status == "mismatch"), " mismatch, ",
+          sum(table_checks$status == "not_evaluable"), " not evaluable")
+  if (nrow(bad)) for (k in seq_len(nrow(bad)))
+    warning("Table check ", bad$check_id[k], ": printed ", bad$printed[k], ", observed ",
+            signif(bad$observed[k], 6), " (", bad$note[k], ")", call. = FALSE)
 }
 
-## 4d. Article Table 1 (p. 4): asymptotic K-sample Fisher-Pitman statistic = (n - 1) x SS between
-## locomotor groups / SS total (coin::oneway_test), recomputed from the printed columns.
-fp <- function(y, g) {
-  ok <- !is.na(y); y <- y[ok]; g <- g[ok]
-  (length(y) - 1) * sum(tapply(y, g, function(v) length(v) * (mean(v) - mean(y))^2)) /
-    sum((y - mean(y))^2)
-}
-loco <- factor(body$locomotion)
-t1 <- data.frame(var = c("peq", "ns_pct", "pl_pct", "ob_pct"),
-                 printed = c(17.166, 19.879, 17.39, 11.424), half = c(5e-4, 5e-4, 5e-3, 5e-4),
-                 allow = c(0.42, 0.007, 0.07, 0.04), stringsAsFactors = FALSE)
-for (k in seq_len(nrow(t1)))
-  add(paste("table1 chi2", t1$var[k]), "Fisher-Pitman chi-squared by locomotion vs article Table 1",
-      fp(w[[t1$var[k]]], loco), t1$printed[k], t1$half[k] + t1$allow[k],
-      "allowance = central 99% range of the statistic when the 2-decimal printed values are re-rounded (simulated)")
-
-## 4e. Sample statements in the article (Methods p. 11, Fig. 2-3 legends, SI code)
-add("n taxa", "printed rows vs 38 species (Abstract; Methods p. 11)", nrow(body), 38, 0)
-add("n petrosal lobule", "non-NA petrosal lobule volumes vs n = 37 (Fig. 2-3 legends; Supp. Table 1 total Df 36)",
-    sum(!is.na(w$pl)), 37, 0)
-add("n endocasts", "sum of collection numbers per row vs 42 endocasts (Methods p. 11)", sum(n_specimens), 42, 0)
-add("n ischyromyid endocasts", "collection numbers in Ischyromyidae vs 12 endocasts (Methods p. 11)",
-    sum(n_specimens[family_of[body$subfamily_tribe] == "Ischyromyidae"]), 12, 0)
-squirrel_extant <- family_of[body$subfamily_tribe] == "Sciuridae" & status == "Extant"
-squirrel_modes  <- c(Glider = 7, Arboreal = 7, Scansorial = 4, Terrestrial = 6)
-for (mode_ in names(squirrel_modes))
-  add(paste("extant squirrels", mode_),
-      "extant squirrels per locomotor mode vs Methods p. 11 (7 gliding, 7 arboreal, 4 scansorial, 6 terrestrial)",
-      sum(squirrel_extant & body$locomotion == mode_), squirrel_modes[[mode_]], 0)
-add("Aplodontia rufa fossorial", "Aplodontia rufa classified fossorial (Methods p. 11)",
-    as.numeric(body$locomotion[binomial == "Aplodontia rufa"] == "Fossorial"), 1, 0)
-fossil_mode <- c(Paramys = "Scansorial", Reithroparamys = "Scansorial", Rapamys = "Scansorial",
-                 Pseudotomus = "Fossorial", Ischyromys = "Fossorial", Mesogaulus = "Fossorial",
-                 Cedromus = "Arboreal", Protosciurus = "Arboreal", Prosciurus = "Arboreal")
-genus <- sub(" .*", "", binomial)
-add("fossil locomotion", "extinct taxa whose locomotion matches the Methods genus categories (p. 11)",
-    sum(status == "Extinct" & body$locomotion == fossil_mode[genus], na.rm = TRUE), 13, 0)
-extant_sub <- ifelse(body$subfamily_tribe %in% c("Sciurini", "Pteromyini"), "Sciurinae", body$subfamily_tribe)
-for (s in c("Sciurinae", "Callosciurinae", "Ratufinae", "Xerinae"))
-  add(paste("extant", s), "extant species per subfamily vs Methods p. 11 (10 Sciurinae, 4 Callosciurinae, 1 Ratufinae, 9 Xerinae)",
-      sum(status == "Extant" & extant_sub == s),
-      c(Sciurinae = 10, Callosciurinae = 4, Ratufinae = 1, Xerinae = 9)[[s]], 0)
-code_lists <- list(   # SI code section p. 24: species per locomotor mode used for the PGLS lines
-  Arboreal = c("Protoxerus_stangeri", "Heliosciurus_rufobrachium", "Callosciurus_sp",
-    "Sciurus_carolinensis", "Sciurus_granatensis", "Tamiasciurus_hudsonicus",
-    "Protosciurus_rachelae", "Ratufa_affinis", "Cedromus_wilsoni", "Prosciurus_relictus"),
-  Fossorial = c("Aplodontia_rufa", "Mesogaulus_paniensis", "Ischyromys_typus", "Pseudotomus_oweni",
-    "Pseudotomus_petersoni", "Pseudotomus_hians", "Pseudotomus_horribilis"),
-  Glider = c("Pteromyscus_pulverulentus", "Aeromys_tephromelas", "Pteromys_volans",
-    "Petaurista_petaurista", "Hylopetes_spadiceus", "Petinomys_setosus", "Glaucomys_volans"),
-  Scansorial = c("Paraxerus_cepapi", "Funisciurus_pyrropus", "Tamias_minimus", "Dremomys_rufigenis",
-    "Rapamys_atramontis", "Reithroparamys_delicatissimus", "Paramys_copei", "Paramys_delicatus"),
-  Terrestrial = c("Xerus_rutilus", "Cynomys_ludovicianus", "Urocitellus_richardsonii",
-    "Marmota_marmota", "Lariscus_insignis", "Rhinosciurus_laticaudatus"))
-code_mode <- setNames(rep(names(code_lists), lengths(code_lists)), unlist(code_lists))
-add("SI code locomotion lists", "rows whose locomotion matches the species lists in the SI code (p. 24)",
-    sum(code_mode[sp] == body$locomotion, na.rm = TRUE), 38, 0)
-if (file.exists(t4_snapshot)) {
-  t4 <- read.csv(t4_snapshot, header = TRUE, check.names = FALSE, stringsAsFactors = FALSE,
-                 colClasses = "character", encoding = "UTF-8", na.strings = character(0))
-  t4_bin <- sub("Protosciurus cf. rachelae", "Protosciurus rachelae", t4$Species, fixed = TRUE)
-  add("status vs Supp. Table 4", "rows whose Methods-based status equals the printed Status of Supplementary Table 4",
-      sum(t4$Status[match(binomial, t4_bin)] == status, na.rm = TRUE), 38, 0)
-} else warning("Supplementary Table 4 snapshot not found: status cross-check skipped")
-
-## 4f. Results / Discussion statements tested on the printed values (1 = statement holds)
-fos <- body$locomotion == "Fossorial"
-for (g in c("Arboreal", "Glider", "Terrestrial")) {
-  x <- w$ns_pct[body$locomotion == g]
-  add(paste("text neocortex no overlap", g),
-      "Results p. 3 (Fig. 2c): arboreal, gliding and terrestrial neocortex % do not overlap fossorial (1 = holds)",
-      as.numeric(min(x) > max(w$ns_pct[fos])), 1, 0,
-      sprintf("%s minimum %.2f; fossorial maximum %.2f", g, min(x), max(w$ns_pct[fos])))
-}
-add("text Aplodontia vs Prosciurus", "Discussion p. 7: mountain beaver neocortical ratio lower than Prosciurus (1 = holds)",
-    as.numeric(w$ns_pct[binomial == "Aplodontia rufa"] < w$ns_pct[binomial == "Prosciurus relictus"]), 1, 0,
-    sprintf("Aplodontia %.2f; Prosciurus %.2f", w$ns_pct[binomial == "Aplodontia rufa"],
-            w$ns_pct[binomial == "Prosciurus relictus"]))
-pl_rel <- tapply(w$pl_pct, loco, mean, na.rm = TRUE)
-pl_abs <- tapply(w$pl, loco, mean, na.rm = TRUE)
-add("text fossorial PL relative", "Discussion p. 7: fossorial mean petrosal lobule % lowest of the five modes (1 = holds)",
-    as.numeric(names(which.min(pl_rel)) == "Fossorial"), 1, 0,
-    paste(sprintf("%s %.2f", names(pl_rel), pl_rel), collapse = "; "))
-add("text fossorial PL absolute", "Discussion p. 7: fossorial mean petrosal lobule volume lowest of the five modes (1 = holds)",
-    as.numeric(names(which.min(pl_abs)) == "Fossorial"), 1, 0,
-    paste("mean mm3:", paste(sprintf("%s %.1f", names(pl_abs), pl_abs), collapse = "; "),
-          "- gliders are lower; the statement holds for the relative measure only"))
-
-checks <- do.call(rbind, ck)
-if (any(checks$status != "pass")) warning(sum(checks$status != "pass"),
-  " check(s) mismatch; printed values kept (see ", basename(checks_csv), ").", call. = FALSE)
-cat("Checks:", sum(checks$status == "pass"), "pass /", nrow(checks), "\n")
-
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

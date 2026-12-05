@@ -1,0 +1,5 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"n donors","Methods: brains of five males",5,5,0,0,"pass",""
+"n male","Methods: all five are males",5,5,0,0,"pass",""
+"age min","Methods: ages ranging from 19 years",19,19,0,0,"pass",""
+"age max","Methods: ages ranging to 58 years",58,58,0,0,"pass",""

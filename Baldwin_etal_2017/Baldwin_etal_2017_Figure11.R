@@ -37,7 +37,6 @@ base <- local({
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
 legend_csv   <- file.path(folder, "reference_tables", "Baldwin_etal_2017_legend_colours.csv")
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_count_checks.csv"))
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 
 ## 1. PACKAGES ------------------------------------------------------
@@ -161,56 +160,18 @@ final.dataframe <- data.frame(
   source_location = long$source_location, note = long$note,
   stringsAsFactors = FALSE)
 
-## 4. COUNT CHECKS AGAINST TABLES 2 AND 3 (reported, never enforced) ---------
-## Expected values transcribed from Baldwin_etal_2017_Table2.csv / _Table3.csv (built 2026-11-23).
-expected <- data.frame(
-  panel    = c("A", "B"),
-  case     = c("14–39", "14–124"),
-  train_ms = c("500", "500"),
-  t2_responsive = c(38L, 25L), t2_responsive_area_sum = c(38L, 26L), t2_tested_printed = c(50L, 36L), t2_tested_area_sum = c(50L, 36L),   # 14-124: responsive area cells sum to 26 (printed 25)
-  t3_tested = c(50L, 36L), t3_movement = c(38L, 26L),
-  t3_multijoint = c(15L, 7L), t3_multibody = c(14L, 4L), t3_both = c(6L, 1L), t3_complex_total = c(22L, 10L),
-  stringsAsFactors = FALSE)
+## 4. COUNT CHECKS INSIDE THIS FIGURE: PANEL VS PANEL (build HOWTO sec. 7a; reported, never enforced) ---------
+## Table checks only; the counts against Tables 2 and 3 are in internal_checks/.
 ratio_pairs <- data.frame(panel = character(0), short_panel = character(0), long_panel = character(0), stringsAsFactors = FALSE)
 threshold_pairs <- data.frame(panel = c("C", "D"), movement_panel = c("A", "B"), stringsAsFactors = FALSE)
-fl <- c("Shoulder", "Elbow", "Wrist", "Digits")   # forelimb joints (multijoint = >= 2 of these)
 chk <- list()
 add <- function(panel, check, figure_value, table_value, source, note = "") {
-  chk[[length(chk) + 1L]] <<- data.frame(item = item_name, panel = panel, check = check, figure_value = figure_value,
-    table_value = table_value, difference = ifelse(is.na(table_value), NA, figure_value - table_value),
-    result = ifelse(is.na(table_value), "reported", ifelse(figure_value == table_value, "match", "DIFFERS")),
-    table_source = source, note = note, stringsAsFactors = FALSE)
-}
-for (j in seq_len(nrow(expected))) {
-  e <- expected[j, ]; s <- snap[snap$panel == e$panel, ]
-  dots <- sum(s$marker == "movement_dot"); xs <- sum(s$marker == "no_movement_x")
-  tile_only <- sum(s$marker == "unclear" & grepl("^tile without", s$marker_detail))
-  x_unclear <- sum(s$marker == "unclear" & grepl("X", s$marker_detail))
-  add(e$panel, "white movement dots", dots, e$t2_responsive, paste0("Table 2 printed responsive total, ", e$case, " ", e$train_ms, " ms"))
-  add(e$panel, "movement sites incl. coloured tiles without a visible dot", dots + tile_only, e$t2_responsive, "Table 2 printed responsive total",
-      if (tile_only) paste(tile_only, "tile(s) without a dot counted") else "")
-  if (e$t2_responsive_area_sum != e$t2_responsive)
-    add(e$panel, "movement sites incl. coloured tiles without a visible dot", dots + tile_only, e$t2_responsive_area_sum,
-        "Table 2 sum of six area cells (responsive)", "Table 2 printed total differs from its own area cells (known printed discrepancy)")
-  add(e$panel, "grey X (no movement), incl. unclear probable X", xs + x_unclear, e$t2_tested_area_sum - e$t2_responsive_area_sum,
-      "Table 2 area-cell sums: tested - responsive", if (x_unclear) paste(x_unclear, "probable X hidden under a line counted") else "")
-  add(e$panel, "all sites (tested)", nrow(s), e$t2_tested_printed, "Table 2 printed row total (tested)")
-  if (e$t2_tested_area_sum != e$t2_tested_printed) add(e$panel, "all sites (tested)", nrow(s), e$t2_tested_area_sum, "Table 2 sum of six area cells (tested)",
-      "Table 2 printed total differs from its own area cells (known printed discrepancy)")
-  if (!is.na(e$t3_tested)) {
-    add(e$panel, "all sites (tested)", nrow(s), e$t3_tested, "Table 3 total sites tested")
-    add(e$panel, "movement sites incl. tiles without dot", dots + tile_only, e$t3_movement, "Table 3 sites with movements (LT)")
-    mv <- s[s$marker %in% c("movement_dot", "unclear") & nzchar(s$tile_categories) & !grepl("^none", s$tile_categories), ]
-    st <- mv[mv$striped == "TRUE", ]
-    cl <- strsplit(st$tile_categories, " | ", fixed = TRUE)
-    mj <- vapply(cl, function(v) sum(v %in% fl) >= 2, logical(1))
-    mb <- vapply(cl, function(v) (sum(!v %in% fl) + any(v %in% fl)) >= 2, logical(1))
-    add(e$panel, "striped (multi-movement) tiles", nrow(st), e$t3_complex_total, "Table 3 total complex movements")
-    add(e$panel, "striped tiles with >= 2 forelimb joints (multijoint)", sum(mj), e$t3_multijoint, "Table 3 multijoint",
-        "figure-side rule: >= 2 of Shoulder/Elbow/Wrist/Digits; Table 3 categories overlap")
-    add(e$panel, "striped tiles with >= 2 body parts (forelimb = 1 part)", sum(mb), e$t3_multibody, "Table 3 multibody-part", "figure-side rule, see README")
-    add(e$panel, "striped tiles both multijoint and multibody-part", sum(mj & mb), e$t3_both, "Table 3 multibody-part + multijoint")
-  }
+  chk[[length(chk) + 1L]] <<- data.frame(check_id = paste0(panel, ": ", check, if (nzchar(source)) paste0(" [", source, "]") else ""),
+    basis = if (nzchar(source)) source else "count only (nothing printed to compare)",
+    observed = figure_value, printed = table_value, difference = ifelse(is.na(table_value), NA, figure_value - table_value),
+    tolerance = ifelse(is.na(table_value), NA, 0),
+    status = ifelse(is.na(table_value), "not_evaluable", ifelse(figure_value == table_value, "pass", "mismatch")),
+    note = note, stringsAsFactors = FALSE)
 }
 key_of <- function(p) {
   k <- snap[snap$panel == p, c("site_key", "marker", "ratio_class", "marker_detail")]
@@ -240,31 +201,20 @@ for (j in seq_len(nrow(threshold_pairs))) {
   add(tp$panel, "circles (filled + open) vs movement dots in panel", sum(t$marker %in% c("threshold_circle", "open_circle_did_not_measure")),
       sum(mvp$marker == "movement_dot"), paste0("movement dots in panel ", tp$movement_panel))
   add(tp$panel, "grey X vs grey X in movement panel", sum(t$marker == "no_movement_x"), sum(mvp$marker == "no_movement_x"), paste0("panel ", tp$movement_panel))
-  e <- expected[expected$panel == tp$movement_panel, ]
-  add(tp$panel, "circles (filled + open) vs Table 3 movement sites", sum(t$marker %in% c("threshold_circle", "open_circle_did_not_measure")),
-      e$t3_movement, "Table 3 sites with movements (LT)")
 }
-checks <- do.call(rbind, chk)
-print(checks[, c("panel", "check", "figure_value", "table_value", "result")], row.names = FALSE)
-## Cross-check the transcribed expectations against the built Table 2/3 items when they are present.
-t2f <- file.path(folder, "Baldwin_etal_2017_Table2.csv"); t3f <- file.path(folder, "Baldwin_etal_2017_Table3.csv")
-if (file.exists(t2f) && file.exists(t3f)) {
-  t2 <- read.csv(t2f, stringsAsFactors = FALSE, fileEncoding = "UTF-8"); t3 <- read.csv(t3f, stringsAsFactors = FALSE, fileEncoding = "UTF-8")
-  for (j in seq_len(nrow(expected))) {
-    e <- expected[j, ]; tt <- t2[t2$case_as_published == e$case & t2$stimulus_duration_ms == as.integer(e$train_ms), ]
-    tot <- tt[tt$area_as_published == "Total", ]; ar <- tt[tt$area_as_published != "Total", ]
-    stopifnot(tot$responsive_sites == e$t2_responsive, tot$tested_sites == e$t2_tested_printed,
-              sum(ar$responsive_sites) == e$t2_responsive_area_sum, sum(ar$tested_sites) == e$t2_tested_area_sum)
-    if (!is.na(e$t3_tested)) {
-      r3 <- t3[t3$case_as_published == e$case, ]
-      stopifnot(r3$sites_tested == e$t3_tested, r3$sites_with_movements_LT_ICMS == e$t3_movement, r3$total_complex_numeric == e$t3_complex_total)
-    }
-  }
-} else warning("Table 2/3 CSVs not found beside this script; expectations not re-verified.")
+table_checks <- do.call(rbind, chk)
+if (exists("table_checks") && nrow(table_checks)) {
+  bad <- table_checks[table_checks$status != "pass", , drop = FALSE]
+  message("table_checks: ", sum(table_checks$status == "pass"), " pass, ",
+          sum(table_checks$status == "mismatch"), " mismatch, ",
+          sum(table_checks$status == "not_evaluable"), " not evaluable")
+  if (nrow(bad)) for (k in seq_len(nrow(bad)))
+    warning("Table check ", bad$check_id[k], ": printed ", bad$printed[k], ", observed ",
+            signif(bad$observed[k], 6), " (", bad$note[k], ")", call. = FALSE)
+}
 
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(base) && dir.exists(file.path(base, "__Public", "comparative-data"))) {
   filecodes <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1"); registry_source <- "__ReadMe.xlsx"
   if (!item_name %in% filecodes[["Item name"]] && file.exists(file.path(base, "__ReadMeAddON.xlsx"))) {
@@ -279,5 +229,4 @@ if (!is.na(base) && dir.exists(file.path(base, "__Public", "comparative-data")))
               sep = "\t", row.names = FALSE, na = "", fileEncoding = "UTF-8")
   cat("Registry:", registry_source, "; ")
 } else warning("__Public not mounted; TSV not written -- copy later")
-cat("Built", item_name, ":", nrow(final.dataframe), "rows x", ncol(final.dataframe), "cols;",
-    sum(checks$result == "DIFFERS"), "count checks differ from the tables (reported, not balanced)\n")
+cat("Built", item_name, ":", nrow(final.dataframe), "rows x", ncol(final.dataframe), "cols\n")

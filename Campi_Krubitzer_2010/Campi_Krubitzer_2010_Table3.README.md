@@ -25,15 +25,20 @@ Rats have no area 19 values (it is not identified in rats), so those blank cells
 | File | Role |
 |---|---|
 | `Campi_Krubitzer_2010_Table3_snapshot.csv` | Frozen transcription in the printed layout: header row, group heading rows, "Mean %"/"Mean" and SEM rows, en dashes in case numbers, N/A and blank cells as printed |
-| `Campi_Krubitzer_2010_Table3.R` | Reader: snapshot → analysis CSV, checks and public TSV `10.1002%2Fcne.22466_Table3.tsv` |
+| `Campi_Krubitzer_2010_Table3.R` | Reader: snapshot → analysis CSV and public TSV `10.1002%2Fcne.22466_Table3.tsv`; in-table checks in `table_checks` (not written to a file) |
 | `reference_tables/Campi_Krubitzer_2010_Table3_definitions.csv` | Column definitions |
-| `reference_tables/Campi_Krubitzer_2010_Table3_checks.csv` | Check results |
+| `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.R` | Cross-item check: Table 3 against the Methods, Table 4 and the Results text |
+| `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.csv` | Cross-item check results, one row per check |
 
-## Checks (Python parity, 4 Dec 2026): 172 of 183 pass
-**In-table relations and sample sizes: 89 of 89 pass.**
-- The hemisphere rows (12, 12, 9, 8) and distinct case numbers (6, 6, 5, 4) match the Methods.
+## Table checks
+**In the reader** (`table_checks`, not written to a file; Python parity, 4 Dec 2026, R NOT RUN): 68 of 68 pass.
 - All 34 printed group Means equal the mean of the block's hemisphere values within 0.01. The largest difference is 0.006 (lab-rat A1 + AAF).
 - All 34 printed SEMs equal SD/√n of the same values within 0.005 plus rounding. The largest difference is 0.005.
+
+**Cross-item check in `internal_checks/Campi_Krubitzer_2010_Table3_internal_check.R`** (writes `Campi_Krubitzer_2010_Table3_internal_check.csv`): Table 3 against the Methods (hemispheres and animals per group, p. 4493), Table 4 (df and F, p. 4499) and the Results text (pp. 4500–4507); 104 of 115 pass. R NOT RUN (Python mirror, 2026-12-05).
+
+**Sample sizes and Table 4 df: 21 of 21 pass.**
+- The hemisphere rows (12, 12, 9, 8) and distinct case numbers (6, 6, 5, 4) match the Methods.
 - For all 13 ANOVAs in Table 4, the number of hemispheres with every area of the measure matches the printed df. For example, OT has 5 + 4 = 9 hemispheres for df (1,7), and the four visual areas together have 12 + 12 + 5 + 4 = 33 for df (3,29).
 
 **Table 4 F values: 12 of 13 pass.** F was recomputed from the hemisphere values (one-way ANOVA over hemispheres, as in the paper).

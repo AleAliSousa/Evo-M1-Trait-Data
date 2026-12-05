@@ -17,16 +17,21 @@ Elston, G. N., Tweedale, R., & Rosa, M. G. P. (1999). Cellular heterogeneity in 
 Constructed text snapshot: 31 records (X01–X31), one per printed value, with section, page, area (and case where the sentence names one), measure, statistic, qualifier (“approximately”), value, unit, uncertainty, distance from the soma and the source sentence. Hand transcription by an AI assistant on 2026-12-03; every value was then located programmatically in the PDF text layer (all 31 found; the layer prints ± as ⫾ and × as ⫻, restored in the sentences).
 
 ## What the item reader does
-Converts thousands separators, “Four”, ranges (20–28 months; 320–345 g → `value_low`/`value_high`) and the × 10³ scale; peak branching is in Sholl intersections; spine density in spines per 10 µm (stated in the Methods where the sentence omits it). The ± type is not stated for any of these values (`uncertainty_type` = “not stated”); V1's ± 1.0 × 10³ equals TABLE 1's SEM. 31 rows × 23 columns.
+Converts thousands separators, “Four”, ranges (20–28 months; 320–345 g → `value_low`/`value_high`) and the × 10³ scale; peak branching is in Sholl intersections; spine density in spines per 10 µm (stated in the Methods where the sentence omits it). The ± type is not stated for any of these values (`uncertainty_type` = “not stated”); V1's ± 1.0 × 10³ equals TABLE 1's SEM (cross-item check under Table checks). 31 rows × 23 columns.
 
 ## Table checks
 The printed fold differences are recomputed from the printed spine totals (tolerance 0.05). 2 pass, 1 mismatch, 0 not evaluable (Python parity run 2026-12-03; R execution pending).
 - **spine_ratio_PP_V1** — X24: printed fold difference vs PP total (1806) / V1 total (699): printed 2.5, recomputed 2.584 (difference +0.08369; tolerance 0.05). Kept as printed.
 The “2.5-fold” V1–PP difference is 1,806/699 = 2.58 (would round to 2.6).
 
+Cross-item check in `internal_checks/Elston_etal_1999_ResultsText_internal_check.R` (writes `Elston_etal_1999_ResultsText_internal_check.csv`): the text values that TABLE 1, TABLE 5 and TABLE 6 also print, read from their snapshots — “441 neurones” against the sum of n in TABLE 5 and in TABLE 1, and the V1 and V2 dendritic field areas (mean and ±) against TABLE 1, case CJ715 (mean, SEM), and TABLE 6 (tolerance: half a unit of each value's last printed digit; counts exact). 6 pass, 2 mismatch (R NOT RUN; Python mirror 2026-12-05).
+- **included_vs_TABLE1_n_sum** — “441 neurones” vs TABLE 1 n sum 440 (difference −1; tolerance 0): TABLE 1 prints n = 22 for DM, case CJ715, TABLE 5 n = 23. Kept as printed.
+- **dendritic_field_V2_vs_TABLE6** — V2 51.1 × 10³ vs TABLE 6 51.4 × 10³ µm² (difference +0.3; tolerance 0.1). Kept as printed.
+The text's V2 values match TABLE 1's case CJ715 V2 row (5.10 ± 0.21 × 10⁴): ± equal, mean 51.1 vs 51.0 (one unit of the last digit, at the tolerance limit); TABLE 6 averages the two V2 cases.
+
 ## Source issues kept as printed (owner review)
-- Results “441 neurones satisfied the above criteria”: TABLE 5 rows sum to 441, TABLE 1 rows to 440 (DM CJ715 n = 22 vs 23).
-- V2 dendritic field area 51.1 × 10³ here vs 51.4 in TABLE 6.
+- Results “441 neurones satisfied the above criteria”: TABLE 5 rows sum to 441, TABLE 1 rows to 440 (DM CJ715 n = 22 vs 23). Cross-item checks `included_vs_TABLE5_n_sum` and `included_vs_TABLE1_n_sum` (Table checks).
+- V2 dendritic field area 51.1 × 10³ here vs 51.4 in TABLE 6. Cross-item check `dendritic_field_V2_vs_TABLE6` (Table checks).
 - The V2 peak spine density sentence prints “6.8 ± 0.6/10 µm”; the same value and ± are printed for DM.
 
 ## Data role

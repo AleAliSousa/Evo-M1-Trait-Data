@@ -10,7 +10,6 @@
 ## SOURCE: the Wiley PDF in this folder ('West-1998-Total number of neurons in the layer.pdf',
 ## added by the owner 4 Dec 2026). The snapshot was transcribed from its text layer; the wrapped
 ## column headings are joined into one header row. Read as text; never edited here.
-## These five donors are NOT those of West & Gundersen (1990) Table 1 (ages 47-85 there).
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -32,7 +31,6 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen manual snapshot missing: re-transcribe Table 1 from ",
@@ -66,24 +64,8 @@ final.dataframe <- data.frame(
   stringsAsFactors = FALSE)
 stopifnot(!anyNA(final.dataframe[, c("age_years", "brain_weight_g", "body_weight_kg", "height_cm")]))
 
-## 4. CHECKS (Methods text; nothing in the table is derived) --------
-ck <- list()
-add <- function(id, basis, obs, exp, tol) ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = obs, expected = exp, difference = round(obs - exp, 6),
-  tolerance = tol, status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"),
-  stringsAsFactors = FALSE)
-add("n donors", "Methods: brains of five males", nrow(final.dataframe), 5, 0)
-add("n male", "Methods: all five are males", sum(final.dataframe$sex == "male"), 5, 0)
-add("age min", "Methods: ages ranging from 19 years", min(final.dataframe$age_years), 19, 0)
-add("age max", "Methods: ages ranging to 58 years", max(final.dataframe$age_years), 58, 0)
-checks <- do.call(rbind, ck)
-if (any(checks$status != "pass")) warning(sum(checks$status != "pass"), " checks mismatch; printed values kept.")
-cat("Checks:", sum(checks$status == "pass"), "pass /", nrow(checks), "\n")
-
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

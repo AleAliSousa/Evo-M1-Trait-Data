@@ -28,20 +28,25 @@ Regions are visual cortex (all three), anterior temporal (dolphin, humpback), mo
 | File | Role |
 |---|---|
 | `Butti_etal_2015_Table1_snapshot.csv` | Snapshot written from the PDF text layer and then frozen. It keeps every printed row in order: heading rows, the page-break header and footnotes a–h |
-| `Butti_etal_2015_Table1.R` | Writes the snapshot (only if missing or `refresh_snapshot <- TRUE`), then reads it → long CSV, checks and public TSV `10.1007%2Fs00429-014-0860-3_Table1.tsv` |
+| `Butti_etal_2015_Table1.R` | Writes the snapshot (only if missing or `refresh_snapshot <- TRUE`), then reads it → long CSV, table checks (`table_checks`) and public TSV `10.1007%2Fs00429-014-0860-3_Table1.tsv` |
+| `internal_checks/Butti_etal_2015_Table1_internal_check.R` | Cross-item check: Table 1 n sums vs the neurons traced in the Methods and the Abstract |
+| `internal_checks/Butti_etal_2015_Table1_internal_check.csv` | Its result, one row per check |
 | `reference_tables/Butti_etal_2015_Table1_definitions.csv` | Column definitions |
-| `reference_tables/Butti_etal_2015_Table1_checks.csv` | Check results |
 | `reference_tables/Butti_etal_2015_species_key_proposed.csv` | Proposed species-key rows |
 
-## Checks (Python parity, 3 Dec 2026): 28/38 pass; the 10 flags are printed inconsistencies, kept as printed
-- **Pass: single-neuron rows.** All 12 rows with n = 1 are internally consistent (24 checks): TDL/DSC equals MSL, and DSN/TDL equals DSD.
+## Table checks
+**In the reader** (`table_checks`, not written to a file): 26 checks, 24 pass, 2 mismatch (Python parity, 3 Dec 2026; R execution pending). The 2 flags are printed inconsistencies, kept as printed.
+- **Pass: single-neuron rows.** All 12 rows with n = 1 are internally consistent (24 checks): TDL/DSC equals MSL (tolerance 1), and DSN/TDL equals DSD (tolerance 0.006).
+- **Flag: duplicated row** (`duplicate_rows`, 2 rows vs 0 expected). The dolphin visual aspiny "Multipolar" row repeats the dolphin visual spiny "Multiapical" row exactly. A multipolar aspiny cell with 1,231 spines is implausible, so this is probably a typesetting copy error. It is kept as printed; do not use it as an interneuron value.
+- **Flag: dispersions larger than the mean** (`dispersion_gt_mean`, 2 cells vs 0 expected). Dolphin visual Flattened DSD prints "0.26 ± 0.4" and minke motor Flattened DSD prints "0.57 ± 103". Both are kept as printed.
+
+**Cross-item check in `internal_checks/Butti_etal_2015_Table1_internal_check.R` (writes `Butti_etal_2015_Table1_internal_check.csv`):** 12 checks, 4 pass, 8 mismatch. It compares the Table 1 n sums (spiny + aspiny) with the neurons traced per region and per species in the Methods (printed p. 3342) and with the 210 neurons of the Abstract and Methods; tolerance 0.
 - **Pass: counts for 3 of 8 regions and the minke total.** These match the Methods: minke visual 39 and motor 21 (60 in total), and dolphin anterior temporal 18.
-- **Flag: n does not sum to 210.** Table 1 sums to 192 neurons; the Methods and Abstract say 210. The missing 18 are short in dolphin visual (33 vs 35) and in all four humpback regions (81 vs 97).
+- **Flag: n does not sum to 210.** Table 1 sums to 192 neurons; the Methods and Abstract say 210. The missing 18 are short in dolphin visual (33 vs 35) and in all four humpback regions (81 vs 97). The 8 mismatches: dolphin visual 33 vs 35, humpback visual 25 vs 28, frontal 24 vs 27, anterior temporal 19 vs 26 and posterior temporal 13 vs 16; dolphin 51 vs 53, humpback 81 vs 97 and all neurons 192 vs 210.
   - Cross-check against the NeuroMorpho snapshot (`Ascoli_etal_2007_database`; 209 neurons carry this DOI): every spiny count in Table 1 matches NeuroMorpho except humpback visual (25 vs 24).
   - The gap is aspiny interneurons. NeuroMorpho holds 3 for dolphin visual (Table 1 lists 1) and 16 for the humpback (Table 1 lists none).
   - So Table 1 appears to leave out 18 aspiny interneurons. Their measurements are only in NeuroMorpho.
-- **Flag: duplicated row.** The dolphin visual aspiny "Multipolar" row repeats the dolphin visual spiny "Multiapical" row exactly. A multipolar aspiny cell with 1,231 spines is implausible, so this is probably a typesetting copy error. It is kept as printed; do not use it as an interneuron value.
-- **Flag: dispersions larger than the mean.** Dolphin visual Flattened DSD prints "0.26 ± 0.4" and minke motor Flattened DSD prints "0.57 ± 103". Both are kept as printed.
+- R NOT RUN (Python mirror, 2026-12-05).
 
 ## Notes
 - **Count each neuron once.** NeuroMorpho holds the same neurons one by one (join on `original_article_doi` = 10.1007/s00429-014-0860-3). Do not pool these summaries with those neurons. NeuroMorpho labels the minke motor block "frontal".

@@ -1,0 +1,22 @@
+{
+  "item_name": "Kooijmans_etal_2020_Figure4",
+  "doi": "10.1093/texcom/tgaa068",
+  "figure": "Figure 4",
+  "pdf_filename": "Kooijmans-2020-A Quantitative Comparison of In.pdf",
+  "pdf_sha256": "2e1df447b44d06573401eb550bf43213a9cc0b1d9f910d9fc40eea2f3770d766",
+  "pdf_page": 6,
+  "printed_page": 6,
+  "native_bitmap_object": "Im4 (PDF object 162, DCTDecode JPEG, 300 dpi)",
+  "bitmap_width": 2000,
+  "bitmap_height": 890,
+  "bitmap_sha256": "dbc93c46f935f6d47036c740800e0a90af0aa15d2b6afee3993d06c4adc093d0",
+  "extraction": "pypdfium2 get_bitmap(render=False) of the embedded image, saved untouched as PNG (pixel-identical to a fresh decode); copied as reference_tables/Kooijmans_etal_2020_Figure4_source.png",
+  "coordinate_origin": "zero-based, upper-left; x to the right, y downwards; native bitmap pixels",
+  "reader": "Microsoft Copilot (AI assistant)",
+  "date": "2026-12-05",
+  "reading_uncertainty": "bar tops and SEM cap centres +/-1 native px (subpanel I +/-0.0010, subpanel II +/-0.00016); bars shorter than about 1 px are not visible; excludes biological sampling error",
+  "checks_independent": true,
+  "errorbar_type": "SEM across sections (Figure 4 caption)",
+  "calibration": "two labelled ticks of panel A per subpanel; panel B (no ticks) shares panel A's frame",
+  "registry_source": "__ReadMe.xlsx, matched by Item name (row to be pasted from Kooijmans_etal_2020_figures_registry_rows.csv)"
+}

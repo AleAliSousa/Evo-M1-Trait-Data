@@ -41,6 +41,7 @@ Scripts for a problem sit beside its note.
 | OneDrive asks "Remove files from all locations?" | [onedrive_mass_delete_prompt.md](onedrive_mass_delete_prompt.md) | — | 1 Dec 2026 |
 | Excel's recovery warning, workbooks R cannot read, workbooks Git calls modified | [broken_xlsx_files.md](broken_xlsx_files.md) | `check_xlsx_structure.py`, `compare_xlsx_content.py` | 1 Dec 2026 |
 | `__ReadMe.xlsx` column L says `notfound` although the TSV exists | [registry_public_tsv_notfound.md](registry_public_tsv_notfound.md) | `check_public_tsv_matches.py` | 4 Dec 2026 |
+| Pasted registry rows show `‚Äì` or `¬±` instead of `–` or `±`; snapshot dates become numbers | [registry_rows_csv_garbled_characters.md](registry_rows_csv_garbled_characters.md) | `check_registry_text_encoding.py` | 4 Dec 2026 |
 
 ## Related records elsewhere
 

@@ -26,7 +26,8 @@
 ##   lobules VIII-IX). "CI" is Crus I in Supplementary Figure 1 ("Lobule Crus I", axis "x-fold CI to Anterior").
 ##
 ## Outputs of 2026-12-04 were first written by a Python mirror of this script. R run 2026-12-04 on the owner's Mac:
-##   CSV and public TSV byte-identical to the mirror's; table checks 105 pass, 3 mismatch; validation 8 pass,
+##   CSV and public TSV byte-identical to the mirror's; table checks 105 pass, 3 mismatch (now 103 pass, 3 mismatch:
+##   the two Abstract checks moved to internal_checks/ on 2026-12-05, R NOT RUN since); validation 8 pass,
 ##   errata check skipped (no errata file).
 
 options(scipen = 999)
@@ -100,7 +101,7 @@ final.dataframe <- data.frame(source_row = as.integer(rows), species_as_publishe
                               specimen_id = specimen_id, stringsAsFactors = FALSE, check.names = FALSE)
 for (k in seq_along(vol_cols)) final.dataframe[[vol_cols[k]]] <- num(P(k + 2L), printed_header[k + 2L])
 
-## ---- 3. Table checks (build HOWTO sec. 7a): article statements and the part-whole relation; values never changed ----
+## ---- 3. Table checks (build HOWTO sec. 7a): the part-whole relation; values never changed ----
 tc <- list()
 add_check <- function(check_id, basis, observed, printed, tolerance, ok, note = "") {
   if (!length(check_id)) return(invisible(NULL))
@@ -114,12 +115,6 @@ fd  <- final.dataframe
 sp  <- fd$species_as_published
 V   <- as.matrix(fd[, vol_cols])
 lbl <- paste0(sp, " ", fd$specimen_id, " (row ", fd$source_row, ")")
-
-## 3a. Sample statements of the article (Abstract): "51 primate species (103 specimens)".
-add_check("text_specimens", "specimen rows vs '103 specimens' (Abstract)", nrow(fd), 103, 0, nrow(fd) == 103L)
-add_check("text_species", "printed species labels vs '51 primate species' (Abstract)",
-          length(unique(sp)), 51, 0, length(unique(sp)) == 51L,
-          "labels counted as printed: 4 are trinomials (Gorilla_gorilla_gorilla, Pan_troglodytes_troglodytes, Eulemur_fulvus_albifrons, Varecia_variegata_variegata)")
 
 ## 3b. Part-whole: the six regions are non-overlapping parts of the cerebellum, so their sum must stay below the
 ##     whole cerebellum of the same specimen (the regions do not cover lobule X and whatever else the whole holds).

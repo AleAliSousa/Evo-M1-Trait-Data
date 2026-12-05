@@ -26,8 +26,8 @@
 ## Data role: both. Rows with data_source 'this_study' are primary (223); the other 261 rows re-report
 ##   per-specimen values published before (data_source names the work; reference_tables/<item>_references.csv).
 ## HIL is printed WITHOUT the reflected blade of CA3 (RB). The paper's analysis added RB to HIL
-##   (read_me row 1; Methods "Definitions of neuron populations"); this script keeps both as printed and
-##   uses HIL + RB only inside the check of the Methods grand mean (section 4).
+##   (read_me row 1; Methods "Definitions of neuron populations"); this script keeps both as printed. HIL + RB is
+##   used only by the checks against the article text, in internal_checks/ (moved from section 4 on 2026-12-05).
 ##
 ## Outputs of 2026-12-04 were written by a Python mirror of this script: R NOT RUN (Python parity).
 
@@ -201,7 +201,7 @@ final.dataframe$possible_same_specimen_as <- partner
 final.dataframe$observation_level         <- "specimen (one animal or human donor); unilateral neuron numbers"
 final.dataframe$source_locator            <- paste0("EcoEvoHippo_Neuron_Numbers_Hippocampus.xlsx, sheet 'data', row ", rows)
 
-## ---- 4. Table checks (build HOWTO sec. 7a): relations the workbook and the article define; values are never changed ----
+## ---- 4. Table checks (build HOWTO sec. 7a): relations the workbook defines; values are never changed ----
 tc <- list()
 add_check <- function(check_id, basis, observed, printed, tolerance, ok, note = "") {
   if (!length(check_id)) return(invisible(NULL))
@@ -234,54 +234,11 @@ missing_sp <- setdiff(unique(sp), sp_data)
 add_check("species_in_sources_sheet", "species of sheet 'data' missing from sheet 'sources_and_permits' (expected none)",
           length(missing_sp), 0, 0, length(missing_sp) == 0L, paste(missing_sp, collapse = "; "))
 
-## 4b. Sample statements of the article (Abstract, Introduction, Methods "Animals and tissue preparation").
-u <- fd$used_for_this_study == "Yes"
-n_by_sp <- table(sp[u])
+## 4b. One used_for_this_study flag per species. (The article's sample statements, Methods grand mean and Results
+##     correlations, formerly 4b-4d, are checked in internal_checks/ since 2026-12-05.)
 mixed <- names(which(tapply(fd$used_for_this_study, sp, function(x) length(unique(x)) > 1L)))
 add_check("used_flag_per_species", "species whose rows differ in used_for_this_study (expected none)",
           length(mixed), 0, 0, length(mixed) == 0L, paste(mixed, collapse = "; "))
-add_check("text_species_analysed", "species with used_for_this_study = Yes vs 'data from 65 species' (Abstract, Introduction)",
-          length(n_by_sp), 65, 0, length(n_by_sp) == 65L)
-add_check("text_specimens_analysed", "rows with used_for_this_study = Yes vs '418 specimens' (Introduction)",
-          sum(u), 418, 0, sum(u) == 418L)
-add_check("text_orders_analysed", "orders of those rows vs '11 orders' (Abstract, Introduction)",
-          length(unique(fd$order[u])), 11, 0, length(unique(fd$order[u])) == 11L)
-add_check("text_min_n", "smallest number of specimens of an analysed species vs 'the minimum sample size was 3' (Methods)",
-          min(n_by_sp), 3, 0, min(n_by_sp) == 3L)
-mean_n <- round(mean(n_by_sp[names(n_by_sp) != "homo_sapiens"]), 1)
-add_check("text_mean_n", "mean specimens per analysed species without humans, 1 decimal, vs 'average sample size was 5.4 (excluding humans, n = 73)' (Methods)",
-          mean_n, 5.4, 0, mean_n == 5.4)
-add_check("text_human_n", "analysed homo_sapiens rows vs 'humans, n = 73' (Methods)",
-          as.integer(n_by_sp[["homo_sapiens"]]), 73, 0, n_by_sp[["homo_sapiens"]] == 73L)
-
-## 4c. Methods "Ancestral state estimation": the across-species mean of the log-transformed data is 5.5548.
-##     Reproduced with HIL + RB (read_me row 1), species means of the specimen numbers, then log10, then the
-##     mean over the 5 populations and the 65 analysed species. Tolerance: half a unit of the 4th decimal.
-fu <- fd[u, ]
-su <- fu$species_as_published
-vals <- list(GC = fu$GC, HIL = fu$HIL + ifelse(is.na(fu$RB), 0, fu$RB), CA3 = fu$CA3, CA1 = fu$CA1, SUB = fu$SUB)
-lg <- sapply(vals, function(v) log10(tapply(v, su, mean)))   # species x population
-grand <- mean(rowMeans(lg))
-add_check("text_log10_grand_mean", paste("mean over the 65 analysed species of the mean log10 species-mean neuron number",
-          "(GC, HIL + RB, CA3, CA1, SUB) vs '5.5548' (Methods, ancestral state)"),
-          round(grand, 6), 5.5548, 0.00005, abs(grand - 5.5548) <= 0.00005,
-          "the 'across-species mean SD of centered data (0.4966)' of the same sentence is not reproduced: its definition is not given")
-
-## 4d. Results "Log-linear correlations": r2 between log10 brain weight and log10 neuron number, 0.74 < r2 < 0.87,
-##     and the CA3 slope lower than the others. Species means over the 65 analysed species; brain weight from
-##     brain_weight_plus_estimates (every analysed species has one); HIL + RB as in 4c.
-bwm <- tapply(fu$brain_weight_plus_estimates_g, su, mean, na.rm = TRUE)
-if (any(is.na(bwm)) || !identical(names(bwm), rownames(lg))) stop("brain weight missing for an analysed species", call. = FALSE)
-xb <- log10(bwm)
-fit <- t(sapply(colnames(lg), function(p) { f <- stats::lm(lg[, p] ~ xb)
-  c(r2 = summary(f)$r.squared, slope = unname(stats::coef(f)[2])) }))
-add_check(paste0("text_r2_", rownames(fit)),
-          paste0("r2 of log10 species-mean ", rownames(fit), " vs log10 species-mean brain weight (plus estimates) within 0.74-0.87 (Results; Figs. 2B, S1)"),
-          round(fit[, "r2"], 4), "0.74 < r2 < 0.87", NA, fit[, "r2"] > 0.74 & fit[, "r2"] < 0.87)
-add_check("text_CA3_slope_lowest", "CA3 slope vs the lowest slope of GC, HIL, CA1, SUB: 'the slope of CA3 was lower than that of other populations' (Results)",
-          round(fit["CA3", "slope"], 4), round(min(fit[c("GC", "HIL", "CA1", "SUB"), "slope"]), 4), NA,
-          fit["CA3", "slope"] < min(fit[c("GC", "HIL", "CA1", "SUB"), "slope"]),
-          "printed relation: CA3 slope lower; observed CA3 slope vs the lowest of the other four")
 
 ## 4e. '..._plus_estimates' equals the measured weight wherever the measured weight is printed (read_me: the
 ##     plus_estimates columns only fill missing values). Tolerance: half a unit of the last decimal printed in the

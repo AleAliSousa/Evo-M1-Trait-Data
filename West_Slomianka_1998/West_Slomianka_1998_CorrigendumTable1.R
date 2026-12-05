@@ -18,8 +18,8 @@
 ## the snapshot lays it out like the article's Table 3 (two header rows, one row per subject,
 ## then Group mean, CV (group), Mean CE). Compare with the corrigendum PDF at the human check.
 ## The article's Table 3 (printed p. 80) is kept as a reference snapshot only
-## (reference_tables/West_Slomianka_1998_Table3_superseded_snapshot.csv): it is read below to
-## check the correction and is never published.
+## (reference_tables/West_Slomianka_1998_Table3_superseded_snapshot.csv): it is read only by
+## internal_checks/ to check the correction (not by this reader) and is never published.
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -40,16 +40,11 @@ base <- local({
   if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
 })
 snapshot_csv   <- file.path(folder, paste0(item_name, "_snapshot.csv"))
-superseded_csv <- file.path(folder, "reference_tables", "West_Slomianka_1998_Table3_superseded_snapshot.csv")
 final_csv      <- file.path(folder, paste0(item_name, ".csv"))
-checks_csv     <- file.path(folder, "reference_tables", paste0(item_name, "_checks.csv"))
 tsv_dir        <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen manual snapshot missing: re-transcribe Table 1 of ",
   "the corrigendum (Hippocampus 8:426).", call. = FALSE)
-if (!file.exists(superseded_csv)) stop("Reference snapshot of the article's Table 3 missing: ",
-  "re-transcribe it from the PDF in this folder (printed p. 80).", call. = FALSE)
-correction_factor <- 1.66   # corrigendum: estimates were 1.66 times too large (16.6 / 10 um)
 
 ## 1. PACKAGES ------------------------------------------------------
 library(readxl)
@@ -68,7 +63,6 @@ read_grid <- function(path) {
   body
 }
 corr <- read_grid(snapshot_csv)
-orig <- read_grid(superseded_csv)
 layers <- c("II", "III", "V", "VI", "Total")
 
 ## 3. CLEAN (long: one row per printed value) -------------------------
@@ -111,7 +105,7 @@ final.dataframe <- data.frame(
 ## 4. CHECKS (printed values are never changed by a check) ----------
 ck <- list()
 add <- function(id, basis, obs, exp, tol, note = "") ck[[length(ck) + 1]] <<- data.frame(
-  check_id = id, basis = basis, observed = round(obs, 6), expected = exp,
+  check_id = id, basis = basis, observed = round(obs, 6), printed = exp,
   difference = round(obs - exp, 6), tolerance = tol,
   status = ifelse(abs(obs - exp) <= tol + 1e-9, "pass", "mismatch"), note = note,
   stringsAsFactors = FALSE)
@@ -130,50 +124,19 @@ for (l in layers) {
   add(paste("cv", l), "SD (n-1) / mean of 5 subjects vs printed CV (group)",
       sd(x) / mean(x), num(corr, "CV (group)", l), 0.006, "rounding")
 }
-## 4c. the correction: article value / corrigendum value = 1.66 (both printed values rounded).
-## For each cell, the ratios consistent with the rounding of both printed values form an
-## interval; the check reports the ratio in that interval closest to the stated 1.66, and passes
-## when it prints as 1.66 (1.655-1.665).
-half_unit <- function(txt) 0.5 * 10^(-nchar(sub("^[^.]*[.]?", "", txt)))
-ratio_range <- function(o_txt, c_txt) {
-  o <- as.numeric(o_txt); k <- as.numeric(c_txt)
-  c((o - half_unit(o_txt)) / (k + half_unit(c_txt)), (o + half_unit(o_txt)) / (k - half_unit(c_txt)))
+table_checks <- do.call(rbind, ck)
+if (exists("table_checks") && nrow(table_checks)) {
+  bad <- table_checks[table_checks$status != "pass", , drop = FALSE]
+  message("table_checks: ", sum(table_checks$status == "pass"), " pass, ",
+          sum(table_checks$status == "mismatch"), " mismatch, ",
+          sum(table_checks$status == "not_evaluable"), " not evaluable")
+  if (nrow(bad)) for (k in seq_len(nrow(bad)))
+    warning("Table check ", bad$check_id[k], ": printed ", bad$printed[k], ", observed ",
+            signif(bad$observed[k], 6), " (", bad$note[k], ")", call. = FALSE)
 }
-lo <- -Inf; hi <- Inf
-for (r in c(subj, "Group mean")) for (l in layers) {
-  rr <- ratio_range(orig[orig$row_label == r, l], corr[corr$row_label == r, l])
-  if (r %in% subj) { lo <- max(lo, rr[1]); hi <- min(hi, rr[2]) }
-  add(paste("correction", r, l),
-      "article Table 3 / corrigendum value: ratio within rounding closest to the stated 1.66",
-      min(max(correction_factor, rr[1]), rr[2]), correction_factor, 0.005,
-      sprintf("ratios %.4f-%.4f fit the rounding of both printed values", rr[1], rr[2]))
-}
-ck[[length(ck) + 1]] <- data.frame(check_id = "correction common factor",
-  basis = "one factor fits all 25 subject cells within rounding (intersection of the ratio ranges)",
-  observed = round(hi - lo, 6), expected = 0, difference = round(hi - lo, 6), tolerance = NA,
-  status = ifelse(hi >= lo, "pass", "mismatch"),
-  note = sprintf("common factor %.4f-%.4f; the corrigendum states 1.66 (16.6 / 10 um)", lo, hi),
-  stringsAsFactors = FALSE)
-for (r in c("CV (group)", "Mean CE")) for (l in layers) {
-  o <- orig[orig$row_label == r, l]; k <- corr[corr$row_label == r, l]
-  if (o == "" && k == "") next
-  add(paste("unchanged", r, l), "corrigendum: CVs and CEs are not changed", as.numeric(k),
-      as.numeric(o), 0)
-}
-## 4d. the superseded reference snapshot: its own in-table relations (transcription check)
-for (s in subj)
-  add(paste("article sum subject", s), "article Table 3: II + III + V + VI vs printed Total",
-      sum(sapply(layers[1:4], function(l) num(orig, s, l))), num(orig, s, "Total"), 0.07,
-      "Total printed to one decimal: 0.05 + 4 x 0.005")
-checks <- do.call(rbind, ck)
-if (any(checks$status != "pass")) warning(sum(checks$status != "pass"),
-  " check(s) mismatch; printed values kept (see ", basename(checks_csv), ").", call. = FALSE)
-cat("Checks:", sum(checks$status == "pass"), "pass /", nrow(checks), "\n")
 
-## 5. WRITE CSV + CHECKS + PUBLIC TSV ----------------------------------
+## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
-dir.create(dirname(checks_csv), showWarnings = FALSE)
-write.csv(checks, checks_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
   item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]

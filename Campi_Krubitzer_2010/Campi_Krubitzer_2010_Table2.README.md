@@ -21,11 +21,15 @@ The analysis table has 8 rows, one per group × measure.
 | File | Role |
 |---|---|
 | `Campi_Krubitzer_2010_Table2_snapshot.csv` | Frozen transcription in the printed layout: two header rows, ranges with en dashes, the row label "Easter gray squirrel" (sic) as printed |
-| `Campi_Krubitzer_2010_Table2.R` | Reader: snapshot → analysis CSV, checks and public TSV `10.1002%2Fcne.22466_Table2.tsv` |
+| `Campi_Krubitzer_2010_Table2.R` | Reader: snapshot → analysis CSV and public TSV `10.1002%2Fcne.22466_Table2.tsv` |
 | `reference_tables/Campi_Krubitzer_2010_Table2_definitions.csv` | Column definitions |
-| `reference_tables/Campi_Krubitzer_2010_Table2_checks.csv` | Check results |
+| `internal_checks/Campi_Krubitzer_2010_Table2_internal_check.R` | Cross-item check: Table 2 against the Methods, Table 4 and the Results text |
+| `internal_checks/Campi_Krubitzer_2010_Table2_internal_check.csv` | Cross-item check results, one row per check |
 
-## Checks (Python parity, 4 Dec 2026): 18 of 19 pass
+## Table checks
+**In the reader** (`table_checks`): none. Table 2 prints no totals, and every check of it needs a value printed elsewhere in the paper (the Methods n per group, the Table 4 df or the Results text).
+
+**Cross-item check in `internal_checks/Campi_Krubitzer_2010_Table2_internal_check.R`** (writes `Campi_Krubitzer_2010_Table2_internal_check.csv`): Table 2 against the Methods (animals per group, p. 4493), the Table 4 df (p. 4499) and the Results (p. 4496); 18 of 19 pass. R NOT RUN (Python mirror, 2026-12-05).
 - **Average, range and n (8 of 8 pass).** If the printed extremes are two of the n animals, the average must lie between (min + max + (n − 2)·min)/n and (min + max + (n − 2)·max)/n. Every printed average does. The Eastern gray squirrel body weight is close to its limit (635 g; possible 581–644 g): the two animals between the extremes must average 657.5 g.
 - **Table 4 df (2 of 3 pass).** Brain-to-body (3,17) and hemispheres-to-brain (3,17) imply 21 animals, as in the Methods. **The EQ row prints (3,18), which implies 22 animals.** This is probably a Table 4 slip; Table 4 is not built.
 - **Results text, p. 4496 (8 of 8 pass, cross-check).** The text gives the means ± SEM of per-animal values; Table 2 gives only group averages. The ratio of the averages was compared, allowing 2 SEMs, because a mean of ratios is not a ratio of means.

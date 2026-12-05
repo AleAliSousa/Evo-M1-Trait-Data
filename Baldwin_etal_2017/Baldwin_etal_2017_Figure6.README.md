@@ -18,7 +18,7 @@ Fig. 6C–E, PDF p. 7: one snapshot row per penetration site per panel (43 sites
 | `../tsv/10.1093_cercor_bhv329_Figure6.tsv` | Public TSV, saved locally under a safe name (no `%2F`); publish as `__Public/comparative-data/10.1093%2Fcercor%2Fbhv329_Figure6.tsv` |
 | `Baldwin_etal_2017_Figure6_replot.R` / `_replot.png` | Visual check: every panel redrawn in mm from the analysis CSV (pie glyph = striped tile, X = no movement, black discs at digitised diameter) |
 | `reference_tables/Baldwin_etal_2017_Figure6_calibration.csv` | Scale-bar calibration (px per 2 mm), panel registrations (affine, residuals) |
-| `reference_tables/Baldwin_etal_2017_Figure6_definitions.csv` | Column definitions (analysis CSV, snapshot-only columns, count checks) |
+| `reference_tables/Baldwin_etal_2017_Figure6_definitions.csv` | Column definitions (analysis CSV, snapshot-only columns) |
 | `reference_tables/Baldwin_etal_2017_Figure6_digitisation_check.png` | Source panels with every site outlined and numbered (panel_site_id), colour-coded by how found, for human sign-off |
 | `internal_checks/Baldwin_etal_2017_Figure6_internal_check.R` | Cross-item check: figure counts vs Tables 2 and 3 (reads their snapshots) |
 | `internal_checks/Baldwin_etal_2017_Figure6_internal_check.csv` | Its result, one row per check |
@@ -91,7 +91,7 @@ Ratio-class tallies (no table equivalent; reported only, `not_evaluable`):
 
 - Site total 43 vs 42 tested: all three panels show the same 43 site positions; Tables 2 and 3 give 42 tested (Table 2 prints 52 for 50 ms, a known printed discrepancy). The extra site is an X: 19 Xs in C and 11 in D, one more than the tables imply (see Limitations).
 - D white movement dots 31 vs 32: 6D also shows one Digits-coloured tile with no dot (6D_42, site 14-88_S42), so movement sites = 32, as in Tables 2 and 3 (see Limitations).
-- R NOT RUN (Python mirror, 2026-12-05).
+- R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Limitations
 - **Site total 43 vs 42 tested.** All three panels show the same 43 site positions; Table 2/3 give 42 tested (Table 2 prints 52 for 50 ms, a known printed discrepancy). 6C shows 24 dots (= Table 2) and 6D 31 dots plus one Digits-coloured tile with no dot (6D_42, site 14-88_S42) = 32 (= Tables 2 and 3). The extra site is therefore an X: 19 Xs in C and 11 in D, one more than the tables imply. Not balanced.
@@ -104,7 +104,7 @@ Ratio-class tallies (no table equivalent; reported only, `not_evaluable`):
 - Positions are penetration-site marks on a flattened-cortex drawing; mm are map distances at the printed scale.
 
 ## Status
-- **R NOT RUN (Python parity).** `Baldwin_etal_2017_Figure6.csv`, the TSV and `Baldwin_etal_2017_Figure6_replot.png` were written by `python_parity/parity_reader.py` and `python_parity/parity_replot.py`, which mirror `Baldwin_etal_2017_Figure6.R` and `Baldwin_etal_2017_Figure6_replot.R` (Cowork has no R). Run `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure6.R` and `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure6_replot.R` in the repository, then `_tools/file_list.R`.
+- **R run 2026-12-05 (outputs byte-identical to the Python mirror).** `Baldwin_etal_2017_Figure6.csv`, the TSV and `Baldwin_etal_2017_Figure6_replot.png` were written by `python_parity/parity_reader.py` and `python_parity/parity_replot.py`, which mirror `Baldwin_etal_2017_Figure6.R` and `Baldwin_etal_2017_Figure6_replot.R` (Cowork has no R). Run `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure6.R` and `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure6_replot.R` in the repository, then `_tools/file_list.R`.
 - The reader needs `__ReadMe.xlsx` (or `__ReadMeAddON.xlsx`) to list `Baldwin_etal_2017_Figure6` with Item encoded `10.1093%2Fcercor%2Fbhv329_Figure6`; it refuses to write a TSV otherwise. Species comes from `_keys/General/species_key.csv` (variant 'tree shrews'), as in the Table 2 reader.
 - The replot was inspected against the source panels (positions, colours, stripes, B/R, ratio and circle sizes agree).
 - **Human visual check of snapshot: pending.** Compare `reference_tables/Baldwin_etal_2017_Figure6_digitisation_check.png` with PDF p. 7; start with the `unclear` rows and the manual additions.

@@ -18,7 +18,7 @@ Fig. 12A–D, PDF p. 12: one snapshot row per site per panel (48 + 48 sites, eac
 | `../tsv/10.1093_cercor_bhv329_Figure12.tsv` | Public TSV, saved locally under a safe name (no `%2F`); publish as `__Public/comparative-data/10.1093%2Fcercor%2Fbhv329_Figure12.tsv` |
 | `Baldwin_etal_2017_Figure12_replot.R` / `_replot.png` | Visual check: every panel redrawn in mm from the analysis CSV (pie glyph = striped tile, X = no movement, black discs at digitised diameter) |
 | `reference_tables/Baldwin_etal_2017_Figure12_calibration.csv` | Scale-bar calibration (px per 2 mm), panel registrations (affine, residuals), threshold legend ladder diameters |
-| `reference_tables/Baldwin_etal_2017_Figure12_definitions.csv` | Column definitions (analysis CSV, snapshot-only columns, count checks) |
+| `reference_tables/Baldwin_etal_2017_Figure12_definitions.csv` | Column definitions (analysis CSV, snapshot-only columns) |
 | `reference_tables/Baldwin_etal_2017_Figure12_digitisation_check.png` | Source panels with every site outlined and numbered (panel_site_id), colour-coded by how found, for human sign-off |
 | `internal_checks/Baldwin_etal_2017_Figure12_internal_check.R` | Cross-item check: figure counts vs Tables 2 and 3 (reads their snapshots) |
 | `internal_checks/Baldwin_etal_2017_Figure12_internal_check.csv` | Its result, one row per check |
@@ -92,7 +92,7 @@ Threshold-panel tallies (no table equivalent; reported only, `not_evaluable`):
 | D | circles (filled + open) vs Table 3 movement sites | 34 | 34 | 0 | pass | Table 3 sites with movements (LT) |
 
 - Table 3 complexity (14–93): 20 striped tiles in 12B vs 19 'total complex movements' in Table 3 (multibody-part 18 vs 17; multijoint and both match). The extra tile is not identified; all 20 show clear stripe alternation.
-- R NOT RUN (Python mirror, 2026-12-05).
+- R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 Threshold intervals assigned (filled circles, both cases):
 
@@ -120,7 +120,7 @@ Threshold intervals assigned (filled circles, both cases):
 - Positions are penetration-site marks on a flattened-cortex drawing; mm are map distances at the printed scale.
 
 ## Status
-- **R NOT RUN (Python parity).** `Baldwin_etal_2017_Figure12.csv`, the TSV and `Baldwin_etal_2017_Figure12_replot.png` were written by `python_parity/parity_reader.py` and `python_parity/parity_replot.py`, which mirror `Baldwin_etal_2017_Figure12.R` and `Baldwin_etal_2017_Figure12_replot.R` (Cowork has no R). Run `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure12.R` and `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure12_replot.R` in the repository, then `_tools/file_list.R`.
+- **R run 2026-12-05 (outputs byte-identical to the Python mirror).** `Baldwin_etal_2017_Figure12.csv`, the TSV and `Baldwin_etal_2017_Figure12_replot.png` were written by `python_parity/parity_reader.py` and `python_parity/parity_replot.py`, which mirror `Baldwin_etal_2017_Figure12.R` and `Baldwin_etal_2017_Figure12_replot.R` (Cowork has no R). Run `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure12.R` and `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure12_replot.R` in the repository, then `_tools/file_list.R`.
 - The reader needs `__ReadMe.xlsx` (or `__ReadMeAddON.xlsx`) to list `Baldwin_etal_2017_Figure12` with Item encoded `10.1093%2Fcercor%2Fbhv329_Figure12`; it refuses to write a TSV otherwise. Species comes from `_keys/General/species_key.csv` (variant 'tree shrews'), as in the Table 2 reader.
 - The replot was inspected against the source panels (positions, colours, stripes, B/R, ratio and circle sizes agree).
 - **Human visual check of snapshot: pending.** Compare `reference_tables/Baldwin_etal_2017_Figure12_digitisation_check.png` with PDF p. 12; start with the `unclear` rows and the manual additions.

@@ -16,7 +16,7 @@ Figs 6, 7, 11 and 12 were digitised site by site from the embedded figure images
 | `Baldwin_etal_2017_Figure11` | Fig. 11A–D, p. 11 | 172 | 218 | Cases 14–39 and 14–124: LT movement maps; threshold-circle classes |
 | `Baldwin_etal_2017_Figure12` | Fig. 12A–D, p. 12 | 192 | 248 | Cases 14–36 and 14–93: LT movement maps; threshold-circle classes |
 
-All four items are **R NOT RUN (Python parity)**: CSVs, TSVs, count checks and replots were written by `python_parity/` scripts that mirror the R readers. Human visual check of all four snapshots: **pending**.
+All four items are **R run 2026-12-05 (outputs byte-identical to the Python mirror)**: CSVs, TSVs, count checks and replots were written by `python_parity/` scripts that mirror the R readers. Human visual check of all four snapshots: **pending**.
 
 ### Internal checks (`internal_checks/`)
 Figure counts against Tables 2 and 3 (read from `Baldwin_etal_2017_Table2_snapshot.csv` and `Baldwin_etal_2017_Table3_snapshot.csv`). The panel-vs-panel counts inside each figure stay in its reader as `table_checks`.
@@ -54,11 +54,11 @@ Manual work: 91 sites hand-added (Fig 6: 20, Fig 7: 43, Fig 11: 10, Fig 12: 18),
 - [ ] Fig 6 caption's "one site shown in green (LT > ST)" is probably 6E_28, recorded as 'between 0.5 and 1'.
 - [ ] Threshold circles are recorded as nearest legend reference plus an interval between labelled legend sizes. Do not convert them to exact µA. Six overlapping circles in Fig 11 are flagged.
 - [ ] Run the four readers and four replot scripts in R, then `_tools/file_list.R`. Register the items in `__ReadMe.xlsx` (Item encoded `10.1093%2Fcercor%2Fbhv329_Figure6`, `_Figure7`, `_Figure11`, `_Figure12`; registry rows in `Baldwin_etal_2017_figures_registry_rows.csv`). The Python-parity public TSVs were uploaded to `__Public/comparative-data/` on 3 Dec 2026; the R readers overwrite them when run.
-- [ ] Run `internal_checks/Baldwin_etal_2017_Figure6_internal_check.R` (R NOT RUN)
-- [ ] Run `internal_checks/Baldwin_etal_2017_Figure7_internal_check.R` (R NOT RUN)
-- [ ] Run `internal_checks/Baldwin_etal_2017_Figure11_internal_check.R` (R NOT RUN)
-- [ ] Run `internal_checks/Baldwin_etal_2017_Figure12_internal_check.R` (R NOT RUN)
-- [ ] Delete the superseded `reference_tables/Baldwin_etal_2017_Figure6_count_checks.csv` (checks are no longer written to the paper folder)
-- [ ] Delete the superseded `reference_tables/Baldwin_etal_2017_Figure7_count_checks.csv` (checks are no longer written to the paper folder)
-- [ ] Delete the superseded `reference_tables/Baldwin_etal_2017_Figure11_count_checks.csv` (checks are no longer written to the paper folder)
-- [ ] Delete the superseded `reference_tables/Baldwin_etal_2017_Figure12_count_checks.csv` (checks are no longer written to the paper folder)
+- [x] Run `internal_checks/Baldwin_etal_2017_Figure6_internal_check.R` (R run 2026-12-05)
+- [x] Run `internal_checks/Baldwin_etal_2017_Figure7_internal_check.R` (R run 2026-12-05)
+- [x] Run `internal_checks/Baldwin_etal_2017_Figure11_internal_check.R` (R run 2026-12-05)
+- [x] Run `internal_checks/Baldwin_etal_2017_Figure12_internal_check.R` (R run 2026-12-05)
+- [x] Delete the superseded `reference_tables/Baldwin_etal_2017_Figure6_count_checks.csv` (checks are no longer written to the paper folder)
+- [x] Delete the superseded `reference_tables/Baldwin_etal_2017_Figure7_count_checks.csv` (checks are no longer written to the paper folder)
+- [x] Delete the superseded `reference_tables/Baldwin_etal_2017_Figure11_count_checks.csv` (checks are no longer written to the paper folder)
+- [x] Delete the superseded `reference_tables/Baldwin_etal_2017_Figure12_count_checks.csv` (checks are no longer written to the paper folder)

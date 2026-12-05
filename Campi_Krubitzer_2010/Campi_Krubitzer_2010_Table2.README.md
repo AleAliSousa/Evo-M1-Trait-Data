@@ -29,7 +29,7 @@ The analysis table has 8 rows, one per group × measure.
 ## Table checks
 **In the reader** (`table_checks`): none. Table 2 prints no totals, and every check of it needs a value printed elsewhere in the paper (the Methods n per group, the Table 4 df or the Results text).
 
-**Cross-item check in `internal_checks/Campi_Krubitzer_2010_Table2_internal_check.R`** (writes `Campi_Krubitzer_2010_Table2_internal_check.csv`): Table 2 against the Methods (animals per group, p. 4493), the Table 4 df (p. 4499) and the Results (p. 4496); 18 of 19 pass. R NOT RUN (Python mirror, 2026-12-05).
+**Cross-item check in `internal_checks/Campi_Krubitzer_2010_Table2_internal_check.R`** (writes `Campi_Krubitzer_2010_Table2_internal_check.csv`): Table 2 against the Methods (animals per group, p. 4493), the Table 4 df (p. 4499) and the Results (p. 4496); 18 of 19 pass. R run 2026-12-05 (outputs byte-identical to the Python mirror).
 - **Average, range and n (8 of 8 pass).** If the printed extremes are two of the n animals, the average must lie between (min + max + (n − 2)·min)/n and (min + max + (n − 2)·max)/n. Every printed average does. The Eastern gray squirrel body weight is close to its limit (635 g; possible 581–644 g): the two animals between the extremes must average 657.5 g.
 - **Table 4 df (2 of 3 pass).** Brain-to-body (3,17) and hemispheres-to-brain (3,17) imply 21 animals, as in the Methods. **The EQ row prints (3,18), which implies 22 animals.** This is probably a Table 4 slip; Table 4 is not built.
 - **Results text, p. 4496 (8 of 8 pass, cross-check).** The text gives the means ± SEM of per-animal values; Table 2 gives only group averages. The ratio of the averages was compared, allowing 2 SEMs, because a mean of ratios is not a ratio of means.
@@ -51,4 +51,4 @@ The analysis table has 8 rows, one per group × measure.
 - **Precision.** The wild-rat body weight average is printed to two decimals (185.32 g); the other averages have 0–2 decimals.
 - **One species.** Laboratory and wild-caught Norway rats are both *Rattus norvegicus*, kept apart by `population`. The Results report a significantly larger brain-to-body ratio in wild than in laboratory rats (0.9% vs 0.6%) and a trend for EQ (P = 0.06). Table 4's Brain-to-Body row prints the opposite ("Lab rat > wild rat").
 - **Not built.** The per-animal ratios (hemispheres-to-brain weight %, brain-to-body %, EQ) are given only as group means ± SEM in the Results text (p. 4496) and in Fig. 6. See the paper README.
-- **R NOT RUN** (Python parity). **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

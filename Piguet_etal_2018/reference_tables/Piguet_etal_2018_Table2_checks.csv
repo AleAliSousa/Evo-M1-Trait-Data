@@ -108,7 +108,7 @@
 "all vol III","sum over the 7 subdivisions vs printed All subdivisions",44.67,44.66,0.01,0.04,"pass",""
 "all vol IV","sum over the 7 subdivisions vs printed All subdivisions",1.25,1.25,0,0.01,"pass",""
 "all vol V","sum over the 7 subdivisions vs printed All subdivisions",14.52,14.51,0.01,0.04,"pass","Eo prints V-VI as one layer; counted under V, as the printed All row does"
-"all vol VI","sum over the 7 subdivisions vs printed All subdivisions",18.76,18.76,-0,0.035,"pass",""
+"all vol VI","sum over the 7 subdivisions vs printed All subdivisions",18.76,18.76,0,0.035,"pass",""
 "all vol all layers","sum over the 7 subdivisions vs printed All subdivisions",106.93,106.92,0.01,0.04,"pass",""
 "all n II","sum over the 7 subdivisions vs printed All subdivisions",499783,499784,-1,4,"pass",""
 "all n III","sum over the 7 subdivisions vs printed All subdivisions",1621013,1621012,1,4,"pass",""

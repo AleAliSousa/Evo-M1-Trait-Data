@@ -12,6 +12,7 @@ the one exception; see its README).
 | `datapoints.R` | The one route: reads the map, makes the data points, applies the rules, returns one row per species and trait. Sourced by `build_compiled.R`. |
 | `point_decisions.csv` | Written by hand: decisions about single data points (role, cited work, not served), each with its reason, evidence, who decided and when. |
 | `trait_definitions.csv` | Definitions of traits the one route serves whose definitions lived in a merge folder (picked up by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
+| `supplementary_label_definitions.csv` | Definitions of the pooled labels of Additional published datasets (moved from `__merging_supplementary/` in step 27; found by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
 | `derived_constants.csv` | Written by hand: the constants of values the project computes from printed numbers (fossil brain glucose, step 25), each with its kind (printed, fitted, derived, assumed), inputs and method; `_checks/check_fossil_bgu_constants.R` recomputes them. |
 | `datapoints.csv.gz` | Written by every build: every data point of the one route, as printed, with its species, trait, source row and status. The provenance table. |
 | `subspecies_register.csv` | Written by every build: each subspecies filed under a species, with counts, and the three-word labels that are not filed. |

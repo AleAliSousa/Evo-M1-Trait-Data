@@ -75,7 +75,7 @@ DS <- c(
   "EvoM1 traits"             = "____EvoM1_TraitTable (melted)",
   "Body"                     = "__compiled/item_columns.csv",  # data points since step 26
   "Ecology"                  = "__compiled/item_columns.csv",
-  "Life history"             = "__merging_life_history",
+  "Life history"             = "__compiled/item_columns.csv",  # data points since step 27
   "Brain mass"               = "__merging_brain_mass",
   "Behaviour"                = "__compiled/item_columns.csv",  # data points since step 24
   "Brain-part weights"       = "__compiled/item_columns.csv",
@@ -93,8 +93,8 @@ DS <- c(
   ## added 2026-09-27: the app now serves __merging_cell_morphology (app.R std_cell_morphology)
   "Cell type, size & morphology" = "__compiled/item_columns.csv",  # data points since step 23
   ## added 2026-10-15: app.R std_merge(GH$supplementary)
-  "Supplementary sources"    = "__merging_supplementary",
-  "Additional published datasets" = "__merging_supplementary",
+  "Supplementary sources"    = "__compiled/item_columns.csv",  # TraitExplorer's former name of the next
+  "Additional published datasets" = "__compiled/item_columns.csv",  # data points since step 27
   ## added 2026-10-31: three app.R std_merge() tables whose long files live in existing merge folders
   "Taste performance"        = "__compiled/item_columns.csv",  # data points since step 24
   "Social composition, mirror tests & play" = "__compiled/item_columns.csv",  # data points since step 24

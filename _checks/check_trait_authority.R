@@ -94,8 +94,9 @@ DS <- c("Brain-structure volumes"="__merging_volumes","Cell counts"="__merging_c
         "Gyrification (GI)"="__compiled/item_columns.csv",
         "Sensory performance"="__compiled/item_columns.csv",  # data points since step 25
         "Cell type, size & morphology"="__compiled/item_columns.csv",  # data points since step 23
-        "Supplementary sources"="__merging_supplementary",
-        "Additional published datasets"="__merging_supplementary",
+        "Life history"="__compiled/item_columns.csv",  # data points since step 27 (the map lacked the dataset)
+        "Supplementary sources"="__compiled/item_columns.csv",
+        "Additional published datasets"="__compiled/item_columns.csv",  # data points since step 27
         "Sleep & torpor"="__compiled/item_columns.csv","Cerebral surface & folding (MRI)"="__compiled/item_columns.csv",  # added 2026-11-23
         "Taste performance"="__compiled/item_columns.csv",  # data points since step 24
         "Social composition, mirror tests & play"="__compiled/item_columns.csv",  # data points since step 24

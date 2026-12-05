@@ -83,6 +83,26 @@ DP_ROLES <- c("primary", "secondary", "both")
 ## Owner, 25 November 2026: a value of a compilation that names no source and differs from every other
 ## report of the species is not served.
 DP_SERVE_UNCITED_DIFFERING <- FALSE
+## Route features of step 27 (route track), each switched on by its own line; all off gives the step-26 route.
+DP_CHAIN    <- "chain"   # copies of copies: "off"; "relay2" (a report formed by relays also stands for the relaying
+                       # publications; step-26 proposal C-13); "chain" (also: a relay tested against the work it
+                       # cites is a middle link, so a relay of that relay is tested against the same report)
+DP_RELAYGRP <- FALSE   # relays that differ: relaying items that agree form one report per value (step-26 C-14)
+DP_MULTI    <- "missing"   # a relay citing several works (cites "A + B"): "off" (one combined key, never tested);
+                       # "missing" (same data when equal to a cited report or their mean; differs when every
+                       # cited work has a report here; else it stands for the works with no report here); "drop"
+                       # (as "missing", but not served when it differs from the cited reports here)
+DP_MULTICHAIN <- TRUE # a relay naming several works whose named work is a middle link (DP_CHAIN "chain"): the
+                       # link stands for the report it relays (wave 3; needs DP_CHAIN "chain" and DP_MULTI on)
+DP_FALLBACK <- "cell"   # range midpoints and modes (value types midpoint, mode): "off" (they enter like numbers);
+                       # "report" (set aside where the same report has a mean or single value); "cell" (set
+                       # aside where any report of the species has one)
+DP_PARTS    <- TRUE   # a table split into parts (map rows of one item reading several files): source rows are
+                       # numbered across the parts, in the order of the paths, so point ids are unique and do not
+                       # depend on where the table was cut
+DP_FEATURE_DATASETS <- c("Life history", "Additional published datasets")   # where DP_CHAIN, DP_RELAYGRP, DP_MULTI
+                       # and DP_FALLBACK act (NULL: every dataset); Body keeps the step-26 rules (C-12 to C-14)
+DP_VTYPES   <- c("number", "text", "interval", "midpoint", "mode")
 dp_close <- function(a, b) abs(a - b) <= 0.005 * pmax(abs(a), abs(b)) + 1e-12   # same value: within 0.5 %
 ## An interval as printed -> its bounds (lo, hi): "10–20", "10-20", ">1000", ">=5", "≥5", "<0.1", "≤0.1".
 ## NA bounds when the text is not an interval (dp_points stops on such a value).
@@ -127,15 +147,22 @@ dp_read_decisions <- function(repo) {
 ##     "<item> (source not given; compilations differ)" (owner, 26 November 2026: their mean, marked).
 ## Text values agree when they are the same words (case and spacing aside).
 dp_rules <- function(p, dec, rel = NULL) {
-  for (i in seq_len(nrow(dec))) {
-    x <- dec[i, ]
-    sel <- p$item == x$item & p$species_printed == x$species_printed & p$value_col == x$value_col &
-           (!nzchar(x$value_printed) | p$value_printed == x$value_printed)
-    if (!any(sel)) stop("__compiled/point_decisions.csv row ", i + 1L, " (", x$item, ", ", x$species_printed,
-                        ") matches no data point", call. = FALSE)
-    if (nzchar(x$role)) p$role[sel] <- x$role
-    if (nzchar(x$cites)) p$cites[sel] <- x$cites
-    if (tolower(x$serve) %in% c("no", "false")) p$status[sel] <- paste0("not_served: ", x$reason)
+  ## point decisions (speed, step 27: the points are indexed once by item, printed species and column, and
+  ## the columns are changed as plain vectors; the decisions act in file order, a later row over an earlier one)
+  if (nrow(dec)) {
+    role <- p$role; cites <- p$cites; status <- p$status
+    pidx <- split(seq_len(nrow(p)), paste(p$item, p$species_printed, p$value_col, sep = "\r"))
+    for (i in seq_len(nrow(dec))) {
+      x <- dec[i, ]
+      cand <- pidx[[paste(x$item, x$species_printed, x$value_col, sep = "\r")]]
+      sel <- if (is.null(cand)) integer(0) else if (nzchar(x$value_printed)) cand[p$value_printed[cand] == x$value_printed] else cand
+      if (!length(sel)) stop("__compiled/point_decisions.csv row ", i + 1L, " (", x$item, ", ", x$species_printed,
+                             ") matches no data point", call. = FALSE)
+      if (nzchar(x$role)) role[sel] <- x$role
+      if (nzchar(x$cites)) cites[sel] <- x$cites
+      if (tolower(x$serve) %in% c("no", "false")) status[sel] <- paste0("not_served: ", x$reason)
+    }
+    p$role <- role; p$cites <- cites; p$status <- status
   }
   p <- dp_relationships(p, rel)   # which report counts (_keys/source_relationships.csv; step 26)
   norm <- function(v) tolower(gsub("[[:space:]]+", " ", trimws(v)))
@@ -153,16 +180,25 @@ dp_rules <- function(p, dec, rel = NULL) {
   p$report[e] <- ifelse(prim0[e], p$item[e], paste(p$item[e], "(source not given)"))
   groups <- split(seq_len(nrow(p)), key)
   groups <- groups[!names(groups) %in% easy]
+  ## the loop works on plain vectors (speed, step 27); written back into p after the loop
+  P_item <- p$item; P_cites <- p$cites; P_role <- p$role; P_vt <- p$value_type; P_vp <- p$value_printed
+  P_v <- p$value; P_sr <- p$source_row; P_pub <- p$source_publication; P_ds <- p$dataset
+  st <- p$status; rp <- p$report; sa <- p$same_as
   for (k in names(groups)) {
-    ix <- groups[[k]]; ix <- ix[p$status[ix] == "served"]; if (!length(ix)) next
-    q <- p[ix, ]; text <- identical(q$value_type[1], "text"); is_int <- q$value_type == "interval"
+    ix <- groups[[k]]; ix <- ix[st[ix] == "served"]; if (!length(ix)) next
+    ## the step-27 features act in the datasets DP_FEATURE_DATASETS names (NULL: every dataset)
+    fx <- is.null(DP_FEATURE_DATASETS) || P_ds[ix[1]] %in% DP_FEATURE_DATASETS
+    m_chain <- if (fx) DP_CHAIN else "off"; m_multi <- if (fx) DP_MULTI else "off"; m_grp <- fx && DP_RELAYGRP
+    m_mch <- fx && DP_MULTICHAIN && m_chain == "chain" && m_multi != "off"
+    qi <- P_item[ix]; qc <- P_cites[ix]; qr <- P_role[ix]; qt <- P_vt[ix]; qp <- P_vp[ix]; qv <- P_v[ix]; qs <- P_sr[ix]; qb <- P_pub[ix]
+    text <- identical(qt[1], "text"); is_int <- qt == "interval"
     if (!any(is_int)) {
       same <- function(v, w) if (text) any(norm(v) == norm(w)) else any(dp_close(v, w))
-      same_j <- function(jj, w) same(if (text) q$value_printed[jj] else q$value[jj], w)
+      same_j <- function(jj, w) same(if (text) qp[jj] else qv[jj], w)
       ## the value(s) a set of points of one item gives: text -> distinct values; numbers -> the report
       ## mean followed by its row means (a copy may equal the mean or one of the rows)
-      ival <- function(j) if (text) sort(unique(norm(q$value_printed[j]))) else {
-        rv <- tapply(q$value[j], q$source_row[j], mean); c(mean(rv), unname(rv)) }
+      ival <- function(j) if (text) sort(unique(norm(qp[j]))) else {
+        rv <- tapply(qv[j], qs[j], mean); c(mean(rv), unname(rv)) }
       agree <- function(vals) if (text) length(unique(vapply(vals, paste, "", collapse = "\r"))) == 1L else
         all(dp_close(vapply(vals, `[`, 0, 1), vals[[1]][1]))
       pool <- function(vals) unique(unlist(vals))
@@ -170,11 +206,11 @@ dp_rules <- function(p, dec, rel = NULL) {
       ## a key with interval points (owner, 3 December 2026): a report's values are its numbers (mean,
       ## then row means) and its printed intervals; a number is the same as an interval it lies in
       ival <- function(j) { jn <- j[!is_int[j]]; ji <- j[is_int[j]]
-        list(num = if (length(jn)) { rv <- tapply(q$value[jn], q$source_row[jn], mean); c(mean(rv), unname(rv)) } else numeric(0),
-             int = sort(unique(norm(q$value_printed[ji])))) }
+        list(num = if (length(jn)) { rv <- tapply(qv[jn], qs[jn], mean); c(mean(rv), unname(rv)) } else numeric(0),
+             int = sort(unique(norm(qp[ji])))) }
       same_j <- function(jj, w) if (is_int[jj]) {
-          s <- norm(q$value_printed[jj]); s %in% w$int || (length(w$num) > 0L && any(vapply(w$num, dp_inside, TRUE, s = s)))
-        } else (length(w$num) > 0L && any(dp_close(q$value[jj], w$num))) || (length(w$int) > 0L && dp_inside(q$value[jj], w$int))
+          s <- norm(qp[jj]); s %in% w$int || (length(w$num) > 0L && any(vapply(w$num, dp_inside, TRUE, s = s)))
+        } else (length(w$num) > 0L && any(dp_close(qv[jj], w$num))) || (length(w$int) > 0L && dp_inside(qv[jj], w$int))
       agree <- function(vals) {
         ints <- vapply(vals, function(x) paste(x$int, collapse = "\r"), ""); nums <- lapply(vals, `[[`, "num")
         has <- lengths(nums) > 0L
@@ -182,48 +218,174 @@ dp_rules <- function(p, dec, rel = NULL) {
       }
       pool <- function(vals) list(num = unique(unlist(lapply(vals, `[[`, "num"))), int = sort(unique(unlist(lapply(vals, `[[`, "int")))))
     }
-    prim <- q$role %in% c("primary", "both"); rel <- !prim & nzchar(q$cites); unc <- !prim & !nzchar(q$cites)
+    prim <- qr %in% c("primary", "both"); rel <- !prim & nzchar(qc); unc <- !prim & !nzchar(qc)
     reps <- list()
-    for (it in unique(q$item[prim])) {
-      j <- which(prim & q$item == it)
-      reps[[it]] <- list(vals = ival(j), origin = c(it, q$source_publication[j[1]]))
-      p$report[ix[j]] <- it
+    for (it in unique(qi[prim])) {
+      j <- which(prim & qi == it)
+      reps[[it]] <- list(vals = ival(j), origin = c(it, qb[j[1]]))
+      rp[ix[j]] <- it
     }
-    for (cw in unique(q$cites[rel])) {
-      j <- which(rel & q$cites == cw)
-      hit <- Filter(function(nm) cw %in% reps[[nm]]$origin, names(reps))
-      if (length(hit)) {
-        for (jj in j) if (same_j(jj, reps[[hit[1]]]$vals)) {
-                        p$status[ix[jj]] <- "same_data"; p$same_as[ix[jj]] <- hit[1] }
-                      else p$status[ix[jj]] <- "differs_from_cited_source"
-      } else {
-        its <- unique(q$item[j]); iv <- lapply(its, function(it) ival(j[q$item[j] == it]))
-        if (agree(iv)) {
-          reps[[cw]] <- list(vals = pool(iv), origin = cw); p$report[ix[j]] <- cw
-        } else for (n in seq_along(its)) {
-          nm <- paste0(cw, " via ", its[n], " (relays differ)"); jn <- j[q$item[j] == its[n]]
-          reps[[nm]] <- list(vals = iv[[n]], origin = c(nm, cw)); p$report[ix[jn]] <- nm
+    ## relays of a work with no report here: one report on its behalf when the relaying items agree, else
+    ## one per item ("relays differ"; with DP_RELAYGRP one per group of agreeing items). With DP_CHAIN the
+    ## report also stands for the relaying publications (a copy of the relay is then tested against it).
+    rel_report <- function(cw, j, label = cw) {
+      its <- unique(qi[j]); iv <- lapply(its, function(it) ival(j[qi[j] == it]))
+      if (agree(iv)) {
+        reps[[label]] <<- list(vals = pool(iv), origin = unique(c(label, cw, if (m_chain != "off") unique(qb[j]))))
+        rp[ix[j]] <<- label
+      } else if (m_grp) {
+        grp <- integer(length(its)); g <- 0L
+        for (n in seq_along(its)) if (!grp[n]) { g <- g + 1L
+          for (m in n:length(its)) if (!grp[m] && agree(list(iv[[n]], iv[[m]]))) grp[m] <- g }
+        for (G in seq_len(g)) {
+          gi <- which(grp == G); jn <- j[qi[j] %in% its[gi]]
+          nm <- paste0(label, " via ", paste(its[gi], collapse = " + "), " (relays differ)")
+          reps[[nm]] <<- list(vals = pool(iv[gi]), origin = unique(c(nm, cw, if (m_chain != "off") unique(qb[jn]))))
+          rp[ix[jn]] <<- nm
         }
+      } else for (n in seq_along(its)) {
+        nm <- paste0(label, " via ", its[n], " (relays differ)"); jn <- j[qi[j] == its[n]]
+        reps[[nm]] <<- list(vals = iv[[n]], origin = unique(c(nm, cw, if (m_chain != "off") unique(qb[jn]))))
+        rp[ix[jn]] <<- nm
       }
+    }
+    hit_of <- function(w) { h <- Filter(function(nm) w %in% reps[[nm]]$origin, names(reps)); if (length(h)) h[1] else "" }
+    cws <- unique(qc[rel])
+    ## the order of the cited works (step 27): a relay naming several works ("A + B"; DP_MULTI) after the works
+    ## it names; a work whose relays include a publication that other relays cite before that publication
+    ## (DP_CHAIN), so the copy of a copy finds what its source counted for
+    if (length(cws) > 1L && (m_chain != "off" || m_multi != "off")) {
+      multi <- m_multi != "off" & grepl(" + ", cws, fixed = TRUE); cws <- c(cws[!multi], cws[multi])
+      cws <- dp_chain_order(cws, lapply(cws, function(cw) unique(qb[rel & qc == cw])), m_chain, m_multi, m_mch)
+    }
+    mids <- list()
+    for (cw in cws) {
+      j <- which(rel & qc == cw)
+      hit <- hit_of(cw)
+      if (nzchar(hit)) {
+        for (jj in j) if (same_j(jj, reps[[hit]]$vals)) { st[ix[jj]] <- "same_data"; sa[ix[jj]] <- hit }
+                      else st[ix[jj]] <- "differs_from_cited_source"
+        ## the relaying publications become middle links (DP_CHAIN "chain"): a relay that cites one of them
+        ## is tested against the report it relays (a copy of a copy)
+        if (m_chain == "chain") for (sp in unique(qb[j])) if (!sp %in% names(mids)) {
+          jm <- j[qb[j] == sp]
+          mids[[sp]] <- list(vals = ival(jm), root = hit, ok = any(st[ix[jm]] == "same_data"))
+        }
+      } else if (m_chain == "chain" && cw %in% names(mids)) {
+        mi <- mids[[cw]]
+        for (jj in j) {
+          if (same_j(jj, reps[[mi$root]]$vals) || (mi$ok && same_j(jj, mi$vals))) {
+            st[ix[jj]] <- "same_data"; sa[ix[jj]] <- paste0(mi$root, " (via ", cw, ")")
+          } else {
+            st[ix[jj]] <- "differs_from_cited_source"
+            sa[ix[jj]] <- if (same_j(jj, mi$vals)) paste0("copies ", cw, ", which differs from ", mi$root)
+                          else paste0("differs from ", cw, " (a relay of ", mi$root, ")")
+          }
+        }
+      } else if (m_multi != "off" && grepl(" + ", cw, fixed = TRUE)) {
+        ## a relay naming several works: tested against each work that has a report here (never against the
+        ## relaying publication itself); also against their mean when every named work has one
+        ws <- strsplit(cw, " + ", fixed = TRUE)[[1]]; own <- unique(qb[j])
+        hw <- vapply(ws, function(w) if (w %in% own) "" else hit_of(w), "")
+        ## DP_MULTICHAIN (wave 3): a named work with no report here that is a middle link (its own points in this cell
+        ## relay a work that has a report) stands for the report it relays, as a single-work relay of it would
+        mw <- if (m_mch) !(ws %in% own) & !nzchar(hw) & ws %in% names(mids) else rep(FALSE, length(ws))
+        if (any(mw)) hw[mw] <- vapply(ws[mw], function(w) mids[[w]]$root, "")
+        if (!any(nzchar(hw))) rel_report(cw, j)
+        else {
+          hn <- unique(hw[nzchar(hw)]); cand <- lapply(hn, function(nm) reps[[nm]]$vals); cn <- hn
+          if (!any(mw)) {
+            if (all(nzchar(hw)) && length(hn) > 1L && !text && !any(is_int)) {
+              cand <- c(cand, list(mean(vapply(cand, `[`, 0, 1)))); cn <- c(cn, paste(hn, collapse = "; ")) }
+          } else {
+            ## a middle link that was the same data as its report also offers its own value(s); the mean of the named
+            ## works (a report's mean, a middle link's own value) when every one is a report or such a middle link
+            okm <- vapply(ws, function(w) w %in% names(mids) && mids[[w]]$ok, TRUE)
+            for (i in which(mw & okm)) { cand <- c(cand, list(mids[[ws[i]]]$vals)); cn <- c(cn, paste0(hw[i], " (via ", ws[i], ")")) }
+            if (all(nzchar(hw) & (!mw | okm)) && length(ws) > 1L && !text && !any(is_int)) {
+              v1 <- vapply(seq_along(ws), function(i) if (mw[i]) mids[[ws[i]]]$vals[1] else reps[[hw[i]]]$vals[1], 0)
+              cand <- c(cand, list(mean(v1))); cn <- c(cn, paste0(paste(unique(hw), collapse = "; "), " (mean of ", cw, ")")) }
+          }
+          left <- integer(0)
+          for (jj in j) {
+            m1 <- which(vapply(cand, function(w) same_j(jj, w), TRUE))
+            if (length(m1)) { st[ix[jj]] <- "same_data"; sa[ix[jj]] <- cn[m1[1]] }
+            else if (all(nzchar(hw)) || m_multi == "drop") {
+              st[ix[jj]] <- "differs_from_cited_source"
+              if (any(mw)) sa[ix[jj]] <- paste0("differs from ", paste(ws[mw], collapse = " + "), " (relays of ", paste(unique(hw[mw]), collapse = "; "), ")")
+            } else left <- c(left, jj)
+          }
+          if (m_chain == "chain") for (sp in own) if (!sp %in% names(mids)) {
+            jm <- setdiff(j[qb[j] == sp], left)
+            if (length(jm)) mids[[sp]] <- list(vals = ival(jm), root = hn[1], ok = any(st[ix[jm]] == "same_data"))
+          }
+          ## DP_MULTI "missing": a relay that differs from the cited works here stands for the works not here
+          if (length(left)) {
+            rk <- paste(ws[!nzchar(hw)], collapse = " + "); h2 <- if (all(ws[!nzchar(hw)] %in% own)) "" else hit_of(rk)
+            if (nzchar(h2)) for (jj in left) {
+              if (same_j(jj, reps[[h2]]$vals)) { st[ix[jj]] <- "same_data"; sa[ix[jj]] <- h2 }
+              else st[ix[jj]] <- "differs_from_cited_source"
+            } else rel_report(rk, left, label = paste0(rk, " (cites ", cw, ")"))
+          }
+        }
+      } else rel_report(cw, j)
     }
     left <- integer(0)
     for (jj in which(unc)) {
       hit <- Filter(function(nm) same_j(jj, reps[[nm]]$vals), names(reps))
-      if (length(hit)) { p$status[ix[jj]] <- "same_data"; p$same_as[ix[jj]] <- paste(hit, collapse = "; ") }
+      if (length(hit)) { st[ix[jj]] <- "same_data"; sa[ix[jj]] <- paste(hit, collapse = "; ") }
       else left <- c(left, jj)
     }
     if (length(left)) {
-      if (length(reps) && !DP_SERVE_UNCITED_DIFFERING) { p$status[ix[left]] <- "differs_from_other_reports"; next }
-      if (length(reps)) { p$report[ix[left]] <- paste(q$item[left], "(source not given)"); next }
-      its <- sort(unique(q$item[left])); iv <- lapply(its, function(it) ival(left[q$item[left] == it]))
-      if (agree(iv)) p$report[ix[left]] <- paste(paste(its, collapse = " + "), "(source not given)")
+      if (length(reps) && !DP_SERVE_UNCITED_DIFFERING) { st[ix[left]] <- "differs_from_other_reports"; next }
+      if (length(reps)) { rp[ix[left]] <- paste(qi[left], "(source not given)"); next }
+      its <- sort(unique(qi[left])); iv <- lapply(its, function(it) ival(left[qi[left] == it]))
+      if (agree(iv)) rp[ix[left]] <- paste(paste(its, collapse = " + "), "(source not given)")
       else for (n in seq_along(its)) {
-        jn <- left[q$item[left] == its[n]]
-        p$report[ix[jn]] <- paste(its[n], "(source not given; compilations differ)")
+        jn <- left[qi[left] == its[n]]
+        rp[ix[jn]] <- paste(its[n], "(source not given; compilations differ)")
       }
     }
   }
+  p$status <- st; p$report <- rp; p$same_as <- sa
+  ## range midpoints and modes (value types midpoint, mode; owner, step list item 1: "they enter a species
+  ## value only when no mean or single value exists for it"; DP_FALLBACK, step 27). "report": set aside where
+  ## the same report has a served mean or single value for the species and trait; "cell": where any report has.
+  if (DP_FALLBACK != "off") {
+    fb <- p$value_type %in% c("midpoint", "mode") & (is.null(DP_FEATURE_DATASETS) | p$dataset %in% DP_FEATURE_DATASETS)
+    if (any(fb)) {
+      sv <- p$status == "served"; g <- if (DP_FALLBACK == "report") paste(key, p$report, sep = "\r") else key
+      single <- unique(g[sv & p$value_type == "number"])
+      aside <- fb & sv & g %in% single
+      p$status[aside] <- ifelse(p$value_type[aside] == "midpoint", "midpoint_not_used", "mode_not_used")
+      p$same_as[aside] <- ifelse(DP_FALLBACK == "report", "a mean or single value in the same report",
+                                 "a mean or single value in a report of the species")
+    }
+  }
   p
+}
+
+## The order in which the cited works of one species and trait are taken (DP_CHAIN, DP_MULTI; step 27): a work
+## whose relays here include a publication that other relays cite comes before that publication (the copy of a
+## copy finds the report its source counted for); a relay naming several works comes after the works it names
+## (other than its own publication), and with DP_MULTICHAIN after the works whose relays include one of its named works.
+## pubs[[i]]: the publications of the relays of cws[i]. A cycle keeps the order.
+dp_chain_order <- function(cws, pubs, chain = DP_CHAIN, multi = DP_MULTI, mch = FALSE) {
+  n <- length(cws); idx <- seq_len(n)
+  works <- lapply(cws, function(cw) if (multi != "off" && grepl(" + ", cw, fixed = TRUE)) strsplit(cw, " + ", fixed = TRUE)[[1]] else character(0))
+  before <- lapply(idx, function(b) unique(c(
+    if (chain != "off") which(vapply(pubs, function(pp) cws[b] %in% pp, TRUE) & idx != b),
+    which(cws %in% setdiff(works[[b]], pubs[[b]]) & idx != b),
+    ## DP_MULTICHAIN: a relay naming several works comes after the works whose relays include one of its named works
+    if (mch && length(works[[b]])) which(vapply(pubs, function(pp) any(setdiff(works[[b]], pubs[[b]]) %in% pp), TRUE) & idx != b))))
+  done <- logical(n); out <- integer(0)
+  repeat {
+    ready <- which(!done & vapply(before, function(a) all(done[a]), TRUE))
+    if (!length(ready)) { out <- c(out, which(!done)); break }
+    out <- c(out, ready); done[ready] <- TRUE
+    if (all(done)) break
+  }
+  cws[out]
 }
 
 ## Which report counts (owner, 26 November 2026, "Same animals, which report counts"; 3 December 2026,
@@ -293,9 +455,9 @@ dp_relationships <- function(p, rel) {
     p$status[ix] <- g$kind[1]
     p$same_as[ix] <- paste(unique(paste0(g$winner, " [", g$pair, "]")), collapse = "; ")
   }
-  left <- tapply(p$status == "served", key, any); had <- tapply(sv, key, any)
-  if (any(had & !left)) stop("_keys/source_relationships.csv sets aside every report of ",
-                             sub("\r", " / ", names(left)[had & !left][1]), call. = FALSE)
+  gone <- setdiff(unique(key[sv]), unique(key[p$status == "served"]))
+  if (length(gone)) stop("_keys/source_relationships.csv sets aside every report of ",
+                         sub("\r", " / ", sort(gone)[1]), call. = FALSE)
   p
 }
 
@@ -309,8 +471,14 @@ dp_read_map <- function(repo) {
   ## value_type: "number" (default) or "text" (categories, served as words; owner, 26 November 2026)
   if (!"value_type" %in% names(m)) m$value_type <- ""
   m$value_type[!nzchar(m$value_type)] <- "number"
-  if (any(!m$value_type %in% c("number", "text", "interval")))
-    stop("__compiled/item_columns.csv: value_type must be number, text or interval: ", paste(unique(m$value_type[!m$value_type %in% c("number", "text", "interval")]), collapse = ", "), call. = FALSE)
+  ## a value_type that is not one of the words is an R expression over the table's columns giving one of them
+  ## per row (e.g. midpoint for a range, mode for a mode; step 27)
+  bad <- !m$value_type %in% DP_VTYPES & !grepl("[(]", m$value_type)
+  if (any(bad))
+    stop("__compiled/item_columns.csv: value_type must be number, text, interval, midpoint, mode or an expression: ", paste(unique(m$value_type[bad]), collapse = ", "), call. = FALSE)
+  ## cell_col (optional; step 27): a column or expression naming the printed cell a row belongs to; rows of one
+  ## item with the same cell and trait are one data point (a cell printed with several references)
+  if (!"cell_col" %in% names(m)) m$cell_col <- ""
   m
 }
 
@@ -343,14 +511,27 @@ dp_points <- function(repo, rename = identity) {
   map <- dp_read_map(repo)
   reg <- suppressWarnings(readxl::read_excel(file.path(repo, "__ReadMe.xlsx"), sheet = 1))
   enc_of <- setNames(as.character(reg[["Item encoded"]]), as.character(reg[["Item name"]]))
-  cache <- list(); out <- vector("list", nrow(map))
+  cache <- list(); tcache <- list(); out <- vector("list", nrow(map))
+  ## parts of one table (DP_PARTS): the files of an item, in path order, and the rows before each
+  off <- list()
+  if (DP_PARTS) {
+    ip <- unique(map[nzchar(map$path), c("item", "path")])
+    for (it in unique(ip$item[duplicated(ip$item)])) {
+      ps <- sort(unique(ip$path[ip$item == it]), method = "radix"); n0 <- 0L
+      for (pp in ps) {
+        if (is.null(cache[[pp]])) cache[[pp]] <- dp_read_source(repo, map[match(pp, map$path), ], enc_of)
+        off[[pp]] <- n0; n0 <- n0 + nrow(cache[[pp]])
+      }
+    }
+  }
   for (i in seq_len(nrow(map))) {
     m <- map[i, ]
     key <- if (nzchar(m$path)) m$path else m$item
     if (is.null(cache[[key]])) cache[[key]] <- dp_read_source(repo, m, enc_of)
     d <- cache[[key]]
-    typed <- utils::type.convert(d, as.is = TRUE, na.strings = c("", "NA"))
-    row <- seq_len(nrow(d))
+    if (is.null(tcache[[key]])) tcache[[key]] <- utils::type.convert(d, as.is = TRUE, na.strings = c("", "NA"))
+    typed <- tcache[[key]]
+    row <- seq_len(nrow(d)) + (if (is.null(off[[key]])) 0L else off[[key]])
     if (nzchar(m$filter)) {
       keep <- dp_eval(m$filter, d, typed, "filter", m$item); keep <- !is.na(keep) & keep
       d <- d[keep, , drop = FALSE]; typed <- typed[keep, , drop = FALSE]; row <- row[keep]
@@ -367,6 +548,9 @@ dp_points <- function(repo, rename = identity) {
     cites <- if (!nzchar(m$cites)) rep("", nrow(d)) else if (m$cites %in% names(d) || grepl("[(\\[]", m$cites))
       as.character(dp_eval(m$cites, d, typed, "cites", m$item)) else rep(m$cites, nrow(d))
     cites[is.na(cites)] <- ""
+    vt <- if (m$value_type %in% DP_VTYPES) rep(m$value_type, nrow(d)) else as.character(dp_eval(m$value_type, d, typed, "value_type", m$item))
+    if (any(!vt %in% DP_VTYPES)) stop(m$item, ": value_type gives ", paste(unique(vt[!vt %in% DP_VTYPES]), collapse = ", "), call. = FALSE)
+    cell <- if (nzchar(m$cell_col)) as.character(dp_eval(m$cell_col, d, typed, "cell_col", m$item)) else rep("", nrow(d))
     labs <- rep(m$label, nrow(d))
     for (ph in regmatches(m$label, gregexpr("\\{[^}]+\\}", m$label))[[1]]) {
       col <- substr(ph, 2, nchar(ph) - 1)
@@ -375,19 +559,30 @@ dp_points <- function(repo, rename = identity) {
     }
     ok <- !is.na(vtxt) & nzchar(sp) & !sp %in% c("NA", "")
     if (!any(ok)) { message("  (no values) ", m$item, " / ", m$value_col); next }
-    if (m$value_type == "interval") {
-      bad <- ok & is.na(dp_interval(vtxt)[, "lo"])
+    if (any(ok & vt == "interval")) {
+      bad <- ok & vt == "interval" & is.na(dp_interval(vtxt)[, "lo"])
       if (any(bad)) stop(m$item, ": value_type interval, but not an interval: ", vtxt[bad][1], call. = FALSE)
     }
     out[[i]] <- data.frame(
       item = m$item, team = m$team, dataset = m$dataset, source_publication = m$source_publication,
       source_row = row[ok], value_col = m$value_col, trait = labs[ok], unit = m$unit,
       species_printed = pr[ok], species_named = sp[ok], value_printed = vtxt[ok],
-      value = if (m$value_type %in% c("text", "interval")) NA_real_ else suppressWarnings(as.numeric(vtxt[ok])), n = n[ok], specimen = spec[ok], hemisphere = m$hemisphere,
-      role = role[ok], cites = cites[ok], derived = m$derived, value_type = m$value_type, stringsAsFactors = FALSE)
+      value = { vv <- suppressWarnings(as.numeric(vtxt[ok])); vv[vt[ok] %in% c("text", "interval")] <- NA_real_; vv }, n = n[ok], specimen = spec[ok], hemisphere = m$hemisphere,
+      role = role[ok], cites = cites[ok], derived = m$derived, value_type = vt[ok], cell = cell[ok], stringsAsFactors = FALSE)
   }
   p <- do.call(rbind, out)
   if (is.null(p) || !nrow(p)) stop("item_columns.csv produced no data points", call. = FALSE)
+  ## one printed cell, several rows (cell_col): one data point citing every work named ("A + B", sorted)
+  if (any(nzchar(p$cell))) {
+    g <- ifelse(nzchar(p$cell), paste(p$item, p$cell, p$trait, sep = "\r"), paste0("\r", seq_len(nrow(p))))
+    dup <- duplicated(g) | duplicated(g, fromLast = TRUE)
+    if (any(dup)) {
+      bad <- tapply(p$value_printed[dup], g[dup], function(v) length(unique(v)) > 1L)
+      if (any(bad)) stop("cell_col: the rows of one cell print different values: ", sub("\r.*$", "", names(bad)[bad][1]), call. = FALSE)
+      cj <- tapply(p$cites[dup], g[dup], function(v) paste(sort(unique(v[nzchar(v)]), method = "radix"), collapse = " + "))
+      first <- !duplicated(g); p$cites[dup & first] <- unname(cj[g[dup & first]]); p <- p[first, , drop = FALSE]
+    }
+  }
   rs <- resolve_species(p$species_named, source_publication = p$source_publication)
   ## A subspecies keeps its printed name here, so that the subspecies rule of build_compiled.R
   ## (_keys/species_pooling.csv; owner, step 5) files it under its species and fills the Subspecies
@@ -400,21 +595,22 @@ dp_points <- function(repo, rename = identity) {
   ## species. species_resolved keeps the resolver's name.
   p$species_resolved <- p$species
   p$species <- rename(p$species); p$species_accepted <- rename(p$species_accepted)
-  p$point_id <- paste(p$item, p$source_row, p$trait, sep = " # ")
+  p$point_id <- paste(p$item, ifelse(nzchar(p$cell), p$cell, p$source_row), p$trait, sep = " # ")
   p$point_id <- ifelse(nzchar(p$hemisphere), paste(p$point_id, p$hemisphere, sep = " # "), p$point_id)
   if (anyDuplicated(p$point_id)) stop("duplicate data point id: ", p$point_id[anyDuplicated(p$point_id)], call. = FALSE)
   p$status <- "served"; p$report <- ""; p$same_as <- ""
   p <- dp_rules(p, dp_read_decisions(repo), dp_read_relationships(repo))
   p[, c("point_id", "item", "source_publication", "team", "dataset", "source_row", "value_col", "trait", "unit",
         "species_printed", "species_named", "species_resolved", "species", "species_basis", "species_accepted", "value_printed", "value",
-        "value_type", "n", "specimen", "hemisphere", "role", "cites", "derived", "status", "report", "same_as")]
+        "value_type", "n", "specimen", "hemisphere", "role", "cites", "derived", "status", "report", "same_as",
+        if (any(nzchar(p$cell))) "cell")]
 }
 
 ## One row per species and trait, in the table's columns: the mean of the reports (numbers); for text,
 ## the one value the reports agree on, or every distinct value, listed (owner, 26 November 2026).
 dp_species_values <- function(p) {
   s <- p[p$status == "served", , drop = FALSE]
-  num <- s$value_type == "number"
+  num <- s$value_type %in% c("number", "midpoint", "mode")
   if (anyNA(s$value[num])) stop("a served data point has a value that is not a number: ",
                                 s$point_id[num & is.na(s$value)][1], call. = FALSE)
   key <- paste(s$species, s$trait, sep = "\r")
@@ -424,22 +620,26 @@ dp_species_values <- function(p) {
                      Value = ifelse(at, trimws(a$value_printed), dp_fmt(a$value)),
                      Value_num = ifelse(at, NA_real_, suppressWarnings(as.numeric(dp_fmt(a$value)))),
                      Source = a$item, Items = a$item,
-                     Source_details = paste0("1 data point (", a$role, ")", ifelse(nzchar(a$derived), paste0("; derived: ", a$derived), "")),
+                     Source_details = paste0("1 data point (", a$role, ")", ifelse(nzchar(a$derived), paste0("; derived: ", a$derived), ""),
+                                             ifelse(a$value_type == "midpoint", "; a range midpoint", ifelse(a$value_type == "mode", "; a mode", ""))),
                      Teams = a$team, N_sources = rep(1L, nrow(a)),
                      Variable_raw = a$trait, Unit = a$unit, Unit_raw = a$unit, stringsAsFactors = FALSE)
   s <- s[!one, , drop = FALSE]; key <- key[!one]
-  rows <- lapply(split(s, key), function(x) {
-    vt <- unique(x$value_type)
+  S <- as.list(s)
+  rows <- lapply(split(seq_len(nrow(s)), key), function(ii) {
+    x <- lapply(S, `[`, ii)
+    vt <- unique(ifelse(x$value_type %in% c("midpoint", "mode"), "number", x$value_type))
     if (length(unique(x$dataset)) != 1L || length(unique(x$unit)) != 1L ||
         (length(vt) != 1L && !all(vt %in% c("number", "interval"))))
       stop("trait ", x$trait[1], " has more than one dataset, unit or value type in item_columns.csv", call. = FALSE)
-    np <- nrow(x); roles <- paste(sort(unique(x$role)), collapse = "; ")
+    np <- length(ii); roles <- paste(sort(unique(x$role)), collapse = "; ")
+    isn <- x$value_type %in% c("number", "midpoint", "mode")
     if (any(vt == "interval")) {
       ## interval reports (with numbers from other reports, if any): each report's value as printed
       ## (a number report: its mean), listed when they differ (owner, 3 December 2026)
-      rvals <- vapply(split(x, x$report), function(r) if (all(r$value_type == "interval"))
-        paste(unique(trimws(r$value_printed)), collapse = "; ") else
-        dp_fmt(mean(tapply(r$value[r$value_type == "number"], paste(r$item, r$source_row)[r$value_type == "number"], mean))), "")
+      rvals <- vapply(split(seq_len(np), x$report), function(r) if (all(x$value_type[r] == "interval"))
+        paste(unique(trimws(x$value_printed[r])), collapse = "; ") else { r <- r[isn[r]]
+        dp_fmt(mean(tapply(x$value[r], paste(x$item[r], x$source_row[r]), mean))) }, "")
       words <- unique(rvals); words <- words[order(tolower(words), method = "radix")]
       k <- length(rvals); v_chr <- paste(words, collapse = "; "); v_num <- NA_real_
       det <- sprintf("%d data points in %d report%s%s (%s)%s", np, k, if (k > 1) "s" else "",
@@ -454,7 +654,7 @@ dp_species_values <- function(p) {
                           if (k > 1) paste0(" (", paste(sort(unique(x$report)), collapse = "; "), ")") else "",
                           roles, if (length(words) < 2) "" else if (k > 1) "; the reports differ" else "; the values differ")
     } else {
-      rv <- vapply(split(x, x$report), function(r) mean(tapply(r$value, paste(r$item, r$source_row), mean)), numeric(1))
+      rv <- vapply(split(seq_len(np), x$report), function(r) mean(tapply(x$value[r], paste(x$item[r], x$source_row[r]), mean)), numeric(1))
       k <- length(rv); v <- mean(rv); v_chr <- dp_fmt(v); v_num <- suppressWarnings(as.numeric(dp_fmt(v)))
       det <- if (np == 1L) sprintf("1 data point (%s)", roles)
              else sprintf("%d data points in %d report%s%s; range %s to %s (%s)", np, k, if (k > 1) "s" else "",
@@ -463,13 +663,22 @@ dp_species_values <- function(p) {
     }
     der <- unique(x$derived[nzchar(x$derived)])
     if (length(der)) det <- paste0(det, "; derived: ", paste(der, collapse = "; "))
+    nfb <- c(sum(x$value_type == "midpoint"), sum(x$value_type == "mode"))
+    if (any(nfb > 0L)) det <- paste0(det, "; ", paste(c(if (nfb[1]) sprintf("%d range midpoint%s", nfb[1], if (nfb[1] > 1) "s" else ""),
+                                                       if (nfb[2]) sprintf("%d mode%s", nfb[2], if (nfb[2] > 1) "s" else "")), collapse = " and "))
     items <- paste(sort(unique(x$item)), collapse = "; ")
-    data.frame(Species = x$species[1], Dataset = x$dataset[1], Variable = x$trait[1],
-               Value = v_chr, Value_num = v_num, Source = items, Items = items, Source_details = det,
-               Teams = paste(sort(unique(x$team)), collapse = "; "), N_sources = k,
-               Variable_raw = x$trait[1], Unit = x$unit[1], Unit_raw = x$unit[1], stringsAsFactors = FALSE)
+    list(Species = x$species[1], Dataset = x$dataset[1], Variable = x$trait[1],
+         Value = v_chr, Value_num = v_num, Source = items, Items = items, Source_details = det,
+         Teams = paste(sort(unique(x$team)), collapse = "; "), N_sources = k,
+         Variable_raw = x$trait[1], Unit = x$unit[1], Unit_raw = x$unit[1])
   })
-  out <- do.call(rbind, c(list(fast), rows)); rownames(out) <- NULL
+  ## the cells of several points, assembled column-wise (speed, step 27; was one data frame per cell)
+  if (length(rows)) {
+    slow <- as.data.frame(lapply(setNames(names(fast), names(fast)), function(cn) unlist(lapply(rows, `[[`, cn), use.names = FALSE)),
+                          stringsAsFactors = FALSE)
+    out <- rbind(fast, slow)
+  } else out <- fast
+  rownames(out) <- NULL
   out$N_sources <- as.integer(out$N_sources)
   ## reports set aside by _keys/source_relationships.csv are named in Source_details (step 26)
   ra <- p[p$status %in% DP_REL_STATUS, , drop = FALSE]

@@ -13,4 +13,6 @@ for(i in seq_len(nrow(catalog))){
  source(file.path(repo,catalog$reader[i]),local=new.env())
 }
 Sys.unsetenv("DATASET_REGISTRY")
-source(file.path(repo,"__merging_supplementary/supplementary_compiled.R"),local=new.env())
+# Step 27: the supplementary merge is retired; the one route rebuilds the table (run, not sourced: it finds
+# the repository from its own path).
+if(system2(file.path(R.home("bin"),"Rscript"),shQuote(file.path(repo,"__compiled/build_compiled.R")))!=0)stop("Build failed: __compiled/build_compiled.R")

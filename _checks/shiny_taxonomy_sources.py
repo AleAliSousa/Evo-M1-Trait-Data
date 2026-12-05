@@ -29,27 +29,23 @@ def main():
     by_file = {r['file']: r for r in manifest}
     by_item = {r['item_name']: r for r in manifest}
     groups = defaultdict(list)
-    # Body (step 26): the data points of the one route, as the merge's unfiltered rows were read
+    # Body (step 26) and Additional published datasets (step 27): the data points of the one route, as the
+    # merges' rows were read (an Additional published datasets item without a manifest row is skipped, as before)
     with gzip.open(ROOT / '__compiled/datapoints.csv.gz', 'rt', encoding='utf-8', newline='') as fh:
         for r in csv.DictReader(fh):
-            if r['dataset'] == 'Body' and r['species'] in unresolved:
+            if r['dataset'] in ('Body', 'Additional published datasets') and r['species'] in unresolved:
                 m = by_item.get(r['item'])
                 if m is None:
-                    raise SystemExit('Body item not in __ShinyApp/data/source_manifest.csv: ' + r['item'])
-                groups[(r['species'], m['file'])].append(('Body', '__compiled/datapoints.csv.gz',
+                    if r['dataset'] == 'Body':
+                        raise SystemExit('Body item not in __ShinyApp/data/source_manifest.csv: ' + r['item'])
+                    continue
+                groups[(r['species'], m['file'])].append((r['dataset'], '__compiled/datapoints.csv.gz',
                     dict(r, Measure=r['trait'], _printed=r['species_printed'])))
     inputs = [('Brain mass', '__merging_brain_mass/brain_mass_unfiltered.csv')]
     for dataset, relative in inputs:
         for r in read(ROOT / relative):
             if r['Species'] in unresolved:
                 groups[(r['Species'], r['Source'])].append((dataset, relative, r))
-    for r in read(ROOT / '__merging_supplementary/supplementary_long.csv'):
-        if r['Species'] in unresolved:
-            for item in r.get('items', '').split(';'):
-                m = by_item.get(item.strip())
-                if m:
-                    groups[(r['Species'], m['file'])].append(('Additional published datasets',
-                        '__merging_supplementary/supplementary_long.csv', r))
 
     source_cache = {f: read(ROOT / '__Public/comparative-data' / f, '\t') for f in {f for label, f in groups}}
     results = []

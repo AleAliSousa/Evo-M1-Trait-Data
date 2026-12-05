@@ -11,9 +11,8 @@ wb<-file.path(here,"ManyPrimates_Chivers_Gautier_build_registry.xlsx")
 if(file.exists(wb))Sys.setenv(DATASET_REGISTRY=wb)else Sys.unsetenv("DATASET_REGISTRY")
 for(p in catalog$reader[selected])run(file.path(repo,p))
 Sys.unsetenv("DATASET_REGISTRY")
-Sys.setenv(SUPPLEMENTARY_SOURCE_PUBLICATIONS="Chivers__1984;Gautier__1988")
-run(file.path(repo,"__merging_supplementary/supplementary_compiled.R"))
-Sys.unsetenv("SUPPLEMENTARY_SOURCE_PUBLICATIONS")
+# Step 27: the supplementary merge is retired; the one route rebuilds the table (__compiled/build_compiled.R).
+run(file.path(repo,"__compiled/build_compiled.R"))
 # The app reads the canonical merge through GH; do not recreate the removed
 # data/ copy, which build_data.R rejects as a stale duplicate.
 run(file.path(repo,"_keys/build_variable_definitions.R"))

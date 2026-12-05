@@ -211,7 +211,10 @@ XW <- as.data.frame(XW, stringsAsFactors = FALSE)
 # ManyPrimates set, and Sjölin 2022, whose 102 region x analyte labels take their
 # definition from the item's own definitions file (one per analyte column). Püschel 2026's two
 # handedness labels take the S1 Data definitions of mean_mhi / mean_mabshi the same way.
-supp_map <- rd(file.path(repo, "__merging_supplementary", "supplementary_sources.csv"))
+## the retired supplementary merge's mapping, kept for these definitions only (step 27; the route's map is
+## __compiled/item_columns.csv)
+supp_map <- rd(file.path(repo, "_keys", "supplementary_sources.csv"))
+if (is.null(supp_map)) stop("_keys/supplementary_sources.csv is needed (definitions of the supplementary labels)")
 if (!is.null(supp_map)) {
   supp_map <- supp_map[supp_map$source_publication %in%
     c("Chivers__1984","Gautier__1988","Jaeggi_etal_2020","Qiu_etal_2022","Ziege_etal_2016","Modlinska_Stryjek_2016","Norbury_etal_1998","Wiafe_2019","Devillard_etal_2003","Zhu_etal_2023","Dunbar_Bever_1998","Bowmaker_etal_1991","Campbell_Tobler_1984","Dunn_Smaers_2018","GalánAcedo_etal_2019","Gamba_etal_2015","Grueter_etal_2013","Jacobs_etal_2019","Kamilar_Cooper_2013","McComb_Semple_2005","MorroghBernard_etal_2008","Nunn_Samson_2018","Pasquaretta_etal_2014","Zimmermann__2017",
@@ -337,7 +340,7 @@ if (!is.null(supp_map) && nrow(supp_map)) for (i in seq_len(nrow(supp_map))) {
   ## A precedence (pooled-feed) row maps a source column onto a POOLED label, not
   ## onto that item's own view of it, so the item's definition must not land on the
   ## pooled label (the pooled label's definition comes from
-  ## __merging_supplementary/supplementary_label_definitions.csv instead).
+  ## __compiled/supplementary_label_definitions.csv instead; step 27).
   if ("precedence" %in% names(m) && nzchar(trim(m$precedence))) next
   rel <- file.path(m$source_publication, "reference_tables", paste0(m$item, "_definitions.csv"))
   ds <- rd(file.path(repo, rel)); if (is.null(ds)) next

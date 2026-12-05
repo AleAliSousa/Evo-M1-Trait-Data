@@ -109,17 +109,8 @@ GH <- list(
   volumes    = feed_path("volumes"),
   cellcounts = feed_path("cellcounts"),
   traits     = feed_path("traits"),
-  # 2026-11-22: the five life-history measures that used to ride in
-  # body_ecology were folded into the life-history merge (PR #97, Option A);
-  # std_life_history() below surfaces them under their existing labels.
-  life_history = feed_path("life_history"),
   brain_mass = feed_path("brain_mass"),
   brain_size = feed_path("brain_size"),
-  # 2026-10-15: mapping-driven merge of built public tables no other merge
-  # consumed (PanTHERIA life history/ecology, deSousa 2022 acuity compilation,
-  # Boyer & Harrington 2019 blood flow, Navarrete 2016 innovation, ...). Same
-  # schema as the std_merge() merges; see __merging_supplementary/README__merging.md.
-  supplementary = feed_path("supplementary"),
   # read-time wild/domestic pooling keys (no merge reads them; see _keys/README_species_pooling.md)
   pooling    = "_keys/species_pooling.csv",
   population = "_keys/population_status.csv"
@@ -460,39 +451,6 @@ load_compiled <- function() {
       stringsAsFactors = FALSE)
   }
 
-  # Life-history merge (Hayssen-based, plus the paper tables folded in by
-  # PR #97). Its Measure/Units strings are terse (gestation_d / d), so a plain
-  # std_merge() would mint new labels and strand the canonical supersede rows
-  # and domain keys written against the long-standing labels. Surface ONLY the
-  # five measures the old body_ecology merge carried, relabelled onto those
-  # labels and units; the merge's other measures stay out of the app, as they
-  # always have. Values are already in days / counts / years.
-  std_life_history <- function(gh_rel, local, dataset) {
-    d <- read_csv_gh(gh_rel, local)
-    lab_map <- c(gestation_d = "Gestation (days)",
-                 weaning_age_d = "Weaning_age (days)",
-                 litter_size_n = "Litter_size (count)",
-                 maximum_longevity_y = "Maximum_longevity (yr)",
-                 female_maturity_age_d = "Female_sexual_maturity (days)")
-    unit_map <- c("Gestation (days)" = "days", "Weaning_age (days)" = "days",
-                  "Litter_size (count)" = "count",
-                  "Maximum_longevity (yr)" = "yr",
-                  "Female_sexual_maturity (days)" = "days")
-    d <- d[d$Measure %in% names(lab_map), , drop = FALSE]
-    lab <- unname(lab_map[d$Measure])
-    unit <- unname(unit_map[lab])
-    data.frame(
-      Species = d$Species, Dataset = dataset, Variable = lab,
-      Value = as.character(d$Value), Value_num = suppressWarnings(as.numeric(d$Value)),
-      Source = paste0("EvoM1 life history merge (", d$n_sources, " sources)"),
-      Items = field(d, "items"),
-      Source_details = field(d, "roles"),
-      Teams = as.character(d$Teams),
-      N_sources = suppressWarnings(as.integer(d$n_sources)),
-      Variable_raw = lab, Unit = unit, Unit_raw = unit,
-      stringsAsFactors = FALSE)
-  }
-
   base <- bind_compiled(
     std(GH$volumes,    file.path(data_dir, "volumes_long.csv"),
         "Brain-structure volumes", "Teams", "n_teams"),
@@ -502,7 +460,6 @@ load_compiled <- function() {
         "EvoM1 traits", "Source")
   )
   merges <- bind_compiled(
-    std_life_history(GH$life_history, file.path(data_dir, "life_history_long.csv"), "Life history"),
     # Brain mass is emitted as PARALLEL variables, one per measurement basis
     # (measured, excluding olfactory bulbs, or explicitly derived estimates);
     # unresolved mixed-basis records are held for review. Endocranial volume
@@ -510,12 +467,6 @@ load_compiled <- function() {
     # additionally uses ECV as a proxy under the AnimalTraits density convention.
     std_merge(GH$brain_mass, file.path(data_dir, "brain_mass_long.csv"),   "Brain mass"),
     std_merge(GH$brain_size, file.path(data_dir, "brain_size_long.csv"), "Combined brain size"),
-    # Five PanTHERIA measures reuse the shared labels on purpose (Gestation,
-    # Weaning_age, Litter_size, Maximum_longevity, BMR_wholeanimal: identical
-    # quantities, label_policy = shared in supplementary_sources.csv); the app
-    # pools them like any second source. Everything else is a new label.
-    std_merge(GH$supplementary, file.path(data_dir, "supplementary_long.csv"),
-              "Additional published datasets"),
     # the one route: species values from the data points (__compiled/datapoints.R)
     dp_species_values(dp_all)
   )

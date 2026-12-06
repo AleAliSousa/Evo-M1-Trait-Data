@@ -85,7 +85,9 @@ in a merge folder:
    - *Species* from the house resolver (`_keys/resolve_species.R`, which applies the species key's
      per-source decisions); a subspecies keeps its printed name so the subspecies rule below files it.
    - *Point decisions* (`point_decisions.csv`): a role or cited work set for one point, or a point
-     not served.
+     not served. A decision acts on the points of its item, printed species and column (and printed
+     value, if given); a filled `trait` limits it to that trait (step 27b), for long tables whose one
+     value column feeds several traits.
    - *Which report counts* (owner, 26 November and 3 December 2026; step 26): a row of
      `_keys/source_relationships.csv` adopted by a step (`route_step`) sets aside, in the cells its
      `route_traits` (and `route_species`, if filled) cover and where the winner offers a value, the

@@ -36,6 +36,9 @@
 #                     N_sources = number of reports.
 #        roles        primary / secondary / both, per data point: from the map (a literal, or an
 #                     expression over the row) or from __compiled/point_decisions.csv
+#        point decisions  act on the points of their item, printed species and column (and printed
+#                     value, if given); a filled trait limits a decision to that trait (step 27b:
+#                     one value column of a long table, e.g. PanTHERIA's, feeds several traits)
 #        which report counts  (owner, 26 November 2026 "Same animals, which report counts"; 3 December
 #                     2026 "One report per team"; step 26) a row of _keys/source_relationships.csv
 #                     adopted by a step (route_step) sets aside, in the cells its route_traits and
@@ -131,6 +134,7 @@ dp_read_decisions <- function(repo) {
   need <- c("item", "species_printed", "value_col", "value_printed", "role", "cites", "serve", "reason", "evidence", "decided_by", "date")
   miss <- setdiff(need, names(d))
   if (length(miss)) stop("__compiled/point_decisions.csv lacks column(s): ", paste(miss, collapse = ", "), call. = FALSE)
+  if (!"trait" %in% names(d)) d$trait <- ""   # optional (step 27b): empty = every trait of the points
   d
 }
 
@@ -156,8 +160,9 @@ dp_rules <- function(p, dec, rel = NULL) {
       x <- dec[i, ]
       cand <- pidx[[paste(x$item, x$species_printed, x$value_col, sep = "\r")]]
       sel <- if (is.null(cand)) integer(0) else if (nzchar(x$value_printed)) cand[p$value_printed[cand] == x$value_printed] else cand
+      if (nzchar(x$trait)) sel <- sel[p$trait[sel] == x$trait]
       if (!length(sel)) stop("__compiled/point_decisions.csv row ", i + 1L, " (", x$item, ", ", x$species_printed,
-                             ") matches no data point", call. = FALSE)
+                             if (nzchar(x$trait)) paste0(", ", x$trait) else "", ") matches no data point", call. = FALSE)
       if (nzchar(x$role)) role[sel] <- x$role
       if (nzchar(x$cites)) cites[sel] <- x$cites
       if (tolower(x$serve) %in% c("no", "false")) status[sel] <- paste0("not_served: ", x$reason)

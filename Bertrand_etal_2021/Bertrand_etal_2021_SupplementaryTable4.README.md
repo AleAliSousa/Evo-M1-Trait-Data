@@ -25,6 +25,10 @@ The caption names the specimen whose cranial length gave the body mass for each 
 | `Bertrand_etal_2021_SupplementaryTable4_snapshot.csv` | Frozen transcription: 1 header row and 38 rows × 7 columns |
 | `Bertrand_etal_2021_SupplementaryTable4.R` | Reader: snapshot → CSV and public TSV `10.1038%2Fs42003-021-01887-8_SupplementaryTable4.tsv` |
 | `reference_tables/Bertrand_etal_2021_SupplementaryTable4_definitions.csv` | Column definitions |
+| `reference_tables/Bertrand_etal_2021_SupplementaryTable4_references.csv` | The SI reference list (SI p. 13), frozen: printed reference number → the short citation joined into `locomotion_references` |
+| `reference_tables/Bertrand_etal_2021_SupplementaryTable4_lookup.csv` | Outside values keyed by Species: the body-mass specimen named in the caption (3 taxa; blank where the caption names none) and each taxon's body-mass method (Methods p. 11) |
+| `reference_tables/Bertrand_etal_2021_SupplementaryTable4_families.csv` | The article's family grouping (Methods p. 11): printed subfamily → family |
+| `reference_tables/Bertrand_etal_2021_SupplementaryTable4_method.csv` | The `method` text carried by every row (Methods p. 11) |
 | `internal_checks/Bertrand_etal_2021_SupplementaryTable4_internal_check.R` | Cross-item check: Supplementary Table 4 against the Abstract and Methods, its caption, the SI reference list and Supplementary Table 5 |
 | `internal_checks/Bertrand_etal_2021_SupplementaryTable4_internal_check.csv` | Cross-item check results, one row per check |
 | `reference_tables/Bertrand_etal_2021_species_key_proposed.csv` | Proposed species-key rows (shared with Supplementary Table 5) |
@@ -56,4 +60,5 @@ The caption names the specimen whose cranial length gave the body mass for each 
   - Fossil categories come from postcranial and semicircular-canal evidence.
   - Extant categories come from natural-history sources (refs 8–16).
   - "Terrestrial" means semi-fossorial in the sense of Samuels & Van Valkenburgh (Methods p. 11).
+- **Outside values frozen with the item (2026-12-05).** The caption's body-mass specimens, the body-mass methods and the row method text (Methods p. 11), the family grouping (Methods p. 11) and the short citations of the SI reference list (SI p. 13) are not in the snapshot; they are frozen as data in the four `reference_tables/` files above and the reader joins them from there instead of typing them in. Re-run after the freeze: outputs byte-identical.
 - **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

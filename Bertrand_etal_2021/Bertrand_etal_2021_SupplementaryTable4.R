@@ -19,6 +19,16 @@
 ## Specimen numbers are kept as printed, including "AMNH F: AM 144638" (Supp. Table 5 prints
 ## "AMNH F:AM 144638") and "AMNH114522". Read as text and never edited here.
 ## The SI PDF is not yet in this folder: download it (URL in the registry row) next to this script.
+##
+## OUTSIDE VALUES FROZEN WITH THE ITEM (2026-12-05): four things in the analysis table are not in
+## the snapshot; they come from elsewhere in the paper and are frozen as data in reference_tables/,
+## not typed into this script: the specimen named in the caption for each averaged taxon and the
+## body-mass method of each taxon (Methods p. 11) in
+## Bertrand_etal_2021_SupplementaryTable4_lookup.csv (keyed by Species); the row method text
+## (Methods p. 11) in Bertrand_etal_2021_SupplementaryTable4_method.csv; the family grouping
+## (Methods p. 11) in Bertrand_etal_2021_SupplementaryTable4_families.csv (keyed by the printed
+## subfamily); and the short citations of the SI reference list (SI p. 13) in
+## Bertrand_etal_2021_SupplementaryTable4_references.csv (keyed by the printed reference number).
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -40,10 +50,16 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
+references_csv <- file.path(folder, "reference_tables", paste0(item_name, "_references.csv"))
+lookup_csv     <- file.path(folder, "reference_tables", paste0(item_name, "_lookup.csv"))
+families_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_families.csv"))
+method_csv     <- file.path(folder, "reference_tables", paste0(item_name, "_method.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen manual snapshot missing: re-transcribe Supplementary ",
   "Table 4 (p. 10 of 42003_2021_1887_MOESM2_ESM.pdf, the Supplementary Information PDF).", call. = FALSE)
+for (f in c(references_csv, lookup_csv, families_csv, method_csv))
+  if (!file.exists(f)) stop("Frozen outside-value table missing: ", f, call. = FALSE)
 
 ## 1. PACKAGES ------------------------------------------------------
 library(readxl)
@@ -63,32 +79,38 @@ stopifnot(!anyDuplicated(body$species), all(body$status %in% c("Extinct", "Extan
           grepl("^[0-9]+[.][0-9]{2}$", body$bm), grepl("^[0-9]+(, [0-9]+)*$", body$refs))
 
 ## 3. CLEAN (one row per printed row) -------------------------------
+read_frozen <- function(path) read.csv(path, check.names = FALSE, stringsAsFactors = FALSE,
+                                       colClasses = "character", encoding = "UTF-8",
+                                       na.strings = character(0))
 binomial <- sub("Protosciurus cf. rachelae", "Protosciurus rachelae", body$species, fixed = TRUE)
-family_of <- c(Paramyinae = "Ischyromyidae", Reithroparamyinae = "Ischyromyidae",
-  Ischyromyinae = "Ischyromyidae", Cedromurinae = "Sciuridae", "Sciurinae (Sciurini)" = "Sciuridae",
-  "Sciurinae (Pteromyini)" = "Sciuridae", Xerinae = "Sciuridae", Callosciurinae = "Sciuridae",
-  Ratufinae = "Sciuridae", Aplodontinae = "Aplodontiidae", Mylagaulinae = "Aplodontiidae",
-  Prosciurinae = "Aplodontiidae")
+
+## Family grouping of the article (Methods p. 11), frozen in reference_tables/
+fam <- read_frozen(families_csv)
+stopifnot(identical(names(fam), c("subfamily_as_published", "family")),
+          !anyDuplicated(fam$subfamily_as_published))
+family_of <- fam$family; names(family_of) <- fam$subfamily_as_published
 stopifnot(all(body$subfamily %in% names(family_of)))
 specimen_list <- lapply(strsplit(body$specimens, ";", fixed = TRUE), trimws)
 n_specimens   <- lengths(specimen_list)
 
 ## Specimen whose cranial length gave the body mass: the only specimen, or the one named in the
-## caption for the three averaged taxa
+## caption for the three averaged taxa (caption specimens and the body-mass method of each taxon,
+## Methods p. 11, are frozen in the lookup table, keyed by Species)
 bm_specimen <- vapply(specimen_list, function(x) x[1], character(1))
-caption_bm  <- c("Rapamys atramontis" = "AMNH 128706", "Ischyromys typus" = "ROMV 1007",
-                 "Protosciurus rachelae" = "YPM 14736")
-bm_specimen[match(names(caption_bm), binomial)] <- caption_bm
-bm_method <- ifelse(binomial == "Paramys copei",
-  "cheek-tooth area equation (Bertrand et al. 2016, article ref. 85; Methods p. 11)",
-  "cranial length equation (Bertrand et al. 2016, article ref. 85; Methods p. 11)")
+lk <- read_frozen(lookup_csv)
+stopifnot(identical(names(lk), c("Species", "body_mass_specimen", "body_mass_method")),
+          !anyDuplicated(lk$Species), all(binomial %in% lk$Species))
+caption_bm <- lk$body_mass_specimen[match(binomial, lk$Species)]
+bm_specimen[caption_bm != ""] <- caption_bm[caption_bm != ""]
+bm_method <- lk$body_mass_method[match(binomial, lk$Species)]
+stopifnot(all(nzchar(bm_method)))
 
-## SI reference list (SI p. 13): numbers printed in the References (locomotion) column
-si_refs <- c("2" = "Rose & Chinnery 2004", "3" = "Wood 1962", "4" = "Dunn & Rasmussen 2007",
-  "5" = "Bhagat et al. 2020", "6" = "Scott et al. 1937", "7" = "Korth & Samuels 2015",
-  "8" = "Reid 2006", "9" = "Emmons & Feer 1990", "10" = "Eisenberg 1989", "11" = "Nitikman 1985",
-  "12" = "Kingdon 1974", "13" = "Thorington et al. 2012", "14" = "Nowak 1999",
-  "15" = "Francis 2019", "16" = "Smith & Xie 2013", "17" = "Hopkins 2007")
+## SI reference list (SI p. 13): numbers printed in the References (locomotion) column; the short
+## citations are frozen in the references table, keyed by the printed reference number
+refs_tbl <- read_frozen(references_csv)
+stopifnot(identical(names(refs_tbl), c("reference_number", "locomotion_reference")),
+          !anyDuplicated(refs_tbl$reference_number))
+si_refs <- refs_tbl$locomotion_reference; names(si_refs) <- refs_tbl$reference_number
 ref_numbers <- strsplit(body$refs, ", ", fixed = TRUE)
 stopifnot(all(unlist(ref_numbers) %in% names(si_refs)))
 loc_refs <- vapply(ref_numbers, function(x) paste(si_refs[x], collapse = "; "), character(1))
@@ -102,6 +124,11 @@ cf <- body$species == "Protosciurus cf. rachelae"
 flag[cf] <- paste("text layer reads 'Protosciuruscf.rachelae' (spaces lost at the font change);",
   "transcribed 'Protosciurus cf. rachelae' as in Supp. Table 3; Supp. Table 5 prints 'Protosciurus_rachelae'")
 
+## Row method text (Methods p. 11), frozen in the method table (one row: the text for every row)
+method_tbl <- read_frozen(method_csv)
+stopifnot(identical(names(method_tbl), "method"), nrow(method_tbl) == 1L)
+method_text <- method_tbl$method
+
 final.dataframe <- data.frame(
   record_id = sprintf("r%04d", seq_len(nrow(body))), row_type = "data",
   species_as_published = body$species, Species = binomial, status = body$status,
@@ -111,9 +138,7 @@ final.dataframe <- data.frame(
   body_mass_as_printed = body$bm, body_mass_method = bm_method, locomotion = body$locomotion,
   locomotion_reference_numbers_as_printed = body$refs, locomotion_references = loc_refs,
   flag = flag,
-  method = paste("body mass estimated from cranial measurements of the specimen; locomotor category",
-                 "from postcranial and semicircular-canal evidence (fossils) or the cited natural-history",
-                 "sources (extant); terrestrial = semi-fossorial of Samuels & Van Valkenburgh (Methods p. 11)"),
+  method = method_text,
   measure = "sample composition, status, estimated body mass and locomotor category",
   data_role = "both",
   source_location = "Supplementary Table 4, SI PDF p. 10 (42003_2021_1887_MOESM2_ESM.pdf)",

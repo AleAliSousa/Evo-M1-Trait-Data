@@ -22,6 +22,15 @@
 ## is new; confirm the blue cells on the PDF during the human visual check.
 ## The SI PDF is not yet in this folder: download it (URL in the registry row) next to this script.
 ## Read as text and never edited here.
+##
+## OUTSIDE VALUES FROZEN WITH THE ITEM (2026-12-05): four things in the analysis table are not in
+## the snapshot; they come from elsewhere in the paper and are frozen as data in reference_tables/,
+## not typed into this script: the Extinct/Extant split (the 13 extinct species named in the
+## Methods, p. 11), the taxon notes (Methods pp. 11-13 and the Supplementary Table 4 caption) and
+## the data roles, in Bertrand_etal_2021_SupplementaryTable5_lookup.csv (keyed by Species); the
+## family grouping (Methods p. 11) in Bertrand_etal_2021_SupplementaryTable5_families.csv (keyed
+## by the printed subfamily/tribe); and the per-measure names, units, value types and method texts
+## in Bertrand_etal_2021_SupplementaryTable5_measures.csv (keyed by measure key).
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -43,10 +52,15 @@ base <- local({
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
+lookup_csv     <- file.path(folder, "reference_tables", paste0(item_name, "_lookup.csv"))
+families_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_families.csv"))
+measures_csv   <- file.path(folder, "reference_tables", paste0(item_name, "_measures.csv"))
 tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data") else NA
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 if (!file.exists(snapshot_csv)) stop("Frozen manual snapshot missing: re-transcribe Supplementary ",
   "Table 5 (p. 11 of 42003_2021_1887_MOESM2_ESM.pdf, the Supplementary Information PDF).", call. = FALSE)
+for (f in c(lookup_csv, families_csv, measures_csv))
+  if (!file.exists(f)) stop("Frozen outside-value table missing: ", f, call. = FALSE)
 
 ## 1. PACKAGES ------------------------------------------------------
 library(readxl)
@@ -84,48 +98,36 @@ stopifnot(sum(is.na(as.matrix(w))) == 3L, all(is.na(w[body$species == "Petinomys
                                                          c("pl", "pl_pct", "pl_pct_bm")])))
 
 ## 3. CLEAN (long: one row per printed value) -----------------------
+read_frozen <- function(path) read.csv(path, check.names = FALSE, stringsAsFactors = FALSE,
+                                       colClasses = "character", encoding = "UTF-8",
+                                       na.strings = character(0))
 binomial <- sub("_", " ", body$species, fixed = TRUE)
 binomial[binomial == "Callosciurus sp"] <- "Callosciurus sp."
 
-## Fossil vs extant: the 13 extinct species named in the Methods (article p. 11); the same split is
-## printed as "Status" in Supplementary Table 4 (checked in internal_checks/).
-extinct <- c("Paramys copei", "Paramys delicatus", "Pseudotomus horribilis", "Pseudotomus oweni",
-  "Pseudotomus petersoni", "Pseudotomus hians", "Reithroparamys delicatissimus",
-  "Rapamys atramontis", "Ischyromys typus", "Cedromus wilsoni", "Protosciurus rachelae",
-  "Mesogaulus paniensis", "Prosciurus relictus")
-stopifnot(all(extinct %in% binomial))
-status <- ifelse(binomial %in% extinct, "Extinct", "Extant")
+## Per-species outside values, frozen in the lookup table (keyed by Species): the Extinct/Extant
+## split (the 13 extinct species named in the Methods, article p. 11; the same split is printed as
+## "Status" in Supplementary Table 4, checked in internal_checks/), the taxon notes and the data
+## roles (see below).
+lk <- read_frozen(lookup_csv)
+stopifnot(identical(names(lk), c("Species", "status", "taxon_note", "data_role")),
+          !anyDuplicated(lk$Species), all(binomial %in% lk$Species),
+          all(lk$status %in% c("Extinct", "Extant")), all(lk$data_role %in% c("primary", "both")))
+status <- lk$status[match(binomial, lk$Species)]
 
 ## Families as the article groups them (Methods p. 11: ischyromyids; squirrels incl. Cedromus;
-## aplodontiids incl. Prosciurus and Mesogaulus)
-family_of <- c(Paramyinae = "Ischyromyidae", Reithroparamyinae = "Ischyromyidae",
-  Ischyromyinae = "Ischyromyidae", Cedromurinae = "Sciuridae", Sciurini = "Sciuridae",
-  Pteromyini = "Sciuridae", Xerinae = "Sciuridae", Callosciurinae = "Sciuridae",
-  Ratufinae = "Sciuridae", Aplodontinae = "Aplodontiidae", Mylagaulinae = "Aplodontiidae",
-  Prosciurinae = "Aplodontiidae")
+## aplodontiids incl. Prosciurus and Mesogaulus), frozen in the families table
+fam <- read_frozen(families_csv)
+stopifnot(identical(names(fam), c("subfamily_tribe_as_published", "family")),
+          !anyDuplicated(fam$subfamily_tribe_as_published))
+family_of <- fam$family; names(family_of) <- fam$subfamily_tribe_as_published
 stopifnot(all(body$subfamily_tribe %in% names(family_of)))
 n_specimens <- lengths(strsplit(body$collection, ";", fixed = TRUE))
 
-## What the Methods (p. 11-13) and the Supplementary Table 4 caption say about single taxa
-taxon_note <- c(
-  "Paramys copei" = "body mass from the cheek-tooth area equation (all other taxa: cranial length; Methods p. 11)",
-  "Pseudotomus petersoni" = "neocortical surface: half surface measured and doubled (limited preservation; Methods p. 11)",
-  "Reithroparamys delicatissimus" = paste("rostral endocast re-segmented to measure areas missing in the earlier",
-    "reconstruction (Methods p. 11; SI Fig. 3a); neocortical surface: half surface measured and doubled"),
-  "Rapamys atramontis" = "endocranial values = mean of 2 endocasts; body mass from the cranial length of AMNH 128706 (Supp. Table 4 caption)",
-  "Ischyromys typus" = "endocranial values = mean of 3 endocasts; body mass from the cranial length of ROMV 1007 (Supp. Table 4 caption)",
-  "Protosciurus rachelae" = paste("endocranial values = mean of 2 endocasts; body mass from the cranial length of",
-    "YPM 14736 (Supp. Table 4 caption); printed 'Protosciurus cf. rachelae' in Supp. Tables 3-4"),
-  "Xerus rutilus" = "olfactory bulb and petrosal lobule volumes and neocortical surface obtained for the first time (Methods p. 11)",
-  "Marmota marmota" = "endocast presented for the first time (CT at McGill QBIn, 2018; Methods p. 11; SI Fig. 3c)",
-  "Cynomys ludovicianus" = "endocast presented for the first time (CT at McGill QBIn, 2018; Methods p. 11; SI Fig. 3b)",
-  "Urocitellus richardsonii" = "endocast presented for the first time (CT at McGill QBIn, 2018; Methods p. 11; SI Fig. 3d)",
-  "Prosciurus relictus" = "new estimate of the neocortical surface (caudal margin from Prosciurus aff. saskatchewaensis; Methods p. 11)",
-  "Petinomys setosus" = "lacks petrosal lobules (Methods p. 13): the three petrosal lobule columns are printed NA",
-  "Tamias minimus" = "printed 'Eutamias_minimus' in Supp. Table 6")
-stopifnot(all(names(taxon_note) %in% binomial))
-new_taxa  <- c("Marmota marmota", "Cynomys ludovicianus", "Urocitellus richardsonii")
-data_role <- ifelse(binomial %in% new_taxa, "primary", "both")
+## What the Methods (p. 11-13) and the Supplementary Table 4 caption say about single taxa, and
+## the data role of each taxon (primary for the three taxa whose endocasts are presented for the
+## first time, both for the rest): both are frozen in the lookup table, keyed by Species
+taxon_note <- lk$taxon_note[match(binomial, lk$Species)]; names(taxon_note) <- binomial
+data_role <- lk$data_role[match(binomial, lk$Species)]
 
 ## Row-level issues kept as printed and flagged
 row_flag <- rep("", nrow(body))
@@ -134,40 +136,11 @@ stopifnot(sum(dup) == 2L)
 row_flag[dup] <- paste("collection number USNM 294865 is printed for both Funisciurus pyrropus and",
   "Callosciurus sp. (Supp. Tables 3-5; different scan settings in Table 3): one is probably a slip; kept as printed")
 
-measures <- data.frame(
-  key = keys,
-  measure = c("body mass", "endocranial volume", "endocranial surface area",
-    "neocortical surface area", "petrosal lobule volume", "olfactory bulb volume",
-    "neocortical surface area, % of endocranial surface area",
-    "petrosal lobule volume, % of endocranial volume",
-    "petrosal lobule volume, % of body mass",
-    "olfactory bulb volume, % of endocranial volume",
-    "olfactory bulb volume, % of body mass",
-    "predicted value, brain vs. body size regression",
-    "residual, brain vs. body size regression",
-    "phylogenetic encephalization quotient (PEQ)"),
-  unit = c("g", "cm3", "mm2", "mm2", "mm3", "mm3", "%", "%", "%", "%", "%",
-           "not stated", "not stated (log scale)", "ratio"),
-  value_type = c("estimate", rep("measured", 5), rep("derived", 5), "model output",
-                 "model output", "derived"),
-  method = c(
-    "estimated from cranial length (equation of Bertrand et al. 2016, article ref. 85); Paramys copei from cheek-tooth area",
-    "virtual endocast from X-ray CT (Avizo); endocranial cavity filled after closing gaps with the magic wand tool",
-    "surface of the virtual endocast (Avizo generate-surface tool)",
-    paste("neocortex isolated on the endocast surface: orbitotemporal canal laterally, circular fissure",
-          "anteriorly, confluence of the sinuses dorsally; superior sagittal sinus included"),
-    "isolated in the segmentation editor; anterior semicircular canals as boundary with the cerebellum (whole paraflocculus)",
-    "Avizo volume-edit tool",
-    "computed by the authors: 100 x neocortical surface / endocranial surface (checked)",
-    "computed by the authors: 100 x petrosal lobule volume (mm3) / endocranial volume (mm3) (checked)",
-    "computed by the authors: 100 x petrosal lobule volume (cm3) / body mass (g) (checked)",
-    "computed by the authors: 100 x olfactory bulb volume (mm3) / endocranial volume (mm3) (checked)",
-    "computed by the authors: 100 x olfactory bulb volume (cm3) / body mass (g) (checked)",
-    "authors' regression of endocranial volume on body mass; model and scale not stated; not recomputable from the table",
-    "authors' regression of log endocranial volume on body mass (SI Fig. 2a); not recomputable from the table",
-    paste("endocranial volume / expected volume from the PGLS of endocranial volume on body mass; the printed",
-          "values follow Ec = 0.482 x BM^0.530, not the Methods equation Ec = 0.42 x BM^0.57 (see checks)")),
-  stringsAsFactors = FALSE)
+## Per-measure names, units, value types and method texts (Methods pp. 11-12), frozen in the
+## measures table, keyed by measure key and kept in the printed column order
+measures <- read_frozen(measures_csv)
+stopifnot(identical(names(measures), c("key", "measure", "unit", "value_type", "method")),
+          identical(measures$key, keys))
 
 long <- do.call(rbind, lapply(seq_len(nrow(measures)), function(m) {
   k <- measures$key[m]

@@ -1,4 +1,4 @@
-## Butti_etal_2015_Table1.R -- PDF table -> frozen snapshot -> analysis CSV + public TSV
+## Butti_etal_2015_Table1.R -- frozen snapshot -> analysis CSV + public TSV
 ##
 ## Butti, C., Janeway, C. M., Townshend, C., Wicinski, B. A., Reidenberg, J. S., Ridgway, S. H.,
 ## Sherwood, C. C., Hof, P. R., & Jacobs, B. (2015). The neocortex of cetartiodactyls: I. A comparative
@@ -14,11 +14,10 @@
 ## young female, 1,810 g; humpback whale ~2-y male, 3,603 g. Rapid Golgi, Neurolucida tracings.
 ## Values print as "mean +/- dispersion"; the table does not say SD or SEM (figures use SEM).
 ##
-## SNAPSHOT: written by this script from the PDF text layer (pdftools) and then FROZEN: it is only
-## rewritten when refresh_snapshot <- TRUE. It keeps the printed rows in order (class, species and
-## region label rows, the page-break 'Table 1 continued' header, footnotes) and the printed cell text.
-
-refresh_snapshot <- FALSE
+## SNAPSHOT: frozen by Butti_etal_2015_Table1_snapshot.R from the PDF text layer (pdftools).
+## It keeps the printed rows in order (class, species and region label rows, the page-break
+## 'Table 1 continued' header, footnotes) and the printed cell text. This reader only reads
+## the snapshot; if it is missing the reader stops and names the snapshot script to run first.
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -44,34 +43,14 @@ tsv_dir      <- if (!is.na(base)) file.path(base, "__Public", "comparative-data"
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 
 hdr   <- c("Type", "na", "Vol.b", "TDLc", "MSLc", "DSCd", "DSNe", "DSDf", "SoSizeg", "SoDepthh")
-num_re <- "[0-9][0-9,]*(?:\\.[0-9]+)?"
-val_re <- paste0(num_re, "(?:\\s*\u00b1\\s*", num_re, ")?")
-row_re <- paste0("^([A-Za-z][A-Za-z ]*?)\\s+([0-9]+)", paste(rep(paste0("\\s+(", val_re, ")"), 8), collapse = ""), "\\s*$")
-
-## 0b. SNAPSHOT (written from the text layer, then frozen) ---------------
-if (!file.exists(snapshot_csv) || refresh_snapshot) {
-  pdfs <- list.files(folder, pattern = "[.]pdf$", full.names = TRUE)
-  if (length(pdfs) != 1L) stop("Need exactly one source PDF in ", folder, call. = FALSE)
-  pg <- pdftools::pdf_text(pdfs)
-  ln <- function(i) { x <- trimws(gsub("[ \t]+", " ", strsplit(pg[i], "\n")[[1]])); x[nzchar(x)] }
-  l10 <- ln(10); l11 <- ln(11)
-  l10 <- l10[which(startsWith(l10, "Table 1 Summary")):(grep("^[0-9]+ Brain Struct Funct", l10)[1] - 1)]
-  l11 <- l11[which(startsWith(l11, "Table 1 continued")):which(startsWith(l11, "h Soma depth"))]
-  to_row <- function(x) {
-    if (grepl(row_re, x, perl = TRUE)) {
-      m <- regmatches(x, regexec(row_re, x, perl = TRUE))[[1]]
-      c(trimws(m[2]), m[3], trimws(m[4:11]))
-    } else if (startsWith(x, "Type ")) hdr else c(x, rep("", 9))
-  }
-  snap_new <- do.call(rbind, lapply(c(l10, l11), to_row))
-  write.table(snap_new, snapshot_csv, sep = ",", row.names = FALSE, col.names = FALSE,
-              qmethod = "double", fileEncoding = "UTF-8")
-}
 
 ## 1. PACKAGES ------------------------------------------------------
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
+if (!file.exists(snapshot_csv)) stop("Snapshot not found: ", basename(snapshot_csv),
+  " -- run ", paste0(item_name, "_snapshot.R"), " first to freeze it from the source PDF.",
+  call. = FALSE)
 snap <- read.csv(snapshot_csv, header = FALSE, check.names = FALSE, stringsAsFactors = FALSE,
                  colClasses = "character", encoding = "UTF-8", na.strings = character(0))
 stopifnot(ncol(snap) == 10L, startsWith(snap[1, 1], "Table 1 Summary statistics"),

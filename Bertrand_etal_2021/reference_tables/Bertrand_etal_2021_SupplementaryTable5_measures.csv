@@ -1,0 +1,15 @@
+key,measure,unit,value_type,method
+bm,body mass,g,estimate,"estimated from cranial length (equation of Bertrand et al. 2016, article ref. 85); Paramys copei from cheek-tooth area"
+bv,endocranial volume,cm3,measured,virtual endocast from X-ray CT (Avizo); endocranial cavity filled after closing gaps with the magic wand tool
+bs,endocranial surface area,mm2,measured,surface of the virtual endocast (Avizo generate-surface tool)
+ns,neocortical surface area,mm2,measured,"neocortex isolated on the endocast surface: orbitotemporal canal laterally, circular fissure anteriorly, confluence of the sinuses dorsally; superior sagittal sinus included"
+pl,petrosal lobule volume,mm3,measured,isolated in the segmentation editor; anterior semicircular canals as boundary with the cerebellum (whole paraflocculus)
+ob,olfactory bulb volume,mm3,measured,Avizo volume-edit tool
+ns_pct,"neocortical surface area, % of endocranial surface area",%,derived,computed by the authors: 100 x neocortical surface / endocranial surface (checked)
+pl_pct,"petrosal lobule volume, % of endocranial volume",%,derived,computed by the authors: 100 x petrosal lobule volume (mm3) / endocranial volume (mm3) (checked)
+pl_pct_bm,"petrosal lobule volume, % of body mass",%,derived,computed by the authors: 100 x petrosal lobule volume (cm3) / body mass (g) (checked)
+ob_pct,"olfactory bulb volume, % of endocranial volume",%,derived,computed by the authors: 100 x olfactory bulb volume (mm3) / endocranial volume (mm3) (checked)
+ob_pct_bm,"olfactory bulb volume, % of body mass",%,derived,computed by the authors: 100 x olfactory bulb volume (cm3) / body mass (g) (checked)
+predicted,"predicted value, brain vs. body size regression",not stated,model output,authors' regression of endocranial volume on body mass; model and scale not stated; not recomputable from the table
+residual,"residual, brain vs. body size regression",not stated (log scale),model output,authors' regression of log endocranial volume on body mass (SI Fig. 2a); not recomputable from the table
+peq,phylogenetic encephalization quotient (PEQ),ratio,derived,"endocranial volume / expected volume from the PGLS of endocranial volume on body mass; the printed values follow Ec = 0.482 x BM^0.530, not the Methods equation Ec = 0.42 x BM^0.57 (see checks)"

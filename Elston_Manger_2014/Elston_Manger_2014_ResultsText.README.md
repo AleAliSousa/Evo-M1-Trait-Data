@@ -27,13 +27,15 @@ One relation is printed in the Methods: the included cells per species against t
 - **included_cells_sum** — Methods p.2: 108 + 61 + 62 cells per species vs printed total 'Two hundred and thirty-three': printed 233, recomputed 231 (difference -2; tolerance 0). Kept as printed.
 The per-species counts (108 + 61 + 62) also match Table 1's n (cross-item check below).
 
-Cross-item check in `internal_checks/Elston_Manger_2014_ResultsText_internal_check.R` (writes `Elston_Manger_2014_ResultsText_internal_check.csv`): every value stated here for the three rodents that Table 1 also prints, read from both snapshots — cells included per species (Methods), V1 area, basal dendritic tree area and the n printed with it, peak branching complexity, peak spine density, total spines, and the n printed with the cell-body areas (tolerance: half a unit of each value's last printed digit; counts exact). 18 pass, 6 mismatch (R run 2026-12-05; outputs byte-identical to the Python mirror).
+Cross-item check in `internal_checks/Elston_Manger_2014_ResultsText_internal_check.R` (writes `Elston_Manger_2014_ResultsText_internal_check.csv`): every value stated here for the three rodents that Table 1 also prints, read from both snapshots — cells included per species (Methods), V1 area, basal dendritic tree area and the n printed with it, peak branching complexity, peak spine density, total spines, and the n printed with the cell-body areas (tolerance: half a unit of each value's last printed digit; counts exact). Two further rows compare constants typed in the script from the Discussion (not snapshot records) against Table 1: the cane rat's tree area “122.85 × 10³ µm²” (p.5) and the macaque's “743” in “120 × 743” (p.7) — both mismatch, below. 18 pass, 8 mismatch (R run 2026-12-05; the original 24 rows byte-identical to the Python mirror; the two typed-constant rows added the same day, decision (i)).
 - **tree_area_cane_rat** — text 123.15 vs Table 1 124.4 × 10³ µm² (difference +1.25; tolerance 0.055). Kept as printed.
 - **tree_area_highveld_gerbil** — 63.13 vs 63.3 (difference +0.17; tolerance 0.055). Kept as printed.
 - **tree_area_striped_mouse** — 38.55 vs 48.5 (difference +9.95; tolerance 0.055). Kept as printed.
 - **peak_branching_cane_rat** — 21.99 vs 21.9 (difference −0.09; tolerance 0.055). Kept as printed.
 - **peak_branching_highveld_gerbil** — 17.43 vs 17.5 (difference +0.07; tolerance 0.055). Kept as printed.
 - **peak_spine_density_cane_rat** — 26.4 vs 24.6 (difference −1.8; tolerance 0.1); digits transposed in one of them. Kept as printed.
+- **typed_discussion_tree_area_cane_rat** — Discussion (p.5) 122.85 vs Table 1 124.4 × 10³ µm² (difference +1.55; tolerance 0.055); the Results text prints a third value, 123.15. Kept as printed.
+- **typed_discussion_total_spines_macaque** — Discussion (p.7, repeated p.8) “120 × 743” vs Table 1's 734 total spines for the macaque (difference −9; tolerance 1). Kept as printed.
 
 ## Source issues kept as printed (owner review)
 - Text vs Table 1 differences (striped-mouse tree area 38.55 vs 48.5; cane-rat spine density 26.4 vs 24.6; small rounding differences): see `Elston_Manger_2014_Table1.README.md`. Checked by the cross-item check under Table checks.

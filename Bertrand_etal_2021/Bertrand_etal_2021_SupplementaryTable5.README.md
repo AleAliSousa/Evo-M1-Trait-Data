@@ -27,6 +27,9 @@ The analysis CSV is long, with one row per printed value: 38 × 14 = 532 rows. C
 | `Bertrand_etal_2021_SupplementaryTable5_snapshot.csv` | Frozen transcription in the printed layout: 1 header row and 38 taxon rows × 18 columns. Underscores in species names and `NA` cells are kept as printed |
 | `Bertrand_etal_2021_SupplementaryTable5.R` | Reader: snapshot → long CSV and public TSV `10.1038%2Fs42003-021-01887-8_SupplementaryTable5.tsv`; in-table checks in `table_checks` (not written to a file) |
 | `reference_tables/Bertrand_etal_2021_SupplementaryTable5_definitions.csv` | Column definitions |
+| `reference_tables/Bertrand_etal_2021_SupplementaryTable5_lookup.csv` | Outside values keyed by Species: `status` (the 13 extinct species named in the Methods, p. 11), `taxon_note` (Methods pp. 11–13 and the Supplementary Table 4 caption) and `data_role` |
+| `reference_tables/Bertrand_etal_2021_SupplementaryTable5_families.csv` | The article's family grouping (Methods p. 11): printed subfamily/tribe → family |
+| `reference_tables/Bertrand_etal_2021_SupplementaryTable5_measures.csv` | The 14 measures in printed column order, keyed by measure key: name, unit, value type and method text (Methods pp. 11–12) |
 | `internal_checks/Bertrand_etal_2021_SupplementaryTable5_internal_check.R` | Cross-item check: Supplementary Table 5 against Supplementary Tables 1 and 4, article Table 1, the Methods, the figure legends, the SI code and the Results/Discussion |
 | `internal_checks/Bertrand_etal_2021_SupplementaryTable5_internal_check.csv` | Cross-item check results, one row per check |
 | `reference_tables/Bertrand_etal_2021_species_key_proposed.csv` | Proposed species-key rows (shared with Supplementary Table 4) |
@@ -72,4 +75,5 @@ The analysis CSV is long, with one row per printed value: 38 × 14 = 532 rows. C
   - *Callosciurus* sp. is a genus-level record.
   - The 13 fossil species are not in the species key. Proposed rows are flagged FOSSIL with their Supplementary Table 6 age bin, and ncbi_taxid is left blank.
 - **Independent data file.** The authors' GitHub repository (https://github.com/Bertrand-Ornella/Brain-evolution-Sciuroidea) holds `squirrels_PEQ_res.csv`, the analysis input: 38 taxa, likely unrounded. It could not be fetched here, so it was not compared.
+- **Outside values frozen with the item (2026-12-05).** The Extinct/Extant split, the taxon notes and the data roles, the family grouping (all Methods p. 11) and the per-measure method texts (Methods pp. 11–12) are not in the snapshot; they are frozen as data in the three `reference_tables/` files above and the reader joins them from there instead of typing them in. Re-run after the freeze: outputs byte-identical, table checks still 226 of 226 pass.
 - **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

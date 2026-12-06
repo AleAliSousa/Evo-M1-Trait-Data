@@ -13,10 +13,8 @@
 ## thousands separators. It is read as text and never edited here.
 ## Snapshot source (2026-12-03): text layer of the Karger publisher PDF, now in this folder as
 ## 'Sherwood-2007-Scaling of inhibitory interneuro.pdf' (added by the owner 3 Dec 2026; all 36
-## row blocks re-checked against its text layer). FROZEN GUARD: the snapshot is only rewritten
-## from that PDF when refresh_snapshot <- TRUE.
-
-refresh_snapshot <- FALSE
+## row blocks re-checked against its text layer). The snapshot is frozen by
+## Sherwood_etal_2007_a_Table2_snapshot.R; this reader only reads it and stops if it is missing.
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -48,33 +46,13 @@ species_order <- c("Homo sapiens", "Pan troglodytes", "Gorilla gorilla", "Pongo 
   "Leontopithecus rosalia", "Pithecia pithecia")
 cell_cols <- c("total neurons", "CB", "CB ovoid", "CB multipolar", "CR", "PV")
 
-## 0b. SNAPSHOT (frozen guard) --------------------------------------
-if (!file.exists(snapshot_csv) || refresh_snapshot) {
-  pdfs <- list.files(folder, pattern = "[.]pdf$", full.names = TRUE)
-  if (length(pdfs) != 1L) stop("Snapshot missing and no single source PDF in ", folder,
-                               " (copy the Karger PDF from EndNote).", call. = FALSE)
-  pg  <- pdftools::pdf_text(pdfs)
-  num <- "[0-9]{1,3}(,[0-9]{3})*([.][0-9])?"
-  l9  <- trimws(strsplit(pg[9], "\n")[[1]])
-  v1  <- t(vapply(species_order, function(s) {
-    ln <- l9[startsWith(l9, s)][1]
-    tk <- regmatches(ln, gregexpr(num, sub(s, "", ln, fixed = TRUE)))[[1]]
-    tk[1:8]                                    # N, brain weight, six V1 densities
-  }, character(8)))
-  l10 <- trimws(strsplit(pg[10], "\n")[[1]])
-  l10 <- l10[grepl(paste0("^(", num, ")(\\s+", num, "){5}$"), l10)][1:18]
-  v2  <- do.call(rbind, strsplit(l10, "\\s+"))
-  snap_new <- rbind(c("Species", "N", "Brain weight, g", "Area V1", rep("", 5), "Area V2", rep("", 5)),
-                    c("", "", "", cell_cols, cell_cols),
-                    cbind(species_order, v1, v2))
-  write.table(snap_new, snapshot_csv, sep = ",", row.names = FALSE, col.names = FALSE,
-              qmethod = "double", fileEncoding = "UTF-8")
-}
-
 ## 1. PACKAGES ------------------------------------------------------
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
+if (!file.exists(snapshot_csv)) stop("Snapshot not found: ", basename(snapshot_csv),
+  " -- run ", paste0(item_name, "_snapshot.R"), " first to freeze it from the source PDF.",
+  call. = FALSE)
 snap <- read.csv(snapshot_csv, header = FALSE, check.names = FALSE, stringsAsFactors = FALSE,
                  colClasses = "character", encoding = "UTF-8")
 stopifnot(ncol(snap) == 15L, nrow(snap) == 20L,

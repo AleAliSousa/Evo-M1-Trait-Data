@@ -10,9 +10,8 @@
 ## species (12 individuals: 4 New World monkeys, 4 Old World monkeys, 4 hominoids; Methods p. 179),
 ## nucleator probe, average 55 (32-90) neurons per type per area per individual.
 ## Snapshot source (2026-12-03): text layer of the Karger publisher PDF, now in this folder
-## (added by the owner 3 Dec 2026; all 12 rows re-checked against it). FROZEN GUARD: rewritten from a PDF here only when refresh_snapshot <- TRUE.
-
-refresh_snapshot <- FALSE
+## (added by the owner 3 Dec 2026; all 12 rows re-checked against it). The snapshot is frozen by
+## Sherwood_etal_2007_a_Table5_snapshot.R; this reader only reads it and stops if it is missing.
 
 ## 0. PATHS --------------------------------------------------------
 .sp <- local({
@@ -40,27 +39,13 @@ species_order <- c("Homo sapiens", "Gorilla gorilla", "Pongo pygmaeus", "Hylobat
   "Mandrillus sphinx", "Macaca maura", "Erythrocebus patas", "Colobus angolensis",
   "Alouatta caraya", "Saimiri boliviensis", "Aotus trivirgatus", "Leontopithecus rosalia")
 
-## 0b. SNAPSHOT (frozen guard) --------------------------------------
-if (!file.exists(snapshot_csv) || refresh_snapshot) {
-  pdfs <- list.files(folder, pattern = "[.]pdf$", full.names = TRUE)
-  if (length(pdfs) != 1L) stop("Snapshot missing and no single source PDF in ", folder,
-                               " (copy the Karger PDF from EndNote).", call. = FALSE)
-  l14 <- trimws(strsplit(pdftools::pdf_text(pdfs)[14], "\n")[[1]])
-  num <- "[0-9]{1,3}(,[0-9]{3})*"
-  v <- t(vapply(species_order, function(s) {
-    ln <- l14[grepl(s, l14, fixed = TRUE)][1]          # table sits beside body text: take the 4 numbers after the name
-    tk <- regmatches(ln, gregexpr(num, sub(paste0(".*", s), "", ln)))[[1]]
-    tk[1:4]
-  }, character(4)))
-  write.table(rbind(c("Species", "CR", "", "PV", ""), c("", "V1", "V2", "V1", "V2"), cbind(species_order, v)),
-              snapshot_csv, sep = ",", row.names = FALSE, col.names = FALSE, qmethod = "double",
-              fileEncoding = "UTF-8")
-}
-
 ## 1. PACKAGES ------------------------------------------------------
 library(readxl)
 
 ## 2. LOAD ----------------------------------------------------------
+if (!file.exists(snapshot_csv)) stop("Snapshot not found: ", basename(snapshot_csv),
+  " -- run ", paste0(item_name, "_snapshot.R"), " first to freeze it from the source PDF.",
+  call. = FALSE)
 snap <- read.csv(snapshot_csv, header = FALSE, check.names = FALSE, stringsAsFactors = FALSE,
                  colClasses = "character", encoding = "UTF-8")
 stopifnot(dim(snap) == c(14L, 5L),

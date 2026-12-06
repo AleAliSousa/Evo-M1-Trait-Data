@@ -11,7 +11,8 @@ Table 5, printed p. 189 (PDF p. 14). Mean soma volume (µm³) of calretinin (CR)
 | File | Role |
 |---|---|
 | `Sherwood_etal_2007_a_Table5_snapshot.csv` | Frozen transcription in the printed layout (CR V1, CR V2, PV V1, PV V2) |
-| `Sherwood_etal_2007_a_Table5.R` | Reader: snapshot → long CSV and public TSV `10.1159%2F000096986_Table5.tsv` (frozen guard as in Table 2) |
+| `Sherwood_etal_2007_a_Table5_snapshot.R` | Freezes the snapshot from the PDF text layer (pdftools). Run only to rebuild the snapshot; if a rebuild differs from the frozen copy it is diverted to a `_NEW.csv` file and the run stops |
+| `Sherwood_etal_2007_a_Table5.R` | Reader: snapshot → long CSV and public TSV `10.1159%2F000096986_Table5.tsv`. Reads the frozen snapshot only; if it is missing the reader stops and names the snapshot script to run first |
 | `internal_checks/Sherwood_etal_2007_a_Table5_internal_check.R` | Cross-item check: rows and groups vs the Methods; paired t-tests vs the Results |
 | `internal_checks/Sherwood_etal_2007_a_Table5_internal_check.csv` | Its result, one row per check |
 | `reference_tables/Sherwood_etal_2007_a_Table5_definitions.csv` | Column definitions |
@@ -29,3 +30,4 @@ Table 5, printed p. 189 (PDF p. 14). Mean soma volume (µm³) of calretinin (CR)
 - In the PDF the table sits beside body text, so text-layer lines mix table rows and prose. The transcription was checked with the paired-t reproduction above.
 - The Saimiri individual here is *S. boliviensis*.
 - **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**
+- **Snapshot split, 2026-12-05:** the snapshot-building step moved out of the reader into `Sherwood_etal_2007_a_Table5_snapshot.R` (decision (e) of the internal-checks handoff); the parsing is unchanged.

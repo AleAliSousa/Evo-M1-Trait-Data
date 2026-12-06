@@ -2,19 +2,26 @@
 ##
 ## Compares values stated in the Results text (the item's constructed snapshot,
 ## Elston_etal_1999_ResultsText_snapshot.csv) with the same quantities printed in three sibling tables, each read from
-## its frozen snapshot in the paper folder (every value comes from a snapshot; none is typed in the code):
+## its frozen snapshot in the paper folder (every value comes from a snapshot, except the two typed constants of
+## section 5, which are the one exception):
 ##   - X05, Results p.38, "441 neurones satisfied the above criteria": the sum of n over the 17 case x area rows of
 ##     TABLE 5 (Elston_etal_1999_TABLE5_snapshot.csv) and of TABLE 1 (Elston_etal_1999_TABLE1_snapshot.csv);
 ##   - X06 and X07, Results p.38, basal dendritic field areas of V1 and V2 cells ("30.6 x 10^3 +/- 1.0 x 10^3 um^2"
 ##     and "51.1 x 10^3 +/- 2.1 x 10^3 um^2"): the mean and SEM (x 10^4) that TABLE 1 prints for case CJ715 (the only
 ##     case with V1 cells; the sentence names no case, so CJ715 is used for V2 as well), and the average dendritic
 ##     field area (x 10^3) that TABLE 6 prints (Elston_etal_1999_TABLE6_snapshot.csv).
-## Areas are compared in whole um^2 and reported in x 10^3 um^2. Tolerance: half a unit of the last printed digit of
-## each value compared; counts must agree exactly.
+##   - typed constants (decision, 2026-12-05), Results ("Somal areas") p.41, "Neurones in V1 had relatively small
+##     somata (111.9 +/- 3.5 um^2)": the mean and SEM that TABLE 5 prints for case CJ715, V1 (the only case with V1
+##     cells; the sentence names no case). The two constants are typed in the code in section 5 -- they are not
+##     records of the ResultsText snapshot -- and were verified against the paper PDF on 2026-12-05.
+## Areas are compared in whole um^2 and reported in x 10^3 um^2 (the somata checks are reported in whole um^2,
+## unscaled). Tolerance: half a unit of the last printed digit of each value compared; counts must agree exactly.
 ## Only reads; never writes a snapshot, CSV or TSV; never changes a value. Writes
 ## internal_checks/Elston_etal_1999_ResultsText_internal_check.csv (one row per check).
 ##
 ## Outputs of 2026-12-05 were written by a Python mirror of this script (R run 2026-12-05: outputs byte-identical).
+## Extended the same day with the two typed-constant checks of section 5 (decision (i)); re-run in R 2026-12-05:
+## the eight pre-existing rows are unchanged.
 
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -136,6 +143,26 @@ for (x in areas) {
             o / 1000, p / 1000, (o - p) / 1000, (half(m_t6, 3) + half(m_txt, 3)) / 1000,
             "x 10^3 um^2; half a unit of each value's last printed digit; TABLE 6 averages the TABLE 1 cases (Elston_etal_1999_TABLE6_internal_check)")
 }
+
+## ---- 5. Typed constants: the V1 somata values of the Results text (not records of the snapshot) ----
+## Results ("Somal areas"), p.41: "Neurones in V1 had relatively small somata (111.9 +/- 3.5 um^2) compared to
+## those in V2 (159.9 +/- 9.0 um^2 [CJ715] and 166.0 +/- 5.2 um^2 [BS10]; Fig 12, Table 5)". Wording and numbers
+## verified against the paper PDF on 2026-12-05 (decision (i): typed-constant checks). The sentence names no case;
+## TABLE 5 prints V1 for case CJ715 only. Soma areas carry no x 10 scale, so the helpers are used with p10 = 0 and
+## the results are reported in whole um^2, not divided by 1000.
+r5 <- t5[t5$case_label == "CJ715" & t5$visual_area == "V1", , drop = FALSE]
+if (nrow(r5) != 1L) stop("TABLE 5: no single CJ715 row for V1.", call. = FALSE)
+typed_where <- "typed constant (Results: Somal areas, p.41): V1 somata "
+o <- um2(r5$mean, 0); p <- um2("111.9", 0)
+add_check("typed_soma_area_V1_vs_TABLE5_CJ715_mean",
+          paste0(typed_where, "111.9 um^2 vs TABLE 5 mean, case CJ715, V1 (", r5$mean, ")"),
+          o, p, o - p, half(r5$mean, 0) + half("111.9", 0),
+          "um^2; half a unit of each value's last printed digit; TABLE 5 prints V1 for case CJ715 only; typed from the Results text, not a snapshot record")
+o <- um2(r5$sem, 0); p <- um2("3.5", 0)
+add_check("typed_soma_area_V1_pm_vs_TABLE5_CJ715_SEM",
+          paste0(typed_where, "+/- 3.5 um^2 vs TABLE 5 SEM, case CJ715, V1 (", r5$sem, ")"),
+          o, p, o - p, half(r5$sem, 0) + half("3.5", 0),
+          paste0("um^2; the text does not say what +/- is (TABLE 5 SD ", r5$sd, "); TABLE 5 prints V1 for case CJ715 only; typed from the Results text, not a snapshot record"))
 
 internal_check <- do.call(rbind, tc)
 write.csv(internal_check, file.path(check_dir, paste0(item_name, "_internal_check.csv")), row.names = FALSE, na = "",

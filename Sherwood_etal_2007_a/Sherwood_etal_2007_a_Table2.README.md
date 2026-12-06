@@ -13,7 +13,8 @@ The printed table runs across two pages: species, N, brain weight and the V1 blo
 | File | Role |
 |---|---|
 | `Sherwood_etal_2007_a_Table2_snapshot.csv` | Frozen transcription in the printed layout (two header rows, thousands separators kept) |
-| `Sherwood_etal_2007_a_Table2.R` | Reader: snapshot → long CSV, table checks (`table_checks`) and public TSV `10.1159%2F000096986_Table2.tsv`. Frozen guard: it rewrites the snapshot from the PDF in this folder only if `refresh_snapshot <- TRUE`. The pdftools path is not tested in R; a token-count bug was fixed on 3 Dec |
+| `Sherwood_etal_2007_a_Table2_snapshot.R` | Freezes the snapshot from the PDF text layer (pdftools). Run only to rebuild the snapshot; if a rebuild differs from the frozen copy it is diverted to a `_NEW.csv` file and the run stops. The pdftools path is not tested in R; a token-count bug was fixed on 3 Dec |
+| `Sherwood_etal_2007_a_Table2.R` | Reader: snapshot → long CSV, table checks (`table_checks`) and public TSV `10.1159%2F000096986_Table2.tsv`. Reads the frozen snapshot only; if it is missing the reader stops and names the snapshot script to run first |
 | `internal_checks/Sherwood_etal_2007_a_Table2_internal_check.R` | Cross-item check: N and genera vs the Methods; Table 3 r and RMA slopes recomputed from the genus means |
 | `internal_checks/Sherwood_etal_2007_a_Table2_internal_check.csv` | Its result, one row per check |
 | `reference_tables/Sherwood_etal_2007_a_Table2_definitions.csv` | Column definitions |
@@ -35,3 +36,4 @@ The printed table runs across two pages: species, N, brain weight and the V1 blo
 - Sequence letter **_a**: published online 13 Nov 2006, before the J Comp Neurol handedness paper (folder `Sherwood_etal_2007`, which takes _b later). Owner decision, 3 Dec 2026.
 - Specimen overlap: several individuals probably also appear in other Sherwood/Hof datasets (for example the Sherwood 2004 M1 interneuron set). Check before pooling.
 - **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**
+- **Snapshot split, 2026-12-05:** the snapshot-building step moved out of the reader into `Sherwood_etal_2007_a_Table2_snapshot.R` (decision (e) of the internal-checks handoff); the parsing is unchanged.

@@ -5,7 +5,12 @@
 ## "Striped mouse", "Highveld gerbil", "Cane rat"; its frozen snapshot Elston_Manger_2014_Table1_snapshot.csv): cells
 ## included in the analyses per species (Methods), area of V1, basal dendritic tree area and the n printed with it, peak
 ## branching complexity, peak spine density, total number of spines, and the n printed with the cell-body areas.
-## Every value comes from a snapshot; none is typed in the code.
+## Every value comes from a snapshot, except the two Discussion constants of section 4, which are typed in the code
+## (decision, 2026-12-05; verified against the paper PDF the same day; they are not records of the ResultsText
+## snapshot): the greater cane rat's basal dendritic tree area, "122.85 x 10^3 um^2" (Discussion, "Developmental
+## influences on the mature pyramidal cell phenotype", p.5), against Table 1's 124.4, and the "743" of "120 x 743"
+## (Discussion, p.7, repeated p.8) -- the average total number of spines of an adult macaque cell -- against
+## Table 1's 734 for Macaque monkey.
 ## The basal dendritic tree area is compared as printed: thousands of um^2 in both (text "x 10^3 mm2", read as um^2;
 ## Table 1 heading "(um2)"; see the item READMEs).
 ## Tolerance: half a unit of the last printed digit of each value compared (whole units, so floating point cannot blur
@@ -14,6 +19,8 @@
 ## internal_checks/Elston_Manger_2014_ResultsText_internal_check.csv (one row per check).
 ##
 ## Outputs of 2026-12-05 were written by a Python mirror of this script (R run 2026-12-05: outputs byte-identical).
+## Extended the same day with the two typed-constant checks of section 4 (decision (i)); re-run in R 2026-12-05:
+## the 24 pre-existing rows are unchanged.
 
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -119,6 +126,28 @@ for (k in seq_len(nrow(recs))) {
             tv, r$n_as_printed, TRUE, "counts; no rounding allowed")
   }
 }
+
+## ---- 4. Typed constants: two Discussion values (not records of the snapshot) ----
+## Wording and numbers verified against the paper PDF on 2026-12-05 (decision (i): typed-constant checks).
+## (a) Discussion ("Developmental influences on the mature pyramidal cell phenotype"), p.5: "The basal dendritic
+##     trees of layer III pyramidal cells in the adult greater cane rat are more than twice the size
+##     (122.85 x 10^3 um^2) and approximately twice as spinous (7903 spines) as the largest, most spiny cells
+##     observed in the macaque during development". Table 1 prints 124.4 for the cane rat, and the Results text
+##     (T12) prints 123.15: text, Discussion and Table 1 all differ. Kept as printed on both sides.
+row <- match("Cane rat", labels); tv <- val(COLUMN[["basal_dendritic_tree_area"]])[row]
+compare("typed_discussion_tree_area_cane_rat",
+        paste0("typed constant (Discussion, p.5), greater cane rat: basal dendritic tree area (x 10^3) 122.85 vs Table 1, Cane rat: ", tv),
+        tv, "122.85", FALSE,
+        "half a unit of each value's last printed digit; both in thousands of um^2; typed from the Discussion text, not a snapshot record; the Results value (T12) is 123.15, so text, Discussion and Table 1 all differ")
+## (b) Discussion, p.7 (repeated p.8, before the Conclusions): "One hundred and twenty cells in the adult macaque
+##     V1 have, on average, a sum total of more than 88,000 spines (120 x 743), being more than 110 times the
+##     number of spines in an individual cell in the adult cane rat". The 743 is the average total number of
+##     spines of an adult macaque cell, which Table 1 prints as 734 for Macaque monkey. Kept as printed.
+row <- match("Macaque monkey", labels); tv <- val(COLUMN[["total_spines_basal_tree"]])[row]
+compare("typed_discussion_total_spines_macaque",
+        paste0("typed constant (Discussion, p.7; repeated p.8), macaque monkey: total number of spines 743 (in '120 x 743') vs Table 1, Macaque monkey: ", tv),
+        tv, "743", FALSE,
+        "half a unit of each value's last printed digit; typed from the Discussion text, not a snapshot record; kept as printed on both sides")
 
 internal_check <- do.call(rbind, tc)
 write.csv(internal_check, file.path(check_dir, paste0(item_name, "_internal_check.csv")), row.names = FALSE, na = "",

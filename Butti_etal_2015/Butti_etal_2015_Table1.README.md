@@ -27,8 +27,9 @@ Regions are visual cortex (all three), anterior temporal (dolphin, humpback), mo
 ## Files
 | File | Role |
 |---|---|
-| `Butti_etal_2015_Table1_snapshot.csv` | Snapshot written from the PDF text layer and then frozen. It keeps every printed row in order: heading rows, the page-break header and footnotes a–h |
-| `Butti_etal_2015_Table1.R` | Writes the snapshot (only if missing or `refresh_snapshot <- TRUE`), then reads it → long CSV, table checks (`table_checks`) and public TSV `10.1007%2Fs00429-014-0860-3_Table1.tsv` |
+| `Butti_etal_2015_Table1_snapshot.csv` | Frozen snapshot, written by `Butti_etal_2015_Table1_snapshot.R` from the PDF text layer. It keeps every printed row in order: heading rows, the page-break header and footnotes a–h |
+| `Butti_etal_2015_Table1_snapshot.R` | Freezes the snapshot from the PDF text layer (pdftools). Run only to rebuild the snapshot; if a rebuild differs from the frozen copy it is diverted to a `_NEW.csv` file and the run stops |
+| `Butti_etal_2015_Table1.R` | Reader: reads the frozen snapshot → long CSV, table checks (`table_checks`) and public TSV `10.1007%2Fs00429-014-0860-3_Table1.tsv`. If the snapshot is missing the reader stops and names `Butti_etal_2015_Table1_snapshot.R` to run first |
 | `internal_checks/Butti_etal_2015_Table1_internal_check.R` | Cross-item check: Table 1 n sums vs the neurons traced in the Methods and the Abstract |
 | `internal_checks/Butti_etal_2015_Table1_internal_check.csv` | Its result, one row per check |
 | `reference_tables/Butti_etal_2015_Table1_definitions.csv` | Column definitions |
@@ -50,4 +51,5 @@ Regions are visual cortex (all three), anterior temporal (dolphin, humpback), mo
 
 ## Notes
 - **Count each neuron once.** NeuroMorpho holds the same neurons one by one (join on `original_article_doi` = 10.1007/s00429-014-0860-3). Do not pool these summaries with those neurons. NeuroMorpho labels the minke motor block "frontal".
-- **R run 2026-12-05** (outputs byte-identical to the Python mirror). The snapshot-writing step uses pdftools in R; the Python version used the same pattern on the same text layer. **Human visual check of the snapshot: pending.**
+- **R run 2026-12-05** (outputs byte-identical to the Python mirror). The snapshot script uses pdftools in R; the Python version used the same pattern on the same text layer. **Human visual check of the snapshot: pending.**
+- **Snapshot split, 2026-12-05:** the snapshot-building step moved out of the reader into `Butti_etal_2015_Table1_snapshot.R` (decision (e) of the internal-checks handoff); the parsing is unchanged, and the reader now stops with a clear message naming that script when the snapshot is missing.

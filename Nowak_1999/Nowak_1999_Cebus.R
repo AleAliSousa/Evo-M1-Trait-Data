@@ -131,18 +131,10 @@ out <- out[order(out$source_page, out$scope, out$species_as_printed, out$variabl
 utils::write.csv(out, file.path(item_dir, "Nowak_1999_Cebus.csv"),
                  row.names = FALSE, fileEncoding = "UTF-8")
 
-## TSV name: registry Item encoded if the item is registered, else derived.
-code <- NULL
-readme <- file.path(root_dir, "__ReadMe.xlsx")
-if (file.exists(readme)) {
-  ## the registry is read via the repo's own tooling at install time; in
-  ## staging there is no registry row for this book yet, so fall through.
-}
-if (is.null(code)) {
-  code <- "Nowak_1999_Cebus"
-  message("Registry has no row for Nowak 1999 yet; writing the TSV under the item name ", code,
-          ". Registration completes when the book's row carries Item number 'Cebus'.")
-}
+## TSV name: the registry Item encoded for this item. The book's registry
+## row (created by the owner 2026-12-06) carries Item number "Nowak" and
+## the book DOI 10.56021/9780801857898, so the encoded name is fixed:
+code <- "10.56021%2F9780801857898_Nowak"
 tsv_path <- file.path(root_dir, "__Public", "comparative-data", paste0(code, ".tsv"))
 utils::write.table(out, tsv_path, sep = "\t", row.names = FALSE,
                    quote = FALSE, fileEncoding = "UTF-8")

@@ -1,0 +1,126 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+Cervus unicolor	species	AdultBodyMass_kg	109–260	109	260	kg		1104	Bentley (in Strahan 1983); Lekagul and McNeely (1977)	secondary
+Cervus unicolor	species	HeadBodyLen_mm	1,620–2,460	1620	2460	mm		1104	Bentley (in Strahan 1983); Lekagul and McNeely (1977)	secondary
+Cervus unicolor	species	ShoulderHeight_mm	1,020–1,600	1020	1600	mm		1104	Bentley (in Strahan 1983); Lekagul and McNeely (1977)	secondary
+Cervus unicolor	species	TailLen_mm	about 250–300	250	300	mm	about	1104	Bentley (in Strahan 1983); Lekagul and McNeely (1977)	secondary
+Cervus timorensis	species	AdultBodyMass_kg	50–115	50	115	kg		1105	Bentley (in Strahan 1983); Whitehead (1972)	secondary
+Cervus timorensis	species	AdultBodyMass_mean_female_kg	53	53	53	kg	average	1105	Bentley (in Strahan 1983); Whitehead (1972)	secondary
+Cervus timorensis	species	AdultBodyMass_mean_male_kg	73	73	73	kg	average	1105	Bentley (in Strahan 1983); Whitehead (1972)	secondary
+Cervus timorensis	species	AntlerLen_max_mm	1,115	NA	1115	mm	have reached	1105	Bentley (in Strahan 1983); Whitehead (1972)	secondary
+Cervus timorensis	species	AntlerLen_mm	600–750	600	750	mm	usually	1105	Bentley (in Strahan 1983); Whitehead (1972)	secondary
+Cervus timorensis	species	AntlerTines	three	3	3	tines		1105	Bentley (in Strahan 1983); Whitehead (1972)	secondary
+Cervus timorensis	species	HeadBodyLen_mm	1,420–1,850	1420	1850	mm		1105	Bentley (in Strahan 1983); Whitehead (1972)	secondary
+Cervus timorensis	species	ShoulderHeight_mm	830–1,100	830	1100	mm		1105	Bentley (in Strahan 1983); Whitehead (1972)	secondary
+Cervus timorensis	species	TailLen_mm	about 200	200	200	mm	about	1105	Bentley (in Strahan 1983); Whitehead (1972)	secondary
+Cervus unicolor	species	AgeAtMotherSeparation_yr	a year or more	1	NA	years	stays with mother for a year or more	1105	Bentley (in Strahan 1983); Lekagul and McNeely (1977)	secondary
+Cervus unicolor	species	AntlerLen_max_mm	about 1,000	NA	1000	mm	about; as long as; measured along the outside curve	1105	Bentley (in Strahan 1983); Lekagul and McNeely (1977)	secondary
+Cervus unicolor	species	AntlerTines	three	3	3	tines	only	1105	Bentley (in Strahan 1983); Lekagul and McNeely (1977)	secondary
+Cervus unicolor	species	GestationLen_mo	about 8	8	8	months	about	1105	Bentley (in Strahan 1983); Lekagul and McNeely (1977)	secondary
+Cervus unicolor	species	LitterSize	single	1	1	offspring	single fawn	1105	Bentley (in Strahan 1983); Lekagul and McNeely (1977)	secondary
+Cervus unicolor	species	MaxLongevity_yr_mo	26 years and 5 months	26.4166666666667	26.4166666666667	years	captive	1105	Jones 1993	secondary
+Cervus unicolor	species	NeonateBodyMass_kg	about 10	10	10	kg	about; single fawn	1105	Bentley (in Strahan 1983); Lekagul and McNeely (1977)	secondary
+Cervus alfredi	species	AntlerLen_mm	244	244	244	mm	holotype	1106		secondary
+Cervus alfredi	species	ShoulderHeight_mm	640	640	640	mm		1106	Taylor 1934	secondary
+Cervus duvaucelii	species	AdultBodyMass_kg	about 172–81	NA	NA	kg	about; as printed (evident misprint; range runs high-to-low)	1106	Whitehead 1972	secondary
+Cervus duvaucelii	species	AntlerLen_max_mm	about 1,000	NA	1000	mm	about; as long as	1106		secondary
+Cervus duvaucelii	species	AntlerPoints	10–15	10	15	points	usually	1106		secondary
+Cervus duvaucelii	species	ShoulderHeight_mm	about 1,190–1,240	1190	1240	mm	usually about	1106	Whitehead 1972	secondary
+Cervus mariannus	species	AdultBodyMass_kg	40–60	40	60	kg		1106		secondary
+Cervus mariannus	species	AntlerLen_mm	200–400	200	400	mm	very short	1106		secondary
+Cervus mariannus	species	HeadBodyLen_mm	1,000–1,510	1000	1510	mm		1106		secondary
+Cervus mariannus	species	ShoulderHeight_mm	550–700	550	700	mm		1106		secondary
+Cervus mariannus	species	TailLen_mm	80–120	80	120	mm		1106		secondary
+Cervus timorensis	species	GestationLen_d	240–84	NA	NA	days	as printed (evident misprint; range runs high-to-low)	1106	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Cervus timorensis	species	InterbirthInterval_yr	1	1	1	years	females give birth annually	1106	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Cervus timorensis	species	MaxLongevity_yr_mo	21 years and 1 month	21.0833333333333	21.0833333333333	years	captive	1106	Jones 1993	secondary
+Cervus timorensis	species	SexualMaturityAge_yr	1–2	1	2	years		1106	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Cervus timorensis	species	WeaningAge_mo	7–8	7	8	months		1106	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Cervus duvaucelii	species	GestationLen_d	240–50	NA	NA	days	as printed (evident misprint; range runs high-to-low)	1107	Sadleir 1987	secondary
+Cervus duvaucelii	species	HomeRange_km2	about 32	32	32	sq km	about; group of about 1,000 barasingha; entire year	1107	Schaaf 1978	secondary
+Cervus duvaucelii	species	MaxLongevity_yr_mo	23	23	23	years	captive	1107	Jones 1993	secondary
+Cervus duvaucelii	species	SexualMaturityAge_yr	more than 2	2	NA	years	more than; females	1107	Sadleir 1987	secondary
+Cervus schomburgki	species	AntlerLen_mm	320–830	320	830	mm	along the outside curve	1107	Lekagul and McNeely (1977)	secondary
+Cervus schomburgki	species	AntlerTines	at least 5	5	NA	tines	at least; on each antler	1107	Lekagul and McNeely (1977)	secondary
+Cervus schomburgki	species	ManeLen_mm	50	50	50	mm	mane of hair on front of foreleg	1107	Lekagul and McNeely (1977)	secondary
+Cervus schomburgki	species	ShoulderHeight_mm	1,040	1040	1040	mm		1107	Lekagul and McNeely (1977)	secondary
+Cervus schomburgki	species	TailLen_mm	103	103	103	mm		1107	Lekagul and McNeely (1977)	secondary
+Cervus eldii	species	AdultBodyMass_kg	95–150	95	150	kg		1108	Whitehead 1972	secondary
+Cervus eldii	species	AgeAtFirstBreeding_yr	2	2	2	years	females	1108		secondary
+Cervus eldii	species	AgeAtLastBreeding_yr	15	15	15	years	captive females bred regularly until	1108	Monfort et al. 1990	secondary
+Cervus eldii	species	AntlerLen_max_mm	about 1,000	NA	1000	mm	about; can reach; excluding the brow tine	1108		secondary
+Cervus eldii	species	AntlerTines	as many as 5	NA	5	tines	as many as; on each side	1108		secondary
+Cervus eldii	species	EstrousCycle_d	17	17	17	days	modal	1108	Monfort et al. 1990	secondary
+Cervus eldii	species	EstrusDuration_d	not exceeding 2	NA	2	days	not exceeding	1108	Monfort et al. 1990	secondary
+Cervus eldii	species	GestationLen_d	242	242	242	days	averages	1108	Monfort et al. 1990	secondary
+Cervus eldii	species	GestationLen_mo	about 8	8	8	months	about	1108	Whitehead 1972	secondary
+Cervus eldii	species	HeadBodyLen_mm	1,500–1,700	1500	1700	mm		1108	Whitehead 1972	secondary
+Cervus eldii	species	LitterSize	single	1	1	offspring	single young	1108	Monfort et al. 1990	secondary
+Cervus eldii	species	LitterSize_mean	1.0	1	1	offspring	average	1108	International Species Information System 1990	secondary
+Cervus eldii	species	MaxLongevity_yr_mo	19 years and 7 months	19.5833333333333	19.5833333333333	years	captive	1108		secondary
+Cervus eldii	species	NeonateBodyMass_kg	3.8	3.8	3.8	kg	newborn females	1108	International Species Information System 1990	secondary
+Cervus eldii	species	NeonateBodyMass_kg	4.5	4.5	4.5	kg	newborn males	1108	International Species Information System 1990	secondary
+Cervus eldii	species	NeonateBodyMass_kg	about 4.7	4.7	4.7	kg	about	1108	Monfort et al. 1990	secondary
+Cervus eldii	species	PolyestrousPeriod_mo	7.5	7.5	7.5	months	February to September; seasonally polyestrous	1108	Monfort et al. 1990	secondary
+Cervus eldii	species	SexualMaturityAge_mo	12–24	12	24	months	females	1108	Monfort et al. 1990	secondary
+Cervus eldii	species	SexualMaturityAge_yr	2–3	2	3	years		1108	International Species Information System 1990	secondary
+Cervus eldii	species	ShoulderHeight_mm	1,200–1,300	1200	1300	mm		1108	Whitehead 1972	secondary
+Cervus eldii	species	TailLen_mm	220–50	NA	NA	mm	as printed (evident misprint; range runs high-to-low)	1108	Whitehead 1972	secondary
+Cervus eldii	species	WeaningAge_wk	about 28	28	28	weeks	about	1108	Monfort et al. 1990	secondary
+Cervus nippon	species	AdultBodyMass_max_kg	as much as 80	NA	80	kg	as much as	1109	Whitehead 1972	secondary
+Cervus nippon	species	AdultBodyMass_mean_female_kg	26.2	26.2	26.2	kg	average dressed carcass	1109	Heptner and Nasimovich 1961	secondary
+Cervus nippon	species	AdultBodyMass_mean_male_kg	32.7	32.7	32.7	kg	average dressed carcass	1109	Heptner and Nasimovich 1961	secondary
+Cervus nippon	species	AgeAtFullAdultSize_yr	4–6	4	6	years	females	1109		secondary
+Cervus nippon	species	AgeAtFullAdultSize_yr	7–10	7	10	years	males	1109		secondary
+Cervus nippon	species	AntlerLen_mm	300–660	300	660	mm		1109	Corbet and Hill 1992	secondary
+Cervus nippon	species	AntlerPoints	2–5	2	5	points	normally	1109	Corbet and Hill 1992	secondary
+Cervus nippon	species	GestationLen_wk	about 30	30	30	weeks	about	1109		secondary
+Cervus nippon	species	HeadBodyLen_mm	950–1,400	950	1400	mm		1109	Whitehead 1972; Groves and Grubb 1987	secondary
+Cervus nippon	species	HeadBodyLen_mm	up to 1,800	NA	1800	mm	up to	1109	Groves and Grubb 1987	secondary
+Cervus nippon	species	HomeRange_ha	100–900	100	900	ha		1109		secondary
+Cervus nippon	species	HomeRange_male_ha	11.74	11.74	11.74	ha	nonterritorial males averaged	1109		secondary
+Cervus nippon	species	LactationDuration_mo	8–10	8	10	months	young nurses	1109		secondary
+Cervus nippon	species	LitterSize	single	1	1	offspring	usually a single young	1109		secondary
+Cervus nippon	species	MaxLongevity_yr_mo	25 years and 5 months	25.4166666666667	25.4166666666667	years	captive	1109	Jones 1993	secondary
+Cervus nippon	species	NeonateBodyMass_kg	4.5–7.0	4.5	7	kg		1109		secondary
+Cervus nippon	species	SexualDimorphism_pct	8.7	8.7	8.7	percent	males average larger than females	1109		secondary
+Cervus nippon	species	SexualMaturityAge_mo	16–18	16	18	months		1109		secondary
+Cervus nippon	species	ShoulderHeight_mm	640–811	640	811	mm		1109	Whitehead 1972; Groves and Grubb 1987	secondary
+Cervus nippon	species	ShoulderHeight_mm	up to 1,090	NA	1090	mm	up to	1109	Whitehead 1972	secondary
+Cervus nippon	species	TailLen_mm	75–130	75	130	mm		1109	Whitehead 1972; Groves and Grubb 1987	secondary
+Cervus nippon	species	TerritorySize_ha	4.76	4.76	4.76	ha	average; males defend territories	1109		secondary
+Cervus nippon	species	TerritorySize_ha	2.69–7.70	2.69	7.7	ha	range; males defend territories	1109		secondary
+Cervus albirostris	species	AdultBodyMass_mean_female_kg	125	125	125	kg	average	1110	Ohtaishi et al. 1993	secondary
+Cervus albirostris	species	AdultBodyMass_mean_male_kg	204	204	204	kg	average	1110	Ohtaishi et al. 1993	secondary
+Cervus albirostris	species	AntlerTines	five	5	5	tines	normally; each	1110		secondary
+Cervus albirostris	species	GestationLen_d	220–30	NA	NA	days	as printed (evident misprint; range runs high-to-low)	1110	Sheng and Ohtaishi 1993	secondary
+Cervus albirostris	species	HeadBodyLen_mm	2,270	2270	2270	mm	adult male	1110	Ohtaishi et al. 1993	secondary
+Cervus albirostris	species	InterbirthInterval_yr	1	1	1	years	single fawn produced annually	1110	Sheng and Ohtaishi 1993	secondary
+Cervus albirostris	species	LifetimeOffspring	7–8	7	8	fawns	usually; captive females during their lifetime	1110	Koizumi et al. 1993	secondary
+Cervus albirostris	species	LitterSize	single	1	1	offspring	single fawn produced annually	1110	Sheng and Ohtaishi 1993	secondary
+Cervus albirostris	species	MaxLongevity_yr_mo	19	19	19	years	as long as; captive females	1110	Koizumi et al. 1993	secondary
+Cervus albirostris	species	SexualMaturityAge_yr	1.5–2.5	1.5	2.5	years		1110	Sheng and Ohtaishi 1993	secondary
+Cervus albirostris	species	ShoulderHeight_mm	1,290	1290	1290	mm	adult male	1110	Ohtaishi et al. 1993	secondary
+Cervus albirostris	species	TailLen_mm	130	130	130	mm	adult male	1110	Ohtaishi et al. 1993	secondary
+Cervus elaphus	species	AdultBodyMass_kg	75–340	75	340	kg		1110	Grzimek 1975	secondary
+Cervus elaphus	species	AntlerLen_max_mm	up to about 1,750	NA	1750	mm	up to about; along the beam	1110		secondary
+Cervus elaphus	species	HeadBodyLen_mm	1,650–2,650	1650	2650	mm		1110	Grzimek 1975	secondary
+Cervus elaphus	species	HomeRange_ha	about 60	60	60	ha	females; summer	1110	Clutton-Brock, Guinness, and Albon 1982	secondary
+Cervus elaphus	species	HomeRange_ha	about 40	40	40	ha	females; winter	1110	Clutton-Brock, Guinness, and Albon 1982	secondary
+Cervus elaphus	species	HomeRange_ha	about 40	40	40	ha	males; summer	1110	Clutton-Brock, Guinness, and Albon 1982	secondary
+Cervus elaphus	species	HomeRange_ha	about 25	25	25	ha	males; winter	1110	Clutton-Brock, Guinness, and Albon 1982	secondary
+Cervus elaphus	species	ShoulderHeight_mm	750–1,500	750	1500	mm		1110	Grzimek 1975	secondary
+Cervus elaphus	species	TailLen_mm	100–270	100	270	mm		1110	Grzimek 1975	secondary
+Cervus elaphus	species	AgeAtFirstGrazing_wk	4	4	4	weeks	grazes at 4 weeks	1111		secondary
+Cervus elaphus	species	AgeAtFollowingMother_d	3	3	3	days	follows the cow after 3 days	1111		secondary
+Cervus elaphus	species	AgeAtSpotLoss_mo	after 3	3	3	months	after	1111		secondary
+Cervus elaphus	species	DispersalAge_yr	2–3	2	3	years	young males	1111	Clutton-Brock, Guinness, and Albon 1982	secondary
+Cervus elaphus	species	EstrousCycle_d	about 18	18	18	days	about	1111	Sadleir 1987	secondary
+Cervus elaphus	species	EstrusDuration_d	1–2	1	2	days		1111	Sadleir 1987	secondary
+Cervus elaphus	species	GestationLen_d	about 235	235	235	days	about	1111	Clutton-Brock, Guinness, and Albon 1982; Taber, Raedeke, and McCaughran 1982	secondary
+Cervus elaphus	species	GestationLen_d	247–265	247	265	days	North American elk	1111	Clutton-Brock, Guinness, and Albon 1982; Taber, Raedeke, and McCaughran 1982	secondary
+Cervus elaphus	species	LactationDuration_mo	4–7	4	7	months	sometimes longer	1111		secondary
+Cervus elaphus	species	LitterSize	single	1	1	offspring	usually	1111		secondary
+Cervus elaphus	species	NeonateBodyMass_kg	13–18	13	18	kg		1111		secondary
+Cervus elaphus	species	SexualMaturityAge_mo	about 28	28	28	months	about; females	1111		secondary
+Cervus elaphus	species	MaxLongevityCaptive_yr	more than 27	27	NA	years	more than; captive British female	1112	Jones 1993; MacNally 1990	secondary
+Cervus elaphus	species	MaxLongevityWild_yr	about 20	20	20	years	about; in the wild	1112	Clutton-Brock et al. 1982	secondary

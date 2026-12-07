@@ -181,8 +181,8 @@ for (i in seq_along(trait_files)) {
 traits <- unique(do.call(rbind, trait_rows))
 
 # ---- 2b. vetoes: traits_select_value_flags.csv ------------------------------
-# The same mechanism __merging_volumes/volumes_select_value_flags.csv gives the
-# volumes merge, with the same schema and the same `skip` action, applied to the
+# The same mechanism __merging_volumes/volumes_select_value_flags.csv gave the
+# volumes merge (retired in step 29; on the route, __compiled/point_decisions.csv), with the same schema and the same `skip` action, applied to the
 # trait melt. It exists because superseding is not always enough: a column can
 # be a republication of an earlier source AND carry defects of its own (a
 # mis-cited source, an anatomy label the values contradict, a unit error), and

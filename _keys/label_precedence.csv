@@ -11,18 +11,6 @@ Weaning_weight (g),Additional published datasets,EvoM1 traits,owner,2026-11-24,T
 BMR_wholeanimal (mL O2/h),Body,EvoM1 traits,owner,2026-11-24,The topical dataset is served; the trait-table value (Lewitus et al. 2014 table) is not. Species only the trait table has keep its value.
 Body_Mass (g),Body,EvoM1 traits,owner,2026-11-24,The topical dataset is served; the trait-table value (Lewitus et al. 2014 table) is not. Species only the trait table has keep its value.
 Brain_Mass_measured (g),Brain mass,EvoM1 traits,owner,2026-11-24,The topical dataset is served; the trait-table value (Lewitus et al. 2014 table) is not. Species only the trait table has keep its value.
-Amygdala_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-Cerebellum_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-EntorhinalCortex_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-Hippocampus_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-Hypothalamus_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-Neocortex_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-OlfactoryCortices_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-Septum_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-Striatum_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-Tectum_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-Tegmentum_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
-Thalamus_Vol.mm3,Brain-structure volumes,Cell counts,owner,2026-11-24,"The two merges carry the same values for this label; it is served once, from the volumes merge."
 Female_sexual_maturity (days),Life history,EvoM1 traits,owner,2026-11-24,The topical dataset is served; the trait-table value (Lewitus et al. 2014 table) is not. Species only the trait table has keep its value.
 Gestation (days),Life history,EvoM1 traits,owner,2026-11-24,The topical dataset is served; the trait-table value (Lewitus et al. 2014 table) is not. Species only the trait table has keep its value.
 Maximum_longevity (yr),Life history,EvoM1 traits,owner,2026-11-24,The topical dataset is served; the trait-table value (Lewitus et al. 2014 table) is not. Species only the trait table has keep its value.

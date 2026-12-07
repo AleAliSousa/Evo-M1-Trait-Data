@@ -654,10 +654,11 @@ name_variants <- function(nm) {
 # convenience: a cohort member's data legitimately sit under more than one
 # label at once. The western lowland gorilla is the worked case -- 119 values
 # under `Gorilla gorilla` and 110 under `Gorilla sp.`, and every one of those
-# 110 rows in volumes_long.csv records `species_printed = Gorilla gorilla`
-# with `species_basis = lump`, so the `sp.` label is conservative genus-level
+# 110 rows in the volumes merge's volumes_long.csv (retired in step 29; the
+# dataset is served from data points since) recorded `species_printed = Gorilla
+# gorilla` with `species_basis = lump`, so the `sp.` label was conservative genus-level
 # labelling by the volumes merge, not a pooling of two gorilla species. No row
-# anywhere in that merge prints `beringei`. Counting only one label would
+# anywhere in that merge printed `beringei`. Counting only one label would
 # discard half the animal's data for no taxonomic reason.
 #
 # Adopting several labels pools them, so a variable measured under two labels

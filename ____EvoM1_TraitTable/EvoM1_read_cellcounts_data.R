@@ -5,7 +5,12 @@ library(tidyverse)
 library(writexl)
 
 # Read data
-cell_counts_isotropic_fractionator_long <- read.csv("./__merging_cell_counts_isotropic_fractionator/cell_counts_isotropic_fractionator_long.csv", check.names=FALSE)
+# Since step 29 the cell counts are served from data points: the compiled table's Cell counts rows, under the
+# labels as mapped (Variable_raw; the builder relabels the *_Mass.g labels) and their items (Source).
+compiled <- read.csv(gzfile("./__compiled/compiled_long.csv.gz"), check.names=FALSE)
+compiled <- compiled[compiled$Dataset == "Cell counts", ]
+cell_counts_isotropic_fractionator_long <- data.frame(Species = compiled$Species, Variable = compiled$Variable_raw,
+                                                      Value = compiled$Value, Source = compiled$Items, check.names = FALSE)
 
 # For Project M1 Evo: Export CerebralCortex Mass.g, N.n, O.n, I.p.N and their Sources
 # cellcounts_selected_long <- filter(cell_counts_isotropic_fractionator_long, Variable %in% c("CerebralCortex_Mass.g","CerebralCortex_N.n", "CerebralCortex_O.n", "CerebralCortex_I.p.C", "WholeBrain_Mass.g","WholeBrain_N.n", "WholeBrain_O.n", "WholeBrain_I.p.C",  "SpinalCord_Mass.g","SpinalCord_N.n", "SpinalCord_O.n"))

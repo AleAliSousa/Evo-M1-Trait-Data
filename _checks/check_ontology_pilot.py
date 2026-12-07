@@ -21,15 +21,16 @@ def main():
     boundaries = {(r['concept'], r['domain'], r['term']) for r in read('_keys/anatomy_crosswalk.csv')}
     methods = {r['item_name']: r for r in read('_keys/cell_count_methods/source_methods.csv') if not r['filter']}
     relationships = {r['pair_id']: r for r in read('_keys/source_relationships.csv')}
-    if_rows = read('__merging_cell_counts_isotropic_fractionator/cell_counts_isotropic_fractionator_long.csv')
-    if_counts = Counter((r['Source'], r['Variable']) for r in if_rows)
-    contributions = read('__merging_volumes/volumes_source_contributions.csv')
-    volume_counts = Counter((r['Source'], r['Variable']) for r in contributions)
-    # behaviour (since step 24) and sleep & torpor (since step 19): data points of the one route
-    # (__compiled/datapoints.csv.gz); behaviour is counted per measure, the label without its unit
+    # behaviour (since step 24), sleep & torpor (since step 19), cell counts and brain-structure volumes (since
+    # step 29): data points of the one route (__compiled/datapoints.csv.gz); behaviour is counted per measure, the
+    # label without its unit; cell counts and volumes per item and label, one per species (as the merges' long rows)
     import gzip, re
     with gzip.open(ROOT / '__compiled' / 'datapoints.csv.gz', 'rt', newline='', encoding='utf-8') as f:
-        served = {(r['dataset'], r['trait'], r['species']) for r in csv.DictReader(f) if r['status'] == 'served'}
+        pts = [r for r in csv.DictReader(f) if r['status'] == 'served']
+    served = {(r['dataset'], r['trait'], r['species']) for r in pts}
+    per_item = lambda ds: Counter((i, t) for i, t, _ in {(r['item'], r['trait'], r['species']) for r in pts if r['dataset'] == ds})
+    if_counts = per_item('Cell counts')
+    volume_counts = per_item('Brain-structure volumes')
     behavior_counts = Counter(re.sub(r' \([^()]*\)$', '', t) for d, t, _ in served if d == 'Behaviour')
     sleep_counts = Counter(t for d, t, _ in served if d == 'Sleep & torpor')
     ids = [r['mapping_id'] for r in rows]

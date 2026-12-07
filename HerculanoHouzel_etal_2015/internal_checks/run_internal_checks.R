@@ -269,21 +269,20 @@ for (tn in names(STRUCT)) {
 }
 
 ## ---- check 5b: extraction fidelity, built .csv -> merge outputs -------------------
-merge_dir <- if (!is.na(base)) file.path(base, "__merging_cell_counts_isotropic_fractionator") else NA_character_
-if (!is.na(merge_dir) && dir.exists(merge_dir)) {
-  unf <- read_csv(file.path(merge_dir, "cell_counts_isotropic_fractionator_unfiltered.csv"),
-                  show_col_types = FALSE)
-  lng <- read_csv(file.path(merge_dir, "cell_counts_isotropic_fractionator_long.csv"),
-                  show_col_types = FALSE)
-  # printed name -> accepted name, from the merge's own long output (its
-  # species_printed sometimes concatenates the printed and accepted names with "; ")
+## Step 29 of the data repository retired the merge: every mapped cell is a data point of the one route
+## (__compiled/datapoints.csv.gz, dataset Cell counts; Source = item, Variable = label, Value as mapped), and the
+## term maps moved to _keys/vocabulary/cell_counts_isotropic_fractionator/term_maps/.
+merge_dir <- if (!is.na(base)) file.path(base, "_keys", "vocabulary", "cell_counts_isotropic_fractionator") else NA_character_
+dp_file <- if (!is.na(base)) file.path(base, "__compiled", "datapoints.csv.gz") else NA_character_
+if (!is.na(merge_dir) && dir.exists(merge_dir) && file.exists(dp_file)) {
+  dpc <- read_csv(dp_file, col_types = cols(.default = col_character())) %>% filter(dataset == "Cell counts")
+  unf <- dpc %>% transmute(Species = species, Variable = trait, Source = item, Value = value)
+  # printed name -> the name the route files the point under
   name_map <- list()
-  for (i in seq_len(nrow(lng)))
-    for (nm in str_split(lng$species_printed[i], "; ")[[1]])
-      name_map[[trimws(nm)]] <- lng$accepted_name[i]
+  for (i in seq_len(nrow(dpc))) name_map[[trimws(dpc$species_printed[i])]] <- dpc$species[i]
   for (tn in names(STRUCT)) {
     item <- paste0(PAPER, "_", sub(" ", "", tn))
-    tmap <- read_csv(file.path(merge_dir, "standardized_term_by_reference",
+    tmap <- read_csv(file.path(merge_dir, "term_maps",
                                paste0(item, "_standardized_terms.csv")), show_col_types = FALSE)
     built <- read_csv(file.path(paper_dir, paste0(PAPER, "_", sub(" ", "", tn), ".csv")),
                       show_col_types = FALSE)

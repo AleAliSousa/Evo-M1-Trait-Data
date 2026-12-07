@@ -199,8 +199,13 @@ baron_long <- merge(baron_long,
                     by = "species_row", all.x = TRUE, sort = FALSE)
 names(baron_long)[names(baron_long) == "candidate_name"] <- "Species"
 
-current <- read.csv(file.path(root_dir, "__merging_volumes", "volumes_unfiltered.csv"),
-                    stringsAsFactors = FALSE, check.names = FALSE)
+## Step 29 of the data repository retired __merging_volumes: every mapped volume cell is a data point of the one
+## route (__compiled/datapoints.csv.gz, dataset Brain-structure volumes), served or not, as volumes_unfiltered.csv
+## held every source value (Species = the name the route files it under, Variable = label, Source = item).
+current <- read.csv(gzfile(file.path(root_dir, "__compiled", "datapoints.csv.gz")),
+                    stringsAsFactors = FALSE, check.names = FALSE, colClasses = "character", encoding = "UTF-8")
+current <- current[current$dataset == "Brain-structure volumes", ]
+current <- data.frame(Species = current$species, Variable = current$trait, Source = current$item, stringsAsFactors = FALSE)
 current_key <- unique(current[c("Species", "Variable", "Source")])
 eligible <- baron_long[baron_long$merge_eligible, , drop = FALSE]
 overlap <- merge(eligible, current_key, by = c("Species", "Variable"), all = FALSE)

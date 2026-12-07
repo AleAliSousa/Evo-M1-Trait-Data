@@ -69,8 +69,8 @@ if (!nrow(compiled)) stop("app.R produced an empty compiled table.")
 
 # Dataset display name -> the repo folder that produces it.
 DS <- c(
-  "Brain-structure volumes"  = "__merging_volumes",
-  "Cell counts"              = "__merging_cell_counts_isotropic_fractionator",
+  "Brain-structure volumes"  = "__compiled/item_columns.csv",  # data points since step 29
+  "Cell counts"              = "__compiled/item_columns.csv",  # data points since step 29
   "Cell counts (histology)"  = "__compiled/item_columns.csv",
   "EvoM1 traits"             = "____EvoM1_TraitTable (melted)",
   "Body"                     = "__compiled/item_columns.csv",  # data points since step 26

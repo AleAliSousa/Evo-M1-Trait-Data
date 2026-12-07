@@ -9,14 +9,15 @@
 # Both apps (Evo-M1 __ShinyApp/app.R and TraitExplorer) now read this one file
 # instead of the per-folder merge outputs.
 #
-# INPUT   the merge outputs listed in _keys/app_feeds.csv (rows with
-#         evo_m1_app = TRUE),
+# INPUT   the feeds listed in _keys/app_feeds.csv (rows with evo_m1_app = TRUE; since step 29
+#         only the trait table __ShinyApp/data/evom1_traits_long.csv, which is not a merge),
 #         and the keys the loader uses: _keys/variable_canonical.csv,
 #         species_display_aliases.csv, species_pooling.csv,
 #         population_status.csv, variable_definitions.csv.
 #         Sources mapped in __compiled/item_columns.csv are read as data points by
 #         __compiled/datapoints.R (the one route; no merge folder) and served from them; derived
-#         traits from __compiled/derived_traits.csv, route hemispheres from __compiled/laterality_known.csv.
+#         traits from __compiled/derived_traits.csv, route hemispheres from __compiled/laterality_known.csv
+#         (step 29: also values doubled by this project, and the supersede of raw mass labels on route rows).
 #         Species names: _keys/ncbi_name_reports.csv (one name per NCBI taxon),
 #         _keys/specimen_crosswalk/taxon_concept_registry.csv.
 # OUTPUT  __compiled/compiled_long.csv.gz  (gzip: the plain CSV is over 45 MB)
@@ -104,8 +105,6 @@ feed_path <- function(feed) {
   p
 }
 GH <- list(
-  volumes    = feed_path("volumes"),
-  cellcounts = feed_path("cellcounts"),
   traits     = feed_path("traits"),
   # read-time wild/domestic pooling keys (no merge reads them; see _keys/README_species_pooling.md)
   pooling    = "_keys/species_pooling.csv",
@@ -347,6 +346,9 @@ for (cl in c("dataset", "flags_file", "one_side_suffixes")) hemi_key[[cl]] <- tr
 if (anyDuplicated(hemi_key$dataset)) stop("_keys/hemisphere_basis.csv names a dataset twice.", call. = FALSE)
 HEMI_ONE  <- "one hemisphere (as measured)"
 HEMI_MEAN <- "mean of sources, one of them 2 x one hemisphere (doubled by that source)"
+# step 29: a route value whose reports are partly 2 x one hemisphere made by this project (a register row
+# doubling by_project, or a derived doubling; dp_hemisphere_flags writes "a contributing report ...")
+HEMI_MEAN_P <- "mean of sources, one of them 2 x one hemisphere (doubled by this project)"
 HEMI_FLAG <- c(estimated_bilateral_from_unilateral = "2 x one hemisphere (doubled by this project)",
                published_bilateral_estimate        = "2 x one hemisphere (doubled by the source)")
 hemisphere_basis <- function(out) {
@@ -377,6 +379,7 @@ hemisphere_basis <- function(out) {
            paste(unique(out$Variable_raw[hit & one]), collapse = "; "), call. = FALSE)
     txt <- unname(HEMI_FLAG[fl$flag[k[hit]]])
     txt[fl$flag[k[hit]] == "published_bilateral_estimate" & grepl("^a contributing source", fl$detail[k[hit]])] <- HEMI_MEAN
+    txt[fl$flag[k[hit]] == "estimated_bilateral_from_unilateral" & grepl("^a contributing report", fl$detail[k[hit]])] <- HEMI_MEAN_P
     res[hit] <- txt
     message("hemispheres, ", ds, ": ", sum(hit), " doubled value(s) marked (", nrow(fl) - length(unique(k[hit])),
             " flagged value(s) not served), ", sum(one), " one-side value(s)")
@@ -415,10 +418,6 @@ load_compiled <- function() {
   }
 
   base <- bind_compiled(
-    std(GH$volumes,    file.path(data_dir, "volumes_long.csv"),
-        "Brain-structure volumes", "Teams", "n_teams"),
-    std(GH$cellcounts, file.path(data_dir, "cell_counts_isotropic_fractionator_long.csv"),
-        "Cell counts", "Source"),
     std(GH$traits,     file.path(data_dir, "evom1_traits_long.csv"),
         "EvoM1 traits", "Source")
   )
@@ -455,8 +454,8 @@ load_compiled <- function() {
 
   # Supersede raw columns with authoritative compiled labels (compiled-first +
   # fallback). Coverage is checked across the compiled output already loaded
-  # above, not just the later merge files: brain-structure volumes are loaded as
-  # a base table but are still the canonical source for raw trait-table volumes.
+  # above, the trait table and the route's rows: brain-structure volumes (data
+  # points since step 29) are still the canonical source for raw trait-table volumes.
   if (!is.null(canon) && nrow(canon)) {
     sup <- canon[!is.na(canon$action) & canon$action == "supersede", ]
     coverage <- rbind(base, merges)
@@ -484,6 +483,29 @@ load_compiled <- function() {
       keep[sel] <- !(base$Species[sel] %in% cov[[lab]])   # drop where merge covers it
     }
     base <- base[keep, ]
+    # Route rows (step 29, survey F8): a source column mapped under the raw label of a supersede row (the volumes'
+    # Body_Mass.g and Brain_Mass.mg, the isotropic fractionator's WholeBrain_Mass.g and *_Mass.g) gets a feed row's
+    # treatment: relabelled, converted, and not served where the compiled label covers the species. A row whose
+    # label is already the compiled one is left alone. No route row has such a label without a map row for it.
+    rkeep <- rep(TRUE, nrow(merges)); rdp <- merges$Dataset %in% unique(dp_all$dataset)
+    for (i in seq_len(nrow(sup))) {
+      sel <- rdp & merges$Variable_raw == sup$raw_variable[i]
+      ds  <- trimws(as.character(sup$match_dataset[i]))
+      if (!is.na(ds) && nzchar(ds)) sel <- sel & merges$Dataset == ds
+      if (!any(sel)) next
+      lab <- label_for(sup$canonical_variable[i], sup$canonical_unit[i])
+      if (identical(lab, sup$raw_variable[i])) next
+      f   <- suppressWarnings(as.numeric(sup$to_canonical_factor[i])); if (is.na(f)) f <- 1
+      conv <- merges$Value_num[sel] * f
+      merges$Variable[sel]  <- lab
+      merges$Unit[sel]      <- sup$canonical_unit[i]; merges$Unit_raw[sel] <- sup$raw_unit[i]
+      merges$Value_num[sel] <- conv
+      merges$Value[sel]     <- ifelse(is.na(conv), merges$Value[sel], formatC(conv, format = "g", digits = 8))
+      rkeep[sel] <- !(merges$Species[sel] %in% cov[[lab]])   # drop where another label covers it
+    }
+    if (any(!rkeep | rdp & merges$Variable != merges$Variable_raw))
+      message("supersede, route rows: ", sum(rdp & merges$Variable != merges$Variable_raw), " relabelled, ", sum(!rkeep), " not served (covered)")
+    merges <- merges[rkeep, , drop = FALSE]
   }
 
   out <- bind_compiled(base, merges)

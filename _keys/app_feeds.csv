@@ -1,4 +1,2 @@
 feed,path,evo_m1_app,evo_m1_dataset_label,evo_m1_loader,traitexplorer,te_label,te_loader,status,note
-volumes,__merging_volumes/volumes_long.csv,TRUE,Brain-structure volumes,std,TRUE,Brain-structure volumes,std:Teams,active,
-cellcounts,__merging_cell_counts_isotropic_fractionator/cell_counts_isotropic_fractionator_long.csv,TRUE,Cell counts,std,TRUE,Cell counts,std:Source,active,"TraitExplorer path corrected 2026-11-23: its own list named __merging_cellcounts/cellcounts_long.csv, which no longer exists, so the domain did not load."
 traits,__ShinyApp/data/evom1_traits_long.csv,TRUE,EvoM1 traits,std,TRUE,EvoM1 traits,std:Source,active,Derived file written by __ShinyApp/build_data.R (melted from ____EvoM1_TraitTable); not a merge output.

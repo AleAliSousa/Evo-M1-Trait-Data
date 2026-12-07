@@ -16,6 +16,7 @@ the one exception; see its README).
 | `laterality_known.csv` | Written by hand (step 28): the route's hemisphere register: source columns a source printed as 2 x one hemisphere (`doubling` by_source; `none` for an exception), keyed by item, value column, trait and printed species; a dataset whose `_keys/hemisphere_basis.csv` row names this file takes its `Hemispheres` marks from the served data points. |
 | `derived_traits.csv` | Written by hand (step 28): traits computed from other traits: a selection (rule `first`, e.g. Brain mass (measured or estimated from volume)) or a pooled trait (rule `mean`, Combined brain size: the plain mean of the members' counted reports, each times its factor; one work counts once). No new data points. |
 | `brain_size_definitions.csv`, `brain_mass_estimates_definitions.csv` | Definitions of the Combined brain size and Brain mass estimate labels (moved from `__merging_brain_size/` and `__merging_brain_mass/reference_tables/` in step 28; found by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
+| `volumes_definitions.csv`, `cell_counts_isotropic_fractionator_label_definitions.csv` | Definitions of the Brain-structure volumes and Cell counts labels (moved from `__merging_volumes/` and `__merging_cell_counts_isotropic_fractionator/` in step 29; found by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
 | `derived_constants.csv` | Written by hand: the constants of values the project computes from printed numbers (fossil brain glucose, step 25), each with its kind (printed, fitted, derived, assumed), inputs and method; `_checks/check_fossil_bgu_constants.R` recomputes them. |
 | `datapoints.csv.gz` | Written by every build: every data point of the one route, as printed, with its species, trait, source row and status. The provenance table. |
 | `subspecies_register.csv` | Written by every build: each subspecies filed under a species, with counts, and the three-word labels that are not filed. |
@@ -59,7 +60,8 @@ file is missing or unreadable, stops the build and names the feed. The builder a
 keys (`variable_canonical.csv`, `species_display_aliases.csv`, `species_pooling.csv`,
 `population_status.csv`, `variable_definitions.csv`, `label_precedence.csv`, `hemisphere_basis.csv`)
 and the flags files the last one lists (for a dataset on the route, `__compiled/laterality_known.csv`),
-and `__compiled/derived_traits.csv`.
+and `__compiled/derived_traits.csv`. Since step 29 the only feed is the trait table
+(`__ShinyApp/data/evom1_traits_long.csv`, written by `__ShinyApp/build_data.R`; not a merge).
 
 ## The one route: data points (since step 16, 25 November 2026)
 
@@ -162,7 +164,11 @@ body mass and basal metabolic rate (dataset Body; `__merging_body/` removed) in 
 `_keys/source_relationships.csv` (`route_step` 26: the Stephan series' body weights); brain mass (dataset Brain mass,
 one label per measurement basis; `__merging_brain_mass/` removed), the selection label and Combined brain size as
 derived traits (`derived_traits.csv`; `__merging_brain_size/` and `__merging_endocranial_volume/` removed) and the
-route's hemisphere register (`laterality_known.csv`) in step 28.
+route's hemisphere register (`laterality_known.csv`) in step 28; brain-structure volumes and cell counts (datasets
+Brain-structure volumes and Cell counts; `__merging_volumes/` and `__merging_cell_counts_isotropic_fractionator/`
+removed; their vocabularies in `_keys/vocabulary/volumes/` and `_keys/vocabulary/cell_counts_isotropic_fractionator/`),
+with the derived sums, products and ratios of `derived_traits.csv` and values doubled by this project in the
+hemisphere register, in step 29. No merge feeds the table after step 29.
 A value the project
 computes from printed values (Sherwood's supragranular and infragranular means; Kverkova's part masses,
 brain mass times the printed volume fraction; milligrams printed, grams served) is marked `derived`

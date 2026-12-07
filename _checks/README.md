@@ -21,7 +21,6 @@ Consequences of the rule, and why it is worth keeping:
 | Script | Reports on |
 |---|---|
 | `check_item_name_resolution.R` | every item name a merge asks for resolves to a TSV that exists; orphaned TSVs; rows added without running `_tools/file_list.R` |
-| `check_laterality_doubling.R` | doubled brain-volume values are marked as provenance, never as a veto, and nothing is doubled twice |
 | `registry_snapshot.R` | writes a plain-text copy of `__ReadMe.xlsx` Sheet1 and names any row that has vanished since the last run |
 | `find_csv_tsv_creators.R` | which script creates each CSV/TSV, and which data files have no creator |
 | `find_orphan_R_scripts.R` | scripts with no data input or output |

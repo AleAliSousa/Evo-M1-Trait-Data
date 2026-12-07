@@ -129,7 +129,13 @@ read_cortical_areas <- function(term, pat) {
                  build_script = "__compiled/datapoints.R")
 }
 
-vol <- with_accepted_name(rd("__merging_volumes", "volumes_long.csv"))
+## Brain-structure volumes and Cell counts: the compiled table (step 29; the data points of the one route and the
+## derived bilateral labels), one row per species and label as the merges' long files had; Sources = Items,
+## Variable = the label as mapped (Variable_raw: the supersede relabels mass labels).
+compiled_vc <- rd("__compiled", "compiled_long.csv.gz") |>
+  filter(Dataset %in% c("Brain-structure volumes", "Cell counts")) |>
+  mutate(Variable = Variable_raw, Sources = Items, Source = Items, accepted_name = Species)
+vol <- compiled_vc |> filter(Dataset == "Brain-structure volumes")
 read_volumes <- function(term, pat) {
   d <- vol |> filter(Variable == term)
   if (nzchar(pat)) d <- d |> filter(str_detect(Sources, fixed(pat)))
@@ -137,11 +143,11 @@ read_volumes <- function(term, pat) {
                  measurement = "Volume", measurement_class = "Regional size",
                  dimension = "3D", units = "mm3", source = Sources, merge_status = "active",
                  flag_note = if_else(str_detect(term, "grey_matter"), "grey matter only", ""),
-                 dataset_source = "__merging_volumes/volumes_long.csv",
-                 build_script = "__merging_volumes/volumes_compiled.R")
+                 dataset_source = "__compiled/compiled_long.csv.gz",
+                 build_script = "__compiled/datapoints.R")
 }
 
-cc <- with_accepted_name(rd("__merging_cell_counts_isotropic_fractionator", "cell_counts_isotropic_fractionator_long.csv"))
+cc <- compiled_vc |> filter(Dataset == "Cell counts")
 CC_MEASURE <- tribble(
   ~code,    ~measurement,                 ~measurement_class,  ~units,
   "C.n",    "Total cell count",           "Cell measurements", "count",
@@ -155,7 +161,7 @@ CC_MEASURE <- tribble(
   "Mass.g", "Mass",                       "Regional size",     "g"
 )
 read_cellcounts <- function(term, pat) {
-  # Volumes are excluded here: __merging_volumes is authoritative (trait_authority RULE-1)
+  # Volumes are excluded here: Brain-structure volumes is authoritative (trait_authority RULE-1)
   d <- cc |> filter(str_starts(Variable, paste0(term, "_"))) |>
     mutate(code = str_remove(Variable, paste0("^", term, "_"))) |>
     inner_join(CC_MEASURE, by = "code")
@@ -165,8 +171,8 @@ read_cellcounts <- function(term, pat) {
                  source = Source, merge_status = "active",
                  flag_note = if_else(str_detect(measurement, "Non-neuronal"),
                                      "isotropic fractionator 'other cells' (non-neuronal; mostly glia)", ""),
-                 dataset_source = "__merging_cell_counts_isotropic_fractionator/cell_counts_isotropic_fractionator_long.csv",
-                 build_script = "__merging_cell_counts_isotropic_fractionator/cell_counts_isotropic_fractionator_compiled.R")
+                 dataset_source = "__compiled/compiled_long.csv.gz",
+                 build_script = "__compiled/datapoints.R")
 }
 
 ## Cerebral metabolic rate: the data points of the one route (step 25: __compiled/datapoints.csv.gz). One record

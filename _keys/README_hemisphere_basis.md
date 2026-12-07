@@ -35,14 +35,15 @@ Values of `Hemispheres`:
 | `2 x one hemisphere (doubled by this project)` | rule 2, plain label |
 | `2 x one hemisphere (doubled by the source)` | rule 3 |
 | `mean of sources, one of them 2 x one hemisphere (doubled by that source)` | rule 3, where the merge averaged several sources |
+| `mean of sources, one of them 2 x one hemisphere (doubled by this project)` | rule 2, where the route averaged several reports, one of them doubled here (step 29) |
 | `one hemisphere (as measured)` | rule 2, one-side label |
 
 ## Datasets
 
 | Dataset | Status |
 |---|---|
-| Brain-structure volumes | Under the rule (`__merging_volumes/laterality_known.csv`, `volumes_flags.csv`). |
-| Cell counts | Under the rule (`__merging_cell_counts_isotropic_fractionator/laterality_known.csv`, `cell_counts_isotropic_fractionator_flags.csv`): every one-hemisphere source of the merge is in its register (Seelke et al. 2014; Herculano-Houzel et al. 2013; Young et al. 2013; Collins et al. 2010 and 2016; the raccoon hippocampus mass of Jardim-Messeder et al. 2017). The bat neuron numbers and brain masses of Herculano-Houzel et al. 2020 are marked as doubled by the authors; *Chaerephon pumilus* was measured on both sides (`laterality_known_exceptions.csv`). |
+| Brain-structure volumes | Under the rule, on the one route since step 29: the register `__compiled/laterality_known.csv` (replaces `__merging_volumes/laterality_known.csv` and `volumes_flags.csv`); the flags come from the served data points and the derived labels (`__compiled/derived_traits.csv`: the insula sums of left and right, one side only doubled by this project; the vestibular nuclei 2 x one side where no both-sides value exists). One-side values: labels with `_left_`, `_right_`, `_unilateral_` (as measured). |
+| Cell counts | Under the rule, on the one route since step 29: the register `__compiled/laterality_known.csv` (replaces `__merging_cell_counts_isotropic_fractionator/laterality_known.csv`, its exceptions file and `cell_counts_isotropic_fractionator_flags.csv`): rows `by_source` (the bat neuron numbers and brain masses of Herculano-Houzel et al. 2020; *Chaerephon pumilus*, measured on both sides, a `none` row) and `by_project` (the map's 2 x one hemisphere of the one-hemisphere sources: Seelke et al. 2014, Herculano-Houzel et al. 2013, Young et al. 2013, Collins et al. 2010 and 2016, Jardim-Messeder et al. 2017). |
 | Brain mass | Under the rule, on the one route since step 28: the register `__compiled/laterality_known.csv` (item, value column, trait, printed species, doubling; replaces `__merging_brain_mass/laterality_known.csv`, its exceptions file and `brain_mass_flags.csv`); the flags come from the served data points. Nothing is doubled by this project; it marks what a source doubled. So far one source: the brain masses of the 12 one-hemisphere bats of Herculano-Houzel et al. 2020 (the same values and the same evidence as in the cell-count register; *Chaerephon pumilus*, measured on both sides, is the register's exception row). Other sources have not yet been read for one-hemisphere weights. |
 | Cortical areas & surfaces | Written exception: cortical surface areas are served per one hemisphere (each label's basis in `__compiled/trait_definitions.csv`, column `Hemisphere_basis`; Demirci et al. 2023 print both hemispheres and are halved in `__compiled/item_columns.csv`; data points since step 25). |
 | Every other dataset | Not yet reviewed against the rule. |
@@ -52,7 +53,10 @@ merges (the bat brain masses reach the table through Brain mass and through Cell
 merge's register has its own row for it.
 
 A dataset on the one route (step 28) needs no flags file: rows in `__compiled/laterality_known.csv` mark the
-data points, and its row in `_keys/hemisphere_basis.csv` names that register as `flags_file`.
+data points, and its row in `_keys/hemisphere_basis.csv` names that register as `flags_file`. Since step 29 a
+register row may also say `by_project` (the map row's value column is this project's 2 x one side), and a derived
+label (`__compiled/derived_traits.csv`) marks the doubling it makes (member `doubling` by_project; rule `sum` with
+`one_side` double).
 
 To bring a dataset under the rule: give its merge a register and a flags file as above, then add
 one row to `_keys/hemisphere_basis.csv`. The builder stops if a listed flags file is missing.

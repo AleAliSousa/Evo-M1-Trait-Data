@@ -1,0 +1,12 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+species_as_printed,"Species the statement is about, as printed in the account (Tupaia glis etc.); empty for genus-level statements.",,,,info,"Tupaia (11 species as listed pp. 244-245, plus 3 more recognised by Wilson in Wilson and Reeder 1993)",Nowak_1999_Tupaia,,"Genus TUPAIA account, pp. 244-246."
+scope,"Whether the statement is made for one species or for the genus as a whole.",,,,info,,Nowak_1999_Tupaia,,"Genus TUPAIA account, pp. 244-246."
+variable,"The quantity the statement reports (HeadBodyLen_mm, GestationLen_d, HomeRange_male_m2, EmergenceAge_d, etc.).",,,,info,,Nowak_1999_Tupaia,"EmergenceAge_d (T. tana, 34 days) is nest emergence as printed, not weaning; it is kept distinct from WeaningAge_d deliberately.","Genus TUPAIA account, pp. 244-246."
+value_as_printed,"The figure exactly as printed, ranges with an en dash.",,,,info,,Nowak_1999_Tupaia,,"Genus TUPAIA account, pp. 244-246."
+value_low,Numeric lower bound of the printed figure (the value itself for point figures).,,,,secondary,,Nowak_1999_Tupaia,"MaxLongevity_yr_mo is stored as decimal years (12 years 5 months = 12.4167).","Genus TUPAIA account, pp. 244-246."
+value_high,Numeric upper bound of the printed figure.,,,,secondary,,Nowak_1999_Tupaia,,"Genus TUPAIA account, pp. 244-246."
+unit,Unit of the printed figure.,,,,info,,Nowak_1999_Tupaia,,"Genus TUPAIA account, pp. 244-246."
+qualifier,"Printed hedge on the figure: about, reported; empty when the figure is stated plainly.",,,,info,,Nowak_1999_Tupaia,,"Genus TUPAIA account, pp. 244-246."
+source_page,Printed book page the statement stands on.,,,,info,,Nowak_1999_Tupaia,,"Genus TUPAIA account, pp. 244-246."
+nowak_source,"The authority Nowak cites in the sentence the figure comes from; empty where he cites none. Nowak is a compilation, so this is the provenance of his statement, one step down.",,,,info,,Nowak_1999_Tupaia,,"Genus TUPAIA account, pp. 244-246."
+data_role,secondary for every row: Nowak 1999 is a secondary compilation throughout.,,,,info,,Nowak_1999_Tupaia,,"Genus TUPAIA account, pp. 244-246."

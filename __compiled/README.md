@@ -56,8 +56,8 @@ quoted, so an empty string stays distinct from missing. Rows are ordered by `Spe
 The feeds listed in `_keys/app_feeds.csv` (rows with `evo_m1_app = TRUE`): that list is now the
 builder's input list. To add, move or drop a merge output, edit its row there and, for a new kind
 of table, add its loader in `build_compiled.R`. A feed the builder loads that has no row, or whose
-file is missing or unreadable, stops the build and names the feed. The builder also reads seven
-keys (`variable_canonical.csv`, `species_display_aliases.csv`, `species_pooling.csv`,
+file is missing or unreadable, stops the build and names the feed. The builder also reads six
+keys (`species_display_aliases.csv`, `species_pooling.csv`,
 `population_status.csv`, `variable_definitions.csv`, `label_precedence.csv`, `hemisphere_basis.csv`)
 and the flags files the last one lists (for a dataset on the route, `__compiled/laterality_known.csv`),
 and `__compiled/derived_traits.csv`. Since step 29 the only feed is the trait table
@@ -264,3 +264,9 @@ inputs give the same bytes.
 
 Two blocks in the builder are marked "copy of app.R" (species aliases and the pooling key, which
 the app still needs for its cohort views). If you change one, change the other.
+
+`label_decisions.csv` (step 30) holds the owner's decisions on pairs of labels: two separate traits
+(`keep_separate`) or one structure under two names (`structure_alias`); 16 rows from the retired
+`_keys/variable_canonical.csv`. The builder does not read it; both apps show it in the Decision column of the
+trait reconciliation tab. A supersede is no longer a key row: map the column under its compiled label, or add a
+fill-only derived trait (`derived_traits.csv`, rule first, fill yes).

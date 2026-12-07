@@ -10,7 +10,7 @@ app's Cohort coverage tab use it for the `domestic_evidence` pooling mode
 What this script does
   1. Reads the pooling groups in _keys/species_pooling.csv (axis = domestication) and
      takes every member label (wild and domestic forms) as a label of interest.
-  2. Scans every __merging_*/*_long.csv and __ShinyApp/data/evom1_traits_long.csv for
+  2. Scans every __merging_*/*_long.csv (step 30: the trait melt is gone) for
      rows whose Species (or accepted_name) is one of those labels, and splits each
      row's provenance column into source tokens exactly as the app will see them
      (the same column the app carries as `Teams`; see PROV_COL).
@@ -154,7 +154,6 @@ def main():
 
     # 2. scan the long files
     files = sorted(glob.glob(os.path.join(REPO, "__merging_*", "*_long.csv")))
-    files.append(os.path.join(REPO, "__ShinyApp", "data", "evom1_traits_long.csv"))
     obs = collections.defaultdict(lambda: {"printed": set(), "merges": set(), "n": 0})
     for f in files:
         if not os.path.exists(f):

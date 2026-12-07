@@ -91,7 +91,7 @@ Ingested into `__merging_brain_mass` on 2026-11-17: the item's
 `Brain_mass_g` column is classified in `_keys/brain_size_basis.csv` as
 `mass_or_volume_mixed` (review-only as a whole), and 1,337 of its rows
 were split into measured vs endocranial-volume-estimated by row-basis
-decisions in `__metadata/curation/brain_mass_row_basis.csv`, keyed on
+decisions in `_SOURCE_DISPOSITION/__metadata_curation_brain_mass_row_basis_step30.csv`, keyed on
 each row's named source; the merge outputs were regenerated the same
 day. Also a candidate for `__merging_body_ecology` (body mass,
 secondary). Worked example of the gap it fills: of the 298

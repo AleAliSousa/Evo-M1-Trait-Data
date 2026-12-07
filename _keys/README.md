@@ -9,7 +9,7 @@
 | Which organism does this row represent? | `species_reference.csv` (`accepted_name` is the project identity anchor); `SPECIES_NAMING.md` explains resolution and taxonomic qualifications. |
 | What brain structure or other variable was measured? | `anatomy_reference.csv`, `variable_definitions.csv`, `variable_catalog.csv`, and `glossary.csv`. Read the definition and unit, not just the column name. |
 | Do differently named regions or measures represent the same thing? | `anatomy_crosswalk.csv`, `structure_boundary_basis.csv`, and the source-specific definitions. A shared name or ontology link alone does not establish equivalent boundaries. |
-| May observations be combined, or do papers repeat the same data? | `source_relationships.csv`, `trait_authority.csv`, the applicable method/pooling rules, and specimen records in `specimen_crosswalk/`. |
+| May observations be combined, or do papers repeat the same data? | `source_relationships.csv`, the applicable method/pooling rules, and specimen records in `specimen_crosswalk/`. |
 
 The compiled `__merging_*/` products carry the values and their source fields. The references here explain their identities and meanings; no single key replaces the source's methods or specimen provenance. **For users and reviewers, the normal task is to check these files against the paper and the compiled output, not edit them.** Record a suspected error with the affected row, source location, and reason. A correction can then be made in the authoritative input (or builder for a generated file) and checked in the regenerated output. For example, `variable_definitions.csv` is built from paper-local `reference_tables/*_definitions.csv` and other project inputs.
 

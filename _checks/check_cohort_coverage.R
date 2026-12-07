@@ -8,7 +8,7 @@
 # variables exist. Re-implementing any of that here would let the report and
 # the interface drift apart and disagree in public. So this script evaluates
 # app.R up to (not including) its single shinyApp() call, then calls the app's
-# own coverage functions. Same pattern as _checks/check_trait_authority.R.
+# own coverage functions (the pattern of the restricted _reorg_baseline_20261123/make_compiled_baseline.R).
 #
 # Usage (from the repo root):
 #   Rscript _checks/check_cohort_coverage.R [outdir]

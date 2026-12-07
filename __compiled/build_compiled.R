@@ -9,15 +9,16 @@
 # Both apps (Evo-M1 __ShinyApp/app.R and TraitExplorer) now read this one file
 # instead of the per-folder merge outputs.
 #
-# INPUT   the feeds listed in _keys/app_feeds.csv (rows with evo_m1_app = TRUE; since step 29
-#         only the trait table __ShinyApp/data/evom1_traits_long.csv, which is not a merge),
-#         and the keys the loader uses: _keys/variable_canonical.csv,
-#         species_display_aliases.csv, species_pooling.csv,
+# INPUT   the feeds listed in _keys/app_feeds.csv (rows with evo_m1_app = TRUE; since step 30
+#         none: the trait table is read as data points, like every other source),
+#         and the keys the loader uses: _keys/species_display_aliases.csv,
+#         species_pooling.csv,
 #         population_status.csv, variable_definitions.csv.
 #         Sources mapped in __compiled/item_columns.csv are read as data points by
 #         __compiled/datapoints.R (the one route; no merge folder) and served from them; derived
 #         traits from __compiled/derived_traits.csv, route hemispheres from __compiled/laterality_known.csv
-#         (step 29: also values doubled by this project, and the supersede of raw mass labels on route rows).
+#         (step 29: also values doubled by this project; step 30: the isotropic fractionator's masses under the
+#         compiled labels as fill-only derived traits, which replace _keys/variable_canonical.csv, retired).
 #         Species names: _keys/ncbi_name_reports.csv (one name per NCBI taxon),
 #         _keys/specimen_crosswalk/taxon_concept_registry.csv.
 # OUTPUT  __compiled/compiled_long.csv.gz  (gzip: the plain CSV is over 45 MB)
@@ -105,17 +106,14 @@ feed_path <- function(feed) {
   p
 }
 GH <- list(
-  traits     = feed_path("traits"),
   # read-time wild/domestic pooling keys (no merge reads them; see _keys/README_species_pooling.md)
   pooling    = "_keys/species_pooling.csv",
   population = "_keys/population_status.csv"
 )
 
 # ---- keys the loader uses (copy of app.R) -----------------------------------
-canon <- tryCatch(
-  read_csv_gh("_keys/variable_canonical.csv",
-              file.path(data_dir, "variable_canonical.csv")),
-  error = function(e) NULL)
+# _keys/variable_canonical.csv is retired (step 30): every source column is mapped under its compiled label
+# (__compiled/item_columns.csv) or served under it by a fill-only derived trait (__compiled/derived_traits.csv).
 
 # Species display aliases: unify synonym labels (e.g. Callithrix pygmaea ->
 # Cebuella pygmaea) across ALL datasets so a species lines up regardless of the
@@ -124,8 +122,8 @@ aliases <- tryCatch(
   read_csv_gh("_keys/species_display_aliases.csv",
               file.path(data_dir, "species_display_aliases.csv")),
   error = function(e) NULL)
-if (is.null(canon) || is.null(aliases))
-  stop("_keys/variable_canonical.csv and _keys/species_display_aliases.csv are both needed.", call. = FALSE)
+if (is.null(aliases))
+  stop("_keys/species_display_aliases.csv is needed.", call. = FALSE)
 
 # ---- Species names: one name per NCBI taxon (owner, 26 November 2026) --------
 # A name that NCBI Taxonomy lists as a homotypic synonym, or as the basionym, of a species is
@@ -401,26 +399,14 @@ load_compiled <- function() {
     }))
   }
   field <- function(d, name) if (name %in% names(d)) as.character(d[[name]]) else rep("", nrow(d))
-  # Value is kept as text (so categorical traits like Diet are shown as-is);
-  # Value_num is the numeric parse used for plotting.
-  std <- function(gh_rel, local, dataset, source_col, n_col = NULL) {
-    d <- read_csv_gh(gh_rel, local)
-    data.frame(
-      Species = d$Species, Dataset = dataset, Variable = d$Variable,
-      Value = as.character(d$Value), Value_num = suppressWarnings(as.numeric(d$Value)),
-      Source = d[[source_col]],
-      Items = if ("Sources" %in% names(d)) field(d, "Sources") else field(d, source_col),
-      Source_details = field(d, "Source_detail"),
-      Teams = as.character(d[[source_col]]),
-      N_sources = if (!is.null(n_col)) suppressWarnings(as.integer(d[[n_col]])) else NA_integer_,
-      Variable_raw = d$Variable, Unit = NA_character_, Unit_raw = NA_character_,
-      stringsAsFactors = FALSE)
-  }
-
-  base <- bind_compiled(
-    std(GH$traits,     file.path(data_dir, "evom1_traits_long.csv"),
-        "EvoM1 traits", "Source")
-  )
+  # Step 30: the trait-table feed (__ShinyApp/data/evom1_traits_long.csv, melted from ____EvoM1_TraitTable/) is
+  # retired; its values are data points of the route (__compiled/item_columns.csv, dataset "EvoM1 traits" and the
+  # topical datasets). No feed is left: base stays an empty frame with the feed columns, so the steps below that
+  # bind, rename or check feed rows work unchanged.
+  base <- data.frame(Species = character(0), Dataset = character(0), Variable = character(0), Value = character(0),
+                     Value_num = numeric(0), Source = character(0), Items = character(0), Source_details = character(0),
+                     Teams = character(0), N_sources = integer(0), Variable_raw = character(0), Unit = character(0),
+                     Unit_raw = character(0), stringsAsFactors = FALSE)
   merges <- bind_compiled(
     # the one route: species values from the data points (__compiled/datapoints.R); Brain mass since step 28
     # (one label per measurement basis; the selection label and Combined brain size are derived traits,
@@ -452,61 +438,10 @@ load_compiled <- function() {
     merges <- bind_compiled(merges, dv[names(merges)])
   }
 
-  # Supersede raw columns with authoritative compiled labels (compiled-first +
-  # fallback). Coverage is checked across the compiled output already loaded
-  # above, the trait table and the route's rows: brain-structure volumes (data
-  # points since step 29) are still the canonical source for raw trait-table volumes.
-  if (!is.null(canon) && nrow(canon)) {
-    sup <- canon[!is.na(canon$action) & canon$action == "supersede", ]
-    coverage <- rbind(base, merges)
-    cov <- split(coverage$Species, coverage$Variable)   # species each compiled label covers
-    label_for <- function(v, u) {
-      if (v %in% names(cov)) return(v)
-      lab_unit <- paste0(v, " (", u, ")")
-      if (lab_unit %in% names(cov)) return(lab_unit)
-      lab_unit
-    }
-    keep <- rep(TRUE, nrow(base))
-    for (i in seq_len(nrow(sup))) {
-      lab <- label_for(sup$canonical_variable[i], sup$canonical_unit[i])
-      f   <- suppressWarnings(as.numeric(sup$to_canonical_factor[i])); if (is.na(f)) f <- 1
-      sel <- base$Variable_raw == sup$raw_variable[i]
-      ds  <- trimws(as.character(sup$match_dataset[i]))
-      if (!is.na(ds) && nzchar(ds)) sel <- sel & base$Dataset == ds
-      if (!any(sel)) next
-      conv <- base$Value_num[sel] * f
-      base$Variable[sel]  <- lab
-      base$Unit[sel]      <- sup$canonical_unit[i]; base$Unit_raw[sel] <- sup$raw_unit[i]
-      base$Value_num[sel] <- conv
-      base$Value[sel]     <- ifelse(is.na(conv), base$Value[sel],
-                                    formatC(conv, format = "g", digits = 8))
-      keep[sel] <- !(base$Species[sel] %in% cov[[lab]])   # drop where merge covers it
-    }
-    base <- base[keep, ]
-    # Route rows (step 29, survey F8): a source column mapped under the raw label of a supersede row (the volumes'
-    # Body_Mass.g and Brain_Mass.mg, the isotropic fractionator's WholeBrain_Mass.g and *_Mass.g) gets a feed row's
-    # treatment: relabelled, converted, and not served where the compiled label covers the species. A row whose
-    # label is already the compiled one is left alone. No route row has such a label without a map row for it.
-    rkeep <- rep(TRUE, nrow(merges)); rdp <- merges$Dataset %in% unique(dp_all$dataset)
-    for (i in seq_len(nrow(sup))) {
-      sel <- rdp & merges$Variable_raw == sup$raw_variable[i]
-      ds  <- trimws(as.character(sup$match_dataset[i]))
-      if (!is.na(ds) && nzchar(ds)) sel <- sel & merges$Dataset == ds
-      if (!any(sel)) next
-      lab <- label_for(sup$canonical_variable[i], sup$canonical_unit[i])
-      if (identical(lab, sup$raw_variable[i])) next
-      f   <- suppressWarnings(as.numeric(sup$to_canonical_factor[i])); if (is.na(f)) f <- 1
-      conv <- merges$Value_num[sel] * f
-      merges$Variable[sel]  <- lab
-      merges$Unit[sel]      <- sup$canonical_unit[i]; merges$Unit_raw[sel] <- sup$raw_unit[i]
-      merges$Value_num[sel] <- conv
-      merges$Value[sel]     <- ifelse(is.na(conv), merges$Value[sel], formatC(conv, format = "g", digits = 8))
-      rkeep[sel] <- !(merges$Species[sel] %in% cov[[lab]])   # drop where another label covers it
-    }
-    if (any(!rkeep | rdp & merges$Variable != merges$Variable_raw))
-      message("supersede, route rows: ", sum(rdp & merges$Variable != merges$Variable_raw), " relabelled, ", sum(!rkeep), " not served (covered)")
-    merges <- merges[rkeep, , drop = FALSE]
-  }
+  # Step 30: no supersede. _keys/variable_canonical.csv relabelled raw columns here and dropped them where the
+  # compiled label covered the species (compiled-first + fallback; feed rows, and since step 29 route rows). The
+  # route does it now: the isotropic fractionator's masses are fill-only derived traits of the dataset that owns
+  # the label (__compiled/derived_traits.csv, rule first, fill yes); the trait-table columns are mapped on the route.
 
   out <- bind_compiled(base, merges)
   for (cl in c("Items", "Source_details")) out[[cl]][is.na(out[[cl]])] <- ""

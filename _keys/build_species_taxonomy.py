@@ -13,6 +13,7 @@ EltonTraits Family (Wilman MamFuncDat, ~all mammals) -> Family->Order map (learn
 
 Run from the repo root:  python3 _keys/build_species_taxonomy.py
 """
+import gzip
 import csv, re, glob, os, json, openpyxl, warnings
 from collections import defaultdict
 warnings.filterwarnings("ignore")
@@ -95,9 +96,9 @@ if os.path.exists(elt):
 # Formerly this happened after the lookups were learned: new compiled genera
 # and most non-mammals never had their published classification consulted.
 comp = set()
-paths = sorted(glob.glob(p('__merging_*/*_long.csv'))) + [p('__ShinyApp/data/evom1_traits_long.csv')]
+paths = sorted(glob.glob(p('__merging_*/*_long.csv'))) + [p('__compiled/compiled_long.csv.gz')]   # step 30: the one table, not the trait melt
 for fp in paths:
-    with open(fp, encoding='utf-8-sig') as fh:
+    with (gzip.open(fp, 'rt', encoding='utf-8-sig') if fp.endswith('.gz') else open(fp, encoding='utf-8-sig')) as fh:
         for r in csv.DictReader(fh):
             if r.get('Species', '').strip(): comp.add(clean(r['Species']))
 comp.update(tax)

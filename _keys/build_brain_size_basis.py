@@ -789,7 +789,7 @@ RESOLVED = {
     # weights again as the basis of its volume table (values identical to
     # Tabelle 1, specimen by specimen). The basis is a genuine fresh mass,
     # but the seven rows are kept out of the pool by row-basis decisions in
-    # __metadata/curation/brain_mass_row_basis.csv so each specimen is
+    # _SOURCE_DISPOSITION/__metadata_curation_brain_mass_row_basis_step30.csv so each specimen is
     # counted once, from Tabelle 1.
     ("Kruska__1980", "Brain_mass_g_fresh"):
         ("mass", "mass_fresh", "fresh", "unknown", "unknown", "unknown",

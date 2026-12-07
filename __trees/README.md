@@ -138,8 +138,8 @@ its hub name. Those are resolved in the key, not here.
    authority for further rows in `_keys/Upham/species_key.csv`.
 5. **Family-level placement in C** reads `_keys/species_taxonomy.csv`, which predates the latest
    merges.
-6. `Upham_etal_2019/Upham_etal_2019.README.md` (rebuild commands, "published tip labels") and
-   `__metadata/README.md` (line on `tree_tip_crosswalk.csv`) still describe the previous system.
+6. `Upham_etal_2019/Upham_etal_2019.README.md` (rebuild commands, "published tip labels") still describes the previous system
+   (as did `__metadata/README.md`, retired in step 30; kept as `_SOURCE_DISPOSITION/__metadata_README_step30.md`).
 
 ## History
 

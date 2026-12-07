@@ -148,8 +148,8 @@ bibliography, without treating that source-local ID as a globally unique work ID
 `Present Study` is a self-reference rather than a bibliography entry; Zimmer has no
 matched bibliography entry and remains an unresolved table citation.
 
-The bibliography is registered as paper-wide supporting metadata in `pipeline_files.csv`,
-not as a separate public measurement item in `__ReadMe.xlsx`.
+The bibliography is paper-wide supporting metadata, not a separate public measurement item in
+`__ReadMe.xlsx` (the pilot file register `pipeline_files.csv` that listed it was retired in step 30).
 
 The 2026-11-17 snapshot review checked the mapped citation corrections in A1–A14
 against the page images and restored the printed spelling and spacing in the snapshots.

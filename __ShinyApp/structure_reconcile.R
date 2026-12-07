@@ -18,8 +18,9 @@
 #
 # Neither feature pools, averages across variables, or edits a value. A
 # disagreement is reported, never balanced. Decisions stay in
-# _keys/variable_canonical.csv (action = supersede / keep_separate), which is
-# read here only to SHOW the decision already on record for a pair.
+# __compiled/label_decisions.csv (decision = keep_separate / structure_alias; step 30,
+# replacing _keys/variable_canonical.csv), which is read here only to SHOW the decision
+# already on record for a pair.
 # =============================================================================
 
 # ---- Units ------------------------------------------------------------------
@@ -453,22 +454,22 @@ sr_verdict <- function(r, pa, pb) {
   "disagree"
 }
 
-# Decision already recorded for a pair in variable_canonical.csv. Matched on the
-# label stripped of its "(unit)", against raw_variable / canonical_variable.
-sr_decision_for <- function(a, b, canon) {
-  if (is.null(canon) || !nrow(canon)) return("")
+# Decision already recorded for a pair in __compiled/label_decisions.csv. Matched on the
+# label stripped of its "(unit)", against label_a / label_b.
+sr_decision_for <- function(a, b, decisions) {
+  if (is.null(decisions) || !nrow(decisions)) return("")
   strip <- function(x) sub("\\s*\\([^()]*\\)\\s*$", "", sub(" @ .*$", "", x))
   A <- c(strip(a), sub(" @ .*$", "", a)); B <- c(strip(b), sub(" @ .*$", "", b))
-  raw <- trimws(as.character(canon$raw_variable)); can <- trimws(as.character(canon$canonical_variable))
-  hit <- (raw %in% A & can %in% B) | (raw %in% B & can %in% A)
+  la <- trimws(as.character(decisions$label_a)); lb <- trimws(as.character(decisions$label_b))
+  hit <- (la %in% A & lb %in% B) | (la %in% B & lb %in% A)
   if (!any(hit)) return("")
-  r <- canon[which(hit)[1], ]
-  paste0(r$action, if (!is.null(r$notes) && !is.na(r$notes) && nzchar(r$notes))
+  r <- decisions[which(hit)[1], ]
+  paste0(r$decision, if (!is.null(r$notes) && !is.na(r$notes) && nzchar(r$notes))
     paste0(": ", substr(as.character(r$notes), 1, 160)) else "")
 }
 
 # Candidate pairs with per-pair agreement statistics on species means.
-sr_candidates <- function(data, meta, canon = NULL) {
+sr_candidates <- function(data, meta, decisions = NULL) {
   st <- sr_series_table(data, meta)
   if (!nrow(st)) return(data.frame())
   ser <- unique(st[, c("series", "Variable", "Dataset")])
@@ -513,7 +514,7 @@ sr_candidates <- function(data, meta, canon = NULL) {
         Pct_within_1pct = if (length(r)) round(100 * mean(abs(r - 1) <= 0.01), 1) else NA_real_,
         Pct_within_10pct = if (length(r)) round(100 * mean(abs(r - 1) <= 0.10), 1) else NA_real_,
         Verdict = sr_verdict(r, a$pool, b$pool),
-        Decision_on_record = sr_decision_for(a$series, b$series, canon),
+        Decision_on_record = sr_decision_for(a$series, b$series, decisions),
         stringsAsFactors = FALSE)
     }
   }

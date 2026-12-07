@@ -161,7 +161,7 @@ CC_MEASURE <- tribble(
   "Mass.g", "Mass",                       "Regional size",     "g"
 )
 read_cellcounts <- function(term, pat) {
-  # Volumes are excluded here: Brain-structure volumes is authoritative (trait_authority RULE-1)
+  # Volumes are excluded here: Brain-structure volumes serves them (one trait, one dataset; owner, step 29)
   d <- cc |> filter(str_starts(Variable, paste0(term, "_"))) |>
     mutate(code = str_remove(Variable, paste0("^", term, "_"))) |>
     inner_join(CC_MEASURE, by = "code")

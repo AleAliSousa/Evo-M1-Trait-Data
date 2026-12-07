@@ -24,7 +24,7 @@
 ## measurements relayed by Baker et al.; the Source column keeps the
 ## full citation printed for each row. In Evo-M1's brain-mass merge the
 ## item is classified mass_or_volume_mixed and enters row by row only
-## through __metadata/curation/brain_mass_row_basis.csv decisions.
+## through _SOURCE_DISPOSITION/__metadata_curation_brain_mass_row_basis_step30.csv decisions.
 ## Brain masses compiled from endocranial volumes were converted by the
 ## original sources at 1 g = 1 cm3 (see _COMMON_CALCULATIONS.md).
 ##

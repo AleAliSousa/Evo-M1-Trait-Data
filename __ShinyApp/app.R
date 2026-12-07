@@ -91,7 +91,7 @@ read_gh <- function(gh_rel, local, reader, required = TRUE) {
   res <- try_read(paste0(GH_BASE, gh_rel))
   if (!is.null(res)) return(res)
   # A local copy is only consulted for files whose canonical home IS ./data
-  # (evom1_traits_long.csv, source_manifest.csv). Copies of _keys/ and
+  # (source_manifest.csv). Copies of _keys/ and
   # __merging_*/ files were removed on purpose -- see build_data.R section 1:
   # a stale fallback showed old numbers with nothing on screen to say so.
   if (file.exists(local)) {
@@ -127,15 +127,15 @@ GH <- list(
 )
 SRC_DIR <- "__Public/comparative-data/"  # source tables (fetched on demand)
 
-# ---- Size consolidation: authoritative body/brain-mass merges ---------------
-# Body mass (since step 26) and brain mass (since step 28) are served from the data
-# points (__compiled/item_columns.csv); the app surfaces both from the compiled table. The raw per-table columns (Body_Mass.g in volumes, Brain_weight_g
-# in the trait table, ...) are SUPERSEDED — relabelled to the canonical variable
-# and kept only as a fallback for the few species a merge does not cover.
-# See _keys/variable_canonical.csv (action = supersede / superseded_by).
-canon <- tryCatch(
-  read_csv_gh("_keys/variable_canonical.csv",
-              file.path(data_dir, "variable_canonical.csv")),
+# ---- Decisions on record for pairs of labels (step 30) ----------------------
+# The compiled table serves every source column under its compiled label (the map, __compiled/item_columns.csv,
+# and fill-only derived traits, __compiled/derived_traits.csv), so nothing is relabelled here.
+# __compiled/label_decisions.csv holds the owner's decisions that two labels are separate traits (keep_separate)
+# or one structure under two names (structure_alias); the Trait reconciliation tab shows them next to a
+# candidate pair (structure_reconcile.R). It replaces _keys/variable_canonical.csv (retired in step 30).
+label_decisions <- tryCatch(
+  read_csv_gh("__compiled/label_decisions.csv",
+              file.path(data_dir, "label_decisions.csv")),
   error = function(e) NULL)
 
 # Species names: the name each species is served under. __compiled/species_names.csv,
@@ -360,8 +360,8 @@ clade_choices <- c("All", sort(unique(species_index$Order)))
 # ---- Variable organisation + glossary --------------------------------------
 # The `Dataset` column above says which MERGE a value came from — useful
 # provenance, but a poor way to find a trait: life-history measures sit in two
-# datasets, and "EvoM1 traits" is a single bucket holding gyrification, sleep,
-# torpor, interlaminar astrocytes and corticospinal fibre counts together.
+# datasets, and "EvoM1 traits" is a single bucket holding life-history, glia and
+# corticospinal-tract columns of a few papers together.
 # So organisation is driven by two authored keys instead:
 #   variable_definitions.csv  label -> domain, measure_class, Structure, Measure,
 #                             Unit, definition (built by
@@ -861,7 +861,7 @@ sr_first <- compiled[!duplicated(compiled$Variable), c("Variable", "Dataset")]
 sr_meta  <- sr_label_meta(sr_first$Variable, sr_first$Dataset, vardef)
 sr_rows  <- sr_structure_rows(compiled, sr_meta)
 bs_species_choices <- sr_species_choices(sr_rows)
-sr_cands <- tryCatch(sr_candidates(compiled, sr_meta, canon), error = function(e) {
+sr_cands <- tryCatch(sr_candidates(compiled, sr_meta, label_decisions), error = function(e) {
   message("Source-reconciliation candidates not built: ", conditionMessage(e))
   data.frame()
 })

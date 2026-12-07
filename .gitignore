@@ -24,3 +24,8 @@ __pycache__/
 
 # Large derived AHBA matrix lives in the OneDrive analysis data area.
 Hawrylycz_etal_2012/abagen_julich_v31/abagen_julich_v31_expression.csv
+
+# Retired in step 30 (7 December 2026): the measurements/metadata pilots. Their local, untracked databases and
+# outputs (ignored until then by the folders' own .gitignore files) stay ignored.
+/__measurements/
+/__metadata/

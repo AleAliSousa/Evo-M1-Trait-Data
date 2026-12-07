@@ -16,4 +16,5 @@ run(file.path(repo,"__compiled/build_compiled.R"))
 # The app reads the canonical merge through GH; do not recreate the removed
 # data/ copy, which build_data.R rejects as a stale duplicate.
 run(file.path(repo,"_keys/build_variable_definitions.R"))
-run(file.path(repo,"_keys/build_trait_authority.R"))
+# Step 30: _keys/trait_authority.csv is retired; the route check is _checks/check_label_datasets.R.
+run(file.path(repo,"_checks/check_label_datasets.R"))

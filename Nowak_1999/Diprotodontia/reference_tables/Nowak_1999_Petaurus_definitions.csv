@@ -1,0 +1,12 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+species_as_printed,"Species the statement is about, as printed in the account; empty for genus-level statements.",,,,info,,Nowak_1999_Petaurus,,"Genus PETAURUS account, pp. 139-140."
+scope,Whether the statement is made for one species or for the genus as a whole.,,,,info,,Nowak_1999_Petaurus,,"Genus PETAURUS account, pp. 139-140."
+variable,"The quantity the statement reports (HeadBodyLen_mm, AdultBodyMass_g, GlideDistance_m, PopulationDensity_n_per_ha, GestationLen_d, NippleReleaseAge_d, NestLeavingAge_d, MaxLongevity_yr_mo, etc.).",,,,info,,Nowak_1999_Petaurus,"NippleReleaseAge_d, PouchEmergenceAge_d and NestLeavingAge_d are the printed young-development ages; the account states no weaning age for P. breviceps (independent 'shortly thereafter').","Genus PETAURUS account, pp. 139-140."
+value_as_printed,"The figure exactly as printed, ranges with an en dash.",,,,info,,Nowak_1999_Petaurus,,"Genus PETAURUS account, pp. 139-140."
+value_low,Numeric lower bound of the printed figure (the value itself for point figures).,,,,secondary,,Nowak_1999_Petaurus,MaxLongevity_yr_mo is stored as decimal years (11 years 11 months = 11.9167).,"Genus PETAURUS account, pp. 139-140."
+value_high,Numeric upper bound of the printed figure.,,,,secondary,,Nowak_1999_Petaurus,,"Genus PETAURUS account, pp. 139-140."
+unit,Unit of the printed figure.,,,,info,,Nowak_1999_Petaurus,,"Genus PETAURUS account, pp. 139-140."
+qualifier,"Printed hedge or status on the figure: about, usually, up to, at least, slightly less than, fewer than, average, recorded maximum, captive, wild; empty when the figure is stated plainly.",,,,info,,Nowak_1999_Petaurus,,"Genus PETAURUS account, pp. 139-140."
+source_page,Printed book page the statement stands on.,,,,info,,Nowak_1999_Petaurus,,"Genus PETAURUS account, pp. 139-140."
+nowak_source,"The authority Nowak cites in the sentence the figure comes from; empty where he cites none. Nowak is a compilation, so this is the provenance of his statement, one step down.",,,,info,,Nowak_1999_Petaurus,,"Genus PETAURUS account, pp. 139-140."
+data_role,secondary for every row: Nowak 1999 is a secondary compilation throughout.,,,,info,,Nowak_1999_Petaurus,,"Genus PETAURUS account, pp. 139-140."

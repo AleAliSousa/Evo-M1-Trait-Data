@@ -1,0 +1,32 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+Bubalus bubalis	species	AdultBodyMass_kg	700–1,200	700	1200	kg	wild	1148		secondary
+Bubalus bubalis	species	AdultBodyMass_kg	about 250–550	250	550	kg	domestic breeds	1148	Popenoe 1981	secondary
+Bubalus bubalis	species	HeadBodyLen_mm	2,400–3,000	2400	3000	mm	wild	1148		secondary
+Bubalus bubalis	species	ShoulderHeight_mm	1,500–1,900	1500	1900	mm	wild	1148		secondary
+Bubalus bubalis	species	TailLen_mm	600–1,000	600	1000	mm	wild	1148		secondary
+Bubalus bubalis	species	HornSpread_max_mm	up to 2,000	NA	2000	mm	up to; along the outer edge	1149		secondary
+Bubalus depressicornis	species	HornLen_mm	183–373	183	373	mm		1149	Groves 1969b	secondary
+Bubalus mindorensis	species	AdultBodyMass_kg	220–300	220	300	kg		1149	Custodio, Lepiten, and Heaney 1996	secondary
+Bubalus mindorensis	species	HornLen_mm	about 355–510	355	510	mm	about	1149		secondary
+Bubalus mindorensis	species	ShoulderHeight_mm	1,000	1000	1000	mm		1149	Custodio, Lepiten, and Heaney 1996	secondary
+Bubalus mindorensis	species	TotalLen_mm	about 2,200	2200	2200	mm	about; total length as printed, not head-body	1149	Custodio, Lepiten, and Heaney 1996	secondary
+Bubalus quarlesi	species	HornLen_mm	146–99	NA	NA	mm	as printed (evident misprint; range runs high-to-low)	1149	Groves 1969b	secondary
+	subgenus	AdultBodyMass_kg	150–300	150	300	kg	subgenus Anoa	1149	Grzimek 1975	secondary
+	subgenus	HeadBodyLen_mm	about 1,600–1,720	1600	1720	mm	about; subgenus Anoa	1149		secondary
+	subgenus	ShoulderHeight_mm	690–1,060	690	1060	mm	subgenus Anoa	1149		secondary
+	subgenus	TailLen_mm	180–310	180	310	mm	subgenus Anoa	1149		secondary
+Bubalus bubalis	species	EstrousCycle_d	21	21	21	days	averages	1150	Grzimek 1975; Popenoe 1981	secondary
+Bubalus bubalis	species	EstrusDuration_h	about 24	24	24	hours	about	1150	Grzimek 1975; Popenoe 1981	secondary
+Bubalus bubalis	species	GestationLen_d	300–340	300	340	days		1150	Grzimek 1975; Popenoe 1981	secondary
+Bubalus bubalis	species	HomeRange_female_ha	170–1,000	170	1000	ha	clan (adult females and young)	1150	Tulloch 1978	secondary
+Bubalus bubalis	species	InterbirthInterval_yr	about 2	2	2	years	commonly about	1150	Grzimek 1975; Popenoe 1981	secondary
+Bubalus bubalis	species	LactationDuration_mo	6–9	6	9	months		1150	Grzimek 1975; Popenoe 1981	secondary
+Bubalus bubalis	species	LitterSize	single calf	1	1	offspring	normally	1150	Grzimek 1975; Popenoe 1981	secondary
+Bubalus bubalis	species	MaxLongevityCaptive_yr	29	29	29	years	as much as; in captivity	1150	Grzimek 1975; Popenoe 1981	secondary
+Bubalus bubalis	species	MaxLongevityWild_yr	25	25	25	years	as much as; in the wild	1150	Grzimek 1975; Popenoe 1981	secondary
+Bubalus bubalis	species	NeonateBodyMass_kg	35–40	35	40	kg		1150	Grzimek 1975; Popenoe 1981	secondary
+Bubalus bubalis	species	SexualMaturityAge_mo	about 18	18	18	months	about	1150	Grzimek 1975; Popenoe 1981	secondary
+Bubalus depressicornis	species	MaxLongevity_yr_mo	36 years and 1 month	36.0833333333333	36.0833333333333	years	captive	1150	Jones 1993	secondary
+Bubalus mindorensis	species	AgeAtMotherSeparation_yr	1.5–4.5	1.5	4.5	years		1150	Kuehn 1986	secondary
+	subgenus	GestationLen_d	275–315	275	315	days	subgenus Anoa	1150		secondary
+	subgenus	LitterSize	single	1	1	offspring	generally; subgenus Anoa	1150		secondary

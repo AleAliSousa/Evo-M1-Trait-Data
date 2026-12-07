@@ -172,11 +172,10 @@ name alone is not enough to assign a reference. Unresolved citations stay blank
 while their original source text is retained. Compilation references identify
 the reporting publication, which may itself cite earlier original studies.
 
-Brain-mass item links are read from the canonical
-`__merging_brain_mass/brain_mass_unfiltered.csv`, following the merge's eligible
-reports, primary-team preference, and the combined trait's `selected_measure`.
-This preserves the reference for the selected mass basis and excludes vetoed,
-ineligible and other-basis reports from that bibliography.
+Brain-mass item links are the compiled table's `Items` (since step 28 the data
+points of `__compiled/item_columns.csv`; the selection label copies the Items of
+the basis it selects, `__compiled/derived_traits.csv`). Points not served (point
+decisions, same data, other bases) do not enter that bibliography.
 
 ## Files
 

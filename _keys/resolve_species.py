@@ -1,7 +1,7 @@
 """_keys/resolve_species.py -- Python mirror of _keys/resolve_species.R (SPECIES_NAMING.md v1, sec. 3c).
 
-Identical contract to the R resolver so the Python-built merges (__merging_GLI, __merging_weights,
-__merging_endocranial_volume, __merging_cerebral_metabolic_rate) resolve exactly like the R ones:
+Identical contract to the R resolver so the Python-built merges (__merging_GLI, __merging_weights; formerly
+__merging_endocranial_volume and __merging_cerebral_metabolic_rate) resolve exactly like the R ones:
 
     from resolve_species import resolve_species, paper_folder_of_item
     r = resolve_species(printed, source_publication=<paper folder | list | None>)

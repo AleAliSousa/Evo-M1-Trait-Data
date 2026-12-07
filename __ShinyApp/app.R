@@ -128,9 +128,8 @@ GH <- list(
 SRC_DIR <- "__Public/comparative-data/"  # source tables (fetched on demand)
 
 # ---- Size consolidation: authoritative body/brain-mass merges ---------------
-# Body mass is served from the data points (__compiled/item_columns.csv, since
-# step 26) and brain mass from __merging_brain_mass; the app surfaces both from
-# the compiled table. The raw per-table columns (Body_Mass.g in volumes, Brain_weight_g
+# Body mass (since step 26) and brain mass (since step 28) are served from the data
+# points (__compiled/item_columns.csv); the app surfaces both from the compiled table. The raw per-table columns (Body_Mass.g in volumes, Brain_weight_g
 # in the trait table, ...) are SUPERSEDED — relabelled to the canonical variable
 # and kept only as a fallback for the few species a merge does not cover.
 # See _keys/variable_canonical.csv (action = supersede / superseded_by).

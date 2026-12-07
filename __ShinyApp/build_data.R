@@ -308,11 +308,7 @@ write.csv(manifest, file.path(out, "source_manifest.csv"),
           row.names = FALSE, fileEncoding = "UTF-8")
 message("manifest rows: ", nrow(manifest),
         " | with citation: ", sum(nzchar(manifest$citation)))
-# Rebuild the paired brain-size view after its source manifest is current.
-python <- Sys.which("python3")
-if (!nzchar(python)) stop("python3 is required to build the combined brain-size traits.")
-status <- system2(python, shQuote(file.path(repo, "__merging_brain_size", "build_brain_size.py")))
-if (status != 0L) stop("Combined brain-size build failed; no deployment should proceed.")
+# Combined brain size is a derived trait of the one route (__compiled/derived_traits.csv; step 28): no separate build.
 # Rebuild the one table both apps read (__compiled/compiled_long.csv.gz), last,
 # so it is built from the trait table and the merges as they now stand.
 status <- system2(file.path(R.home("bin"), "Rscript"),

@@ -82,7 +82,9 @@ DS <- c("Brain-structure volumes"="__merging_volumes","Cell counts"="__merging_c
         "EvoM1 traits"="____EvoM1_TraitTable (melted)","Body & ecology"="__merging_body_ecology",
         "Body"="__compiled/item_columns.csv",  # data points since step 26
         "Ecology"="__compiled/item_columns.csv",  # data points since step 19
-        "Brain mass"="__merging_brain_mass","Behaviour"="__compiled/item_columns.csv",  # data points since step 24
+        "Brain mass"="__compiled/item_columns.csv",  # data points since step 28
+        "Combined brain size"="__compiled/derived_traits.csv",  # a derived trait since step 28
+        "Behaviour"="__compiled/item_columns.csv",  # data points since step 24
        
         "Brain-part weights"="__compiled/item_columns.csv","Endocranial volume"="__compiled/item_columns.csv",  # data points since step 25
         "Cerebellar folding"="__compiled/item_columns.csv",  # data points since step 16

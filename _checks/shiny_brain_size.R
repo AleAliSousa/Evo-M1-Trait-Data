@@ -19,8 +19,10 @@ test_that("both combined traits are classified, plot-ready and paired", {
   expect_true(all(is.finite(m$Value_num) & m$Value_num > 0))
   expect_equal(m$Value_num, v$Value_num[match(m$Species, v$Species)] * 1.036, tolerance = 1e-8)
   expect_true(all(nzchar(m$Items)))
-  expect_true(all(grepl("unknown sample size", m$Source)))
-  expect_true(all(grepl("1.036", m$Source_details)))
+  # Combined brain size is a derived trait of the one route (step 28): Source lists the items; Source_details the
+  # counted reports after conversion, the volume label the same reports divided by 1.036
+  expect_true(all(grepl("^mean of [0-9]+ reports? after conversion; ", m$Source_details)))
+  expect_true(all(grepl(" x1/1.036: ", v$Source_details)))
   expect_true("Brain mass (measured or estimated from volume) (g)" %in% app$numeric_labels)
 })
 

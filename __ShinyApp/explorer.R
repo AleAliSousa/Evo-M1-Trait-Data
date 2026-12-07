@@ -38,26 +38,6 @@ measurement_reference_columns <- function(data, catalogue) {
   data
 }
 
-# Match the brain-mass merge's team means and primary-team preference. The
-# combined measurement inherits the selected basis, never another basis's items.
-brain_mass_items <- function(merged, reports) {
-  reports <- reports[tolower(as.character(reports$pool_eligible)) == "true" &
-                       is.finite(reports$Value_g), , drop = FALSE]
-  key <- function(sp, measure) paste(sp, measure, sep = "\r")
-  groups <- split(reports, key(reports$Species, reports$measure_emitted))
-  items <- vapply(groups, function(d) {
-    primary_teams <- unique(d$Team[d$role == "primary"])
-    if (length(primary_teams)) d <- d[d$Team %in% primary_teams, , drop = FALSE]
-    paste(sort(unique(d$Source)), collapse = "; ")
-  }, character(1))
-  measure <- merged$Measure
-  selected <- !is.na(merged$selected_measure) & nzchar(merged$selected_measure)
-  measure[selected] <- merged$selected_measure[selected]
-  out <- unname(items[key(merged$Species, measure)])
-  out[is.na(out)] <- ""
-  out
-}
-
 # Add provenance only after model fitting. Use exactly the finite records that
 # supply each species median; retain X, Y and control references independently.
 # Contributor/team matches are discovery hints, not evidence for a citation.

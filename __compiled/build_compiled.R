@@ -10,12 +10,13 @@
 # instead of the per-folder merge outputs.
 #
 # INPUT   the merge outputs listed in _keys/app_feeds.csv (rows with
-#         evo_m1_app = TRUE), __merging_brain_mass/brain_mass_unfiltered.csv,
+#         evo_m1_app = TRUE),
 #         and the keys the loader uses: _keys/variable_canonical.csv,
 #         species_display_aliases.csv, species_pooling.csv,
 #         population_status.csv, variable_definitions.csv.
 #         Sources mapped in __compiled/item_columns.csv are read as data points by
-#         __compiled/datapoints.R (the one route; no merge folder) and served from them.
+#         __compiled/datapoints.R (the one route; no merge folder) and served from them; derived
+#         traits from __compiled/derived_traits.csv, route hemispheres from __compiled/laterality_known.csv.
 #         Species names: _keys/ncbi_name_reports.csv (one name per NCBI taxon),
 #         _keys/specimen_crosswalk/taxon_concept_registry.csv.
 # OUTPUT  __compiled/compiled_long.csv.gz  (gzip: the plain CSV is over 45 MB)
@@ -77,9 +78,6 @@ read_csv_gh <- function(gh_rel, local = NULL) {
   tryCatch(read.csv(f, stringsAsFactors = FALSE, check.names = FALSE),
            error = function(e) stop(what, " cannot be read: ", conditionMessage(e), call. = FALSE))
 }
-# brain_mass_items(), used by the Brain mass loader, stays in __ShinyApp/explorer.R
-# (a check calls it there); it is sourced, not copied.
-source(file.path(repo, "__ShinyApp", "explorer.R"), local = TRUE)
 
 # ---- the one route (__compiled/datapoints.R) --------------------------------
 # Traits whose sources are mapped in __compiled/item_columns.csv are built from data points under
@@ -109,8 +107,6 @@ GH <- list(
   volumes    = feed_path("volumes"),
   cellcounts = feed_path("cellcounts"),
   traits     = feed_path("traits"),
-  brain_mass = feed_path("brain_mass"),
-  brain_size = feed_path("brain_size"),
   # read-time wild/domestic pooling keys (no merge reads them; see _keys/README_species_pooling.md)
   pooling    = "_keys/species_pooling.csv",
   population = "_keys/population_status.csv"
@@ -361,7 +357,11 @@ hemisphere_basis <- function(out) {
     suf <- trimws(strsplit(hemi_key$one_side_suffixes[i], ";", fixed = TRUE)[[1]]); suf <- suf[nzchar(suf)]
     one <- if (length(suf)) rows & grepl(paste0("_(", paste(suf, collapse = "|"), ")_[^_]+$"), out$Variable_raw) else rep(FALSE, nrow(out))
     res[one] <- HEMI_ONE
-    fl <- read_csv_gh(hemi_key$flags_file[i])
+    # a route dataset (step 28): the key names the route's register; the flags come from the served data points
+    if (identical(hemi_key$flags_file[i], DP_LATERALITY) && !file.exists(file.path(repo, DP_LATERALITY)))
+      stop("_keys/hemisphere_basis.csv row ", i, " names ", DP_LATERALITY, ", which does not exist.", call. = FALSE)
+    fl <- if (identical(hemi_key$flags_file[i], DP_LATERALITY)) dp_hemisphere_flags(dp_all, ds, dp_derived_points) else
+      read_csv_gh(hemi_key$flags_file[i])
     if (!all(c("Species", "Variable", "flag", "detail") %in% names(fl)))
       stop(hemi_key$flags_file[i], " must have columns: Species, Variable, flag, detail.", call. = FALSE)
     fl <- fl[fl$flag %in% names(HEMI_FLAG), , drop = FALSE]
@@ -413,43 +413,6 @@ load_compiled <- function() {
       Variable_raw = d$Variable, Unit = NA_character_, Unit_raw = NA_character_,
       stringsAsFactors = FALSE)
   }
-  # A merge long file has Measure/Units/Value/n_sources/Teams (no Variable/Source).
-  std_merge <- function(gh_rel, local, dataset) {
-    d <- read_csv_gh(gh_rel, local)
-    # Unresolved mixed-basis records belong in the review table, including when
-    # an older merge is loaded. No species has an approved ambiguous fallback.
-    if (dataset == "Brain mass") {
-      d <- d[d$Measure != "Brain_Mass_mass_or_volume", , drop = FALSE]
-      d$Measure[d$Measure == "Brain_Mass_from_volume_or_ecv"] <- "Brain_Mass_estimated_from_volume"
-      reports <- read_csv_gh("__merging_brain_mass/brain_mass_unfiltered.csv",
-                             file.path(data_dir, "brain_mass_unfiltered.csv"))
-      d$items <- brain_mass_items(d, reports)
-    }
-    lab <- paste0(d$Measure, " (", d$Units, ")")
-    provenance <- paste0("EvoM1 ", tolower(d$Measure), " merge (", d$n_sources, " sources)")
-    if (dataset == "Combined brain size") {
-      provenance <- paste0("Pooled brain size; ", d$n_sources, " contributing reports; ",
-                           d$n_teams, " source teams; ", d$reports_with_unknown_n,
-                           " reports with unknown sample size")
-      d$measurement_method <- paste(d$measurement_method, d$weighting, d$conversion, sep = "; ")
-    }
-    if (dataset == "Brain mass" && all(c("selected_measure", "measurement_method") %in% names(d))) {
-      selected <- d$Measure == "Brain mass (measured or estimated from volume)"
-      provenance[selected] <- paste0("Selected ", d$measurement_method[selected],
-                                    "; ", d$selected_measure[selected],
-                                    " (", d$n_sources[selected], " source reports)")
-    }
-    data.frame(
-      Species = d$Species, Dataset = dataset, Variable = lab,
-      Value = as.character(d$Value), Value_num = suppressWarnings(as.numeric(d$Value)),
-      Source = provenance,
-      Items = field(d, "items"),
-      Source_details = if ("measurement_method" %in% names(d)) field(d, "measurement_method") else field(d, "roles"),
-      Teams = as.character(d$Teams),
-      N_sources = suppressWarnings(as.integer(d$n_sources)),
-      Variable_raw = lab, Unit = d$Units, Unit_raw = d$Units,
-      stringsAsFactors = FALSE)
-  }
 
   base <- bind_compiled(
     std(GH$volumes,    file.path(data_dir, "volumes_long.csv"),
@@ -460,14 +423,9 @@ load_compiled <- function() {
         "EvoM1 traits", "Source")
   )
   merges <- bind_compiled(
-    # Brain mass is emitted as PARALLEL variables, one per measurement basis
-    # (measured, excluding olfactory bulbs, or explicitly derived estimates);
-    # unresolved mixed-basis records are held for review. Endocranial volume
-    # is served from data points (step 25). The explicit combined view below
-    # additionally uses ECV as a proxy under the AnimalTraits density convention.
-    std_merge(GH$brain_mass, file.path(data_dir, "brain_mass_long.csv"),   "Brain mass"),
-    std_merge(GH$brain_size, file.path(data_dir, "brain_size_long.csv"), "Combined brain size"),
-    # the one route: species values from the data points (__compiled/datapoints.R)
+    # the one route: species values from the data points (__compiled/datapoints.R); Brain mass since step 28
+    # (one label per measurement basis; the selection label and Combined brain size are derived traits,
+    # added below from __compiled/derived_traits.csv)
     dp_species_values(dp_all)
   )
 
@@ -480,6 +438,20 @@ load_compiled <- function() {
   merges$Species_feed <- alias_only(merges$Species)
   base$Species   <- unalias(base$Species)
   merges$Species <- unalias(merges$Species)
+  # Derived traits (__compiled/derived_traits.csv; step 28): a selection (rule first) or a pooled trait (rule
+  # mean) over member traits, from the route's species values and data points (a feed member, the fallback:
+  # its rows), after the names are unified. A member-only label is not served on its own. No key rows: no change.
+  dp_der <- dp_read_derived(repo)
+  if (nrow(dp_der)) {
+    dv <- dp_derived_values(merges[merges$Dataset %in% unique(dp_all$dataset), , drop = FALSE], dp_all, dp_der, feed = base)
+    dp_derived_points <<- attr(dv, "points"); dp_derived_names <<- attr(dv, "species_names"); mo <- attr(dv, "member_only")
+    gone <- merges$Variable %in% mo & merges$Dataset %in% unique(dp_all$dataset)
+    message("derived traits: ", nrow(dv), " row(s) of ", length(unique(dv$Variable)), " label(s); ", sum(gone),
+            " member-only row(s) not served on their own")
+    merges <- merges[!gone, , drop = FALSE]
+    dv$Species_feed <- dv$Species
+    merges <- bind_compiled(merges, dv[names(merges)])
+  }
 
   # Supersede raw columns with authoritative compiled labels (compiled-first +
   # fallback). Coverage is checked across the compiled output already loaded
@@ -828,7 +800,7 @@ action[hom & cand %in% SL_NAMES] <- "not joined: sensu lato concept (taxon_conce
 ali <- cand %in% names(alias_map); ncb <- cand %in% names(ncbi_map)
 action[ali] <- paste0("served as ", unalias(cand[ali]), " (alias)")
 action[ncb] <- paste0("served as ", unalias(cand[ncb]), " (NCBI current name)")
-ds_of <- tapply(c(names_in$Dataset, dp_all$dataset), c(names_in$Species, dp_species_in),
+ds_of <- tapply(c(names_in$Dataset, dp_all$dataset, dp_derived_names$Dataset), c(names_in$Species, dp_species_in, dp_derived_names$Species),
                 function(v) paste(sort(unique(v), method = "radix"), collapse = "; "))
 nreg <- data.frame(name = cand, ncbi_class = cls, ncbi_taxid = ifelse(is.na(r1$tax_id), "", r1$tax_id),
                    ncbi_rank = ifelse(is.na(r1$rank), "", r1$rank), ncbi_current_name = ifelse(is.na(r1$current_name), "", r1$current_name),

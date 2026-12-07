@@ -102,14 +102,16 @@ Body_mass_Dunn2018 (g),__compiled/item_columns.csv,auto_single_producer,active,1
 Body_mass_Galan2019 (g),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
 Body_mass_Zimmermann2017 (g),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
 Body_temperature (C),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
-Brain mass (measured or estimated from volume) (g),__merging_brain_mass,auto_single_producer,active,1,__merging_brain_mass,,
+Brain mass (all usable sources) (g),__compiled/derived_traits.csv,auto_single_producer,active,1,__compiled/derived_traits.csv,,"step 28: Combined brain size, a derived trait of the one route"
+Brain mass (measured or estimated from volume) (g),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
+Brain volume (all usable sources) (mL),__compiled/derived_traits.csv,auto_single_producer,active,1,__compiled/derived_traits.csv,,"step 28: Combined brain size, a derived trait of the one route"
 Brain_blood_flow_total (mL/s),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
-Brain_Mass_estimated_from_brain_volume (g),__merging_brain_mass,auto_single_producer,active,1,__merging_brain_mass,,
-Brain_Mass_estimated_from_endocranial_volume (g),__merging_brain_mass,auto_single_producer,active,1,__merging_brain_mass,,
-Brain_Mass_estimated_from_volume (g),__merging_brain_mass,auto_single_producer,active,1,__merging_brain_mass,,
-Brain_Mass_excl_olfactory_bulb (g),__merging_brain_mass,adopted_from_variable_canonical,active,2,__merging_brain_mass; __merging_cell_counts_isotropic_fractionator,__merging_cell_counts_isotropic_fractionator,authority already declared by superseded_by; adopted unchanged
-Brain_Mass_measured (g),__merging_brain_mass,adopted_from_variable_canonical,active,3,____EvoM1_TraitTable (melted); __merging_brain_mass; __merging_volumes,____EvoM1_TraitTable (melted); __merging_volumes,authority already declared by superseded_by; adopted unchanged
-Brain_size_sum_of_structures (g),__merging_brain_mass,auto_single_producer,active,1,__merging_brain_mass,,
+Brain_Mass_estimated_from_brain_volume (g),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
+Brain_Mass_estimated_from_endocranial_volume (g),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
+Brain_Mass_estimated_from_volume (g),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
+Brain_Mass_excl_olfactory_bulb (g),__compiled/item_columns.csv,adopted_from_variable_canonical,active,2,__compiled/item_columns.csv; __merging_cell_counts_isotropic_fractionator,__merging_cell_counts_isotropic_fractionator,authority already declared by superseded_by; adopted unchanged
+Brain_Mass_measured (g),__compiled/item_columns.csv,adopted_from_variable_canonical,active,3,____EvoM1_TraitTable (melted); __compiled/item_columns.csv; __merging_volumes,____EvoM1_TraitTable (melted); __merging_volumes,authority already declared by superseded_by; adopted unchanged
+Brain_size_sum_of_structures (g),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
 Brain_volume_Dunn2018 (mm3),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
 Breeding_season.d (d),__compiled/item_columns.csv,auto_single_producer,active,1,__compiled/item_columns.csv,,
 Bulbus_olfactorius_accessorius_Vol.mm3,__merging_volumes,auto_single_producer,active,1,__merging_volumes,,

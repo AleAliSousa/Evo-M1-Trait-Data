@@ -87,21 +87,11 @@ test_that("NCBI gaps continue to other authorities and disambiguate full species
   expect_match(fallback, "GBIF")
   # "not specified" was a Body row whose species column held a note; since step 26 the route reads the table's species
   # column, so the label is no longer in the compiled table.
-  expect_equal(unname(full_order["Neocortex"]), "Unknown")
+  # "Neocortex" was a Brain mass label (Kruska & Roehrs 1974 Table 2 printed structure names where the species
+  # goes); since step 28 those values are filed under Sus scrofa (Brain mass track), so it is no label at all.
+  expect_false("Neocortex" %in% names(full_order))
   expect_false("not specified" %in% app$species_index$Species)
   expect_false(any(c("Acanthaster planci", "Neocortex") %in% app$species_index$Species))
-})
-
-test_that("brain-mass references follow eligible reports, selected basis and primary teams", {
-  reports <- data.frame(Species = "Test one", measure_emitted = c("mass", "mass", "volume", "mass"),
-    Value_g = 1:4, pool_eligible = c(TRUE, TRUE, TRUE, FALSE),
-    Team = c("A", "B", "C", "A"), role = c("primary", "secondary", "primary", "primary"),
-    Source = c("measured.tsv", "relay.tsv", "estimated.tsv", "juvenile.tsv"))
-  merged <- data.frame(Species = c("Test one", "Test one", "Test one"),
-    Measure = c("combined", "volume", "absent"), selected_measure = c("mass", "", ""))
-  expect_equal(app$brain_mass_items(merged, reports), c("measured.tsv", "estimated.tsv", ""))
-  reports$role <- "secondary"
-  expect_equal(app$brain_mass_items(merged, reports)[1], "measured.tsv; relay.tsv")
 })
 
 test_that("regression bibliography stays attached to its measurement and finite records", {

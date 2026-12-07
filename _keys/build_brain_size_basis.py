@@ -822,7 +822,10 @@ with open(os.path.join(HERE, "variable_catalog.csv"), newline="", encoding="utf-
             cat_def[k] = r["Definition"]
             cat_role[k] = r["role"]
 
-# ---- how much each column contributes to the brain-mass merge --------------
+# ---- how much each column contributed to the brain-mass merge --------------
+# The merge was retired in step 28 (__merging_brain_mass removed; Brain mass is served from the data points
+# of __compiled/item_columns.csv). Without its file, in_brain_mass_merge / merge_rows / merge_species are
+# carried over from this key as the merge last wrote them (frozen at step 28).
 contrib = defaultdict(lambda: [0, set()])
 bmu_path = os.path.join(REPO, "__merging_brain_mass", "brain_mass_unfiltered.csv")
 BRAIN_RX = re.compile(r"brain.{0,3}(mass|weight|wt)", re.I)
@@ -849,8 +852,8 @@ def pick_column(headers):
 # Tables whose whole-brain-mass column pick_column() cannot see because the
 # header carries no mass/weight token the BRAIN_RX scan recognises
 # (HerculanoHouzel et al. 2020 Table 1 abbreviates it to "MBRAIN, g"). Mirrors
-# COLUMN_OVERRIDE in __merging_brain_mass/build_brain_mass_merge.py and
-# brain_mass_compiled.R; keep the three in step.
+# COLUMN_OVERRIDE of the brain-mass merge (retired in step 28; the route's map names the column,
+# __compiled/item_columns.csv).
 COLUMN_OVERRIDE = {"10.1002%2Fcne.24985_TABLE1.tsv": "MBRAIN, g"}
 
 file_col = {}
@@ -880,6 +883,10 @@ def folder_of(author, year, col):
     return hits[0] if hits else ""
 
 
+frozen = {}
+if not os.path.exists(bmu_path):
+    with open(os.path.join(HERE, "brain_size_basis.csv"), newline="", encoding="utf-8") as fh:
+        frozen = {(r["paper"], r["column"]): r for r in csv.DictReader(fh)}
 if os.path.exists(bmu_path):
     with open(bmu_path, newline="", encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
@@ -901,6 +908,9 @@ for (paper, col), v in sorted(ASSIGN.items()):
     (quantity, basis, state, ob, men, csf, grp, is_size, ev, dsrc) = v
     quoted = FOLDER_QUOTES.get((paper, col)) or cat_def.get((paper, col), "")
     n, sps = contrib.get((paper, col), (0, set()))
+    if frozen:   # step 28: the merge's last counts
+        fr = frozen.get((paper, col), {})
+        n, sps = int(fr.get("merge_rows") or 0), range(int(fr.get("merge_species") or 0))
     out.append(dict(paper=paper, column=col, quantity=quantity, basis=basis, state=state,
                     includes_olfactory_bulb=ob, includes_meninges=men,
                     includes_ventricles_csf=csf, poolable_group=grp,
@@ -928,8 +938,11 @@ for g in sorted(grp_n):
     print(f"  {g:26s} {grp_n[g][0]:2d} columns, {grp_n[g][1]:5d} rows in the brain-mass merge",
           file=sys.stderr)
 attributed = sum(r["merge_rows"] for r in out)
-n_bmu = sum(1 for _ in csv.DictReader(open(bmu_path, newline="", encoding="utf-8")))
-print(f"  attributed {attributed} of {n_bmu} brain-mass merge rows", file=sys.stderr)
+if os.path.exists(bmu_path):
+    n_bmu = sum(1 for _ in csv.DictReader(open(bmu_path, newline="", encoding="utf-8")))
+    print(f"  attributed {attributed} of {n_bmu} brain-mass merge rows", file=sys.stderr)
+else:
+    print(f"  merge retired (step 28): {attributed} merge rows as last written, carried over", file=sys.stderr)
 missing = [r for r in out if r["in_brain_mass_merge"] == "TRUE" and not r["definition_quoted"]]
 print(f"  merge contributors with no quoted definition: {len(missing)}"
       f" {[r['paper'] for r in missing]}", file=sys.stderr)

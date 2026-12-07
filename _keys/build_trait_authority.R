@@ -76,7 +76,8 @@ DS <- c(
   "Body"                     = "__compiled/item_columns.csv",  # data points since step 26
   "Ecology"                  = "__compiled/item_columns.csv",
   "Life history"             = "__compiled/item_columns.csv",  # data points since step 27
-  "Brain mass"               = "__merging_brain_mass",
+  "Brain mass"               = "__compiled/item_columns.csv",  # data points since step 28
+  "Combined brain size"      = "__compiled/derived_traits.csv",  # a derived trait since step 28
   "Behaviour"                = "__compiled/item_columns.csv",  # data points since step 24
   "Brain-part weights"       = "__compiled/item_columns.csv",
   "Endocranial volume"       = "__compiled/item_columns.csv",  # data points since step 25

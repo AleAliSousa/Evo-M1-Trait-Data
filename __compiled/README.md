@@ -13,6 +13,9 @@ the one exception; see its README).
 | `point_decisions.csv` | Written by hand: decisions about single data points (role, cited work, not served), each with its reason, evidence, who decided and when. |
 | `trait_definitions.csv` | Definitions of traits the one route serves whose definitions lived in a merge folder (picked up by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
 | `supplementary_label_definitions.csv` | Definitions of the pooled labels of Additional published datasets (moved from `__merging_supplementary/` in step 27; found by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
+| `laterality_known.csv` | Written by hand (step 28): the route's hemisphere register: source columns a source printed as 2 x one hemisphere (`doubling` by_source; `none` for an exception), keyed by item, value column, trait and printed species; a dataset whose `_keys/hemisphere_basis.csv` row names this file takes its `Hemispheres` marks from the served data points. |
+| `derived_traits.csv` | Written by hand (step 28): traits computed from other traits: a selection (rule `first`, e.g. Brain mass (measured or estimated from volume)) or a pooled trait (rule `mean`, Combined brain size: the plain mean of the members' counted reports, each times its factor; one work counts once). No new data points. |
+| `brain_size_definitions.csv`, `brain_mass_estimates_definitions.csv` | Definitions of the Combined brain size and Brain mass estimate labels (moved from `__merging_brain_size/` and `__merging_brain_mass/reference_tables/` in step 28; found by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
 | `derived_constants.csv` | Written by hand: the constants of values the project computes from printed numbers (fossil brain glucose, step 25), each with its kind (printed, fitted, derived, assumed), inputs and method; `_checks/check_fossil_bgu_constants.R` recomputes them. |
 | `datapoints.csv.gz` | Written by every build: every data point of the one route, as printed, with its species, trait, source row and status. The provenance table. |
 | `subspecies_register.csv` | Written by every build: each subspecies filed under a species, with counts, and the three-word labels that are not filed. |
@@ -52,11 +55,11 @@ quoted, so an empty string stays distinct from missing. Rows are ordered by `Spe
 The feeds listed in `_keys/app_feeds.csv` (rows with `evo_m1_app = TRUE`): that list is now the
 builder's input list. To add, move or drop a merge output, edit its row there and, for a new kind
 of table, add its loader in `build_compiled.R`. A feed the builder loads that has no row, or whose
-file is missing or unreadable, stops the build and names the feed. The builder also reads
-`__merging_brain_mass/brain_mass_unfiltered.csv`, seven keys (`variable_canonical.csv`,
-`species_display_aliases.csv`, `species_pooling.csv`, `population_status.csv`,
-`variable_definitions.csv`, `label_precedence.csv`, `hemisphere_basis.csv`) and the flags files the
-last one lists, and sources `__ShinyApp/explorer.R` for `brain_mass_items()`.
+file is missing or unreadable, stops the build and names the feed. The builder also reads seven
+keys (`variable_canonical.csv`, `species_display_aliases.csv`, `species_pooling.csv`,
+`population_status.csv`, `variable_definitions.csv`, `label_precedence.csv`, `hemisphere_basis.csv`)
+and the flags files the last one lists (for a dataset on the route, `__compiled/laterality_known.csv`),
+and `__compiled/derived_traits.csv`.
 
 ## The one route: data points (since step 16, 25 November 2026)
 
@@ -154,9 +157,12 @@ Sarko et al. 2011, Smaers et al. 2017, Turner et al. 2016, Van Essen & Drury 199
 glucose (estimates the project computes from Seymour et al. 2017, Boyer & Harrington 2018, Kochiyama et al. 2018 and
 Heiss et al. 2004; species means, the specimens kept as data points; owner, 4 December 2026) and sensory performance
 (the Heffner laboratory's papers, Koay et al. 1998, Veilleux & Kirk 2014, van Haarlem et al. 2026) in step 25
-(`__merging_endocranial_volume/` keeps `endocranial_volume_unfiltered.csv` for Combined brain size until step 28);
+(`__merging_endocranial_volume/` kept `endocranial_volume_unfiltered.csv` for Combined brain size until step 28);
 body mass and basal metabolic rate (dataset Body; `__merging_body/` removed) in step 26, with the first rows of
-`_keys/source_relationships.csv` (`route_step` 26: the Stephan series' body weights).
+`_keys/source_relationships.csv` (`route_step` 26: the Stephan series' body weights); brain mass (dataset Brain mass,
+one label per measurement basis; `__merging_brain_mass/` removed), the selection label and Combined brain size as
+derived traits (`derived_traits.csv`; `__merging_brain_size/` and `__merging_endocranial_volume/` removed) and the
+route's hemisphere register (`laterality_known.csv`) in step 28.
 A value the project
 computes from printed values (Sherwood's supragranular and infragranular means; Kverkova's part masses,
 brain mass times the printed volume fraction; milligrams printed, grams served) is marked `derived`

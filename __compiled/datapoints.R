@@ -70,6 +70,12 @@
 #                     numbers from other reports, every report's value is listed, "a; b", and
 #                     Source_details says "the reports differ" (owner, 3 December 2026).
 #        not served   point decisions with serve = no (reason and evidence in the file)
+#        hemispheres  (step 28) __compiled/laterality_known.csv names the source columns a source printed as 2 x one
+#                     hemisphere (doubling by_source; none = an exception); the points carry it in `doubling`, and a
+#                     dataset whose _keys/hemisphere_basis.csv row names the register takes its flags from them
+#        derived traits  (step 28) __compiled/derived_traits.csv: a selection (rule first: per species the first
+#                     member with a value) or a pooled trait (rule mean: the plain mean of the members' counted
+#                     reports, each times its factor; one work counts once, rules R1 and R2); no new data points
 #      A report's value is the mean over its source rows of the row means (the hemispheres of one
 #      specimen row are averaged first).
 #   The rows returned carry the table's columns; build_compiled.R treats them like any other
@@ -604,11 +610,12 @@ dp_points <- function(repo, rename = identity) {
   p$point_id <- ifelse(nzchar(p$hemisphere), paste(p$point_id, p$hemisphere, sep = " # "), p$point_id)
   if (anyDuplicated(p$point_id)) stop("duplicate data point id: ", p$point_id[anyDuplicated(p$point_id)], call. = FALSE)
   p$status <- "served"; p$report <- ""; p$same_as <- ""
+  p <- dp_laterality(p, dp_read_laterality(repo))   # hemispheres (step 28): `doubling`, only with register rows
   p <- dp_rules(p, dp_read_decisions(repo), dp_read_relationships(repo))
   p[, c("point_id", "item", "source_publication", "team", "dataset", "source_row", "value_col", "trait", "unit",
         "species_printed", "species_named", "species_resolved", "species", "species_basis", "species_accepted", "value_printed", "value",
         "value_type", "n", "specimen", "hemisphere", "role", "cites", "derived", "status", "report", "same_as",
-        if (any(nzchar(p$cell))) "cell")]
+        if (any(nzchar(p$cell))) "cell", if ("doubling" %in% names(p)) "doubling")]
 }
 
 ## One row per species and trait, in the table's columns: the mean of the reports (numbers); for text,
@@ -696,6 +703,350 @@ dp_species_values <- function(p) {
                                             "; set aside by source_relationships.csv: ", note[m[!is.na(m)]])
   }
   out[order(out$Species, out$Variable, method = "radix"), ]
+}
+
+# ---- step 28: hemispheres on the route; derived traits (selection and pooled) ------------------------------
+## Hemispheres (survey F11; _keys/README_hemisphere_basis.md, owner rule of 23 November 2026). The route's laterality
+## register, __compiled/laterality_known.csv, names the source columns whose values the source printed as 2 x one
+## hemisphere, as each merge's laterality_known.csv did: one row per item and value column (trait and printed species
+## are optional limits); doubling "by_source" marks the points, "none" takes the mark off (an exception, e.g. a species
+## the source measured on both sides). Rows act in file order, a later row over an earlier one; a row that matches no
+## data point stops the build. The points carry the mark in the column `doubling` of datapoints.csv.gz (written only
+## when the register has rows). A dataset whose row in _keys/hemisphere_basis.csv names this file as its flags file
+## takes its flags from its served points (dp_hemisphere_flags). Absent or empty register: no effect.
+DP_LATERALITY <- "__compiled/laterality_known.csv"
+dp_read_laterality <- function(repo) {
+  f <- file.path(repo, DP_LATERALITY)
+  if (!file.exists(f)) return(data.frame())
+  d <- read.csv(f, colClasses = "character", check.names = FALSE, na.strings = character(0), encoding = "UTF-8")
+  need <- c("item", "value_col", "trait", "species_printed", "doubling", "note", "evidence")
+  miss <- setdiff(need, names(d))
+  if (length(miss)) stop(DP_LATERALITY, " lacks column(s): ", paste(miss, collapse = ", "), call. = FALSE)
+  bad <- !d$doubling %in% c("by_source", "none")
+  if (any(bad)) stop(DP_LATERALITY, ": doubling must be by_source or none: ", paste(unique(d$doubling[bad]), collapse = ", "), call. = FALSE)
+  d
+}
+dp_laterality <- function(p, lat) {
+  if (!nrow(lat)) return(p)
+  dbl <- rep("", nrow(p))
+  for (i in seq_len(nrow(lat))) {
+    x <- lat[i, ]
+    sel <- p$item == x$item & p$value_col == x$value_col
+    if (nzchar(x$trait)) sel <- sel & p$trait == x$trait
+    if (nzchar(x$species_printed)) sel <- sel & p$species_printed == x$species_printed
+    if (!any(sel)) stop(DP_LATERALITY, " row ", i + 1L, " (", x$item, ", ", x$value_col,
+                        if (nzchar(x$trait)) paste0(", ", x$trait) else "",
+                        if (nzchar(x$species_printed)) paste0(", ", x$species_printed) else "",
+                        ") matches no data point", call. = FALSE)
+    dbl[sel] <- if (x$doubling == "by_source") "by_source" else ""
+  }
+  p$doubling <- dbl
+  p
+}
+## The hemisphere flags of one dataset, from its served points and the points its derived rows rest on: a value
+## whose reports are all marked gets "published value is 2x one hemisphere ..."; one where some are, "a contributing
+## source publishes ..." (build_compiled.R reads these first words, as it does in the merges' flags files).
+dp_hemisphere_flags <- function(p, dataset, dpts = NULL) {
+  none <- data.frame(Species = character(0), Variable = character(0), flag = character(0), detail = character(0),
+                     stringsAsFactors = FALSE)
+  if (!"doubling" %in% names(p)) return(none)
+  s <- p[p$status == "served" & p$dataset == dataset, , drop = FALSE]
+  cells <- data.frame(Species = s$species, Variable = s$trait, rep = s$report, point_id = s$point_id, stringsAsFactors = FALSE)
+  if (!is.null(dpts) && nrow(dpts)) cells <- rbind(cells, dpts[dpts$Dataset == dataset, c("Species", "Variable", "rep", "point_id")])
+  if (!nrow(cells)) return(none)
+  ix <- match(cells$point_id, p$point_id)
+  d <- !is.na(ix) & p$doubling[ix] %in% "by_source"   # a feed report has no point: not marked
+  key <- paste(cells$Species, cells$Variable, sep = "\r")
+  hit <- unique(key[d])
+  if (!length(hit)) return(none)
+  do.call(rbind, lapply(hit, function(k) {
+    j <- which(key == k); all_d <- tapply(d[j], cells$rep[j], all); any_d <- tapply(d[j], cells$rep[j], any)
+    jj <- j[d[j]]
+    what <- paste(unique(sprintf("%s, column '%s'", p$item[ix[jj]], p$value_col[ix[jj]])), collapse = "; ")
+    detail <- if (all(all_d))
+      sprintf("published value is 2x one hemisphere, doubled by the source (not by this project): %s -- see %s", what, DP_LATERALITY)
+    else
+      sprintf("a contributing source publishes 2x one hemisphere (doubled by that source, not by this project): %s; %d of %d reports -- see %s",
+              what, sum(any_d), length(any_d), DP_LATERALITY)
+    data.frame(Species = cells$Species[j[1]], Variable = cells$Variable[j[1]], flag = "published_bilateral_estimate",
+               detail = detail, stringsAsFactors = FALSE)
+  }))
+}
+
+## Derived traits (survey F3 and F12; step 28): __compiled/derived_traits.csv, one row per derived label and member
+## (columns label, dataset, unit, rule, rank, member, factor, method, note, evidence; optional member_dataset,
+## member_only, same_work, species_exclude). A member is a trait label of the data points or an earlier derived label.
+##   rule "first" (a selection, F3): per species the value of the first member, by rank, that has one; the row copies
+##       that member's Value, Source, Items, Teams and N_sources; Source_details starts with the member's method.
+##   rule "mean" (a pooled trait, F12): the plain mean over the members' counted reports; a report's value is the
+##       member's within-report value (the mean over its source rows of the row means) times the member's factor
+##       ("a" or "a/b": value * a / b). Only served points enter, so each member keeps its own outcome of the rules.
+##       Inside the derived label only, one work counts once:
+##         R1 a report made of relays of a work W (no primary point; cites W) where W has its own report in another
+##            member of the same scope for the species is not counted (W's report counts): "same data" when one of its
+##            values (mean or a row mean) equals one of W's within 0.5 %, before the factors or after their ratio; else
+##            "differs from cited source" (relay_differs "drop", default; "count": a differing relay keeps its member
+##            outcome and is counted, R2 aside). Where W has no own report there but its points are relays in another member (W a middle
+##            link, the chain rule of step 27), the report they form stands for W ("(via W)");
+##         R2 reports of one work in several members (the work: source_publication of primary/both points, cites of
+##            relay points, a cited item read as its publication): same_work "first" (default): the member where the work
+##            has its own report counts, else the member of the lowest rank; "mean": one report, the mean of their
+##            converted values; "both": each counts.
+##       A derived member gives its counted reports (a single derived member: Value = its value * a / b). A member
+##       whose member_dataset is not a route dataset is a feed (fallback): each served row of that label is one report
+##       with no work.
+##   member_only "yes": the member label is not served on its own (its points still enter the rules and the derived
+##       labels). species_exclude: an R regular expression; a species whose name matches gets no row of the label.
+##   scope (per member, e.g. "female"): R1 compares a relay only with a report of a member of the same scope (empty =
+##       both sexes / unstated). weight (per label): empty = the plain mean (owner rule); "n" = each report weighted by
+##       its sample size (the sum over its source rows of the printed n, 1 where none), only to measure that option.
+## No new data points: the rows name their reports in Source_details; attributes "points" (the points each derived
+## row rests on, for the hemisphere flags) and "species_names" (for the species-name register). Absent or empty: no effect.
+DP_DERIVED <- "__compiled/derived_traits.csv"
+dp_derived_points <- NULL
+dp_derived_names <- data.frame(Species = character(0), Dataset = character(0), stringsAsFactors = FALSE)
+dp_read_derived <- function(repo) {
+  f <- file.path(repo, DP_DERIVED)
+  if (!file.exists(f)) return(data.frame())
+  d <- read.csv(f, colClasses = "character", check.names = FALSE, na.strings = character(0), encoding = "UTF-8")
+  need <- c("label", "dataset", "unit", "rule", "rank", "member", "factor", "method", "note", "evidence")
+  miss <- setdiff(need, names(d))
+  if (length(miss)) stop(DP_DERIVED, " lacks column(s): ", paste(miss, collapse = ", "), call. = FALSE)
+  for (cl in c("member_dataset", "member_only", "same_work", "species_exclude", "relay_differs", "weight", "scope"))
+    if (!cl %in% names(d)) d[[cl]] <- ""
+  if (!nrow(d)) return(d)
+  d$same_work[!nzchar(d$same_work)] <- "first"; d$relay_differs[!nzchar(d$relay_differs)] <- "drop"
+  bad <- !d$rule %in% c("first", "mean")
+  if (any(bad)) stop(DP_DERIVED, ": rule must be first or mean: ", paste(unique(d$rule[bad]), collapse = ", "), call. = FALSE)
+  bad <- !d$same_work %in% c("first", "mean", "both")
+  if (any(bad)) stop(DP_DERIVED, ": same_work must be first, mean or both", call. = FALSE)
+  if (any(!d$relay_differs %in% c("drop", "count"))) stop(DP_DERIVED, ": relay_differs must be drop, count or empty", call. = FALSE)
+  if (any(!d$weight %in% c("", "n"))) stop(DP_DERIVED, ": weight must be empty or n", call. = FALSE)
+  bad <- !tolower(d$member_only) %in% c("", "yes", "no")
+  if (any(bad)) stop(DP_DERIVED, ": member_only must be yes, no or empty", call. = FALSE)
+  for (cl in c("dataset", "unit", "rule", "same_work", "species_exclude", "relay_differs", "weight")) {
+    k <- tapply(d[[cl]], d$label, function(v) length(unique(v)) > 1L)
+    if (any(k)) stop(DP_DERIVED, ": label ", names(k)[k][1], " has more than one ", cl, call. = FALSE)
+  }
+  d$rank_n <- suppressWarnings(as.numeric(d$rank))
+  if (anyNA(d$rank_n)) stop(DP_DERIVED, ": rank must be a number", call. = FALSE)
+  if (anyDuplicated(paste(d$label, d$member_dataset, d$member, sep = "\r")))
+    stop(DP_DERIVED, ": a member is named twice for one label", call. = FALSE)
+  num <- "[0-9]*\\.?[0-9]+(?:[eE][-+]?[0-9]+)?"
+  ok <- !nzchar(d$factor) | grepl(paste0("^", num, "(/", num, ")?$"), d$factor, perl = TRUE)
+  if (any(!ok)) stop(DP_DERIVED, ": factor must be a number or a/b: ", d$factor[!ok][1], call. = FALSE)
+  fa <- ifelse(nzchar(d$factor), d$factor, "1"); d$factor <- fa
+  d$f_num <- as.numeric(sub("/.*$", "", fa)); d$f_den <- ifelse(grepl("/", fa, fixed = TRUE), as.numeric(sub("^.*/", "", fa)), 1)
+  if (any(d$rule == "first" & (d$f_num != 1 | d$f_den != 1)))
+    stop(DP_DERIVED, ": a selection (rule first) copies a value; its factors must be 1", call. = FALSE)
+  labs <- unique(d$label)
+  for (i in seq_len(nrow(d))) if (d$member[i] %in% labs && match(d$member[i], labs) >= match(d$label[i], labs))
+    stop(DP_DERIVED, ": member ", d$member[i], " of ", d$label[i], " is a derived label that does not come before it", call. = FALSE)
+  d
+}
+## report tables: named lists of equal-length vectors (list columns: rows, items, teams, roles, ids, names)
+dp_rt_bind <- function(a, b) if (is.null(a)) b else if (is.null(b)) a else Map(c, a, b[names(a)])
+dp_rt_sub <- function(t, i) lapply(t, `[`, i)
+dp_derived_values <- function(rows, p, der, feed = NULL) {
+  cols <- c("Species", "Dataset", "Variable", "Value", "Value_num", "Source", "Items", "Source_details", "Teams",
+            "N_sources", "Variable_raw", "Unit", "Unit_raw")
+  empty <- data.frame(Species = character(0), stringsAsFactors = FALSE)
+  sv <- p[p$status == "served", , drop = FALSE]
+  own <- intersect(unique(der$label), unique(sv$trait))
+  if (length(own)) stop(DP_DERIVED, ": derived label ", own[1], " also has data points of its own; map them to a member label",
+                        call. = FALSE)
+  rds <- unique(p$dataset)
+  pub_of <- tapply(p$source_publication, p$item, `[`, 1)
+  srt <- function(x) sort(unique(x[nzchar(x)]), method = "radix")
+  ## the reports of a route member trait: one entry per species and report
+  member_reports <- function(trait) {
+    s <- sv[sv$trait == trait, , drop = FALSE]
+    if (!nrow(s)) return(NULL)
+    if (any(!s$value_type %in% c("number", "midpoint", "mode")))
+      stop(DP_DERIVED, ": member ", trait, " has values that are not numbers", call. = FALSE)
+    g <- split(seq_len(nrow(s)), paste(s$species, s$report, sep = "\r"))
+    e <- lapply(g, function(j) {
+      rk <- paste(s$item[j], s$source_row[j]); rv <- tapply(s$value[j], rk, mean)
+      nn <- suppressWarnings(as.numeric(s$n[j])); nn[is.na(nn) | nn <= 0] <- NA
+      wr <- tapply(nn, rk, function(x) if (all(is.na(x))) 1 else x[!is.na(x)][1])
+      pr <- s$role[j] %in% c("primary", "both"); ct <- s$cites[j]
+      if (any(pr)) { w <- s$source_publication[j][pr][1]; ow <- TRUE; rl <- "" }
+      else if (any(nzchar(ct))) { rl <- ct[nzchar(ct)][1]; w <- if (rl %in% names(pub_of)) unname(pub_of[rl]) else rl; ow <- FALSE }
+      else { w <- s$source_publication[j][1]; ow <- TRUE; rl <- "" }
+      list(species = s$species[j[1]], report = s$report[j[1]], work = w, own = ow, relays = rl, v = mean(rv), w = sum(wr),
+           rows = unname(rv), items = unique(s$item[j]), teams = unique(s$team[j]), roles = unique(s$role[j]),
+           ids = s$point_id[j], names = unique(s$species_resolved[j]), pubs = unique(s$source_publication[j]))
+    })
+    sc <- c("species", "report", "work", "own", "relays", "v", "w")
+    t <- lapply(setNames(sc, sc), function(cn) unname(vapply(e, `[[`, if (cn == "own") NA else if (cn %in% c("v", "w")) 0 else "", cn)))
+    for (cn in c("rows", "items", "teams", "roles", "ids", "names", "pubs")) t[[cn]] <- unname(lapply(e, `[[`, cn))
+    t
+  }
+  ## a feed member (fallback): each served row is one report, with no work and no points
+  feed_reports <- function(ds, lab) {
+    if (is.null(feed)) return(NULL)
+    x <- feed[feed$Dataset == ds & feed$Variable == lab & !is.na(feed$Value_num), , drop = FALSE]
+    if (!nrow(x)) return(NULL)
+    n <- nrow(x); spl <- function(v) lapply(ifelse(is.na(v), "", v), function(s) trimws(strsplit(s, ";", fixed = TRUE)[[1]]))
+    list(species = x$Species, report = paste0(ds, " row (", x$Items, ")"), work = rep("", n), own = rep(TRUE, n),
+         relays = rep("", n), v = x$Value_num, w = rep(1, n), rows = as.list(x$Value_num), items = spl(x$Items), teams = spl(x$Teams),
+         roles = rep(list("feed row"), n), ids = rep(list(character(0)), n), names = rep(list(character(0)), n),
+         pubs = rep(list(character(0)), n))
+  }
+  out <- list(); pts <- list(); nms <- list(); drep <- list(); dval <- list(); drows <- list()
+  for (L in unique(der$label)) {
+    mr <- der[der$label == L, , drop = FALSE]; mr <- mr[order(mr$rank_n, method = "radix"), , drop = FALSE]
+    ds <- mr$dataset[1]; un <- mr$unit[1]; ex <- mr$species_exclude[1]
+    order_txt <- paste(mr$member, collapse = " > ")
+    if (mr$rule[1] == "first") {
+      C <- NULL
+      for (i in seq_len(nrow(mr))) {
+        mi <- mr[i, ]
+        x <- if (mi$member %in% names(drows)) drows[[mi$member]] else
+          rows[rows$Variable == mi$member & (!nzchar(mi$member_dataset) | rows$Dataset == mi$member_dataset), cols, drop = FALSE]
+        if (!nrow(x)) { message("derived trait ", L, ": member ", mi$member, " has no values"); next }
+        if (any(x$Unit != un)) stop(DP_DERIVED, ": ", L, ": member ", mi$member, " is not in ", un, call. = FALSE)
+        x$rank_ <- mi$rank_n; x$member_ <- mi$member; x$method_ <- mi$method
+        C <- rbind(C, x)
+      }
+      if (is.null(C)) next
+      C <- C[order(C$Species, C$rank_, method = "radix"), , drop = FALSE]; C <- C[!duplicated(C$Species), , drop = FALSE]
+      if (nzchar(ex)) C <- C[!grepl(ex, C$Species, perl = TRUE), , drop = FALSE]
+      if (!nrow(C)) next
+      res <- data.frame(Species = C$Species, Dataset = ds, Variable = L, Value = C$Value, Value_num = C$Value_num,
+                        Source = C$Source, Items = C$Items,
+                        Source_details = paste0(ifelse(nzchar(C$method_), paste0(C$method_, "; "), ""), "selected: ", C$member_,
+                                                " (the first available of ", order_txt, ")",
+                                                ifelse(nzchar(C$Source_details), paste0("; ", C$Source_details), "")),
+                        Teams = C$Teams, N_sources = as.integer(C$N_sources), Variable_raw = L, Unit = un, Unit_raw = un,
+                        stringsAsFactors = FALSE)
+      ## the points a selected value rests on
+      dm <- C$member_ %in% names(drows)
+      k_sv <- paste(sv$species, sv$trait, sep = "\r"); k_c <- paste(C$Species, C$member_, sep = "\r")
+      hit <- k_sv %in% k_c[!dm]
+      pp <- data.frame(Dataset = ds, Species = sv$species[hit], Variable = L, rep = paste(sv$trait[hit], sv$report[hit]),
+                       point_id = sv$point_id[hit], stringsAsFactors = FALSE)
+      nn <- data.frame(Species = sv$species_resolved[hit], Dataset = ds, stringsAsFactors = FALSE)
+      for (mm in unique(C$member_[dm])) if (!is.null(pts[[mm]])) {
+        q <- pts[[mm]]; q <- q[q$Species %in% C$Species[C$member_ == mm], , drop = FALSE]
+        if (nrow(q)) { q$Dataset <- ds; q$Variable <- L; pp <- rbind(pp, q) }
+        n2 <- nms[[mm]]; if (!is.null(n2)) nn <- rbind(nn, data.frame(Species = n2$Species, Dataset = ds, stringsAsFactors = FALSE))
+      }
+      out[[L]] <- res; drows[[L]] <- res; pts[[L]] <- pp; nms[[L]] <- unique(nn)
+      next
+    }
+    ## rule "mean"
+    R <- NULL
+    for (i in seq_len(nrow(mr))) {
+      mi <- mr[i, ]
+      t <- if (mi$member %in% names(drep)) drep[[mi$member]]
+           else if (nzchar(mi$member_dataset) && !mi$member_dataset %in% rds) feed_reports(mi$member_dataset, mi$member)
+           else member_reports(mi$member)
+      if (is.null(t) || !length(t$species)) { message("derived trait ", L, ": member ", mi$member, " has no values"); next }
+      n <- length(t$species)
+      t$member <- rep(mi$member, n); t$rank <- rep(mi$rank_n, n); t$fnum <- rep(mi$f_num, n); t$fden <- rep(mi$f_den, n)
+      t$ftxt <- rep(mi$factor, n); t$method <- rep(mi$method, n); t$cv <- t$v * mi$f_num / mi$f_den; t$scope <- rep(mi$scope, n)
+      t$is_der <- rep(mi$member %in% names(drep), n)
+      R <- dp_rt_bind(R, t)
+    }
+    if (is.null(R)) next
+    sw <- mr$same_work[1]; rdf <- mr$relay_differs[1]; wt <- mr$weight[1]
+    by_sp <- split(seq_along(R$species), R$species)
+    if (nzchar(ex)) by_sp <- by_sp[!grepl(ex, names(by_sp), perl = TRUE)]
+    res <- vector("list", length(by_sp)); rp_all <- list(); pp_all <- list(); nn_all <- list(); dv_sp <- numeric(0)
+    for (si in seq_along(by_sp)) {
+      sp <- names(by_sp)[si]; j <- by_sp[[si]]
+      cnt <- rep(TRUE, length(j)); why <- rep("", length(j)); grp <- seq_along(j); exempt <- rep(FALSE, length(j)); kept <- character(0)
+      ## R1: a report of relays of W, where W has its own report in another member
+      for (a in seq_along(j)) {
+        ja <- j[a]; if (R$own[ja] || !nzchar(R$relays[ja])) next
+        sc_ok <- R$scope[j] == R$scope[ja]
+        hb <- which(R$own[j] & R$work[j] == R$work[ja] & R$member[j] != R$member[ja] & sc_ok); via <- ""
+        if (!length(hb)) {   # W a middle link in another member: the report its points form stands for it
+          hb <- which(R$member[j] != R$member[ja] & sc_ok & vapply(R$pubs[j], function(x) R$work[ja] %in% x, TRUE))
+          if (length(hb)) via <- paste0(" (via ", R$work[ja], ")")
+        }
+        if (!length(hb)) next
+        jb <- j[hb[1]]
+        va <- c(R$v[ja], R$rows[[ja]]); vb <- c(R$v[jb], R$rows[[jb]])
+        ratio <- (R$fnum[jb] / R$fden[jb]) / (R$fnum[ja] / R$fden[ja])
+        same <- any(outer(va, vb, dp_close)) || any(outer(va, vb * ratio, dp_close))
+        if (!same && rdf == "count") {   # owner option: a differing relay keeps its member outcome (and is left out of R2)
+          exempt[a] <- TRUE; kept <- c(kept, sprintf("%s [%s] (differs from cited source %s [%s]%s)", R$report[ja], R$member[ja], R$report[jb], R$member[jb], via))
+          next
+        }
+        cnt[a] <- FALSE
+        why[a] <- paste0(if (same) "same data as " else "differs from cited source ", R$report[jb], " [", R$member[jb], "]", via)
+      }
+      ## R2: one work in several members
+      if (sw != "both") {
+        live <- which(cnt & !exempt); wk <- R$work[j[live]]
+        for (w in unique(wk[nzchar(wk)])) {
+          q <- live[wk == w]
+          if (length(unique(R$member[j[q]])) < 2L) next
+          if (sw == "first") {   # the work's own report first (the primary source wins), then the lowest rank
+            q1 <- c(q[R$own[j[q]]], q[!R$own[j[q]]])[1]
+            m1 <- R$member[j[q1]]; dq <- q[R$member[j[q]] != m1]
+            cnt[dq] <- FALSE; why[dq] <- paste0("same publication as ", R$report[j[q1]], " [", m1, "]")
+          } else grp[q] <- grp[q[1]]
+        }
+      }
+      jj <- j[cnt]; g <- grp[cnt]
+      if (!length(jj)) next
+      rv <- tapply(R$cv[jj], g, mean); rw <- tapply(R$w[jj], g, sum)
+      v <- if (all(R$is_der[jj]) && length(unique(R$member[jj])) == 1L) {
+        m0 <- R$member[jj[1]]; dval[[m0]][[sp]] * R$fnum[jj[1]] / R$fden[jj[1]] } else if (wt == "n") sum(rv * rw) / sum(rw) else mean(rv)
+      dv_sp[sp] <- v
+      ent <- sprintf("%s x%s: %s %s -> %s", R$member[jj], R$ftxt[jj], R$report[jj], dp_fmt(R$v[jj]), dp_fmt(R$cv[jj]))
+      one <- unlist(lapply(split(R$report[jj], g), function(x) if (length(x) > 1L) paste(x, collapse = " + ") else NULL))
+      nc <- j[!cnt]
+      mth <- unique(paste0(R$member[jj], ": ", R$method[jj])[nzchar(R$method[jj])])
+      det <- paste0(sprintf("%s of %d report%s after conversion; ", if (wt == "n") "sample-size-weighted mean" else "mean", length(rv), if (length(rv) > 1L) "s" else ""),
+                    paste(ent, collapse = "; "),
+                    if (length(one)) paste0("; one report (same publication): ", paste(one, collapse = "; ")) else "",
+                    if (length(nc)) paste0("; not counted: ", paste(sprintf("%s [%s] (%s)", R$report[nc], R$member[nc], why[!cnt]), collapse = "; ")) else "",
+                    if (length(kept)) paste0("; counted although it differs: ", paste(kept, collapse = "; ")) else "",
+                    if (length(mth)) paste0("; ", paste(mth, collapse = "; ")) else "")
+      items <- srt(unlist(R$items[jj])); teams <- srt(unlist(R$teams[jj]))
+      res[[si]] <- list(Species = sp, Dataset = ds, Variable = L, Value = dp_fmt(v), Value_num = suppressWarnings(as.numeric(dp_fmt(v))),
+                        Source = paste(items, collapse = "; "), Items = paste(items, collapse = "; "), Source_details = det,
+                        Teams = paste(teams, collapse = "; "), N_sources = length(rv), Variable_raw = L, Unit = un, Unit_raw = un)
+      ## counted reports (for a later label that names this one), the points and names they rest on
+      for (gg in unique(g)) {
+        k <- jj[g == gg]
+        rp_all[[length(rp_all) + 1L]] <- list(species = sp, report = paste(R$report[k], collapse = " + "), work = R$work[k[1]],
+          own = any(R$own[k]), relays = "", v = unname(rv[as.character(gg)]), w = unname(rw[as.character(gg)]), rows = R$cv[k], items = unique(unlist(R$items[k])),
+          teams = unique(unlist(R$teams[k])), roles = unique(unlist(R$roles[k])), ids = unlist(R$ids[k]), names = unique(unlist(R$names[k])),
+          pubs = unique(unlist(R$pubs[k])))
+      }
+      ids <- unlist(R$ids[jj]); rps <- rep(paste(R$member[jj], R$report[jj]), lengths(R$ids[jj]))
+      if (length(ids)) pp_all[[length(pp_all) + 1L]] <- data.frame(Dataset = ds, Species = sp, Variable = L, rep = rps,
+                                                                 point_id = ids, stringsAsFactors = FALSE)
+      nm <- unique(unlist(R$names[jj]))
+      if (length(nm)) nn_all[[length(nn_all) + 1L]] <- data.frame(Species = nm, Dataset = ds, stringsAsFactors = FALSE)
+    }
+    res <- res[!vapply(res, is.null, TRUE)]
+    if (!length(res)) next
+    df <- as.data.frame(lapply(setNames(cols, cols), function(cn) unlist(lapply(res, `[[`, cn), use.names = FALSE)), stringsAsFactors = FALSE)
+    df$N_sources <- as.integer(df$N_sources)
+    out[[L]] <- df; drows[[L]] <- df; dval[[L]] <- dv_sp
+    sc <- c("species", "report", "work", "own", "relays", "v", "w")
+    rt <- lapply(setNames(sc, sc), function(cn) unname(vapply(rp_all, `[[`, if (cn == "own") NA else if (cn %in% c("v", "w")) 0 else "", cn)))
+    for (cn in c("rows", "items", "teams", "roles", "ids", "names", "pubs")) rt[[cn]] <- unname(lapply(rp_all, `[[`, cn))
+    drep[[L]] <- rt
+    pts[[L]] <- if (length(pp_all)) do.call(rbind, pp_all) else NULL
+    nms[[L]] <- if (length(nn_all)) unique(do.call(rbind, nn_all)) else NULL
+  }
+  res <- if (length(out)) do.call(rbind, unname(out)) else {
+    z <- as.data.frame(setNames(rep(list(character(0)), length(cols)), cols), stringsAsFactors = FALSE)
+    z$Value_num <- numeric(0); z$N_sources <- integer(0); z }
+  rownames(res) <- NULL
+  res <- res[order(res$Species, res$Variable, method = "radix"), , drop = FALSE]
+  pp <- Filter(Negate(is.null), pts); nn <- Filter(Negate(is.null), nms)
+  attr(res, "points") <- if (length(pp)) do.call(rbind, unname(pp)) else NULL
+  attr(res, "species_names") <- if (length(nn)) unique(do.call(rbind, unname(nn))) else dp_derived_names
+  attr(res, "member_only") <- unique(der$member[tolower(der$member_only) == "yes"])
+  res
 }
 
 dp_write_points <- function(p, out_dir) {

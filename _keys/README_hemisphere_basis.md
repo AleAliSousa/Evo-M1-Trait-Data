@@ -43,13 +43,16 @@ Values of `Hemispheres`:
 |---|---|
 | Brain-structure volumes | Under the rule (`__merging_volumes/laterality_known.csv`, `volumes_flags.csv`). |
 | Cell counts | Under the rule (`__merging_cell_counts_isotropic_fractionator/laterality_known.csv`, `cell_counts_isotropic_fractionator_flags.csv`): every one-hemisphere source of the merge is in its register (Seelke et al. 2014; Herculano-Houzel et al. 2013; Young et al. 2013; Collins et al. 2010 and 2016; the raccoon hippocampus mass of Jardim-Messeder et al. 2017). The bat neuron numbers and brain masses of Herculano-Houzel et al. 2020 are marked as doubled by the authors; *Chaerephon pumilus* was measured on both sides (`laterality_known_exceptions.csv`). |
-| Brain mass | Under the rule (`__merging_brain_mass/laterality_known.csv`, `brain_mass_flags.csv`, written by `brain_mass_hemisphere_flags.R`). The merge doubles nothing itself; it marks what a source doubled. So far one source: the brain masses of the 12 one-hemisphere bats of Herculano-Houzel et al. 2020 (the same values and the same evidence as in the cell-count register). Other sources of this merge have not yet been read for one-hemisphere weights. |
+| Brain mass | Under the rule, on the one route since step 28: the register `__compiled/laterality_known.csv` (item, value column, trait, printed species, doubling; replaces `__merging_brain_mass/laterality_known.csv`, its exceptions file and `brain_mass_flags.csv`); the flags come from the served data points. Nothing is doubled by this project; it marks what a source doubled. So far one source: the brain masses of the 12 one-hemisphere bats of Herculano-Houzel et al. 2020 (the same values and the same evidence as in the cell-count register; *Chaerephon pumilus*, measured on both sides, is the register's exception row). Other sources have not yet been read for one-hemisphere weights. |
 | Cortical areas & surfaces | Written exception: cortical surface areas are served per one hemisphere (each label's basis in `__compiled/trait_definitions.csv`, column `Hemisphere_basis`; Demirci et al. 2023 print both hemispheres and are halved in `__compiled/item_columns.csv`; data points since step 25). |
 | Every other dataset | Not yet reviewed against the rule. |
 
 A doubled value carries its mark in every dataset that serves it: when one publication feeds two
 merges (the bat brain masses reach the table through Brain mass and through Cell counts), each
 merge's register has its own row for it.
+
+A dataset on the one route (step 28) needs no flags file: rows in `__compiled/laterality_known.csv` mark the
+data points, and its row in `_keys/hemisphere_basis.csv` names that register as `flags_file`.
 
 To bring a dataset under the rule: give its merge a register and a flags file as above, then add
 one row to `_keys/hemisphere_basis.csv`. The builder stops if a listed flags file is missing.

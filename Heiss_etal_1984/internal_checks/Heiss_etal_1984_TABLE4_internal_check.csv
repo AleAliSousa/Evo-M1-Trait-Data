@@ -1,0 +1,45 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"present_mean_Cerebellar_cortex","Cerebellar cortex: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",28.6,28.6,0,0.05,"pass",NA
+"present_cv_Cerebellar_cortex","Cerebellar cortex: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",19.2,19.2,0,0.05,"pass",NA
+"present_mean_Dentate_nucleus","Dentate nucleus: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",29,29,0,0.05,"pass",NA
+"present_cv_Dentate_nucleus","Dentate nucleus: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",19.8,19.8,0,0.05,"pass",NA
+"present_mean_Vermis","Vermis: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",28.8,28.8,0,0.05,"pass",NA
+"present_cv_Vermis","Vermis: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",14.8,14.8,0,0.05,"pass",NA
+"present_mean_Pons","Pons: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",18.8,18.8,0,0.05,"pass",NA
+"present_cv_Pons","Pons: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",33.8,33.8,0,0.05,"pass",NA
+"present_mean_Midbrain","Midbrain: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",22.7,22.7,0,0.05,"pass",NA
+"present_cv_Midbrain","Midbrain: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",28,28,0,0.05,"pass",NA
+"present_mean_Cerebral_peduncle","Cerebral peduncle: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",21.4,21.4,0,0.05,"pass",NA
+"present_cv_Cerebral_peduncle","Cerebral peduncle: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",19.5,19.5,0,0.05,"pass",NA
+"present_mean_Thalamus","Thalamus: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",36.9,36.9,0,0.05,"pass",NA
+"present_cv_Thalamus","Thalamus: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",23.6,23.6,0,0.05,"pass",NA
+"present_mean_Lentiform_nucleus","Lentiform nucleus: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",41.6,41.6,0,0.05,"pass",NA
+"present_cv_Lentiform_nucleus","Lentiform nucleus: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",23.5,23.5,0,0.05,"pass",NA
+"present_mean_Caudate_nucleus","Caudate nucleus: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",40,40,0,0.05,"pass",NA
+"present_cv_Caudate_nucleus","Caudate nucleus: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",20.7,20.7,0,0.05,"pass",NA
+"present_mean_Frontal_white_matter","Frontal white matter: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",18.4,18.4,0,0.05,"pass",NA
+"present_cv_Frontal_white_matter","Frontal white matter: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",26,26,0,0.05,"pass",NA
+"present_mean_Temporal_white_matter","Temporal white matter: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",19.2,19.2,0,0.05,"pass",NA
+"present_cv_Temporal_white_matter","Temporal white matter: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",20.5,20.5,0,0.05,"pass",NA
+"present_mean_Occipital_white_matter","Occipital white matter: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",16.6,16.6,0,0.05,"pass",NA
+"present_cv_Occipital_white_matter","Occipital white matter: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",29.3,29.3,0,0.05,"pass",NA
+"present_mean_Oval_center","Oval center: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",15.7,15.7,0,0.05,"pass",NA
+"present_cv_Oval_center","Oval center: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",19.8,19.8,0,0.05,"pass",NA
+"present_mean_Cingulate_gyrus","Cingulate gyrus: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",41.8,41.8,0,0.05,"pass",NA
+"present_cv_Cingulate_gyrus","Cingulate gyrus: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",14.5,14.5,0,0.05,"pass",NA
+"present_mean_Hippocampal_structures","Hippocampal structures: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",28.3,28.3,0,0.05,"pass",NA
+"present_cv_Hippocampal_structures","Hippocampal structures: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",21.9,21.9,0,0.05,"pass",NA
+"present_mean_Frontomesial_cortex","Frontomesial cortex: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",39.6,39.6,0,0.05,"pass",NA
+"present_cv_Frontomesial_cortex","Frontomesial cortex: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",15.8,15.8,0,0.05,"pass",NA
+"present_mean_Frontolateral_cortex","Frontolateral cortex: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",40.6,40.6,0,0.05,"pass",NA
+"present_cv_Frontolateral_cortex","Frontolateral cortex: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",16.8,16.8,0,0.05,"pass",NA
+"present_mean_Insular_cortex","Insular cortex: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",39.2,39.2,0,0.05,"pass",NA
+"present_cv_Insular_cortex","Insular cortex: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",17.2,17.2,0,0.05,"pass",NA
+"present_mean_Temporal_cortex","Temporal cortex: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",33,33,0,0.05,"pass",NA
+"present_cv_Temporal_cortex","Temporal cortex: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",18.6,18.6,0,0.05,"pass",NA
+"present_mean_Parietal_cortex","Parietal cortex: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",36,36,0,0.05,"pass",NA
+"present_cv_Parietal_cortex","Parietal cortex: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",12.3,12.3,0,0.05,"pass",NA
+"present_mean_Occipital_cortex","Occipital cortex: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",31.8,31.8,0,0.05,"pass",NA
+"present_cv_Occipital_cortex","Occipital cortex: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",21.9,21.9,0,0.05,"pass",NA
+"present_mean_Primary_visual_cortex","Primary visual cortex: TABLE 4 Present study mean vs TABLE 3 CMRglu autoradiographic (mean)",42.6,42.6,0,0.05,"pass",NA
+"present_cv_Primary_visual_cortex","Primary visual cortex: TABLE 4 Present study CV vs TABLE 3 autoradiographic Av. CV",16.8,16.8,0,0.05,"pass",NA

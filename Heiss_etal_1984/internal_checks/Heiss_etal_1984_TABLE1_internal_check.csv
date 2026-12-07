@@ -1,0 +1,27 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"abstract_k1_min","Abstract: k1 lowest in the oval center (0.0485); observed = smallest TABLE 1 k1 Mean of both sides",0.0485,0.0485,0,5e-05,"pass",NA
+"abstract_k1_max","Abstract: k1 highest in the primary visual cortex (0.0990); observed = largest TABLE 1 k1 Mean of both sides",0.099,0.099,0,5e-05,"pass",NA
+"abstract_k2_min","Abstract: k2 lowest in the temporal white matter (0.1198); observed = smallest TABLE 1 k2 Mean of both sides",0.1198,0.1198,0,5e-05,"pass",NA
+"abstract_k2_max","Abstract: k2 highest in the cerebellar dentate nucleus (0.1472); observed = largest TABLE 1 k2 Mean of both sides",0.1472,0.1472,0,5e-05,"pass",NA
+"abstract_k3_min","Abstract: k3 lowest in temporal white matter (0.0386); observed = smallest TABLE 1 k3 Mean of both sides",0.0386,0.0386,0,5e-05,"pass",NA
+"abstract_k3_max","Abstract: k3 highest in the caudate nucleus (0.0823); observed = largest TABLE 1 k3 Mean of both sides",0.0822,0.0823,-0.000100000000000003,5e-05,"mismatch","TABLE 1 prints the caudate both-sides mean as 0.0822; the Abstract's 0.0823 differs by one unit of the last decimal (the Abstract's figure was presumably computed from unrounded pooled data). Kept as printed in both places."
+"abstract_cmr_min","Abstract: CMRglu kinetic lowest in the occipital white matter (17.0); observed = smallest TABLE 3 kinetic Both sides (mean)",17,17,0,0.05,"pass",NA
+"abstract_cmr_max","Abstract: CMRglu kinetic highest in the frontolateral cortex (41.1); observed = largest TABLE 3 kinetic Both sides (mean)",41.1,41.1,0,0.05,"pass",NA
+"cor_k1_k2","Abstract/Results: r(k1, k2) = 0.79 across the entire brain; recomputed over the 22 regions' both-sides means",0.785565939497853,0.79,-0.00443406050214734,0.01,"pass",NA
+"cor_k1_k3","Abstract/Results: r(k1, k3) = 0.59; recomputed over the 22 regions' both-sides means",0.594570908089448,0.59,0.00457090808944793,0.01,"pass",NA
+"cor_k2_k3","Results p. 220: r(k2, k3) = 0.33 (not significant); recomputed over the 22 regions' both-sides means",0.326162169327032,0.33,-0.00383783067296761,0.01,"pass",NA
+"cor_k1_cmr","Abstract/Results: r(k1, CMRglu kinetic) = 0.88; recomputed over the 22 regions",0.880211952653576,0.88,0.000211952653575875,0.01,"pass",NA
+"cor_k3_cmr","Abstract/Results: r(k3, CMRglu kinetic) = 0.90; recomputed over the 22 regions",0.896027300363598,0.9,-0.00397269963640179,0.01,"pass",NA
+"cor_k2_cmr","Abstract/Results: r(k2, CMRglu kinetic) = 0.56; recomputed over the 22 regions",0.559171092077051,0.56,-0.000828907922948763,0.01,"pass",NA
+"table2_cluster1_k1","TABLE 2 cluster1 mean vector, k1; observed = mean of TABLE 1 k1 Mean of both sides over the cluster's 7 regions",0.0599285714285714,0.0599,2.85714285714264e-05,1e-04,"pass",NA
+"table2_cluster1_k2","TABLE 2 cluster1 mean vector, k2; observed = mean of TABLE 1 k2 Mean of both sides over the cluster's 7 regions",0.128685714285714,0.1287,-1.42857142857167e-05,1e-04,"pass",NA
+"table2_cluster1_k3","TABLE 2 cluster1 mean vector, k3; observed = mean of TABLE 1 k3 Mean of both sides over the cluster's 7 regions",0.0467285714285714,0.0467,2.85714285714334e-05,1e-04,"pass",NA
+"table2_cluster2_k1","TABLE 2 cluster2 mean vector, k1; observed = mean of TABLE 1 k1 Mean of both sides over the cluster's 4 regions",0.089475,0.0895,-2.49999999999972e-05,1e-04,"pass",NA
+"table2_cluster2_k2","TABLE 2 cluster2 mean vector, k2; observed = mean of TABLE 1 k2 Mean of both sides over the cluster's 4 regions",0.14425,0.1443,-5.00000000000222e-05,1e-04,"pass",NA
+"table2_cluster2_k3","TABLE 2 cluster2 mean vector, k3; observed = mean of TABLE 1 k3 Mean of both sides over the cluster's 4 regions",0.049025,0.049,2.49999999999972e-05,1e-04,"pass",NA
+"table2_cluster3_k1","TABLE 2 cluster3 mean vector, k1; observed = mean of TABLE 1 k1 Mean of both sides over the cluster's 7 regions",0.0885571428571429,0.0886,-4.28571428571362e-05,1e-04,"pass",NA
+"table2_cluster3_k2","TABLE 2 cluster3 mean vector, k2; observed = mean of TABLE 1 k2 Mean of both sides over the cluster's 7 regions",0.137071428571429,0.1371,-2.85714285714334e-05,1e-04,"pass",NA
+"table2_cluster3_k3","TABLE 2 cluster3 mean vector, k3; observed = mean of TABLE 1 k3 Mean of both sides over the cluster's 7 regions",0.0685142857142857,0.0685,1.42857142857167e-05,1e-04,"pass",NA
+"table2_cluster4_k1","TABLE 2 cluster4 mean vector, k1; observed = mean of TABLE 1 k1 Mean of both sides over the cluster's 4 regions",0.0922,0.0922,0,1e-04,"pass",NA
+"table2_cluster4_k2","TABLE 2 cluster4 mean vector, k2; observed = mean of TABLE 1 k2 Mean of both sides over the cluster's 4 regions",0.138375,0.1384,-2.49999999999972e-05,1e-04,"pass",NA
+"table2_cluster4_k3","TABLE 2 cluster4 mean vector, k3; observed = mean of TABLE 1 k3 Mean of both sides over the cluster's 4 regions",0.0746,0.0746,0,1e-04,"pass",NA

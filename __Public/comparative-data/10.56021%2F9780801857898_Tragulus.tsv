@@ -1,0 +1,14 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	0.7–8.0	0.7	8	kg		1082		secondary
+	genus	HeadBodyLen_mm	400–750	400	750	mm		1082		secondary
+	genus	ShoulderHeight_mm	200–350	200	350	mm		1082		secondary
+	genus	TailLen_mm	25–125	25	125	mm		1082		secondary
+	genus	TeatNumber	four	4	4	teats	females	1082		secondary
+	genus	AgeAtFirstStand_min	30	30	30	minutes	able to stand	1084		secondary
+	genus	GestationLen_d	140–77	NA	NA	days	as printed (evident misprint; range runs high-to-low)	1084		secondary
+	genus	LitterSize	single, occasionally two	1	2	offspring	usually	1084		secondary
+	genus	NeonateBodyMass_g	about 375	375	375	g	about	1084		secondary
+	genus	PostpartumMating_h	within 48	48	48	hours	within; females may mate	1084		secondary
+	genus	SexualMaturityAge_mo	by 5	5	5	months	by; sexual and physical	1084	Hayssen, Van Tienhoven, and Van Tienhoven 1993; Lekagul and McNeely 1977; Medway 1978	secondary
+Tragulus napu	species	EstrousCycle_d	14	14	14	days		1084		secondary
+Tragulus napu	species	MaxLongevity_yr_mo	16 years and 4 months	16.3333333333333	16.3333333333333	years	captive	1084	Jones 1993	secondary

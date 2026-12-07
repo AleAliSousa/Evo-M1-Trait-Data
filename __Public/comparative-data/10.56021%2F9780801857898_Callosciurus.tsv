@@ -1,0 +1,18 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_g	about 150–500	150	500	grams	about	1284		secondary
+	genus	HeadBodyLen_mm	127–280	127	280	mm	usually	1284		secondary
+	genus	HomeRange_female_ha	0.69	0.69	0.69	ha	winter and spring; Taiwan	1284	Tamura, Hayashi, and Miyashita 1988	secondary
+	genus	HomeRange_female_ha	0.48	0.48	0.48	ha	autumn and winter; Taiwan	1284	Tamura, Hayashi, and Miyashita 1988	secondary
+	genus	HomeRange_male_ha	2.62	2.62	2.62	ha	winter and spring; Taiwan	1284	Tamura, Hayashi, and Miyashita 1988	secondary
+	genus	HomeRange_male_ha	1.25	1.25	1.25	ha	autumn and winter; Taiwan	1284	Tamura, Hayashi, and Miyashita 1988	secondary
+	genus	LitterSize	one or two	1	2	offspring	Taiwan	1284	Tamura, Hayashi, and Miyashita 1988	secondary
+	genus	LitterSize	one to five	1	5	offspring	averaging just over two; Malay Peninsula, several species	1284	Medway 1978	secondary
+	genus	LittersPerYear	as many as three	3	3	litters per year	as many as; Taiwan	1284	Tamura, Hayashi, and Miyashita 1988	secondary
+	genus	TailLen_mm	76–254	76	254	mm	usually	1284		secondary
+	genus	TeatNumber	four or six	4	6	teats	females	1284		secondary
+Callosciurus adamsi	species	EmbryoCount	two	2	2	embryos	a pregnant female; taken in July; Borneo	1284	Davis 1962	secondary
+Callosciurus erythraeus	species	MaxLongevity_yr_mo	17 years	17	17	years	captive	1284	Jones, pers. comm., 1995	secondary
+Callosciurus notatus	species	EmbryoCount	three	3	3	embryos	three pregnant females, each with three embryos; collected in July; Borneo	1284	Davis 1962	secondary
+Callosciurus prevostii	species	EmbryoCount	two or three	2	3	embryos	pregnant females; taken in June and August; Borneo	1284	Davis 1962	secondary
+Callosciurus prevostii	species	GestationLen_d	46–48	46	48	days		1284	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Callosciurus prevostii	species	NeonateBodyMass_g	about 16	16	16	grams	about	1284	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary

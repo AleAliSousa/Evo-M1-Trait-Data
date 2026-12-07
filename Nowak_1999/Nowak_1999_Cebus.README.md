@@ -13,7 +13,7 @@ Walker's Mammals of the World (1999), pp. 553-555
        -> Nowak_1999_Cebus_snapshot.csv (frozen; one row per printed page)
   -> Nowak_1999_Cebus.R  (pattern extraction; holds no values of its own)
        -> Nowak_1999_Cebus.csv  (21 statements)
-       -> __Public/comparative-data/Nowak_1999_Cebus.tsv
+       -> __Public/comparative-data/10.56021%2F9780801857898_Nowak.tsv
 ```
 
 ## How the values were read
@@ -28,4 +28,4 @@ A cross-publication check of these statements against the *C. apella* rows of Er
 
 ## Registration
 
-The book has no `__ReadMe.xlsx` row yet. `registry_changes_nowak1999.csv` in this folder prepares one row (Item number "Cebus") for the owner's registry_apply run; until it is applied, the TSV is written under the item name.
+The book's `__ReadMe.xlsx` row (Sheet1 row 1406) was created on 2026-12-06 with Item number "Nowak" and the book's DOI (10.56021/9780801857898), giving Item encoded `10.56021%2F9780801857898_Nowak`. `registry_changes_nowak1999.csv` in this folder records the edits that completed that row (citation with DOI, item title, source format, N.B., progress) via `registry_apply.R` action=edit, located by the row's item name `Nowak__1999_`. The pilot build's first staging pass briefly appended a duplicate row with Item number "Cebus"; it was discarded the same evening in favour of the existing stub row, and the public TSV carries the encoded name.

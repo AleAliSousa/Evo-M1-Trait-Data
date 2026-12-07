@@ -1,0 +1,32 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	HeadBodyLen_mm	120–320	120	320	mm		139		secondary
+	genus	TailLen_mm	150–480	150	480	mm		139		secondary
+Petaurus abidi	species	AdultBodyMass_g	228–332	228	332	g		139	Flannery 1990b; Jackson 1998; Smith 1973; Wakefield 1970a	secondary
+Petaurus australis	species	AdultBodyMass_g	435–710	435	710	g		139	Flannery 1990b; Jackson 1998; Smith 1973; Wakefield 1970a	secondary
+Petaurus australis	species	ForagingTimeOnNectar_pct	70	70	70	percent	of foraging time	139	Goldingay 1990	secondary
+Petaurus australis	species	GlideDistance_m	at least 114	114	NA	m	at least	139	Ride 1970; Smith 1973	secondary
+Petaurus australis	species	TimeOutsideDenForaging_pct	90	90	90	percent		139	Goldingay 1990	secondary
+Petaurus breviceps	species	AdultBodyMass_g	79–160	79	160	g		139	Flannery 1990b; Jackson 1998; Smith 1973; Wakefield 1970a	secondary
+Petaurus breviceps	species	GlideDistance_m	up to about 45	NA	45	m	up to; about	139	Ride 1970; Smith 1973	secondary
+Petaurus norfolcensis	species	AdultBodyMass_g	200–260	200	260	g		139	Flannery 1990b; Jackson 1998; Smith 1973; Wakefield 1970a	secondary
+Petaurus australis	species	HomeRange_ha	30–100	30	100	ha		140	Craig 1985, 1986; Goldingay 1992; Goldingay and Kavanagh 1990, 1993; Henry and Craig 1984	secondary
+Petaurus australis	species	IndependenceAge_mo	9–24	9	24	months		140	Craig 1985, 1986; Goldingay 1992; Goldingay and Kavanagh 1990, 1993; Henry and Craig 1984	secondary
+Petaurus australis	species	MaxLongevity_yr_mo	10 years	10	10	years	recorded maximum; captive	140	Collins 1973; Jones 1982	secondary
+Petaurus australis	species	MaxLongevity_yr_mo	at least 6 years	6	6	years	at least; wild	140	Goldingay and Kavanagh 1990	secondary
+Petaurus australis	species	PopulationDensity_n_per_ha	about 1/25 to 1/6	0.04	0.166666666666667	n/ha	about	140	Craig 1985, 1986; Goldingay 1992; Goldingay and Kavanagh 1990, 1993; Henry and Craig 1984	secondary
+Petaurus australis	species	SocialUnitDuration_mo	41	41	41	months	one unit existed throughout a 41-month study period	140	Craig 1985, 1986; Goldingay 1992; Goldingay and Kavanagh 1990, 1993; Henry and Craig 1984	secondary
+Petaurus breviceps	species	GestationLen_d	about 16	16	16	days	about	140	Collins 1973; Smith 1973	secondary
+Petaurus breviceps	species	HomeRange_ha	about 0.5	0.5	0.5	ha	about; average	140	Suckling 1984	secondary
+Petaurus breviceps	species	LitterSize	one or two	1	2	offspring	usually	140	Collins 1973; Smith 1973	secondary
+Petaurus breviceps	species	LitterSize_max	as large as three	NA	3	offspring	may be as large as	140	Collins 1973; Smith 1973	secondary
+Petaurus breviceps	species	MaxLongevity_yr_mo	14 years	14	14	years	recorded maximum; captive	140	Collins 1973; Jones 1982	secondary
+Petaurus breviceps	species	NeonateBodyMass_g	about 0.19	0.19	0.19	g	about	140	Collins 1973; Smith 1973	secondary
+Petaurus breviceps	species	NestLeavingAge_d	111	111	111	days		140	Collins 1973; Smith 1973	secondary
+Petaurus breviceps	species	NippleReleaseAge_d	about 40	40	40	days	about	140	Collins 1973; Smith 1973	secondary
+Petaurus breviceps	species	PopulationDensity_n_per_ha	2.9–6.1	2.9	6.1	n/ha	summer to autumn; average	140	Suckling 1984	secondary
+Petaurus breviceps	species	PouchEmergenceAge_d	about 70	70	70	days	about	140	Collins 1973; Smith 1973	secondary
+Petaurus breviceps	species	SocialGroupSize	up to seven	NA	7	individuals	up to; social	140		secondary
+Petaurus gracilis	species	MaturePopulationSize	fewer than 2,500	NA	2500	individuals	fewer than; apparently	140		secondary
+Petaurus norfolcensis	species	GestationLen_d	slightly less than 3 weeks	NA	21	days	slightly less than 3 weeks	140	Collins 1973; Smith 1973	secondary
+Petaurus norfolcensis	species	LitterSize	one or two	1	2	offspring	usually	140	Collins 1973; Smith 1973	secondary
+Petaurus norfolcensis	species	MaxLongevity_yr_mo	11 years and 11 months	11.9166666666667	11.9166666666667	years	recorded maximum; captive	140	Collins 1973; Jones 1982	secondary

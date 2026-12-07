@@ -1,0 +1,12 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+species_as_printed,"Species the statement is about, as printed in the account; empty for genus-level statements.",,,,info,,Nowak_1999_Macropus,,"Genus MACROPUS account, pp. 118-128."
+scope,Whether the statement is made for one species or for the genus as a whole.,,,,info,,Nowak_1999_Macropus,,"Genus MACROPUS account, pp. 118-128."
+variable,"The quantity the statement reports (HeadBodyLen_male_mm, EstrousCycle_d, GestationLen_d, DiapauseToBirth_d, PouchVacatedAge_d, WeaningAge_d, MaxLongevity_yr_mo, PopulationDensity_n_per_km2, etc.).",,,,info,,Nowak_1999_Macropus,"Sex-specific variables carry _male_/_female_; PermanentEmergenceAge_d keeps the printed abbreviated ranges 207-18 and 207-37 with bounds expanded to 207-218 and 207-237. Shared-figure statements (combined gray-kangaroo density, gray group sizes, wild gray maturity) are genus scope with the species named in the qualifier.","Genus MACROPUS account, pp. 118-128."
+value_as_printed,"The figure exactly as printed, ranges with an en dash.",,,,info,,Nowak_1999_Macropus,,"Genus MACROPUS account, pp. 118-128."
+value_low,Numeric lower bound of the printed figure (the value itself for point figures).,,,,secondary,,Nowak_1999_Macropus,"MaxLongevity_yr_mo is stored as decimal years (9 years 10 months = 9.8333). One-year intervals (weaning, interbirth) are stored as 365 days with a qualifier saying so.","Genus MACROPUS account, pp. 118-128."
+value_high,Numeric upper bound of the printed figure.,,,,secondary,,Nowak_1999_Macropus,,"Genus MACROPUS account, pp. 118-128."
+unit,Unit of the printed figure.,,,,info,,Nowak_1999_Macropus,,"Genus MACROPUS account, pp. 118-128."
+qualifier,"Printed hedge or status on the figure: about, approximately, average, usually, up to, at least, as early as, seldom exceeds, may reach or slightly exceed, estimated age, captive, wild; empty when the figure is stated plainly.",,,,info,,Nowak_1999_Macropus,,"Genus MACROPUS account, pp. 118-128."
+source_page,Printed book page the statement stands on.,,,,info,,Nowak_1999_Macropus,,"Genus MACROPUS account, pp. 118-128."
+nowak_source,"The authority Nowak cites in the sentence the figure comes from; empty where he cites none. Nowak is a compilation, so this is the provenance of his statement, one step down.",,,,info,,Nowak_1999_Macropus,,"Genus MACROPUS account, pp. 118-128."
+data_role,secondary for every row: Nowak 1999 is a secondary compilation throughout.,,,,info,,Nowak_1999_Macropus,,"Genus MACROPUS account, pp. 118-128."

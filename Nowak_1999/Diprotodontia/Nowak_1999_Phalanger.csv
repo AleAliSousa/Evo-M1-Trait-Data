@@ -1,0 +1,8 @@
+"species_as_printed","scope","variable","value_as_printed","value_low","value_high","unit","qualifier","source_page","nowak_source","data_role"
+"","genus","AdultBodyMass_kg","1.1–5.0",1.1,5,"kg","",96,"Flannery 1990b; Laurie and Hill 1954; Menzies and Pernetta 1986","secondary"
+"","genus","HeadBodyLen_mm","320–580",320,580,"mm","",96,"Flannery 1990b; Laurie and Hill 1954; Menzies and Pernetta 1986","secondary"
+"","genus","TailLen_mm","250–470",250,470,"mm","",96,"Flannery 1990b; Laurie and Hill 1954; Menzies and Pernetta 1986","secondary"
+"","genus","LitterSize","single pouch young",1,1,"offspring","",97,"","secondary"
+"","genus","MaxLongevity_yr_mo","at least 11 years",11,11,"years","at least",97,"","secondary"
+"Phalanger orientalis","species","DietPlantSpecies_n","about 30",30,30,"species","about",97,"Menzies and Pernetta 1986","secondary"
+"Phalanger orientalis","species","HomeRange_ha","1",1,1,"ha","about",97,"Menzies and Pernetta 1986","secondary"

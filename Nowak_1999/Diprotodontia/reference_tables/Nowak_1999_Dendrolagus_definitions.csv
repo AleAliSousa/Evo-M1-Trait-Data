@@ -1,0 +1,12 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+species_as_printed,"Species the statement is about, as printed in the account (Dendrolagus matschiei etc.); empty for genus-level statements.",,,,info,"Dendrolagus (10 species as listed p. 108)",Nowak_1999_Dendrolagus,,"Genus DENDROLAGUS account, pp. 108-110."
+scope,"Whether the statement is made for one species or for the genus as a whole.",,,,info,,Nowak_1999_Dendrolagus,,"Genus DENDROLAGUS account, pp. 108-110."
+variable,"The quantity the statement reports (HeadBodyLen_mm, GestationLen_d, AltitudinalRange_m, PouchEmergenceAge_d, etc.).",,,,info,,Nowak_1999_Dendrolagus,"PouchEmergenceAge_d and LateSucklingAge_d are the printed young-development ages; the account states no weaning age, and neither variable is a weaning figure.","Genus DENDROLAGUS account, pp. 108-110."
+value_as_printed,"The figure exactly as printed, ranges with an en dash.",,,,info,,Nowak_1999_Dendrolagus,,"Genus DENDROLAGUS account, pp. 108-110."
+value_low,Numeric lower bound of the printed figure (the value itself for point figures).,,,,secondary,,Nowak_1999_Dendrolagus,"MaxLongevity_yr_mo is stored as decimal years (20 years 2 months = 20.1667).","Genus DENDROLAGUS account, pp. 108-110."
+value_high,Numeric upper bound of the printed figure.,,,,secondary,,Nowak_1999_Dendrolagus,,"Genus DENDROLAGUS account, pp. 108-110."
+unit,Unit of the printed figure.,,,,info,,Nowak_1999_Dendrolagus,,"Genus DENDROLAGUS account, pp. 108-110."
+qualifier,"Printed hedge or status on the figure: about, approximately, average, maximum recorded (wild-caught), record, still living; empty when the figure is stated plainly.",,,,info,,Nowak_1999_Dendrolagus,"still living marks a longevity age of an animal alive at the report date, not a completed lifespan.","Genus DENDROLAGUS account, pp. 108-110."
+source_page,Printed book page the statement stands on.,,,,info,,Nowak_1999_Dendrolagus,,"Genus DENDROLAGUS account, pp. 108-110."
+nowak_source,"The authority Nowak cites in the sentence the figure comes from; empty where he cites none. Nowak is a compilation, so this is the provenance of his statement, one step down.",,,,info,,Nowak_1999_Dendrolagus,,"Genus DENDROLAGUS account, pp. 108-110."
+data_role,secondary for every row: Nowak 1999 is a secondary compilation throughout.,,,,info,,Nowak_1999_Dendrolagus,,"Genus DENDROLAGUS account, pp. 108-110."

@@ -342,7 +342,7 @@ subspecies_key <- rbind(subspecies_key, subspecies_default)
 # value is served under the label with a one-side token (step 32: _unilateral_,
 # _left_ or _right_, delimited by underscores, anywhere after the label's first
 # segment and before the measure word: Neocortex_unilateral_N.n,
-# Facial_left_volume_Dunn2018 (mm3); a label that only starts with Left_ or
+# Amygdala_unilateral_neuron_number (count); a label that only starts with Left_ or
 # Right_ is not one). Each dataset named in
 # the key has a flags file written by its merge (Species, Variable, flag,
 # detail); the two flags below are the ones that mark a doubled value.

@@ -2663,6 +2663,7 @@ Anatomy,Dysgranular_insular_cortex_Vol.mm3,structure,Dysgranular_insular_cortex,
 Anatomy,EntorhinalCortex_Vol.mm3,structure,EntorhinalCortex,True,True
 Anatomy,Epithalamus_Vol.mm3,structure,Epithalamus,True,True
 Anatomy,Facial_motor_nucleus_left_Vol.mm3,structure,Facial_motor_nucleus,True,True
+Anatomy,Facial_motor_nucleus_Vol.mm3,structure,Facial_motor_nucleus,True,True
 Anatomy,Fascia_dentata_Vol.mm3,structure,Fascia_dentata,True,True
 Anatomy,FlocculonodularLobe_Vol.mm3,structure,FlocculonodularLobe,True,True
 Anatomy,FrontalCortex_grey_matter_Vol.mm3,structure,FrontalCortex,True,True
@@ -2678,6 +2679,7 @@ Anatomy,Hippocampus_retrocommissuralis_Vol.mm3,structure,Hippocampus_retrocommis
 Anatomy,Hippocampus_Vol.mm3,structure,Hippocampus,True,True
 Anatomy,HP_HS_fibers_Vol.mm3,structure,HP_HS_fibers,True,True
 Anatomy,Hypoglossal_nucleus_left_Vol.mm3,structure,Hypoglossal_nucleus,True,True
+Anatomy,Hypoglossal_nucleus_Vol.mm3,structure,Hypoglossal_nucleus,True,True
 Anatomy,Hypothalamus_Vol.mm3,structure,Hypothalamus,True,True
 Anatomy,Insula_left_Vol.mm3,structure,Insula,True,True
 Anatomy,Insula_right_Vol.mm3,structure,Insula,True,True
@@ -2745,6 +2747,7 @@ Anatomy,Total_brain_volume_Vol.mm3,structure,Total_brain_volume,True,True
 Anatomy,Tractus_olfactorius_lateralis_Vol.mm3,structure,Tractus_olfactorius_lateralis,True,True
 Anatomy,Tractus_opticus_Vol.mm3,structure,Tractus_opticus,True,True
 Anatomy,Trigeminal_motor_nucleus_left_Vol.mm3,structure,Trigeminal_motor_nucleus,True,True
+Anatomy,Trigeminal_motor_nucleus_Vol.mm3,structure,Trigeminal_motor_nucleus,True,True
 Anatomy,Tuberculum_olfactorium_Vol.mm3,structure,Tuberculum_olfactorium,True,True
 Anatomy,Ventral_pons_Vol.mm3,structure,Ventral_pons,True,True
 Anatomy,Ventricle_mm^3,structure,Ventricles,True,True
@@ -4696,7 +4699,7 @@ Units,Dysgranular_insular_cortex_Vol.mm3,unit,mm3,True,True
 Units,EntorhinalCortex_Vol.mm3,unit,mm3,True,True
 Units,Epithalamus_Vol.mm3,unit,mm3,True,True
 Units,Facial_motor_nucleus_left_Vol.mm3,unit,mm3,True,True
-Units,Facial_volume_Dunn2018 (mm3),unit,mm3,True,True
+Units,Facial_motor_nucleus_Vol.mm3,unit,mm3,True,True
 Units,Fascia_dentata_Vol.mm3,unit,mm3,True,True
 Units,Flocculonodular_lobe_volume_Smaers2011 (mm3),unit,mm3,True,True
 Units,FlocculonodularLobe_Vol.mm3,unit,mm3,True,True
@@ -4724,7 +4727,7 @@ Units,Hippocampus_retrocommissuralis_Vol.mm3,unit,mm3,True,True
 Units,Hippocampus_Vol.mm3,unit,mm3,True,True
 Units,HP_HS_fibers_Vol.mm3,unit,mm3,True,True
 Units,Hypoglossal_nucleus_left_Vol.mm3,unit,mm3,True,True
-Units,Hypoglossal_volume_Dunn2018 (mm3),unit,mm3,True,True
+Units,Hypoglossal_nucleus_Vol.mm3,unit,mm3,True,True
 Units,Hypothalamus_Vol.mm3,unit,mm3,True,True
 Units,Insula_left_Vol.mm3,unit,mm3,True,True
 Units,Insula_right_Vol.mm3,unit,mm3,True,True
@@ -4816,7 +4819,7 @@ Units,Total_brain_volume_Vol.mm3,unit,mm3,True,True
 Units,Tractus_olfactorius_lateralis_Vol.mm3,unit,mm3,True,True
 Units,Tractus_opticus_Vol.mm3,unit,mm3,True,True
 Units,Trigeminal_motor_nucleus_left_Vol.mm3,unit,mm3,True,True
-Units,Trigeminal_volume_Dunn2018 (mm3),unit,mm3,True,True
+Units,Trigeminal_motor_nucleus_Vol.mm3,unit,mm3,True,True
 Units,Tuberculum_olfactorium_Vol.mm3,unit,mm3,True,True
 Units,Ventral_pons_Vol.mm3,unit,mm3,True,True
 Units,Ventricle_mm^3,unit,mm3,True,True
@@ -6212,7 +6215,7 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),EntorhinalCortex_Vol.mm3,measure_class,structure_volume,True,True
 (key),Epithalamus_Vol.mm3,measure_class,structure_volume,True,True
 (key),Facial_motor_nucleus_left_Vol.mm3,measure_class,structure_volume,True,True
-(key),Facial_volume_Dunn2018 (mm3),measure_class,structure_volume,True,True
+(key),Facial_motor_nucleus_Vol.mm3,measure_class,structure_volume,True,True
 (key),Fascia_dentata_Vol.mm3,measure_class,structure_volume,True,True
 (key),Flocculonodular_lobe_volume_Smaers2011 (mm3),measure_class,structure_volume,True,True
 (key),FlocculonodularLobe_Vol.mm3,measure_class,structure_volume,True,True
@@ -6240,7 +6243,7 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Hippocampus_Vol.mm3,measure_class,structure_volume,True,True
 (key),HP_HS_fibers_Vol.mm3,measure_class,structure_volume,True,True
 (key),Hypoglossal_nucleus_left_Vol.mm3,measure_class,structure_volume,True,True
-(key),Hypoglossal_volume_Dunn2018 (mm3),measure_class,structure_volume,True,True
+(key),Hypoglossal_nucleus_Vol.mm3,measure_class,structure_volume,True,True
 (key),Hypothalamus_Vol.mm3,measure_class,structure_volume,True,True
 (key),Insula_left_Vol.mm3,measure_class,structure_volume,True,True
 (key),Insula_right_Vol.mm3,measure_class,structure_volume,True,True
@@ -6332,7 +6335,7 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Tractus_olfactorius_lateralis_Vol.mm3,measure_class,structure_volume,True,True
 (key),Tractus_opticus_Vol.mm3,measure_class,structure_volume,True,True
 (key),Trigeminal_motor_nucleus_left_Vol.mm3,measure_class,structure_volume,True,True
-(key),Trigeminal_volume_Dunn2018 (mm3),measure_class,structure_volume,True,True
+(key),Trigeminal_motor_nucleus_Vol.mm3,measure_class,structure_volume,True,True
 (key),Tuberculum_olfactorium_Vol.mm3,measure_class,structure_volume,True,True
 (key),Ventral_pons_Vol.mm3,measure_class,structure_volume,True,True
 (key),Ventricle_mm^3,measure_class,structure_volume,True,True
@@ -7763,10 +7766,7 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),EntorhinalCortex_Vol.mm3,domain,brain structure & size,True,True
 (key),Epithalamus_Vol.mm3,domain,brain structure & size,True,True
 (key),Facial_motor_nucleus_left_Vol.mm3,domain,brain structure & size,True,True
-(key),Facial_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
-Units,Facial_left_volume_Dunn2018 (mm3),unit,mm3,True,True
-(key),Facial_left_volume_Dunn2018 (mm3),measure_class,structure_volume,True,True
-(key),Facial_left_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
+(key),Facial_motor_nucleus_Vol.mm3,domain,brain structure & size,True,True
 (key),Fascia_dentata_Vol.mm3,domain,brain structure & size,True,True
 (key),Flocculonodular_lobe_volume_Smaers2011 (mm3),domain,brain structure & size,True,True
 (key),FlocculonodularLobe_Vol.mm3,domain,brain structure & size,True,True
@@ -7794,10 +7794,7 @@ Units,Facial_left_volume_Dunn2018 (mm3),unit,mm3,True,True
 (key),Hippocampus_Vol.mm3,domain,brain structure & size,True,True
 (key),HP_HS_fibers_Vol.mm3,domain,brain structure & size,True,True
 (key),Hypoglossal_nucleus_left_Vol.mm3,domain,brain structure & size,True,True
-(key),Hypoglossal_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
-Units,Hypoglossal_left_volume_Dunn2018 (mm3),unit,mm3,True,True
-(key),Hypoglossal_left_volume_Dunn2018 (mm3),measure_class,structure_volume,True,True
-(key),Hypoglossal_left_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
+(key),Hypoglossal_nucleus_Vol.mm3,domain,brain structure & size,True,True
 (key),Hypothalamus_Vol.mm3,domain,brain structure & size,True,True
 (key),Insula_left_Vol.mm3,domain,brain structure & size,True,True
 (key),Insula_right_Vol.mm3,domain,brain structure & size,True,True
@@ -7889,10 +7886,7 @@ Units,Hypoglossal_left_volume_Dunn2018 (mm3),unit,mm3,True,True
 (key),Tractus_olfactorius_lateralis_Vol.mm3,domain,brain structure & size,True,True
 (key),Tractus_opticus_Vol.mm3,domain,brain structure & size,True,True
 (key),Trigeminal_motor_nucleus_left_Vol.mm3,domain,brain structure & size,True,True
-(key),Trigeminal_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
-Units,Trigeminal_left_volume_Dunn2018 (mm3),unit,mm3,True,True
-(key),Trigeminal_left_volume_Dunn2018 (mm3),measure_class,structure_volume,True,True
-(key),Trigeminal_left_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
+(key),Trigeminal_motor_nucleus_Vol.mm3,domain,brain structure & size,True,True
 (key),Tuberculum_olfactorium_Vol.mm3,domain,brain structure & size,True,True
 (key),Ventral_pons_Vol.mm3,domain,brain structure & size,True,True
 (key),Ventricle_mm^3,domain,brain structure & size,True,True

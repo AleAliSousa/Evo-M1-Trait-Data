@@ -279,8 +279,8 @@ sr_hemi_short <- function(h) { h <- as.character(h); h[is.na(h)] <- ""; sub("[[:
 sr_hemi_suffix <- function(h) { s <- sr_hemi_short(h); ifelse(nzchar(s), paste0(" [", s, "]"), "") }
 # A one-hemisphere value is served under the both-hemisphere label with a
 # _unilateral_, _left_ or _right_ token after the structure and before the measure word
-# (Insula_left_Vol.mm3 beside Insula_Vol.mm3; Facial_left_volume_Dunn2018 (mm3) beside
-# Facial_volume_Dunn2018 (mm3)). sr_hemi_base() gives the label without the (first) token.
+# (Insula_left_Vol.mm3 beside Insula_Vol.mm3; Amygdala_unilateral_neuron_number (count) beside
+# Amygdala_neuron_number (count)). sr_hemi_base() gives the label without the (first) token.
 sr_hemi_base <- function(labels) sub("_(unilateral|left|right)(?=_|$)", "", labels, perl = TRUE)
 # For the row(s) `d` of one shown value: the same species' value on the other
 # footing, read from `data` (Species, Variable, Value, Hemispheres) -- the

@@ -1,0 +1,4 @@
+"species_as_printed","scope","variable","value_as_printed","value_low","value_high","unit","qualifier","source_page","nowak_source","data_role"
+"Xenuromys barbatus","species","AdultBodyMass_kg","900–1,100 grams",0.9,1.1,"kg","of three male specimens (printed 'weight of three was'); printed in grams, converted to kg",1551,"Flannery 1990b","secondary"
+"Xenuromys barbatus","species","HeadBodyLen_mm","275–340",275,340,"mm","of five male specimens",1551,"Flannery 1990b","secondary"
+"Xenuromys barbatus","species","TailLen_mm","220–84",NA,NA,"mm","of four male specimens (printed 'tail length of four', continuing 'of five male specimens'); as printed (reversed range, an apparent misprint, presumably for 220-284; no numeric bounds)",1551,"Flannery 1990b","secondary"

@@ -1,0 +1,8 @@
+"species_as_printed","scope","variable","value_as_printed","value_low","value_high","unit","qualifier","source_page","nowak_source","data_role"
+"Distoechurus pennatus","species","AdultBodyMass_g","38–62",38,62,"grams","",144,"Flannery 1990b","secondary"
+"Distoechurus pennatus","species","HeadBodyLen_mm","103–32",NA,NA,"mm","as printed (evident misprint; upper bound printed without its leading 1, presumably 103–132)",144,"Flannery 1990b","secondary"
+"Distoechurus pennatus","species","TailLen_mm","126–55",NA,NA,"mm","as printed (evident misprint; upper bound printed without its leading 1, presumably 126–155)",144,"Flannery 1990b","secondary"
+"Distoechurus pennatus","species","MaxLongevity_yr_mo","20 months",1.66666666666667,1.66666666666667,"years","as long as; captive",145,"Collins 1973; Flannery 1990b; Woolley 1982a; Ziegler 1977","secondary"
+"Distoechurus pennatus","species","SocialGroupSize","alone",1,1,"individuals","most individuals seem to nest alone",145,"","secondary"
+"Distoechurus pennatus","species","TeatNumber","one",1,1,"teats","females; medially placed, in a well-developed pouch",145,"","secondary"
+"Distoechurus pennatus","species","TeatNumber","two lateral",2,2,"teats","females; also reported",145,"","secondary"

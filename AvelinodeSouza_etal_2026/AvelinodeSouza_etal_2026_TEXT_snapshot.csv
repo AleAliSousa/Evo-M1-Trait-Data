@@ -1,0 +1,6 @@
+"record_id","specimen","quantity","value_as_printed","source_wording","locator"
+"T1","BB1","Superior colliculi volume (paired)","2.58 cm3","The volume of the paired superior colliculi in Baird's beaked whale was 2.58 cm3 and 2.45 cm3 for BB1 and BB2, respectively, occupying 0.05% of the total brain volume for both specimens.","journal p. 11, Results, Brainstem"
+"T2","BB2","Superior colliculi volume (paired)","2.45 cm3","The volume of the paired superior colliculi in Baird's beaked whale was 2.58 cm3 and 2.45 cm3 for BB1 and BB2, respectively, occupying 0.05% of the total brain volume for both specimens.","journal p. 11, Results, Brainstem"
+"T3","BB1","Gyrification index (GI)","5.16","The cerebral cortex is highly gyrencephalic. The calculated GIs were 5.16 for BB1 and 5.35 for BB2.","journal p. 4, Results, Telencephalon"
+"T4","BB2","Gyrification index (GI)","5.35","The cerebral cortex is highly gyrencephalic. The calculated GIs were 5.16 for BB1 and 5.35 for BB2.","journal p. 4, Results, Telencephalon"
+"T5","BB1 and BB2","Amygdala volume -- TEXT statement (conflicts with Table 2; evidence only)","3.27 cm3 (BB1) and 4.31 cm3 (BB2)","The amygdala volumes were 3.27 cm3 and 4.31 cm3, occupying 0.07 and 0.09% of total brain volume for BB1 and BB2, respectively.","journal p. 5, Results, Telencephalon"

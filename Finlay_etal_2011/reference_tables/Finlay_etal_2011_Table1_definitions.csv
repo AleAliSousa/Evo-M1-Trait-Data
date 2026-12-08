@@ -1,0 +1,6 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+species,species of all rows (the table reports laboratory mouse strains),,,,info,Mus musculus,Finlay_etal_2011_Table1,,Table 1
+mouse_strain,mouse strain as printed in the table's column header,,,,info,Mus musculus,Finlay_etal_2011_Table1,"twelve strain columns as printed, incl. the second CAST/Ei column headed 'CAST/Ei 433a'","Table 1, column headers"
+structure_as_printed,brain structure abbreviation as printed in the table's row labels,,,,info,Mus musculus,Finlay_etal_2011_Table1,"mes, di, cer, med, tel, sept, schiz, striat, obulb, hippo, neo, palaeo as printed","Table 1, row labels"
+volume_mm3,volume of the structure in mm3 as printed,,Vol.mm3,strain value,primary,Mus musculus,Finlay_etal_2011_Table1,"structure definitions (inclusions) are those of Reep et al. 2007, per the table caption",Table 1
+source,item identifier,,,,info,Mus musculus,Finlay_etal_2011_Table1,,

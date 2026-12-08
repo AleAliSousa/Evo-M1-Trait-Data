@@ -1,0 +1,8 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_g	105–1,450	105	1450	grams		132	Flannery and Schouten 1994; Winter in Strahan 1983	secondary
+	genus	HeadBodyLen_mm	about 167–368	167	368	mm	about	132	Flannery and Schouten 1994; Winter in Strahan 1983	secondary
+	genus	TailLen_mm	151–395	151	395	mm		132	Flannery and Schouten 1994; Winter in Strahan 1983	secondary
+	genus	TeatNumber	four	4	4	teats	females; normally only two are functional	132		secondary
+	genus	LitterSize	two	2	2	offspring	usually	133	Winter in Strahan 1983	secondary
+	genus	PouchEmergenceAge_mo	four to five	4	5	months		133	Winter in Strahan 1983	secondary
+Pseudochirulus forbesi	species	LitterSize	single	1	1	offspring	usually	133	Flannery 1990b	secondary

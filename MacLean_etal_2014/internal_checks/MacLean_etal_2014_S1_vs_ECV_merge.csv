@@ -11,27 +11,27 @@ Canis familiaris,86.96,False,,,,19
 Canis lupus,127.06,False,,,,20
 Elephas maximus,4752.25,False,,,,21
 Daubentonia madagascariensis,44.85,True,44.85,Isler,0.0,5
-Eulemur macaco,24.51,True,24.51,Isler; Powell,0.0,5
+Eulemur macaco,24.51,True,24.51,Isler,0.0,5
 Pan paniscus,341.29,True,341.29,Isler,0.0,5
-Eulemur fulvus,25.77,True,25.77,Isler; Powell,0.0,5
-Cebus apella,66.63,True,64.136,Powell,2.494,5
-Pan troglodytes,368.35,True,357.713,Powell,10.637,5
-Propithecus coquereli,26.21,True,30.19,Isler; Powell,-3.98,5
-Rhinopithecus roxellana,117.76,True,117.76,Isler; Powell,0.0,5
-Leontopithecus chrysomelas,12.83,True,11.84,Isler; Powell,0.99,5
-Gorilla gorilla,490.41,True,433.735,Powell,56.675,5
-Papio hamadryas,146.17,True,137.0,Powell,9.17,5
-Macaca fascicularis,63.98,True,60.934,Powell,3.046,5
-Callithrix jacchus,7.24,True,7.24,Isler; Powell; Seymour,0.0,5
-Eulemur mongoz,20.17,True,20.17,Isler; Powell; Seymour,0.0,5
-Papio anubis,167.42,True,156.056,Powell,11.364,5
-Pongo pygmaeus,377.38,True,339.564,Powell,37.816,5
-Eulemur rubriventer,26.23,True,26.23,Isler; Powell,0.0,5
-Macaca mulatta,88.98,True,88.553,Isler; Seymour,0.427,5
-Lemur catta,22.9,True,22.9,Isler; Powell; Seymour,0.0,5
-Varecia variegata,32.12,True,32.12,Isler; Powell; Seymour,0.0,5
-Ateles geoffroyi,105.09,True,103.459,Powell,1.631,5
-Saimiri sciureus,24.14,True,23.523,Powell,0.617,5
-Macaca arctoides,100.7,True,100.7,Isler,0.0,5
+Eulemur fulvus,25.77,True,25.77,Isler,0.0,5
+Cebus apella,66.63,False,,,,5
+Pan troglodytes,368.35,True,421.675,Isler; Seymour,-53.325,5
+Propithecus coquereli,26.21,True,30.19,Isler,-3.98,5
+Rhinopithecus roxellana,117.76,True,117.76,Isler,0.0,5
+Leontopithecus chrysomelas,12.83,True,11.84,Isler,0.99,5
+Gorilla gorilla,490.41,True,490.41,Isler,0.0,5
+Papio hamadryas,146.17,True,151.335,Isler; Seymour,-5.165,5
+Macaca fascicularis,63.98,True,58.89,Isler; Seymour,5.09,5
+Callithrix jacchus,7.24,True,6.92,Isler; Seymour,0.32,5
+Eulemur mongoz,20.17,True,20.085,Isler; Seymour,0.085,5
+Papio anubis,167.42,True,167.42,Isler,0.0,5
+Pongo pygmaeus,377.38,True,377.38,Isler,0.0,5
+Eulemur rubriventer,26.23,True,26.23,Isler,0.0,5
+Macaca mulatta,88.98,True,83.59,Isler; Seymour,5.39,5
+Lemur catta,22.9,True,22.95,Isler; Seymour,-0.05,5
+Varecia variegata,32.12,True,29.06,Isler; Seymour,3.06,5
+Ateles geoffroyi,105.09,True,105.09,Isler,0.0,5
+Saimiri sciureus,24.14,True,22.07,Isler; Seymour,2.07,5
+Macaca arctoides,100.7,False,,,,5
 Scurius niger,8.72,False,,,,"22,23"
 Meriones unguiculatus,1.13,False,,,,"22,23"

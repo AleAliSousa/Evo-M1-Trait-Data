@@ -1,25 +1,1903 @@
 "script","status","error","start_time","end_time","elapsed_seconds"
-"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Amunts_etal_2005/Amunts_etal_2005_Table1.R","FAILED","Error in utils::unzip(zip_path, list = TRUE) : 
-  zip file '/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/__ReadMe.xlsx' cannot be opened
-Calls: <Anonymous> ... <Anonymous> -> read_fun -> <Anonymous> -> <Anonymous>
-Execution halted","2026-11-14 12:43:45.905889","2026-11-14 12:43:47.037536",1.13164687156677
-"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/__merging_brain_mass/brain_mass_compiled.R","FAILED","Error: 40 source column(s) have no documented brain-size basis; review /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/__merging_brain_mass/brain_mass_basis_missing.csv. No partial merge was written.
-Execution halted","2026-11-14 13:08:52.411463","2026-11-14 13:08:58.750652",6.33918905258179
-"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/_checks/body_ecology_species_parsing.R","FAILED","Error in file(filename, ""r"") : cannot open the connection
-Calls: parse -> file
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Babushina_etal_1991/Babushina_etal_1991_Figures1-3_crosscheck.R","FAILED","Error: expected one column matching '^P, dB \(rel\. 1 '
+Execution halted","2026-12-07 16:39:28.919996","2026-12-07 16:39:29.318657",0.398660898208618
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baldoni_etal_2025/Baldoni_etal_2025_Table1_snapshot.R","FAILED","Error: Frozen snapshot already exists: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baldoni_etal_2025/Baldoni_etal_2025_Table1_snapshot.csv
+Execution halted","2026-12-07 16:39:39.337986","2026-12-07 16:39:39.650741",0.312755107879639
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baldoni_etal_2025/Baldoni_etal_2025_Table2.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:39:40.144127","2026-12-07 16:39:40.659522",0.515395164489746
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baldoni_etal_2025/Baldoni_etal_2025_TableS1.R","FAILED","New names:
+• `` -> `...1`
+• `` -> `...2`
+• `` -> `...3`
+• `` -> `...4`
+• `` -> `...5`
+• `` -> `...6`
+Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:39:40.664755","2026-12-07 16:39:41.245221",0.580465793609619
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baldoni_etal_2025/Baldoni_etal_2025_TableS2.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:39:41.252091","2026-12-07 16:39:41.763816",0.511725187301636
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baldoni_etal_2025/Baldoni_etal_2025_TableS3.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:39:41.770475","2026-12-07 16:39:42.24596",0.47548508644104
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baldoni_etal_2025/Baldoni_etal_2025_TableS4.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:39:42.252164","2026-12-07 16:39:42.78541",0.533246040344238
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Barger__2012/Barger__2012_Table4.2.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:40:08.212231","2026-12-07 16:40:08.626447",0.414216041564941
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table2_snapshot.R","FAILED","Error: REFUSING to overwrite differing frozen snapshot /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table2_snapshot.csv
+Execution halted","2026-12-07 16:40:31.246431","2026-12-07 16:40:31.928244",0.68181300163269
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table28_snapshot.R","FAILED","Reading word coordinates from the PDF ...
+Checking the extractor against the two frozen snapshots ...
+Error in guard(""Table10"", 56:63, c(""n"", ""OBL"", ""MES"", ""CER"", ""DIE"", ""TEL""),  : 
+  Table10: 272 rows re-derived, frozen snapshot has 339
+Execution halted","2026-12-07 16:40:35.791181","2026-12-07 16:40:36.593417",0.802235841751099
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table30_snapshot.R","FAILED","Reading word coordinates from the PDF ...
+Checking the extractor against the two frozen snapshots ...
+Error in guard(""Table10"", 56:63, c(""n"", ""OBL"", ""MES"", ""CER"", ""DIE"", ""TEL""),  : 
+  Table10: 272 rows re-derived, frozen snapshot has 339
+Execution halted","2026-12-07 16:40:37.214413","2026-12-07 16:40:38.085965",0.871551990509033
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table36_snapshot.R","FAILED","Reading word coordinates from the PDF ...
+Checking the extractor against the two frozen snapshots ...
+Error in guard(""Table10"", 56:63, c(""n"", ""OBL"", ""MES"", ""CER"", ""DIE"", ""TEL""),  : 
+  Table10: 272 rows re-derived, frozen snapshot has 339
+Execution halted","2026-12-07 16:40:40.803873","2026-12-07 16:40:41.591128",0.787255048751831
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table39_snapshot.R","FAILED","Reading word coordinates from the PDF ...
+Checking the extractor against the two frozen snapshots ...
+Error in guard(""Table10"", 56:63, c(""n"", ""OBL"", ""MES"", ""CER"", ""DIE"", ""TEL""),  : 
+  Table10: 272 rows re-derived, frozen snapshot has 339
+Execution halted","2026-12-07 16:40:42.077942","2026-12-07 16:40:42.865067",0.787125110626221
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table42_snapshot.R","FAILED","Reading word coordinates from the PDF ...
+Checking the extractor against the two frozen snapshots ...
+Error in guard(""Table10"", 56:63, c(""n"", ""OBL"", ""MES"", ""CER"", ""DIE"", ""TEL""),  : 
+  Table10: 272 rows re-derived, frozen snapshot has 339
+Execution halted","2026-12-07 16:40:43.361365","2026-12-07 16:40:44.152499",0.791133880615234
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table45_snapshot.R","FAILED","Reading word coordinates from the PDF ...
+Checking the extractor against the two frozen snapshots ...
+Error in guard(""Table10"", 56:63, c(""n"", ""OBL"", ""MES"", ""CER"", ""DIE"", ""TEL""),  : 
+  Table10: 272 rows re-derived, frozen snapshot has 339
+Execution halted","2026-12-07 16:40:44.768308","2026-12-07 16:40:45.716099",0.94779109954834
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table48_snapshot.R","FAILED","Reading word coordinates from the PDF ...
+Checking the extractor against the two frozen snapshots ...
+Error in guard(""Table10"", 56:63, c(""n"", ""OBL"", ""MES"", ""CER"", ""DIE"", ""TEL""),  : 
+  Table10: 272 rows re-derived, frozen snapshot has 339
+Execution halted","2026-12-07 16:40:46.378582","2026-12-07 16:40:47.264247",0.885664939880371
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table5_snapshot.R","FAILED","TOTAL ROWS: 392 (342 species + 50 section headers)
+Error: REFUSING to overwrite differing frozen snapshot /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table5_snapshot.csv
+Execution halted","2026-12-07 16:40:47.832015","2026-12-07 16:40:48.977982",1.14596700668335
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Baron_etal_1996/Baron_etal_1996_Table51_snapshot.R","FAILED","Reading word coordinates from the PDF ...
+Checking the extractor against the two frozen snapshots ...
+Error in guard(""Table10"", 56:63, c(""n"", ""OBL"", ""MES"", ""CER"", ""DIE"", ""TEL""),  : 
+  Table10: 272 rows re-derived, frozen snapshot has 339
+Execution halted","2026-12-07 16:40:49.53017","2026-12-07 16:40:50.360563",0.830393075942993
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Bjugn_Gundersen_1993/Bjugn_Gundersen_1993_Table1.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:41:03.32185","2026-12-07 16:41:03.748468",0.426617860794067
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Bjugn_Gundersen_1993/Bjugn_Gundersen_1993_Table3.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:41:04.289283","2026-12-07 16:41:04.729053",0.439769983291626
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Bjugn_Gundersen_1993/Bjugn_Gundersen_1993_Table4.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:41:04.73738","2026-12-07 16:41:05.144438",0.407058000564575
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Butti_etal_2015/Butti_etal_2015_Table1_snapshot.R","FAILED","Error in which(startsWith(l10, ""Table 1 Summary"")):(grep(""^[0-9]+ Brain Struct Funct"",  : 
+  NA/NaN argument
+Execution halted","2026-12-07 16:41:34.651067","2026-12-07 16:41:35.429602",0.778534889221191
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Charvet_etal_2013/Charvet_etal_2013_Table1.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:42:01.556201","2026-12-07 16:42:02.033322",0.477121114730835
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Charvet_etal_2013/Charvet_etal_2013_Table2.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:42:02.038112","2026-12-07 16:42:02.470474",0.432362079620361
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Charvet_etal_2013/Charvet_etal_2013_Table4.R","FAILED","Warning message:
+3 Table 4 arithmetic mismatch(es); see item README 
+Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:42:02.477946","2026-12-07 16:42:02.916674",0.438727855682373
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Charvet_etal_2017/Charvet_etal_2017_Table1.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:42:04.173562","2026-12-07 16:42:04.667327",0.493764877319336
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Charvet_etal_2017/Charvet_etal_2017_Table2.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:42:05.096558","2026-12-07 16:42:05.610355",0.513796806335449
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Christensen_etal_2007/Christensen_etal_2007_Table1.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:42:08.750695","2026-12-07 16:42:09.218716",0.468020915985107
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Christensen_etal_2007/Christensen_etal_2007_Table2.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:42:09.224563","2026-12-07 16:42:09.681234",0.456670999526978
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Christensen_etal_2007/Christensen_etal_2007_Table3.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:42:09.687123","2026-12-07 16:42:10.160778",0.473654985427856
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Christensen_etal_2007/Christensen_etal_2007_Table4.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:42:10.16554","2026-12-07 16:42:10.631609",0.466068983078003
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/ClippertonAllen_etal_2019/ClippertonAllen_etal_2019_TableS2.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:42:18.045303","2026-12-07 16:42:18.564077",0.518773794174194
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/deMagalhães_Costa_2009/deMagalhães_Costa_2009_AnAgebuild2009.R","FAILED","Error: Expected one AddON registry row for deMagalhães_Costa_2009_AnAgebuild2009
+Execution halted","2026-12-07 16:42:45.511105","2026-12-07 16:42:46.412022",0.900917053222656
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/deRooij_etal_2016/deRooij_etal_2016_Table2_snapshot.R","FAILED","Error: Frozen snapshot already exists: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/deRooij_etal_2016/deRooij_etal_2016_Table2_snapshot.csv
+Execution halted","2026-12-07 16:43:00.213018","2026-12-07 16:43:00.44037",0.227352142333984
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Drury_etal_1996/Drury_etal_1996_Table2_snapshot.R","FAILED","Error: Drury_etal_1996_Table2_snapshot.csv is frozen and differs from this block; not overwritten. Set EVOM1_UNFREEZE=""Drury_etal_1996_Table2"" to replace it on purpose.
+Execution halted","2026-12-07 16:43:28.491001","2026-12-07 16:43:28.754095",0.263094186782837
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Dupont_etal_2026/stats/stats.R","FAILED","Loading required package: carData
+Loading required package: MASS
+Loading required package: mvtnorm
+Loading required package: phytools
+Loading required package: maps
+
+Attaching package: ‘patchwork’
+
+The following object is masked from ‘package:MASS’:
+
+    area
+
+Error in file(file, ""rt"") : cannot open the connection
+Calls: read.csv -> read.table -> file
 In addition: Warning message:
-In file(filename, ""r"") :
-  cannot open file '__merging_body_ecology/body_ecology_compiled.R': No such file or directory
-Execution halted","2026-11-14 13:12:29.145963","2026-11-14 13:12:29.716911",0.570948123931885
+In file(file, ""rt"") :
+  cannot open file 'IPGeneral.csv': No such file or directory
+Execution halted","2026-12-07 16:43:34.00634","2026-12-07 16:43:35.421181",1.41484093666077
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Feix_etal_2015/Feix_etal_2015_Table1_snapshot.R","FAILED","Error: Frozen snapshot exists; refusing overwrite
+Execution halted","2026-12-07 16:44:08.12609","2026-12-07 16:44:08.418995",0.292904853820801
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Feix_etal_2015/Feix_etal_2015_Table1.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:44:08.423805","2026-12-07 16:44:08.848472",0.424667119979858
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/GalánAcedo_etal_2019/GalánAcedo_etal_2019_BodyMass.R","FAILED","Error: Register this item in __ReadMe.xlsx, or set DATASET_REGISTRY to the supplied staging workbook
+Execution halted","2026-12-07 16:44:36.154189","2026-12-07 16:44:36.808783",0.65459394454956
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/GalánAcedo_etal_2019/GalánAcedo_etal_2019_DielActivity.R","FAILED","Error: Register this item in __ReadMe.xlsx, or set DATASET_REGISTRY to the supplied staging workbook
+Execution halted","2026-12-07 16:44:36.813064","2026-12-07 16:44:37.516966",0.703902006149292
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/GalánAcedo_etal_2019/GalánAcedo_etal_2019_Habitat.R","FAILED","Error: Register this item in __ReadMe.xlsx, or set DATASET_REGISTRY to the supplied staging workbook
+Execution halted","2026-12-07 16:44:37.524271","2026-12-07 16:44:38.343753",0.819482088088989
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/GalánAcedo_etal_2019/GalánAcedo_etal_2019_HomeRange.R","FAILED","Error: Register this item in __ReadMe.xlsx, or set DATASET_REGISTRY to the supplied staging workbook
+Execution halted","2026-12-07 16:44:38.351703","2026-12-07 16:44:39.105422",0.753719091415405
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/GalánAcedo_etal_2019/GalánAcedo_etal_2019_IUCNPoptrendRealm.R","FAILED","Error: Register this item in __ReadMe.xlsx, or set DATASET_REGISTRY to the supplied staging workbook
+Execution halted","2026-12-07 16:44:39.113108","2026-12-07 16:44:39.908118",0.795010089874268
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/GalánAcedo_etal_2019/GalánAcedo_etal_2019_Locomotion.R","FAILED","Error: Register this item in __ReadMe.xlsx, or set DATASET_REGISTRY to the supplied staging workbook
+Execution halted","2026-12-07 16:44:39.940153","2026-12-07 16:44:40.630254",0.690101146697998
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/GalánAcedo_etal_2019/GalánAcedo_etal_2019_TrophicGuild.R","FAILED","Error: Register this item in __ReadMe.xlsx, or set DATASET_REGISTRY to the supplied staging workbook
+Execution halted","2026-12-07 16:44:40.63531","2026-12-07 16:44:41.343229",0.707919120788574
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Glendenning_Masterton_1998/internal_checks/Glendenning_Masterton_1998_Table4_internal_check.R","FAILED","Error: nrow(snap) == 54L is not TRUE
+Execution halted","2026-12-07 16:45:23.903449","2026-12-07 16:45:24.168922",0.265472888946533
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Glezer_etal_1993/Glezer_etal_1993_Table1.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:45:24.389011","2026-12-07 16:45:24.883408",0.494397163391113
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Glezer_etal_1993/Glezer_etal_1993_Table2.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:45:24.899288","2026-12-07 16:45:25.406608",0.507320165634155
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Glezer_etal_1993/Glezer_etal_1993_Table3.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:45:25.411847","2026-12-07 16:45:25.998366",0.586519002914429
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Gómez_etal_2016/Gómez_etal_2016_TableIXA.R","FAILED","Error: length(ix) == 1L is not TRUE
+Execution halted","2026-12-07 16:45:26.5174","2026-12-07 16:45:27.008397",0.490997076034546
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Harvey_CluttonBrock_1985/Harvey_CluttonBrock_1985_Table1.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 16:45:54.362595","2026-12-07 16:45:54.955607",0.593011856079102
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Heffner_etal_2014/Heffner_etal_2014_Figure3_snapshot.R","FAILED","Error: REFUSING to overwrite differing frozen snapshot /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Heffner_etal_2014/Heffner_etal_2014_Figure3_snapshot.csv
+Execution halted","2026-12-07 16:52:05.661491","2026-12-07 16:52:07.127982",1.46649098396301
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Heffner_etal_2014/Heffner_etal_2014_Figure9_snapshot.R","FAILED","Error: REFUSING to overwrite differing frozen snapshot /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Heffner_etal_2014/Heffner_etal_2014_Figure9_snapshot.csv
+Execution halted","2026-12-07 16:52:08.550096","2026-12-07 16:52:09.436671",0.886574983596802
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Heffner_etal_2014/Heffner_etal_2014_Figures10-11_snapshot.R","FAILED","Error: REFUSING to overwrite differing frozen snapshot /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Heffner_etal_2014/Heffner_etal_2014_Figures10-11_snapshot.csv
+Execution halted","2026-12-07 16:52:10.906679","2026-12-07 16:52:11.953365",1.04668617248535
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/HerculanoHouzel_etal_2007/HerculanoHouzel_etal_2007_SITable2.R","FAILED","Error: Expected exactly one AddON row for HerculanoHouzel_etal_2007_SITable2
+Execution halted","2026-12-07 16:52:59.043884","2026-12-07 16:52:59.501001",0.457116842269897
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/HerculanoHouzel_etal_2014/HerculanoHouzel_etal_2014_Table1_snapshot.R","FAILED","Error: Frozen snapshot exists: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/HerculanoHouzel_etal_2014/HerculanoHouzel_etal_2014_Table1_snapshot.csv
+Execution halted","2026-12-07 16:53:03.152936","2026-12-07 16:53:03.551077",0.398140907287598
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/HerculanoHouzel_etal_2014/HerculanoHouzel_etal_2014_Table2_snapshot.R","FAILED","Error: Frozen snapshot exists: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/HerculanoHouzel_etal_2014/HerculanoHouzel_etal_2014_Table2_snapshot.csv
+Execution halted","2026-12-07 16:53:04.083738","2026-12-07 16:53:04.431589",0.347850799560547
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Hevner_etal_1995/Hevner_etal_1995_Figure31_snapshot.R","FAILED","Hevner_etal_1995_Figure31: rendered page 24 at 600 dpi: 6600 x 4500 px
+A: frame x 1193-2437 y 593-1387; 7 ticks; 12 bars
+B: frame x 1189-2431 y 1471-2267; 7 ticks; 12 bars
+C: frame x 1183-2423 y 2355-3151; 10 ticks; 11 bars
+Error: Hevner_etal_1995_Figure31_snapshot.csv: the frozen snapshot on disk differs from this run (different renderer/version?). Refusing to overwrite. Compare the two, and move the superseded file to archive/ before re-running.
+Execution halted","2026-12-07 16:53:31.029651","2026-12-07 16:53:34.997729",3.96807813644409
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Hevner_etal_1995/Hevner_etal_1995_Figure32_snapshot.R","FAILED","Hevner_etal_1995_Figure32: rendered page 26 at 600 dpi: 6600 x 4500 px
+frame x 2071-3589 y 601-1719; 6 ticks; 11 bars
+Error: Hevner_etal_1995_Figure32_snapshot.csv: the frozen snapshot on disk differs from this run (different renderer/version?). Refusing to overwrite. Compare the two, and move the superseded file to archive/ before re-running.
+Execution halted","2026-12-07 16:53:36.149981","2026-12-07 16:53:39.695271",3.54528999328613
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Hutsler_etal_2005/Hutsler_etal_2005_Table1.R","FAILED","species_key.csv has no Hutsler2005 rows; using PROPOSED_species_key_rows.csv
+Error: identical(names(snapshot), c(""Order"", ""Common Name"", ""Scientific Name"",  .... is not TRUE
+Execution halted","2026-12-07 16:54:09.306871","2026-12-07 16:54:09.609352",0.302481174468994
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Huttenlocher__1979/Huttenlocher__1979_Figure3_snapshot.R","FAILED","Error: REFUSING to overwrite differing frozen snapshot /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Huttenlocher__1979/Huttenlocher__1979_Figure3_snapshot.csv
+Execution halted","2026-12-07 16:54:09.969061","2026-12-07 16:54:10.788666",0.819605112075806
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Huttenlocher__1979/Huttenlocher__1979_Figure4_snapshot.R","FAILED","Error: REFUSING to overwrite differing frozen snapshot /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Huttenlocher__1979/Huttenlocher__1979_Figure4_snapshot.csv
+Execution halted","2026-12-07 16:54:12.516303","2026-12-07 16:54:13.24393",0.727627038955688
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Huttenlocher__1979/Huttenlocher__1979_Figure5_snapshot.R","FAILED","Error: REFUSING to overwrite differing frozen snapshot /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Huttenlocher__1979/Huttenlocher__1979_Figure5_snapshot.csv
+Execution halted","2026-12-07 16:54:14.791526","2026-12-07 16:54:15.401933",0.610406875610352
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Huttenlocher__1979/Huttenlocher__1979_Figure6_snapshot.R","FAILED","Error: REFUSING to overwrite differing frozen snapshot /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Huttenlocher__1979/Huttenlocher__1979_Figure6_snapshot.csv
+Execution halted","2026-12-07 16:54:16.83881","2026-12-07 16:54:17.492071",0.653260946273804
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Itoh_etal_2001/Itoh_etal_2001_Figure2_snapshot.R","FAILED","Error: Frozen snapshot differs; review before replacing.
+Execution halted","2026-12-07 16:54:28.622532","2026-12-07 16:54:28.935956",0.313424110412598
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Kappeler_Pereira_2003/Kappeler_Pereira_2003_Appendix.R","FAILED","Error: No LH_appendix.xlsx next to this script and no LibreOffice (soffice) on PATH to convert LH_appendix.xls.
+Execution halted","2026-12-07 16:55:31.432065","2026-12-07 16:55:31.815257",0.38319206237793
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Kazu_etal_2014/Kazu_etal_2014_Table2_snapshot.R","FAILED","Error: Frozen snapshot exists: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Kazu_etal_2014/Kazu_etal_2014_Table2_snapshot.csv
+Execution halted","2026-12-07 16:56:24.170764","2026-12-07 16:56:24.611705",0.440941095352173
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Kowiański_etal_1999/Kowiański_etal_1999_Table1.R","FAILED","Error in build_source_table(folder, item_name, base) : 
+  Registry entry missing for Kowiański_etal_1999_Table1
+Execution halted","2026-12-07 16:56:56.749665","2026-12-07 16:56:57.31111",0.561444997787476
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Kowiański_etal_1999/Kowiański_etal_1999_Table2.R","FAILED","Error in build_source_table(folder, item_name, base) : 
+  Registry entry missing for Kowiański_etal_1999_Table2
+Execution halted","2026-12-07 16:56:57.315671","2026-12-07 16:56:57.935863",0.620192050933838
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Lázaro_etal_2021/Lázaro_etal_2021_Databrainregions.R","FAILED","Error in eval(quote({ : 
+  Cannot locate script: Lázaro_etal_2021_Databrainregions.R
+Calls: local -> eval.parent -> eval -> eval -> eval -> eval
+Execution halted","2026-12-07 16:57:22.353417","2026-12-07 16:57:22.605786",0.252369165420532
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Lázaro_etal_2021/Lázaro_etal_2021_Dataskullbrain.R","FAILED","Error in eval(quote({ : 
+  Cannot locate script: Lázaro_etal_2021_Dataskullbrain.R
+Calls: local -> eval.parent -> eval -> eval -> eval -> eval
+Execution halted","2026-12-07 16:57:22.610706","2026-12-07 16:57:22.825786",0.21508002281189
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Lázaro_etal_2021/Lázaro_etal_2021_Table1_snapshot.R","FAILED","Error: Frozen snapshot exists; refusing overwrite
+Execution halted","2026-12-07 16:57:22.830583","2026-12-07 16:57:23.057657",0.227073907852173
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Lázaro_etal_2021/Lázaro_etal_2021_Table2_snapshot.R","FAILED","Error: Frozen snapshot exists; refusing overwrite
+Execution halted","2026-12-07 16:57:23.57118","2026-12-07 16:57:23.885084",0.31390380859375
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Lethmate_Dücker_1973/Lethmate_Dücker_1973_Table4.R","FAILED","Error in build_source_table(folder, item_name, base) : 
+  Registry entry missing for Lethmate_Dücker_1973_Table4
+Execution halted","2026-12-07 16:57:25.390026","2026-12-07 16:57:26.104725",0.714698791503906
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Lindenfors__2002/Lindenfors__2002_TableA2_snapshot.R","FAILED","Error: Frozen snapshot already exists; refusing to overwrite it
+Execution halted","2026-12-07 16:57:32.869086","2026-12-07 16:57:33.153945",0.28485894203186
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Lindenfors__2002/Lindenfors__2002_TableA2.R","FAILED","Error: Expected exactly one AddON registry row
+Execution halted","2026-12-07 16:57:33.160099","2026-12-07 16:57:33.638972",0.478873014450073
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Melchionna_etal_2020_brain_shape/source_script.R","FAILED","Error in library(Arothron) : there is no package called ‘Arothron’
+Execution halted","2026-12-07 17:00:06.427168","2026-12-07 17:00:06.666481",0.239313125610352
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Naumann_etal_2016/Naumann_etal_2016_Table2.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 17:01:30.600962","2026-12-07 17:01:31.108722",0.507760047912598
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Naumann_etal_2016/Naumann_etal_2016_Table3.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 17:01:31.593545","2026-12-07 17:01:32.046878",0.453333139419556
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Naumann_etal_2016/Naumann_etal_2016_Table5.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 17:01:33.453223","2026-12-07 17:01:33.924029",0.470806121826172
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Naumann_etal_2016/Naumann_etal_2016_Table6.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 17:01:34.411003","2026-12-07 17:01:34.925321",0.514317989349365
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Nguyen_etal_2019/Nguyen_etal_2019_Table2.R","FAILED","Error: ncol(grid) == 10L is not TRUE
+Execution halted","2026-12-07 17:01:40.110586","2026-12-07 17:01:40.356044",0.245458126068115
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Norlén_etal_2019/Norlén_etal_2019_Figure2.R","FAILED","Error in build_source_table(folder, item_name, base) : 
+  Registry entry missing for Norlén_etal_2019_Figure2
+Execution halted","2026-12-07 17:01:48.785923","2026-12-07 17:01:49.387049",0.601125955581665
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Norlén_etal_2019/Norlén_etal_2019_Figure3.R","FAILED","Error in build_source_table(folder, item_name, base) : 
+  Registry entry missing for Norlén_etal_2019_Figure3
+Execution halted","2026-12-07 17:01:49.39222","2026-12-07 17:01:49.992247",0.600027084350586
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Norlén_etal_2019/Norlén_etal_2019_Table1.R","FAILED","Error in build_source_table(folder, item_name, base) : 
+  Registry entry missing for Norlén_etal_2019_Table1
+Execution halted","2026-12-07 17:01:49.997333","2026-12-07 17:01:50.610035",0.612701892852783
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Nowak_1999/Primates/Nowak_1999_Cebus.R","FAILED","[1] ""Population densities reported vary from about 1/sq km to 111/sq km""
+[1] ""Female Cebus normally give birth to a single young""
+[1] ""a captive C. capucinus lived about 55 years and a specimen of C. apella lived in captivity for more than 45 years""
+[1] ""full size and sexual maturity were reached by female C. capucinus at 4 years and by males at 8 years""
+[1] ""C. capucinus, 6–50; C. apella, 1–20; C. olivaceus, 6–15; and C. albifrons, 10–35""
+[1] ""a nomadic group of C. albifrons in the upper Amazon used a range of 3 sq km""
+[1] ""A group of 35 C. albifrons occupied a home range of 110–20 ha.""
+[1] ""a group of 27–30 C. capucinus had a home range of 24–40 ha""
+Error in file(file, ifelse(append, ""a"", ""w""), encoding = fileEncoding) : 
+  cannot open the connection
+Calls: <Anonymous> -> file
+In addition: Warning message:
+In file(file, ifelse(append, ""a"", ""w""), encoding = fileEncoding) :
+  cannot open file '/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Nowak_1999/__Public/comparative-data/10.56021%2F9780801857898_Nowak.tsv': No such file or directory
+Execution halted","2026-12-07 17:01:56.233555","2026-12-07 17:01:56.499699",0.266144037246704
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Plavcan_vanSchaik_1997_b/Plavcan_vanSchaik_1997_b_Table1_snapshot.R","FAILED","Error: identical(readBin(dest, ""raw"", n = file.info(dest)$size), readBin(tmp,  .... is not TRUE
+Execution halted","2026-12-07 17:02:37.054632","2026-12-07 17:02:37.460003",0.405370950698853
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Qi_etal_2023/internal_checks/Qi_etal_2023_Miller__2017_case_overlap.R","FAILED","Error in file(file, ""rt"") : cannot open the connection
+Calls: read.csv -> read.table -> file
+In addition: Warning message:
+In file(file, ""rt"") :
+  cannot open file '/Users/crossmodal/Documents/Automation/Qi_etal_2023/Qi_etal_2023_TableS1_snapshot.csv': No such file or directory
+Execution halted","2026-12-07 17:02:59.305392","2026-12-07 17:02:59.586814",0.281421899795532
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Ricklefs__2010/Ricklefs__2010_taxonomy_check.R","FAILED","Error in `[.data.frame`(snaps[[it]], , c(""section"", ""Order"", ""Family"",  : 
+  undefined columns selected
+Calls: do.call -> lapply -> FUN -> unique -> [ -> [.data.frame
+Execution halted","2026-12-07 17:03:44.738044","2026-12-07 17:03:45.16583",0.427785873413086
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Röhrs__1986/Röhrs__1986_Table1.R","FAILED","Error in eval(quote({ : 
+  Cannot locate this script; run it with Rscript or from RStudio.
+Calls: local -> eval.parent -> eval -> eval -> eval -> eval
+Execution halted","2026-12-07 17:03:50.548036","2026-12-07 17:03:50.769396",0.221359968185425
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Röhrs__1986/Röhrs__1986_Table2.R","FAILED","Error in eval(quote({ : 
+  Cannot locate this script; run it with Rscript or from RStudio.
+Calls: local -> eval.parent -> eval -> eval -> eval -> eval
+Execution halted","2026-12-07 17:03:50.777969","2026-12-07 17:03:51.030921",0.252952098846436
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Salvesen_etal_2015/Salvesen_etal_2015_Table1_snapshot.R","FAILED","Salvesen_etal_2015_Table1_snapshot.xlsx: frozen copy matches the extraction (unchanged)
+Error in repair_empty_drawing_rels(file.path(folder, paste0(item_name,  : 
+  grepl(""<dimension ref=\""A1\""/>"", xml, fixed = TRUE) is not TRUE
+Calls: repair_empty_drawing_rels -> stopifnot
+Execution halted","2026-12-07 17:03:58.554668","2026-12-07 17:03:59.323268",0.768599987030029
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Salvesen_etal_2015/Salvesen_etal_2015_Table4_snapshot.R","FAILED","Salvesen_etal_2015_Table4_snapshot.xlsx: frozen copy matches the extraction (unchanged)
+Error in repair_empty_drawing_rels(file.path(folder, paste0(item_name,  : 
+  grepl(""<dimension ref=\""A1\""/>"", xml, fixed = TRUE) is not TRUE
+Calls: repair_empty_drawing_rels -> stopifnot
+Execution halted","2026-12-07 17:03:59.85446","2026-12-07 17:04:00.488053",0.633593082427979
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Sarko_etal_2009/Sarko_etal_2009_Table1_snapshot.R","FAILED","Error: Frozen snapshot exists: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Sarko_etal_2009/Sarko_etal_2009_Table1_snapshot.csv
+Execution halted","2026-12-07 17:04:03.200483","2026-12-07 17:04:03.539611",0.339128017425537
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Sarko_etal_2009/Sarko_etal_2009_Table2_snapshot.R","FAILED","Error: Frozen snapshot exists: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Sarko_etal_2009/Sarko_etal_2009_Table2_snapshot.csv
+Execution halted","2026-12-07 17:04:04.040118","2026-12-07 17:04:04.415969",0.375850915908813
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Sherwood_etal_2007_a/Sherwood_etal_2007_a_Table2_snapshot.R","FAILED","Error: Sherwood_etal_2007_a_Table2_snapshot.csv differs from the frozen copy -- review Sherwood_etal_2007_a_Table2_snapshot_NEW.csv against the PDF before replacing it.
+Execution halted","2026-12-07 17:04:55.87312","2026-12-07 17:04:56.307145",0.434025049209595
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Sherwood_etal_2007_a/Sherwood_etal_2007_a_Table5_snapshot.R","FAILED","Error: Sherwood_etal_2007_a_Table5_snapshot.csv differs from the frozen copy -- review Sherwood_etal_2007_a_Table5_snapshot_NEW.csv against the PDF before replacing it.
+Execution halted","2026-12-07 17:04:57.058537","2026-12-07 17:04:57.541768",0.483231067657471
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Sherwood_etal_2010/Sherwood_etal_2010_SupplementaryTableS1_snapshot.R","FAILED","Error: LibreOffice (soffice) not found on PATH.
+Execution halted","2026-12-07 17:05:00.807601","2026-12-07 17:05:01.068112",0.260510921478271
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Soto_etal_2022/Soto_etal_2022_TableS3.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 17:05:28.862442","2026-12-07 17:05:29.326027",0.463584899902344
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Soto_etal_2022/Soto_etal_2022_TableS4.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 17:05:29.331282","2026-12-07 17:05:29.754389",0.423107147216797
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Soto_etal_2022/Soto_etal_2022_TableS5.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 17:05:29.775062","2026-12-07 17:05:30.313133",0.538070917129517
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Soto_etal_2022/Soto_etal_2022_TableS6.R","FAILED","Error: Expected one AddON registry row
+Execution halted","2026-12-07 17:05:30.322755","2026-12-07 17:05:30.869533",0.546777963638306
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Stacho_etal_2024/Stacho_etal_2024_Table2_snapshot.R","FAILED","Error: Frozen snapshot exists and differs from a fresh capture: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Stacho_etal_2024/Stacho_etal_2024_Table2_snapshot.csv
+Execution halted","2026-12-07 17:05:33.083353","2026-12-07 17:05:33.442037",0.358684062957764
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Varnäs_etal_2020/Varnäs_etal_2020_Table1_snapshot.R","FAILED","Fontconfig warning: We will not regenerate the cache because some cache files were generated by a newer version (0x2012003) of Fontconfig. Please regenerate the cache with the latest version of Fontconfig to avoid any unexpected behavior. (current version: 0x2012002)
+Varnäs_etal_2020_Table1_snapshot.xlsx: frozen copy matches a fresh extraction (not rewritten)
+Error in repair_empty_drawing_rels(snap_file, dimension = ""G18"") : 
+  grepl(""<dimension ref=\""A1\""/>"", xml, fixed = TRUE) is not TRUE
+Calls: repair_empty_drawing_rels -> stopifnot
+Execution halted","2026-12-07 17:06:36.759395","2026-12-07 17:06:37.675893",0.916498184204102
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Wu_etal_2000/Wu_etal_2000_Figure21_snapshot.R","FAILED","Error: Frozen snapshot differs; inspect source before replacement.
+Execution halted","2026-12-07 17:07:18.554012","2026-12-07 17:07:18.810355",0.256342887878418
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/____EvoM1_TraitTable/EvoM1_read_cellcounts_data.R","FAILED","── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.1     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.3     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Warning message:
+Values from `Value` are not uniquely identified; output will contain list-cols.
+• Use `values_fn = list` to suppress this warning.
+• Use `values_fn = {summary_fun}` to summarise duplicates.
+• Use the following dplyr code to identify duplicates.
+  {data} |>
+  dplyr::summarise(n = dplyr::n(), .by = c(Species, Variable)) |>
+  dplyr::filter(n > 1L) 
+Warning message:
+Values from `Source` are not uniquely identified; output will contain
+list-cols.
+• Use `values_fn = list` to suppress this warning.
+• Use `values_fn = {summary_fun}` to summarise duplicates.
+• Use the following dplyr code to identify duplicates.
+  {data} |>
+  dplyr::summarise(n = dplyr::n(), .by = c(Species, Variable)) |>
+  dplyr::filter(n > 1L) 
+Error: writexl cannot write column(s) of these types:
+  'Cerebellum_C.n' (column 3): list
+  'Cerebellum_N.n' (column 4): list
+  'Cerebellum_N.p.mg' (column 5): list
+  'Cerebellum_O.n' (column 6): list
+  'Cerebellum_O.p.N' (column 7): list
+  'Cerebellum_O.p.mg' (column 8): list
+  'Cerebellum_p.C.N' (column 9): list
+  'CerebralCortexNoHippocampus_C.n' (column 10): list
+  'CerebralCortexNoHippocampus_Mass.g' (column 11): list
+  'CerebralCortexNoHippocampus_N.n' (column 12): list
+  'CerebralCortexNoHippocampus_N.p.mg' (column 13): list
+  'CerebralCortexNoHippocampus_O.n' (column 14): list
+  'CerebralCortexNoHippocampus_O.p.N' (column 15): list
+  'CerebralCortexNoHippocampus_O.p.mg' (column 16): list
+  'CerebralCortexNoHippocampus_p.C.N' (column 17): list
+  'CerebralCortex_C.n' (column 18): list
+  'CerebralCortex_N.n' (column 19): list
+  'CerebralCortex_N.p.mg' (column 20): list
+  'CerebralCortex_O.n' (column 21): list
+  'CerebralCortex_O.p.N' (column 22): list
+  'CerebralCortex_O.p.mg' (co
+Execution halted","2026-12-07 17:07:36.938314","2026-12-07 17:07:38.786902",1.84858798980713
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/____EvoM1_TraitTable/EvoM1Gen_NoEstimates.R","FAILED","── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.1     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.3     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Processing item: Spinelli_etal_2009_Table2 
+Processing item: Semendeferi_etal_1998_TABLE2 
+Processing item: Semendeferi_etal_1998_TABLE4 
+Processing item: Semendeferi_etal_1998_TABLE5 
+Processing item: Felleman_etal_1997_Connectivity 
+Processing item: Krubitzer_etal_1997_ResultsText 
+Processing item: Jacobs_etal_1997_Table1 
+Processing item: Jacobs_etal_1997_Table2 
+Processing item: Huffman_etal_1999_TABLE2 
+Processing item: Catania_etal_1999_Table1 
+Processing item: Elston_etal_1999_ResultsText 
+Processing item: Elston_etal_1999_TABLE1 
+Processing item: Elston_etal_1999_TABLE4 
+Processing item: Elston_etal_1999_TABLE5 
+Processing item: Elston_etal_1999_TABLE6 
+Processing item: Frost_etal_2000_TABLE1 
+Processing item: West_Slomianka_1998_Table1 
+Processing item: West_Slomianka_1998_CorrigendumTable1 
+Processing item: Matano__2001_TABLE2 
+Processing item: Semendeferi_etal_2001_TABLE2 
+Processing item: Semendeferi_etal_2001_TABLE3 
+Processing item: Semendeferi_etal_2001_TABLE4 
+Processing item: Wu_etal_2000_Figure21 
+Processing item: Haug__1987_TABLE2 
+Processing item: Jacobs_Deegan_1993_TextResults 
+Processing item: Sherwood_etal_2004_TABLEI 
+Processing item: Sherwood_etal_2004_unpublishedviaDeCasien 
+Processing item: Posada_Colell_2007_TableI 
+Processing item: Laska_etal_2008_Figure5 
+Processing item: Graham__2011_TABLEI 
+Processing item: deAndrade_deSousa_2018_TABLE4 
+Processing item: Gillette_etal_1973_ResultsText 
+Processing item: Armstrong__1979_Tables1-9 
+Processing item: Barger_etal_2007_TABLE1 
+Processing item: Barrickman_Lin_2010_Table1 
+Processing item: Barks_etal_2014_Fig4A 
+Processing item: Barks_etal_2014_Fig5A 
+Processing item: Barks_etal_2014_TABLE1 
+Processing item: Barks_etal_2014_TABLE2 
+Processing item: Barks_etal_2014_unpublishedviaDeCasien 
+Processing item: Nunn_Samson_2018_SupplementaryTable1 
+Processing item: Nunn_Samson_2018_Table1 
+Processing item: Kennedy_etal_1978_Table 
+Processing item: Kennedy_etal_1978_Text 
+Processing item: Chugani_etal_1987_Figure2A 
+Processing item: Chugani_etal_1987_Figure2B-D 
+Processing item: Chugani_etal_1987_Table1 
+Processing item: Chugani_etal_1987_Table2 
+Processing item: Christensen_etal_2007_Table1 
+Processing item: Christensen_etal_2007_Table2 
+Processing item: Christensen_etal_2007_Table3 
+Processing item: Christensen_etal_2007_Table4 
+Processing item: Hakeem_etal_2009_Table1 
+Processing item: Heffner_Heffner_2010_b_Table1 
+Processing item: Bahney_vonBartheld_2018_TABLE1 
+Processing item: Bahney_vonBartheld_2018_TABLE2 
+Processing item: Bahney_vonBartheld_2018_TABLE3 
+Processing item: Bahney_vonBartheld_2018_TABLE4 
+Processing item: Rivara_etal_2003_TABLE1 
+Processing item: Bush_Allman_2004_b_TABLE1 
+Processing item: Bush_Allman_2004_b_TABLE2 
+Processing item: Bush_Allman_2004_b_TABLE3 
+Processing item: Heesy__2004_Table1 
+Processing item: Heffner__2004_TABLE1 
+Processing item: Elston_etal_2005_b_TABLE1 
+Processing item: Elston_etal_2005_b_TABLE2 
+Processing item: Elston_etal_2005_b_TABLE3 
+Processing item: Elston_etal_2005_b_TABLE4 
+Processing item: Hakeem_etal_2005_Table2 
+Processing item: Elston_etal_2006_Table1 
+Processing item: Sherwood_etal_2007_Table1 
+Processing item: Sherwood_etal_2007_Table2 
+Processing item: Raghanti_etal_2008_a_Table2 
+Processing item: Azevedo_etal_2009_Table1 
+Processing item: Butti_etal_2009_Table1 
+Processing item: Butti_etal_2009_Table5 
+Processing item: Butti_etal_2009_Table6 
+Processing item: Campi_Krubitzer_2010_Table2 
+Processing item: Campi_Krubitzer_2010_Table3 
+Processing item: Sarko_etal_2011_ResultsText 
+Processing item: Manger_etal_2012_Table1 
+Processing item: Giannaris_Rosene_2012_Table4 
+Processing item: Giannaris_Rosene_2012_Table5 
+Processing item: Barger_etal_2012_Table1 
+Processing item: Barger_etal_2012_Table3 
+Processing item: Seelke_etal_2014_Table1 
+Processing item: Seelke_etal_2014_Table3 
+Processing item: Seelke_etal_2014_Table4 
+Processing item: Seelke_etal_2014_Table5 
+Processing item: HerculanoHouzel_etal_2016_Table2 
+Processing item: Jacobs_etal_2016_Table1 
+Processing item: Naumann_etal_2016_Table2 
+Processing item: Naumann_etal_2016_Table3 
+Processing item: Naumann_etal_2016_Table4 
+Processing item: Naumann_etal_2016_Table5 
+Processing item: Naumann_etal_2016_Table6 
+Processing item: Dell_etal_2016_Table4 
+Processing item: Johnson_etal_2016_Table1 
+Processing item: Charvet_etal_2017_Table1 
+Processing item: Charvet_etal_2017_Table2 
+Processing item: Jacobs_etal_2018_Table3 
+Processing item: Jacobs_etal_2018_Table5 
+Processing item: Piguet_etal_2018_Table2 
+Processing item: Falcone_etal_2019_TABLE1 
+Processing item: Falcone_etal_2019_TABLE2 
+Processing item: Nguyen_etal_2019_Table2 
+Processing item: HerculanoHouzel_etal_2020_TABLE1 
+Processing item: HerculanoHouzel_etal_2020_TABLE2 
+Processing item: HerculanoHouzel_etal_2020_TABLE3 
+Processing item: Jacob_etal_2021_FIGURE4 
+Processing item: Jacob_etal_2021_TABLE1 
+Processing item: Jacob_etal_2021_TABLE2 
+Processing item: Jacob_etal_2021_TABLE3 
+Processing item: Munger_etal_2022_TABLE1 
+Processing item: Munger_etal_2022_TABLE4 
+Processing item: Karl_etal_2024_TABLE1 
+Processing item: AvelinodeSouza_etal_2025_TABLE1 
+Processing item: Lassek_Rasmussen_1940_Table1 
+Processing item: Latimer_Sawin_1955_TABLE1 
+Processing item: Latimer_Sawin_1955_TABLE2 
+Processing item: Latimer_Sawin_1955_TABLE4 
+Processing item: Latimer_Sawin_1955_TABLE5 
+Processing item: Latimer_Sawin_1955_TABLE6 
+Processing item: Latimer_Sawin_1955_TABLE7 
+Processing item: Krompecher_Lipak_1966_Table2 
+Processing item: Künzle_Akert_1977_Connectivity 
+Processing item: Barbas_Mesulam_1981_Connectivity 
+Processing item: OKusky_Colonnier_1982_Table2 
+Processing item: OKusky_Colonnier_1982_Table3 
+Processing item: OKusky_Colonnier_1982_Table4 
+Processing item: Schwartz_GoldmanRakic_1984_Connectivity 
+Processing item: VanEssen_etal_1986_Connectivity 
+Processing item: Ungerleider_Desimone_1986_a_Connectivity 
+Processing item: Ungerleider_Desimone_1986_b_Connectivity 
+Processing item: Newsome_etal_1986_Connectivity 
+Processing item: Perkel_etal_1986_Connectivity 
+Processing item: Zilles_etal_1986_Table1 
+Processing item: Zilles_etal_1986_Table2 
+Processing item: Huerta_etal_1987_Connectivity 
+Processing item: Colby_etal_1988_Connectivity 
+Processing item: Barbas__1988_Connectivity 
+Processing item: Nudo_Masterton_1988_TABLE1 
+Processing item: Slomianka_West_1989_Table1 
+Processing item: Seltzer_Pandya_1989_a_Connectivity 
+Processing item: Barbas_Pandya_1989_Connectivity 
+Processing item: Cavada_GoldmanRakic_1989_a_Connectivity 
+Processing item: Seltzer_Pandya_1989_b_Connectivity 
+Processing item: West_Gundersen_1990_Table1 
+Processing item: West_Gundersen_1990_Table2 
+Processing item: Andersen_etal_1990_Connectivity 
+Processing item: Boussaoud_etal_1990_Connectivity 
+Processing item: Nudo_Masterton_1990_III_ResultsText 
+Processing item: Nudo_Masterton_1990_IV_Figure2A 
+Processing item: Heffner_Heffner_1992_a_TABLE1 
+Processing item: Hevner_WongRiley_1992_OrdinalLaminar 
+Processing item: Hevner_WongRiley_1992_Text 
+Processing item: Andersen_etal_1992_Table4 
+Processing item: Andersen_etal_1992_Table5 
+Processing item: Andersen_etal_1992_Table6 
+Processing item: Andersen_etal_1992_Table7 
+Processing item: Bjugn_Gundersen_1993_Table1 
+Processing item: Bjugn_Gundersen_1993_Table2 
+Processing item: Bjugn_Gundersen_1993_Table3 
+Processing item: Bjugn_Gundersen_1993_Table4 
+Processing item: Bjugn_Gundersen_1993_Table5 
+Processing item: Bjugn_Gundersen_1993_Table6 
+Processing item: Nudo_etal_1995_TABLE1 
+Processing item: Nudo_etal_1995_TABLE2 
+Processing item: Nudo_etal_1995_TABLE3 
+Processing item: Nudo_etal_1995_TABLE4 
+Processing item: Nudo_etal_1995_TABLE5 
+Processing item: Nelson_etal_2011_Table3 
+Processing item: Hanson_etal_2018_Table2 
+Processing item: Hanson_etal_2018_Table3 
+Processing item: Lázaro_etal_2021_Table1 
+Processing item: Lázaro_etal_2021_Table2 
+Processing item: Lázaro_etal_2021_Table3 
+Processing item: Faurby_etal_2018_Traitdata 
+Processing item: Soria_etal_2021_Traitdatareported 
+Processing item: Erbaba_etal_2025_Table1 
+Processing item: MedinaGonzález__2026_SupplementaryFile1 
+Processing item: MedinaGonzález__2026_SupplementaryFile2 
+Processing item: MedinaGonzález__2026_SupplementaryFile3 
+Processing item: Balcarcel_etal_2022_SD1 
+Processing item: Nykjær_etal_2017_Table2 
+Processing item: Varnäs_etal_2020_Table1 
+Processing item: Plavcan_etal_1995_Table1 
+Processing item: MacLarnon__1996_Table1 
+Processing item: Plavcan_vanSchaik_1997_b_Table1 
+Processing item: Smith_Jungers_1997_Table5 
+Processing item: Rilling_Insel_1999_Table1 
+Processing item: Semendeferi_Damasio_2000_Table2 
+Processing item: Changizi__2003_Table1 
+Processing item: Kirk_Kay_2004_Table1 
+Processing item: Kirk_Kay_2004_Table2 
+Processing item: Heffner_Heffner_1992_b_TABLE34.1 
+Processing item: Heffner_Heffner_1992_b_TABLE34.2 
+Processing item: Stephan_etal_1991_Table10 
+Processing item: Stephan_etal_1991_Table13 
+Processing item: Stephan_etal_1991_Table16 
+Processing item: Stephan_etal_1991_Table19 
+Processing item: Stephan_etal_1991_Table2 
+Processing item: Stephan_etal_1991_Table22 
+Processing item: Stephan_etal_1991_Table25 
+Processing item: Stephan_etal_1991_Table28 
+Processing item: Stephan_etal_1991_Table31 
+Processing item: Stephan_etal_1991_Table34 
+Processing item: Stephan_etal_1991_Table37 
+Processing item: Stephan_etal_1991_Table40 
+Processing item: Stephan_etal_1991_Table43 
+Processing item: Stephan_etal_1991_Table46 
+Processing item: Stephan_etal_1991_Table49 
+Processing item: Stephan_etal_1991_Table5 
+Processing item: Stephan_etal_1991_Table52 
+Processing item: Stephan_etal_1991_Table55 
+Processing item: Stephan_etal_1991_Table58 
+Processing item: Stephan_etal_1991_Table61 
+Processing item: Stephan_etal_1991_Table64 
+Processing item: Stephan_etal_1991_Table65 
+Processing item: Stephan_etal_1991_Table68 
+Processing item: Stephan_etal_1991_Table71 
+Processing item: Stephan_etal_1991_Table8 
+Processing item: Canale_etal_2013_Text 
+Processing item: Zimmermann__2017_Table5.1 
+Processing item: Braitenberg_Schüz_1998_Figure62 
+Processing item: Braitenberg_Schüz_1998_Text 
+Processing item: Seltzer_Pandya_1984_Connectivity 
+Processing item: Kruska_Rohrs_1974_Table2 
+Processing item: Kruska_Rohrs_1974_Table3 
+Processing item: Schleifenbaum__1973_Tables1-2 
+Processing item: Ebinger__1974_Tables3-4 
+Processing item: Wenstrup__1984_Figure8 
+Processing item: Wenstrup__1984_Figures3-5 
+Processing item: Westergaard_Hyatt_1994_Figure1 
+Processing item: Westergaard_Hyatt_1994_Figure2 
+Processing item: Nakanishi_etal_1997_TABLEII 
+Processing item: Nakanishi_etal_1997_Text 
+Processing item: Schusterman__1981_Table1 
+Processing item: Jacobs_etal_2019_TableS1 
+Processing item: Jacobs_etal_2019_TableS2 
+Processing item: Nummela_etal_2013_TableS2 
+Processing item: Heffner_etal_2016_Table1 
+Processing item: Heffner_etal_2020_Figure3 
+Processing item: Flydal_etal_2001_Table2 
+Processing item: Changizi__2001_Figure3 
+Processing item: Amunts_etal_2005_Table1 
+Processing item: Sherwood_etal_2009_Table1 
+Processing item: Sherwood_etal_2009_Table3 
+Processing item: Gatome_etal_2010_a_Table1 
+Processing item: Gatome_etal_2010_a_Table2 
+Processing item: Lewitus_etal_2012_a_Table1 
+Processing item: Lewitus_etal_2012_a_Table2 
+Processing item: Lewitus_etal_2012_a_Table4 
+Processing item: Lewitus_etal_2012_a_TableS1A 
+Processing item: Collins_etal_2013_Table1 
+Processing item: Fu_etal_2013_Table1 
+Processing item: Patzke_etal_2015_Table1 
+Processing item: Patzke_etal_2015_Table2 
+Processing item: Raghanti_etal_2015_Table1 
+Processing item: Jacobs_etal_2015_Table1 
+Processing item: Jacobs_etal_2015_Table3 
+Processing item: Jacobs_etal_2015_Table4 
+Processing item: Butti_etal_2015_Table1 
+Processing item: Peruffo_etal_2019_Table2 
+Processing item: Jang__2026_SupplementaryMaterialReferences 
+Processing item: Jang__2026_SupplementaryTableS1 
+Processing item: Jang__2026_SupplementaryTableS2 
+Processing item: Jang__2026_SupplementaryTableS3 
+Processing item: Nelson_etal_2015_Table1 
+Processing item: Fan_etal_2017_Table1 
+Processing item: Morino_etal_2017_Table3 
+Processing item: Kerney_etal_2017_OnlineResource1 
+Processing item: Kerney_etal_2017_OnlineResource2 
+Processing item: Norlén_etal_2019_Figure1 
+Processing item: Norlén_etal_2019_Figure2 
+Processing item: Norlén_etal_2019_Figure3 
+Processing item: Norlén_etal_2019_Table1 
+Processing item: Schniter_PenaherreraAguirre_2026_data 
+Processing item: Llorente_etal_2009_TableI 
+Processing item: Llorente_etal_2009_TableII 
+Processing item: Gamba_etal_2015_TableI 
+Processing item: Gamba_etal_2015_TableSII 
+Processing item: Gamba_etal_2015_TableSIII 
+Processing item: Gamba_etal_2015_TableSIV 
+Processing item: Gamba_etal_2015_TableSV 
+Processing item: Gamba_etal_2015_TableSVI 
+Processing item: Gamba_etal_2015_TableSVII 
+Processing item: Gamba_etal_2015_TableSVIII 
+Processing item: Laska_etal_2009_Table1 
+Processing item: Mesulam_etal_1977_Connectivity 
+Processing item: Huttenlocher__1979_Figure3 
+Processing item: Huttenlocher__1979_Figure4 
+Processing item: Huttenlocher__1979_Figure5 
+Processing item: Huttenlocher__1979_Figure6 
+Processing item: Rockland_Pandya_1979_Connectivity 
+Processing item: Desimone_etal_1980_Connectivity 
+Processing item: Seltzer_Pandya_1980_Connectivity 
+Processing item: Yukie_Iwai_1985_Connectivity 
+Processing item: Heiss_etal_1985_TABLEI 
+Processing item: Heiss_etal_1985_Text 
+Processing item: Sahlin_etal_1987_TABLEIV 
+Processing item: Sahlin_etal_1987_TABLEV 
+Processing item: Sahlin_etal_1987_TABLEVI 
+Processing item: Sahlin_etal_1987_TABLEVII 
+Processing item: Bjugn__1993_TABLEI 
+Processing item: Bjugn__1993_TABLEII 
+Processing item: Bjugn__1993_TABLEIII 
+Processing item: Bjugn__1993_TABLEIV 
+Processing item: Bjugn__1993_TABLEV 
+Processing item: Seltzer_Pandya_1976_Connectivity 
+Processing item: Fisher_etal_1969_CSTDistribution 
+Processing item: Dom_etal_1971_motormapCST 
+Processing item: Buchsbaum_etal_1989_TableI 
+Processing item: Buchsbaum_etal_1989_Text 
+Processing item: Cragg__1969_Connectivity 
+Processing item: Perry_Cowey_1985_Table1 
+Processing item: Burkhalter_etal_1986_Connectivity 
+Processing item: Jacobs_Neitz_1987_Table1 
+Processing item: Dunbar__1992_Table1 
+Processing item: Campbell_Tobler_1984_Table1 
+Processing item: Leichnetz__1980_Connectivity 
+Processing item: Passero_etal_1981_TABLEII 
+Processing item: GoldmanRakic_etal_1984_Connectivity 
+Processing item: Barbas_Mesulam_1985_Connectivity 
+Processing item: Hevner_etal_1995_Figure31 
+Processing item: Hevner_etal_1995_Figure32 
+Processing item: Hevner_etal_1995_OrdinalLaminar 
+Processing item: Hevner_etal_1995_Text 
+Processing item: Kelly_etal_1986_ResultsText 
+Processing item: Heffner_Heffner_1992_c_ResultsText 
+Processing item: Heffner_Heffner_1992_c_TABLEI 
+Processing item: Frost_Masterton_1994_Figure3 
+Processing item: Frost_Masterton_1994_ResultsText 
+Processing item: Heffner_etal_1994_c_Figure7 
+Processing item: Heffner_etal_1994_c_Table1 
+Processing item: Heffner_etal_1994_a_Figure1 
+Processing item: Heffner_etal_1994_a_Figure2 
+Processing item: Heffner_etal_1994_b_Figure3 
+Processing item: Mooney_etal_2012_Table4.1 
+Processing item: Mooney_etal_2012_Text 
+Processing item: Ridgway__1990_Table1 
+Processing item: Heffner_Heffner_2008_ResultsText 
+Processing item: Chapelain_Hogervorst_2009_Table4 
+Processing item: Chapelain_Hogervorst_2009_Table5 
+Processing item: Chapelain_Hogervorst_2009_Table6 
+Processing item: McLaughlin_etal_2014_Table1 
+Processing item: McLaughlin_etal_2014_Table4 
+Processing item: Walton_etal_2022_ENIGMA_AcuteControls_CortSurf_wGlo 
+Processing item: Walton_etal_2022_ENIGMA_AcuteControls_CortSurf 
+Processing item: Walton_etal_2022_ENIGMA_AcuteControls_CortThick_wGlo 
+Processing item: Walton_etal_2022_ENIGMA_AcuteControls_CortThick 
+Processing item: Walton_etal_2022_ENIGMA_AcuteWeightRestored_CortSurf_wGlo 
+Processing item: Walton_etal_2022_ENIGMA_AcuteWeightRestored_CortSurf 
+Processing item: Walton_etal_2022_ENIGMA_AcuteWeightRestored_CortThick_wGlo 
+Processing item: Walton_etal_2022_ENIGMA_AcuteWeightRestored_CortThick 
+Processing item: Walton_etal_2022_ENIGMA_CaseControls_CortSurf_wGlo 
+Processing item: Walton_etal_2022_ENIGMA_CaseControls_CortSurf 
+Processing item: Walton_etal_2022_ENIGMA_CaseControls_CortThick_wGlo 
+Processing item: Walton_etal_2022_ENIGMA_CaseControls_CortThick 
+Processing item: Walton_etal_2022_ENIGMA_WeightRestoredControls_CortSurf_wGlo 
+Processing item: Walton_etal_2022_ENIGMA_WeightRestoredControls_CortSurf 
+Processing item: Walton_etal_2022_ENIGMA_WeightRestoredControls_CortThick_wGlo 
+Processing item: Walton_etal_2022_ENIGMA_WeightRestoredControls_CortThick 
+Processing item: Hutsler_etal_2005_Figure3 
+Processing item: Hutsler_etal_2005_Figure6 
+Processing item: Hutsler_etal_2005_ReportedValues 
+Processing item: Hutsler_etal_2005_Table1 
+Processing item: Shoshani_etal_2006_Table1 
+Processing item: PalomeroGallagher_Zilles_2018_TableS3 
+Processing item: Heuer_etal_2019_S1 
+Processing item: Heuer_etal_2019_Table1 
+Processing item: Fritsches_etal_2005_Fig2 
+Processing item: Chang_etal_2015_Figure2 
+Processing item: Chang_etal_2015_Figure4 
+Processing item: Smaers_etal_2017_TableS1part1 
+Processing item: Smaers_etal_2017_TableS1part2 
+Processing item: Baldoni_etal_2025_Figure2 
+Processing item: Baldoni_etal_2025_Table1 
+Processing item: Baldoni_etal_2025_Table2 
+Processing item: Baldoni_etal_2025_TableS1 
+Processing item: Baldoni_etal_2025_TableS2 
+Processing item: Baldoni_etal_2025_TableS3 
+Processing item: Baldoni_etal_2025_TableS4 
+Processing item: Grueter_etal_2013_Table1 
+Processing item: Grueter_etal_2013_TableS1 
+Processing item: Heffner_etal_2006_ResultsText 
+Processing item: Heffner_etal_2007_Figure4 
+Processing item: Heffner_etal_2007_Figure6 
+Processing item: Heffner_etal_2008_ResultsText 
+Processing item: Heffner_etal_2008_Table1 
+Processing item: Heffner_etal_2013_Figure2 
+Processing item: Heffner_etal_2013_ResultsText 
+Processing item: Heffner_etal_2013_Table1 
+Processing item: Sherwood_etal_2005_Table1 
+Processing item: Schenker_etal_2005_Appendix1 
+Processing item: Schenker_etal_2005_Table1 
+Processing item: Walker_etal_2006_Table8 
+Processing item: Ross_Kirk_2007_Appendix1 
+Processing item: Isler_etal_2008_Table2 
+Processing item: Isler_etal_2008_Table7 
+Processing item: Isler_etal_2008_TableS1 
+Processing item: Isler_etal_2008_TableS2 
+Processing item: Isler_etal_2008_TableS3 
+Processing item: deSousa_etal_2010_SupTable2 
+Processing item: deSousa_etal_2010_Table1 
+Processing item: Hopkins_etal_2011_Table1 
+Processing item: Hopkins_etal_2011_Table2 
+Processing item: Balzeau_etal_2012_Table2 
+Processing item: Balzeau_etal_2012_Table3 
+Processing item: Balzeau_etal_2012_Table5 
+Processing item: Isler_vanSchaik_2012_1-s2.0-S0047248412000577-mmc2.xls 
+Processing item: Isler_vanSchaik_2012_SupplementaryInformation1.3 
+Processing item: Isler_vanSchaik_2012_SupplementaryInformation4.References 
+Processing item: Bauernfeind_etal_2013_Table1 
+Processing item: Bauernfeind_etal_2013_Table2 
+Processing item: Bauernfeind_etal_2013_Table3 
+Processing item: Boyer_Harrington_2018_Table1 
+Processing item: Boyer_Harrington_2019_SOMTableS6 
+Processing item: Powell_etal_2024_SOMTableS1 
+Processing item: Powell_etal_2024_SOMTableS2 
+Processing item: Kruska__2014_Table2 
+Processing item: Kruska__2014_Table3 
+Processing item: Salvesen_etal_2015_Table1 
+Processing item: Salvesen_etal_2015_Table4 
+Processing item: Salvesen_etal_2015_text 
+Processing item: Lyamin_etal_2008_Table1 
+Processing item: Lyamin_etal_2008_Table2 
+Processing item: deSousa_etal_2022_acuityblind.csv 
+Processing item: Soto_etal_2022_TableS3 
+Processing item: Soto_etal_2022_TableS4 
+Processing item: Soto_etal_2022_TableS5 
+Processing item: Soto_etal_2022_TableS6 
+Processing item: Walhovd_etal_2011_normativevolumes 
+Processing item: Hodel_etal_2015_InlineSupplementaryTable3 
+Processing item: Hodel_etal_2015_InlineSupplementaryTable4 
+Processing item: Demirci_etal_2023_Fig.1 
+Processing item: Phillips_Hopkins_2007_Table1 
+Processing item: Phillips_Sherwood_2007_Table1 
+Processing item: Elston_etal_2005_a_Table1 
+Processing item: Elston_etal_2005_a_Table2 
+Processing item: Elston_etal_2005_a_Table3 
+Processing item: Elston_etal_2005_a_Table4 
+Processing item: Elston_etal_2005_a_Table5 
+Processing item: Elston_etal_2005_a_Table6 
+Processing item: BallesterosYáñez_etal_2006_Figure3A 
+Processing item: BallesterosYáñez_etal_2006_Figure3B 
+Processing item: BallesterosYáñez_etal_2006_Figure3C 
+Processing item: BallesterosYáñez_etal_2006_Table1 
+Processing item: Raghanti_etal_2008_c_Table2 
+Processing item: Gatome_etal_2010_Table1 
+Processing item: Gatome_etal_2010_Table2 
+Processing item: Gatome_etal_2010_Table3 
+Processing item: Gatome_etal_2010_Table4 
+Processing item: Dooley_etal_2012_DiscussionText 
+Processing item: Dooley_etal_2012_ResultsText 
+Processing item: Karlsen_etal_2014_Table1 
+Processing item: Karlsen_etal_2014_Table2 
+Processing item: Andersen_etal_2022_TableS1 
+Processing item: Andersen_etal_2022_TableS2 
+Processing item: Morelli_etal_2025_Figure5 
+Processing item: Weibel_etal_2004_Table1 
+Processing item: Weibel_etal_2004_TableA.1 
+Processing item: Zilles_etal_2013_Table1 
+Processing item: Caves_etal_2018_TableS1 
+Processing item: Ashwell__2020_SupplementaryTable 
+Processing item: Noda_etal_2002_Table2 
+Processing item: Noda_etal_2002_Table3 
+Processing item: Bouilleret_etal_2000_Table2 
+Processing item: Bouilleret_etal_2000_Text 
+Processing item: Feinberg_etal_1990_Figure1(a) 
+Processing item: Feinberg_etal_1990_Figure1(c) 
+Processing item: Sokoloff__1959_Table1CBF 
+Processing item: Jacobs_etal_2002_Table1 
+Processing item: Jacobs_Deegan_2003_Table1 
+Processing item: MacLeod_etal_2003_Table1 
+Processing item: MacLeod_etal_2003_Table2 
+Processing item: Suarez_Gallup_1981_Figure11 
+Processing item: Suarez_Gallup_1981_Figure3 
+Processing item: Suarez_Gallup_1981_Figure7 
+Processing item: Suarez_Gallup_1981_Table2 
+Processing item: Poulsen_etal_1997_Table1 
+Processing item: Poulsen_etal_1997_Table2 
+Processing item: Iwaniuk_etal_1999_References 
+Processing item: Iwaniuk_etal_1999_Table1 
+Processing item: Heffner__1998_Table1 
+Processing item: Clancy_etal_2001_Table1 
+Processing item: Clancy_etal_2001_Table2 
+Processing item: Heffner_etal_2001_b_ResultsText 
+Processing item: Koay_etal_2002_Figure3 
+Processing item: Koay_etal_2002_ResultsText 
+Processing item: Koay_etal_2003_ResultsText 
+Processing item: Heffner_etal_2003_Figure4 
+Processing item: Heffner_etal_2003_Figure5 
+Processing item: Heffner_etal_2003_ResultsText 
+Processing item: Koay_etal_1998_b_Figure8 
+Processing item: Koay_etal_1998_b_Figure9 
+Processing item: Koay_etal_1998_b_ResultsText 
+Processing item: Siegel__2022_Appendix 
+Processing item: Simmen_Charlot_2003_Figure1 
+Processing item: Simmen_Charlot_2003_Figure2 
+Processing item: Krubitzer_Kaas_1990_Table1 
+Processing item: WongRiley_etal_1993_OrdinalLaminar 
+Processing item: WongRiley_etal_1993_Text 
+Processing item: Suner_Rakic_1996_Table1 
+Processing item: Douglas_etal_2005_OptomotorAcuity 
+Processing item: Jacobs__2008_Table1 
+Processing item: Jacobs__2008_Table2 
+Processing item: Manger__2006_Table1 
+Processing item: Bartlett__2003_Figure4 
+Processing item: Bartlett__2003_Figure5 
+Processing item: Laska_etal_2003_Table1 
+Processing item: Owren_etal_1988_Table1 
+Processing item: Povinelli_etal_1993_Table5 
+Processing item: Jackson_etal_1997_ResultsText 
+Processing item: Koay_etal_1998_a_Figure6 
+Processing item: Koay_etal_1998_a_Figure7 
+Processing item: Heffner_etal_1999_ResultsText 
+Processing item: Iwaniuk_etal_2001_Table1 
+Processing item: Iwaniuk_etal_2001_Table2 
+Processing item: Iwaniuk_etal_2001_Table3 
+Processing item: Iwaniuk_etal_2001_Table4 
+Processing item: Hopkins_etal_2003_Table1 
+Processing item: Heffner_Heffner_1982_ResultsText 
+Processing item: Phillips_Sherwood_2005_Table1 
+Processing item: Shultz_Dunbar_2010_Figure1 
+Processing item: Shultz_Dunbar_2010_TableS1 
+Processing item: Maslow_Harlow_1932_TABLE1 
+Processing item: Maslow_Harlow_1932_TABLE2 
+Processing item: Harlow_etal_1932_TABLE1 
+Processing item: Harlow_etal_1932_TABLE2 
+Processing item: Harlow_etal_1932_TABLE3 
+Processing item: Harlow_etal_1932_TABLE4 
+Processing item: Harlow_etal_1932_TABLE5 
+Processing item: Harlow_etal_1932_TABLE6 
+Processing item: WongRiley_Carroll_1984_PuffDimensions 
+Processing item: DeYoe_VanEssen_1985_Connectivity 
+Processing item: Tan_Li_1999_Table1 
+Processing item: Heiss_etal_1984_TABLE1 
+Processing item: Heiss_etal_1984_TABLE3 
+Processing item: Heiss_etal_1984_TABLE4 
+Processing item: Gómez_etal_2016_TableIXA 
+Processing item: Burkart_etal_2014_Figure1 
+Processing item: Burkart_etal_2014_Table2 
+Processing item: Burkart_etal_2014_TableS7 
+Processing item: Semendeferi_etal_2002_Table1 
+Processing item: Sun_etal_2020_ENIGMA_CaseControls_CortSurf 
+Processing item: Sun_etal_2020_ENIGMA_CaseControls_CortThick 
+Processing item: Sun_etal_2020_ENIGMA_Psychosis_CortSurf 
+Processing item: Sun_etal_2020_ENIGMA_Psychosis_CortThick 
+Processing item: ClippertonAllen_etal_2019_Figure1 
+Processing item: ClippertonAllen_etal_2019_TableS1 
+Processing item: ClippertonAllen_etal_2019_TableS2 
+Processing item: Sønderby_etal_2021_SupplementaryTable5 
+Processing item: Sønderby_etal_2021_SupplementaryTable6 
+Processing item: Sønderby_etal_2021_SupplementaryTable7 
+Processing item: Sønderby_etal_2021_SupplementaryTable8 
+Processing item: Wei_etal_2019_DK114 
+Processing item: Chen_Wiens_2020_SupplementaryData3 
+Processing item: Zhu_etal_2023_SupplementaryData1 
+Processing item: Zhu_etal_2023_SupplementaryData3 
+Processing item: Zhu_etal_2023_SupplementaryReferences 
+Processing item: Baker_etal_2025_b_SupplementaryData1 
+Processing item: Pagel_etal_2026_SupplementaryData2 
+Processing item: Holmes_etal_2024_SupplementaryTable2 
+Processing item: DeCasien_etal_2017_BrainData 
+Processing item: DeCasien_etal_2017_referencesbraindata 
+Processing item: DeCasien_Higham_2019_ActivityPeriodData 
+Processing item: DeCasien_Higham_2019_BrainRegionDatamm3 
+Processing item: DeCasien_Higham_2019_BrainRegionDataNotes 
+Processing item: DeCasien_Higham_2019_DietData 
+Processing item: DeCasien_Higham_2019_DQIdata 
+Processing item: DeCasien_Higham_2019_GroupSizeDataaggregated 
+Processing item: DeCasien_Higham_2019_GroupSizeDatafrom38 
+Processing item: DeCasien_Higham_2019_referencesbraindata 
+Processing item: DeCasien_Higham_2019_SocialSystemData 
+Processing item: DeCasien_Higham_2019_SourceRefsfrom38 
+Processing item: Haarlem_etal_2026_CFFdataset 
+Processing item: Hansen_etal_2022_PET-parcellated-scale033 
+Processing item: FroudistWalsh_etal_2023_SupplementaryTable1 
+Processing item: FroudistWalsh_etal_2023_SupplementaryTable2 
+Processing item: GalánAcedo_etal_2019_BodyMass 
+Processing item: GalánAcedo_etal_2019_DielActivity 
+Processing item: GalánAcedo_etal_2019_Habitat 
+Processing item: GalánAcedo_etal_2019_HomeRange 
+Processing item: GalánAcedo_etal_2019_IUCNPoptrendRealm 
+Processing item: GalánAcedo_etal_2019_Locomotion 
+Processing item: GalánAcedo_etal_2019_TrophicGuild 
+Processing item: Herberstein_etal_2022_Columndescriptions 
+Processing item: Herberstein_etal_2022_Observations 
+Processing item: deCastro__2025_SciDataPub 
+Processing item: Kochiyama_etal_2018_ExtendedDataFigure4 
+Processing item: Kochiyama_etal_2018_ExtendedDataTable1 
+Processing item: Kochiyama_etal_2018_ExtendedDataTable3 
+Processing item: Kochiyama_etal_2018_Figure3A 
+Processing item: Kochiyama_etal_2018_Figure3B 
+Processing item: Kochiyama_etal_2018_Figure3legend 
+Processing item: Kochiyama_etal_2018_FossilSpecimensText 
+Processing item: Kverkova_etal_2018_Table1 
+Processing item: Kverkova_etal_2018_TableS1 
+Processing item: Kverkova_etal_2018_TableS5 
+Processing item: Bertrand_etal_2021_SupplementaryTable4 
+Processing item: Bertrand_etal_2021_SupplementaryTable5 
+Processing item: Baker_etal_2025_SupplementaryData1 
+Processing item: Pasquaretta_etal_2014_Extendeddatatable5 
+Processing item: Heldstab_etal_2016_TableS1 
+Processing item: Hertz_Clausen_1963_Table1 
+Processing item: Devillard_etal_2003_ColonySize 
+Processing item: Lindenfors__2002_TableA2 
+Processing item: Pellis_Iwaniuk_2000_Table1 
+Processing item: Heffner_Heffner_2018_Figure3 
+Processing item: Bush_Allman_2004_a_Table2 
+Processing item: HerculanoHouzel_etal_2006_Table1 
+Processing item: Sherwood_etal_2006_Table2 
+Processing item: Plotnik_etal_2006_Figure3 
+Processing item: HerculanoHouzel_etal_2007_SITable2 
+Processing item: HerculanoHouzel_etal_2007_Table1 
+Processing item: Catania_Remple_2002_Table1 
+Processing item: Pontzer_Kamilar_2009_TableS1 
+Processing item: Zhang_Sejnowski_2000_Figure2 
+Processing item: Zhang_Sejnowski_2000_Figure3 
+Processing item: Garwicz_etal_2009_TableS1 
+Processing item: Garwicz_etal_2009_TableS2 
+Processing item: Weisbecker_Goswami_2010_TableS6 
+Processing item: Ricklefs__2010_Appendix4 
+Processing item: Ricklefs__2010_Appendix6 
+Processing item: Collins_etal_2010_DatasetS1 
+Processing item: Reiss_Marino_2001_Figure3 
+Processing item: Sheridan_etal_2012_Figure1 
+Processing item: Sheridan_etal_2012_Figure2 
+Processing item: Sheridan_etal_2012_Table1 
+Processing item: Sheridan_etal_2012_Table2 
+Processing item: Carlo_Stevens_2013_Figure2 
+Processing item: Carlo_Stevens_2013_TableS1 
+Processing item: Opie_etal_2013_DataS1 
+Processing item: Pontzer_etal_2014_TableS1 
+Processing item: Young_etal_2013_b_Table1 
+Processing item: MacLean_etal_2014_TableS1 
+Processing item: MacLean_etal_2014_TableS2 
+Processing item: MacLean_etal_2014_TableS3 
+Processing item: MacLean_etal_2014_TableS4 
+Processing item: MacLean_etal_2014_TableS5 
+Processing item: MacLean_etal_2014_TableS6 
+Processing item: MacLean_etal_2014_TableS7 
+Processing item: BensonAmram_etal_2016_DatasetS1 
+Processing item: Olkowicz_etal_2016_DatasetS1 
+Processing item: Collins_etal_2016_Table1 
+Processing item: Gabi_etal_2016_TableS1 
+Processing item: Chang_etal_2017_Figure2 
+Processing item: Chang_etal_2017_Table1 
+Processing item: Itoh_etal_2001_Figure2 
+Processing item: Mota_etal_2019_SupplementaryTableS1 
+Processing item: Mackes_etal_2020_ERABIS(cortical) 
+Processing item: Mackes_etal_2020_subcortical 
+Processing item: Qi_etal_2023_RawAreasMM 
+Processing item: Qi_etal_2023_RawAreasSQM 
+Processing item: Qi_etal_2023_TableS1 
+Processing item: Qi_etal_2023_TableS2 
+Processing item: Coto_etal_2026_Fig7 
+Processing item: HrvojMihic_etal_2026_SD 
+Processing item: Jacobs_etal_1990_Figure1 
+Processing item: Preuss_etal_1999_Fig1 
+Processing item: Preuss_etal_1999_Fig2 
+Processing item: Preuss_etal_1999_Fig3 
+Processing item: Preuss_etal_1999_Fig4 
+Processing item: Preuss_etal_1999_Fig5 
+Processing item: Preuss_etal_1999_Fig6 
+Processing item: Preuss_etal_1999_MainText 
+Processing item: Nimchinsky_etal_1999_Table1 
+Processing item: Nimchinsky_etal_1999_Table2 
+Processing item: Winkler_Bryant_2021_Figure1 
+Processing item: Sacher_Staffeldt_1974_Appendix 
+Processing item: Jones_MacLarnon_2004_datafile1 
+Processing item: Jones_MacLarnon_2004_datafile2 
+Processing item: Hardus_etal_2008_Table4.1 
+Processing item: Hardus_etal_2008_Table4.2 
+Processing item: Hardus_etal_2008_Table4.3 
+Processing item: Hardus_etal_2008_Table4.4 
+Processing item: MorroghBernard_etal_2008_Figure8.1 
+Processing item: MorroghBernard_etal_2008_Figure8.2 
+Processing item: MorroghBernard_etal_2008_Table8.2 
+Processing item: MorroghBernard_etal_2008_Table8.3 
+Processing item: MorroghBernard_etal_2008_Table8.5 
+Processing item: MorroghBernard_etal_2008_Table8.6 
+Processing item: Cordain_etal_2000_Table2 
+Processing item: Cordain_etal_2000_Table3 
+Processing item: Melchionna_etal_2020_SupplementaryAppendix 
+Processing item: Rockel_etal_1980_TABLE3 
+Processing item: Meguro_etal_1999_Table2 
+Processing item: deRooij_etal_2016_Table2 
+Processing item: deRooij_etal_2016_Table3 
+Processing item: Felleman_VanEssen_1991_Table2 
+Processing item: Felleman_VanEssen_1991_Table3 
+Processing item: Felleman_VanEssen_1991_Table5 
+Processing item: Jacobs_etal_2001_Table1 
+Processing item: Jacobs_etal_2001_Table2 
+Processing item: Preuss_Coleman_2002_Fig1-4 
+Processing item: Preuss_Coleman_2002_Fig11Matrix 
+Processing item: Preuss_Coleman_2002_Fig5 
+Processing item: Preuss_Coleman_2002_Fig6 
+Processing item: Preuss_Coleman_2002_Fig7 
+Processing item: Preuss_Coleman_2002_Fig8 
+Processing item: Preuss_Coleman_2002_Fig9-10 
+Processing item: Preuss_Coleman_2002_MainText 
+Processing item: Glezer_etal_1993_Table1 
+Processing item: Glezer_etal_1993_Table2 
+Processing item: Glezer_etal_1993_Table3 
+Processing item: Gattass_etal_1997_Connectivity 
+Processing item: Sherwood_etal_2020_SupplementaryTable1 
+Processing item: Sherwood_etal_2020_SupplementaryTable2 
+Processing item: Raghanti_etal_2008_b_Table2 
+Processing item: Schenker_etal_2010_Table2 
+Processing item: Schenker_etal_2010_Table3 
+Processing item: deSousa_etal_2009_Table1 
+Processing item: deSousa_etal_2009_Table2 
+Processing item: Semendeferi_etal_2011_Table1 
+Processing item: Semendeferi_etal_2011_Table2 
+Processing item: Semendeferi_etal_2011_Table3 
+Processing item: Karlsen_Pakkenberg_2011_authordata(groupmeans) 
+Processing item: Karlsen_Pakkenberg_2011_reportedvalues 
+Processing item: Karlsen_Pakkenberg_2011_Table2 
+Processing item: Bianchi_etal_2012_Table1 
+Processing item: Bianchi_etal_2012_Table2 
+Processing item: Charvet_etal_2013_Table1 
+Processing item: Charvet_etal_2013_Table2 
+Processing item: Charvet_etal_2013_Table4 
+Processing item: Baldwin_etal_2017_Figure11 
+Processing item: Baldwin_etal_2017_Figure12 
+Processing item: Baldwin_etal_2017_Figure6 
+Processing item: Baldwin_etal_2017_Figure7 
+Processing item: Baldwin_etal_2017_Table2 
+Processing item: Baldwin_etal_2017_Table3 
+Processing item: Baldwin_etal_2017_Table4 
+Processing item: Andelin_etal_2019_Table4 
+Processing item: Seelke_etal_2016_Table2 
+Processing item: Burger_etal_2019_SupplementaryDataSD1 
+Processing item: deMagalhães_etal_2024_anagedata.txt 
+Processing item: Finlay_etal_2006_Table6.1 
+Processing item: Stimpson_etal_2015_TableS1 
+Processing item: Stimpson_etal_2015_TableS2 
+Processing item: Kooijmans_etal_2020_Figure3 
+Processing item: Kooijmans_etal_2020_Figure4 
+Processing item: Kooijmans_etal_2020_Figure5 
+Processing item: Kooijmans_etal_2020_Figure6 
+Processing item: Kooijmans_etal_2020_Figure7 
+Processing item: Kooijmans_etal_2020_ResultsText 
+Processing item: Michenfelder_Theye_1968_Table1CMRO2 
+Processing item: Altenburg_etal_1969_Table2CMRO2 
+Processing item: Nemoto_etal_1994_TABLE2 
+Processing item: Nemoto_etal_1994_TABLE3 
+Processing item: McComb_Semple_2005_Table1 
+Processing item: Isler_vanSchaik_2006_AppendixAReferences 
+Processing item: McGuire_Ratcliffe_2011_ElectronicSupplementaryMaterial1,Table1 
+Processing item: Garcia_Ravignani_2020_sp1 
+Processing item: Feix_etal_2015_SupplementaryTable1 
+Processing item: Feix_etal_2015_SupplementaryTable2 
+Processing item: Feix_etal_2015_Table1 
+Processing item: CastilloMorales_etal_2016_Table1 
+Processing item: Seymour_etal_2017_TableS1 
+Processing item: Zeki__1980_Connectivity 
+Processing item: Jacobs_Deegan_2001_TextResults 
+Processing item: Kaskan_etal_2005_Figure2 
+Processing item: Kaskan_etal_2005_Figure3 
+Processing item: Kaskan_etal_2005_References 
+Processing item: Kaskan_etal_2005_TableS1 
+Processing item: Kaskan_etal_2005_TableS2 
+Processing item: Suddendorf_CollierBaker_2009_Table1 
+Processing item: Stevens__2014_DataS1 
+Processing item: HerculanoHouzel__2015_Table1 
+Processing item: HerculanoHouzel__2015_Table2 
+Processing item: Liu_etal_2016_TableS1 
+Processing item: Powell_etal_2017_Dataset1 
+Processing item: Todorov_etal_2019_rspb20191712si001 
+Processing item: Seymour_etal_2019_rspb20192208si002 
+Processing item: Jaeggi_etal_2020_Populations 
+Processing item: Jaeggi_etal_2020_SocialStates 
+Processing item: Wimberly_etal_2021_MammalGait 
+Processing item: Qiu_etal_2022_Populations 
+Processing item: Qiu_etal_2022_SocialStates 
+Processing item: Dupont_etal_2026_TableS2 
+Processing item: Dupont_etal_2026_TableS3 
+Processing item: Pettigrew_etal_1998_Table1 
+Processing item: Pettigrew_etal_1998_Table2 
+Processing item: Pettigrew_etal_1998_Text 
+Processing item: Jacobs__2009_Table1 
+Processing item: Reader_etal_2011_Data 
+Processing item: Kamilar_Cooper_2013_S2 
+Processing item: Navarrete_etal_2016_Data 
+Processing item: VanEssen_etal_1990_Connectivity 
+Processing item: InoueNakamura__1997_Table3 
+Processing item: Ruf_Geiser_2015_Table1 
+Processing item: Genoud_etal_2018_TableS2 
+Processing item: GonzalezVoyer_etal_2016_BrainData 
+Processing item: Martin_etal_2017_MammalianVocalisationDataMartinetal.xlsx 
+Processing item: Martin_etal_2017_SupportingInformationS1 
+Processing item: Savage_etal_2004_Appendix1 
+Processing item: deMagalhães_Costa_2009_AnAgebuild2009 
+Processing item: GonzálezLagos_etal_2010_AppendixI 
+Processing item: Boddy_etal_2012_brainbodydatabasev2.txt 
+Processing item: Boddy_etal_2012_TableS1 
+Processing item: Lethmate_Dücker_1973_Table4 
+Processing item: Dunbar_Bever_1998_Table1 
+Processing item: Dunbar_Bever_1998_Table2 
+Processing item: Dunbar_Bever_1998_Table3 
+Processing item: Stephan_Pirlot_1970_Table1 
+Processing item: Kruska__1980_Tabelle1 
+Processing item: Kruska__1980_Tabelle2 
+Processing item: Pirlot_Kamiya_1985_Table1 
+Processing item: Röhrs__1986_Table1 
+Processing item: Röhrs__1986_Table2 
+Processing item: Kamiya_Pirlot_1988_Table1 
+Processing item: Sherwood_etal_2010_SupplementaryTableS1 
+Processing item: Sherwood_etal_2010_Table1 
+Processing item: Mace_etal_1981_TableI 
+Processing item: Watanabe_etal_1970_Table4Oxygen 
+Processing item: Sokoloff_etal_1977_Table3 
+Processing item: Sokoloff_etal_1977_Table4 
+Processing item: Korbo__1999_Table1 
+Processing item: Korbo__1999_Text 
+Processing item: Harvey_CluttonBrock_1985_Table1 
+Processing item: Capellini_etal_2008_sleep-dataFemale 
+Processing item: Capellini_etal_2008_sleep-dataMale 
+Processing item: Capellini_etal_2008_sleep-dataMixed 
+Processing item: Lewitus_etal_2012_b_Table2 
+Processing item: Lewitus_etal_2012_b_TableS2 
+Processing item: Lewitus_etal_2012_b_TableS3 
+Processing item: Borghammer_etal_2012_Table2 
+Processing item: Borghammer_etal_2012_TableS1 
+Processing item: Norberg_Siesjö_1974_TableIII 
+Processing item: Nilsson_Siesjö_1976_TABLEIII 
+Processing item: Nilsson_Siesjö_1976_Text 
+Processing item: Zilles_etal_2011_TableS1 
+Processing item: Zilles_etal_2011_TableS2 
+Processing item: Zilles_etal_2011_TableS3 
+Processing item: Smaers_etal_2011_b_Table2 
+Processing item: Buchanan_Johnson_2011_ResultsText 
+Processing item: Fobbs_etal_2011_TableS1a 
+Processing item: Fobbs_etal_2011_TableS1b 
+Processing item: Fobbs_etal_2011_TableS2 
+Processing item: Fobbs_etal_2011_TableS3 
+Processing item: Fobbs_etal_2011_TableS4 
+Processing item: Fobbs_etal_2011_TableS5a 
+Processing item: Fobbs_etal_2011_TableS5b 
+Processing item: deJager_etal_2022_Table1 
+Processing item: Granatosky__2018_TableS1 
+Processing item: Smaers_etal_2013_Table1 
+Processing item: Zeki__1978_a_Connectivity 
+Processing item: Heffner_etal_2001_a_Figure6 
+Processing item: Heffner_etal_2001_a_ResultsText 
+Processing item: Schusterman__1974_Table1 
+Processing item: Schusterman_Moore_1980_ResultsText 
+Processing item: Yuen_etal_2005_TableI 
+Processing item: Heffner_Heffner_2010_a_ResultsText 
+Processing item: Heffner_etal_2010_TableI 
+Processing item: Kastelein_etal_2010_b_TableI 
+Processing item: Heffner_Masterton_1980_Figure1 
+Processing item: Heffner_Masterton_1980_Figure2 
+Processing item: Heffner_Masterton_1980_Figure3 
+Processing item: Heffner_Masterton_1980_Figure6 
+Processing item: Heffner_Masterton_1980_TableI 
+Processing item: Thomas_etal_1988_TableI 
+Processing item: Awbrey_etal_1988_Table1 
+Processing item: Kastak_Schusterman_1998_TablesI-II 
+Processing item: Heffner_etal_2014_Figure3 
+Processing item: Heffner_etal_2014_Figure9 
+Processing item: Heffner_etal_2014_Figures10-11 
+Processing item: Heffner_etal_2014_ResultsText 
+Processing item: Heffner_etal_2015_TableI 
+Processing item: Branstetter_etal_2017_TableI 
+Processing item: Branstetter_etal_2017_TableIV 
+Processing item: Jung_etal_2022_Reportedresults 
+Processing item: Jung_etal_2022_TableS1 
+Processing item: Jung_etal_2022_TableS2 
+Processing item: Sheridan_etal_2022_TableS3 
+Processing item: Lukas_CluttonBrock_2013_ReferencesforSupplementaryTable 
+Processing item: Lukas_CluttonBrock_2013_SupplementaryData 
+Processing item: Dalland__1965_ResultsText 
+Processing item: Gallup__1970_Figure4 
+Processing item: Mota_HerculanoHouzel_2015_TableS1 
+Processing item: Jorstad_etal_2023_TableS1 
+Processing item: Jorstad_etal_2023_TableS5MERFISH 
+Processing item: Jorstad_etal_2023_TableS5snRNAEI 
+Processing item: Jorstad_etal_2023_TableS5snRNAprop 
+Processing item: Kay_etal_2026_DataS1 
+Processing item: Iwaniuk_etal_2000_Table1 
+Processing item: Terhune_Ronald_1972_Table1 
+Processing item: Terhune_Ronald_1975_Table1 
+Processing item: Pirlot_Kamiya_1982_Table1 
+Processing item: Kastak_Schusterman_1999_ResultsText 
+Processing item: Schmidt_etal_1945_TABLE1 
+Processing item: Schmidt_etal_1945_TABLE2 
+Processing item: Schmidt_etal_1945_TABLE3 
+Processing item: Schmidt_etal_1945_TABLE4 
+Processing item: Schmidt_etal_1945_TABLE5 
+Processing item: Schmidt_etal_1945_TABLE6 
+Processing item: Schmidt_etal_1945_Text 
+Processing item: Geiger_Magnes_1947_TABLE1 
+Processing item: Geiger_Magnes_1947_TABLE2 
+Processing item: Geiger_Magnes_1947_Text 
+Processing item: Gilboe_Betz_1973_TABLE1 
+Processing item: Gilboe_Betz_1973_TABLE2 
+Processing item: Gilboe_Betz_1973_TABLE3 
+Processing item: Gilboe_Betz_1973_Text 
+Processing item: Mink_etal_1981_REFERENCES 
+Processing item: Mink_etal_1981_TABLE1 
+Processing item: Lambertsen_etal_1953_Table1Oxygen 
+Processing item: Ravizza_Masterton_1972_ResultsText 
+Processing item: Kavanagh_Kelly_1987_MidlineThresholds 
+Processing item: Glendenning_Masterton_1998_Table1 
+Processing item: Glendenning_Masterton_1998_Table2 
+Processing item: Glendenning_Masterton_1998_Table3 
+Processing item: Glendenning_Masterton_1998_Table4 
+Processing item: Glendenning_Masterton_1998_Table5 
+Processing item: Glendenning_Masterton_1998_Table6 
+Processing item: Glendenning_Masterton_1998_Table7 
+Processing item: Rilling_Insel_1998_Table1 
+Processing item: Kowiański_etal_1999_Table1 
+Processing item: Kowiański_etal_1999_Table2 
+Processing item: Simmen_Hladik_1998_Table1 
+Processing item: Franco_etal_2000_Table1 
+Processing item: Franco_etal_2000_Text 
+Processing item: Deegan_Jacobs_2001_TextResults 
+Processing item: Sherwood_etal_2003_Table1 
+Processing item: Bush_Allman_2003_Table1 
+Processing item: Sherwood_etal_2004_I_Table4 
+Processing item: Sherwood_etal_2004_I_Table5 
+Processing item: Changizi_Shimojo_2005_Table1 
+Processing item: Changizi_Shimojo_2005_Table2 
+Processing item: Changizi_Shimojo_2005_Table3 
+Processing item: Changizi_Shimojo_2005_Table4 
+Processing item: Changizi_Shimojo_2005_Table5 
+Processing item: Sherwood_etal_2007_a_Table2 
+Processing item: Sherwood_etal_2007_a_Table5 
+Processing item: Reep_etal_2007_Table1 
+Processing item: Preuss_Kaas_1996_ResultsText 
+Processing item: Jacobs_Spencer_1994_Table1 
+Processing item: Reep_OShea_1990_Table1 
+Processing item: Reep_OShea_1990_Table3 
+Processing item: Reep_OShea_1990_Table4 
+Processing item: Zilles_etal_1989_Table1 
+Processing item: Sawaguchi__1988_Appendix 
+Processing item: Fox_Wilczynski_1986_TableI 
+Processing item: Hofman__1985_TableI 
+Processing item: West_Schwerdtfeger_1985_TableI 
+Processing item: West_Schwerdtfeger_1985_TableII 
+Processing item: West_Schwerdtfeger_1985_TableIII 
+Processing item: Heffner_Masterton_1983_TableI 
+Processing item: Meyer__1981_TableI 
+Processing item: Meyer__1981_TableII 
+Processing item: Campos_Welker_1976_ResultsText 
+Processing item: Campos_Welker_1976_Table1 
+Processing item: Heffner_Masterton_1975_TableI 
+Processing item: Riddell_Corl_1977_TableII 
+Processing item: Wirz__1950_TableI 
+Processing item: MangoldWirz__1966_TableI 
+Processing item: MangoldWirz__1966_TableII 
+Processing item: Stephan_etal_1981_TableI 
+Processing item: Stephan_etal_1981_TableII 
+Processing item: Stephan_etal_1981_TableIII 
+Processing item: Stephan_etal_1981_TableIV 
+Processing item: Stephan_etal_1981_TableIX 
+Processing item: Stephan_etal_1981_TableV 
+Processing item: Stephan_etal_1981_TableVI 
+Processing item: Stephan_etal_1981_TableVII 
+Processing item: Stephan_etal_1981_TableVIII 
+Processing item: Stephan_etal_1981_TableX 
+Processing item: Stephan_etal_1981_TableXI 
+Processing item: Stephan_etal_1981_TableXII 
+Processing item: Stephan_etal_1981_TableXIII 
+Processing item: Stephan_etal_1981_TableXIV 
+Processing item: Stephan_etal_1981_TableXV 
+Processing item: Stephan_etal_1981_TableXVI 
+Processing item: Matano_etal_1985_b_Table1 
+Processing item: Matano_etal_1985_a_Table1 
+Processing item: Matano__1986_TableI 
+Processing item: Hohmann__1991_Table10 
+Processing item: Hohmann__1991_Table11 
+Processing item: Hohmann__1991_Table12 
+Processing item: Hohmann__1991_Table3 
+Processing item: Hohmann__1991_Table4 
+Processing item: Hohmann__1991_Table5 
+Processing item: Hohmann__1991_Table6 
+Processing item: Hohmann__1991_Table7 
+Processing item: Hohmann__1991_Table8 
+Processing item: Hohmann__1991_Table9 
+Processing item: Burish_etal_2010_SupplementaryTable1 
+Processing item: Burish_etal_2010_Table1 
+Processing item: Gabi_etal_2010_Table1 
+Processing item: Gatome_etal_2010_c_Table1 
+Processing item: Gatome_etal_2010_c_Table2 
+Processing item: HerculanoHouzel_Kaas_2011_Table2 
+Processing item: Smaers_etal_2011_a_SupplementaryTable1 
+Processing item: Smaers_etal_2011_a_SupplementaryTable2 
+Processing item: Heesy_etal_2011_Table1 
+Processing item: HerculanoHouzel_etal_2011_Table1 
+Processing item: deSousa_etal_2013_Table1 
+Processing item: Weisbecker_etal_2013_TableS1 
+Processing item: Veilleux_Kirk_2014_SupplementalTable1 
+Processing item: HerculanoHouzel_etal_2015_Table1 
+Processing item: HerculanoHouzel_etal_2015_Table2 
+Processing item: HerculanoHouzel_etal_2015_Table3 
+Processing item: HerculanoHouzel_etal_2015_Table4 
+Processing item: HerculanoHouzel_etal_2015_Table5 
+Processing item: Reyes_etal_2016_Table1 
+Processing item: Reyes_etal_2016_Table2 
+Processing item: Reyes_etal_2016_Table3 
+Processing item: Turner_etal_2016_Table1 
+Processing item: DosSantos_etal_2017_TableS1 
+Processing item: DeMayPouliot_etal_2026_SupplementaryTable2 
+Processing item: Wiafe__2019_GroupSizes 
+Processing item: Wiafe__2019_Table3 
+Processing item: Drury_etal_1996_Table2 
+Processing item: Deaner_etal_2006_Table1 
+Processing item: Hiwatashi_etal_2011_TextResults 
+Processing item: Beatty_Laughlin_2006_Table1 
+Processing item: Titova_etal_2013_Figure1 
+Processing item: Titova_etal_2013_Figure2 
+Processing item: Titova_etal_2013_Figure3 
+Processing item: Karbowski__2007_Table1 
+Processing item: Karbowski__2007_TableS1 
+Processing item: Karbowski__2007_TableS10 
+Processing item: Karbowski__2007_TableS11 
+Processing item: Karbowski__2007_TableS12 
+Processing item: Karbowski__2007_TableS13 
+Processing item: Karbowski__2007_TableS14 
+Processing item: Karbowski__2007_TableS15 
+Processing item: Karbowski__2007_TableS16 
+Processing item: Karbowski__2007_TableS17 
+Processing item: Karbowski__2007_TableS18 
+Processing item: Karbowski__2007_TableS19 
+Processing item: Karbowski__2007_TableS2 
+Processing item: Karbowski__2007_TableS20 
+Processing item: Karbowski__2007_TableS21 
+Processing item: Karbowski__2007_TableS22 
+Processing item: Karbowski__2007_TableS23 
+Processing item: Karbowski__2007_TableS3 
+Processing item: Karbowski__2007_TableS4 
+Processing item: Karbowski__2007_TableS5 
+Processing item: Karbowski__2007_TableS6 
+Processing item: Karbowski__2007_TableS7 
+Processing item: Karbowski__2007_TableS8 
+Processing item: Karbowski__2007_TableS9 
+Processing item: Lindenfors_etal_2007_AdditionalFile1 
+Processing item: Ziege_etal_2016_Population 
+Processing item: Ziege_etal_2016_Summary 
+Processing item: McDowell_etal_2024_Table1 
+Processing item: Sjölin_etal_2022_SupplementaryData 
+Processing item: Wegiel_etal_2014_Table1 
+Processing item: Wegiel_etal_2014_Table2 
+Processing item: Wegiel_etal_2014_Table3 
+Processing item: Pifferi_etal_2015_ResultsText 
+Processing item: Johnson_etal_2002_Table1 
+Processing item: Holliday_etal_1967_TableII 
+Processing item: Holliday_etal_1967_TableIII 
+Processing item: Dlugosz_etal_2013_TableS1 
+Processing item: Seymour_etal_2015_TableS1 
+Processing item: Bowmaker_etal_1991_Table1 
+Processing item: Bowmaker_etal_1991_Table2 
+Processing item: BarbeitoAndrés_etal_2019_celldensity 
+Processing item: BarbeitoAndrés_etal_2019_cellnumber 
+Processing item: BarbeitoAndrés_etal_2019_volumes 
+Processing item: Lewitus_etal_2014_ExternalDatabaseS1references 
+Processing item: Lewitus_etal_2014_ExternalDatabaseS1sources 
+Processing item: Lewitus_etal_2014_TableS1 
+Processing item: Lewitus_etal_2014_TableS8 
+Processing item: Upham_etal_2019_DNAonlyMCC 
+Processing item: Wagstyl_etal_2020_S1Data 
+Processing item: Wagstyl_etal_2020_S2Data 
+Processing item: Püschel_etal_2026_S1Data 
+Processing item: Phillips_etal_2007_Table1 
+Processing item: Phillips_etal_2007_Table2 
+Processing item: Smaers_etal_2010_Table1 
+Processing item: Carnes_etal_2011_TableS1 
+Processing item: Morgan_etal_2014_DataS1 
+Processing item: Strier_etal_2014_TableS1 
+Processing item: Strier_etal_2014_TableS2 
+Processing item: Strier_etal_2014_TableS3 
+Processing item: Modlinska_Stryjek_2016_Colony 
+Processing item: Sarabdjitsingh_etal_2017_Table1 
+Processing item: Taniguchi_etal_2022_Findings 
+Processing item: RedinHurtado_etal_2023_Table1 
+Processing item: Maunsell_VanEssen_1983_Connectivity 
+Processing item: Livingstone_Hubel_1984_Connectivity 
+Processing item: Mayer_etal_2019_Fig6 
+Processing item: Selemon_GoldmanRakic_1988_Connectivity 
+Processing item: Palombo_etal_1990_Table1 
+Processing item: Palombo_etal_1990_Table2 
+Processing item: Palombo_etal_1990_Table3 
+Processing item: Palombo_etal_1990_Table4 
+Processing item: Palombo_etal_1990_Table5 
+Processing item: Hevner_WongRiley_1990_OrdinalLaminar 
+Processing item: Hevner_WongRiley_1990_Table1 
+Processing item: Hevner_WongRiley_1990_Text 
+Processing item: Bortoff_Strick_1993_Table1 
+Processing item: VanEssen_Drury_1997_Table1 
+Processing item: VanEssen_Drury_1997_Text 
+Processing item: Johansen_etal_2024_Table2 
+Processing item: Elston__2000_Figure2 
+Processing item: Ascoli_etal_2007_database 
+Processing item: Elston_etal_2001_ResultsText 
+Processing item: Elston_etal_2001_Table1 
+Processing item: DosSantos_etal_2020_Table1 
+Processing item: Chaplin_etal_2013_ResultsText 
+Processing item: Matano__1992_Table1 
+Processing item: Matano__1992_Table2 
+Processing item: Matano__1992_Table3 
+Processing item: Matano__1992_Table4 
+Processing item: Ernest__2003_Mammallifehistoriesv2.txt 
+Processing item: Jones_etal_2009_PanTHERIA1-0WR05Aug2008.txt 
+Processing item: Jones_etal_2009_PanTHERIA1-0WR93Aug2008.txt 
+Processing item: Wilman_etal_2014_MamFuncDat 
+Processing item: Myhrvold_etal_2015_AmnioteDatabaseAug2015 
+Processing item: Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015.csv 
+Processing item: Myhrvold_etal_2015_AmnioteRangeCountAug2015.csv 
+Processing item: Myhrvold_etal_2015_AmnioteSparseTableAug2015.csv 
+Processing item: Heffner_Heffner_1985_Figure3 
+Processing item: Heffner_Heffner_1985_Figure6 
+Processing item: Heffner_Heffner_1985_ResultsText 
+Processing item: Latimer__1956_Table2 
+Processing item: PalomeroGallagher_etal_2018_Areaifs2v1 
+Processing item: PalomeroGallagher_etal_2018_ratAreaOc1Bv1.0 
+Processing item: PalomeroGallagher_etal_2018_ratAreaOc1Mv1.0 
+Processing item: PalomeroGallagher_etal_2018_ventralpartofAreahOc2v1.0 
+Processing item: Dickscheid_etal_2021_Area7P 
+Processing item: PalomeroGallagher_etal_2018_stratumcellulareofCA2022 
+Processing item: PalomeroGallagher_etal_2018_macaqueventralpartofAreaV3v1.0 
+Processing item: PalomeroGallagher_etal_2018_dorsalpartofAreahOc3v1.0 
+Processing item: PalomeroGallagher_etal_2018_Putamenv1.0 
+Processing item: PalomeroGallagher_etal_2018_Area47v1.0 
+Processing item: PalomeroGallagher_etal_2018_AreaPFcmv1.0 
+Processing item: PalomeroGallagher_etal_2018_AreaPGav1.0 
+Processing item: PalomeroGallagher_etal_2018_DG2022 
+Processing item: PalomeroGallagher_etal_2018_stratummoleculareofCA2022 
+Processing item: PalomeroGallagher_etal_2018_ratCA32022 
+Processing item: PalomeroGallagher_etal_2018_macaqueventralpartofAreaV2v1.0 
+Processing item: PalomeroGallagher_etal_2018_Area9v1.0 
+Processing item: PalomeroGallagher_etal_2018_AreaPFopv1.0 
+Processing item: PalomeroGallagher_etal_2018_ratCA12022 
+Processing item: PalomeroGallagher_etal_2018_AreaTE1.0v1.0 
+Processing item: PalomeroGallagher_etal_2018_AreaTE2.1v1.0 
+Processing item: Dickscheid_etal_2021_AreaFG3 
+Processing item: PalomeroGallagher_etal_2018_Area7Av1.0 
+Processing item: Dickscheid_etal_2021_AreaFG1 
+Processing item: PalomeroGallagher_etal_2018_AreaPFtv1.0 
+Processing item: Dickscheid_etal_2021_AreahOc1 
+Processing item: Dickscheid_etal_2021_AreahOc3d 
+Processing item: PalomeroGallagher_etal_2018_ratAreaOc2Mv1.0 
+Processing item: PalomeroGallagher_etal_2018_CA12022 
+Processing item: PalomeroGallagher_etal_2018_AreaPFmv1.0 
+Processing item: PalomeroGallagher_etal_2018_mediodorsalpartofThalamicNucleusv1.0 
+Processing item: Dickscheid_etal_2021_AreahOc5 
+Processing item: PalomeroGallagher_etal_2018_Area4pv1.0 
+Processing item: PalomeroGallagher_etal_2018_Area46v1.0 
+Processing item: PalomeroGallagher_etal_2018_Areaifj1v1 
+Processing item: PalomeroGallagher_etal_2018_ratCA22022 
+Processing item: PalomeroGallagher_etal_2018_macaquedorsalpartofAreaV3v1.0 
+Processing item: PalomeroGallagher_etal_2018_anteriorThalamicnucleusv1.0 
+Processing item: PalomeroGallagher_etal_2018_ratDG2022 
+Processing item: PalomeroGallagher_etal_2018_CA32022 
+Processing item: PalomeroGallagher_etal_2018_ratCA,stratummoleculare2022 
+Processing item: PalomeroGallagher_etal_2018_ventralpartofArea44v1.0 
+Processing item: PalomeroGallagher_etal_2018_AreahOc1v1.0 
+Processing item: Dickscheid_etal_2021_Area4a 
+Processing item: PalomeroGallagher_etal_2018_CA22022 
+Processing item: PalomeroGallagher_etal_2018_Area45v1.0 
+Processing item: PalomeroGallagher_etal_2018_AreaFG1v1.0 
+Processing item: PalomeroGallagher_etal_2018_ratCA,stratumcellulare2022 
+Processing item: PalomeroGallagher_etal_2018_Areaifs1v1 
+Processing item: PalomeroGallagher_etal_2018_macaqueAreaV1v1.0 
+Processing item: PalomeroGallagher_etal_2018_ventralpartofAreahOc3v1.0 
+Processing item: Dickscheid_etal_2021_Area44 
+Processing item: Dickscheid_etal_2021_AreahOc2 
+Processing item: PalomeroGallagher_etal_2018_GlobusPallidusv1.0 
+Processing item: PalomeroGallagher_etal_2018_Area3bv1.0 
+Processing item: PalomeroGallagher_etal_2018_macaquedorsalpartofAreaV2v1.0 
+Processing item: PalomeroGallagher_etal_2018_AreaFG2v1.0 
+Processing item: PalomeroGallagher_etal_2018_Areaifj2v1 
+Processing item: PalomeroGallagher_etal_2018_AreaPFv1.0 
+Processing item: PalomeroGallagher_etal_2018_AreaPGpv1.0 
+Processing item: PalomeroGallagher_etal_2018_Areaifs4v1 
+Processing item: Dickscheid_etal_2021_AreaFp1 
+Processing item: PalomeroGallagher_etal_2018_dorsalpartofArea44v1.0 
+Processing item: Dickscheid_etal_2021_AreaFG4 
+Processing item: PalomeroGallagher_etal_2018_ratAreaOc2Lv1.0 
+Processing item: PalomeroGallagher_etal_2018_Areaifs3v1 
+Processing item: PalomeroGallagher_etal_2018_dorsalpartofAreahOc2v1.0 
+Processing item: Dickscheid_etal_2021_AreahOc4d 
+Processing item: ManyPrimates__2022_speciespredictors 
+Processing item: ManyPrimates__2022_STMperformance 
+Processing item: Stensaas_etal_1974_Tables1to4 
+Processing item: Melchionna_etal_2020_brain_shape_DATA 
+Processing item: Ribeiro_etal_2013_Table1 
+Processing item: Slomianka_etal_2013_Table2 
+Processing item: Slomianka_etal_2013_Table4 
+Processing item: HerculanoHouzel_etal_2013_Figure2TopLeft 
+Processing item: HerculanoHouzel_etal_2013_Table1-a 
+Processing item: HerculanoHouzel_etal_2013_Table1-b 
+Processing item: Elston_Manger_2014_ResultsText 
+Processing item: Elston_Manger_2014_Table1 
+Processing item: Neves_etal_2014_Table1 
+Processing item: Ribeiro_etal_2014_Table1 
+Processing item: Miller_etal_2014_Table1 
+Processing item: HerculanoHouzel_etal_2014_Table1 
+Processing item: HerculanoHouzel_etal_2014_Table2 
+Processing item: Kazu_etal_2014_Table1 
+Processing item: Kazu_etal_2014_Table2 
+Processing item: Kazu_etal_2015_TABLE1 
+Processing item: Olude_etal_2015_Table2 
+Processing item: Zilles_PalomeroGallagher_2017_EBRAINSFingerprints 
+Processing item: Zilles_PalomeroGallagher_2017_SupplementaryTable2 
+Processing item: JardimMesseder_etal_2017_Table1 
+Processing item: Stacho_etal_2024_Table1 
+Processing item: Stacho_etal_2024_Table2 
+Processing item: Stacho_etal_2024_Table3 
+Processing item: Young_etal_2013_a_ResultsTextSurface 
+Processing item: Young_etal_2013_a_Table1 
+Processing item: Lewitus_etal_2013_TableA1 
+Processing item: Barger_etal_2014_Table1 
+Processing item: Dunn_Smaers_2018_TableS1 
+Processing item: Eagleman_Vaughn_2021_TABLE1 
+Processing item: Sarko_etal_2009_Table1 
+Processing item: Sarko_etal_2009_Table2 
+Processing item: Grabowski_etal_2023_DataFileS1BrainBody 
+Processing item: Grabowski_etal_2023_DataFileS1Diet 
+Processing item: Grabowski_etal_2023_DataFileS1DietMultipleSources 
+Processing item: Grabowski_etal_2023_DataFileS1GroupSizeActivity 
+Processing item: Grabowski_etal_2023_DataFileS1Sociality 
+Processing item: Maliković_etal_2025_EcoEvoHippoEcologicalFactors 
+Processing item: Maliković_etal_2025_EcoEvoHippoNeuronNumbers 
+Processing item: Lázaro_etal_2021_Databrainregions 
+Processing item: Lázaro_etal_2021_Dataskullbrain 
+Processing item: Nowak__1999_Bubalus 
+Processing item: Nowak__1999_Dendrolagus 
+Processing item: Nowak__1999_Isoodon 
+Processing item: Nowak__1999_Macropus 
+Processing item: Nowak__1999_Nowak 
+Processing item: Nowak__1999_Petaurus 
+Processing item: Nowak__1999_Phalanger 
+Processing item: Nowak__1999_Tachyglossus 
+Processing item: Nowak__1999_Thylogale 
+Processing item: Nowak__1999_Tragulus 
+Processing item: Nowak__1999_Tupaia 
+Processing item: Nowak__1999_Zaglossus 
+Processing item: Ferrell_etal_2026_Table1 
+Processing item: GonzálezPardo_etal_2019_Table1 
+Processing item: GonzálezPardo_etal_2019_Table2 
+Processing item: Smaers_etal_2018_Figure2-data1 
+Processing item: Caspar_etal_2022_Supplementaryfile3 
+Processing item: Caspar_etal_2022_Table1 
+Processing item: Heuer_etal_2023_Data 
+Processing item: Caspar_etal_2018_Table4 
+Processing item: Heffner_Heffner_2016_Figure5 
+Processing item: Møhl__1968_TableII 
+Processing item: Heffner_etal_1969_ResultsText 
+Processing item: Ravizza_etal_1969_ResultsText 
+Processing item: Rosenberg__1935_TableI 
+Processing item: Rosenberg__1935_TableII 
+Processing item: Conesa_etal_1991_Text 
+Processing item: Aschoff__1971_Tabelle1 
+Processing item: Aschoff__1971_Text 
+Processing item: Grande__1980_Table1 
+Processing item: Grande__1980_Table3 
+Processing item: Babushina_etal_1991_Figure1 
+Processing item: Babushina_etal_1991_Figure2 
+Processing item: Babushina_etal_1991_Figure3 
+Processing item: Babushina_etal_1991_Text 
+Processing item: Tschudin__1998_Table2.5 
+Processing item: Latimer__1942_TABLEI 
+Processing item: Crile_Quiring_1940_Table1 
+Processing item: Turner__2017_Chapter2SpecimenText 
+Processing item: Turner__2017_Chapter4SpecimensText 
+Processing item: Turner__2017_Table3.1 
+Processing item: Miller__2017_Table3 
+Processing item: Miller__2017_Table9 
+Processing item: Mallavarapu__2001_ResultsText 
+Processing item: Stephan_etal_1970_TABLE1 
+Processing item: Stephan_etal_1970_TABLE2 
+Processing item: Stephan_etal_1970_TABLE3 
+Processing item: Stephan_etal_1970_TABLE4 
+Processing item: Stephan_etal_1970_TABLE5 
+Processing item: Stephan_etal_1970_TABLE6 
+Processing item: Stephan_etal_1970_Tables1-6 
+Processing item: Stephan_etal_1988_TABLE1 
+Processing item: Zilles_Rehkämper_1988_Table12-1 
+Processing item: Zilles_Rehkämper_1988_Table12-2 
+Processing item: Zilles_Rehkämper_1988_Table12-3 
+Processing item: Zilles_Rehkämper_1988_Text 
+Processing item: Garey__2006_Table3 
+Processing item: Garey__2006_Table4 
+Processing item: Garey__2006_Table5 
+Processing item: Garey__2006_Table6 
+Processing item: Elia__1997_TABLE8 
+Processing item: Gautier__1988_Table12.1 
+Processing item: Gautier__1988_Table12.2 
+Processing item: Gautier__1988_Table12.3 
+Processing item: Heffner_Heffner_2003_Table19.1 
+Processing item: Hayssen_etal_1993_Artiodactyla 
+Processing item: Hayssen_etal_1993_Carnivora 
+Processing item: Hayssen_etal_1993_Cetacea 
+Processing item: Hayssen_etal_1993_Chiroptera 
+Processing item: Hayssen_etal_1993_Dermoptera 
+Processing item: Hayssen_etal_1993_Edentata 
+Processing item: Hayssen_etal_1993_Hyracoidea 
+Processing item: Hayssen_etal_1993_Insectivora 
+Processing item: Hayssen_etal_1993_Lagomorpha 
+Processing item: Hayssen_etal_1993_LiteratureCited 
+Processing item: Hayssen_etal_1993_Macroscelidea 
+Processing item: Hayssen_etal_1993_Marsupialia 
+Processing item: Hayssen_etal_1993_Monotremata 
+Processing item: Hayssen_etal_1993_Perissodactyla 
+Processing item: Hayssen_etal_1993_Pholidota 
+Processing item: Hayssen_etal_1993_Primates 
+Processing item: Hayssen_etal_1993_Proboscidea 
+Processing item: Hayssen_etal_1993_Rodentia 
+Processing item: Hayssen_etal_1993_Scandentia 
+Processing item: Hayssen_etal_1993_Sirenia 
+Processing item: Hayssen_etal_1993_Tubulidentata 
+Processing item: Chivers__1984_Table24.1 
+Processing item: Chivers__1984_Table24.2 
+Processing item: Chivers__1984_Table24.3 
+Processing item: Chivers__1984_Table24.4 
+Processing item: Elia__1992_TABLE1 
+Processing item: Elia__1992_TABLE3 
+Processing item: Weigl__2005_Records 
+Processing item: Baron_etal_1996_Table10 
+Processing item: Baron_etal_1996_Table13 
+Processing item: Baron_etal_1996_Table16 
+Processing item: Baron_etal_1996_Table19 
+Processing item: Baron_etal_1996_Table2 
+Processing item: Baron_etal_1996_Table22 
+Processing item: Baron_etal_1996_Table25 
+Processing item: Baron_etal_1996_Table28 
+Processing item: Baron_etal_1996_Table30 
+Processing item: Baron_etal_1996_Table32 
+Processing item: Baron_etal_1996_Table35 
+Processing item: Baron_etal_1996_Table36 
+Processing item: Baron_etal_1996_Table39 
+Processing item: Baron_etal_1996_Table42 
+Processing item: Baron_etal_1996_Table45 
+Processing item: Baron_etal_1996_Table48 
+Processing item: Baron_etal_1996_Table5 
+Processing item: Baron_etal_1996_Table51 
+Processing item: Baron_etal_1996_Table8 
+Processing item: Filiminoff__1932_Tablep70 
+Processing item: Kappeler_Pereira_2003_Appendix 
+Processing item: Schmidt_etal_1984_Text 
+Processing item: MacLeod__2000_APPENDIXI 
+Processing item: Norbury_etal_1998_DenCensus 
+Processing item: Norbury_etal_1998_DenSummary 
+Processing item: Pirlot_Nelson_1978_TABLE3 
+Processing item: Heiss_etal_2004_TABLE1 
+Processing item: Baron_etal_1990_Table1 
+Processing item: Shiwa__1987_Connectivity 
+Processing item: Baron_etal_1987_Table1 
+Processing item: Baron_etal_1988_Table1 
+Processing item: Stephan_etal_1987_Table1 
+Processing item: Stephan_etal_1987_Table2 
+Processing item: Pirlot_Jiao_1985_Table1 
+Processing item: Holliday__1971_TABLEI 
+Processing item: Stephan_etal_1984_Table1 
+Processing item: Frahm_etal_1984_Table1 
+Processing item: Frahm_etal_1984_Table2 
+Processing item: Baron_etal_1983_Table1 
+Processing item: Panepinto_etal_1978_Table1 
+Processing item: Panepinto_etal_1978_Table3 
+Processing item: Frahm_etal_1982_Table2 
+Processing item: Stephan_etal_1982_Table1 
+Processing item: Pirlot__1981_TABLEI 
+Processing item: Pirlot__1981_TABLEII 
+Processing item: Frahm_Zilles_1994_Table1 
+Processing item: Frahm_Zilles_1994_Table2 
+Processing item: Frahm_etal_1997_Table1 
+Processing item: Frahm_etal_1998_Table1 
+Processing item: Schenker__2007_Chapter3SpecimensText 
+Processing item: Schenker__2007_Table3_1a 
+Processing item: Schenker__2007_Table3_2 
+Processing item: Grande__1950_TablaIX 
+Processing item: Grande__1950_TablaVI 
+Processing item: Grande__1950_TablaVIII 
+Processing item: Blatt_etal_1987_Connectivity 
+Processing item: Burkhalter_VanEssen_1983_Connectivity 
+Processing item: Felleman_etal_1986_Connectivity 
+Processing item: Felleman_etal_1987_Connectivity 
+Processing item: Felleman_VanEssen_1983_Connectivity 
+Processing item: Felleman_VanEssen_1984_Connectivity 
+Processing item: Seltzer_Pandya_1987_Connectivity 
+Processing item: Kamiya_Pirlot_1980_TABLE1 
+Processing item: Terborgh__1983_Chapter7Tables 
+Processing item: Barger__2012_Table4.1 
+Processing item: Barger__2012_Table4.2 
+Processing item: Weaver__2001_NotesforTableA-15 
+Processing item: Weaver__2001_TableA-11 
+Processing item: Weaver__2001_TableA-15 
+Processing item: Kaufman__2004_TableA1 
+Processing item: Kaufman__2004_TableA10 
+Processing item: Kaufman__2004_TableA11 
+Processing item: Kaufman__2004_TableA12 
+Processing item: Kaufman__2004_TableA13 
+Processing item: Kaufman__2004_TableA14 
+Processing item: Kaufman__2004_TableA15 
+Processing item: Kaufman__2004_TableA2 
+Processing item: Kaufman__2004_TableA3 
+Processing item: Kaufman__2004_TableA4 
+Processing item: Kaufman__2004_TableA5 
+Processing item: Kaufman__2004_TableA6 
+Processing item: Kaufman__2004_TableA7 
+Processing item: Kaufman__2004_TableA8 
+Processing item: Kaufman__2004_TableA9 
+Processing item: deSousa__2008_Suppl.Table5.2 
+Processing item: deSousa__2008_Table4.1 
+Processing item: deSousa__2008_Table5.1 
+Processing item: deSousa__2008_Table5.6 
+Processing item: Sherwood__2003_Table5-1 
+Processing item: Semendeferi__1994_Chapter3SpecimensText 
+Processing item: Rilling__1998_Table2-1 
+Processing item: Brodmann__1913_Table1 
+Warning message:
+In scan(file = file, what = what, sep = sep, quote = quote, dec = dec,  :
+  EOF within quoted string
+<environment: R_GlobalEnv>
+Error in utils::unzip(zip_path, list = TRUE) : 
+  zip file '/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Mammalian M1 Evo - Species metadata.xlsx' cannot be opened
+Calls: read_excel ... standardise_sheet -> %in% -> sheets_fun -> <Anonymous> -> <Anonymous>
+Execution halted","2026-12-07 17:07:51.861101","2026-12-07 17:08:08.067352",16.2062511444092
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/____TODO/reference_captures/figure_metadata_before/370_figure_matrix_format.R","FAILED","Error in eval(quote({ : Source the saved figure_matrix_format.R helper.
+Calls: local -> eval.parent -> eval -> eval -> eval -> eval
+Execution halted","2026-12-07 17:11:06.031111","2026-12-07 17:11:06.347001",0.315890073776245
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/_SOURCE_DISPOSITION/Halley_Krubitzer_2019/Halley_Krubitzer_2019_Figure1_source_audit.R","FAILED","New names:
+• `` -> `...2`
+• `` -> `...3`
+• `` -> `...4`
+• `` -> `...5`
+• `` -> `...6`
+• `` -> `...7`
+• `` -> `...8`
+• `` -> `...9`
+• `` -> `...10`
+• `` -> `...11`
+Warning messages:
+1: Unknown or uninitialised column: `code`. 
+2: Unknown or uninitialised column: `code`. 
+3: Unknown or uninitialised column: `code`. 
+4: Unknown or uninitialised column: `code`. 
+New names:
+• `Stephan_etal_1981` -> `Stephan_etal_1981...7`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...8`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...9`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...10`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...11`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...12`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...13`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...14`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...15`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...16`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...17`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...18`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...19`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...20`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...21`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...22`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...23`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...24`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...25`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...26`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...27`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...28`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...29`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...30`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...31`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...32`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...33`
+• `Campos_Welker_1976` -> `Campos_Welker_1976...34`
+• `Campos_Welker_1976` -> `Campos_Welker_1976...35`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...36`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...37`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...38`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...39`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...40`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...41`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...42`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...43`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...44`
+• `Stephan_etal_1981` -> `Stephan_etal_1981...45`
+Error in `mutate()`:
+ℹ In argument: `neocortex_to_thalamus_ratio =
+  neocortex_mm3/thalamus_mm3`.
+Caused by error:
+! object 'neocortex_mm3' not found
+Backtrace:
+     ▆
+  1. ├─bind_cols(map, as.data.frame(values)) %>% ...
+  2. ├─dplyr::mutate(...)
+  3. ├─dplyr:::mutate.data.frame(...)
+  4. │ └─dplyr:::mutate_cols(.data, dplyr_quosures(...), by)
+  5. │   ├─base::withCallingHandlers(...)
+  6. │   └─dplyr:::mutate_col(dots[[i]], data, mask, new_columns)
+  7. │     └─mask$eval_all_mutate(quo)
+  8. │       └─dplyr (local) eval()
+  9. └─base::.handleSimpleError(...)
+ 10.   └─dplyr (local) h(simpleError(msg, call))
+ 11.     └─rlang::abort(message, class = error_class, parent = parent, call = error_call)
+Execution halted","2026-12-07 17:11:30.158883","2026-12-07 17:11:31.128179",0.969295978546143
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/_tools/__apply_size_rule_Myhrvold_20261203.R","FAILED","Myhrvold_etal_2015: file-size rule -- DRY RUN (add --apply to act)
+
+1. Sparse-table parts
+   ok  Myhrvold_etal_2015_AmnioteSparseTableAug2015AvesNonPasseriformes_snapshot.csv  31517 records, 7.3 MiB
+   ok  Myhrvold_etal_2015_AmnioteSparseTableAug2015AvesPasseriformes_snapshot.csv  28153 records, 6.5 MiB
+   ok  Myhrvold_etal_2015_AmnioteSparseTableAug2015Mammalia_snapshot.csv  38454 records, 9.3 MiB
+   ok  Myhrvold_etal_2015_AmnioteSparseTableAug2015Reptilia_snapshot.csv  41703 records, 9.7 MiB
+   ok  the four parts rebuild Amniote_Sparse_Table_Aug_2015.csv byte for byte (SHA-256 5fd73dd95a6c...)
+   ok  Data_Files/Amniote_Sparse_Table_Aug_2015.csv (still in the repo) is the same file
+
+2. Registry
+Error: Not registered (or no Item encoded) in __ReadMe.xlsx: Myhrvold_etal_2015_AmnioteDatabaseAug2015Aves, Myhrvold_etal_2015_AmnioteDatabaseAug2015Mammalia, Myhrvold_etal_2015_AmnioteDatabaseAug2015Reptilia, Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015Aves, Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015Mammalia, Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015Reptilia, Myhrvold_etal_2015_AmnioteSparseTableAug2015AvesNonPasseriformes, Myhrvold_etal_2015_AmnioteSparseTableAug2015AvesPasseriformes, Myhrvold_etal_2015_AmnioteSparseTableAug2015Mammalia, Myhrvold_etal_2015_AmnioteSparseTableAug2015Reptilia. Let OneDrive finish syncing __ReadMe.xlsx and run again.
+Execution halted","2026-12-07 17:11:31.134689","2026-12-07 17:11:33.000508",1.86581897735596
 "/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/_checks/check_cohort_coverage.R","FAILED","Error: Run this from the repo root: __ShinyApp/app.R not found.
-Execution halted","2026-11-14 13:12:30.506356","2026-11-14 13:12:30.792358",0.286001920700073
+Execution halted","2026-12-07 17:12:06.503651","2026-12-07 17:12:06.750734",0.247083187103271
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/_checks/check_fossil_bgu_constants.R","FAILED","Error: `path` does not exist: ‘./__ReadMe.xlsx’
+Execution halted","2026-12-07 17:13:35.945291","2026-12-07 17:13:36.256584",0.311292886734009
+"/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/_checks/shiny_brain_size.R","FAILED","Error in setwd(file.path(repo, ""__ShinyApp"")) : 
+  cannot change working directory
+Execution halted","2026-12-07 17:13:41.291764","2026-12-07 17:13:41.729823",0.438059091567993
 "/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/_checks/shiny_species_regression.R","FAILED","Error in setwd(file.path(repo, ""__ShinyApp"")) : 
   cannot change working directory
-Execution halted","2026-11-14 13:12:39.347773","2026-11-14 13:12:39.767138",0.419364929199219
+Execution halted","2026-12-07 17:13:41.73496","2026-12-07 17:13:42.1618",0.426839828491211
 "/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/_checks/shiny_usability.R","FAILED","Error in file(filename, ""r"", encoding = encoding) : 
   cannot open the connection
 Calls: source -> file
 In addition: Warning message:
 In file(filename, ""r"", encoding = encoding) :
   cannot open file '_checks/shiny_species_regression.R': No such file or directory
-Execution halted","2026-11-14 13:12:39.775773","2026-11-14 13:12:39.995667",0.219893932342529
+Execution halted","2026-12-07 17:13:42.168496","2026-12-07 17:13:42.407841",0.239345073699951

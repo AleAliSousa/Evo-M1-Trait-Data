@@ -1,0 +1,7 @@
+"species_as_printed","scope","variable","value_as_printed","value_low","value_high","unit","qualifier","source_page","nowak_source","data_role"
+"Urogale everetti","species","AdultBodyMass_g","about 350",350,350,"grams","about; full-grown male",248,"","secondary"
+"Urogale everetti","species","GestationLen_d","54–56",54,56,"days","probably",248,"","secondary"
+"Urogale everetti","species","HeadBodyLen_mm","170–220",170,220,"mm","",248,"","secondary"
+"Urogale everetti","species","LitterSize","one or two",1,2,"offspring","",248,"","secondary"
+"Urogale everetti","species","MaxLongevity_yr_mo","11 years and 6 months",11.5,11.5,"years","captive",248,"Jones 1982","secondary"
+"Urogale everetti","species","TailLen_mm","115–75",NA,NA,"mm","as printed (evident misprint; bounds reversed as printed, upper bound presumably truncated, presumably 115–175)",248,"","secondary"

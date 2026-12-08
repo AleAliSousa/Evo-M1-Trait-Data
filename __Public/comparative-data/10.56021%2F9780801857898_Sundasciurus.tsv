@@ -1,0 +1,11 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	HeadBodyLen_mm	about 130–290	130	290	mm	about	1286		secondary
+	genus	TailLen_mm	about 70–290	70	290	mm	about	1286		secondary
+	genus	TeatNumber	two or three	2	3	pairs of mammae	females	1286		secondary
+Sundasciurus hippurus	species	AdultBodyMass_g	298–420	298	420	grams		1286	Medway 1978	secondary
+Sundasciurus lowii	species	AdultBodyMass_g	65–69	65	69	grams		1286	Medway 1978	secondary
+Sundasciurus tenuis	species	AdultBodyMass_g	55–95	55	95	grams		1286	Medway 1978	secondary
+Sundasciurus hippurus	species	SocialGroupSize	alone or in pairs	1	2	individuals	usually occurs	1287	Medway 1978	secondary
+Sundasciurus lowii	species	LitterSize	two to three	2	3	offspring		1287	Davis 1962; Medway 1978	secondary
+Sundasciurus tenuis	species	LitterSize	two to four	2	4	offspring		1287	Davis 1962; Medway 1978	secondary
+Sundasciurus tenuis	species	SocialGroupSize	two to five	2	5	individuals	usually associates in groups	1287	Medway 1978	secondary

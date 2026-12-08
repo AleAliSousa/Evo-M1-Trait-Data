@@ -1,0 +1,25 @@
+species_as_printed,species_harmonised,collection,note
+Cephalorhynchus commersonii,Cephalorhynchus commersonii,HerculanoHouzel,Table 1 (3 specimens); Table 2
+Delphinus delphis,Delphinus delphis,HerculanoHouzel,Table 1 (7 specimens); Table 2
+Feresa attenuata,Feresa attenuata,HerculanoHouzel,Table 1 (4 specimens); Table 2
+Globicephala macrorhynchus,Globicephala macrorhynchus,HerculanoHouzel,Table 1 (3 specimens); Table 2
+Grampus griseus,Grampus griseus,HerculanoHouzel,Table 1 (2 specimens); Table 2
+Lissodelphis borealis,Lissodelphis borealis,HerculanoHouzel,"Printed 'Lissodelphis borealis' in both Table 1 and Table 2 (an apparent misspelling of Lissodelphis); printed form kept in species_as_printed. Table 1 (1 specimen); Table 2"
+Lagenorhynchus obliquidens,Lagenorhynchus obliquidens,HerculanoHouzel,"Table 1 (3 specimens); Table 2. Now often placed in Sagmatias; printed combination kept for consistency with the dataset's other Lagenorhynchus rows"
+Orcinus orca,Orcinus orca,HerculanoHouzel,Table 1 (6 specimens); Table 2
+Pseudorca crassidens,Pseudorca crassidens,HerculanoHouzel,Table 1 (4 specimens); Table 2
+Stenella attenuata,Stenella attenuata,HerculanoHouzel,Table 1 (4 specimens); Table 2
+Stenella longirostris,Stenella longirostris,HerculanoHouzel,Table 1 (3 specimens); Table 2
+Steno bredanensis,Steno bredanensis,HerculanoHouzel,Table 1 (2 specimens); Table 2
+Tursiops truncatus,Tursiops truncatus,HerculanoHouzel,Table 1 (15 specimens); Table 2; TEXT (sex means)
+Kogia breviceps,Kogia breviceps,HerculanoHouzel,Table 2 only (n = 5; preliminary measurements)
+Kogia simus,Kogia sima,HerculanoHouzel,"Printed 'Kogia simus' in Table 2; harmonised to the accepted spelling Kogia sima. Table 2 only (n = 1)"
+Delphinapterus leucas,Delphinapterus leucas,HerculanoHouzel,Table 2 only (n = 6; preliminary measurements)
+Physeter macrocephalus,Physeter macrocephalus,HerculanoHouzel,Table 2 only (n = 1, a neonate)
+Mesoplodon europaeus,Mesoplodon europaeus,HerculanoHouzel,Table 2 only (n = 1; preliminary measurements)
+Balaenoptera acutorostrata,Balaenoptera acutorostrata,HerculanoHouzel,"Table 3 only (1 specimen); heading printed abbreviated 'B. acutorostrata (1)'"
+Balaenoptera musculus,Balaenoptera musculus,HerculanoHouzel,"Table 3 only (1 specimen, secondary: Wilson 1933 photograph); heading printed abbreviated 'B. musculus (1)'"
+Platanista gangetica,Platanista gangetica,HerculanoHouzel,"Table 3 only (1 specimen, secondary: Pilleri 1974 photograph); heading printed abbreviated 'P. gangetica (1)'"
+Zalophus californianus,Zalophus californianus,HerculanoHouzel,"Table 3 only (4 juvenile specimens); heading printed abbreviated 'Z. californianus (4)'"
+Odobenus rosmarus,Odobenus rosmarus,HerculanoHouzel,"Table 3 only (1 specimen); heading printed abbreviated 'O. rosmarus (1)'"
+Trichechus manatus,Trichechus manatus,HerculanoHouzel,"Table 3 only (1 specimen); heading printed abbreviated 'T. manatus (1)'"

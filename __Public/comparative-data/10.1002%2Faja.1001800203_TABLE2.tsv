@@ -36,7 +36,7 @@
 35	"RG"	"Guinea pig, mean"	"Cavia porcellus"	"Cavia porcellus"	3900	TRUE	"231"	NA
 36	"IE"	"Hedgehog, mean"	"Erinaceus europaeus"	"Erinaceus europaeus"	3700	TRUE	"180"	NA
 37	"IT"	"Mole"	"Talpa europaeus"	"Talpa europaea"	1400	FALSE	"181"	NA
-38	"IS"	"Shrew, mean"	"Sorex"	"Sorex"	240	TRUE	"183"	NA
+38	"IS"	"Shrew, mean"	"Sorex"	"Sorex sp."	240	TRUE	"183"	NA
 39	"MK"	"Kangaroo, mean"	"Wallabia"	"Wallabia"	42500	TRUE	"170"	NA
 40	"MO"	"Opossum, mean"	"Didelphis virginiana"	"Didelphis virginiana"	7800	TRUE	"173"	NA
 41	"MM"	"Mouse opossum"	"Marmosa mitis"	"Marmosa mitis"	1200	FALSE	"172"	NA

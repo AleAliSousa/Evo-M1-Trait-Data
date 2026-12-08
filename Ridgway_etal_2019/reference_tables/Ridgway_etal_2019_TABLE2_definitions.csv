@@ -1,0 +1,9 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+species_as_printed,Scientific name of the specimen (the table heading's species),,Species,,info,Cetacea,Ridgway_etal_2019_TABLE2,One adult specimen per species,Table 2 headings
+species_harmonised,Same as species_as_printed,,Species,,info,Cetacea,Ridgway_etal_2019_TABLE2,,
+specimen,Specimen tag used in this build (paper's abbreviations + life stage),,,,info,Cetacea,Ridgway_etal_2019_TABLE2,,
+life_stage,adult for all four specimens,,,,info,Cetacea,Ridgway_etal_2019_TABLE2,,
+sex,Sex where the paper states it,,,,info,Cetacea,Ridgway_etal_2019_TABLE2,"The Results text states the Tt, Oo and Zc specimens are all females; unstated for Dd (blank)",
+cortical_layer,"Cortical layer as printed (I, II, IIIA, IIIB, V, VI), or 'area mean (all layers)' for the table's own printed Area Mean rows",Cerebral cortex,Layer,,info,Cetacea,Ridgway_etal_2019_TABLE2,Layer IV is absent in these cetacean cortices (paper's Results),
+NeuronDensity.cells_per_mm3,"Average neuron density (counting-frame counts), cells/mm3, in the named layer and lobule; for 'area mean' rows the table's own printed mean over the six layers",Cerebral cortex,Density.cells_per_mm3,mean,primary,Cetacea,Ridgway_etal_2019_TABLE2,"The table's printed Layer Mean rows (means over the two lobules) are not data rows here; they are recomputed in the reader's table checks",
+scope,"Lobule the density was measured in: anterior paralimbic lobule (APL) or supralimbic lobule (SLL)",Cerebral cortex,Region,,info,Cetacea,Ridgway_etal_2019_TABLE2,,

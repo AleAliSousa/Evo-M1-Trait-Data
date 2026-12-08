@@ -1,0 +1,38 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	In the other seven species 40–350	40	350	kg	In the other seven species (pooled as printed; not stated species by species)	1054		secondary
+	genus	HeadBodyLen_mm	In the other seven species 900–1,800	900	1800	mm	In the other seven species (pooled as printed; not stated species by species)	1054		secondary
+	genus	ShoulderHeight_mm	In the other seven species 550–1,100	550	1100	mm	In the other seven species (pooled as printed; not stated species by species)	1054		secondary
+	genus	TailLen_mm	In the other seven species about 300	300	300	mm	about; In the other seven species (pooled as printed; not stated species by species)	1054		secondary
+	genus	TeatNumber	usually six pairs	12	12	teats	usually; females of the other species; printed as six pairs of mammae	1054		secondary
+Sus salvanius	species	AdultBodyMass_kg	6.6–9.7	6.6	9.7	kg		1054		secondary
+Sus salvanius	species	HeadBodyLen_mm	500–710	500	710	mm		1054		secondary
+Sus salvanius	species	ShoulderHeight_mm	250–300	250	300	mm		1054		secondary
+Sus salvanius	species	TailLen_mm	about 30	30	30	mm	about	1054		secondary
+Sus salvanius	species	TeatNumber	three pairs	6	6	teats	females; printed as three pairs of mammae	1054		secondary
+Sus scrofa	species	AdultBodyMass_kg	450	450	450	kg	some domestic breeds may attain	1054	Grzimek 1975	secondary
+Sus scrofa	species	DailyMovement_km	2–15	2	15	km/day	nightly movement; radio-tracking studies in France	1055	Oliver, Brisbin, and Takahashi in Oliver 1993c	secondary
+Sus scrofa	species	HomeRange_female_ha	500–1,000	500	1000	ha	estimated home range over a period of 2-3 months; adult females; radio-tracking studies in France	1055	Oliver, Brisbin, and Takahashi in Oliver 1993c	secondary
+Sus scrofa	species	HomeRange_female_ha	181	181	181	ha	average annual home range; feral; coastal South Carolina	1055	Wood and Brenneman 1980	secondary
+Sus scrofa	species	HomeRange_female_ha	around 100	100	100	ha	around; mean; feral; Santa Catalina Island	1055	Baber and Coblentz 1986	secondary
+Sus scrofa	species	HomeRange_ha	about 400	400	400	ha	about; average; study area near the South Carolina study	1055	Kurz and Marchinton 1972	secondary
+Sus scrofa	species	HomeRange_male_ha	1,000–2,000	1000	2000	ha	estimated home range over a period of 2-3 months; adult males; radio-tracking studies in France	1055	Oliver, Brisbin, and Takahashi in Oliver 1993c	secondary
+Sus scrofa	species	HomeRange_male_ha	226	226	226	ha	average annual home range; feral; coastal South Carolina	1055	Wood and Brenneman 1980	secondary
+Sus scrofa	species	HomeRange_male_ha	around 200	200	200	ha	around; mean; feral; Santa Catalina Island	1055	Baber and Coblentz 1986	secondary
+Sus scrofa	species	PopulationDensity_n_per_km2	10–20	10	20	n/km2	feral; coastal South Carolina	1055	Wood and Brenneman 1980	secondary
+Sus scrofa	species	PopulationDensity_n_per_km2	21–34	21	34	n/km2	feral pigs; Santa Catalina Island	1055	Baber and Coblentz 1986	secondary
+Sus scrofa	species	PopulationDensity_n_per_km2	about 8–9	8	9	n/km2	about; Great Smoky Mountains National Park	1055	Singer 1981	secondary
+Sus scrofa	species	PopulationDensity_n_per_km2	around 1–30	1	30	n/km2	around; various parts of Europe	1055	Singer 1981	secondary
+Sus scrofa	species	SocialGroupSize	more than 100	100	NA	individuals	more than; herds, or sounders; Old World	1055	Lekagul and McNeely 1977	secondary
+Sus scrofa	species	SocialGroupSize	about 20	20	20	individuals	about; average size; herds, or sounders; Old World	1055	Lekagul and McNeely 1977	secondary
+Sus verrucosus	species	SocialGroupSize	4–6	4	6	individuals	largest groups comprise only	1055	Blouch in Oliver 1993c	secondary
+	genus	AgeAtFullAdultSize_yr	around 5	5	5	years	around; males reach full size	1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary
+	genus	EstrousCycle_d	about 21	21	21	days	about; females	1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary
+	genus	EstrusDuration_d	2–3	2	3	days	receptive for	1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary
+	genus	GestationLen_d	100–140	100	140	days		1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary
+	genus	LactationDuration_mo	about 3–4	3	4	months	about; weaned after	1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary
+	genus	LitterSize	1–12	1	12	offspring	usually 4-8	1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary
+	genus	LittersPerYear	one	1	1	litters per year	generally produce one litter annually	1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary
+	genus	MaxLongevity_yr	27	27	27	years	some pigs have lived as long as; the printed average longevity (about 10 years) is not extracted	1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary
+	genus	NeonateBodyMass_kg	about 500–1,500 grams	0.5	1.5	kg	about; printed in grams, converted to kg	1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary
+	genus	SexualMaturityAge_mo	as early as 8–10	8	10	months	as early as; sexual maturity may be attained	1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary
+	genus	SexualMaturityAge_mo	around 18	18	18	months	around; females usually do not mate until	1057	Fradrich 1974; Grzimek 1975; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Henry 1968; Lekagul and McNeely 1977	secondary

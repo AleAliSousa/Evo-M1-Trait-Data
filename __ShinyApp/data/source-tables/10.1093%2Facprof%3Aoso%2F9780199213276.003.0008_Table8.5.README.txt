@@ -11,3 +11,11 @@ Table 8.5. Mean start/end times and offsets from sunrise/sunset, ranges are mont
 Reader: `MorroghBernard_etal_2008_Table8.5.R`. Numeric fields are derived explicitly; raw source cells remain available. Source_row links the analysis back to the snapshot. Published contextual information, if needed, is kept separately in reference_tables/MorroghBernard_etal_2008_Table8.5_context.csv and joined by Source_row. No taxa are inferred from genus-only examples. Source-specific records must not be pooled as independent observations with reused compilations.
 
 Build uses Item name and Item encoded from the registry. During owner registration use DATASET_REGISTRY=ManyPrimates__2022/ManyPrimates_all_items_build_registry.xlsx. Routine registry insertion remains the owner's step. Public TSV is written only under __Public/comparative-data.
+
+## Layout audit, 2026-11-28
+
+Restored the printed caption, six source column labels with their two-line
+range headers, and the source reference footnote. The R reader skips those
+rows and maps `Species` to the analysis column name. Run
+`Rscript MorroghBernard_etal_2008/MorroghBernard_etal_2008_Table8.5.R`;
+the analysis CSV SHA-256 remained `096fbd8959d99f4db5db7e2ab0383d090286a49a6fccd9ad5842fd4b642d2bed`.

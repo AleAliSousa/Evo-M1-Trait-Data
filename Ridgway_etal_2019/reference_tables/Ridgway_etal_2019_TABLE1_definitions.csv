@@ -1,0 +1,12 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+species_as_printed,Scientific name of the specimen (the table heading's species; the heading's life-stage qualifier for Orcinus orca is carried in life_stage),,Species,,info,Cetacea,Ridgway_etal_2019_TABLE1,One specimen per species except Orcinus orca (adult and neonate),Table 1 headings
+species_harmonised,Same as species_as_printed (no reassignment needed),,Species,,info,Cetacea,Ridgway_etal_2019_TABLE1,,
+specimen,Specimen tag used in this build (paper's Fig. 3/4 abbreviations + life stage),,,,info,Cetacea,Ridgway_etal_2019_TABLE1,Dd / Tt / Zc / Oo are the paper's own abbreviations,
+life_stage,adult or neonate as printed in the heading,,,,info,Cetacea,Ridgway_etal_2019_TABLE1,Only the Orcinus orca headings carry a stage; the other specimens are the adults of the paper's comparisons,
+sex,Sex where the paper states it,,,,info,Cetacea,Ridgway_etal_2019_TABLE1,"The Results text states the Tt, Oo and Zc specimens compared in Figs 3-4 are all females; unstated for Dd and the Oo neonate (blank)",
+brain_area,"Brain area as printed: Anterior Paralimbic Lobule or Supralimbic Lobule",Cerebral cortex,Region,,info,Cetacea,Ridgway_etal_2019_TABLE1,APL / SLL in the paper's other tables,
+WholeBrain_Mass.g,"Brain mass, g, printed in parentheses in the table's species heading",WholeBrain,Mass.g,,primary,Cetacea,Ridgway_etal_2019_TABLE1,Repeated on both area rows of the specimen,Table 1 headings
+Neuron_SomaArea.um2,"Mean neuron (perikaryon) cross-sectional area, um2, in the named lobule",Cerebral cortex,Area.um2,mean,primary,Cetacea,Ridgway_etal_2019_TABLE1,,
+Neuron_SomaDiameter.um,"Mean neuron diameter, um, in the named lobule",Cerebral cortex,Diameter.um,mean,primary,Cetacea,Ridgway_etal_2019_TABLE1,,
+Neuroglia_SomaArea.um2,"Mean neuroglia cross-sectional area, um2, in the named lobule",Cerebral cortex,Area.um2,mean,primary,Cetacea,Ridgway_etal_2019_TABLE1,"Not measured in the neonate (printed --)",
+Neuroglia_SomaDiameter.um,"Mean neuroglia diameter, um, in the named lobule",Cerebral cortex,Diameter.um,mean,primary,Cetacea,Ridgway_etal_2019_TABLE1,"Not measured in the neonate (printed --)",

@@ -1,0 +1,14 @@
+species_as_published,specimen_no,proposed_species_sci,match_level,note
+Ratte / rattus norwegicus,1,Rattus norvegicus,species_as_printed,"printed 'rattus norwegicus' (lowercase r); single specimen, paraffin-embedded material, weight recomputed from fresh weight"
+Kaninchen / Oryctolagus cuniculus,2,Oryctolagus cuniculus,species_as_printed,single specimen; weight recomputed from fresh weight
+Hapale / Callithrix spez. ?,3,Callithrix sp.,genus_only,"species not determined in print ('spez. ?'); do not assign to C. jacchus or any other Callithrix species"
+Pampashase / Dolichotis spez. ?,4,Dolichotis sp.,genus_only,"species not determined in print ('spez. ?'); Dolichotis patagonum or D. salinicola not distinguishable from the paper"
+Squirrel monkey / Saimiri sciureus,5,Saimiri sciureus,species_as_printed,single specimen
+Katze / Felis domesticus,6,Felis catus,harmonised_name,"printed Felis domesticus; harmonised to Felis catus"
+Fuchs / Vulpes vulpes,7,Vulpes vulpes,species_as_printed,single specimen
+Meerkatze / Cercopithecus aethiops,8,Chlorocebus aethiops,harmonised_name,"printed Cercopithecus aethiops; now placed in Chlorocebus"
+Schaf / Ovis aries,9,Ovis aries,species_as_printed,single specimen
+Rhesusaffe / Macacca mulatta,10,Macaca mulatta,spelling_corrected,"printed 'Macacca mulatta' (double c) in Table 1"
+Schwein / Sus scrofa domestica,11,Sus scrofa domesticus,harmonised_name,"printed Sus scrofa domestica (domestic pig)"
+Rind / Bos dom. ?,12,Bos taurus,genus_plus_domestic_form,"printed 'Bos dom. ?' (domestic cattle, species queried in print); harmonised to Bos taurus"
+Pferd / Equus caballus,13,Equus caballus,species_as_printed,single specimen

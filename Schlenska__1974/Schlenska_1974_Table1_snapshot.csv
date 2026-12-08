@@ -1,0 +1,41 @@
+"Tabelle 1. Daten der untersuchten Saeugetiergehirne (g = Gesamtwert, l = linke Hemisphaere, r = rechte Hemisphaere). Gewicht des fixierten Prosencephalon in g; Laenge/Hoehe des Gehirnes in cm. Decimal commas as printed.",,,,,,,
+Nummer,Tier,Hemisphaere,"Gewicht (g)",Laenge/Hoehe (cm),Schnittrichtung,Scheibenanzahl,Scheibendicke (cm),Auswertungen pro Scheibe
+1,Ratte / rattus norwegicus,r,,,,,,
+1,Ratte / rattus norwegicus,l,,,,,,
+1,Ratte / rattus norwegicus,g,0.72*,frontal,17,0.40,10
+2,Kaninchen / Oryctolagus cuniculus,r,,,,,,
+2,Kaninchen / Oryctolagus cuniculus,l,,,,,,
+2,Kaninchen / Oryctolagus cuniculus,g,4.57*,frontal,21,0.12,5
+3,Hapale / Callithrix spez. ?,r,4.80,,frontal,17,0.21,5
+3,Hapale / Callithrix spez. ?,l,4.70,,horizontal,13,0.18,10
+3,Hapale / Callithrix spez. ?,g,9.50,,,,,
+4,Pampashase / Dolichotis spez. ?,r,10.35,2.6,horizontal,14,0.32,5
+4,Pampashase / Dolichotis spez. ?,l,10.40,4.3,frontal,14,0.21,5
+4,Pampashase / Dolichotis spez. ?,g,20.75,,,,,
+5,Squirrel monkey / Saimiri sciureus,r,,,frontal,30,1.20,10
+5,Squirrel monkey / Saimiri sciureus,l,,,horizontal,27,0.80,10
+5,Squirrel monkey / Saimiri sciureus,g,21.46,,,,,
+6,Katze / Felis domesticus,r,12.30,4.5,frontal,14,3.22,5
+6,Katze / Felis domesticus,l,12.40,3.0,horizontal,14,2.14,5
+6,Katze / Felis domesticus,g,24.70,,,,,
+7,Fuchs / Vulpes vulpes,r,19.20,5.8,frontal,15,3.86,10
+7,Fuchs / Vulpes vulpes,l,19.20,3.3,horizontal,11,3.00,10
+7,Fuchs / Vulpes vulpes,g,38.40,,,,,
+8,Meerkatze / Cercopithecus aethiops,r,28.30,6.5,frontal,13,5.00,10
+8,Meerkatze / Cercopithecus aethiops,l,28.10,4.2,horizontal,13,3.23,10
+8,Meerkatze / Cercopithecus aethiops,g,56.40,,,,,
+9,Schaf / Ovis aries,r,42.50,9.0,frontal,19,4.80,10
+9,Schaf / Ovis aries,l,44.00,4.4,horizontal,12,3.70,10
+9,Schaf / Ovis aries,g,86.50,,,,,
+10,Rhesusaffe / Macacca mulatta,r,44.42,4.5,horizontal,9,5.00,10
+10,Rhesusaffe / Macacca mulatta,l,43.43,7.5,frontal,27,2.80,10
+10,Rhesusaffe / Macacca mulatta,g,87.85,,,,,
+11,Schwein / Sus scrofa domestica,r,66.30,9.0,frontal,13,6.90,10
+11,Schwein / Sus scrofa domestica,l,64.80,5.0,horizontal,8,6.30,10
+11,Schwein / Sus scrofa domestica,g,131.10,,,,,
+12,Rind / Bos dom. ?,r,200.82,12.0,frontal,14,8.50,10
+12,Rind / Bos dom. ?,l,201.80,9.0,horizontal,11,8.20,10
+12,Rind / Bos dom. ?,g,402.62,,,,,
+13,Pferd / Equus caballus,r,251.60,7.5,horizontal,13,5.80,10
+13,Pferd / Equus caballus,l,253.20,13.0,frontal,25,5.20,10
+13,Pferd / Equus caballus,g,504.80,,,,,

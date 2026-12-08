@@ -1,0 +1,22 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	14–33	14	33	kg		1095		secondary
+	genus	HeadBodyLen_mm	640–1,350	640	1350	mm		1095		secondary
+	genus	HornLen_mm	rarely exceed 125–52	NA	NA	mm	antlers, carried only by males; rarely exceed; as printed (descending range, an apparent misprint; no numeric bounds)	1095		secondary
+	genus	ShoulderHeight_mm	406–780	406	780	mm		1095		secondary
+	genus	TailLen_mm	65–240	65	240	mm		1095		secondary
+Muntiacus atherodes	species	HornLen_mm	16.0–42.5	16	42.5	mm	antlers; normally never shed	1095	Groves and Grubb 1982, 1987	secondary
+	genus	EstrousCycle_d	14–21	14	21	days	females are polyestrous	1096	Sadleir 1987	secondary
+	genus	EstrusDuration_d	about 2	2	2	days	about; estrus	1096	Sadleir 1987	secondary
+	genus	SexualMaturityAge_yr	within their first year	NA	1	years	females; within their first year	1096	Sadleir 1987	secondary
+Muntiacus muntjak	species	GestationLen_d	about 210	210	210	days	about; reproduction in Sri Lanka	1096	Barrette 1977	secondary
+Muntiacus muntjak	species	LitterSize	usually a single	1	1	offspring	usually; stated jointly for M. muntjak and M. reevesi in one sentence	1096	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Muntiacus muntjak	species	NeonateBodyMass_kg	about 1	1	1	kg	about; stated jointly for M. muntjak and M. reevesi in one sentence	1096	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Muntiacus muntjak	species	PopulationDensity_n_per_km2	2.5	2.5	2.5	n/km2	when the animals were concentrated during a drought; Sri Lanka study area	1096	Barrette 1977	secondary
+Muntiacus muntjak	species	PopulationDensity_n_per_km2	1.5	1.5	1.5	n/km2	when the animals were evenly distributed; Sri Lanka study area	1096	Barrette 1977	secondary
+Muntiacus muntjak	species	SocialGroupSize	no group of more than 4	NA	4	individuals	most sightings were of lone individuals; Sri Lanka study area	1096	Barrette 1977	secondary
+Muntiacus reevesi	species	GestationLen_d	approximately 209–20	NA	NA	days	approximately; captive, in England; as printed (descending range, an apparent misprint; no numeric bounds)	1096	Chaplin and Dangerfield 1973	secondary
+Muntiacus reevesi	species	HomeRange_female_ha	about 12	12	12	ha	about; females; introduced population in England	1096	Chapman et al. 1993	secondary
+Muntiacus reevesi	species	HomeRange_male_ha	about 20	20	20	ha	about; adult males; introduced population in England	1096	Chapman et al. 1993	secondary
+Muntiacus reevesi	species	LitterSize	usually a single	1	1	offspring	usually; stated jointly for M. muntjak and M. reevesi in one sentence	1096	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Muntiacus reevesi	species	MaxLongevity_yr_mo	19 years and 8 months	19.6666666666667	19.6666666666667	years	in captivity	1096	Jones 1993	secondary
+Muntiacus reevesi	species	NeonateBodyMass_kg	about 1	1	1	kg	about; stated jointly for M. muntjak and M. reevesi in one sentence	1096	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary

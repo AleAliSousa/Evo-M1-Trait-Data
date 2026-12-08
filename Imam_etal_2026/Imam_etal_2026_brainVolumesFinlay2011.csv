@@ -1,0 +1,5 @@
+"source_row","mouse_strain","species_named_in_article","mes","di","cer","med","tel","sept","schiz","striatum","obulb","hippo","neo","paleo","value_flags","original_source","observation_level","source_locator"
+2,"CAST/Ei","Mus musculus",32.23,34.75,51.87,41.8,208.47,4.28,6.04,23.42,20.14,25.43,88.37,40.79,,"Finlay_etal_2011","mouse strain; volumes in mm3 (unit not printed)","brainVolumes.xlsx, sheet 'finlay2011', row 2"
+3,"CASA/RK","Mus musculus",28.19,32.58,54.19,43.24,218.98,3.76,8.15,24.12,17.86,21.3,103.69,40.1,,"Finlay_etal_2011","mouse strain; volumes in mm3 (unit not printed)","brainVolumes.xlsx, sheet 'finlay2011', row 3"
+4,"Molf/Ei","Mus musculus",25.38,25.24,45.47,36.09,163.48,2.53,6.99,20.9,16.1,14.7,77.78,24.48,,"Finlay_etal_2011","mouse strain; volumes in mm3 (unit not printed)","brainVolumes.xlsx, sheet 'finlay2011', row 4"
+5,"SWR/J","Mus musculus",32.88,29.51,49.69,43.91,230.29,3.89,8.08,28.34,20.34,20.83,103.3,45.51,,"Finlay_etal_2011","mouse strain; volumes in mm3 (unit not printed)","brainVolumes.xlsx, sheet 'finlay2011', row 5"

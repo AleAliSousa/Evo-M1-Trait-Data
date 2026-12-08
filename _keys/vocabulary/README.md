@@ -3,18 +3,37 @@
 Links from this database's own terms to published vocabularies.
 
 **Status.** Accepted as a set by the owner on 23 November 2026, to get started. The less certain
-links stay marked by `relation` and `confidence`; one link was rejected on review. Nothing reads
-these files yet.
+links stay marked by `relation` and `confidence`; one link was rejected on review. Since step 31
+`__compiled/build_compiled.R` reads them: the single best accepted link per kind goes into the columns
+`structure_id`, `trait_id`, `cell_type_id`, `unit_id`, `measure_class_id` and `vocabulary_relation` of
+`__compiled/compiled_long.csv.gz`, and every accepted link of every label is listed in
+`__compiled/label_vocabulary.csv`. The apps do not use these columns yet.
 
 | File | What it is |
 |---|---|
-| `vocabulary_links.csv` | 1,362 rows: one per project term and ontology term. `relation` says how the two relate, `reason` says why, `mapping_status` is `accepted` or `rejected`. |
+| `vocabulary_links.csv` | 1,443 rows (1,362 of 23 November and 81 of 8 December 2026, step 31): one per project term and ontology term. `relation` says how the two relate, `reason` says why, `mapping_status` is `accepted` or `rejected`. |
 | `vocabulary_term_labels.csv` | Which variable labels use which project term, so a link can be followed to the labels it describes. |
 | `units_variants.csv` | Unit spellings that denote the same unit (for example `%`, `pct`, `percent`). Nothing was changed. |
+| `../../__compiled/label_vocabulary.csv` | Written by every build (step 31): one row per variable label with every accepted link of its terms, `relation` and `confidence`. Not edited by hand; change a link here and rebuild. |
 | `notes/` | One note per slice: what was mapped, the least certain choices, what to look at first. |
 | `cell_morphology/` | The vocabulary of the dataset "Cell type, size & morphology" (labels, measures, region and cell-type crosswalks; since step 23). Read by `_keys/build_cell_morphology_domain.py`; see its README. |
 
-## What was mapped
+## How the links reach the table (step 31)
+
+- The label's terms are in `_keys/variable_domain.csv` (`canonical_structure`, `Measure`, `Unit`,
+  `measure_class`, ...) and in `vocabulary_term_labels.csv`; the links of a term are the rows of
+  `vocabulary_links.csv` with that `term_kind` and `project_term` and `mapping_status = accepted`.
+- Editing a link (`relation`, `mapping_status`, `reason`, `review_date`) changes the table at the next
+  build. `_checks/check_compiled_current.R` then reports the committed table as stale until it is
+  rebuilt and committed.
+- The 81 rows of 8 December 2026 (step 31: the 21 cortical areas and other terms the 427 labels added since 23 November;
+  `cells/mm2` and other units; `review_decision` = `pending owner confirmation`) were added by the same rules; two
+  vocabularies new to this file are used (NCIT for cell density, STATO / GECKO / MeSH for three method terms). `n_labels` and
+  `example_label` of the rows of 23 November are not updated: the live counts are in `__compiled/label_vocabulary.csv`.
+- The table's id columns carry one link per kind; where a term has several links the best one wins
+  (relation, then confidence, then file order). All the others stay in `label_vocabulary.csv`.
+
+## What was mapped (23 November 2026; the 81 rows of 8 December are not in these counts)
 
 Best accepted relation per project term (885 terms):
 

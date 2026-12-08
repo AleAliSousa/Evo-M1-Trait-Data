@@ -8066,3 +8066,2837 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),S_cone_lambda_max (nm),domain,sensory,True,True
 (key),Visual_acuity_anatomical_compiled (c/deg),domain,sensory,True,True
 (key),Visual_acuity_anatomical.cdeg,domain,sensory,True,True
+Anatomy,A1_C.n,structure,A1,True,True
+Anatomy,A1_C.p.mg,structure,A1,True,True
+Anatomy,A1_C.p.mm2,structure,A1,True,True
+Anatomy,A1_Mass.g,structure,A1,True,True
+Anatomy,A1_N.n,structure,A1,True,True
+Anatomy,A1_N.p.mg,structure,A1,True,True
+Anatomy,A1_N.p.mm2,structure,A1,True,True
+Anatomy,A1_O.n,structure,A1,True,True
+Anatomy,A1_O.p.N,structure,A1,True,True
+Anatomy,A1_O.p.mg,structure,A1,True,True
+Anatomy,A1_left_C.n,structure,A1,True,True
+Anatomy,A1_left_Mass.g,structure,A1,True,True
+Anatomy,A1_left_N.n,structure,A1,True,True
+Anatomy,A1_p.C.N,structure,A1,True,True
+Anatomy,A1_right_C.n,structure,A1,True,True
+Anatomy,A1_right_Mass.g,structure,A1,True,True
+Anatomy,A1_right_N.n,structure,A1,True,True
+Anatomy,A1_unilateral_C.n,structure,A1,True,True
+Anatomy,A1_unilateral_Mass.g,structure,A1,True,True
+Anatomy,A1_unilateral_N.n,structure,A1,True,True
+Anatomy,A1_unilateral_O.n,structure,A1,True,True
+Anatomy,Auditory_C.n,structure,Auditory,True,True
+Anatomy,Auditory_N.n,structure,Auditory,True,True
+Anatomy,Auditory_N.p.mm2,structure,Auditory,True,True
+Anatomy,Auditory_N.p.mm3,structure,Auditory,True,True
+Anatomy,Auditory_O.n,structure,Auditory,True,True
+Anatomy,Auditory_O.p.N,structure,Auditory,True,True
+Anatomy,Auditory_p.C.N,structure,Auditory,True,True
+Anatomy,Auditory_unilateral_C.n,structure,Auditory,True,True
+Anatomy,Auditory_unilateral_N.n,structure,Auditory,True,True
+Anatomy,Auditory_unilateral_O.n,structure,Auditory,True,True
+Anatomy,Cerebellum_I.p.N,structure,Cerebellum,True,True
+Anatomy,CerebralCortex_I.p.N,structure,CerebralCortex,True,True
+Anatomy,CerebralCortexNoHippocampus_C.n,structure,CerebralCortexNoHippocampus,True,True
+Anatomy,CerebralCortexNoHippocampus_I.n,structure,CerebralCortexNoHippocampus,True,True
+Anatomy,CerebralCortexNoHippocampus_I.p.N,structure,CerebralCortexNoHippocampus,True,True
+Anatomy,CerebralCortexNoHippocampus_I.p.mg,structure,CerebralCortexNoHippocampus,True,True
+Anatomy,CerebralCortexNoHippocampus_Mass.g,structure,CerebralCortexNoHippocampus,True,True
+Anatomy,CerebralCortexNoHippocampus_N.n,structure,CerebralCortexNoHippocampus,True,True
+Anatomy,CerebralCortexNoHippocampus_N.p.mg,structure,CerebralCortexNoHippocampus,True,True
+Anatomy,CerebralCortexNoHippocampus_p.C.N,structure,CerebralCortexNoHippocampus,True,True
+Anatomy,Cingulate_C.n,structure,Cingulate,True,True
+Anatomy,Cingulate_N.n,structure,Cingulate,True,True
+Anatomy,Cingulate_N.p.mm2,structure,Cingulate,True,True
+Anatomy,Cingulate_N.p.mm3,structure,Cingulate,True,True
+Anatomy,Cingulate_O.n,structure,Cingulate,True,True
+Anatomy,Cingulate_O.p.N,structure,Cingulate,True,True
+Anatomy,Cingulate_p.C.N,structure,Cingulate,True,True
+Anatomy,Cingulate_unilateral_C.n,structure,Cingulate,True,True
+Anatomy,Cingulate_unilateral_N.n,structure,Cingulate,True,True
+Anatomy,Cingulate_unilateral_O.n,structure,Cingulate,True,True
+Anatomy,DL_C.n,structure,DL,True,True
+Anatomy,DL_C.p.mg,structure,DL,True,True
+Anatomy,DL_C.p.mm2,structure,DL,True,True
+Anatomy,DL_Mass.g,structure,DL,True,True
+Anatomy,DL_N.n,structure,DL,True,True
+Anatomy,DL_N.p.mg,structure,DL,True,True
+Anatomy,DL_N.p.mm2,structure,DL,True,True
+Anatomy,DL_left_C.n,structure,DL,True,True
+Anatomy,DL_left_Mass.g,structure,DL,True,True
+Anatomy,DL_left_N.n,structure,DL,True,True
+Anatomy,DL_p.C.N,structure,DL,True,True
+Anatomy,DL_right_C.n,structure,DL,True,True
+Anatomy,DL_right_Mass.g,structure,DL,True,True
+Anatomy,DL_right_N.n,structure,DL,True,True
+Anatomy,Diencephalon_C.n,structure,Diencephalon,True,True
+Anatomy,Diencephalon_Mass.g,structure,Diencephalon,True,True
+Anatomy,Diencephalon_N.n,structure,Diencephalon,True,True
+Anatomy,Diencephalon_N.p.mg,structure,Diencephalon,True,True
+Anatomy,Diencephalon_O.n,structure,Diencephalon,True,True
+Anatomy,Diencephalon_O.p.N,structure,Diencephalon,True,True
+Anatomy,Diencephalon_O.p.mg,structure,Diencephalon,True,True
+Anatomy,Diencephalon_p.C.N,structure,Diencephalon,True,True
+Anatomy,Ectorhinal_C.n,structure,Ectorhinal,True,True
+Anatomy,Ectorhinal_N.n,structure,Ectorhinal,True,True
+Anatomy,Ectorhinal_N.p.mm2,structure,Ectorhinal,True,True
+Anatomy,Ectorhinal_N.p.mm3,structure,Ectorhinal,True,True
+Anatomy,Ectorhinal_O.n,structure,Ectorhinal,True,True
+Anatomy,Ectorhinal_O.p.N,structure,Ectorhinal,True,True
+Anatomy,Ectorhinal_p.C.N,structure,Ectorhinal,True,True
+Anatomy,Ectorhinal_unilateral_C.n,structure,Ectorhinal,True,True
+Anatomy,Ectorhinal_unilateral_N.n,structure,Ectorhinal,True,True
+Anatomy,Ectorhinal_unilateral_O.n,structure,Ectorhinal,True,True
+Anatomy,EntorhinalCortex_C.n,structure,EntorhinalCortex,True,True
+Anatomy,EntorhinalCortex_N.n,structure,EntorhinalCortex,True,True
+Anatomy,EntorhinalCortex_N.p.mm2,structure,EntorhinalCortex,True,True
+Anatomy,EntorhinalCortex_N.p.mm3,structure,EntorhinalCortex,True,True
+Anatomy,EntorhinalCortex_O.n,structure,EntorhinalCortex,True,True
+Anatomy,EntorhinalCortex_O.p.N,structure,EntorhinalCortex,True,True
+Anatomy,EntorhinalCortex_p.C.N,structure,EntorhinalCortex,True,True
+Anatomy,EntorhinalCortex_unilateral_C.n,structure,EntorhinalCortex,True,True
+Anatomy,EntorhinalCortex_unilateral_N.n,structure,EntorhinalCortex,True,True
+Anatomy,EntorhinalCortex_unilateral_O.n,structure,EntorhinalCortex,True,True
+Anatomy,Frontal_C.n,structure,Frontal,True,True
+Anatomy,Frontal_N.n,structure,Frontal,True,True
+Anatomy,Frontal_N.p.mm2,structure,Frontal,True,True
+Anatomy,Frontal_N.p.mm3,structure,Frontal,True,True
+Anatomy,Frontal_O.n,structure,Frontal,True,True
+Anatomy,Frontal_O.p.N,structure,Frontal,True,True
+Anatomy,Frontal_p.C.N,structure,Frontal,True,True
+Anatomy,Frontal_unilateral_C.n,structure,Frontal,True,True
+Anatomy,Frontal_unilateral_N.n,structure,Frontal,True,True
+Anatomy,Frontal_unilateral_O.n,structure,Frontal,True,True
+Anatomy,Hippocampus_I.p.N,structure,Hippocampus,True,True
+Anatomy,Hippocampus_unilateral_Mass.g,structure,Hippocampus,True,True
+Anatomy,Infralimbic_C.n,structure,Infralimbic,True,True
+Anatomy,Infralimbic_N.n,structure,Infralimbic,True,True
+Anatomy,Infralimbic_N.p.mm2,structure,Infralimbic,True,True
+Anatomy,Infralimbic_N.p.mm3,structure,Infralimbic,True,True
+Anatomy,Infralimbic_O.n,structure,Infralimbic,True,True
+Anatomy,Infralimbic_O.p.N,structure,Infralimbic,True,True
+Anatomy,Infralimbic_p.C.N,structure,Infralimbic,True,True
+Anatomy,Infralimbic_unilateral_C.n,structure,Infralimbic,True,True
+Anatomy,Infralimbic_unilateral_N.n,structure,Infralimbic,True,True
+Anatomy,Infralimbic_unilateral_O.n,structure,Infralimbic,True,True
+Anatomy,Insula_C.n,structure,Insula,True,True
+Anatomy,Insula_N.n,structure,Insula,True,True
+Anatomy,Insula_N.p.mm2,structure,Insula,True,True
+Anatomy,Insula_N.p.mm3,structure,Insula,True,True
+Anatomy,Insula_O.n,structure,Insula,True,True
+Anatomy,Insula_O.p.N,structure,Insula,True,True
+Anatomy,Insula_p.C.N,structure,Insula,True,True
+Anatomy,Insula_unilateral_C.n,structure,Insula,True,True
+Anatomy,Insula_unilateral_N.n,structure,Insula,True,True
+Anatomy,Insula_unilateral_O.n,structure,Insula,True,True
+Anatomy,M1_C.n,structure,M1,True,True
+Anatomy,M1_C.p.mg,structure,M1,True,True
+Anatomy,M1_C.p.mm2,structure,M1,True,True
+Anatomy,M1_Mass.g,structure,M1,True,True
+Anatomy,M1_N.n,structure,M1,True,True
+Anatomy,M1_N.p.mg,structure,M1,True,True
+Anatomy,M1_N.p.mm2,structure,M1,True,True
+Anatomy,M1_left_C.n,structure,M1,True,True
+Anatomy,M1_left_N.n,structure,M1,True,True
+Anatomy,M1_p.C.N,structure,M1,True,True
+Anatomy,M1_right_C.n,structure,M1,True,True
+Anatomy,M1_right_N.n,structure,M1,True,True
+Anatomy,M1_unilateral_Mass.g,structure,M1,True,True
+Anatomy,MT_C.n,structure,MT,True,True
+Anatomy,MT_C.p.mg,structure,MT,True,True
+Anatomy,MT_C.p.mm2,structure,MT,True,True
+Anatomy,MT_Mass.g,structure,MT,True,True
+Anatomy,MT_N.n,structure,MT,True,True
+Anatomy,MT_N.p.mg,structure,MT,True,True
+Anatomy,MT_N.p.mm2,structure,MT,True,True
+Anatomy,MT_left_C.n,structure,MT,True,True
+Anatomy,MT_left_Mass.g,structure,MT,True,True
+Anatomy,MT_left_N.n,structure,MT,True,True
+Anatomy,MT_p.C.N,structure,MT,True,True
+Anatomy,MT_right_C.n,structure,MT,True,True
+Anatomy,MT_right_Mass.g,structure,MT,True,True
+Anatomy,MT_right_N.n,structure,MT,True,True
+Anatomy,Motor_C.n,structure,Motor,True,True
+Anatomy,Motor_N.n,structure,Motor,True,True
+Anatomy,Motor_N.p.mm2,structure,Motor,True,True
+Anatomy,Motor_N.p.mm3,structure,Motor,True,True
+Anatomy,Motor_O.n,structure,Motor,True,True
+Anatomy,Motor_O.p.N,structure,Motor,True,True
+Anatomy,Motor_p.C.N,structure,Motor,True,True
+Anatomy,Motor_unilateral_C.n,structure,Motor,True,True
+Anatomy,Motor_unilateral_N.n,structure,Motor,True,True
+Anatomy,Motor_unilateral_O.n,structure,Motor,True,True
+Anatomy,Neocortex_C.n,structure,Neocortex,True,True
+Anatomy,Neocortex_C.p.mg,structure,Neocortex,True,True
+Anatomy,Neocortex_Mass.g,structure,Neocortex,True,True
+Anatomy,Neocortex_N.n,structure,Neocortex,True,True
+Anatomy,Neocortex_N.p.mg,structure,Neocortex,True,True
+Anatomy,Neocortex_O.n,structure,Neocortex,True,True
+Anatomy,Neocortex_O.p.N,structure,Neocortex,True,True
+Anatomy,Neocortex_O.p.mg,structure,Neocortex,True,True
+Anatomy,Neocortex_left_C.n,structure,Neocortex,True,True
+Anatomy,Neocortex_left_Mass.g,structure,Neocortex,True,True
+Anatomy,Neocortex_left_N.n,structure,Neocortex,True,True
+Anatomy,Neocortex_p.C.N,structure,Neocortex,True,True
+Anatomy,Neocortex_right_C.n,structure,Neocortex,True,True
+Anatomy,Neocortex_right_Mass.g,structure,Neocortex,True,True
+Anatomy,Neocortex_right_N.n,structure,Neocortex,True,True
+Anatomy,Neocortex_unilateral_C.n,structure,Neocortex,True,True
+Anatomy,Neocortex_unilateral_Mass.g,structure,Neocortex,True,True
+Anatomy,Neocortex_unilateral_N.n,structure,Neocortex,True,True
+Anatomy,Neocortex_unilateral_O.n,structure,Neocortex,True,True
+Anatomy,Orbital_C.n,structure,Orbital,True,True
+Anatomy,Orbital_N.n,structure,Orbital,True,True
+Anatomy,Orbital_N.p.mm2,structure,Orbital,True,True
+Anatomy,Orbital_N.p.mm3,structure,Orbital,True,True
+Anatomy,Orbital_O.n,structure,Orbital,True,True
+Anatomy,Orbital_O.p.N,structure,Orbital,True,True
+Anatomy,Orbital_p.C.N,structure,Orbital,True,True
+Anatomy,Orbital_unilateral_C.n,structure,Orbital,True,True
+Anatomy,Orbital_unilateral_N.n,structure,Orbital,True,True
+Anatomy,Orbital_unilateral_O.n,structure,Orbital,True,True
+Anatomy,PFC_area10_pyramidal_L3_max_spine_density [LYinj] (spines/10um),structure,PFC_area10,True,True
+Anatomy,PFC_area10_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),structure,PFC_area10,True,True
+Anatomy,Parietal_C.n,structure,Parietal,True,True
+Anatomy,Parietal_N.n,structure,Parietal,True,True
+Anatomy,Parietal_N.p.mm2,structure,Parietal,True,True
+Anatomy,Parietal_N.p.mm3,structure,Parietal,True,True
+Anatomy,Parietal_O.n,structure,Parietal,True,True
+Anatomy,Parietal_O.p.N,structure,Parietal,True,True
+Anatomy,Parietal_p.C.N,structure,Parietal,True,True
+Anatomy,Parietal_unilateral_C.n,structure,Parietal,True,True
+Anatomy,Parietal_unilateral_N.n,structure,Parietal,True,True
+Anatomy,Parietal_unilateral_O.n,structure,Parietal,True,True
+Anatomy,Piriform_C.n,structure,Piriform,True,True
+Anatomy,Piriform_N.n,structure,Piriform,True,True
+Anatomy,Piriform_N.p.mm2,structure,Piriform,True,True
+Anatomy,Piriform_N.p.mm3,structure,Piriform,True,True
+Anatomy,Piriform_O.n,structure,Piriform,True,True
+Anatomy,Piriform_O.p.N,structure,Piriform,True,True
+Anatomy,Piriform_p.C.N,structure,Piriform,True,True
+Anatomy,Piriform_unilateral_C.n,structure,Piriform,True,True
+Anatomy,Piriform_unilateral_N.n,structure,Piriform,True,True
+Anatomy,Piriform_unilateral_O.n,structure,Piriform,True,True
+Anatomy,PonsMedulla_C.n,structure,PonsMedulla,True,True
+Anatomy,PonsMedulla_I.n,structure,PonsMedulla,True,True
+Anatomy,PonsMedulla_I.p.C,structure,PonsMedulla,True,True
+Anatomy,PonsMedulla_I.p.N,structure,PonsMedulla,True,True
+Anatomy,PonsMedulla_I.p.mg,structure,PonsMedulla,True,True
+Anatomy,PonsMedulla_p.C.N,structure,PonsMedulla,True,True
+Anatomy,Retrosplenial_C.n,structure,Retrosplenial,True,True
+Anatomy,Retrosplenial_N.n,structure,Retrosplenial,True,True
+Anatomy,Retrosplenial_N.p.mm2,structure,Retrosplenial,True,True
+Anatomy,Retrosplenial_N.p.mm3,structure,Retrosplenial,True,True
+Anatomy,Retrosplenial_O.n,structure,Retrosplenial,True,True
+Anatomy,Retrosplenial_O.p.N,structure,Retrosplenial,True,True
+Anatomy,Retrosplenial_p.C.N,structure,Retrosplenial,True,True
+Anatomy,Retrosplenial_unilateral_C.n,structure,Retrosplenial,True,True
+Anatomy,Retrosplenial_unilateral_N.n,structure,Retrosplenial,True,True
+Anatomy,Retrosplenial_unilateral_O.n,structure,Retrosplenial,True,True
+Anatomy,RoB_I.p.N,structure,RoB,True,True
+Anatomy,S1_C.n,structure,S1,True,True
+Anatomy,S1_C.p.mg,structure,S1,True,True
+Anatomy,S1_C.p.mm2,structure,S1,True,True
+Anatomy,S1_Mass.g,structure,S1,True,True
+Anatomy,S1_N.n,structure,S1,True,True
+Anatomy,S1_N.p.mg,structure,S1,True,True
+Anatomy,S1_N.p.mm2,structure,S1,True,True
+Anatomy,S1_O.n,structure,S1,True,True
+Anatomy,S1_O.p.N,structure,S1,True,True
+Anatomy,S1_O.p.mg,structure,S1,True,True
+Anatomy,S1_left_C.n,structure,S1,True,True
+Anatomy,S1_left_Mass.g,structure,S1,True,True
+Anatomy,S1_left_N.n,structure,S1,True,True
+Anatomy,S1_p.C.N,structure,S1,True,True
+Anatomy,S1_right_C.n,structure,S1,True,True
+Anatomy,S1_right_Mass.g,structure,S1,True,True
+Anatomy,S1_right_N.n,structure,S1,True,True
+Anatomy,S1_unilateral_C.n,structure,S1,True,True
+Anatomy,S1_unilateral_Mass.g,structure,S1,True,True
+Anatomy,S1_unilateral_N.n,structure,S1,True,True
+Anatomy,S1_unilateral_O.n,structure,S1,True,True
+Anatomy,S1face_C.n,structure,S1face,True,True
+Anatomy,S1face_N.n,structure,S1face,True,True
+Anatomy,S1face_N.p.mm2,structure,S1face,True,True
+Anatomy,S1face_N.p.mm3,structure,S1face,True,True
+Anatomy,S1face_O.n,structure,S1face,True,True
+Anatomy,S1face_O.p.N,structure,S1face,True,True
+Anatomy,S1face_p.C.N,structure,S1face,True,True
+Anatomy,S1face_unilateral_C.n,structure,S1face,True,True
+Anatomy,S1face_unilateral_N.n,structure,S1face,True,True
+Anatomy,S1face_unilateral_O.n,structure,S1face,True,True
+Anatomy,S1limb_C.n,structure,S1limb,True,True
+Anatomy,S1limb_N.n,structure,S1limb,True,True
+Anatomy,S1limb_N.p.mm2,structure,S1limb,True,True
+Anatomy,S1limb_N.p.mm3,structure,S1limb,True,True
+Anatomy,S1limb_O.n,structure,S1limb,True,True
+Anatomy,S1limb_O.p.N,structure,S1limb,True,True
+Anatomy,S1limb_p.C.N,structure,S1limb,True,True
+Anatomy,S1limb_unilateral_C.n,structure,S1limb,True,True
+Anatomy,S1limb_unilateral_N.n,structure,S1limb,True,True
+Anatomy,S1limb_unilateral_O.n,structure,S1limb,True,True
+Anatomy,S2_C.n,structure,S2,True,True
+Anatomy,S2_N.n,structure,S2,True,True
+Anatomy,S2_N.p.mm2,structure,S2,True,True
+Anatomy,S2_N.p.mm3,structure,S2,True,True
+Anatomy,S2_O.n,structure,S2,True,True
+Anatomy,S2_O.p.N,structure,S2,True,True
+Anatomy,S2_p.C.N,structure,S2,True,True
+Anatomy,S2_unilateral_C.n,structure,S2,True,True
+Anatomy,S2_unilateral_N.n,structure,S2,True,True
+Anatomy,S2_unilateral_O.n,structure,S2,True,True
+Anatomy,Striatum_C.n,structure,Striatum,True,True
+Anatomy,Striatum_Mass.g,structure,Striatum,True,True
+Anatomy,Striatum_N.n,structure,Striatum,True,True
+Anatomy,Striatum_N.p.mg,structure,Striatum,True,True
+Anatomy,Striatum_O.n,structure,Striatum,True,True
+Anatomy,Striatum_O.p.N,structure,Striatum,True,True
+Anatomy,Striatum_O.p.mg,structure,Striatum,True,True
+Anatomy,Striatum_p.C.N,structure,Striatum,True,True
+Anatomy,V1_C.n,structure,V1,True,True
+Anatomy,V1_C.p.mg,structure,V1,True,True
+Anatomy,V1_C.p.mm2,structure,V1,True,True
+Anatomy,V1_Mass.g,structure,V1,True,True
+Anatomy,V1_N.n,structure,V1,True,True
+Anatomy,V1_N.p.mg,structure,V1,True,True
+Anatomy,V1_N.p.mm2,structure,V1,True,True
+Anatomy,V1_N.p.mm3,structure,V1,True,True
+Anatomy,V1_O.n,structure,V1,True,True
+Anatomy,V1_O.p.N,structure,V1,True,True
+Anatomy,V1_O.p.mg,structure,V1,True,True
+Anatomy,V1_left_C.n,structure,V1,True,True
+Anatomy,V1_left_Mass.g,structure,V1,True,True
+Anatomy,V1_left_N.n,structure,V1,True,True
+Anatomy,V1_p.C.N,structure,V1,True,True
+Anatomy,V1_right_C.n,structure,V1,True,True
+Anatomy,V1_right_Mass.g,structure,V1,True,True
+Anatomy,V1_right_N.n,structure,V1,True,True
+Anatomy,V1_unilateral_C.n,structure,V1,True,True
+Anatomy,V1_unilateral_Mass.g,structure,V1,True,True
+Anatomy,V1_unilateral_N.n,structure,V1,True,True
+Anatomy,V1_unilateral_O.n,structure,V1,True,True
+Anatomy,V2_C.n,structure,V2,True,True
+Anatomy,V2_C.p.mg,structure,V2,True,True
+Anatomy,V2_C.p.mm2,structure,V2,True,True
+Anatomy,V2_Mass.g,structure,V2,True,True
+Anatomy,V2_N.n,structure,V2,True,True
+Anatomy,V2_N.p.mg,structure,V2,True,True
+Anatomy,V2_N.p.mm2,structure,V2,True,True
+Anatomy,V2_left_C.n,structure,V2,True,True
+Anatomy,V2_left_Mass.g,structure,V2,True,True
+Anatomy,V2_left_N.n,structure,V2,True,True
+Anatomy,V2_p.C.N,structure,V2,True,True
+Anatomy,V2_pyramidal_L3_max_spine_density [LYinj] (spines/10um),structure,V2,True,True
+Anatomy,V2_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),structure,V2,True,True
+Anatomy,V2_right_C.n,structure,V2,True,True
+Anatomy,V2_right_Mass.g,structure,V2,True,True
+Anatomy,V2_right_N.n,structure,V2,True,True
+Anatomy,V2L_C.n,structure,V2L,True,True
+Anatomy,V2L_N.n,structure,V2L,True,True
+Anatomy,V2L_N.p.mm2,structure,V2L,True,True
+Anatomy,V2L_N.p.mm3,structure,V2L,True,True
+Anatomy,V2L_O.n,structure,V2L,True,True
+Anatomy,V2L_O.p.N,structure,V2L,True,True
+Anatomy,V2L_p.C.N,structure,V2L,True,True
+Anatomy,V2L_unilateral_C.n,structure,V2L,True,True
+Anatomy,V2L_unilateral_N.n,structure,V2L,True,True
+Anatomy,V2L_unilateral_O.n,structure,V2L,True,True
+Anatomy,V2M_C.n,structure,V2M,True,True
+Anatomy,V2M_N.n,structure,V2M,True,True
+Anatomy,V2M_N.p.mm2,structure,V2M,True,True
+Anatomy,V2M_N.p.mm3,structure,V2M,True,True
+Anatomy,V2M_O.n,structure,V2M,True,True
+Anatomy,V2M_O.p.N,structure,V2M,True,True
+Anatomy,V2M_p.C.N,structure,V2M,True,True
+Anatomy,V2M_unilateral_C.n,structure,V2M,True,True
+Anatomy,V2M_unilateral_N.n,structure,V2M,True,True
+Anatomy,V2M_unilateral_O.n,structure,V2M,True,True
+Anatomy,WholeBrain_I.p.N,structure,WholeBrain,True,True
+Anatomy,WholeBrainOlfactoryBulb_C.n,structure,WholeBrainOlfactoryBulb,True,True
+Anatomy,WholeBrainOlfactoryBulb_O.n,structure,WholeBrainOlfactoryBulb,True,True
+Anatomy,WholeBrainOlfactoryBulb_O.p.N,structure,WholeBrainOlfactoryBulb,True,True
+Anatomy,WholeBrainOlfactoryBulb_O.p.mg,structure,WholeBrainOlfactoryBulb,True,True
+Anatomy,WholeBrainOlfactoryBulb_p.C.N,structure,WholeBrainOlfactoryBulb,True,True
+Anatomy,dV3_C.n,structure,dV3,True,True
+Anatomy,dV3_C.p.mg,structure,dV3,True,True
+Anatomy,dV3_C.p.mm2,structure,dV3,True,True
+Anatomy,dV3_Mass.g,structure,dV3,True,True
+Anatomy,dV3_N.n,structure,dV3,True,True
+Anatomy,dV3_N.p.mg,structure,dV3,True,True
+Anatomy,dV3_N.p.mm2,structure,dV3,True,True
+Anatomy,dV3_left_C.n,structure,dV3,True,True
+Anatomy,dV3_left_Mass.g,structure,dV3,True,True
+Anatomy,dV3_left_N.n,structure,dV3,True,True
+Anatomy,dV3_p.C.N,structure,dV3,True,True
+Anatomy,dV3_right_C.n,structure,dV3,True,True
+Anatomy,dV3_right_Mass.g,structure,dV3,True,True
+Anatomy,dV3_right_N.n,structure,dV3,True,True
+Anatomy,temporal_pyramidal_L3_spine_count [LYinj] (count),structure,temporal,True,True
+Anatomy,vV3_C.n,structure,vV3,True,True
+Anatomy,vV3_C.p.mg,structure,vV3,True,True
+Anatomy,vV3_C.p.mm2,structure,vV3,True,True
+Anatomy,vV3_Mass.g,structure,vV3,True,True
+Anatomy,vV3_N.n,structure,vV3,True,True
+Anatomy,vV3_N.p.mg,structure,vV3,True,True
+Anatomy,vV3_N.p.mm2,structure,vV3,True,True
+Anatomy,vV3_left_C.n,structure,vV3,True,True
+Anatomy,vV3_left_Mass.g,structure,vV3,True,True
+Anatomy,vV3_left_N.n,structure,vV3,True,True
+Anatomy,vV3_p.C.N,structure,vV3,True,True
+Anatomy,vV3_right_C.n,structure,vV3,True,True
+Anatomy,vV3_right_Mass.g,structure,vV3,True,True
+Anatomy,vV3_right_N.n,structure,vV3,True,True
+Units,Neocortex_Mass.g,unit,g,True,True
+(key),Neocortex_Mass.g,measure_class,structure_mass,True,True
+(key),Neocortex_Mass.g,domain,brain structure & size,True,True
+Units,Neocortex_unilateral_Mass.g,unit,g,True,True
+(key),Neocortex_unilateral_Mass.g,measure_class,structure_mass,True,True
+(key),Neocortex_unilateral_Mass.g,domain,brain structure & size,True,True
+Cells,Neocortex_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Neocortex_C.n,measure_class,cellular_composition,True,True
+Cells,Neocortex_C.n,measure_class,C.n,True,True
+Units,Neocortex_C.n,unit,count,True,True
+(key),Neocortex_C.n,measure_class,cellular_composition,True,True
+(key),Neocortex_C.n,domain,brain cells & molecules,True,True
+Cells,Neocortex_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Neocortex_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Neocortex_unilateral_C.n,measure_class,C.n,True,True
+Units,Neocortex_unilateral_C.n,unit,count,True,True
+(key),Neocortex_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Neocortex_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Neocortex_N.n,cell_type,neurons,True,True
+Cells,Neocortex_N.n,measure_class,cellular_composition,True,True
+Cells,Neocortex_N.n,measure_class,N.n,True,True
+Units,Neocortex_N.n,unit,count,True,True
+(key),Neocortex_N.n,measure_class,cellular_composition,True,True
+(key),Neocortex_N.n,domain,brain cells & molecules,True,True
+Cells,Neocortex_unilateral_N.n,cell_type,neurons,True,True
+Cells,Neocortex_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Neocortex_unilateral_N.n,measure_class,N.n,True,True
+Units,Neocortex_unilateral_N.n,unit,count,True,True
+(key),Neocortex_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Neocortex_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Neocortex_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Neocortex_O.n,measure_class,cellular_composition,True,True
+Cells,Neocortex_O.n,measure_class,O.n,True,True
+Units,Neocortex_O.n,unit,count,True,True
+(key),Neocortex_O.n,measure_class,cellular_composition,True,True
+(key),Neocortex_O.n,domain,brain cells & molecules,True,True
+Cells,Neocortex_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Neocortex_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Neocortex_unilateral_O.n,measure_class,O.n,True,True
+Units,Neocortex_unilateral_O.n,unit,count,True,True
+(key),Neocortex_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Neocortex_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,Neocortex_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Neocortex_p.C.N,cell_type,neurons,True,True
+Cells,Neocortex_p.C.N,measure_class,cellular_composition,True,True
+Cells,Neocortex_p.C.N,measure_class,p.C.N,True,True
+Units,Neocortex_p.C.N,unit,%,True,True
+(key),Neocortex_p.C.N,measure_class,cellular_composition,True,True
+(key),Neocortex_p.C.N,domain,brain cells & molecules,True,True
+Cells,Neocortex_O.p.N,cell_type,neurons,True,True
+Cells,Neocortex_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Neocortex_O.p.N,measure_class,cellular_composition,True,True
+Cells,Neocortex_O.p.N,measure_class,O.p.N,True,True
+Units,Neocortex_O.p.N,unit,ratio,True,True
+(key),Neocortex_O.p.N,measure_class,cellular_composition,True,True
+(key),Neocortex_O.p.N,domain,brain cells & molecules,True,True
+Cells,Neocortex_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Neocortex_C.p.mg,measure_class,cellular_composition,True,True
+Cells,Neocortex_C.p.mg,measure_class,C.p.mg,True,True
+Units,Neocortex_C.p.mg,unit,cells/mg,True,True
+(key),Neocortex_C.p.mg,measure_class,cellular_composition,True,True
+(key),Neocortex_C.p.mg,domain,brain cells & molecules,True,True
+Cells,Neocortex_N.p.mg,cell_type,neurons,True,True
+Cells,Neocortex_N.p.mg,measure_class,cellular_composition,True,True
+Cells,Neocortex_N.p.mg,measure_class,N.p.mg,True,True
+Units,Neocortex_N.p.mg,unit,cells/mg,True,True
+(key),Neocortex_N.p.mg,measure_class,cellular_composition,True,True
+(key),Neocortex_N.p.mg,domain,brain cells & molecules,True,True
+Cells,Neocortex_O.p.mg,cell_type,other (non-neuronal) cells,True,True
+Cells,Neocortex_O.p.mg,measure_class,cellular_composition,True,True
+Cells,Neocortex_O.p.mg,measure_class,O.p.mg,True,True
+Units,Neocortex_O.p.mg,unit,cells/mg,True,True
+(key),Neocortex_O.p.mg,measure_class,cellular_composition,True,True
+(key),Neocortex_O.p.mg,domain,brain cells & molecules,True,True
+Units,V1_Mass.g,unit,g,True,True
+(key),V1_Mass.g,measure_class,structure_mass,True,True
+(key),V1_Mass.g,domain,brain structure & size,True,True
+Units,V1_unilateral_Mass.g,unit,g,True,True
+(key),V1_unilateral_Mass.g,measure_class,structure_mass,True,True
+(key),V1_unilateral_Mass.g,domain,brain structure & size,True,True
+Cells,V1_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V1_C.n,measure_class,cellular_composition,True,True
+Cells,V1_C.n,measure_class,C.n,True,True
+Units,V1_C.n,unit,count,True,True
+(key),V1_C.n,measure_class,cellular_composition,True,True
+(key),V1_C.n,domain,brain cells & molecules,True,True
+Cells,V1_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V1_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,V1_unilateral_C.n,measure_class,C.n,True,True
+Units,V1_unilateral_C.n,unit,count,True,True
+(key),V1_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),V1_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,V1_N.n,cell_type,neurons,True,True
+Cells,V1_N.n,measure_class,cellular_composition,True,True
+Cells,V1_N.n,measure_class,N.n,True,True
+Units,V1_N.n,unit,count,True,True
+(key),V1_N.n,measure_class,cellular_composition,True,True
+(key),V1_N.n,domain,brain cells & molecules,True,True
+Cells,V1_unilateral_N.n,cell_type,neurons,True,True
+Cells,V1_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,V1_unilateral_N.n,measure_class,N.n,True,True
+Units,V1_unilateral_N.n,unit,count,True,True
+(key),V1_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),V1_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,V1_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,V1_O.n,measure_class,cellular_composition,True,True
+Cells,V1_O.n,measure_class,O.n,True,True
+Units,V1_O.n,unit,count,True,True
+(key),V1_O.n,measure_class,cellular_composition,True,True
+(key),V1_O.n,domain,brain cells & molecules,True,True
+Cells,V1_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,V1_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,V1_unilateral_O.n,measure_class,O.n,True,True
+Units,V1_unilateral_O.n,unit,count,True,True
+(key),V1_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),V1_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,V1_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V1_p.C.N,cell_type,neurons,True,True
+Cells,V1_p.C.N,measure_class,cellular_composition,True,True
+Cells,V1_p.C.N,measure_class,p.C.N,True,True
+Units,V1_p.C.N,unit,%,True,True
+(key),V1_p.C.N,measure_class,cellular_composition,True,True
+(key),V1_p.C.N,domain,brain cells & molecules,True,True
+Cells,V1_O.p.N,cell_type,neurons,True,True
+Cells,V1_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,V1_O.p.N,measure_class,cellular_composition,True,True
+Cells,V1_O.p.N,measure_class,O.p.N,True,True
+Units,V1_O.p.N,unit,ratio,True,True
+(key),V1_O.p.N,measure_class,cellular_composition,True,True
+(key),V1_O.p.N,domain,brain cells & molecules,True,True
+Cells,V1_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V1_C.p.mg,measure_class,cellular_composition,True,True
+Cells,V1_C.p.mg,measure_class,C.p.mg,True,True
+Units,V1_C.p.mg,unit,cells/mg,True,True
+(key),V1_C.p.mg,measure_class,cellular_composition,True,True
+(key),V1_C.p.mg,domain,brain cells & molecules,True,True
+Cells,V1_N.p.mg,cell_type,neurons,True,True
+Cells,V1_N.p.mg,measure_class,cellular_composition,True,True
+Cells,V1_N.p.mg,measure_class,N.p.mg,True,True
+Units,V1_N.p.mg,unit,cells/mg,True,True
+(key),V1_N.p.mg,measure_class,cellular_composition,True,True
+(key),V1_N.p.mg,domain,brain cells & molecules,True,True
+Cells,V1_O.p.mg,cell_type,other (non-neuronal) cells,True,True
+Cells,V1_O.p.mg,measure_class,cellular_composition,True,True
+Cells,V1_O.p.mg,measure_class,O.p.mg,True,True
+Units,V1_O.p.mg,unit,cells/mg,True,True
+(key),V1_O.p.mg,measure_class,cellular_composition,True,True
+(key),V1_O.p.mg,domain,brain cells & molecules,True,True
+Units,S1_Mass.g,unit,g,True,True
+(key),S1_Mass.g,measure_class,structure_mass,True,True
+(key),S1_Mass.g,domain,brain structure & size,True,True
+Units,S1_unilateral_Mass.g,unit,g,True,True
+(key),S1_unilateral_Mass.g,measure_class,structure_mass,True,True
+(key),S1_unilateral_Mass.g,domain,brain structure & size,True,True
+Cells,S1_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1_C.n,measure_class,cellular_composition,True,True
+Cells,S1_C.n,measure_class,C.n,True,True
+Units,S1_C.n,unit,count,True,True
+(key),S1_C.n,measure_class,cellular_composition,True,True
+(key),S1_C.n,domain,brain cells & molecules,True,True
+Cells,S1_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,S1_unilateral_C.n,measure_class,C.n,True,True
+Units,S1_unilateral_C.n,unit,count,True,True
+(key),S1_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),S1_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,S1_N.n,cell_type,neurons,True,True
+Cells,S1_N.n,measure_class,cellular_composition,True,True
+Cells,S1_N.n,measure_class,N.n,True,True
+Units,S1_N.n,unit,count,True,True
+(key),S1_N.n,measure_class,cellular_composition,True,True
+(key),S1_N.n,domain,brain cells & molecules,True,True
+Cells,S1_unilateral_N.n,cell_type,neurons,True,True
+Cells,S1_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,S1_unilateral_N.n,measure_class,N.n,True,True
+Units,S1_unilateral_N.n,unit,count,True,True
+(key),S1_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),S1_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,S1_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,S1_O.n,measure_class,cellular_composition,True,True
+Cells,S1_O.n,measure_class,O.n,True,True
+Units,S1_O.n,unit,count,True,True
+(key),S1_O.n,measure_class,cellular_composition,True,True
+(key),S1_O.n,domain,brain cells & molecules,True,True
+Cells,S1_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,S1_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,S1_unilateral_O.n,measure_class,O.n,True,True
+Units,S1_unilateral_O.n,unit,count,True,True
+(key),S1_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),S1_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,S1_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1_p.C.N,cell_type,neurons,True,True
+Cells,S1_p.C.N,measure_class,cellular_composition,True,True
+Cells,S1_p.C.N,measure_class,p.C.N,True,True
+Units,S1_p.C.N,unit,%,True,True
+(key),S1_p.C.N,measure_class,cellular_composition,True,True
+(key),S1_p.C.N,domain,brain cells & molecules,True,True
+Cells,S1_O.p.N,cell_type,neurons,True,True
+Cells,S1_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,S1_O.p.N,measure_class,cellular_composition,True,True
+Cells,S1_O.p.N,measure_class,O.p.N,True,True
+Units,S1_O.p.N,unit,ratio,True,True
+(key),S1_O.p.N,measure_class,cellular_composition,True,True
+(key),S1_O.p.N,domain,brain cells & molecules,True,True
+Cells,S1_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1_C.p.mg,measure_class,cellular_composition,True,True
+Cells,S1_C.p.mg,measure_class,C.p.mg,True,True
+Units,S1_C.p.mg,unit,cells/mg,True,True
+(key),S1_C.p.mg,measure_class,cellular_composition,True,True
+(key),S1_C.p.mg,domain,brain cells & molecules,True,True
+Cells,S1_N.p.mg,cell_type,neurons,True,True
+Cells,S1_N.p.mg,measure_class,cellular_composition,True,True
+Cells,S1_N.p.mg,measure_class,N.p.mg,True,True
+Units,S1_N.p.mg,unit,cells/mg,True,True
+(key),S1_N.p.mg,measure_class,cellular_composition,True,True
+(key),S1_N.p.mg,domain,brain cells & molecules,True,True
+Cells,S1_O.p.mg,cell_type,other (non-neuronal) cells,True,True
+Cells,S1_O.p.mg,measure_class,cellular_composition,True,True
+Cells,S1_O.p.mg,measure_class,O.p.mg,True,True
+Units,S1_O.p.mg,unit,cells/mg,True,True
+(key),S1_O.p.mg,measure_class,cellular_composition,True,True
+(key),S1_O.p.mg,domain,brain cells & molecules,True,True
+Units,A1_Mass.g,unit,g,True,True
+(key),A1_Mass.g,measure_class,structure_mass,True,True
+(key),A1_Mass.g,domain,brain structure & size,True,True
+Units,A1_unilateral_Mass.g,unit,g,True,True
+(key),A1_unilateral_Mass.g,measure_class,structure_mass,True,True
+(key),A1_unilateral_Mass.g,domain,brain structure & size,True,True
+Cells,A1_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,A1_C.n,measure_class,cellular_composition,True,True
+Cells,A1_C.n,measure_class,C.n,True,True
+Units,A1_C.n,unit,count,True,True
+(key),A1_C.n,measure_class,cellular_composition,True,True
+(key),A1_C.n,domain,brain cells & molecules,True,True
+Cells,A1_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,A1_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,A1_unilateral_C.n,measure_class,C.n,True,True
+Units,A1_unilateral_C.n,unit,count,True,True
+(key),A1_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),A1_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,A1_N.n,cell_type,neurons,True,True
+Cells,A1_N.n,measure_class,cellular_composition,True,True
+Cells,A1_N.n,measure_class,N.n,True,True
+Units,A1_N.n,unit,count,True,True
+(key),A1_N.n,measure_class,cellular_composition,True,True
+(key),A1_N.n,domain,brain cells & molecules,True,True
+Cells,A1_unilateral_N.n,cell_type,neurons,True,True
+Cells,A1_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,A1_unilateral_N.n,measure_class,N.n,True,True
+Units,A1_unilateral_N.n,unit,count,True,True
+(key),A1_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),A1_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,A1_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,A1_O.n,measure_class,cellular_composition,True,True
+Cells,A1_O.n,measure_class,O.n,True,True
+Units,A1_O.n,unit,count,True,True
+(key),A1_O.n,measure_class,cellular_composition,True,True
+(key),A1_O.n,domain,brain cells & molecules,True,True
+Cells,A1_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,A1_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,A1_unilateral_O.n,measure_class,O.n,True,True
+Units,A1_unilateral_O.n,unit,count,True,True
+(key),A1_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),A1_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,A1_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,A1_p.C.N,cell_type,neurons,True,True
+Cells,A1_p.C.N,measure_class,cellular_composition,True,True
+Cells,A1_p.C.N,measure_class,p.C.N,True,True
+Units,A1_p.C.N,unit,%,True,True
+(key),A1_p.C.N,measure_class,cellular_composition,True,True
+(key),A1_p.C.N,domain,brain cells & molecules,True,True
+Cells,A1_O.p.N,cell_type,neurons,True,True
+Cells,A1_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,A1_O.p.N,measure_class,cellular_composition,True,True
+Cells,A1_O.p.N,measure_class,O.p.N,True,True
+Units,A1_O.p.N,unit,ratio,True,True
+(key),A1_O.p.N,measure_class,cellular_composition,True,True
+(key),A1_O.p.N,domain,brain cells & molecules,True,True
+Cells,A1_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,A1_C.p.mg,measure_class,cellular_composition,True,True
+Cells,A1_C.p.mg,measure_class,C.p.mg,True,True
+Units,A1_C.p.mg,unit,cells/mg,True,True
+(key),A1_C.p.mg,measure_class,cellular_composition,True,True
+(key),A1_C.p.mg,domain,brain cells & molecules,True,True
+Cells,A1_N.p.mg,cell_type,neurons,True,True
+Cells,A1_N.p.mg,measure_class,cellular_composition,True,True
+Cells,A1_N.p.mg,measure_class,N.p.mg,True,True
+Units,A1_N.p.mg,unit,cells/mg,True,True
+(key),A1_N.p.mg,measure_class,cellular_composition,True,True
+(key),A1_N.p.mg,domain,brain cells & molecules,True,True
+Cells,A1_O.p.mg,cell_type,other (non-neuronal) cells,True,True
+Cells,A1_O.p.mg,measure_class,cellular_composition,True,True
+Cells,A1_O.p.mg,measure_class,O.p.mg,True,True
+Units,A1_O.p.mg,unit,cells/mg,True,True
+(key),A1_O.p.mg,measure_class,cellular_composition,True,True
+(key),A1_O.p.mg,domain,brain cells & molecules,True,True
+Units,Hippocampus_unilateral_Mass.g,unit,g,True,True
+(key),Hippocampus_unilateral_Mass.g,measure_class,structure_mass,True,True
+(key),Hippocampus_unilateral_Mass.g,domain,brain structure & size,True,True
+Cells,Auditory_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Auditory_C.n,measure_class,cellular_composition,True,True
+Cells,Auditory_C.n,measure_class,C.n,True,True
+Units,Auditory_C.n,unit,count,True,True
+(key),Auditory_C.n,measure_class,cellular_composition,True,True
+(key),Auditory_C.n,domain,brain cells & molecules,True,True
+Cells,Auditory_N.n,cell_type,neurons,True,True
+Cells,Auditory_N.n,measure_class,cellular_composition,True,True
+Cells,Auditory_N.n,measure_class,N.n,True,True
+Units,Auditory_N.n,unit,count,True,True
+(key),Auditory_N.n,measure_class,cellular_composition,True,True
+(key),Auditory_N.n,domain,brain cells & molecules,True,True
+Cells,Auditory_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Auditory_O.n,measure_class,cellular_composition,True,True
+Cells,Auditory_O.n,measure_class,O.n,True,True
+Units,Auditory_O.n,unit,count,True,True
+(key),Auditory_O.n,measure_class,cellular_composition,True,True
+(key),Auditory_O.n,domain,brain cells & molecules,True,True
+Cells,Auditory_O.p.N,cell_type,neurons,True,True
+Cells,Auditory_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Auditory_O.p.N,measure_class,cellular_composition,True,True
+Cells,Auditory_O.p.N,measure_class,O.p.N,True,True
+Units,Auditory_O.p.N,unit,ratio,True,True
+(key),Auditory_O.p.N,measure_class,cellular_composition,True,True
+(key),Auditory_O.p.N,domain,brain cells & molecules,True,True
+Cells,Auditory_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Auditory_p.C.N,cell_type,neurons,True,True
+Cells,Auditory_p.C.N,measure_class,cellular_composition,True,True
+Cells,Auditory_p.C.N,measure_class,p.C.N,True,True
+Units,Auditory_p.C.N,unit,%,True,True
+(key),Auditory_p.C.N,measure_class,cellular_composition,True,True
+(key),Auditory_p.C.N,domain,brain cells & molecules,True,True
+Cells,Auditory_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Auditory_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Auditory_unilateral_C.n,measure_class,C.n,True,True
+Units,Auditory_unilateral_C.n,unit,count,True,True
+(key),Auditory_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Auditory_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Auditory_unilateral_N.n,cell_type,neurons,True,True
+Cells,Auditory_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Auditory_unilateral_N.n,measure_class,N.n,True,True
+Units,Auditory_unilateral_N.n,unit,count,True,True
+(key),Auditory_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Auditory_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Auditory_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Auditory_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Auditory_unilateral_O.n,measure_class,O.n,True,True
+Units,Auditory_unilateral_O.n,unit,count,True,True
+(key),Auditory_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Auditory_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,Cingulate_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Cingulate_C.n,measure_class,cellular_composition,True,True
+Cells,Cingulate_C.n,measure_class,C.n,True,True
+Units,Cingulate_C.n,unit,count,True,True
+(key),Cingulate_C.n,measure_class,cellular_composition,True,True
+(key),Cingulate_C.n,domain,brain cells & molecules,True,True
+Cells,Cingulate_N.n,cell_type,neurons,True,True
+Cells,Cingulate_N.n,measure_class,cellular_composition,True,True
+Cells,Cingulate_N.n,measure_class,N.n,True,True
+Units,Cingulate_N.n,unit,count,True,True
+(key),Cingulate_N.n,measure_class,cellular_composition,True,True
+(key),Cingulate_N.n,domain,brain cells & molecules,True,True
+Cells,Cingulate_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Cingulate_O.n,measure_class,cellular_composition,True,True
+Cells,Cingulate_O.n,measure_class,O.n,True,True
+Units,Cingulate_O.n,unit,count,True,True
+(key),Cingulate_O.n,measure_class,cellular_composition,True,True
+(key),Cingulate_O.n,domain,brain cells & molecules,True,True
+Cells,Cingulate_O.p.N,cell_type,neurons,True,True
+Cells,Cingulate_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Cingulate_O.p.N,measure_class,cellular_composition,True,True
+Cells,Cingulate_O.p.N,measure_class,O.p.N,True,True
+Units,Cingulate_O.p.N,unit,ratio,True,True
+(key),Cingulate_O.p.N,measure_class,cellular_composition,True,True
+(key),Cingulate_O.p.N,domain,brain cells & molecules,True,True
+Cells,Cingulate_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Cingulate_p.C.N,cell_type,neurons,True,True
+Cells,Cingulate_p.C.N,measure_class,cellular_composition,True,True
+Cells,Cingulate_p.C.N,measure_class,p.C.N,True,True
+Units,Cingulate_p.C.N,unit,%,True,True
+(key),Cingulate_p.C.N,measure_class,cellular_composition,True,True
+(key),Cingulate_p.C.N,domain,brain cells & molecules,True,True
+Cells,Cingulate_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Cingulate_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Cingulate_unilateral_C.n,measure_class,C.n,True,True
+Units,Cingulate_unilateral_C.n,unit,count,True,True
+(key),Cingulate_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Cingulate_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Cingulate_unilateral_N.n,cell_type,neurons,True,True
+Cells,Cingulate_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Cingulate_unilateral_N.n,measure_class,N.n,True,True
+Units,Cingulate_unilateral_N.n,unit,count,True,True
+(key),Cingulate_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Cingulate_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Cingulate_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Cingulate_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Cingulate_unilateral_O.n,measure_class,O.n,True,True
+Units,Cingulate_unilateral_O.n,unit,count,True,True
+(key),Cingulate_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Cingulate_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,Ectorhinal_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Ectorhinal_C.n,measure_class,cellular_composition,True,True
+Cells,Ectorhinal_C.n,measure_class,C.n,True,True
+Units,Ectorhinal_C.n,unit,count,True,True
+(key),Ectorhinal_C.n,measure_class,cellular_composition,True,True
+(key),Ectorhinal_C.n,domain,brain cells & molecules,True,True
+Cells,Ectorhinal_N.n,cell_type,neurons,True,True
+Cells,Ectorhinal_N.n,measure_class,cellular_composition,True,True
+Cells,Ectorhinal_N.n,measure_class,N.n,True,True
+Units,Ectorhinal_N.n,unit,count,True,True
+(key),Ectorhinal_N.n,measure_class,cellular_composition,True,True
+(key),Ectorhinal_N.n,domain,brain cells & molecules,True,True
+Cells,Ectorhinal_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Ectorhinal_O.n,measure_class,cellular_composition,True,True
+Cells,Ectorhinal_O.n,measure_class,O.n,True,True
+Units,Ectorhinal_O.n,unit,count,True,True
+(key),Ectorhinal_O.n,measure_class,cellular_composition,True,True
+(key),Ectorhinal_O.n,domain,brain cells & molecules,True,True
+Cells,Ectorhinal_O.p.N,cell_type,neurons,True,True
+Cells,Ectorhinal_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Ectorhinal_O.p.N,measure_class,cellular_composition,True,True
+Cells,Ectorhinal_O.p.N,measure_class,O.p.N,True,True
+Units,Ectorhinal_O.p.N,unit,ratio,True,True
+(key),Ectorhinal_O.p.N,measure_class,cellular_composition,True,True
+(key),Ectorhinal_O.p.N,domain,brain cells & molecules,True,True
+Cells,Ectorhinal_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Ectorhinal_p.C.N,cell_type,neurons,True,True
+Cells,Ectorhinal_p.C.N,measure_class,cellular_composition,True,True
+Cells,Ectorhinal_p.C.N,measure_class,p.C.N,True,True
+Units,Ectorhinal_p.C.N,unit,%,True,True
+(key),Ectorhinal_p.C.N,measure_class,cellular_composition,True,True
+(key),Ectorhinal_p.C.N,domain,brain cells & molecules,True,True
+Cells,Ectorhinal_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Ectorhinal_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Ectorhinal_unilateral_C.n,measure_class,C.n,True,True
+Units,Ectorhinal_unilateral_C.n,unit,count,True,True
+(key),Ectorhinal_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Ectorhinal_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Ectorhinal_unilateral_N.n,cell_type,neurons,True,True
+Cells,Ectorhinal_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Ectorhinal_unilateral_N.n,measure_class,N.n,True,True
+Units,Ectorhinal_unilateral_N.n,unit,count,True,True
+(key),Ectorhinal_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Ectorhinal_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Ectorhinal_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Ectorhinal_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Ectorhinal_unilateral_O.n,measure_class,O.n,True,True
+Units,Ectorhinal_unilateral_O.n,unit,count,True,True
+(key),Ectorhinal_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Ectorhinal_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,EntorhinalCortex_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,EntorhinalCortex_C.n,measure_class,cellular_composition,True,True
+Cells,EntorhinalCortex_C.n,measure_class,C.n,True,True
+Units,EntorhinalCortex_C.n,unit,count,True,True
+(key),EntorhinalCortex_C.n,measure_class,cellular_composition,True,True
+(key),EntorhinalCortex_C.n,domain,brain cells & molecules,True,True
+Cells,EntorhinalCortex_N.n,cell_type,neurons,True,True
+Cells,EntorhinalCortex_N.n,measure_class,cellular_composition,True,True
+Cells,EntorhinalCortex_N.n,measure_class,N.n,True,True
+Units,EntorhinalCortex_N.n,unit,count,True,True
+(key),EntorhinalCortex_N.n,measure_class,cellular_composition,True,True
+(key),EntorhinalCortex_N.n,domain,brain cells & molecules,True,True
+Cells,EntorhinalCortex_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,EntorhinalCortex_O.n,measure_class,cellular_composition,True,True
+Cells,EntorhinalCortex_O.n,measure_class,O.n,True,True
+Units,EntorhinalCortex_O.n,unit,count,True,True
+(key),EntorhinalCortex_O.n,measure_class,cellular_composition,True,True
+(key),EntorhinalCortex_O.n,domain,brain cells & molecules,True,True
+Cells,EntorhinalCortex_O.p.N,cell_type,neurons,True,True
+Cells,EntorhinalCortex_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,EntorhinalCortex_O.p.N,measure_class,cellular_composition,True,True
+Cells,EntorhinalCortex_O.p.N,measure_class,O.p.N,True,True
+Units,EntorhinalCortex_O.p.N,unit,ratio,True,True
+(key),EntorhinalCortex_O.p.N,measure_class,cellular_composition,True,True
+(key),EntorhinalCortex_O.p.N,domain,brain cells & molecules,True,True
+Cells,EntorhinalCortex_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,EntorhinalCortex_p.C.N,cell_type,neurons,True,True
+Cells,EntorhinalCortex_p.C.N,measure_class,cellular_composition,True,True
+Cells,EntorhinalCortex_p.C.N,measure_class,p.C.N,True,True
+Units,EntorhinalCortex_p.C.N,unit,%,True,True
+(key),EntorhinalCortex_p.C.N,measure_class,cellular_composition,True,True
+(key),EntorhinalCortex_p.C.N,domain,brain cells & molecules,True,True
+Cells,EntorhinalCortex_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,EntorhinalCortex_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,EntorhinalCortex_unilateral_C.n,measure_class,C.n,True,True
+Units,EntorhinalCortex_unilateral_C.n,unit,count,True,True
+(key),EntorhinalCortex_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),EntorhinalCortex_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,EntorhinalCortex_unilateral_N.n,cell_type,neurons,True,True
+Cells,EntorhinalCortex_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,EntorhinalCortex_unilateral_N.n,measure_class,N.n,True,True
+Units,EntorhinalCortex_unilateral_N.n,unit,count,True,True
+(key),EntorhinalCortex_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),EntorhinalCortex_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,EntorhinalCortex_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,EntorhinalCortex_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,EntorhinalCortex_unilateral_O.n,measure_class,O.n,True,True
+Units,EntorhinalCortex_unilateral_O.n,unit,count,True,True
+(key),EntorhinalCortex_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),EntorhinalCortex_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,Frontal_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Frontal_C.n,measure_class,cellular_composition,True,True
+Cells,Frontal_C.n,measure_class,C.n,True,True
+Units,Frontal_C.n,unit,count,True,True
+(key),Frontal_C.n,measure_class,cellular_composition,True,True
+(key),Frontal_C.n,domain,brain cells & molecules,True,True
+Cells,Frontal_N.n,cell_type,neurons,True,True
+Cells,Frontal_N.n,measure_class,cellular_composition,True,True
+Cells,Frontal_N.n,measure_class,N.n,True,True
+Units,Frontal_N.n,unit,count,True,True
+(key),Frontal_N.n,measure_class,cellular_composition,True,True
+(key),Frontal_N.n,domain,brain cells & molecules,True,True
+Cells,Frontal_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Frontal_O.n,measure_class,cellular_composition,True,True
+Cells,Frontal_O.n,measure_class,O.n,True,True
+Units,Frontal_O.n,unit,count,True,True
+(key),Frontal_O.n,measure_class,cellular_composition,True,True
+(key),Frontal_O.n,domain,brain cells & molecules,True,True
+Cells,Frontal_O.p.N,cell_type,neurons,True,True
+Cells,Frontal_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Frontal_O.p.N,measure_class,cellular_composition,True,True
+Cells,Frontal_O.p.N,measure_class,O.p.N,True,True
+Units,Frontal_O.p.N,unit,ratio,True,True
+(key),Frontal_O.p.N,measure_class,cellular_composition,True,True
+(key),Frontal_O.p.N,domain,brain cells & molecules,True,True
+Cells,Frontal_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Frontal_p.C.N,cell_type,neurons,True,True
+Cells,Frontal_p.C.N,measure_class,cellular_composition,True,True
+Cells,Frontal_p.C.N,measure_class,p.C.N,True,True
+Units,Frontal_p.C.N,unit,%,True,True
+(key),Frontal_p.C.N,measure_class,cellular_composition,True,True
+(key),Frontal_p.C.N,domain,brain cells & molecules,True,True
+Cells,Frontal_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Frontal_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Frontal_unilateral_C.n,measure_class,C.n,True,True
+Units,Frontal_unilateral_C.n,unit,count,True,True
+(key),Frontal_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Frontal_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Frontal_unilateral_N.n,cell_type,neurons,True,True
+Cells,Frontal_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Frontal_unilateral_N.n,measure_class,N.n,True,True
+Units,Frontal_unilateral_N.n,unit,count,True,True
+(key),Frontal_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Frontal_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Frontal_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Frontal_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Frontal_unilateral_O.n,measure_class,O.n,True,True
+Units,Frontal_unilateral_O.n,unit,count,True,True
+(key),Frontal_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Frontal_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,Infralimbic_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Infralimbic_C.n,measure_class,cellular_composition,True,True
+Cells,Infralimbic_C.n,measure_class,C.n,True,True
+Units,Infralimbic_C.n,unit,count,True,True
+(key),Infralimbic_C.n,measure_class,cellular_composition,True,True
+(key),Infralimbic_C.n,domain,brain cells & molecules,True,True
+Cells,Infralimbic_N.n,cell_type,neurons,True,True
+Cells,Infralimbic_N.n,measure_class,cellular_composition,True,True
+Cells,Infralimbic_N.n,measure_class,N.n,True,True
+Units,Infralimbic_N.n,unit,count,True,True
+(key),Infralimbic_N.n,measure_class,cellular_composition,True,True
+(key),Infralimbic_N.n,domain,brain cells & molecules,True,True
+Cells,Infralimbic_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Infralimbic_O.n,measure_class,cellular_composition,True,True
+Cells,Infralimbic_O.n,measure_class,O.n,True,True
+Units,Infralimbic_O.n,unit,count,True,True
+(key),Infralimbic_O.n,measure_class,cellular_composition,True,True
+(key),Infralimbic_O.n,domain,brain cells & molecules,True,True
+Cells,Infralimbic_O.p.N,cell_type,neurons,True,True
+Cells,Infralimbic_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Infralimbic_O.p.N,measure_class,cellular_composition,True,True
+Cells,Infralimbic_O.p.N,measure_class,O.p.N,True,True
+Units,Infralimbic_O.p.N,unit,ratio,True,True
+(key),Infralimbic_O.p.N,measure_class,cellular_composition,True,True
+(key),Infralimbic_O.p.N,domain,brain cells & molecules,True,True
+Cells,Infralimbic_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Infralimbic_p.C.N,cell_type,neurons,True,True
+Cells,Infralimbic_p.C.N,measure_class,cellular_composition,True,True
+Cells,Infralimbic_p.C.N,measure_class,p.C.N,True,True
+Units,Infralimbic_p.C.N,unit,%,True,True
+(key),Infralimbic_p.C.N,measure_class,cellular_composition,True,True
+(key),Infralimbic_p.C.N,domain,brain cells & molecules,True,True
+Cells,Infralimbic_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Infralimbic_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Infralimbic_unilateral_C.n,measure_class,C.n,True,True
+Units,Infralimbic_unilateral_C.n,unit,count,True,True
+(key),Infralimbic_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Infralimbic_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Infralimbic_unilateral_N.n,cell_type,neurons,True,True
+Cells,Infralimbic_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Infralimbic_unilateral_N.n,measure_class,N.n,True,True
+Units,Infralimbic_unilateral_N.n,unit,count,True,True
+(key),Infralimbic_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Infralimbic_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Infralimbic_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Infralimbic_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Infralimbic_unilateral_O.n,measure_class,O.n,True,True
+Units,Infralimbic_unilateral_O.n,unit,count,True,True
+(key),Infralimbic_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Infralimbic_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,Insula_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Insula_C.n,measure_class,cellular_composition,True,True
+Cells,Insula_C.n,measure_class,C.n,True,True
+Units,Insula_C.n,unit,count,True,True
+(key),Insula_C.n,measure_class,cellular_composition,True,True
+(key),Insula_C.n,domain,brain cells & molecules,True,True
+Cells,Insula_N.n,cell_type,neurons,True,True
+Cells,Insula_N.n,measure_class,cellular_composition,True,True
+Cells,Insula_N.n,measure_class,N.n,True,True
+Units,Insula_N.n,unit,count,True,True
+(key),Insula_N.n,measure_class,cellular_composition,True,True
+(key),Insula_N.n,domain,brain cells & molecules,True,True
+Cells,Insula_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Insula_O.n,measure_class,cellular_composition,True,True
+Cells,Insula_O.n,measure_class,O.n,True,True
+Units,Insula_O.n,unit,count,True,True
+(key),Insula_O.n,measure_class,cellular_composition,True,True
+(key),Insula_O.n,domain,brain cells & molecules,True,True
+Cells,Insula_O.p.N,cell_type,neurons,True,True
+Cells,Insula_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Insula_O.p.N,measure_class,cellular_composition,True,True
+Cells,Insula_O.p.N,measure_class,O.p.N,True,True
+Units,Insula_O.p.N,unit,ratio,True,True
+(key),Insula_O.p.N,measure_class,cellular_composition,True,True
+(key),Insula_O.p.N,domain,brain cells & molecules,True,True
+Cells,Insula_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Insula_p.C.N,cell_type,neurons,True,True
+Cells,Insula_p.C.N,measure_class,cellular_composition,True,True
+Cells,Insula_p.C.N,measure_class,p.C.N,True,True
+Units,Insula_p.C.N,unit,%,True,True
+(key),Insula_p.C.N,measure_class,cellular_composition,True,True
+(key),Insula_p.C.N,domain,brain cells & molecules,True,True
+Cells,Insula_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Insula_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Insula_unilateral_C.n,measure_class,C.n,True,True
+Units,Insula_unilateral_C.n,unit,count,True,True
+(key),Insula_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Insula_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Insula_unilateral_N.n,cell_type,neurons,True,True
+Cells,Insula_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Insula_unilateral_N.n,measure_class,N.n,True,True
+Units,Insula_unilateral_N.n,unit,count,True,True
+(key),Insula_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Insula_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Insula_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Insula_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Insula_unilateral_O.n,measure_class,O.n,True,True
+Units,Insula_unilateral_O.n,unit,count,True,True
+(key),Insula_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Insula_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,M1_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,M1_C.p.mg,measure_class,cellular_composition,True,True
+Cells,M1_C.p.mg,measure_class,C.p.mg,True,True
+Units,M1_C.p.mg,unit,cells/mg,True,True
+(key),M1_C.p.mg,measure_class,cellular_composition,True,True
+(key),M1_C.p.mg,domain,brain cells & molecules,True,True
+Units,M1_Mass.g,unit,g,True,True
+(key),M1_Mass.g,measure_class,structure_mass,True,True
+(key),M1_Mass.g,domain,brain structure & size,True,True
+Cells,M1_N.p.mg,cell_type,neurons,True,True
+Cells,M1_N.p.mg,measure_class,cellular_composition,True,True
+Cells,M1_N.p.mg,measure_class,N.p.mg,True,True
+Units,M1_N.p.mg,unit,cells/mg,True,True
+(key),M1_N.p.mg,measure_class,cellular_composition,True,True
+(key),M1_N.p.mg,domain,brain cells & molecules,True,True
+Cells,M1_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,M1_p.C.N,cell_type,neurons,True,True
+Cells,M1_p.C.N,measure_class,cellular_composition,True,True
+Cells,M1_p.C.N,measure_class,p.C.N,True,True
+Units,M1_p.C.N,unit,%,True,True
+(key),M1_p.C.N,measure_class,cellular_composition,True,True
+(key),M1_p.C.N,domain,brain cells & molecules,True,True
+Units,M1_unilateral_Mass.g,unit,g,True,True
+(key),M1_unilateral_Mass.g,measure_class,structure_mass,True,True
+(key),M1_unilateral_Mass.g,domain,brain structure & size,True,True
+Cells,Motor_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Motor_C.n,measure_class,cellular_composition,True,True
+Cells,Motor_C.n,measure_class,C.n,True,True
+Units,Motor_C.n,unit,count,True,True
+(key),Motor_C.n,measure_class,cellular_composition,True,True
+(key),Motor_C.n,domain,brain cells & molecules,True,True
+Cells,Motor_N.n,cell_type,neurons,True,True
+Cells,Motor_N.n,measure_class,cellular_composition,True,True
+Cells,Motor_N.n,measure_class,N.n,True,True
+Units,Motor_N.n,unit,count,True,True
+(key),Motor_N.n,measure_class,cellular_composition,True,True
+(key),Motor_N.n,domain,brain cells & molecules,True,True
+Cells,Motor_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Motor_O.n,measure_class,cellular_composition,True,True
+Cells,Motor_O.n,measure_class,O.n,True,True
+Units,Motor_O.n,unit,count,True,True
+(key),Motor_O.n,measure_class,cellular_composition,True,True
+(key),Motor_O.n,domain,brain cells & molecules,True,True
+Cells,Motor_O.p.N,cell_type,neurons,True,True
+Cells,Motor_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Motor_O.p.N,measure_class,cellular_composition,True,True
+Cells,Motor_O.p.N,measure_class,O.p.N,True,True
+Units,Motor_O.p.N,unit,ratio,True,True
+(key),Motor_O.p.N,measure_class,cellular_composition,True,True
+(key),Motor_O.p.N,domain,brain cells & molecules,True,True
+Cells,Motor_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Motor_p.C.N,cell_type,neurons,True,True
+Cells,Motor_p.C.N,measure_class,cellular_composition,True,True
+Cells,Motor_p.C.N,measure_class,p.C.N,True,True
+Units,Motor_p.C.N,unit,%,True,True
+(key),Motor_p.C.N,measure_class,cellular_composition,True,True
+(key),Motor_p.C.N,domain,brain cells & molecules,True,True
+Cells,Motor_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Motor_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Motor_unilateral_C.n,measure_class,C.n,True,True
+Units,Motor_unilateral_C.n,unit,count,True,True
+(key),Motor_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Motor_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Motor_unilateral_N.n,cell_type,neurons,True,True
+Cells,Motor_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Motor_unilateral_N.n,measure_class,N.n,True,True
+Units,Motor_unilateral_N.n,unit,count,True,True
+(key),Motor_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Motor_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Motor_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Motor_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Motor_unilateral_O.n,measure_class,O.n,True,True
+Units,Motor_unilateral_O.n,unit,count,True,True
+(key),Motor_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Motor_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,Neocortex_right_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Neocortex_right_C.n,measure_class,cellular_composition,True,True
+Cells,Neocortex_right_C.n,measure_class,C.n,True,True
+Units,Neocortex_right_C.n,unit,count,True,True
+(key),Neocortex_right_C.n,measure_class,cellular_composition,True,True
+(key),Neocortex_right_C.n,domain,brain cells & molecules,True,True
+Cells,Neocortex_right_N.n,cell_type,neurons,True,True
+Cells,Neocortex_right_N.n,measure_class,cellular_composition,True,True
+Cells,Neocortex_right_N.n,measure_class,N.n,True,True
+Units,Neocortex_right_N.n,unit,count,True,True
+(key),Neocortex_right_N.n,measure_class,cellular_composition,True,True
+(key),Neocortex_right_N.n,domain,brain cells & molecules,True,True
+Cells,Orbital_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Orbital_C.n,measure_class,cellular_composition,True,True
+Cells,Orbital_C.n,measure_class,C.n,True,True
+Units,Orbital_C.n,unit,count,True,True
+(key),Orbital_C.n,measure_class,cellular_composition,True,True
+(key),Orbital_C.n,domain,brain cells & molecules,True,True
+Cells,Orbital_N.n,cell_type,neurons,True,True
+Cells,Orbital_N.n,measure_class,cellular_composition,True,True
+Cells,Orbital_N.n,measure_class,N.n,True,True
+Units,Orbital_N.n,unit,count,True,True
+(key),Orbital_N.n,measure_class,cellular_composition,True,True
+(key),Orbital_N.n,domain,brain cells & molecules,True,True
+Cells,Orbital_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Orbital_O.n,measure_class,cellular_composition,True,True
+Cells,Orbital_O.n,measure_class,O.n,True,True
+Units,Orbital_O.n,unit,count,True,True
+(key),Orbital_O.n,measure_class,cellular_composition,True,True
+(key),Orbital_O.n,domain,brain cells & molecules,True,True
+Cells,Orbital_O.p.N,cell_type,neurons,True,True
+Cells,Orbital_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Orbital_O.p.N,measure_class,cellular_composition,True,True
+Cells,Orbital_O.p.N,measure_class,O.p.N,True,True
+Units,Orbital_O.p.N,unit,ratio,True,True
+(key),Orbital_O.p.N,measure_class,cellular_composition,True,True
+(key),Orbital_O.p.N,domain,brain cells & molecules,True,True
+Cells,Orbital_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Orbital_p.C.N,cell_type,neurons,True,True
+Cells,Orbital_p.C.N,measure_class,cellular_composition,True,True
+Cells,Orbital_p.C.N,measure_class,p.C.N,True,True
+Units,Orbital_p.C.N,unit,%,True,True
+(key),Orbital_p.C.N,measure_class,cellular_composition,True,True
+(key),Orbital_p.C.N,domain,brain cells & molecules,True,True
+Cells,Orbital_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Orbital_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Orbital_unilateral_C.n,measure_class,C.n,True,True
+Units,Orbital_unilateral_C.n,unit,count,True,True
+(key),Orbital_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Orbital_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Orbital_unilateral_N.n,cell_type,neurons,True,True
+Cells,Orbital_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Orbital_unilateral_N.n,measure_class,N.n,True,True
+Units,Orbital_unilateral_N.n,unit,count,True,True
+(key),Orbital_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Orbital_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Orbital_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Orbital_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Orbital_unilateral_O.n,measure_class,O.n,True,True
+Units,Orbital_unilateral_O.n,unit,count,True,True
+(key),Orbital_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Orbital_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,Parietal_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Parietal_C.n,measure_class,cellular_composition,True,True
+Cells,Parietal_C.n,measure_class,C.n,True,True
+Units,Parietal_C.n,unit,count,True,True
+(key),Parietal_C.n,measure_class,cellular_composition,True,True
+(key),Parietal_C.n,domain,brain cells & molecules,True,True
+Cells,Parietal_N.n,cell_type,neurons,True,True
+Cells,Parietal_N.n,measure_class,cellular_composition,True,True
+Cells,Parietal_N.n,measure_class,N.n,True,True
+Units,Parietal_N.n,unit,count,True,True
+(key),Parietal_N.n,measure_class,cellular_composition,True,True
+(key),Parietal_N.n,domain,brain cells & molecules,True,True
+Cells,Parietal_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Parietal_O.n,measure_class,cellular_composition,True,True
+Cells,Parietal_O.n,measure_class,O.n,True,True
+Units,Parietal_O.n,unit,count,True,True
+(key),Parietal_O.n,measure_class,cellular_composition,True,True
+(key),Parietal_O.n,domain,brain cells & molecules,True,True
+Cells,Parietal_O.p.N,cell_type,neurons,True,True
+Cells,Parietal_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Parietal_O.p.N,measure_class,cellular_composition,True,True
+Cells,Parietal_O.p.N,measure_class,O.p.N,True,True
+Units,Parietal_O.p.N,unit,ratio,True,True
+(key),Parietal_O.p.N,measure_class,cellular_composition,True,True
+(key),Parietal_O.p.N,domain,brain cells & molecules,True,True
+Cells,Parietal_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Parietal_p.C.N,cell_type,neurons,True,True
+Cells,Parietal_p.C.N,measure_class,cellular_composition,True,True
+Cells,Parietal_p.C.N,measure_class,p.C.N,True,True
+Units,Parietal_p.C.N,unit,%,True,True
+(key),Parietal_p.C.N,measure_class,cellular_composition,True,True
+(key),Parietal_p.C.N,domain,brain cells & molecules,True,True
+Cells,Parietal_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Parietal_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Parietal_unilateral_C.n,measure_class,C.n,True,True
+Units,Parietal_unilateral_C.n,unit,count,True,True
+(key),Parietal_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Parietal_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Parietal_unilateral_N.n,cell_type,neurons,True,True
+Cells,Parietal_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Parietal_unilateral_N.n,measure_class,N.n,True,True
+Units,Parietal_unilateral_N.n,unit,count,True,True
+(key),Parietal_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Parietal_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Parietal_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Parietal_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Parietal_unilateral_O.n,measure_class,O.n,True,True
+Units,Parietal_unilateral_O.n,unit,count,True,True
+(key),Parietal_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Parietal_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,Piriform_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Piriform_C.n,measure_class,cellular_composition,True,True
+Cells,Piriform_C.n,measure_class,C.n,True,True
+Units,Piriform_C.n,unit,count,True,True
+(key),Piriform_C.n,measure_class,cellular_composition,True,True
+(key),Piriform_C.n,domain,brain cells & molecules,True,True
+Cells,Piriform_N.n,cell_type,neurons,True,True
+Cells,Piriform_N.n,measure_class,cellular_composition,True,True
+Cells,Piriform_N.n,measure_class,N.n,True,True
+Units,Piriform_N.n,unit,count,True,True
+(key),Piriform_N.n,measure_class,cellular_composition,True,True
+(key),Piriform_N.n,domain,brain cells & molecules,True,True
+Cells,Piriform_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Piriform_O.n,measure_class,cellular_composition,True,True
+Cells,Piriform_O.n,measure_class,O.n,True,True
+Units,Piriform_O.n,unit,count,True,True
+(key),Piriform_O.n,measure_class,cellular_composition,True,True
+(key),Piriform_O.n,domain,brain cells & molecules,True,True
+Cells,Piriform_O.p.N,cell_type,neurons,True,True
+Cells,Piriform_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Piriform_O.p.N,measure_class,cellular_composition,True,True
+Cells,Piriform_O.p.N,measure_class,O.p.N,True,True
+Units,Piriform_O.p.N,unit,ratio,True,True
+(key),Piriform_O.p.N,measure_class,cellular_composition,True,True
+(key),Piriform_O.p.N,domain,brain cells & molecules,True,True
+Cells,Piriform_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Piriform_p.C.N,cell_type,neurons,True,True
+Cells,Piriform_p.C.N,measure_class,cellular_composition,True,True
+Cells,Piriform_p.C.N,measure_class,p.C.N,True,True
+Units,Piriform_p.C.N,unit,%,True,True
+(key),Piriform_p.C.N,measure_class,cellular_composition,True,True
+(key),Piriform_p.C.N,domain,brain cells & molecules,True,True
+Cells,Piriform_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Piriform_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Piriform_unilateral_C.n,measure_class,C.n,True,True
+Units,Piriform_unilateral_C.n,unit,count,True,True
+(key),Piriform_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Piriform_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Piriform_unilateral_N.n,cell_type,neurons,True,True
+Cells,Piriform_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Piriform_unilateral_N.n,measure_class,N.n,True,True
+Units,Piriform_unilateral_N.n,unit,count,True,True
+(key),Piriform_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Piriform_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Piriform_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Piriform_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Piriform_unilateral_O.n,measure_class,O.n,True,True
+Units,Piriform_unilateral_O.n,unit,count,True,True
+(key),Piriform_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Piriform_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,Retrosplenial_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Retrosplenial_C.n,measure_class,cellular_composition,True,True
+Cells,Retrosplenial_C.n,measure_class,C.n,True,True
+Units,Retrosplenial_C.n,unit,count,True,True
+(key),Retrosplenial_C.n,measure_class,cellular_composition,True,True
+(key),Retrosplenial_C.n,domain,brain cells & molecules,True,True
+Cells,Retrosplenial_N.n,cell_type,neurons,True,True
+Cells,Retrosplenial_N.n,measure_class,cellular_composition,True,True
+Cells,Retrosplenial_N.n,measure_class,N.n,True,True
+Units,Retrosplenial_N.n,unit,count,True,True
+(key),Retrosplenial_N.n,measure_class,cellular_composition,True,True
+(key),Retrosplenial_N.n,domain,brain cells & molecules,True,True
+Cells,Retrosplenial_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Retrosplenial_O.n,measure_class,cellular_composition,True,True
+Cells,Retrosplenial_O.n,measure_class,O.n,True,True
+Units,Retrosplenial_O.n,unit,count,True,True
+(key),Retrosplenial_O.n,measure_class,cellular_composition,True,True
+(key),Retrosplenial_O.n,domain,brain cells & molecules,True,True
+Cells,Retrosplenial_O.p.N,cell_type,neurons,True,True
+Cells,Retrosplenial_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Retrosplenial_O.p.N,measure_class,cellular_composition,True,True
+Cells,Retrosplenial_O.p.N,measure_class,O.p.N,True,True
+Units,Retrosplenial_O.p.N,unit,ratio,True,True
+(key),Retrosplenial_O.p.N,measure_class,cellular_composition,True,True
+(key),Retrosplenial_O.p.N,domain,brain cells & molecules,True,True
+Cells,Retrosplenial_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Retrosplenial_p.C.N,cell_type,neurons,True,True
+Cells,Retrosplenial_p.C.N,measure_class,cellular_composition,True,True
+Cells,Retrosplenial_p.C.N,measure_class,p.C.N,True,True
+Units,Retrosplenial_p.C.N,unit,%,True,True
+(key),Retrosplenial_p.C.N,measure_class,cellular_composition,True,True
+(key),Retrosplenial_p.C.N,domain,brain cells & molecules,True,True
+Cells,Retrosplenial_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Retrosplenial_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,Retrosplenial_unilateral_C.n,measure_class,C.n,True,True
+Units,Retrosplenial_unilateral_C.n,unit,count,True,True
+(key),Retrosplenial_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),Retrosplenial_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,Retrosplenial_unilateral_N.n,cell_type,neurons,True,True
+Cells,Retrosplenial_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,Retrosplenial_unilateral_N.n,measure_class,N.n,True,True
+Units,Retrosplenial_unilateral_N.n,unit,count,True,True
+(key),Retrosplenial_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),Retrosplenial_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,Retrosplenial_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Retrosplenial_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,Retrosplenial_unilateral_O.n,measure_class,O.n,True,True
+Units,Retrosplenial_unilateral_O.n,unit,count,True,True
+(key),Retrosplenial_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),Retrosplenial_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,S1face_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1face_C.n,measure_class,cellular_composition,True,True
+Cells,S1face_C.n,measure_class,C.n,True,True
+Units,S1face_C.n,unit,count,True,True
+(key),S1face_C.n,measure_class,cellular_composition,True,True
+(key),S1face_C.n,domain,brain cells & molecules,True,True
+Cells,S1face_N.n,cell_type,neurons,True,True
+Cells,S1face_N.n,measure_class,cellular_composition,True,True
+Cells,S1face_N.n,measure_class,N.n,True,True
+Units,S1face_N.n,unit,count,True,True
+(key),S1face_N.n,measure_class,cellular_composition,True,True
+(key),S1face_N.n,domain,brain cells & molecules,True,True
+Cells,S1face_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,S1face_O.n,measure_class,cellular_composition,True,True
+Cells,S1face_O.n,measure_class,O.n,True,True
+Units,S1face_O.n,unit,count,True,True
+(key),S1face_O.n,measure_class,cellular_composition,True,True
+(key),S1face_O.n,domain,brain cells & molecules,True,True
+Cells,S1face_O.p.N,cell_type,neurons,True,True
+Cells,S1face_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,S1face_O.p.N,measure_class,cellular_composition,True,True
+Cells,S1face_O.p.N,measure_class,O.p.N,True,True
+Units,S1face_O.p.N,unit,ratio,True,True
+(key),S1face_O.p.N,measure_class,cellular_composition,True,True
+(key),S1face_O.p.N,domain,brain cells & molecules,True,True
+Cells,S1face_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1face_p.C.N,cell_type,neurons,True,True
+Cells,S1face_p.C.N,measure_class,cellular_composition,True,True
+Cells,S1face_p.C.N,measure_class,p.C.N,True,True
+Units,S1face_p.C.N,unit,%,True,True
+(key),S1face_p.C.N,measure_class,cellular_composition,True,True
+(key),S1face_p.C.N,domain,brain cells & molecules,True,True
+Cells,S1face_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1face_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,S1face_unilateral_C.n,measure_class,C.n,True,True
+Units,S1face_unilateral_C.n,unit,count,True,True
+(key),S1face_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),S1face_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,S1face_unilateral_N.n,cell_type,neurons,True,True
+Cells,S1face_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,S1face_unilateral_N.n,measure_class,N.n,True,True
+Units,S1face_unilateral_N.n,unit,count,True,True
+(key),S1face_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),S1face_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,S1face_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,S1face_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,S1face_unilateral_O.n,measure_class,O.n,True,True
+Units,S1face_unilateral_O.n,unit,count,True,True
+(key),S1face_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),S1face_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,S1limb_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1limb_C.n,measure_class,cellular_composition,True,True
+Cells,S1limb_C.n,measure_class,C.n,True,True
+Units,S1limb_C.n,unit,count,True,True
+(key),S1limb_C.n,measure_class,cellular_composition,True,True
+(key),S1limb_C.n,domain,brain cells & molecules,True,True
+Cells,S1limb_N.n,cell_type,neurons,True,True
+Cells,S1limb_N.n,measure_class,cellular_composition,True,True
+Cells,S1limb_N.n,measure_class,N.n,True,True
+Units,S1limb_N.n,unit,count,True,True
+(key),S1limb_N.n,measure_class,cellular_composition,True,True
+(key),S1limb_N.n,domain,brain cells & molecules,True,True
+Cells,S1limb_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,S1limb_O.n,measure_class,cellular_composition,True,True
+Cells,S1limb_O.n,measure_class,O.n,True,True
+Units,S1limb_O.n,unit,count,True,True
+(key),S1limb_O.n,measure_class,cellular_composition,True,True
+(key),S1limb_O.n,domain,brain cells & molecules,True,True
+Cells,S1limb_O.p.N,cell_type,neurons,True,True
+Cells,S1limb_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,S1limb_O.p.N,measure_class,cellular_composition,True,True
+Cells,S1limb_O.p.N,measure_class,O.p.N,True,True
+Units,S1limb_O.p.N,unit,ratio,True,True
+(key),S1limb_O.p.N,measure_class,cellular_composition,True,True
+(key),S1limb_O.p.N,domain,brain cells & molecules,True,True
+Cells,S1limb_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1limb_p.C.N,cell_type,neurons,True,True
+Cells,S1limb_p.C.N,measure_class,cellular_composition,True,True
+Cells,S1limb_p.C.N,measure_class,p.C.N,True,True
+Units,S1limb_p.C.N,unit,%,True,True
+(key),S1limb_p.C.N,measure_class,cellular_composition,True,True
+(key),S1limb_p.C.N,domain,brain cells & molecules,True,True
+Cells,S1limb_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1limb_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,S1limb_unilateral_C.n,measure_class,C.n,True,True
+Units,S1limb_unilateral_C.n,unit,count,True,True
+(key),S1limb_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),S1limb_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,S1limb_unilateral_N.n,cell_type,neurons,True,True
+Cells,S1limb_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,S1limb_unilateral_N.n,measure_class,N.n,True,True
+Units,S1limb_unilateral_N.n,unit,count,True,True
+(key),S1limb_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),S1limb_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,S1limb_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,S1limb_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,S1limb_unilateral_O.n,measure_class,O.n,True,True
+Units,S1limb_unilateral_O.n,unit,count,True,True
+(key),S1limb_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),S1limb_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,S2_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S2_C.n,measure_class,cellular_composition,True,True
+Cells,S2_C.n,measure_class,C.n,True,True
+Units,S2_C.n,unit,count,True,True
+(key),S2_C.n,measure_class,cellular_composition,True,True
+(key),S2_C.n,domain,brain cells & molecules,True,True
+Cells,S2_N.n,cell_type,neurons,True,True
+Cells,S2_N.n,measure_class,cellular_composition,True,True
+Cells,S2_N.n,measure_class,N.n,True,True
+Units,S2_N.n,unit,count,True,True
+(key),S2_N.n,measure_class,cellular_composition,True,True
+(key),S2_N.n,domain,brain cells & molecules,True,True
+Cells,S2_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,S2_O.n,measure_class,cellular_composition,True,True
+Cells,S2_O.n,measure_class,O.n,True,True
+Units,S2_O.n,unit,count,True,True
+(key),S2_O.n,measure_class,cellular_composition,True,True
+(key),S2_O.n,domain,brain cells & molecules,True,True
+Cells,S2_O.p.N,cell_type,neurons,True,True
+Cells,S2_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,S2_O.p.N,measure_class,cellular_composition,True,True
+Cells,S2_O.p.N,measure_class,O.p.N,True,True
+Units,S2_O.p.N,unit,ratio,True,True
+(key),S2_O.p.N,measure_class,cellular_composition,True,True
+(key),S2_O.p.N,domain,brain cells & molecules,True,True
+Cells,S2_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S2_p.C.N,cell_type,neurons,True,True
+Cells,S2_p.C.N,measure_class,cellular_composition,True,True
+Cells,S2_p.C.N,measure_class,p.C.N,True,True
+Units,S2_p.C.N,unit,%,True,True
+(key),S2_p.C.N,measure_class,cellular_composition,True,True
+(key),S2_p.C.N,domain,brain cells & molecules,True,True
+Cells,S2_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S2_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,S2_unilateral_C.n,measure_class,C.n,True,True
+Units,S2_unilateral_C.n,unit,count,True,True
+(key),S2_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),S2_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,S2_unilateral_N.n,cell_type,neurons,True,True
+Cells,S2_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,S2_unilateral_N.n,measure_class,N.n,True,True
+Units,S2_unilateral_N.n,unit,count,True,True
+(key),S2_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),S2_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,S2_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,S2_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,S2_unilateral_O.n,measure_class,O.n,True,True
+Units,S2_unilateral_O.n,unit,count,True,True
+(key),S2_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),S2_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,V1_right_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V1_right_C.n,measure_class,cellular_composition,True,True
+Cells,V1_right_C.n,measure_class,C.n,True,True
+Units,V1_right_C.n,unit,count,True,True
+(key),V1_right_C.n,measure_class,cellular_composition,True,True
+(key),V1_right_C.n,domain,brain cells & molecules,True,True
+Cells,V1_right_N.n,cell_type,neurons,True,True
+Cells,V1_right_N.n,measure_class,cellular_composition,True,True
+Cells,V1_right_N.n,measure_class,N.n,True,True
+Units,V1_right_N.n,unit,count,True,True
+(key),V1_right_N.n,measure_class,cellular_composition,True,True
+(key),V1_right_N.n,domain,brain cells & molecules,True,True
+Cells,V2L_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2L_C.n,measure_class,cellular_composition,True,True
+Cells,V2L_C.n,measure_class,C.n,True,True
+Units,V2L_C.n,unit,count,True,True
+(key),V2L_C.n,measure_class,cellular_composition,True,True
+(key),V2L_C.n,domain,brain cells & molecules,True,True
+Cells,V2L_N.n,cell_type,neurons,True,True
+Cells,V2L_N.n,measure_class,cellular_composition,True,True
+Cells,V2L_N.n,measure_class,N.n,True,True
+Units,V2L_N.n,unit,count,True,True
+(key),V2L_N.n,measure_class,cellular_composition,True,True
+(key),V2L_N.n,domain,brain cells & molecules,True,True
+Cells,V2L_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,V2L_O.n,measure_class,cellular_composition,True,True
+Cells,V2L_O.n,measure_class,O.n,True,True
+Units,V2L_O.n,unit,count,True,True
+(key),V2L_O.n,measure_class,cellular_composition,True,True
+(key),V2L_O.n,domain,brain cells & molecules,True,True
+Cells,V2L_O.p.N,cell_type,neurons,True,True
+Cells,V2L_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,V2L_O.p.N,measure_class,cellular_composition,True,True
+Cells,V2L_O.p.N,measure_class,O.p.N,True,True
+Units,V2L_O.p.N,unit,ratio,True,True
+(key),V2L_O.p.N,measure_class,cellular_composition,True,True
+(key),V2L_O.p.N,domain,brain cells & molecules,True,True
+Cells,V2L_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2L_p.C.N,cell_type,neurons,True,True
+Cells,V2L_p.C.N,measure_class,cellular_composition,True,True
+Cells,V2L_p.C.N,measure_class,p.C.N,True,True
+Units,V2L_p.C.N,unit,%,True,True
+(key),V2L_p.C.N,measure_class,cellular_composition,True,True
+(key),V2L_p.C.N,domain,brain cells & molecules,True,True
+Cells,V2L_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2L_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,V2L_unilateral_C.n,measure_class,C.n,True,True
+Units,V2L_unilateral_C.n,unit,count,True,True
+(key),V2L_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),V2L_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,V2L_unilateral_N.n,cell_type,neurons,True,True
+Cells,V2L_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,V2L_unilateral_N.n,measure_class,N.n,True,True
+Units,V2L_unilateral_N.n,unit,count,True,True
+(key),V2L_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),V2L_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,V2L_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,V2L_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,V2L_unilateral_O.n,measure_class,O.n,True,True
+Units,V2L_unilateral_O.n,unit,count,True,True
+(key),V2L_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),V2L_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,V2M_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2M_C.n,measure_class,cellular_composition,True,True
+Cells,V2M_C.n,measure_class,C.n,True,True
+Units,V2M_C.n,unit,count,True,True
+(key),V2M_C.n,measure_class,cellular_composition,True,True
+(key),V2M_C.n,domain,brain cells & molecules,True,True
+Cells,V2M_N.n,cell_type,neurons,True,True
+Cells,V2M_N.n,measure_class,cellular_composition,True,True
+Cells,V2M_N.n,measure_class,N.n,True,True
+Units,V2M_N.n,unit,count,True,True
+(key),V2M_N.n,measure_class,cellular_composition,True,True
+(key),V2M_N.n,domain,brain cells & molecules,True,True
+Cells,V2M_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,V2M_O.n,measure_class,cellular_composition,True,True
+Cells,V2M_O.n,measure_class,O.n,True,True
+Units,V2M_O.n,unit,count,True,True
+(key),V2M_O.n,measure_class,cellular_composition,True,True
+(key),V2M_O.n,domain,brain cells & molecules,True,True
+Cells,V2M_O.p.N,cell_type,neurons,True,True
+Cells,V2M_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,V2M_O.p.N,measure_class,cellular_composition,True,True
+Cells,V2M_O.p.N,measure_class,O.p.N,True,True
+Units,V2M_O.p.N,unit,ratio,True,True
+(key),V2M_O.p.N,measure_class,cellular_composition,True,True
+(key),V2M_O.p.N,domain,brain cells & molecules,True,True
+Cells,V2M_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2M_p.C.N,cell_type,neurons,True,True
+Cells,V2M_p.C.N,measure_class,cellular_composition,True,True
+Cells,V2M_p.C.N,measure_class,p.C.N,True,True
+Units,V2M_p.C.N,unit,%,True,True
+(key),V2M_p.C.N,measure_class,cellular_composition,True,True
+(key),V2M_p.C.N,domain,brain cells & molecules,True,True
+Cells,V2M_unilateral_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2M_unilateral_C.n,measure_class,cellular_composition,True,True
+Cells,V2M_unilateral_C.n,measure_class,C.n,True,True
+Units,V2M_unilateral_C.n,unit,count,True,True
+(key),V2M_unilateral_C.n,measure_class,cellular_composition,True,True
+(key),V2M_unilateral_C.n,domain,brain cells & molecules,True,True
+Cells,V2M_unilateral_N.n,cell_type,neurons,True,True
+Cells,V2M_unilateral_N.n,measure_class,cellular_composition,True,True
+Cells,V2M_unilateral_N.n,measure_class,N.n,True,True
+Units,V2M_unilateral_N.n,unit,count,True,True
+(key),V2M_unilateral_N.n,measure_class,cellular_composition,True,True
+(key),V2M_unilateral_N.n,domain,brain cells & molecules,True,True
+Cells,V2M_unilateral_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,V2M_unilateral_O.n,measure_class,cellular_composition,True,True
+Cells,V2M_unilateral_O.n,measure_class,O.n,True,True
+Units,V2M_unilateral_O.n,unit,count,True,True
+(key),V2M_unilateral_O.n,measure_class,cellular_composition,True,True
+(key),V2M_unilateral_O.n,domain,brain cells & molecules,True,True
+Cells,V2_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2_C.n,measure_class,cellular_composition,True,True
+Cells,V2_C.n,measure_class,C.n,True,True
+Units,V2_C.n,unit,count,True,True
+(key),V2_C.n,measure_class,cellular_composition,True,True
+(key),V2_C.n,domain,brain cells & molecules,True,True
+Cells,V2_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2_C.p.mg,measure_class,cellular_composition,True,True
+Cells,V2_C.p.mg,measure_class,C.p.mg,True,True
+Units,V2_C.p.mg,unit,cells/mg,True,True
+(key),V2_C.p.mg,measure_class,cellular_composition,True,True
+(key),V2_C.p.mg,domain,brain cells & molecules,True,True
+Cells,V2_N.n,cell_type,neurons,True,True
+Cells,V2_N.n,measure_class,cellular_composition,True,True
+Cells,V2_N.n,measure_class,N.n,True,True
+Units,V2_N.n,unit,count,True,True
+(key),V2_N.n,measure_class,cellular_composition,True,True
+(key),V2_N.n,domain,brain cells & molecules,True,True
+Cells,V2_N.p.mg,cell_type,neurons,True,True
+Cells,V2_N.p.mg,measure_class,cellular_composition,True,True
+Cells,V2_N.p.mg,measure_class,N.p.mg,True,True
+Units,V2_N.p.mg,unit,cells/mg,True,True
+(key),V2_N.p.mg,measure_class,cellular_composition,True,True
+(key),V2_N.p.mg,domain,brain cells & molecules,True,True
+Cells,V2_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2_p.C.N,cell_type,neurons,True,True
+Cells,V2_p.C.N,measure_class,cellular_composition,True,True
+Cells,V2_p.C.N,measure_class,p.C.N,True,True
+Units,V2_p.C.N,unit,%,True,True
+(key),V2_p.C.N,measure_class,cellular_composition,True,True
+(key),V2_p.C.N,domain,brain cells & molecules,True,True
+Cells,V2_right_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2_right_C.n,measure_class,cellular_composition,True,True
+Cells,V2_right_C.n,measure_class,C.n,True,True
+Units,V2_right_C.n,unit,count,True,True
+(key),V2_right_C.n,measure_class,cellular_composition,True,True
+(key),V2_right_C.n,domain,brain cells & molecules,True,True
+Cells,V2_right_N.n,cell_type,neurons,True,True
+Cells,V2_right_N.n,measure_class,cellular_composition,True,True
+Cells,V2_right_N.n,measure_class,N.n,True,True
+Units,V2_right_N.n,unit,count,True,True
+(key),V2_right_N.n,measure_class,cellular_composition,True,True
+(key),V2_right_N.n,domain,brain cells & molecules,True,True
+Cells,A1_C.p.mm2,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,A1_C.p.mm2,measure_class,cellular_composition,True,True
+Cells,A1_C.p.mm2,measure_class,C.p.mm2,True,True
+Units,A1_C.p.mm2,unit,cells/mm2,True,True
+(key),A1_C.p.mm2,measure_class,cellular_composition,True,True
+(key),A1_C.p.mm2,domain,brain cells & molecules,True,True
+Cells,A1_N.p.mm2,cell_type,neurons,True,True
+Cells,A1_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,A1_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,A1_N.p.mm2,unit,cells/mm2,True,True
+(key),A1_N.p.mm2,measure_class,cellular_composition,True,True
+(key),A1_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,A1_left_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,A1_left_C.n,measure_class,cellular_composition,True,True
+Cells,A1_left_C.n,measure_class,C.n,True,True
+Units,A1_left_C.n,unit,count,True,True
+(key),A1_left_C.n,measure_class,cellular_composition,True,True
+(key),A1_left_C.n,domain,brain cells & molecules,True,True
+Units,A1_left_Mass.g,unit,g,True,True
+(key),A1_left_Mass.g,measure_class,structure_mass,True,True
+(key),A1_left_Mass.g,domain,brain structure & size,True,True
+Cells,A1_left_N.n,cell_type,neurons,True,True
+Cells,A1_left_N.n,measure_class,cellular_composition,True,True
+Cells,A1_left_N.n,measure_class,N.n,True,True
+Units,A1_left_N.n,unit,count,True,True
+(key),A1_left_N.n,measure_class,cellular_composition,True,True
+(key),A1_left_N.n,domain,brain cells & molecules,True,True
+Cells,A1_right_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,A1_right_C.n,measure_class,cellular_composition,True,True
+Cells,A1_right_C.n,measure_class,C.n,True,True
+Units,A1_right_C.n,unit,count,True,True
+(key),A1_right_C.n,measure_class,cellular_composition,True,True
+(key),A1_right_C.n,domain,brain cells & molecules,True,True
+Units,A1_right_Mass.g,unit,g,True,True
+(key),A1_right_Mass.g,measure_class,structure_mass,True,True
+(key),A1_right_Mass.g,domain,brain structure & size,True,True
+Cells,A1_right_N.n,cell_type,neurons,True,True
+Cells,A1_right_N.n,measure_class,cellular_composition,True,True
+Cells,A1_right_N.n,measure_class,N.n,True,True
+Units,A1_right_N.n,unit,count,True,True
+(key),A1_right_N.n,measure_class,cellular_composition,True,True
+(key),A1_right_N.n,domain,brain cells & molecules,True,True
+Cells,Auditory_N.p.mm2,cell_type,neurons,True,True
+Cells,Auditory_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Auditory_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Auditory_N.p.mm2,unit,cells/mm2,True,True
+(key),Auditory_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Auditory_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Auditory_N.p.mm3,cell_type,neurons,True,True
+Cells,Auditory_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Auditory_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Auditory_N.p.mm3,unit,cells/mm3,True,True
+(key),Auditory_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Auditory_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,Cingulate_N.p.mm2,cell_type,neurons,True,True
+Cells,Cingulate_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Cingulate_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Cingulate_N.p.mm2,unit,cells/mm2,True,True
+(key),Cingulate_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Cingulate_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Cingulate_N.p.mm3,cell_type,neurons,True,True
+Cells,Cingulate_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Cingulate_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Cingulate_N.p.mm3,unit,cells/mm3,True,True
+(key),Cingulate_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Cingulate_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,DL_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,DL_C.n,measure_class,cellular_composition,True,True
+Cells,DL_C.n,measure_class,C.n,True,True
+Units,DL_C.n,unit,count,True,True
+(key),DL_C.n,measure_class,cellular_composition,True,True
+(key),DL_C.n,domain,brain cells & molecules,True,True
+Cells,DL_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,DL_C.p.mg,measure_class,cellular_composition,True,True
+Cells,DL_C.p.mg,measure_class,C.p.mg,True,True
+Units,DL_C.p.mg,unit,cells/mg,True,True
+(key),DL_C.p.mg,measure_class,cellular_composition,True,True
+(key),DL_C.p.mg,domain,brain cells & molecules,True,True
+Cells,DL_C.p.mm2,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,DL_C.p.mm2,measure_class,cellular_composition,True,True
+Cells,DL_C.p.mm2,measure_class,C.p.mm2,True,True
+Units,DL_C.p.mm2,unit,cells/mm2,True,True
+(key),DL_C.p.mm2,measure_class,cellular_composition,True,True
+(key),DL_C.p.mm2,domain,brain cells & molecules,True,True
+Units,DL_Mass.g,unit,g,True,True
+(key),DL_Mass.g,measure_class,structure_mass,True,True
+(key),DL_Mass.g,domain,brain structure & size,True,True
+Cells,DL_N.n,cell_type,neurons,True,True
+Cells,DL_N.n,measure_class,cellular_composition,True,True
+Cells,DL_N.n,measure_class,N.n,True,True
+Units,DL_N.n,unit,count,True,True
+(key),DL_N.n,measure_class,cellular_composition,True,True
+(key),DL_N.n,domain,brain cells & molecules,True,True
+Cells,DL_N.p.mg,cell_type,neurons,True,True
+Cells,DL_N.p.mg,measure_class,cellular_composition,True,True
+Cells,DL_N.p.mg,measure_class,N.p.mg,True,True
+Units,DL_N.p.mg,unit,cells/mg,True,True
+(key),DL_N.p.mg,measure_class,cellular_composition,True,True
+(key),DL_N.p.mg,domain,brain cells & molecules,True,True
+Cells,DL_N.p.mm2,cell_type,neurons,True,True
+Cells,DL_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,DL_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,DL_N.p.mm2,unit,cells/mm2,True,True
+(key),DL_N.p.mm2,measure_class,cellular_composition,True,True
+(key),DL_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,DL_left_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,DL_left_C.n,measure_class,cellular_composition,True,True
+Cells,DL_left_C.n,measure_class,C.n,True,True
+Units,DL_left_C.n,unit,count,True,True
+(key),DL_left_C.n,measure_class,cellular_composition,True,True
+(key),DL_left_C.n,domain,brain cells & molecules,True,True
+Units,DL_left_Mass.g,unit,g,True,True
+(key),DL_left_Mass.g,measure_class,structure_mass,True,True
+(key),DL_left_Mass.g,domain,brain structure & size,True,True
+Cells,DL_left_N.n,cell_type,neurons,True,True
+Cells,DL_left_N.n,measure_class,cellular_composition,True,True
+Cells,DL_left_N.n,measure_class,N.n,True,True
+Units,DL_left_N.n,unit,count,True,True
+(key),DL_left_N.n,measure_class,cellular_composition,True,True
+(key),DL_left_N.n,domain,brain cells & molecules,True,True
+Cells,DL_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,DL_p.C.N,cell_type,neurons,True,True
+Cells,DL_p.C.N,measure_class,cellular_composition,True,True
+Cells,DL_p.C.N,measure_class,p.C.N,True,True
+Units,DL_p.C.N,unit,%,True,True
+(key),DL_p.C.N,measure_class,cellular_composition,True,True
+(key),DL_p.C.N,domain,brain cells & molecules,True,True
+Cells,DL_right_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,DL_right_C.n,measure_class,cellular_composition,True,True
+Cells,DL_right_C.n,measure_class,C.n,True,True
+Units,DL_right_C.n,unit,count,True,True
+(key),DL_right_C.n,measure_class,cellular_composition,True,True
+(key),DL_right_C.n,domain,brain cells & molecules,True,True
+Units,DL_right_Mass.g,unit,g,True,True
+(key),DL_right_Mass.g,measure_class,structure_mass,True,True
+(key),DL_right_Mass.g,domain,brain structure & size,True,True
+Cells,DL_right_N.n,cell_type,neurons,True,True
+Cells,DL_right_N.n,measure_class,cellular_composition,True,True
+Cells,DL_right_N.n,measure_class,N.n,True,True
+Units,DL_right_N.n,unit,count,True,True
+(key),DL_right_N.n,measure_class,cellular_composition,True,True
+(key),DL_right_N.n,domain,brain cells & molecules,True,True
+Cells,Ectorhinal_N.p.mm2,cell_type,neurons,True,True
+Cells,Ectorhinal_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Ectorhinal_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Ectorhinal_N.p.mm2,unit,cells/mm2,True,True
+(key),Ectorhinal_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Ectorhinal_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Ectorhinal_N.p.mm3,cell_type,neurons,True,True
+Cells,Ectorhinal_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Ectorhinal_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Ectorhinal_N.p.mm3,unit,cells/mm3,True,True
+(key),Ectorhinal_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Ectorhinal_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,EntorhinalCortex_N.p.mm2,cell_type,neurons,True,True
+Cells,EntorhinalCortex_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,EntorhinalCortex_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,EntorhinalCortex_N.p.mm2,unit,cells/mm2,True,True
+(key),EntorhinalCortex_N.p.mm2,measure_class,cellular_composition,True,True
+(key),EntorhinalCortex_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,EntorhinalCortex_N.p.mm3,cell_type,neurons,True,True
+Cells,EntorhinalCortex_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,EntorhinalCortex_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,EntorhinalCortex_N.p.mm3,unit,cells/mm3,True,True
+(key),EntorhinalCortex_N.p.mm3,measure_class,cellular_composition,True,True
+(key),EntorhinalCortex_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,Frontal_N.p.mm2,cell_type,neurons,True,True
+Cells,Frontal_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Frontal_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Frontal_N.p.mm2,unit,cells/mm2,True,True
+(key),Frontal_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Frontal_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Frontal_N.p.mm3,cell_type,neurons,True,True
+Cells,Frontal_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Frontal_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Frontal_N.p.mm3,unit,cells/mm3,True,True
+(key),Frontal_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Frontal_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,Infralimbic_N.p.mm2,cell_type,neurons,True,True
+Cells,Infralimbic_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Infralimbic_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Infralimbic_N.p.mm2,unit,cells/mm2,True,True
+(key),Infralimbic_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Infralimbic_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Infralimbic_N.p.mm3,cell_type,neurons,True,True
+Cells,Infralimbic_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Infralimbic_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Infralimbic_N.p.mm3,unit,cells/mm3,True,True
+(key),Infralimbic_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Infralimbic_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,Insula_N.p.mm2,cell_type,neurons,True,True
+Cells,Insula_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Insula_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Insula_N.p.mm2,unit,cells/mm2,True,True
+(key),Insula_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Insula_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Insula_N.p.mm3,cell_type,neurons,True,True
+Cells,Insula_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Insula_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Insula_N.p.mm3,unit,cells/mm3,True,True
+(key),Insula_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Insula_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,M1_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,M1_C.n,measure_class,cellular_composition,True,True
+Cells,M1_C.n,measure_class,C.n,True,True
+Units,M1_C.n,unit,count,True,True
+(key),M1_C.n,measure_class,cellular_composition,True,True
+(key),M1_C.n,domain,brain cells & molecules,True,True
+Cells,M1_C.p.mm2,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,M1_C.p.mm2,measure_class,cellular_composition,True,True
+Cells,M1_C.p.mm2,measure_class,C.p.mm2,True,True
+Units,M1_C.p.mm2,unit,cells/mm2,True,True
+(key),M1_C.p.mm2,measure_class,cellular_composition,True,True
+(key),M1_C.p.mm2,domain,brain cells & molecules,True,True
+Cells,M1_N.n,cell_type,neurons,True,True
+Cells,M1_N.n,measure_class,cellular_composition,True,True
+Cells,M1_N.n,measure_class,N.n,True,True
+Units,M1_N.n,unit,count,True,True
+(key),M1_N.n,measure_class,cellular_composition,True,True
+(key),M1_N.n,domain,brain cells & molecules,True,True
+Cells,M1_N.p.mm2,cell_type,neurons,True,True
+Cells,M1_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,M1_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,M1_N.p.mm2,unit,cells/mm2,True,True
+(key),M1_N.p.mm2,measure_class,cellular_composition,True,True
+(key),M1_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,M1_left_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,M1_left_C.n,measure_class,cellular_composition,True,True
+Cells,M1_left_C.n,measure_class,C.n,True,True
+Units,M1_left_C.n,unit,count,True,True
+(key),M1_left_C.n,measure_class,cellular_composition,True,True
+(key),M1_left_C.n,domain,brain cells & molecules,True,True
+Cells,M1_left_N.n,cell_type,neurons,True,True
+Cells,M1_left_N.n,measure_class,cellular_composition,True,True
+Cells,M1_left_N.n,measure_class,N.n,True,True
+Units,M1_left_N.n,unit,count,True,True
+(key),M1_left_N.n,measure_class,cellular_composition,True,True
+(key),M1_left_N.n,domain,brain cells & molecules,True,True
+Cells,M1_right_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,M1_right_C.n,measure_class,cellular_composition,True,True
+Cells,M1_right_C.n,measure_class,C.n,True,True
+Units,M1_right_C.n,unit,count,True,True
+(key),M1_right_C.n,measure_class,cellular_composition,True,True
+(key),M1_right_C.n,domain,brain cells & molecules,True,True
+Cells,M1_right_N.n,cell_type,neurons,True,True
+Cells,M1_right_N.n,measure_class,cellular_composition,True,True
+Cells,M1_right_N.n,measure_class,N.n,True,True
+Units,M1_right_N.n,unit,count,True,True
+(key),M1_right_N.n,measure_class,cellular_composition,True,True
+(key),M1_right_N.n,domain,brain cells & molecules,True,True
+Cells,MT_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,MT_C.n,measure_class,cellular_composition,True,True
+Cells,MT_C.n,measure_class,C.n,True,True
+Units,MT_C.n,unit,count,True,True
+(key),MT_C.n,measure_class,cellular_composition,True,True
+(key),MT_C.n,domain,brain cells & molecules,True,True
+Cells,MT_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,MT_C.p.mg,measure_class,cellular_composition,True,True
+Cells,MT_C.p.mg,measure_class,C.p.mg,True,True
+Units,MT_C.p.mg,unit,cells/mg,True,True
+(key),MT_C.p.mg,measure_class,cellular_composition,True,True
+(key),MT_C.p.mg,domain,brain cells & molecules,True,True
+Cells,MT_C.p.mm2,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,MT_C.p.mm2,measure_class,cellular_composition,True,True
+Cells,MT_C.p.mm2,measure_class,C.p.mm2,True,True
+Units,MT_C.p.mm2,unit,cells/mm2,True,True
+(key),MT_C.p.mm2,measure_class,cellular_composition,True,True
+(key),MT_C.p.mm2,domain,brain cells & molecules,True,True
+Units,MT_Mass.g,unit,g,True,True
+(key),MT_Mass.g,measure_class,structure_mass,True,True
+(key),MT_Mass.g,domain,brain structure & size,True,True
+Cells,MT_N.n,cell_type,neurons,True,True
+Cells,MT_N.n,measure_class,cellular_composition,True,True
+Cells,MT_N.n,measure_class,N.n,True,True
+Units,MT_N.n,unit,count,True,True
+(key),MT_N.n,measure_class,cellular_composition,True,True
+(key),MT_N.n,domain,brain cells & molecules,True,True
+Cells,MT_N.p.mg,cell_type,neurons,True,True
+Cells,MT_N.p.mg,measure_class,cellular_composition,True,True
+Cells,MT_N.p.mg,measure_class,N.p.mg,True,True
+Units,MT_N.p.mg,unit,cells/mg,True,True
+(key),MT_N.p.mg,measure_class,cellular_composition,True,True
+(key),MT_N.p.mg,domain,brain cells & molecules,True,True
+Cells,MT_N.p.mm2,cell_type,neurons,True,True
+Cells,MT_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,MT_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,MT_N.p.mm2,unit,cells/mm2,True,True
+(key),MT_N.p.mm2,measure_class,cellular_composition,True,True
+(key),MT_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,MT_left_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,MT_left_C.n,measure_class,cellular_composition,True,True
+Cells,MT_left_C.n,measure_class,C.n,True,True
+Units,MT_left_C.n,unit,count,True,True
+(key),MT_left_C.n,measure_class,cellular_composition,True,True
+(key),MT_left_C.n,domain,brain cells & molecules,True,True
+Units,MT_left_Mass.g,unit,g,True,True
+(key),MT_left_Mass.g,measure_class,structure_mass,True,True
+(key),MT_left_Mass.g,domain,brain structure & size,True,True
+Cells,MT_left_N.n,cell_type,neurons,True,True
+Cells,MT_left_N.n,measure_class,cellular_composition,True,True
+Cells,MT_left_N.n,measure_class,N.n,True,True
+Units,MT_left_N.n,unit,count,True,True
+(key),MT_left_N.n,measure_class,cellular_composition,True,True
+(key),MT_left_N.n,domain,brain cells & molecules,True,True
+Cells,MT_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,MT_p.C.N,cell_type,neurons,True,True
+Cells,MT_p.C.N,measure_class,cellular_composition,True,True
+Cells,MT_p.C.N,measure_class,p.C.N,True,True
+Units,MT_p.C.N,unit,%,True,True
+(key),MT_p.C.N,measure_class,cellular_composition,True,True
+(key),MT_p.C.N,domain,brain cells & molecules,True,True
+Cells,MT_right_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,MT_right_C.n,measure_class,cellular_composition,True,True
+Cells,MT_right_C.n,measure_class,C.n,True,True
+Units,MT_right_C.n,unit,count,True,True
+(key),MT_right_C.n,measure_class,cellular_composition,True,True
+(key),MT_right_C.n,domain,brain cells & molecules,True,True
+Units,MT_right_Mass.g,unit,g,True,True
+(key),MT_right_Mass.g,measure_class,structure_mass,True,True
+(key),MT_right_Mass.g,domain,brain structure & size,True,True
+Cells,MT_right_N.n,cell_type,neurons,True,True
+Cells,MT_right_N.n,measure_class,cellular_composition,True,True
+Cells,MT_right_N.n,measure_class,N.n,True,True
+Units,MT_right_N.n,unit,count,True,True
+(key),MT_right_N.n,measure_class,cellular_composition,True,True
+(key),MT_right_N.n,domain,brain cells & molecules,True,True
+Cells,Motor_N.p.mm2,cell_type,neurons,True,True
+Cells,Motor_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Motor_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Motor_N.p.mm2,unit,cells/mm2,True,True
+(key),Motor_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Motor_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Motor_N.p.mm3,cell_type,neurons,True,True
+Cells,Motor_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Motor_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Motor_N.p.mm3,unit,cells/mm3,True,True
+(key),Motor_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Motor_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,Neocortex_left_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Neocortex_left_C.n,measure_class,cellular_composition,True,True
+Cells,Neocortex_left_C.n,measure_class,C.n,True,True
+Units,Neocortex_left_C.n,unit,count,True,True
+(key),Neocortex_left_C.n,measure_class,cellular_composition,True,True
+(key),Neocortex_left_C.n,domain,brain cells & molecules,True,True
+Units,Neocortex_left_Mass.g,unit,g,True,True
+(key),Neocortex_left_Mass.g,measure_class,structure_mass,True,True
+(key),Neocortex_left_Mass.g,domain,brain structure & size,True,True
+Cells,Neocortex_left_N.n,cell_type,neurons,True,True
+Cells,Neocortex_left_N.n,measure_class,cellular_composition,True,True
+Cells,Neocortex_left_N.n,measure_class,N.n,True,True
+Units,Neocortex_left_N.n,unit,count,True,True
+(key),Neocortex_left_N.n,measure_class,cellular_composition,True,True
+(key),Neocortex_left_N.n,domain,brain cells & molecules,True,True
+Units,Neocortex_right_Mass.g,unit,g,True,True
+(key),Neocortex_right_Mass.g,measure_class,structure_mass,True,True
+(key),Neocortex_right_Mass.g,domain,brain structure & size,True,True
+Cells,Orbital_N.p.mm2,cell_type,neurons,True,True
+Cells,Orbital_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Orbital_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Orbital_N.p.mm2,unit,cells/mm2,True,True
+(key),Orbital_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Orbital_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Orbital_N.p.mm3,cell_type,neurons,True,True
+Cells,Orbital_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Orbital_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Orbital_N.p.mm3,unit,cells/mm3,True,True
+(key),Orbital_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Orbital_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,Parietal_N.p.mm2,cell_type,neurons,True,True
+Cells,Parietal_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Parietal_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Parietal_N.p.mm2,unit,cells/mm2,True,True
+(key),Parietal_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Parietal_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Parietal_N.p.mm3,cell_type,neurons,True,True
+Cells,Parietal_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Parietal_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Parietal_N.p.mm3,unit,cells/mm3,True,True
+(key),Parietal_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Parietal_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,Piriform_N.p.mm2,cell_type,neurons,True,True
+Cells,Piriform_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Piriform_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Piriform_N.p.mm2,unit,cells/mm2,True,True
+(key),Piriform_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Piriform_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Piriform_N.p.mm3,cell_type,neurons,True,True
+Cells,Piriform_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Piriform_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Piriform_N.p.mm3,unit,cells/mm3,True,True
+(key),Piriform_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Piriform_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,Retrosplenial_N.p.mm2,cell_type,neurons,True,True
+Cells,Retrosplenial_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,Retrosplenial_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,Retrosplenial_N.p.mm2,unit,cells/mm2,True,True
+(key),Retrosplenial_N.p.mm2,measure_class,cellular_composition,True,True
+(key),Retrosplenial_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,Retrosplenial_N.p.mm3,cell_type,neurons,True,True
+Cells,Retrosplenial_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,Retrosplenial_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,Retrosplenial_N.p.mm3,unit,cells/mm3,True,True
+(key),Retrosplenial_N.p.mm3,measure_class,cellular_composition,True,True
+(key),Retrosplenial_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,S1_C.p.mm2,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1_C.p.mm2,measure_class,cellular_composition,True,True
+Cells,S1_C.p.mm2,measure_class,C.p.mm2,True,True
+Units,S1_C.p.mm2,unit,cells/mm2,True,True
+(key),S1_C.p.mm2,measure_class,cellular_composition,True,True
+(key),S1_C.p.mm2,domain,brain cells & molecules,True,True
+Cells,S1_N.p.mm2,cell_type,neurons,True,True
+Cells,S1_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,S1_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,S1_N.p.mm2,unit,cells/mm2,True,True
+(key),S1_N.p.mm2,measure_class,cellular_composition,True,True
+(key),S1_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,S1_left_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1_left_C.n,measure_class,cellular_composition,True,True
+Cells,S1_left_C.n,measure_class,C.n,True,True
+Units,S1_left_C.n,unit,count,True,True
+(key),S1_left_C.n,measure_class,cellular_composition,True,True
+(key),S1_left_C.n,domain,brain cells & molecules,True,True
+Units,S1_left_Mass.g,unit,g,True,True
+(key),S1_left_Mass.g,measure_class,structure_mass,True,True
+(key),S1_left_Mass.g,domain,brain structure & size,True,True
+Cells,S1_left_N.n,cell_type,neurons,True,True
+Cells,S1_left_N.n,measure_class,cellular_composition,True,True
+Cells,S1_left_N.n,measure_class,N.n,True,True
+Units,S1_left_N.n,unit,count,True,True
+(key),S1_left_N.n,measure_class,cellular_composition,True,True
+(key),S1_left_N.n,domain,brain cells & molecules,True,True
+Cells,S1_right_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,S1_right_C.n,measure_class,cellular_composition,True,True
+Cells,S1_right_C.n,measure_class,C.n,True,True
+Units,S1_right_C.n,unit,count,True,True
+(key),S1_right_C.n,measure_class,cellular_composition,True,True
+(key),S1_right_C.n,domain,brain cells & molecules,True,True
+Units,S1_right_Mass.g,unit,g,True,True
+(key),S1_right_Mass.g,measure_class,structure_mass,True,True
+(key),S1_right_Mass.g,domain,brain structure & size,True,True
+Cells,S1_right_N.n,cell_type,neurons,True,True
+Cells,S1_right_N.n,measure_class,cellular_composition,True,True
+Cells,S1_right_N.n,measure_class,N.n,True,True
+Units,S1_right_N.n,unit,count,True,True
+(key),S1_right_N.n,measure_class,cellular_composition,True,True
+(key),S1_right_N.n,domain,brain cells & molecules,True,True
+Cells,S1face_N.p.mm2,cell_type,neurons,True,True
+Cells,S1face_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,S1face_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,S1face_N.p.mm2,unit,cells/mm2,True,True
+(key),S1face_N.p.mm2,measure_class,cellular_composition,True,True
+(key),S1face_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,S1face_N.p.mm3,cell_type,neurons,True,True
+Cells,S1face_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,S1face_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,S1face_N.p.mm3,unit,cells/mm3,True,True
+(key),S1face_N.p.mm3,measure_class,cellular_composition,True,True
+(key),S1face_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,S1limb_N.p.mm2,cell_type,neurons,True,True
+Cells,S1limb_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,S1limb_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,S1limb_N.p.mm2,unit,cells/mm2,True,True
+(key),S1limb_N.p.mm2,measure_class,cellular_composition,True,True
+(key),S1limb_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,S1limb_N.p.mm3,cell_type,neurons,True,True
+Cells,S1limb_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,S1limb_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,S1limb_N.p.mm3,unit,cells/mm3,True,True
+(key),S1limb_N.p.mm3,measure_class,cellular_composition,True,True
+(key),S1limb_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,S2_N.p.mm2,cell_type,neurons,True,True
+Cells,S2_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,S2_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,S2_N.p.mm2,unit,cells/mm2,True,True
+(key),S2_N.p.mm2,measure_class,cellular_composition,True,True
+(key),S2_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,S2_N.p.mm3,cell_type,neurons,True,True
+Cells,S2_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,S2_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,S2_N.p.mm3,unit,cells/mm3,True,True
+(key),S2_N.p.mm3,measure_class,cellular_composition,True,True
+(key),S2_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,V1_C.p.mm2,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V1_C.p.mm2,measure_class,cellular_composition,True,True
+Cells,V1_C.p.mm2,measure_class,C.p.mm2,True,True
+Units,V1_C.p.mm2,unit,cells/mm2,True,True
+(key),V1_C.p.mm2,measure_class,cellular_composition,True,True
+(key),V1_C.p.mm2,domain,brain cells & molecules,True,True
+Cells,V1_N.p.mm2,cell_type,neurons,True,True
+Cells,V1_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,V1_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,V1_N.p.mm2,unit,cells/mm2,True,True
+(key),V1_N.p.mm2,measure_class,cellular_composition,True,True
+(key),V1_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,V1_N.p.mm3,cell_type,neurons,True,True
+Cells,V1_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,V1_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,V1_N.p.mm3,unit,cells/mm3,True,True
+(key),V1_N.p.mm3,measure_class,cellular_composition,True,True
+(key),V1_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,V1_left_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V1_left_C.n,measure_class,cellular_composition,True,True
+Cells,V1_left_C.n,measure_class,C.n,True,True
+Units,V1_left_C.n,unit,count,True,True
+(key),V1_left_C.n,measure_class,cellular_composition,True,True
+(key),V1_left_C.n,domain,brain cells & molecules,True,True
+Units,V1_left_Mass.g,unit,g,True,True
+(key),V1_left_Mass.g,measure_class,structure_mass,True,True
+(key),V1_left_Mass.g,domain,brain structure & size,True,True
+Cells,V1_left_N.n,cell_type,neurons,True,True
+Cells,V1_left_N.n,measure_class,cellular_composition,True,True
+Cells,V1_left_N.n,measure_class,N.n,True,True
+Units,V1_left_N.n,unit,count,True,True
+(key),V1_left_N.n,measure_class,cellular_composition,True,True
+(key),V1_left_N.n,domain,brain cells & molecules,True,True
+Units,V1_right_Mass.g,unit,g,True,True
+(key),V1_right_Mass.g,measure_class,structure_mass,True,True
+(key),V1_right_Mass.g,domain,brain structure & size,True,True
+Cells,V2L_N.p.mm2,cell_type,neurons,True,True
+Cells,V2L_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,V2L_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,V2L_N.p.mm2,unit,cells/mm2,True,True
+(key),V2L_N.p.mm2,measure_class,cellular_composition,True,True
+(key),V2L_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,V2L_N.p.mm3,cell_type,neurons,True,True
+Cells,V2L_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,V2L_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,V2L_N.p.mm3,unit,cells/mm3,True,True
+(key),V2L_N.p.mm3,measure_class,cellular_composition,True,True
+(key),V2L_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,V2M_N.p.mm2,cell_type,neurons,True,True
+Cells,V2M_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,V2M_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,V2M_N.p.mm2,unit,cells/mm2,True,True
+(key),V2M_N.p.mm2,measure_class,cellular_composition,True,True
+(key),V2M_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,V2M_N.p.mm3,cell_type,neurons,True,True
+Cells,V2M_N.p.mm3,measure_class,cellular_composition,True,True
+Cells,V2M_N.p.mm3,measure_class,N.p.mm3,True,True
+Units,V2M_N.p.mm3,unit,cells/mm3,True,True
+(key),V2M_N.p.mm3,measure_class,cellular_composition,True,True
+(key),V2M_N.p.mm3,domain,brain cells & molecules,True,True
+Cells,V2_C.p.mm2,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2_C.p.mm2,measure_class,cellular_composition,True,True
+Cells,V2_C.p.mm2,measure_class,C.p.mm2,True,True
+Units,V2_C.p.mm2,unit,cells/mm2,True,True
+(key),V2_C.p.mm2,measure_class,cellular_composition,True,True
+(key),V2_C.p.mm2,domain,brain cells & molecules,True,True
+Units,V2_Mass.g,unit,g,True,True
+(key),V2_Mass.g,measure_class,structure_mass,True,True
+(key),V2_Mass.g,domain,brain structure & size,True,True
+Cells,V2_N.p.mm2,cell_type,neurons,True,True
+Cells,V2_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,V2_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,V2_N.p.mm2,unit,cells/mm2,True,True
+(key),V2_N.p.mm2,measure_class,cellular_composition,True,True
+(key),V2_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,V2_left_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,V2_left_C.n,measure_class,cellular_composition,True,True
+Cells,V2_left_C.n,measure_class,C.n,True,True
+Units,V2_left_C.n,unit,count,True,True
+(key),V2_left_C.n,measure_class,cellular_composition,True,True
+(key),V2_left_C.n,domain,brain cells & molecules,True,True
+Units,V2_left_Mass.g,unit,g,True,True
+(key),V2_left_Mass.g,measure_class,structure_mass,True,True
+(key),V2_left_Mass.g,domain,brain structure & size,True,True
+Cells,V2_left_N.n,cell_type,neurons,True,True
+Cells,V2_left_N.n,measure_class,cellular_composition,True,True
+Cells,V2_left_N.n,measure_class,N.n,True,True
+Units,V2_left_N.n,unit,count,True,True
+(key),V2_left_N.n,measure_class,cellular_composition,True,True
+(key),V2_left_N.n,domain,brain cells & molecules,True,True
+Units,V2_right_Mass.g,unit,g,True,True
+(key),V2_right_Mass.g,measure_class,structure_mass,True,True
+(key),V2_right_Mass.g,domain,brain structure & size,True,True
+Cells,dV3_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,dV3_C.n,measure_class,cellular_composition,True,True
+Cells,dV3_C.n,measure_class,C.n,True,True
+Units,dV3_C.n,unit,count,True,True
+(key),dV3_C.n,measure_class,cellular_composition,True,True
+(key),dV3_C.n,domain,brain cells & molecules,True,True
+Cells,dV3_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,dV3_C.p.mg,measure_class,cellular_composition,True,True
+Cells,dV3_C.p.mg,measure_class,C.p.mg,True,True
+Units,dV3_C.p.mg,unit,cells/mg,True,True
+(key),dV3_C.p.mg,measure_class,cellular_composition,True,True
+(key),dV3_C.p.mg,domain,brain cells & molecules,True,True
+Cells,dV3_C.p.mm2,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,dV3_C.p.mm2,measure_class,cellular_composition,True,True
+Cells,dV3_C.p.mm2,measure_class,C.p.mm2,True,True
+Units,dV3_C.p.mm2,unit,cells/mm2,True,True
+(key),dV3_C.p.mm2,measure_class,cellular_composition,True,True
+(key),dV3_C.p.mm2,domain,brain cells & molecules,True,True
+Units,dV3_Mass.g,unit,g,True,True
+(key),dV3_Mass.g,measure_class,structure_mass,True,True
+(key),dV3_Mass.g,domain,brain structure & size,True,True
+Cells,dV3_N.n,cell_type,neurons,True,True
+Cells,dV3_N.n,measure_class,cellular_composition,True,True
+Cells,dV3_N.n,measure_class,N.n,True,True
+Units,dV3_N.n,unit,count,True,True
+(key),dV3_N.n,measure_class,cellular_composition,True,True
+(key),dV3_N.n,domain,brain cells & molecules,True,True
+Cells,dV3_N.p.mg,cell_type,neurons,True,True
+Cells,dV3_N.p.mg,measure_class,cellular_composition,True,True
+Cells,dV3_N.p.mg,measure_class,N.p.mg,True,True
+Units,dV3_N.p.mg,unit,cells/mg,True,True
+(key),dV3_N.p.mg,measure_class,cellular_composition,True,True
+(key),dV3_N.p.mg,domain,brain cells & molecules,True,True
+Cells,dV3_N.p.mm2,cell_type,neurons,True,True
+Cells,dV3_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,dV3_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,dV3_N.p.mm2,unit,cells/mm2,True,True
+(key),dV3_N.p.mm2,measure_class,cellular_composition,True,True
+(key),dV3_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,dV3_left_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,dV3_left_C.n,measure_class,cellular_composition,True,True
+Cells,dV3_left_C.n,measure_class,C.n,True,True
+Units,dV3_left_C.n,unit,count,True,True
+(key),dV3_left_C.n,measure_class,cellular_composition,True,True
+(key),dV3_left_C.n,domain,brain cells & molecules,True,True
+Units,dV3_left_Mass.g,unit,g,True,True
+(key),dV3_left_Mass.g,measure_class,structure_mass,True,True
+(key),dV3_left_Mass.g,domain,brain structure & size,True,True
+Cells,dV3_left_N.n,cell_type,neurons,True,True
+Cells,dV3_left_N.n,measure_class,cellular_composition,True,True
+Cells,dV3_left_N.n,measure_class,N.n,True,True
+Units,dV3_left_N.n,unit,count,True,True
+(key),dV3_left_N.n,measure_class,cellular_composition,True,True
+(key),dV3_left_N.n,domain,brain cells & molecules,True,True
+Cells,dV3_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,dV3_p.C.N,cell_type,neurons,True,True
+Cells,dV3_p.C.N,measure_class,cellular_composition,True,True
+Cells,dV3_p.C.N,measure_class,p.C.N,True,True
+Units,dV3_p.C.N,unit,%,True,True
+(key),dV3_p.C.N,measure_class,cellular_composition,True,True
+(key),dV3_p.C.N,domain,brain cells & molecules,True,True
+Cells,dV3_right_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,dV3_right_C.n,measure_class,cellular_composition,True,True
+Cells,dV3_right_C.n,measure_class,C.n,True,True
+Units,dV3_right_C.n,unit,count,True,True
+(key),dV3_right_C.n,measure_class,cellular_composition,True,True
+(key),dV3_right_C.n,domain,brain cells & molecules,True,True
+Units,dV3_right_Mass.g,unit,g,True,True
+(key),dV3_right_Mass.g,measure_class,structure_mass,True,True
+(key),dV3_right_Mass.g,domain,brain structure & size,True,True
+Cells,dV3_right_N.n,cell_type,neurons,True,True
+Cells,dV3_right_N.n,measure_class,cellular_composition,True,True
+Cells,dV3_right_N.n,measure_class,N.n,True,True
+Units,dV3_right_N.n,unit,count,True,True
+(key),dV3_right_N.n,measure_class,cellular_composition,True,True
+(key),dV3_right_N.n,domain,brain cells & molecules,True,True
+Cells,vV3_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,vV3_C.n,measure_class,cellular_composition,True,True
+Cells,vV3_C.n,measure_class,C.n,True,True
+Units,vV3_C.n,unit,count,True,True
+(key),vV3_C.n,measure_class,cellular_composition,True,True
+(key),vV3_C.n,domain,brain cells & molecules,True,True
+Cells,vV3_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,vV3_C.p.mg,measure_class,cellular_composition,True,True
+Cells,vV3_C.p.mg,measure_class,C.p.mg,True,True
+Units,vV3_C.p.mg,unit,cells/mg,True,True
+(key),vV3_C.p.mg,measure_class,cellular_composition,True,True
+(key),vV3_C.p.mg,domain,brain cells & molecules,True,True
+Cells,vV3_C.p.mm2,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,vV3_C.p.mm2,measure_class,cellular_composition,True,True
+Cells,vV3_C.p.mm2,measure_class,C.p.mm2,True,True
+Units,vV3_C.p.mm2,unit,cells/mm2,True,True
+(key),vV3_C.p.mm2,measure_class,cellular_composition,True,True
+(key),vV3_C.p.mm2,domain,brain cells & molecules,True,True
+Units,vV3_Mass.g,unit,g,True,True
+(key),vV3_Mass.g,measure_class,structure_mass,True,True
+(key),vV3_Mass.g,domain,brain structure & size,True,True
+Cells,vV3_N.n,cell_type,neurons,True,True
+Cells,vV3_N.n,measure_class,cellular_composition,True,True
+Cells,vV3_N.n,measure_class,N.n,True,True
+Units,vV3_N.n,unit,count,True,True
+(key),vV3_N.n,measure_class,cellular_composition,True,True
+(key),vV3_N.n,domain,brain cells & molecules,True,True
+Cells,vV3_N.p.mg,cell_type,neurons,True,True
+Cells,vV3_N.p.mg,measure_class,cellular_composition,True,True
+Cells,vV3_N.p.mg,measure_class,N.p.mg,True,True
+Units,vV3_N.p.mg,unit,cells/mg,True,True
+(key),vV3_N.p.mg,measure_class,cellular_composition,True,True
+(key),vV3_N.p.mg,domain,brain cells & molecules,True,True
+Cells,vV3_N.p.mm2,cell_type,neurons,True,True
+Cells,vV3_N.p.mm2,measure_class,cellular_composition,True,True
+Cells,vV3_N.p.mm2,measure_class,N.p.mm2,True,True
+Units,vV3_N.p.mm2,unit,cells/mm2,True,True
+(key),vV3_N.p.mm2,measure_class,cellular_composition,True,True
+(key),vV3_N.p.mm2,domain,brain cells & molecules,True,True
+Cells,vV3_left_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,vV3_left_C.n,measure_class,cellular_composition,True,True
+Cells,vV3_left_C.n,measure_class,C.n,True,True
+Units,vV3_left_C.n,unit,count,True,True
+(key),vV3_left_C.n,measure_class,cellular_composition,True,True
+(key),vV3_left_C.n,domain,brain cells & molecules,True,True
+Units,vV3_left_Mass.g,unit,g,True,True
+(key),vV3_left_Mass.g,measure_class,structure_mass,True,True
+(key),vV3_left_Mass.g,domain,brain structure & size,True,True
+Cells,vV3_left_N.n,cell_type,neurons,True,True
+Cells,vV3_left_N.n,measure_class,cellular_composition,True,True
+Cells,vV3_left_N.n,measure_class,N.n,True,True
+Units,vV3_left_N.n,unit,count,True,True
+(key),vV3_left_N.n,measure_class,cellular_composition,True,True
+(key),vV3_left_N.n,domain,brain cells & molecules,True,True
+Cells,vV3_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,vV3_p.C.N,cell_type,neurons,True,True
+Cells,vV3_p.C.N,measure_class,cellular_composition,True,True
+Cells,vV3_p.C.N,measure_class,p.C.N,True,True
+Units,vV3_p.C.N,unit,%,True,True
+(key),vV3_p.C.N,measure_class,cellular_composition,True,True
+(key),vV3_p.C.N,domain,brain cells & molecules,True,True
+Cells,vV3_right_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,vV3_right_C.n,measure_class,cellular_composition,True,True
+Cells,vV3_right_C.n,measure_class,C.n,True,True
+Units,vV3_right_C.n,unit,count,True,True
+(key),vV3_right_C.n,measure_class,cellular_composition,True,True
+(key),vV3_right_C.n,domain,brain cells & molecules,True,True
+Units,vV3_right_Mass.g,unit,g,True,True
+(key),vV3_right_Mass.g,measure_class,structure_mass,True,True
+(key),vV3_right_Mass.g,domain,brain structure & size,True,True
+Cells,vV3_right_N.n,cell_type,neurons,True,True
+Cells,vV3_right_N.n,measure_class,cellular_composition,True,True
+Cells,vV3_right_N.n,measure_class,N.n,True,True
+Units,vV3_right_N.n,unit,count,True,True
+(key),vV3_right_N.n,measure_class,cellular_composition,True,True
+(key),vV3_right_N.n,domain,brain cells & molecules,True,True
+Cells,Cerebellum_I.p.N,cell_type,neurons,True,True
+Cells,Cerebellum_I.p.N,cell_type,microglia,True,True
+Cells,Cerebellum_I.p.N,molecule,Iba1,True,True
+Cells,Cerebellum_I.p.N,measure_class,cellular_composition,True,True
+Cells,Cerebellum_I.p.N,measure_class,I.p.N,True,True
+Units,Cerebellum_I.p.N,unit,ratio,True,True
+(key),Cerebellum_I.p.N,measure_class,cellular_composition,True,True
+(key),Cerebellum_I.p.N,domain,brain cells & molecules,True,True
+Cells,CerebralCortexNoHippocampus_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,CerebralCortexNoHippocampus_C.n,measure_class,cellular_composition,True,True
+Cells,CerebralCortexNoHippocampus_C.n,measure_class,C.n,True,True
+Units,CerebralCortexNoHippocampus_C.n,unit,count,True,True
+(key),CerebralCortexNoHippocampus_C.n,measure_class,cellular_composition,True,True
+(key),CerebralCortexNoHippocampus_C.n,domain,brain cells & molecules,True,True
+Cells,CerebralCortexNoHippocampus_I.n,cell_type,microglia,True,True
+Cells,CerebralCortexNoHippocampus_I.n,molecule,Iba1,True,True
+Cells,CerebralCortexNoHippocampus_I.n,measure_class,cellular_composition,True,True
+Cells,CerebralCortexNoHippocampus_I.n,measure_class,I.n,True,True
+Units,CerebralCortexNoHippocampus_I.n,unit,count,True,True
+(key),CerebralCortexNoHippocampus_I.n,measure_class,cellular_composition,True,True
+(key),CerebralCortexNoHippocampus_I.n,domain,brain cells & molecules,True,True
+Cells,CerebralCortexNoHippocampus_I.p.N,cell_type,neurons,True,True
+Cells,CerebralCortexNoHippocampus_I.p.N,cell_type,microglia,True,True
+Cells,CerebralCortexNoHippocampus_I.p.N,molecule,Iba1,True,True
+Cells,CerebralCortexNoHippocampus_I.p.N,measure_class,cellular_composition,True,True
+Cells,CerebralCortexNoHippocampus_I.p.N,measure_class,I.p.N,True,True
+Units,CerebralCortexNoHippocampus_I.p.N,unit,ratio,True,True
+(key),CerebralCortexNoHippocampus_I.p.N,measure_class,cellular_composition,True,True
+(key),CerebralCortexNoHippocampus_I.p.N,domain,brain cells & molecules,True,True
+Cells,CerebralCortexNoHippocampus_I.p.mg,cell_type,microglia,True,True
+Cells,CerebralCortexNoHippocampus_I.p.mg,molecule,Iba1,True,True
+Cells,CerebralCortexNoHippocampus_I.p.mg,measure_class,cellular_composition,True,True
+Cells,CerebralCortexNoHippocampus_I.p.mg,measure_class,I.p.mg,True,True
+Units,CerebralCortexNoHippocampus_I.p.mg,unit,cells/mg,True,True
+(key),CerebralCortexNoHippocampus_I.p.mg,measure_class,cellular_composition,True,True
+(key),CerebralCortexNoHippocampus_I.p.mg,domain,brain cells & molecules,True,True
+Units,CerebralCortexNoHippocampus_Mass.g,unit,g,True,True
+(key),CerebralCortexNoHippocampus_Mass.g,measure_class,structure_mass,True,True
+(key),CerebralCortexNoHippocampus_Mass.g,domain,brain structure & size,True,True
+Cells,CerebralCortexNoHippocampus_N.n,cell_type,neurons,True,True
+Cells,CerebralCortexNoHippocampus_N.n,measure_class,cellular_composition,True,True
+Cells,CerebralCortexNoHippocampus_N.n,measure_class,N.n,True,True
+Units,CerebralCortexNoHippocampus_N.n,unit,count,True,True
+(key),CerebralCortexNoHippocampus_N.n,measure_class,cellular_composition,True,True
+(key),CerebralCortexNoHippocampus_N.n,domain,brain cells & molecules,True,True
+Cells,CerebralCortexNoHippocampus_N.p.mg,cell_type,neurons,True,True
+Cells,CerebralCortexNoHippocampus_N.p.mg,measure_class,cellular_composition,True,True
+Cells,CerebralCortexNoHippocampus_N.p.mg,measure_class,N.p.mg,True,True
+Units,CerebralCortexNoHippocampus_N.p.mg,unit,cells/mg,True,True
+(key),CerebralCortexNoHippocampus_N.p.mg,measure_class,cellular_composition,True,True
+(key),CerebralCortexNoHippocampus_N.p.mg,domain,brain cells & molecules,True,True
+Cells,CerebralCortexNoHippocampus_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,CerebralCortexNoHippocampus_p.C.N,cell_type,neurons,True,True
+Cells,CerebralCortexNoHippocampus_p.C.N,measure_class,cellular_composition,True,True
+Cells,CerebralCortexNoHippocampus_p.C.N,measure_class,p.C.N,True,True
+Units,CerebralCortexNoHippocampus_p.C.N,unit,%,True,True
+(key),CerebralCortexNoHippocampus_p.C.N,measure_class,cellular_composition,True,True
+(key),CerebralCortexNoHippocampus_p.C.N,domain,brain cells & molecules,True,True
+Cells,CerebralCortex_I.p.N,cell_type,neurons,True,True
+Cells,CerebralCortex_I.p.N,cell_type,microglia,True,True
+Cells,CerebralCortex_I.p.N,molecule,Iba1,True,True
+Cells,CerebralCortex_I.p.N,measure_class,cellular_composition,True,True
+Cells,CerebralCortex_I.p.N,measure_class,I.p.N,True,True
+Units,CerebralCortex_I.p.N,unit,ratio,True,True
+(key),CerebralCortex_I.p.N,measure_class,cellular_composition,True,True
+(key),CerebralCortex_I.p.N,domain,brain cells & molecules,True,True
+Cells,Diencephalon_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Diencephalon_C.n,measure_class,cellular_composition,True,True
+Cells,Diencephalon_C.n,measure_class,C.n,True,True
+Units,Diencephalon_C.n,unit,count,True,True
+(key),Diencephalon_C.n,measure_class,cellular_composition,True,True
+(key),Diencephalon_C.n,domain,brain cells & molecules,True,True
+Units,Diencephalon_Mass.g,unit,g,True,True
+(key),Diencephalon_Mass.g,measure_class,structure_mass,True,True
+(key),Diencephalon_Mass.g,domain,brain structure & size,True,True
+Cells,Diencephalon_N.n,cell_type,neurons,True,True
+Cells,Diencephalon_N.n,measure_class,cellular_composition,True,True
+Cells,Diencephalon_N.n,measure_class,N.n,True,True
+Units,Diencephalon_N.n,unit,count,True,True
+(key),Diencephalon_N.n,measure_class,cellular_composition,True,True
+(key),Diencephalon_N.n,domain,brain cells & molecules,True,True
+Cells,Diencephalon_N.p.mg,cell_type,neurons,True,True
+Cells,Diencephalon_N.p.mg,measure_class,cellular_composition,True,True
+Cells,Diencephalon_N.p.mg,measure_class,N.p.mg,True,True
+Units,Diencephalon_N.p.mg,unit,cells/mg,True,True
+(key),Diencephalon_N.p.mg,measure_class,cellular_composition,True,True
+(key),Diencephalon_N.p.mg,domain,brain cells & molecules,True,True
+Cells,Diencephalon_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Diencephalon_O.n,measure_class,cellular_composition,True,True
+Cells,Diencephalon_O.n,measure_class,O.n,True,True
+Units,Diencephalon_O.n,unit,count,True,True
+(key),Diencephalon_O.n,measure_class,cellular_composition,True,True
+(key),Diencephalon_O.n,domain,brain cells & molecules,True,True
+Cells,Diencephalon_O.p.N,cell_type,neurons,True,True
+Cells,Diencephalon_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Diencephalon_O.p.N,measure_class,cellular_composition,True,True
+Cells,Diencephalon_O.p.N,measure_class,O.p.N,True,True
+Units,Diencephalon_O.p.N,unit,ratio,True,True
+(key),Diencephalon_O.p.N,measure_class,cellular_composition,True,True
+(key),Diencephalon_O.p.N,domain,brain cells & molecules,True,True
+Cells,Diencephalon_O.p.mg,cell_type,other (non-neuronal) cells,True,True
+Cells,Diencephalon_O.p.mg,measure_class,cellular_composition,True,True
+Cells,Diencephalon_O.p.mg,measure_class,O.p.mg,True,True
+Units,Diencephalon_O.p.mg,unit,cells/mg,True,True
+(key),Diencephalon_O.p.mg,measure_class,cellular_composition,True,True
+(key),Diencephalon_O.p.mg,domain,brain cells & molecules,True,True
+Cells,Diencephalon_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Diencephalon_p.C.N,cell_type,neurons,True,True
+Cells,Diencephalon_p.C.N,measure_class,cellular_composition,True,True
+Cells,Diencephalon_p.C.N,measure_class,p.C.N,True,True
+Units,Diencephalon_p.C.N,unit,%,True,True
+(key),Diencephalon_p.C.N,measure_class,cellular_composition,True,True
+(key),Diencephalon_p.C.N,domain,brain cells & molecules,True,True
+Cells,Hippocampus_I.p.N,cell_type,neurons,True,True
+Cells,Hippocampus_I.p.N,cell_type,microglia,True,True
+Cells,Hippocampus_I.p.N,molecule,Iba1,True,True
+Cells,Hippocampus_I.p.N,measure_class,cellular_composition,True,True
+Cells,Hippocampus_I.p.N,measure_class,I.p.N,True,True
+Units,Hippocampus_I.p.N,unit,ratio,True,True
+(key),Hippocampus_I.p.N,measure_class,cellular_composition,True,True
+(key),Hippocampus_I.p.N,domain,brain cells & molecules,True,True
+Cells,PonsMedulla_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,PonsMedulla_C.n,measure_class,cellular_composition,True,True
+Cells,PonsMedulla_C.n,measure_class,C.n,True,True
+Units,PonsMedulla_C.n,unit,count,True,True
+(key),PonsMedulla_C.n,measure_class,cellular_composition,True,True
+(key),PonsMedulla_C.n,domain,brain cells & molecules,True,True
+Cells,PonsMedulla_I.n,cell_type,microglia,True,True
+Cells,PonsMedulla_I.n,molecule,Iba1,True,True
+Cells,PonsMedulla_I.n,measure_class,cellular_composition,True,True
+Cells,PonsMedulla_I.n,measure_class,I.n,True,True
+Units,PonsMedulla_I.n,unit,count,True,True
+(key),PonsMedulla_I.n,measure_class,cellular_composition,True,True
+(key),PonsMedulla_I.n,domain,brain cells & molecules,True,True
+Cells,PonsMedulla_I.p.C,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,PonsMedulla_I.p.C,cell_type,microglia,True,True
+Cells,PonsMedulla_I.p.C,molecule,Iba1,True,True
+Cells,PonsMedulla_I.p.C,measure_class,cellular_composition,True,True
+Cells,PonsMedulla_I.p.C,measure_class,I.p.C,True,True
+Units,PonsMedulla_I.p.C,unit,ratio,True,True
+(key),PonsMedulla_I.p.C,measure_class,cellular_composition,True,True
+(key),PonsMedulla_I.p.C,domain,brain cells & molecules,True,True
+Cells,PonsMedulla_I.p.N,cell_type,neurons,True,True
+Cells,PonsMedulla_I.p.N,cell_type,microglia,True,True
+Cells,PonsMedulla_I.p.N,molecule,Iba1,True,True
+Cells,PonsMedulla_I.p.N,measure_class,cellular_composition,True,True
+Cells,PonsMedulla_I.p.N,measure_class,I.p.N,True,True
+Units,PonsMedulla_I.p.N,unit,ratio,True,True
+(key),PonsMedulla_I.p.N,measure_class,cellular_composition,True,True
+(key),PonsMedulla_I.p.N,domain,brain cells & molecules,True,True
+Cells,PonsMedulla_I.p.mg,cell_type,microglia,True,True
+Cells,PonsMedulla_I.p.mg,molecule,Iba1,True,True
+Cells,PonsMedulla_I.p.mg,measure_class,cellular_composition,True,True
+Cells,PonsMedulla_I.p.mg,measure_class,I.p.mg,True,True
+Units,PonsMedulla_I.p.mg,unit,cells/mg,True,True
+(key),PonsMedulla_I.p.mg,measure_class,cellular_composition,True,True
+(key),PonsMedulla_I.p.mg,domain,brain cells & molecules,True,True
+Cells,PonsMedulla_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,PonsMedulla_p.C.N,cell_type,neurons,True,True
+Cells,PonsMedulla_p.C.N,measure_class,cellular_composition,True,True
+Cells,PonsMedulla_p.C.N,measure_class,p.C.N,True,True
+Units,PonsMedulla_p.C.N,unit,%,True,True
+(key),PonsMedulla_p.C.N,measure_class,cellular_composition,True,True
+(key),PonsMedulla_p.C.N,domain,brain cells & molecules,True,True
+Cells,RoB_I.p.N,cell_type,neurons,True,True
+Cells,RoB_I.p.N,cell_type,microglia,True,True
+Cells,RoB_I.p.N,molecule,Iba1,True,True
+Cells,RoB_I.p.N,measure_class,cellular_composition,True,True
+Cells,RoB_I.p.N,measure_class,I.p.N,True,True
+Units,RoB_I.p.N,unit,ratio,True,True
+(key),RoB_I.p.N,measure_class,cellular_composition,True,True
+(key),RoB_I.p.N,domain,brain cells & molecules,True,True
+Cells,Striatum_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Striatum_C.n,measure_class,cellular_composition,True,True
+Cells,Striatum_C.n,measure_class,C.n,True,True
+Units,Striatum_C.n,unit,count,True,True
+(key),Striatum_C.n,measure_class,cellular_composition,True,True
+(key),Striatum_C.n,domain,brain cells & molecules,True,True
+Units,Striatum_Mass.g,unit,g,True,True
+(key),Striatum_Mass.g,measure_class,structure_mass,True,True
+(key),Striatum_Mass.g,domain,brain structure & size,True,True
+Cells,Striatum_N.n,cell_type,neurons,True,True
+Cells,Striatum_N.n,measure_class,cellular_composition,True,True
+Cells,Striatum_N.n,measure_class,N.n,True,True
+Units,Striatum_N.n,unit,count,True,True
+(key),Striatum_N.n,measure_class,cellular_composition,True,True
+(key),Striatum_N.n,domain,brain cells & molecules,True,True
+Cells,Striatum_N.p.mg,cell_type,neurons,True,True
+Cells,Striatum_N.p.mg,measure_class,cellular_composition,True,True
+Cells,Striatum_N.p.mg,measure_class,N.p.mg,True,True
+Units,Striatum_N.p.mg,unit,cells/mg,True,True
+(key),Striatum_N.p.mg,measure_class,cellular_composition,True,True
+(key),Striatum_N.p.mg,domain,brain cells & molecules,True,True
+Cells,Striatum_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,Striatum_O.n,measure_class,cellular_composition,True,True
+Cells,Striatum_O.n,measure_class,O.n,True,True
+Units,Striatum_O.n,unit,count,True,True
+(key),Striatum_O.n,measure_class,cellular_composition,True,True
+(key),Striatum_O.n,domain,brain cells & molecules,True,True
+Cells,Striatum_O.p.N,cell_type,neurons,True,True
+Cells,Striatum_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,Striatum_O.p.N,measure_class,cellular_composition,True,True
+Cells,Striatum_O.p.N,measure_class,O.p.N,True,True
+Units,Striatum_O.p.N,unit,ratio,True,True
+(key),Striatum_O.p.N,measure_class,cellular_composition,True,True
+(key),Striatum_O.p.N,domain,brain cells & molecules,True,True
+Cells,Striatum_O.p.mg,cell_type,other (non-neuronal) cells,True,True
+Cells,Striatum_O.p.mg,measure_class,cellular_composition,True,True
+Cells,Striatum_O.p.mg,measure_class,O.p.mg,True,True
+Units,Striatum_O.p.mg,unit,cells/mg,True,True
+(key),Striatum_O.p.mg,measure_class,cellular_composition,True,True
+(key),Striatum_O.p.mg,domain,brain cells & molecules,True,True
+Cells,Striatum_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Striatum_p.C.N,cell_type,neurons,True,True
+Cells,Striatum_p.C.N,measure_class,cellular_composition,True,True
+Cells,Striatum_p.C.N,measure_class,p.C.N,True,True
+Units,Striatum_p.C.N,unit,%,True,True
+(key),Striatum_p.C.N,measure_class,cellular_composition,True,True
+(key),Striatum_p.C.N,domain,brain cells & molecules,True,True
+Cells,WholeBrainOlfactoryBulb_C.n,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,WholeBrainOlfactoryBulb_C.n,measure_class,cellular_composition,True,True
+Cells,WholeBrainOlfactoryBulb_C.n,measure_class,C.n,True,True
+Units,WholeBrainOlfactoryBulb_C.n,unit,count,True,True
+(key),WholeBrainOlfactoryBulb_C.n,measure_class,cellular_composition,True,True
+(key),WholeBrainOlfactoryBulb_C.n,domain,brain cells & molecules,True,True
+Cells,WholeBrainOlfactoryBulb_O.n,cell_type,other (non-neuronal) cells,True,True
+Cells,WholeBrainOlfactoryBulb_O.n,measure_class,cellular_composition,True,True
+Cells,WholeBrainOlfactoryBulb_O.n,measure_class,O.n,True,True
+Units,WholeBrainOlfactoryBulb_O.n,unit,count,True,True
+(key),WholeBrainOlfactoryBulb_O.n,measure_class,cellular_composition,True,True
+(key),WholeBrainOlfactoryBulb_O.n,domain,brain cells & molecules,True,True
+Cells,WholeBrainOlfactoryBulb_O.p.N,cell_type,neurons,True,True
+Cells,WholeBrainOlfactoryBulb_O.p.N,cell_type,other (non-neuronal) cells,True,True
+Cells,WholeBrainOlfactoryBulb_O.p.N,measure_class,cellular_composition,True,True
+Cells,WholeBrainOlfactoryBulb_O.p.N,measure_class,O.p.N,True,True
+Units,WholeBrainOlfactoryBulb_O.p.N,unit,ratio,True,True
+(key),WholeBrainOlfactoryBulb_O.p.N,measure_class,cellular_composition,True,True
+(key),WholeBrainOlfactoryBulb_O.p.N,domain,brain cells & molecules,True,True
+Cells,WholeBrainOlfactoryBulb_O.p.mg,cell_type,other (non-neuronal) cells,True,True
+Cells,WholeBrainOlfactoryBulb_O.p.mg,measure_class,cellular_composition,True,True
+Cells,WholeBrainOlfactoryBulb_O.p.mg,measure_class,O.p.mg,True,True
+Units,WholeBrainOlfactoryBulb_O.p.mg,unit,cells/mg,True,True
+(key),WholeBrainOlfactoryBulb_O.p.mg,measure_class,cellular_composition,True,True
+(key),WholeBrainOlfactoryBulb_O.p.mg,domain,brain cells & molecules,True,True
+Cells,WholeBrainOlfactoryBulb_p.C.N,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,WholeBrainOlfactoryBulb_p.C.N,cell_type,neurons,True,True
+Cells,WholeBrainOlfactoryBulb_p.C.N,measure_class,cellular_composition,True,True
+Cells,WholeBrainOlfactoryBulb_p.C.N,measure_class,p.C.N,True,True
+Units,WholeBrainOlfactoryBulb_p.C.N,unit,%,True,True
+(key),WholeBrainOlfactoryBulb_p.C.N,measure_class,cellular_composition,True,True
+(key),WholeBrainOlfactoryBulb_p.C.N,domain,brain cells & molecules,True,True
+Cells,WholeBrain_I.p.N,cell_type,neurons,True,True
+Cells,WholeBrain_I.p.N,cell_type,microglia,True,True
+Cells,WholeBrain_I.p.N,molecule,Iba1,True,True
+Cells,WholeBrain_I.p.N,measure_class,cellular_composition,True,True
+Cells,WholeBrain_I.p.N,measure_class,I.p.N,True,True
+Units,WholeBrain_I.p.N,unit,ratio,True,True
+(key),WholeBrain_I.p.N,measure_class,cellular_composition,True,True
+(key),WholeBrain_I.p.N,domain,brain cells & molecules,True,True
+Cells,GLI_area4_M1_layerII (%),measure_class,cellular_composition,True,True
+Cells,GLI_area4_M1_layerII (%),measure_class,GLI_pct,True,True
+Units,GLI_area4_M1_layerII (%),unit,%,True,True
+(key),GLI_area4_M1_layerII (%),measure_class,cellular_composition,True,True
+(key),GLI_area4_M1_layerII (%),domain,brain cells & molecules,True,True
+Cells,GLI_area4_M1_layerIII (%),measure_class,cellular_composition,True,True
+Cells,GLI_area4_M1_layerIII (%),measure_class,GLI_pct,True,True
+Units,GLI_area4_M1_layerIII (%),unit,%,True,True
+(key),GLI_area4_M1_layerIII (%),measure_class,cellular_composition,True,True
+(key),GLI_area4_M1_layerIII (%),domain,brain cells & molecules,True,True
+Cells,GLI_area4_M1_layerV (%),measure_class,cellular_composition,True,True
+Cells,GLI_area4_M1_layerV (%),measure_class,GLI_pct,True,True
+Units,GLI_area4_M1_layerV (%),unit,%,True,True
+(key),GLI_area4_M1_layerV (%),measure_class,cellular_composition,True,True
+(key),GLI_area4_M1_layerV (%),domain,brain cells & molecules,True,True
+Cells,GLI_area4_M1_layerVI (%),measure_class,cellular_composition,True,True
+Cells,GLI_area4_M1_layerVI (%),measure_class,GLI_pct,True,True
+Units,GLI_area4_M1_layerVI (%),unit,%,True,True
+(key),GLI_area4_M1_layerVI (%),measure_class,cellular_composition,True,True
+(key),GLI_area4_M1_layerVI (%),domain,brain cells & molecules,True,True
+Units,M1_LayerIII_Thickness_abs_newborn (um),unit,um,True,True
+(key),M1_LayerIII_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),M1_LayerIII_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,M1_LayerII_Thickness_abs_newborn (um),unit,um,True,True
+(key),M1_LayerII_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),M1_LayerII_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,M1_LayerI_Thickness_abs_newborn (um),unit,um,True,True
+(key),M1_LayerI_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),M1_LayerI_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,M1_LayerVI_Thickness_abs_newborn (um),unit,um,True,True
+(key),M1_LayerVI_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),M1_LayerVI_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,M1_LayerV_Thickness_abs_newborn (um),unit,um,True,True
+(key),M1_LayerV_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),M1_LayerV_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,M1_Layertotal_cortex_Thickness_abs_newborn (um),unit,um,True,True
+(key),M1_Layertotal_cortex_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),M1_Layertotal_cortex_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,FrontalCortex_LayerIII_Thickness_abs_newborn (um),unit,um,True,True
+(key),FrontalCortex_LayerIII_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),FrontalCortex_LayerIII_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,FrontalCortex_LayerII_Thickness_abs_newborn (um),unit,um,True,True
+(key),FrontalCortex_LayerII_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),FrontalCortex_LayerII_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,FrontalCortex_LayerI_Thickness_abs_newborn (um),unit,um,True,True
+(key),FrontalCortex_LayerI_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),FrontalCortex_LayerI_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,FrontalCortex_LayerVI_Thickness_abs_newborn (um),unit,um,True,True
+(key),FrontalCortex_LayerVI_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),FrontalCortex_LayerVI_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,FrontalCortex_LayerV_Thickness_abs_newborn (um),unit,um,True,True
+(key),FrontalCortex_LayerV_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),FrontalCortex_LayerV_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,FrontalCortex_Layertotal_cortex_Thickness_abs_newborn (um),unit,um,True,True
+(key),FrontalCortex_Layertotal_cortex_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),FrontalCortex_Layertotal_cortex_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,OccipitalCortex_LayerIII_Thickness_abs_newborn (um),unit,um,True,True
+(key),OccipitalCortex_LayerIII_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),OccipitalCortex_LayerIII_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,OccipitalCortex_LayerII_Thickness_abs_newborn (um),unit,um,True,True
+(key),OccipitalCortex_LayerII_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),OccipitalCortex_LayerII_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,OccipitalCortex_LayerIV_Thickness_abs_newborn (um),unit,um,True,True
+(key),OccipitalCortex_LayerIV_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),OccipitalCortex_LayerIV_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,OccipitalCortex_LayerI_Thickness_abs_newborn (um),unit,um,True,True
+(key),OccipitalCortex_LayerI_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),OccipitalCortex_LayerI_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,OccipitalCortex_LayerVI_Thickness_abs_newborn (um),unit,um,True,True
+(key),OccipitalCortex_LayerVI_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),OccipitalCortex_LayerVI_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,OccipitalCortex_LayerV_Thickness_abs_newborn (um),unit,um,True,True
+(key),OccipitalCortex_LayerV_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),OccipitalCortex_LayerV_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,OccipitalCortex_Layertotal_cortex_Thickness_abs_newborn (um),unit,um,True,True
+(key),OccipitalCortex_Layertotal_cortex_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),OccipitalCortex_Layertotal_cortex_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,PFC_LayerIII_Thickness_abs (um),unit,um,True,True
+(key),PFC_LayerIII_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),PFC_LayerIII_Thickness_abs (um),domain,brain structure & size,True,True
+Units,PFC_LayerII_Thickness_abs (um),unit,um,True,True
+(key),PFC_LayerII_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),PFC_LayerII_Thickness_abs (um),domain,brain structure & size,True,True
+Units,PFC_LayerIV_Thickness_abs (um),unit,um,True,True
+(key),PFC_LayerIV_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),PFC_LayerIV_Thickness_abs (um),domain,brain structure & size,True,True
+Units,PFC_LayerI_Thickness_abs (um),unit,um,True,True
+(key),PFC_LayerI_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),PFC_LayerI_Thickness_abs (um),domain,brain structure & size,True,True
+Units,PFC_LayerVI_Thickness_abs (um),unit,um,True,True
+(key),PFC_LayerVI_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),PFC_LayerVI_Thickness_abs (um),domain,brain structure & size,True,True
+Units,PFC_LayerV_Thickness_abs (um),unit,um,True,True
+(key),PFC_LayerV_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),PFC_LayerV_Thickness_abs (um),domain,brain structure & size,True,True
+Units,PFC_Layertotal_cortex_Thickness_abs (um),unit,um,True,True
+(key),PFC_Layertotal_cortex_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),PFC_Layertotal_cortex_Thickness_abs (um),domain,brain structure & size,True,True
+Units,V1_LayerIII_Thickness_abs (um),unit,um,True,True
+(key),V1_LayerIII_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerIII_Thickness_abs (um),domain,brain structure & size,True,True
+Units,V1_LayerIII_Thickness_abs_newborn (um),unit,um,True,True
+(key),V1_LayerIII_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerIII_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,V1_LayerII_Thickness_abs (um),unit,um,True,True
+(key),V1_LayerII_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerII_Thickness_abs (um),domain,brain structure & size,True,True
+Units,V1_LayerII_Thickness_abs_newborn (um),unit,um,True,True
+(key),V1_LayerII_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerII_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,V1_LayerIV_Thickness_abs (um),unit,um,True,True
+(key),V1_LayerIV_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerIV_Thickness_abs (um),domain,brain structure & size,True,True
+Units,V1_LayerIV_Thickness_abs_newborn (um),unit,um,True,True
+(key),V1_LayerIV_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerIV_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,V1_LayerI_Thickness_abs (um),unit,um,True,True
+(key),V1_LayerI_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerI_Thickness_abs (um),domain,brain structure & size,True,True
+Units,V1_LayerI_Thickness_abs_newborn (um),unit,um,True,True
+(key),V1_LayerI_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerI_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,V1_LayerVI_Thickness_abs (um),unit,um,True,True
+(key),V1_LayerVI_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerVI_Thickness_abs (um),domain,brain structure & size,True,True
+Units,V1_LayerVI_Thickness_abs_newborn (um),unit,um,True,True
+(key),V1_LayerVI_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerVI_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,V1_LayerV_Thickness_abs (um),unit,um,True,True
+(key),V1_LayerV_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerV_Thickness_abs (um),domain,brain structure & size,True,True
+Units,V1_LayerV_Thickness_abs_newborn (um),unit,um,True,True
+(key),V1_LayerV_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_LayerV_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Units,V1_Layertotal_cortex_Thickness_abs (um),unit,um,True,True
+(key),V1_Layertotal_cortex_Thickness_abs (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_Layertotal_cortex_Thickness_abs (um),domain,brain structure & size,True,True
+Units,V1_Layertotal_cortex_Thickness_abs_newborn (um),unit,um,True,True
+(key),V1_Layertotal_cortex_Thickness_abs_newborn (um),measure_class,cortical_layer_thickness,True,True
+(key),V1_Layertotal_cortex_Thickness_abs_newborn (um),domain,brain structure & size,True,True
+Cells,PFC_area10_pyramidal_L3_max_spine_density [LYinj] (spines/10um),cell_type,pyramidal_L3,True,True
+Cells,PFC_area10_pyramidal_L3_max_spine_density [LYinj] (spines/10um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,PFC_area10_pyramidal_L3_max_spine_density [LYinj] (spines/10um),measure_class,cellular_morphology,True,True
+Cells,PFC_area10_pyramidal_L3_max_spine_density [LYinj] (spines/10um),measure_class,max_spine_density,True,True
+Units,PFC_area10_pyramidal_L3_max_spine_density [LYinj] (spines/10um),unit,spines/10um,True,True
+(key),PFC_area10_pyramidal_L3_max_spine_density [LYinj] (spines/10um),measure_class,cellular_morphology,True,True
+(key),PFC_area10_pyramidal_L3_max_spine_density [LYinj] (spines/10um),domain,brain cells & molecules,True,True
+Cells,PFC_area10_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),cell_type,pyramidal_L3,True,True
+Cells,PFC_area10_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,PFC_area10_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),measure_class,cellular_morphology,True,True
+Cells,PFC_area10_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),measure_class,peak_branching_complexity,True,True
+Units,PFC_area10_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),unit,intersections,True,True
+(key),PFC_area10_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),measure_class,cellular_morphology,True,True
+(key),PFC_area10_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),domain,brain cells & molecules,True,True
+Cells,V2_pyramidal_L3_max_spine_density [LYinj] (spines/10um),cell_type,pyramidal_L3,True,True
+Cells,V2_pyramidal_L3_max_spine_density [LYinj] (spines/10um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,V2_pyramidal_L3_max_spine_density [LYinj] (spines/10um),measure_class,cellular_morphology,True,True
+Cells,V2_pyramidal_L3_max_spine_density [LYinj] (spines/10um),measure_class,max_spine_density,True,True
+Units,V2_pyramidal_L3_max_spine_density [LYinj] (spines/10um),unit,spines/10um,True,True
+(key),V2_pyramidal_L3_max_spine_density [LYinj] (spines/10um),measure_class,cellular_morphology,True,True
+(key),V2_pyramidal_L3_max_spine_density [LYinj] (spines/10um),domain,brain cells & molecules,True,True
+Cells,V2_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),cell_type,pyramidal_L3,True,True
+Cells,V2_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,V2_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),measure_class,cellular_morphology,True,True
+Cells,V2_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),measure_class,peak_branching_complexity,True,True
+Units,V2_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),unit,intersections,True,True
+(key),V2_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),measure_class,cellular_morphology,True,True
+(key),V2_pyramidal_L3_peak_branching_complexity [LYinj] (intersections),domain,brain cells & molecules,True,True
+Cells,temporal_pyramidal_L3_spine_count [LYinj] (count),cell_type,pyramidal_L3,True,True
+Cells,temporal_pyramidal_L3_spine_count [LYinj] (count),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,temporal_pyramidal_L3_spine_count [LYinj] (count),measure_class,cellular_morphology,True,True
+Cells,temporal_pyramidal_L3_spine_count [LYinj] (count),measure_class,spine_count,True,True
+Units,temporal_pyramidal_L3_spine_count [LYinj] (count),unit,count,True,True
+(key),temporal_pyramidal_L3_spine_count [LYinj] (count),measure_class,cellular_morphology,True,True
+(key),temporal_pyramidal_L3_spine_count [LYinj] (count),domain,brain cells & molecules,True,True
+Behaviour,Audible_freq_high_60dB_underwater.kHz,trait,Audible_freq_high_60dB_underwater,True,True
+Units,Audible_freq_high_60dB_underwater.kHz,unit,kHz,True,True
+(key),Audible_freq_high_60dB_underwater.kHz,measure_class,sensory performance,True,True
+(key),Audible_freq_high_60dB_underwater.kHz,domain,sensory,True,True
+(key),Journal_search_article_count (articles),measure_class,research effort,True,False
+(key),Zoological_record_article_count (articles),measure_class,research effort,True,False
+Anatomy,FrontalCortex_LayerIII_Thickness_abs_newborn (um),structure,Frontal cortex,True,True
+Anatomy,FrontalCortex_LayerII_Thickness_abs_newborn (um),structure,Frontal cortex,True,True
+Anatomy,FrontalCortex_LayerI_Thickness_abs_newborn (um),structure,Frontal cortex,True,True
+Anatomy,FrontalCortex_LayerVI_Thickness_abs_newborn (um),structure,Frontal cortex,True,True
+Anatomy,FrontalCortex_LayerV_Thickness_abs_newborn (um),structure,Frontal cortex,True,True
+Anatomy,FrontalCortex_Layertotal_cortex_Thickness_abs_newborn (um),structure,Frontal cortex,True,True
+Anatomy,GLI_area4_M1_layerII (%),structure,M1,True,True
+Anatomy,GLI_area4_M1_layerIII (%),structure,M1,True,True
+Anatomy,GLI_area4_M1_layerV (%),structure,M1,True,True
+Anatomy,GLI_area4_M1_layerVI (%),structure,M1,True,True
+Anatomy,M1_LayerIII_Thickness_abs_newborn (um),structure,M1,True,True
+Anatomy,M1_LayerII_Thickness_abs_newborn (um),structure,M1,True,True
+Anatomy,M1_LayerI_Thickness_abs_newborn (um),structure,M1,True,True
+Anatomy,M1_LayerVI_Thickness_abs_newborn (um),structure,M1,True,True
+Anatomy,M1_LayerV_Thickness_abs_newborn (um),structure,M1,True,True
+Anatomy,M1_Layertotal_cortex_Thickness_abs_newborn (um),structure,M1,True,True
+Anatomy,OccipitalCortex_LayerIII_Thickness_abs_newborn (um),structure,Occipital cortex,True,True
+Anatomy,OccipitalCortex_LayerII_Thickness_abs_newborn (um),structure,Occipital cortex,True,True
+Anatomy,OccipitalCortex_LayerIV_Thickness_abs_newborn (um),structure,Occipital cortex,True,True
+Anatomy,OccipitalCortex_LayerI_Thickness_abs_newborn (um),structure,Occipital cortex,True,True
+Anatomy,OccipitalCortex_LayerVI_Thickness_abs_newborn (um),structure,Occipital cortex,True,True
+Anatomy,OccipitalCortex_LayerV_Thickness_abs_newborn (um),structure,Occipital cortex,True,True
+Anatomy,OccipitalCortex_Layertotal_cortex_Thickness_abs_newborn (um),structure,Occipital cortex,True,True
+Anatomy,PFC_LayerIII_Thickness_abs (um),structure,Prefrontal_cortex,True,True
+Anatomy,PFC_LayerII_Thickness_abs (um),structure,Prefrontal_cortex,True,True
+Anatomy,PFC_LayerIV_Thickness_abs (um),structure,Prefrontal_cortex,True,True
+Anatomy,PFC_LayerI_Thickness_abs (um),structure,Prefrontal_cortex,True,True
+Anatomy,PFC_LayerVI_Thickness_abs (um),structure,Prefrontal_cortex,True,True
+Anatomy,PFC_LayerV_Thickness_abs (um),structure,Prefrontal_cortex,True,True
+Anatomy,PFC_Layertotal_cortex_Thickness_abs (um),structure,Prefrontal_cortex,True,True
+Anatomy,V1_LayerIII_Thickness_abs (um),structure,V1,True,True
+Anatomy,V1_LayerIII_Thickness_abs_newborn (um),structure,V1,True,True
+Anatomy,V1_LayerII_Thickness_abs (um),structure,V1,True,True
+Anatomy,V1_LayerII_Thickness_abs_newborn (um),structure,V1,True,True
+Anatomy,V1_LayerIV_Thickness_abs (um),structure,V1,True,True
+Anatomy,V1_LayerIV_Thickness_abs_newborn (um),structure,V1,True,True
+Anatomy,V1_LayerI_Thickness_abs (um),structure,V1,True,True
+Anatomy,V1_LayerI_Thickness_abs_newborn (um),structure,V1,True,True
+Anatomy,V1_LayerVI_Thickness_abs (um),structure,V1,True,True
+Anatomy,V1_LayerVI_Thickness_abs_newborn (um),structure,V1,True,True
+Anatomy,V1_LayerV_Thickness_abs (um),structure,V1,True,True
+Anatomy,V1_LayerV_Thickness_abs_newborn (um),structure,V1,True,True
+Anatomy,V1_Layertotal_cortex_Thickness_abs (um),structure,V1,True,True
+Anatomy,V1_Layertotal_cortex_Thickness_abs_newborn (um),structure,V1,True,True

@@ -25,6 +25,16 @@ A paper does not need a new team folder merely because it has a new author. Duri
 
 `anatomy_crosswalk.csv` links concepts across data domains; `structure_boundary_basis.csv` records source-specific boundaries. `variable_definitions.csv` separates structure, measure, unit, and definition where available. `source_relationships.csv` records reprints, extensions, supersession, and independent remeasurements. These are the layers to use when comparing compiled values across publications. Draft or unreviewed links should not be treated as pooling instructions.
 
+## Vocabulary links (added 2026-12-08, step 31)
+
+- **`vocabulary/`** — links from this database's own terms (canonical structures, traits, cell types,
+  units, measure classes, ...) to published vocabularies (Uberon, CL, PATO, UO, ...), each with its
+  `relation` (`exact`, `close`, `narrow`, `broad`, `related`, `none`), `confidence` and reason; see
+  `vocabulary/README.md`. The best accepted link per kind is carried into the one table
+  (`structure_id`, `trait_id`, `cell_type_id`, `unit_id`, `measure_class_id`, `vocabulary_relation`;
+  `__compiled/README.md`) and all of them are listed per label in `__compiled/label_vocabulary.csv`.
+  An id is a pointer to a published term, not a decision that two labels are one trait.
+
 ## Wild/domestic pooling keys (added 2026-10-20, read-time only)
 
 - **`species_pooling.csv`** — wild/domestic label pairs (`Sus scrofa` / `Sus scrofa domesticus`,

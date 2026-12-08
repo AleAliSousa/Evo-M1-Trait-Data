@@ -22,14 +22,15 @@ the one exception; see its README).
 | `subspecies_register.csv` | Written by every build: each subspecies filed under a species, with counts, and the three-word labels that are not filed. |
 | `species_names.csv` | Written by every build: every name that is served under another name (the hand-kept aliases, NCBI's homotypic synonyms, the answers of MDD, PBDB, GBIF and ITIS for names NCBI does not have, and spellings of one name), with the name it is served as and why (`basis`). Both apps read it to match their own keys, the tree and the cohorts to the table. |
 | `species_name_register.csv` | Written by every build: every name the table received that NCBI does not list as current, with what was done and why (joined; not joined, and why; not in NCBI). |
-| `compiled_long.csv.gz` | The output: one row per species × variable × dataset value. Gzip, because the plain CSV is 55.7 MB (3.9 MB zipped on 2026-11-23). UTF-8, LF line ends. |
+| `label_vocabulary.csv` | Written by every build (step 31): one row per variable label, listing every accepted link of its terms to a published vocabulary (`_keys/vocabulary/vocabulary_links.csv`) with `relation` and `confidence`. The table carries only the single best link per kind (see *Columns*); this file carries all of them. |
+| `compiled_long.csv.gz` | The output: one row per species × variable × dataset value. Gzip, because the plain CSV is 57.9 MB (4.3 MB zipped on 8 December 2026, before the vocabulary columns; the build prints the current sizes). UTF-8, LF line ends. |
 
 ## Columns
 
 The 14 columns the app's `compiled` table has, in its order: `Species`, `Dataset`, `Variable`,
 `Value`, `Value_num`, `Source`, `Items`, `Source_details`, `Teams`, `N_sources`, `Variable_raw`,
-`Unit`, `Unit_raw`, `population_verdict`. Then two category columns, one name column and one
-note column:
+`Unit`, `Unit_raw`, `population_verdict`. Then two category columns, one name column, one
+note column and six vocabulary columns (step 31):
 
 - `domain` and `measure_class`: the two tiers of the app's variable picker, from
   `_keys/variable_definitions.csv`. A label with no row there is `Unclassified`; a blank class is
@@ -45,10 +46,23 @@ note column:
   `mean of sources, one of them 2 x one hemisphere (doubled by that source)`, or
   `one hemisphere (as measured)` for the label with a one-side suffix. Filled from each merge's flags
   file as listed in `_keys/hemisphere_basis.csv`; rule in `_keys/README_hemisphere_basis.md`.
+- `structure_id`, `trait_id`, `cell_type_id`, `unit_id`, `measure_class_id` (the ontology term id, for
+  example `UBERON:0001234`, taken from OLS) and `vocabulary_relation`. They come from
+  `_keys/vocabulary/vocabulary_links.csv` through the label's terms (`vocabulary_term_labels.csv`):
+  each id column holds the single best accepted link of that kind for the row's label, chosen by
+  relation (`exact` > `close` > `narrow` > `broad` > `related`), then confidence (`high` > `medium` >
+  `low`), then file order. A label whose term has no row, a `none` link and the rejected link give
+  an empty id. `vocabulary_relation` gives the relation of each id present, as `kind:relation`
+  pairs joined by `;` (for example `structure:exact;unit:close`), so a user can keep the `exact`
+  and `close` links only. The ids are links, not identities: two labels with the same id are not
+  thereby the same trait (`_keys/README.md`). Every accepted link, all kinds and the reason for each,
+  is in `label_vocabulary.csv`. The columns are the last in the file, after `Hemispheres`; apps that
+  name the columns they read are not affected by them.
 
 `Species` is one name per NCBI taxon (owner, 26 November 2026; see *Species names* below).
 `Dataset` names the merge a row came from (28 values). Missing cells are `NA`; text is always
-quoted, so an empty string stays distinct from missing. Rows are ordered by `Species`, then
+quoted, so an empty string stays distinct from missing (the six vocabulary columns are never `NA`:
+a missing id is an empty string, as in `Subspecies` and `Hemispheres`). Rows are ordered by `Species`, then
 `Variable`, in byte order; ties stay in feed order.
 
 ## Input

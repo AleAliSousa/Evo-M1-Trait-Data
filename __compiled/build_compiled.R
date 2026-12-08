@@ -31,7 +31,12 @@
 #         then  domain, measure_class  (from _keys/variable_definitions.csv,
 #         the key behind the app's two-tier variable picker; a label with no
 #         row there gets "Unclassified", a blank class gets "other", as in the
-#         picker).
+#         picker), Subspecies, Hemispheres, and (step 31) the vocabulary columns
+#         structure_id, trait_id, cell_type_id, measure_class_id, unit_id and
+#         vocabulary_relation: for each label the single best accepted link of
+#         _keys/vocabulary/vocabulary_links.csv (rules in __compiled/vocabulary_columns.R).
+#         A sixth output, label_vocabulary.csv, lists every accepted link of every label.
+#         EVOM1_VOCAB_COLUMNS=off builds the 18-column table without them.
 #
 # The loader below was MOVED here from __ShinyApp/app.R, not rewritten: every
 # block marked "moved from app.R" or "copy of app.R" is that file's code,
@@ -571,6 +576,12 @@ message("not a measurement: ", sum(not_meas), " row(s) of ", length(unique(compi
         " label(s) not served")
 compiled <- compiled[!not_meas, , drop = FALSE]
 
+# ---- vocabulary links (step 31) ---------------------------------------------
+# Identifiers of _keys/vocabulary/vocabulary_links.csv, one set per label (__compiled/vocabulary_columns.R).
+source(file.path(repo, "__compiled", "vocabulary_columns.R"), local = TRUE)
+VOC <- if (tolower(Sys.getenv("EVOM1_VOCAB_COLUMNS", "on")) == "off") NULL else
+  vocab_build(repo, unique(compiled$Variable), vardef, extra = strsplit(Sys.getenv("EVOM1_VOCAB_EXTRA", ""), ",")[[1]])
+
 # ---- write ------------------------------------------------------------------
 COLS <- c(Species = "character", Dataset = "character", Variable = "character",
           Value = "character", Value_num = "numeric", Source = "character",
@@ -579,8 +590,14 @@ COLS <- c(Species = "character", Dataset = "character", Variable = "character",
           Unit_raw = "character", population_verdict = "character",
           domain = "character", measure_class = "character", Subspecies = "character",
           Hemispheres = "character")
+if (!is.null(VOC)) for (.cn in c(VOC$stats$idcols, "vocabulary_relation")) COLS[[.cn]] <- "character"
 compiled$Species_feed <- NULL
 compiled <- compiled[c(setdiff(names(compiled), c("Subspecies", "Hemispheres")), "Subspecies", "Hemispheres")]
+if (!is.null(VOC)) {                      # appended after Hemispheres; the 18 columns above are untouched
+  .m <- match(compiled$Variable, VOC$table$label)
+  if (anyNA(.m)) stop("vocabulary columns: label(s) without a row: ", paste(head(unique(compiled$Variable[is.na(.m)]), 3), collapse = "; "), call. = FALSE)
+  for (.cn in c(VOC$stats$idcols, "vocabulary_relation")) compiled[[.cn]] <- VOC$table[[.cn]][.m]
+}
 if (!identical(names(compiled), names(COLS)))
   stop("The loader produced columns [", paste(names(compiled), collapse = ", "),
        "]; expected [", paste(names(COLS), collapse = ", "), "].", call. = FALSE)
@@ -768,6 +785,11 @@ nreg <- data.frame(name = cand, ncbi_class = cls, ncbi_taxid = ifelse(is.na(r1$t
                    datasets = unname(ds_of[cand]), stringsAsFactors = FALSE)
 nreg <- nreg[nzchar(nreg$action), , drop = FALSE]
 write_small(nreg, "species_name_register.csv")
+if (!is.null(VOC)) {
+  write_small(VOC$labelfile, "label_vocabulary.csv")
+  cat(sprintf("label vocabulary: %d rows for %d labels -> %s\n", nrow(VOC$labelfile), length(unique(VOC$labelfile$label)),
+              file.path(out_dir, "label_vocabulary.csv")))
+}
 cat(sprintf("species names: %d served under another name (%d by NCBI, %d by MDD/PBDB/GBIF/ITIS, %d as spellings, %d by alias); register: %d heterotypic, %d not in NCBI, %d probable typing errors, %d other\n",
             sum(cand %in% c(names(ncbi_map), names(alias_map), names(fallback_map), names(spelling_map))), sum(cand %in% names(ncbi_map)), sum(fbk),
             sum(spl & !fbk & !cand %in% names(ncbi_map)),

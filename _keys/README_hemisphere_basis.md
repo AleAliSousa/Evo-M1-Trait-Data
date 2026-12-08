@@ -9,8 +9,10 @@ it the same way unless there is a specific note that it is a different kind of v
 1. The unit of comparison for a paired brain structure or region is **both hemispheres**.
 2. Where a source measured **one hemisphere**, the value is served twice:
    - under the plain label, as **2 x the measured value**, marked as doubled by this project;
-   - under the label with a one-side suffix before the measure code (`_unilateral_`, `_left_`,
-     `_right_`; for example `Neocortex_unilateral_N.n`), **as measured**.
+   - under the label with a one-side token after the structure and before the measure word (`_unilateral_`,
+     `_left_`, `_right_`; for example `Neocortex_unilateral_N.n` or `Facial_left_volume_Dunn2018 (mm3)`), **as
+     measured**. The builder reads the token delimited by underscores anywhere after the label's first segment
+     (a label that only starts with `Left_` or `Right_` is not a one-side label).
 3. Where the source itself published 2 x one hemisphere, the value is served as published, marked as
    doubled by the source, and never doubled again.
 4. **A different kind of value is not doubled**: densities, percentages, ratios, thickness and other
@@ -24,7 +26,7 @@ it the same way unless there is a specific note that it is a different kind of v
 |---|---|
 | Which source columns are one-sided, and who doubled | the merge's laterality register (`laterality_known.csv` format: Reference, Original_Term, side, doubling, required_suffix, note) |
 | Which served values are doubled | the merge's flags file (Species, Variable, flag, detail); flag `estimated_bilateral_from_unilateral` (this project) or `published_bilateral_estimate` (the source) |
-| Which datasets follow the rule | `_keys/hemisphere_basis.csv`: dataset label, flags file, one-side suffixes |
+| Which datasets follow the rule | `_keys/hemisphere_basis.csv`: dataset label, flags file, one-side tokens (column `one_side_suffixes`) |
 | What a user sees | column `Hemispheres` of `__compiled/compiled_long.csv.gz`, filled by `__compiled/build_compiled.R` from the two files above |
 
 Values of `Hemispheres`:
@@ -46,7 +48,13 @@ Values of `Hemispheres`:
 | Cell counts | Under the rule, on the one route since step 29: the register `__compiled/laterality_known.csv` (replaces `__merging_cell_counts_isotropic_fractionator/laterality_known.csv`, its exceptions file and `cell_counts_isotropic_fractionator_flags.csv`): rows `by_source` (the bat neuron numbers and brain masses of Herculano-Houzel et al. 2020; *Chaerephon pumilus*, measured on both sides, a `none` row) and `by_project` (the map's 2 x one hemisphere of the one-hemisphere sources: Seelke et al. 2014, Herculano-Houzel et al. 2013, Young et al. 2013, Collins et al. 2010 and 2016, Jardim-Messeder et al. 2017). |
 | Brain mass | Under the rule, on the one route since step 28: the register `__compiled/laterality_known.csv` (item, value column, trait, printed species, doubling; replaces `__merging_brain_mass/laterality_known.csv`, its exceptions file and `brain_mass_flags.csv`); the flags come from the served data points. Nothing is doubled by this project; it marks what a source doubled. So far one source: the brain masses of the 12 one-hemisphere bats of Herculano-Houzel et al. 2020 (the same values and the same evidence as in the cell-count register; *Chaerephon pumilus*, measured on both sides, is the register's exception row). Other sources have not yet been read for one-hemisphere weights. |
 | Cortical areas & surfaces | Written exception: cortical surface areas are served per one hemisphere (each label's basis in `__compiled/trait_definitions.csv`, column `Hemisphere_basis`; Demirci et al. 2023 print both hemispheres and are halved in `__compiled/item_columns.csv`; data points since step 25). |
-| Every other dataset | Not yet reviewed against the rule. |
+| Additional published datasets | Under the rule, since step 32: the register `__compiled/laterality_known.csv` (9 row(s) for this dataset). Step 32 (8 December 2026): 8 labels doubled by this project (Dunn et al. 2018 brainstem nuclei, Barger et al. 2012 amygdala neuron numbers), 1 marked as doubled by the source (Herculano-Houzel et al. 2016, M1 neurons), 6 labels undetermined (undetermined_review_list.csv), the other 18 reviewed: both hemispheres or whole as published. 6 label(s) undetermined (see undetermined_review_list.csv). |
+| Cell type, size & morphology | Reviewed: no one-hemisphere source (step 32). Step 32: Hakeem et al. 2009 FI neuron count (both hemispheres printed separately, served as their mean: owner decision pending) and Falcone et al. 2019 (per cell, rule 4). |
+| Cerebral surface & folding (MRI) | Reviewed: no one-hemisphere source (step 32). Step 32: Heuer et al. 2019, whole cerebrum. |
+| Claustrum & cerebellar anatomy | Reviewed: no one-hemisphere source (step 32). Step 32: three cerebellar volumes of both sides (Smaers et al. 2011, 2018); the left and right PCH volumes of Smaers et al. 2013 are separate one-side labels (owner decision pending on a derived both-sides label). |
+| Combined brain size | whole brain by definition (step 32). Whole brain by definition; data points not reviewed. |
+| Endocranial volume | whole brain by definition (step 32). Skull cavity (whole brain) by definition; data points not reviewed. |
+| Every dataset not listed above | Not yet reviewed against the rule. |
 
 A doubled value carries its mark in every dataset that serves it: when one publication feeds two
 merges (the bat brain masses reach the table through Brain mass and through Cell counts), each

@@ -725,7 +725,8 @@ dp_species_values <- function(p) {
 ## estimate from one side (value_col an expression, 2 x the printed one-side value; the merges'
 ## estimated_bilateral_from_unilateral: IF merge sec 3.5, volumes merge step 7); a derived trait marks its own
 ## doubling (derived_traits.csv: member doubling by_project, or rule sum with one_side double). Values measured on
-## one side are served as printed under a label with a one-side suffix (_left_, _right_, _unilateral_), marked by
+## one side are served as printed under a label with a one-side token (_left_, _right_, _unilateral_, after the
+## structure and before the measure word, step 32), marked by
 ## the builder from the dataset's one_side_suffixes (_keys/hemisphere_basis.csv), as for a merge.
 DP_DOUBLING <- c("by_source", "none", "by_project")
 DP_LATERALITY <- "__compiled/laterality_known.csv"

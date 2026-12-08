@@ -44,7 +44,8 @@ note column and six vocabulary columns (step 31):
 - `Hemispheres`: empty, or how the value relates to the hemispheres measured:
   `2 x one hemisphere (doubled by this project)`, `2 x one hemisphere (doubled by the source)`,
   `mean of sources, one of them 2 x one hemisphere (doubled by that source)`, or
-  `one hemisphere (as measured)` for the label with a one-side suffix. Filled from each merge's flags
+  `one hemisphere (as measured)` for the label with a one-side token (`_unilateral_`, `_left_`, `_right_`
+  after the structure and before the measure word). Filled from each merge's flags
   file as listed in `_keys/hemisphere_basis.csv`; rule in `_keys/README_hemisphere_basis.md`.
 - `structure_id`, `trait_id`, `cell_type_id`, `unit_id`, `measure_class_id` (the ontology term id, for
   example `UBERON:0001234`, taken from OLS) and `vocabulary_relation`. They come from

@@ -339,7 +339,11 @@ subspecies_key <- rbind(subspecies_key, subspecies_default)
 # Hemispheres (_keys/hemisphere_basis.csv; owner rule of 2026-11-23): where one
 # hemisphere was measured, the plain label serves the both-hemisphere value
 # (2 x the measured one) and says so in the Hemispheres column; the measured
-# value is served under the label with a one-side suffix. Each dataset named in
+# value is served under the label with a one-side token (step 32: _unilateral_,
+# _left_ or _right_, delimited by underscores, anywhere after the label's first
+# segment and before the measure word: Neocortex_unilateral_N.n,
+# Facial_left_volume_Dunn2018 (mm3); a label that only starts with Left_ or
+# Right_ is not one). Each dataset named in
 # the key has a flags file written by its merge (Species, Variable, flag,
 # detail); the two flags below are the ones that mark a doubled value.
 hemi_key <- read_csv_gh("_keys/hemisphere_basis.csv", file.path(data_dir, "hemisphere_basis.csv"))
@@ -360,7 +364,7 @@ hemisphere_basis <- function(out) {
     ds <- hemi_key$dataset[i]; rows <- out$Dataset == ds
     if (!any(rows)) stop("_keys/hemisphere_basis.csv row ", i, ": no dataset is labelled '", ds, "'.", call. = FALSE)
     suf <- trimws(strsplit(hemi_key$one_side_suffixes[i], ";", fixed = TRUE)[[1]]); suf <- suf[nzchar(suf)]
-    one <- if (length(suf)) rows & grepl(paste0("_(", paste(suf, collapse = "|"), ")_[^_]+$"), out$Variable_raw) else rep(FALSE, nrow(out))
+    one <- if (length(suf)) rows & grepl(paste0("^[^_]+_(.*_)?(", paste(suf, collapse = "|"), ")_[^_]"), out$Variable_raw) else rep(FALSE, nrow(out))
     res[one] <- HEMI_ONE
     # a route dataset (step 28): the key names the route's register; the flags come from the served data points
     if (identical(hemi_key$flags_file[i], DP_LATERALITY) && !file.exists(file.path(repo, DP_LATERALITY)))

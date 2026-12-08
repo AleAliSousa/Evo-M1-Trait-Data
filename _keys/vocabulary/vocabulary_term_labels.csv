@@ -6867,13 +6867,48 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),relative_size (index),domain,body size & morphology,True,True
 (key),Canine_dimorphism_Kamilar2013 (ratio),domain,body size & morphology,True,True
 (key),Amygdala_accessory_basal_neuron_number (count),domain,brain cells & molecules,True,True
+Cells,Amygdala_accessory_basal_unilateral_neuron_number (count),cell_type,neurons,True,True
+Cells,Amygdala_accessory_basal_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
+Cells,Amygdala_accessory_basal_unilateral_neuron_number (count),measure_class,neuron_number,True,True
+Anatomy,Amygdala_accessory_basal_unilateral_neuron_number (count),structure,Amygdala,True,True
+Units,Amygdala_accessory_basal_unilateral_neuron_number (count),unit,count,True,True
+(key),Amygdala_accessory_basal_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
+(key),Amygdala_accessory_basal_unilateral_neuron_number (count),domain,brain cells & molecules,True,True
 (key),Amygdala_basal_neuron_number (count),domain,brain cells & molecules,True,True
+Cells,Amygdala_basal_unilateral_neuron_number (count),cell_type,neurons,True,True
+Cells,Amygdala_basal_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
+Cells,Amygdala_basal_unilateral_neuron_number (count),measure_class,neuron_number,True,True
+Anatomy,Amygdala_basal_unilateral_neuron_number (count),structure,Amygdala,True,True
+Units,Amygdala_basal_unilateral_neuron_number (count),unit,count,True,True
+(key),Amygdala_basal_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
+(key),Amygdala_basal_unilateral_neuron_number (count),domain,brain cells & molecules,True,True
 (key),Amygdala_C.n,domain,brain cells & molecules,True,True
 (key),Amygdala_central_neuron_number (count),domain,brain cells & molecules,True,True
+Cells,Amygdala_central_unilateral_neuron_number (count),cell_type,neurons,True,True
+Cells,Amygdala_central_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
+Cells,Amygdala_central_unilateral_neuron_number (count),measure_class,neuron_number,True,True
+Anatomy,Amygdala_central_unilateral_neuron_number (count),structure,Amygdala,True,True
+Units,Amygdala_central_unilateral_neuron_number (count),unit,count,True,True
+(key),Amygdala_central_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
+(key),Amygdala_central_unilateral_neuron_number (count),domain,brain cells & molecules,True,True
 (key),Amygdala_lateral_neuron_number (count),domain,brain cells & molecules,True,True
+Cells,Amygdala_lateral_unilateral_neuron_number (count),cell_type,neurons,True,True
+Cells,Amygdala_lateral_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
+Cells,Amygdala_lateral_unilateral_neuron_number (count),measure_class,neuron_number,True,True
+Anatomy,Amygdala_lateral_unilateral_neuron_number (count),structure,Amygdala,True,True
+Units,Amygdala_lateral_unilateral_neuron_number (count),unit,count,True,True
+(key),Amygdala_lateral_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
+(key),Amygdala_lateral_unilateral_neuron_number (count),domain,brain cells & molecules,True,True
 (key),Amygdala_N.n,domain,brain cells & molecules,True,True
 (key),Amygdala_N.p.mg,domain,brain cells & molecules,True,True
 (key),Amygdala_neuron_number (count),domain,brain cells & molecules,True,True
+Cells,Amygdala_unilateral_neuron_number (count),cell_type,neurons,True,True
+Cells,Amygdala_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
+Cells,Amygdala_unilateral_neuron_number (count),measure_class,neuron_number,True,True
+Anatomy,Amygdala_unilateral_neuron_number (count),structure,Amygdala,True,True
+Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
+(key),Amygdala_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
+(key),Amygdala_unilateral_neuron_number (count),domain,brain cells & molecules,True,True
 (key),Amygdala_O.n,domain,brain cells & molecules,True,True
 (key),Amygdala_O.p.mg,domain,brain cells & molecules,True,True
 (key),Amygdala_O.p.N,domain,brain cells & molecules,True,True
@@ -7729,6 +7764,9 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Epithalamus_Vol.mm3,domain,brain structure & size,True,True
 (key),Facial_motor_nucleus_left_Vol.mm3,domain,brain structure & size,True,True
 (key),Facial_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
+Units,Facial_left_volume_Dunn2018 (mm3),unit,mm3,True,True
+(key),Facial_left_volume_Dunn2018 (mm3),measure_class,structure_volume,True,True
+(key),Facial_left_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
 (key),Fascia_dentata_Vol.mm3,domain,brain structure & size,True,True
 (key),Flocculonodular_lobe_volume_Smaers2011 (mm3),domain,brain structure & size,True,True
 (key),FlocculonodularLobe_Vol.mm3,domain,brain structure & size,True,True
@@ -7757,6 +7795,9 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),HP_HS_fibers_Vol.mm3,domain,brain structure & size,True,True
 (key),Hypoglossal_nucleus_left_Vol.mm3,domain,brain structure & size,True,True
 (key),Hypoglossal_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
+Units,Hypoglossal_left_volume_Dunn2018 (mm3),unit,mm3,True,True
+(key),Hypoglossal_left_volume_Dunn2018 (mm3),measure_class,structure_volume,True,True
+(key),Hypoglossal_left_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
 (key),Hypothalamus_Vol.mm3,domain,brain structure & size,True,True
 (key),Insula_left_Vol.mm3,domain,brain structure & size,True,True
 (key),Insula_right_Vol.mm3,domain,brain structure & size,True,True
@@ -7849,6 +7890,9 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Tractus_opticus_Vol.mm3,domain,brain structure & size,True,True
 (key),Trigeminal_motor_nucleus_left_Vol.mm3,domain,brain structure & size,True,True
 (key),Trigeminal_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
+Units,Trigeminal_left_volume_Dunn2018 (mm3),unit,mm3,True,True
+(key),Trigeminal_left_volume_Dunn2018 (mm3),measure_class,structure_volume,True,True
+(key),Trigeminal_left_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
 (key),Tuberculum_olfactorium_Vol.mm3,domain,brain structure & size,True,True
 (key),Ventral_pons_Vol.mm3,domain,brain structure & size,True,True
 (key),Ventricle_mm^3,domain,brain structure & size,True,True

@@ -1,0 +1,6 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+Ptilocercus lowii	species	AdultBodyMass_g	25-60	25	60	grams		248	Lekagul and McNeely 1977	secondary
+Ptilocercus lowii	species	HeadBodyLen_mm	100-140	100	140	mm		248		secondary
+Ptilocercus lowii	species	TailLen_mm	130-90	NA	NA	mm	as printed (evident misprint; descending range as printed, presumably 130-190)	248		secondary
+Ptilocercus lowii	species	MaxLongevity_yr_mo	2 years and 8 months	2.66666666666667	2.66666666666667	years	captive	249	Lekagul and McNeely 1977	secondary
+Ptilocercus lowii	species	SocialGroupSize	as many as five	2	5	individuals	usually occurs in pairs; maximum in a single nest	249		secondary

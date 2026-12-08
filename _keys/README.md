@@ -25,6 +25,20 @@ A paper does not need a new team folder merely because it has a new author. Duri
 
 `anatomy_crosswalk.csv` links concepts across data domains; `structure_boundary_basis.csv` records source-specific boundaries. `variable_definitions.csv` separates structure, measure, unit, and definition where available. `source_relationships.csv` records reprints, extensions, supersession, and independent remeasurements. These are the layers to use when comparing compiled values across publications. Draft or unreviewed links should not be treated as pooling instructions.
 
+## Label names (step 34)
+
+A label of `variable_domain.csv` names the trait (structure, measure, unit) and never the source (owner, 8 December 2026; the paragraph at the
+top of `__compiled/README.md`). The source-tag convention (`_Dunn2018`, `_Kamilar2013`) belonged to the retired supplementary merge and is
+retired as a naming rule, and with it the `distinct` value of the `label_policy` column of `supplementary_sources.csv` (432 rows `distinct`,
+19 `shared`): no builder, check or app reads that column (searched in the code of the data repository, TraitExplorer and the restricted
+repository on 8 December 2026; the only mention in live code is a comment in `__ShinyApp/app.R`). The rows stay for now: 251 notes of
+`__compiled/item_columns.csv` cite a row of the file by position ("supplementary_sources.csv row N"; 67 of them a row after 202), so
+removing a row would make them point at the wrong row; `build_variable_definitions.R` walks `variable_domain.csv` and uses `Measure`, `Units`,
+`value_col` and `source_publication` of these rows only to find the source definition of a label it lists (a row whose label is not listed
+is inert). Proposed for a later step, not done here: drop the `label_policy` column, and replace the position citations by item and column.
+A source belongs to a label as a report (`__compiled/datapoints.csv.gz`, `source_relationships.csv`), not in its name. Renamed or retired
+labels are listed in `__compiled/label_renames.csv`.
+
 ## Vocabulary links (added 2026-12-08, step 31)
 
 - **`vocabulary/`** — links from this database's own terms (canonical structures, traits, cell types,

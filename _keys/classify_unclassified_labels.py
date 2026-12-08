@@ -78,11 +78,11 @@ def classify(label, dataset, vd_by_label):
                  "cortical_surface_in_fissures__pct_total_surface", measure=label, unit="pct",
                  note="Cortical surface within fissures as % of total surface.")
     # ---- claustrum & cerebellar anatomy (Smaers) ------------------------------------
-    cer = {"Cerebrocerebellum_volume_Smaers2011 (mm3)": ("Cerebrocerebellum", "lateral_cerebellum_volume", "Smaers2011_partition"),
+    cer = {"Cerebrocerebellum_volume (mm3)": ("Cerebrocerebellum", "lateral_cerebellum_volume", "Smaers2011_partition"),
            "Spinocerebellum_volume_Smaers2011 (mm3)": ("Spinocerebellum", "medial_cerebellum_volume", "Smaers2011_partition"),
            "Flocculonodular_lobe_volume_Smaers2011 (mm3)": ("Flocculonodular_lobe", "flocculonodular_lobe_volume", "Smaers2011_partition"),
-           "Left_PCH_volume_Smaers2013 (mm3)": ("PCH_left", "PCH_volume", "Smaers2013"),
-           "Right_PCH_volume_Smaers2013 (mm3)": ("PCH_right", "PCH_volume", "Smaers2013")}
+           "PosteriorCerebellarHemisphere_left_volume (mm3)": ("PCH_left", "PCH_volume", "Smaers2013"),
+           "PosteriorCerebellarHemisphere_right_volume (mm3)": ("PCH_right", "PCH_volume", "Smaers2013")}
     if label in cer:
         st, fam, meth = cer[label]
         return R(BRAIN, "structure_volume", fam, fam + "__" + meth, structure=st, unit="mm3",
@@ -98,22 +98,22 @@ def classify(label, dataset, vd_by_label):
     if label in ("Breeding_season.d (d)", "Estrus_duration.d (d)", "Expected_overlap (proportion)", "Seasonality_r (index)"):
         return R(LIFE, "life_history", note="Reproductive timing (Carnes et al. 2011 Table S1).")
     # ---- play / grooming time budgets ----------------------------------------------
-    m = re.match(r"^Groom_time\.pct_(%s)_Bartlett2003_digitized \(percent\)$" % MONTHS, label)
+    m = re.match(r"^Groom_time\.pct_(%s) \(percent\)$" % MONTHS, label)
     if m:
         return R(BEH, "sociality", "grooming_time_pct_all_activity",
                  "grooming_time_pct_all_activity__digitized_monthly",
                  note="Monthly graph reading (digitized, +/-0.2 pct points); month is a feature of the trait.")
-    m = re.match(r"^Play_time\.pct_(%s)_Bartlett2003_digitized \(percent\)$" % MONTHS, label)
+    m = re.match(r"^Play_time\.pct_(%s) \(percent\)$" % MONTHS, label)
     if m:
         return R(BEH, "play", "play_time_pct_all_activity", "play_time_pct_all_activity__digitized_monthly",
                  note="Monthly graph reading (digitized, +/-0.2 pct points); month is a feature of the trait.")
-    if label == "Play_time_all_activity_Kerney2017 (percent)":
+    if label == "Play_time_all_activity (percent)":
         return R(BEH, "play", "play_time_pct_all_activity", "play_time_pct_all_activity__time_budget",
                  note="Play as a percentage of the whole activity budget.")
-    if re.match(r"^Play_share_of_social_activity_(adult|immature|juvenile)_Bartlett2003 \(percent\)$", label):
+    if re.match(r"^Play_share_of_social_activity_(adult|immature|juvenile) \(percent\)$", label):
         return R(BEH, "play", "play_share_of_social_activity", "play_share_of_social_activity__Bartlett2003",
                  note="Play as a share of social activity; age class is a feature of the trait.")
-    if re.match(r"^(Mother-infant|Social|Solitary)_play_share_of_play_time_infants_Mallavarapu2001 \(percent\)$", label):
+    if re.match(r"^(Mother-infant|Social|Solitary)_play_share_of_play_time_infants \(percent\)$", label):
         return R(BEH, "play", note="Component of infant play time (denominator = play time); the components "
                                    "are different quantities and are not pooled.")
     # ---- mirror tests ---------------------------------------------------------------
@@ -123,10 +123,12 @@ def classify(label, dataset, vd_by_label):
         if m: fam = "%s_%s" % (m.group(1), m.group(2)); cls = "mirror_mark_test"
         m = re.match(r"^Mirror_(Pretest|Test)_(brow|wrist)_.+_(Suarez1981) \(count\)$", label)
         if m: fam = "Mirror_%s_%s_%s" % m.groups(); cls = "mirror_mark_test"
-        m = re.match(r"^(Mirror_.+)_(Covered|Marked|Uncovered)_(count_Xebo_Posada2007) \(count\)$", label)
-        if m: fam = "%s_%s" % (m.group(1), m.group(3)); cls = "mirror_behaviour_counts"
-        m = re.match(r"^(Mirror_.+_Chang20(?:15|17))_(?:control|trained) \(mean count/subject\)$", label)
-        if m: fam = m.group(1); cls = "mirror_behaviour_counts"
+        m = re.match(r"^(Mirror_.+)_(Covered|Marked|Uncovered)_(count) \(count\)$", label)
+        if m: fam = "%s_%s_Xebo_Posada2007" % (m.group(1), m.group(3)); cls = "mirror_behaviour_counts"
+        m = re.match(r"^(Mirror_(?:GR|GU))_(?:control|trained) \(mean count/subject\)$", label)
+        if m: fam = m.group(1) + "_Chang2015"; cls = "mirror_behaviour_counts"
+        m = re.match(r"^(Mirror_(?!GR_|GU_).+)_(?:control|trained) \(mean count/subject\)$", label)
+        if m: fam = m.group(1) + "_Chang2017"; cls = "mirror_behaviour_counts"
         m = re.match(r"^(Mirror_mark_response_Gallup1970)_(?:experimental|naive_controls) \(category\)$", label)
         if m: fam = m.group(1); cls = "mirror_mark_test"
         if fam:

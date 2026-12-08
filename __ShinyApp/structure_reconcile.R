@@ -593,3 +593,112 @@ sr_reconciled_view <- function(data, meta, series, precedence = series, tol = 0.
                      sprintf("series differ by %.0f%%", out$Spread_pct), "")
   out[order(out$Flag == "", -out$N_series, out$Species), , drop = FALSE]
 }
+
+# ---- Renamed and retired labels (data repository step 34) -----------------------------
+# A label names the trait, never the source (owner, 8 December 2026). A label that was renamed or retired stays
+# findable: __compiled/label_renames.csv (old_label, new_label, step, kind, reason, replaced_by, date) names, for each
+# old label, the label that serves the trait now (kind rename / folded: new_label; kind retired_copy: replaced_by, or
+# 'derived: A + B' when the trait is computed from other labels). Both apps resolve an old name that is typed in a
+# search box or given in the address (?label=OLD; several labels separated by |) and say that it was renamed.
+# These functions are pure (no file or network access); each app reads the register itself. Keep the two copies identical.
+SR_RENAME_COLS <- c("old_label", "new_label", "step", "kind", "reason", "replaced_by", "date")
+
+# The register as a clean data frame (character columns, no NA), or NULL when it is missing or has other columns.
+sr_label_register <- function(reg) {
+  if (is.null(reg) || !is.data.frame(reg) || !nrow(reg) || !all(SR_RENAME_COLS %in% names(reg))) return(NULL)
+  reg <- reg[SR_RENAME_COLS]
+  for (k in names(reg)) { reg[[k]] <- as.character(reg[[k]]); reg[[k]][is.na(reg[[k]])] <- "" }
+  reg <- reg[nzchar(trimws(reg$old_label)), , drop = FALSE]
+  if (!nrow(reg)) return(NULL)
+  rownames(reg) <- NULL
+  reg
+}
+
+# What each name in x is now. One row per name: input, label (the label that serves the trait now; NA when it is computed
+# from other labels), status (current = not in the register; renamed; retired = a copy of another label; derived = retired,
+# computed from other labels; unresolved = the register points at a label the table does not serve, when `served` is given;
+# a name that `served` lists is always current),
+# kind, step, note (one sentence for the user). A chain old -> newer -> newest is followed to its end. A name is matched
+# exactly, then without regard to case.
+sr_resolve_labels <- function(x, reg, served = NULL) {
+  x <- as.character(x); n <- length(x)
+  out <- data.frame(input = x, label = x, status = rep("current", n), kind = rep("", n), step = rep("", n),
+                    note = rep("", n), stringsAsFactors = FALSE)
+  if (is.null(reg) || !n) return(out)
+  find <- function(v) { j <- match(v, reg$old_label); if (is.na(j)) j <- match(tolower(v), tolower(reg$old_label)); j }
+  for (i in seq_len(n)) {
+    cur <- trimws(x[i]); if (is.na(cur) || !nzchar(cur)) next
+    if (!is.null(served) && cur %in% served) next          # a label the table serves is current, whatever the register says
+    j <- find(cur); if (is.na(j)) next
+    seen <- character(0); first <- reg[j, , drop = FALSE]; derived <- NULL
+    while (!is.na(j) && !(reg$old_label[j] %in% seen) && length(seen) < 10L) {
+      seen <- c(seen, reg$old_label[j])
+      tgt <- if (nzchar(reg$new_label[j])) reg$new_label[j] else reg$replaced_by[j]
+      if (startsWith(tgt, "derived:")) { derived <- sub("^derived:\\s*", "", tgt); cur <- NA_character_; break }
+      cur <- tgt; j <- match(cur, reg$old_label)
+    }
+    old <- first$old_label; stp <- first$step
+    out$kind[i] <- first$kind; out$step[i] <- stp
+    if (!is.null(derived)) {
+      out$label[i] <- NA_character_; out$status[i] <- "derived"
+      out$note[i] <- sprintf("The label '%s' was retired in step %s: its values are computed from other labels (%s).", old, stp, derived)
+    } else {
+      out$label[i] <- cur
+      if (!is.null(served) && !cur %in% served) {
+        out$status[i] <- "unresolved"
+        out$note[i] <- sprintf("The label '%s' was %s in step %s; the register points at '%s', which this table does not serve.",
+                               old, if (first$kind == "retired_copy") "retired" else "renamed", stp, cur)
+      } else if (first$kind == "retired_copy") {
+        out$status[i] <- "retired"
+        out$note[i] <- sprintf("The label '%s' was retired in step %s: it repeated values that '%s' serves.", old, stp, cur)
+      } else {
+        out$status[i] <- "renamed"
+        out$note[i] <- sprintf("The label '%s' was %s '%s' in step %s.", old,
+                               if (first$kind == "folded") "pooled into" else "renamed", cur, stp)
+      }
+    }
+  }
+  out
+}
+
+# A search text with old labels replaced by the labels that serve the trait now. The whole text may be one old label
+# (with or without its unit), or an old label may stand inside a longer text ("Pan troglodytes Body_mass_Galan2019 (g)").
+# Returns list(query = the text to search, notes = one sentence per label replaced or retired). Without a register the
+# text is returned unchanged.
+sr_rewrite_label_query <- function(query, reg, served = NULL) {
+  res <- list(query = query, notes = character(0))
+  if (is.null(reg) || is.null(query) || length(query) != 1L || is.na(query) || !nzchar(trimws(query))) return(res)
+  strip_unit <- function(l) sub("\\s*\\([^()]*\\)\\s*$", "", l)
+  r0 <- sr_resolve_labels(trimws(query), reg, served)
+  if (r0$status != "current") {
+    if (!is.na(r0$label)) res$query <- r0$label
+    res$notes <- r0$note; return(res)
+  }
+  q <- query
+  keys <- reg$old_label; unit_free <- strip_unit(keys)
+  # the label without its unit only where that stem names one old label
+  stem_ok <- nchar(unit_free) >= 8L & !(unit_free %in% unit_free[duplicated(unit_free)]) & !(unit_free %in% keys)
+  cand <- data.frame(key = c(keys, unit_free[stem_ok]), old = c(keys, keys[stem_ok]), stem = c(rep(FALSE, length(keys)), rep(TRUE, sum(stem_ok))),
+                     stringsAsFactors = FALSE)
+  cand <- cand[order(-nchar(cand$key)), , drop = FALSE]
+  for (k in seq_len(nrow(cand))) {
+    pos <- regexpr(tolower(cand$key[k]), tolower(q), fixed = TRUE)
+    if (pos < 1L) next
+    r <- sr_resolve_labels(cand$old[k], reg, served)
+    if (r$status == "current") next
+    res$notes <- c(res$notes, r$note)
+    if (is.na(r$label)) next
+    new <- if (cand$stem[k]) strip_unit(r$label) else r$label
+    q <- paste0(substr(q, 1L, pos - 1L), new, substr(q, pos + attr(pos, "match.length"), nchar(q)))
+  }
+  res$query <- q; res$notes <- unique(res$notes)
+  res
+}
+
+# The labels of ?label=OLD|OLD2 in an address (a query string such as "?label=Body_mass_Galan2019%20(g)"), as a vector.
+sr_labels_from_url <- function(search) {
+  if (is.null(search) || length(search) != 1L || is.na(search) || !nzchar(search)) return(character(0))
+  q <- shiny::parseQueryString(search)
+  v <- q[["label"]]; if (is.null(v) || !nzchar(v)) return(character(0))
+  v <- trimws(strsplit(v, "|", fixed = TRUE)[[1]]); v[nzchar(v)]
+}

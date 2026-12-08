@@ -54,10 +54,10 @@ The export workbook is left untouched in this folder.
 ## In the app (5 Nov 2026)
 
 Mapped in `__merging_supplementary/supplementary_sources.csv` (dataset **Supplementary sources**, domain cellular composition, class `v1_layer4_architecture`, text states with Units `category`):
-- `V1_L4B_CO_band_Preuss1999 (category)`
-- `V1_L4A_NPNF_vertical_elements_Preuss1999 (category)`
-- `V1_L4A_NPNF_bridging_bands_Preuss1999 (category)`
+- `V1_L4B_CO_band (category)`
+- `V1_L4A_NPNF_vertical_elements (category)`
+- `V1_L4A_NPNF_bridging_bands (category)`
 - `V1_L4A_NPNF_mesh_Preuss1999 (category)`
-- `V1_L4A_MAP2_mesh_Preuss1999 (category)`
+- `V1_L4A_MAP2_mesh (category)`
 
 Rows were written by a Python mirror of `supplementary_compiled.R` (R NOT RUN); definitions are in `__merging_supplementary/supplementary_label_definitions.csv`. The deployed app reads GitHub, so the change shows after the R steps and a push.

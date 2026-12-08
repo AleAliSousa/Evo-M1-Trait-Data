@@ -1,5 +1,16 @@
 # `__compiled/` — the one table both apps read
 
+> **Naming convention for labels (owner, 8 December 2026).** A label names the trait, as `structure_measure_unit` (for example
+> `Neocortex_Vol.mm3`, `Social_group_size (count)`), and never the source. A source and a year in a label (`_Dunn2018`,
+> `_Kamilar2013`) was the convention of the retired supplementary merge (`label_policy` `distinct` in
+> `_keys/supplementary_sources.csv`: a source-specific view of a secondary compilation, kept apart from the primary) and is retired
+> as a naming rule. A source is a report of a label (its data points with their source rows, the `Source` and `Items` columns;
+> primary or secondary, cited and counted once), not part of its name. A label that was renamed or retired stays findable:
+> `label_renames.csv` lists each old label with the label that serves the trait now, and both apps resolve an old name through it
+> (section *Old labels* below). `_checks/check_label_names.R` fails for a served label with a source and year tag that is not on
+> `_checks/label_name_allow.csv` (the labels of the step-35 pooling groups, each due in step 35); `_checks/check_label_renames.R`
+> fails for a registered old label that is still served or a target that is not.
+
 `compiled_long.csv.gz` is the single feed from this database to the apps. The Evo-M1 app
 (`__ShinyApp/app.R`) and TraitExplorer take every trait value from it. Neither app reads a
 `__merging_*/..._long.csv` file for trait values any more (TraitExplorer's Region Comparison tab is
@@ -23,7 +34,38 @@ the one exception; see its README).
 | `species_names.csv` | Written by every build: every name that is served under another name (the hand-kept aliases, NCBI's homotypic synonyms, the answers of MDD, PBDB, GBIF and ITIS for names NCBI does not have, and spellings of one name), with the name it is served as and why (`basis`). Both apps read it to match their own keys, the tree and the cohorts to the table. |
 | `species_name_register.csv` | Written by every build: every name the table received that NCBI does not list as current, with what was done and why (joined; not joined, and why; not in NCBI). |
 | `label_vocabulary.csv` | Written by every build (step 31): one row per variable label, listing every accepted link of its terms to a published vocabulary (`_keys/vocabulary/vocabulary_links.csv`) with `relation` and `confidence`. The table carries only the single best link per kind (see *Columns*); this file carries all of them. |
+| `label_renames.csv` | Written by hand (step 34; filled with `make_label_renames.py`; the build never rewrites it): every label that left the table, with the label that serves the trait now (`kind` `rename` or `folded`: `new_label`; `retired_copy`: `replaced_by`, a label or `derived: A + B`), the step, the reason and the date. Both apps and `_checks/check_label_renames.R` read it. |
+| `make_label_renames.py` | Fills `label_renames.csv` from lists (the audit, a step's rename list and copies list). Standard library only; run by hand, never by the build. |
 | `compiled_long.csv.gz` | The output: one row per species × variable × dataset value. Gzip, because the plain CSV is 57.9 MB (4.3 MB zipped on 8 December 2026, before the vocabulary columns; the build prints the current sizes). UTF-8, LF line ends. |
+
+## Old labels (renamed or retired)
+
+A label that left the table is listed in `label_renames.csv` (one row per old label: `old_label`, `new_label`, `step`, `kind`, `reason`,
+`replaced_by`, `date`). `kind` is `rename` (same data, new name), `retired_copy` (the label repeated data that another label serves; the
+report stays a relay of the primary where a citation or the same item links it) or `folded` (pooled into `new_label`). For a retired copy
+`replaced_by` is the label that serves the trait now, or `derived: A + B` when the trait is computed from other labels. A target may itself
+be an old label of a later step: follow the rows to the end. The apps do this (an old name typed in a search box, or an address
+`?label=OLD`, several labels separated by `|`, opens the label that serves the trait now and says that it was renamed). A script that
+filtered on an old name does the same in a few lines:
+
+```r
+ren <- read.csv("__compiled/label_renames.csv", check.names = FALSE, na.strings = character(0))
+now <- function(x) { for (i in 1:10) { j <- match(x, ren$old_label); if (is.na(j)) return(x)
+                      x <- if (nzchar(ren$new_label[j])) ren$new_label[j] else ren$replaced_by[j]
+                      if (startsWith(x, "derived:")) return(NA_character_) }; x }   # NA: computed from other labels
+```
+
+```python
+import csv
+ren = {r['old_label']: r for r in csv.DictReader(open('__compiled/label_renames.csv', encoding='utf-8'))}
+def now(x):
+    for _ in range(10):
+        r = ren.get(x)
+        if r is None: return x
+        x = r['new_label'] or r['replaced_by']
+        if x.startswith('derived:'): return None   # computed from other labels
+    return x
+```
 
 ## Columns
 

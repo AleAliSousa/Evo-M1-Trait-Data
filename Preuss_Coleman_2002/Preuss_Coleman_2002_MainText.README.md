@@ -54,7 +54,7 @@ The export workbook is left untouched in this folder.
 Mapped in `__merging_supplementary/supplementary_sources.csv` (dataset **Supplementary sources**, domain cellular composition, class `v1_layer4_architecture`, text states with Units `category`):
 - `V1_L4A_Cat301_mesh_Preuss2002 (category)`
 - `V1_L4A_CB_pattern_Preuss2002 (category)`
-- `V1_Cat301_densest_layer_Preuss2002 (category)`
-- `V1_L4A_CB_Cat301_complementary_Preuss2002 (category)`
+- `V1_Cat301_densest_layer (category)`
+- `V1_L4A_CB_Cat301_complementary (category)`
 
 Rows were written by a Python mirror of `supplementary_compiled.R` (R NOT RUN); definitions are in `__merging_supplementary/supplementary_label_definitions.csv`. The deployed app reads GitHub, so the change shows after the R steps and a push.

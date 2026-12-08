@@ -115,7 +115,7 @@ DP_FALLBACK <- "cell"   # range midpoints and modes (value types midpoint, mode)
 DP_PARTS    <- TRUE   # a table split into parts (map rows of one item reading several files): source rows are
                        # numbered across the parts, in the order of the paths, so point ids are unique and do not
                        # depend on where the table was cut
-DP_FEATURE_DATASETS <- c("Life history", "Additional published datasets")   # where DP_CHAIN, DP_RELAYGRP, DP_MULTI
+DP_FEATURE_DATASETS <- c("Life history", "Additional published datasets", "Endocranial volume")   # where DP_CHAIN, DP_RELAYGRP, DP_MULTI
                        # and DP_FALLBACK act (NULL: every dataset); Body keeps the step-26 rules (C-12 to C-14)
 DP_VTYPES   <- c("number", "text", "interval", "midpoint", "mode")
 dp_close <- function(a, b) abs(a - b) <= 0.005 * pmax(abs(a), abs(b)) + 1e-12   # same value: within 0.5 %

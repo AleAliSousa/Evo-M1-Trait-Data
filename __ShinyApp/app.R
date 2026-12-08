@@ -857,6 +857,11 @@ label_html <- function(labs) {
 #              different sources, with species-by-species agreement statistics
 source("structure_reconcile.R", local = TRUE)
 source("structure_scatter.R", local = TRUE)
+# Renamed and retired labels (data repository step 34): __compiled/label_renames.csv names, for an old label, the label that
+# serves the trait now. Absent or unreadable: NULL, and the app changes nothing.
+label_register <- sr_label_register(read_gh("__compiled/label_renames.csv", file.path(data_dir, "label_renames.csv"),
+  function(x) read.csv(x, colClasses = "character", check.names = FALSE, na.strings = character(0), encoding = "UTF-8"),
+  required = FALSE))
 sr_first <- compiled[!duplicated(compiled$Variable), c("Variable", "Dataset")]
 sr_meta  <- sr_label_meta(sr_first$Variable, sr_first$Dataset, vardef)
 sr_rows  <- sr_structure_rows(compiled, sr_meta)
@@ -1847,6 +1852,30 @@ server <- function(input, output, session) {
   # server-side choices (fast for large lists)
   updateSelectizeInput(session, "c_variable", choices = var_choices, server = TRUE)
 
+  # ---- Renamed and retired labels (data repository step 34) ----
+  # An old label typed in "Variable contains" (Compare sources) is searched as the label that serves the trait now, and a
+  # note says so. An address ?label=OLD (several: OLD|OLD2) opens Plot & data > Data & sources at that label.
+  observeEvent(input$rc_search, {
+    n <- sr_rewrite_label_query(if (is.null(input$rc_search)) "" else input$rc_search, label_register, present)$notes
+    if (length(n)) showNotification(paste(n, collapse = " "), id = "note_rc_search_label", type = "message", duration = 15)
+    else removeNotification("note_rc_search_label")
+  }, ignoreInit = TRUE)
+  open_old_label_url <- function(search) {
+    labs <- sr_labels_from_url(search); if (!length(labs)) return(invisible(NULL))
+    r <- sr_resolve_labels(labs, label_register, present)
+    for (n in r$note[nzchar(r$note)]) showNotification(n, type = "message", duration = NULL)
+    pick <- unique(r$label[!is.na(r$label) & r$label %in% present])
+    if (!length(pick)) { showNotification("None of the labels in the address is a label of this table.", type = "warning"); return(invisible(character(0))) }
+    session$onFlushed(function() {
+      updateCheckboxInput(session, "c_model_vars", value = FALSE)
+      updateSelectizeInput(session, "c_variable", choices = grouped_choices(present), selected = pick, server = TRUE)
+      nav_select("main_nav", "regression", session = session)
+      nav_select("analysis_tabs", "data", session = session)
+    }, once = TRUE)
+    invisible(pick)
+  }
+  observeEvent(session$clientData$url_search, open_old_label_url(session$clientData$url_search), once = TRUE)
+
   # Measure-class choices cascade from the chosen domain(s).
   observeEvent(input$c_domain, ignoreNULL = FALSE, {
     labs <- present
@@ -2807,7 +2836,8 @@ server <- function(input, output, session) {
       d <- d[startsWith(d$Group, paste0(input$rc_kind, "|")), , drop = FALSE]
     # input$rc_search is NULL until the Reconcile tab's UI has initialised (and in
     # shiny::testServer), and nzchar(NULL) is logical(0) -- an error inside if().
-    q <- tolower(trimws(if (is.null(input$rc_search)) "" else input$rc_search))
+    # an old label typed here is searched as the label that serves the trait now (the note: observeEvent in the server)
+    q <- tolower(trimws(if (is.null(input$rc_search)) "" else sr_rewrite_label_query(input$rc_search, label_register, present)$query))
     if (nzchar(q)) d <- d[grepl(q, tolower(d$Series_A), fixed = TRUE) |
                             grepl(q, tolower(d$Series_B), fixed = TRUE), , drop = FALSE]
     d

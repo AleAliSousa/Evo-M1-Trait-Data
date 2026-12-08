@@ -1,0 +1,47 @@
+# Nowak_1999_Hystrix
+
+Genus HYSTRIX account (Old World Porcupines), Nowak (1999) *Walker's Mammals of the World*, 6th ed., printed pp. 1645–1649 (volume 2). The account lists **three subgenera and eight species** (p. 1645) — Thecurus (*pumila*, *sumatrae*, *crassispinis*), Acanthion (*brachyura*, *javanica*) and Hystrix (*indica*, *cristata*, *africaeaustralis*) — then describes the three subgenera in turn (p. 1646, the subgenus Hystrix paragraph running onto p. 1647), and closes with genus-level ecology and reproduction (p. 1647) and two status discussions (the *cristata*-in-Europe controversy, pp. 1647–1649, and a closing status paragraph, p. 1649). The account ends on p. 1649, where the next genus (Petromus) begins; its final sentence ends "near threatened," as transcribed.
+
+## Files
+
+- `Nowak_1999_Hystrix_snapshot.R` — hand transcription of the account text (HOWTO method 5), held as **eight section blocks** following the account's own paragraph structure (heading; thecurus; acanthion; hystrix_subgenus; ecology; reproduction; status_europe; status), each row stamped with the locator "Nowak 1999, Hystrix account, pp. 1645-1649". Transcribed from the BookReader **page images** only: this scan's text layer is not trusted for names or figures. The filed transcription is `transcriptions/Hystrix_pp1645-1649.md`. The plate captions stand at their printed positions inside the blocks (the Sumatran porcupine caption between the two fragments of the subgenus Hystrix paragraph, split mid-word across pp. 1646–1647; the p. 1648 captions inside the Europe-status block). Page 1646 also carries an Atherurus plate above the Hystrix text; its caption was not part of the filed transcription and does not stand in the snapshot.
+- `Nowak_1999_Hystrix_snapshot.csv` — the frozen snapshot (8 section blocks).
+- `Nowak_1999_Hystrix.R` — reader: pattern-extracts the account's quantitative statements from the snapshot; holds no values of its own.
+- `Nowak_1999_Hystrix.csv` — the built statements table (23 statements: 14 genus-level, 9 species-level).
+- `reference_tables/Nowak_1999_Hystrix_definitions.csv`, `reference_tables/Nowak_1999_Hystrix_species_key_proposed.csv`.
+- Public TSV: `__Public/comparative-data/10.56021%2F9780801857898_Hystrix.tsv` (the item's registry-encoded name; the registry row is prepared in `registry_changes_nowak1999_hystrix.csv` and is applied with the combined Tier-1 Rodentia registration).
+
+## Why this item exists
+
+*Hystrix* is the Old World porcupine genus of Africa and southern Asia (with *cristata* also in Italy and Sicily). The account is one of the Tier-1 (PanTHERIA-cited) Nowak genera, and its structure — measurements given per subgenus rather than per species — makes its scope decisions the point of the item.
+
+## Notes (judgement calls)
+
+- **The measurements are printed per subgenus, and are carried at genus scope — not fanned out to species.** The account states head-body length, tail length and weight for each subgenus as a whole: Thecurus 420-665 mm / 25-190 mm / 3.8-5.4 kg (Grzimek 1975; Van Weers 1978); Acanthion 455-735 mm / 60-115 mm / about 8 kg (Lekagul and McNeely 1977; Medway 1978; Van Weers 1979); subgenus Hystrix 600-930 mm / 80-170 mm / about 10-30 kg (no citation). Each of the nine figures stands at **genus scope** with the subgenus name and its member species named verbatim in the qualifier — the Sus precedent, where the pooled "other seven species" measurements stand at genus scope with the pooling wording preserved. Splitting the pooled figures into per-species rows would fabricate species-level data the account does not give. A table check verifies exactly nine pooled rows, three per subgenus, all genus scope on p. 1646.
+- **The *cristata* mammae are converted from printed pairs to teat counts.** "Female H. cristata have two or three pairs of lateral thoracic mammae (Weir 1974b)" stands under `TeatNumber` as 4–6, with the pairs wording preserved — the Sus precedent. Note the citation stands as "Weir 1974b" here, while the reproduction paragraph cites "Weir (1974)" for the genus cycle and gestation; both forms stand as printed.
+- **The *africaeaustralis* birth weight is converted from grams to kilograms.** "Young H. africaeaustralis weigh a mean 351 grams at birth" stands under `NeonateBodyMass_kg` as 0.351 kg with the gram wording preserved — the Sus / Hypogeomys precedent. The same sentence's suckling period ("suckled for a mean 101 days", Van Aarde 1985, 1987b) stands under `WeaningAge_d`, and the sex-specific maturity ages stand under `SexualMaturityAge_female_mo` (9–16 months, Van Aarde 1985) and `SexualMaturityAge_male_mo` (8–18 months, Van Aarde and Skinner 1986b), the sex-specific forms used by the Isoodon and Macropus items.
+- **The captive longevity records stand as decimal years.** Under `MaxLongevity_yr_mo` (the Muntiacus form): *pumila* 9 years and 6 months = 9.5, and *brachyura* 27 years and 3 months = 27.25 (both Jones 1982). The *brachyura* specimen "apparently holds the longevity record for the order Rodentia", as the qualifier records.
+- **The wild longevity figure is carried, flagged as hedged.** "Some individuals probably survive 12-15 years in the wild" stands at genus scope under `MaxLongevity_yr` as the range 12–15, with the "probably" wording in the qualifier and an explicit note there that it is a hedged survival range, not an individual record. It is carried — rather than skipped as the Sus average longevity (about 10 years) was — because the account states it as the genus's wild life-span span, not as an average; but no one should read it as a measured maximum.
+- **Litters per year is carried.** The vocabulary has `LittersPerYear` (the Sus and Callosciurus items), so "In this last region there is only one litter per year, though two have been reported on occasion elsewhere" stands at genus scope as 1–2: the lower bound is the South African figure (the last region named in the paragraph, of captive females), the upper bound the occasional two elsewhere. The sentence carries no citation of its own, so `nowak_source` is empty.
+- **Provenance.** The subgenus Hystrix measurements, the genus litter size, the litters-per-year sentence and the wild longevity sentence carry no citation. The Thecurus and Acanthion measurements carry the citations named above; the genus cycle and gestation carry Weir (1974); the *africaeaustralis* set carries Van Aarde 1985 / 1987b and Van Aarde and Skinner 1986b; the longevity records carry Jones 1982.
+
+## Figures in print but not extracted
+
+Every figure in the account is either in the built CSV or listed here with its reason (number audit):
+
+- Quills "as long as 350 mm" (subgenus Hystrix paragraph) — a quill length is not a trait variable of the dataset; snapshot only.
+- Elevational range "from sea level to 3,500 meters" (Kingdon 1974b; Medway 1978; Roberts 1977) — a habitat descriptor, not extracted in the Nowak items; snapshot only.
+- Nightly movement "as much as 15 km per night" — no DailyMovement row is taken here: the sentence states an upper-bound foraging excursion in prose, and the figure stands in the snapshot. (Noted for the record: Sus did carry a DailyMovement_km from a radio-tracking statement; this sentence is a general habit note, and the audit records the difference.)
+- The burrow: "18 meters long, terminated in a chamber 1.5 meters below the surface, and had three escape holes" — burrow architecture, not an organismal trait (the Hypogeomys burrow-complex precedent); snapshot only.
+- "Attain full size at about 1 year" (*africaeaustralis*, Van Aarde 1985, 1987b) — a growth descriptor, not extracted; snapshot only. A table check verifies no full-adult-size row stands in the table.
+- Breeding-season spans (year-round at London Zoo; March to December in Indian zoos; July to December in Central Africa; mainly August to March with a January peak in South Africa) — phenology, no trait variable; snapshot only.
+- The *brachyura* decline figure ("declined by at least 20 percent in the past decade", IUCN) and the plate caption's "51-day-old young" — a status percentage and a caption age, not trait statements; snapshot only.
+- The *cristata*-in-Europe controversy (pp. 1647–1649) and the closing status paragraph carry no further figures.
+
+## Table checks
+
+The reader runs eight in-memory table checks (reported via `message()`/`warning()`, never written to a file): the snapshot's eight sections and locator; the nine subgenus-scope pooled rows (three per subgenus, genus scope, p. 1646, subgenus wording in the qualifier); the scope and page counts (genus 14, species 9; pp. 1646: 9, 1647: 14; all secondary); the two `MaxLongevity_yr_mo` rows at 9.5 and 27.25; the TeatNumber conversion (one row, 4–6, pairs wording kept); that every row is fully bounded and every range ordered; the birth-weight conversion (0.351 kg, gram wording kept); and that the not-extracted figures (full size, quill 350 mm, elevation 3,500 m) are absent. All eight pass on the filed build.
+
+## Human visual check
+
+Pending human RA — the snapshot was transcribed by the AI assistant from the page images; no human has yet checked it against the printed pages. The check should in particular confirm the three subgenus measurement sets on p. 1646, the *africaeaustralis* figures and the two longevity records on p. 1647, and the mid-word page break ("espe-" / "cially") with the Sumatran porcupine caption between the fragments.

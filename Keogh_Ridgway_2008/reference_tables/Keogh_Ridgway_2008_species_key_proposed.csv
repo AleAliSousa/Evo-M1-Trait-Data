@@ -1,0 +1,4 @@
+variant_name,accepted_name,source_publication,collection,ncbi_taxid,basis,note
+Orcinus orca,Orcinus orca,Keogh_Ridgway_2008,HerculanoHouzel,,verbatim as printed (Table 1 group header),"Proposed row for _keys/HerculanoHouzel/species_key.csv (the collection of the Ridgway_etal_2019 items; S. H. Ridgway is senior author here). NCBI taxid not asserted here: fill from the NCBI/MDD lookup ladder when the row is adopted."
+Inia geoffrensis,Inia geoffrensis,Keogh_Ridgway_2008,HerculanoHouzel,,verbatim as printed (Table 1 group header),"Proposed row for _keys/HerculanoHouzel/species_key.csv. NCBI taxid not asserted here: fill from the NCBI/MDD lookup ladder when the row is adopted."
+Tursiops truncatus,Tursiops truncatus,Keogh_Ridgway_2008,HerculanoHouzel,,verbatim as printed (Table 1 group header),"Proposed row for _keys/HerculanoHouzel/species_key.csv. NCBI taxid not asserted here: fill from the NCBI/MDD lookup ladder when the row is adopted."

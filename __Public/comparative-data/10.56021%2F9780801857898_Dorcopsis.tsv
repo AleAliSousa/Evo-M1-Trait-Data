@@ -1,0 +1,10 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	HeadBodyLen_mm	340–970	340	970	mm		107		secondary
+	genus	LitterSize	one	1	1	offspring	usually	107	Collins 1973	secondary
+	genus	TailLen_mm	270–550	270	550	mm		107		secondary
+	genus	TeatNumber	four	4	4	teats	females	107		secondary
+Dorcopsis atrata	species	AdultBodyMass_kg	about 3.9–7.5	3.9	7.5	kg	about; adults	107		secondary
+Dorcopsis hageni	species	AdultBodyMass_kg	5.0–6.0	5	6	kg		107	Flannery 1990b	secondary
+Dorcopsis luctuosa	species	AdultBodyMass_kg	3.6–11.6	3.6	11.6	kg		107	Flannery 1990b	secondary
+Dorcopsis muelleri	species	AdultBodyMass_kg	5.0	5	5	kg		107	Flannery 1990b	secondary
+Dorcopsis muelleri	species	MaxLongevity_yr_mo	7 years and 7 months	7.58333333333333	7.58333333333333	years	captive	107	Jones 1982	secondary

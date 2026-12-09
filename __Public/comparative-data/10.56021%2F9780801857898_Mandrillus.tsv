@@ -1,0 +1,17 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	usually about 25 kg in males	25	25	kg	usually about; males; printed in kilograms, carried under the pooled form with the sex here (the sex-specific mass forms in the Nowak vocabulary are gram forms; the Alouatta precedent)	591	Napier and Napier 1985	secondary
+	genus	AdultBodyMass_kg	11.5 kg in females	11.5	11.5	kg	usually about; females; printed in kilograms, carried under the pooled form with the sex here (the Alouatta precedent)	591	Napier and Napier 1985	secondary
+	genus	HeadBodyLen_mm	about 610-764	610	764	mm	about	591	Napier and Napier 1985	secondary
+	genus	TailLen_mm	about 52-76	52	76	mm	about	591	Napier and Napier 1985	secondary
+Mandrillus sphinx	species	AdultBodyMass_kg	up to 54	NA	54	kg	up to; M. sphinx, the heavier of the two species	591		secondary
+Mandrillus sphinx	species	HomeRange_km2	40 and 50 sq km	40	50	sq km	two home ranges estimated at 40 and 50 sq km (a printed value set, carried as one row spanning the set; the Saguinus value-set precedent); study in Gabon	591	Jouventin 1975a	secondary
+Mandrillus sphinx	species	ShoulderHeight_mm	about 508	508	508	mm	about	591		secondary
+	genus	MaxLongevity_yr	46	46	46	years	record longevity for Mandrillus; the sentence names the genus, not a species, so the row stands at genus scope	592	Hill 1970	secondary
+Mandrillus leucophaeus	species	EstrousCycle_d	35	35	35	days	median estrous cycle	592	Hadidian and Bernstein 1979	secondary
+Mandrillus leucophaeus	species	GestationLen_mo	7.5	7.5	7.5	months		592	Hill 1970	secondary
+Mandrillus leucophaeus	species	SocialGroupSize	14-170	14	170	individuals	troops observed in western Cameroon; Gartlan suggested that the larger groups were temporary aggregations and that social structure in this species is much like that of M. sphinx (the caveat stands here; the printed troop range is carried)	592	Gartlan 1970	secondary
+Mandrillus sphinx	species	EstrousCycle_d	33.5	33.5	33.5	days	median estrous cycle	592	Hadidian and Bernstein 1979	secondary
+Mandrillus sphinx	species	GestationLen_d	168-76	168	176	days	printed in the compressed form '168-76', carried as 168-176 days (the dropped hundreds digit is unambiguous); captive	592	Carman 1979	secondary
+Mandrillus sphinx	species	GestationLen_d	average 176	176	176	days	average gestation period, calculated from observations of a captive group in an enclosure of 5.3 ha. in Gabon; an average, standing as its own row (a distinct study's figure, not the average of the Carman range)	592	Feistner 1992	secondary
+Mandrillus sphinx	species	InterbirthInterval_mo	13-14	13	14	months	for multiparous females	592	Feistner 1992	secondary
+Mandrillus sphinx	species	SexualMaturityAge_yr	about 3.5	3.5	3.5	years	females; about; age of sexual maturity in females; no sex-specific year form exists in the Nowak vocabulary, so the pooled year form carries the row with the sex here (the Colobus precedent)	592	Feistner 1992	secondary

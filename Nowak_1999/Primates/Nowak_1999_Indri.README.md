@@ -1,0 +1,50 @@
+# Nowak_1999_Indri
+
+Genus INDRI account (Indri), Nowak (1999) *Walker's Mammals of the World*, 6th ed., printed pp. 524–525 (volume 1). The account recognises a **single species**, *I. indri*, so **all twelve statements stand at species scope** under *Indri indri* and none at genus scope. The account begins on p. 524, below the Family Indriidae introduction on the same page, and ends on p. 525, where the AVAHI account follows. Its evidence is mostly uncited narrative — only three of the twelve rows carry a citation — and it prints no longevity figure at all.
+
+## Files
+
+- `Nowak_1999_Indri_snapshot.R` — hand transcription of the account text (HOWTO method 5), held as **eight section blocks** following the account's own structure and printed positions (heading; taxonomy — the single-species paragraph; description — the measurements and pelage paragraph; ecology — the habitat paragraph, ending mid-sentence at the page turn; plate_525 — the photo caption, printed beneath the two photographs at the top of p. 525, *before* the paragraph's continuation; ecology_525 — the continuation, from "by humans up to 2 km away" through the group paragraph; reproduction — the litter, interbirth, maturity and Doyle sentences; status — the closing sentences), each row stamped with the locator "Nowak 1999, Indri account, pp. 524-525". The ecology paragraph is one printed paragraph split across the pp. 524–525 page turn with the caption standing between its fragments on the printed page; the fragments stand at their printed positions, so no token is gained or lost (the Arctocebus / Brachyteles split-paragraph precedents), and the p. 525 matter after the continuation is split at sentence boundaries. **Caption placement:** in the filed transcription the caption is written after the account text; in the snapshot it stands at its printed position, at the top of p. 525 before the continuation text. Transcribed from the BookReader **page images** only: this scan's text layer is not trusted for names or figures. The filed transcription is `transcriptions/Indri_pp524-525.md`, and the snapshot is token-identical to it (740 tokens). Running heads are not part of the blocks.
+- `Nowak_1999_Indri_snapshot.csv` — the frozen snapshot (8 section blocks).
+- `Nowak_1999_Indri.R` — reader: pattern-extracts the account's quantitative statements from the snapshot; holds no values of its own.
+- `Nowak_1999_Indri.csv` — the built statements table (12 statements: 12 species-level, 0 genus-level).
+- `reference_tables/Nowak_1999_Indri_definitions.csv`, `reference_tables/Nowak_1999_Indri_species_key_proposed.csv`.
+- Public TSV: `__Public/comparative-data/10.56021%2F9780801857898_Indri.tsv` (the item's registry-encoded name; the registry row is prepared in `registry_changes_nowak1999_indri.csv` and is applied with the combined Tier-2 Primates registration).
+
+## Why this item exists
+
+*Indri* is one of the Tier-2 (Ernest-cited) Nowak genera. Its account is a compact two pages, and its discipline is mostly about provenance: the measurements, teat count, density and ranging areas stand in uncited narrative sentences and are carried uncited — in particular, the density is **not** dressed up with one of the Pollock citations that appear elsewhere in the account — while the three cited figures (Pollock's group size, Doyle's gestation and weaning) keep their citations. The account also prints the book's most conspicuous grammatical slip, the vocalization sentence with its missing relative pronoun, which stands in the snapshot exactly as printed.
+
+## Notes (judgement calls)
+
+- **All twelve rows stand at species scope.** The account recognises a single species, *I. indri*; even its genus-framed statements are carried under that species (the Allenopithecus / Erythrocebus precedent for single-species accounts).
+- **The density stands uncited.** "Population densities have been estimated at 9–16/sq km but are thought to be lower in some areas" cites no one. The Pollock citations in the account attach to the diet sentence (Pollock 1977, 1979), the calls sentences (Pollock 1975, 1977, 1979, 1986) and the group-size sentence (Pollock 1977) — not to the density — and none is borrowed for it; the row's qualifier says so.
+- **The ranging areas stand as one spanning row.** "The ranging areas of two groups were 17.7 ha. and 18.0 ha." prints two group values as separate figures; they are carried as one `HomeRange_ha` row spanning 17.7–18.0, both values verbatim in `value_as_printed`, "ha." full stops and all (the Saguinus value-set precedent).
+- **The group size stands in its spelled-out form** ("two to five", 2–5, Pollock 1977) in `value_as_printed` (the Cheirogaleus spelled-out precedent), with the printed family composition in the qualifier.
+- **The maturity keeps its hedge.** "Adult size, and presumably full reproductive maturity, is attained at seven to nine years" stands under the pooled `SexualMaturityAge_yr` (7–9), the hedge "presumably" and the adult-size basis standing in the qualifier; the sentence is uncited.
+- **The interbirth interval keeps its printed wording** ("two- to three-year", 2–3) in `value_as_printed`, under `InterbirthInterval_yr`; the litter size ("A single young is born to the female") stands in the same uncited sentence.
+- **The weaning stands under `WeaningAge_d`** on Doyle's (1979) printed phrase "the time to weaning as 180 days after the birth", the phrase standing in the qualifier; the figure is printed in days and stands in the day form, unconverted.
+- **No longevity row stands.** The account prints no longevity figure for the species anywhere; a table check enforces that no longevity variable of any form appears in the table.
+- **The vocalization sentence stands as printed.** "The most characteristic vocalization of the indri is a melodious song can be heard by humans up to 2 km away" — no relative pronoun is printed before "can be heard", and none is supplied, in the snapshot or anywhere else.
+
+## Figures in print but not extracted
+
+The number audit — the printed matter that stands in the snapshot only, with its reason:
+
+- The daily movement: "Groups move 300–700 meters in a day" — a day range, not a trait variable among the Nowak item variables; audit only, and a table check enforces that no 300/700 bound stands in the table.
+- The feeding heights ("generally found in trees at heights of 2–40 meters") and the feeding-activity share ("30–60 percent of its activity involves feeding") — vertical positions and an activity budget, not traits; snapshot only.
+- The song figures: each song lasting 40–240 seconds, and the song audible "up to 2 km away" — call properties, not traits; snapshot only. They stand in the grammatically anomalous vocalization sentence, which is itself snapshot-only matter, kept exactly as printed.
+- The carrying milestones: the young "carried ventrally by the mother for a month or more and then rides on her back until about eight months" — infant-carrying stages, not a weaning age (Doyle's time to weaning is the extracted figure); snapshot only.
+- The birth months (May in the southern part of the range; December and onward at one northern site; Thalmann et al. 1993) — seasons, not figures.
+- The elevation ceiling ("coastal and montane rainforest from sea level to about 1,800 meters") — a habitat limit, not a trait; snapshot only, and a table check enforces that no 1,800 value stands.
+- The population estimate: "a total wild population estimated at only 1,000–10,000 individuals" (Mittermeier et al. 1992) — a population size, not a density; snapshot only, and a table check enforces the absence.
+- The former-range matter (subfossil remains to the Itasy Massif and the Ankarana Range) and the status classifications (endangered by the IUCN and the USDI; appendix 1 of the CITES) — snapshot only, and recorded in the species key.
+- The authority years in the taxonomy and citation strings (1796, 1975, 1977, 1979, 1986, 1990, 1992, 1993, 1994 and the like) — citation years, not trait figures.
+
+## Table checks
+
+The reader runs fourteen in-memory table checks (reported via `message()`/`warning()`, never written to a file): the snapshot's eight sections and locator; the scope counts (12 rows, all species-scope under *Indri indri*, none genus-scope, all secondary); the measurements (610–900; 50–64; about 6–10 kg; uncited; p. 524); the teat count (one row, 2 from "two mammae", uncited); the density (9–16 per sq km, uncited narrative, no Pollock citation borrowed); the ranging areas (one row spanning 17.7–18.0 ha., both values verbatim, uncited); the group size (2–5 from "two to five"; Pollock 1977; p. 525); the uncited reproduction set (litter 1; interbirth 2–3 years in its printed words; maturity 7–9 years with "presumably" standing in the qualifier); the Doyle pair (gestation 137; weaning 180 with "time to weaning" standing in the qualifier; Doyle 1979; p. 525); the deliberate absences (no longevity row; no 300–700 movement, song, 1,800 or population value; the species set exactly *Indri indri*); the variable set exactly as expected (12 variables); the bounds (no NA bound anywhere; every range ordered); the pages (6 rows on p. 524, 6 on p. 525); and the sources (Pollock 1977 on one row, Doyle 1979 on two, nine rows uncited).
+
+## Human visual check
+
+Pending human RA — the snapshot was transcribed by the AI assistant from the page images; no human has yet checked it against the printed pages. The check should in particular confirm the measurements sentence (head-body 610–900 mm; tail 50–64 mm; weight about 6–10 kg), the mammae sentence (two), the density sentence (9–16/sq km, uncited) and the ranging areas (17.7 ha. and 18.0 ha.), the group-size sentence (two to five; Pollock 1977), the reproduction sentences (a single young at two- to three-year intervals; maturity at seven to nine years with "presumably"), the Doyle sentence (gestation 137 days; time to weaning 180 days), the vocalization sentence's missing relative pronoun, and the caption's printed position at the top of p. 525.

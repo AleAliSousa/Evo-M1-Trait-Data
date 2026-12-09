@@ -1,0 +1,8 @@
+"species_as_printed","scope","variable","value_as_printed","value_low","value_high","unit","qualifier","source_page","nowak_source","data_role"
+"","genus","AdultBodyMass_kg","usually 4–8",4,8,"kg","usually; in the other species (the ten species other than syndactylus); a pooled set carried at genus scope, not fanned out to the ten species",608,"","secondary"
+"","genus","HeadBodyLen_mm","440–635",440,635,"mm","in the other species (the ten species other than syndactylus); a pooled set carried at genus scope, not fanned out to the ten species",608,"","secondary"
+"","genus","TailLen_mm","no tail",0,0,"mm","there is no tail; in the other species (the ten species other than syndactylus); a pooled set carried at genus scope, not fanned out to the ten species; a true anatomical zero, carried as 0, not a missing value",608,"","secondary"
+"Hylobates syndactylus","species","AdultBodyMass_kg","8–13",8,13,"kg","",608,"","secondary"
+"Hylobates syndactylus","species","HeadBodyLen_mm","750–900",750,900,"mm","",608,"","secondary"
+"Hylobates syndactylus","species","TailLen_mm","no tail",0,0,"mm","there is no tail; a true anatomical zero, carried as 0, not a missing value",608,"","secondary"
+"","genus","SocialGroupSize","three or four",3,4,"individuals","the usual group size observed; a mated adult pair and their offspring; the solitary animals of the same paragraph are subadults between groups and are not a group-size bound",611,"Chivers 1972, 1974, 1977, 1984; Ellefson 1974; Tilson 1981; Whitten 1982","secondary"

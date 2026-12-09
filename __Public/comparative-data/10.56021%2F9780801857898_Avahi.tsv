@@ -1,0 +1,10 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	HeadBodyLen_mm	300–450	300	450	mm		525		secondary
+	genus	AdultBodyMass_kg	about 600–1,200 grams	0.6	1.2	kg	about; printed in grams, carried in kg	526		secondary
+	genus	GestationLen_mo	four to five months	4	5	months	the gestation period is four to five months; spelled-out numbers as printed, carried as 4-5; the sentence carries no citation (the Hayssen, Van Tienhoven, and Van Tienhoven 1993 citation in the next sentence attaches to the birth season)	526		secondary
+	genus	HomeRange_ha	up to 4 ha	NA	4	ha	home range sizes of up to 4 ha; one-sided as printed (no lower bound stated)	526	Harcourt and Thornback 1990	secondary
+	genus	LitterSize	normally a single young per birth	1	1	young	normally	526		secondary
+	genus	PopulationDensity_n_per_km2	72–100/sq km	72	100	n/km2	estimated	526	Harcourt and Thornback 1990	secondary
+	genus	SocialGroupSize	up to five individuals	NA	5	individuals	groups consist of up to five individuals; one-sided as printed. The sentence's citations (Klopfer and Boskoff 1979; Pollock 1979) attach to the composition suggestion that follows the figure, not to the figure itself, so the row is uncited; the monogamy conclusion of the same paragraph (Harcourt 1991, usually found in male-female pairs) is context, not a separate row	526		secondary
+	genus	TailLen_mm	about 325–400	325	400	mm	about	526		secondary
+Avahi laniger	species	HomeRange_ha	1–2 ha	1	2	ha	the subspecies A. l. laniger, as printed: '10 groups of A. l. laniger occupied nonoverlapping home ranges of 1-2 ha'; carried at species scope under laniger, the subspecies attribution standing here	526	Ganzhorn, Abraham, and Razanahoera-Rakotomalala 1985	secondary

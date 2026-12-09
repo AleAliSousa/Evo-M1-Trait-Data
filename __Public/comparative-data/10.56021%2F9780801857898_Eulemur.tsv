@@ -1,0 +1,46 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	about 2-3	2	3	kg	about; in the other four species (all except E. fulvus); a pooled set, carried at genus scope	518	Tattersall 1982	secondary
+	genus	HeadBodyLen_mm	300-450	300	450	mm	in the other four species (all except E. fulvus, whose measurements stand separately); a pooled set for the four species, carried at genus scope, not a value for any one species	518	Tattersall 1982	secondary
+	genus	TailLen_mm	400-640	400	640	mm	in the other four species (all except E. fulvus); a pooled set, carried at genus scope	518	Tattersall 1982	secondary
+	genus	TeatNumber	one or two pairs	2	4	teats	females have one or two pairs of mammae, though only the anterior pair are functional; carried as the count of teats in one to two pairs; the sentence carries no citation of its own	518		secondary
+Eulemur fulvus	species	AdultBodyMass_kg	2.1-4.2	2.1	4.2	kg		518	Tattersall 1982	secondary
+Eulemur fulvus	species	HeadBodyLen_mm	380-500	380	500	mm		518	Tattersall 1982	secondary
+Eulemur fulvus	species	TailLen_mm	465-600	465	600	mm		518	Tattersall 1982	secondary
+Eulemur coronatus	species	PopulationDensity_n_per_km2	50-500/sq km	50	500	individuals per sq km		519	Harcourt and Thornback 1990; Mittermeier et al. 1994	secondary
+Eulemur fulvus	species	HomeRange_ha	about 25 ha.	25	25	ha	about; each troop occupying; southwestern Madagascar	519	Sussman 1975, 1977	secondary
+Eulemur fulvus	species	HomeRange_ha	7 ha.	7	7	ha	a group of 12 utilized an area of; northwestern Madagascar	519	Harrington 1975	secondary
+Eulemur fulvus	species	HomeRange_ha	as large as 14 ha.	NA	14	ha	other studies have indicated home ranges as large as; upper bound only as printed	519	Mittermeier et al. 1994	secondary
+Eulemur fulvus	species	PopulationDensity_n_per_km2	30/sq km	30	30	individuals per sq km	estimated, based on home range estimates	519	Mittermeier et al. 1994	secondary
+Eulemur fulvus	species	PopulationDensity_n_per_km2	50-500/sq km	50	500	individuals per sq km	have been reported in Madagascar	519	Tattersall 1977a, 1982	secondary
+Eulemur fulvus	species	PopulationDensity_n_per_km2	900-1,000/sq km	900	1000	individuals per sq km	on Mayotte	519	Tattersall 1977a, 1982	secondary
+Eulemur fulvus	species	SocialGroupSize	averaging 13.4	13.4	13.4	individuals	troops averaging 13.4 animals; a printed average with no range, carried as a point row at the average; southwestern Madagascar	519	Sussman 1975, 1977	secondary
+Eulemur fulvus	species	SocialGroupSize	9.4 (4-17)	4	17	individuals	18 groups contained an average of 9.4 individuals; the range in parentheses as printed; southwestern Madagascar	519	Harrington 1975; Sussman 1975, 1977	secondary
+Eulemur macaco	species	HomeRange_ha	3.5-7.0 ha.	3.5	7	ha	groups of 5-14 occupied ranges of	519	Colquhoun 1993	secondary
+Eulemur macaco	species	PopulationDensity_n_per_km2	200/sq km	200	200	individuals per sq km	estimated, based on home range estimates	519	Mittermeier et al. 1994	secondary
+Eulemur macaco	species	PopulationDensity_n_per_km2	58-200/sq km	58	200	individuals per sq km		519	Colquhoun 1993; Tattersall 1982	secondary
+Eulemur macaco	species	SocialGroupSize	5-14	5	14	individuals	the groups whose ranges of 3.5-7.0 ha. stand in the home-range row from the same sentence	519	Colquhoun 1993	secondary
+Eulemur mongoz	species	PopulationDensity_n_per_km2	100/sq km	100	100	individuals per sq km	estimated, based on home range estimates	519	Mittermeier et al. 1994	secondary
+Eulemur mongoz	species	PopulationDensity_n_per_km2	350/sq km	350	350	individuals per sq km		519	Wolfheim 1983	secondary
+Eulemur rubriventer	species	PopulationDensity_n_per_km2	50/sq km	50	50	individuals per sq km	estimated, based on home range estimates; the account adds that actual densities in E. rubriventer would be higher	519	Mittermeier et al. 1994	secondary
+	genus	EstrousCycle_d	about 1 month	30	30	days	about; printed as about 1 month and carried as 30 days under EstrousCycle_d (the vocabulary has no month form of the estrous-cycle variable); the 30 days are a documented conversion, not a printed figure	520	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+	genus	GestationLen_mo	about 4.5	4.5	4.5	months	about; all species of Eulemur throughout Madagascar	520	Petter 1965; Pollock 1979	secondary
+	genus	LitterSize	a single young	1	1	offspring	usually; though twins are not rare; the sentence carries no citation of its own	520		secondary
+	genus	NeonateBodyMass_kg	60-70 grams	0.06	0.07	kg	printed in grams, carried in kg	520	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Eulemur coronatus	species	GestationLen_d	125 days	125	125	days	printed as L. coronatus	520	Harcourt and Thornback 1990	secondary
+Eulemur coronatus	species	LitterSize	1-2	1	2	offspring	twins appear to be as common as singletons; printed as L. coronatus	520	Harcourt and Thornback 1990	secondary
+Eulemur coronatus	species	SexualMaturityAge_mo	20 months	20	20	months	both males and females reach sexual maturity at; printed as L. coronatus; the pooled month form carries both sexes in this one row	520	Harcourt and Thornback 1990	secondary
+Eulemur coronatus	species	SocialGroupSize	2-10	2	10	individuals	generally occur in groups of, including several adults of both sexes; stated jointly for L. coronatus and L. rubriventer and carried under each (the Muntiacus joint-sentence precedent)	520	Harcourt and Thornback 1990	secondary
+Eulemur fulvus	species	GestationLen_d	117 days	117	117	days	listed among the precise gestation periods	520	Doyle 1979	secondary
+Eulemur fulvus	species	MaxLongevity_yr	more than 36	36	NA	years	more than; a specimen lived to; a hedged lower bound only, no upper bound printed; a personal communication, not a published record; the same sentence's 39 years for a captive macaco X fulvus hybrid is not extracted (a hybrid is not a datapoint for either parent species)	520	Marvin L. Jones, pers. comm., 1992	secondary
+Eulemur fulvus	species	SexualMaturityAge_mo	548 days	18	18	months	sexual maturity to be attained at 548 days as printed, converted to 18 months under SexualMaturityAge_mo (the vocabulary's day forms of the maturity variable are sex-specific and the account does not separate the sexes; 548 days = 18 months); stated jointly for E. fulvus and E. macaco and carried under each	520	Doyle 1979	secondary
+Eulemur fulvus	species	SocialGroupSize	9.1 (2-29)	2	29	individuals	group size to average 9.1 individuals; the range in parentheses as printed; Mayotte Island; the groups changed in composition from day to day	520	Tattersall 1977a	secondary
+Eulemur fulvus	species	WeaningAge_d	135 days	135	135	days	weaning to occur at; stated jointly for E. fulvus and E. macaco and carried under each (the Muntiacus joint-sentence precedent)	520	Doyle 1979	secondary
+Eulemur macaco	species	GestationLen_d	127 days	127	127	days	listed among the precise gestation periods	520	Doyle 1979	secondary
+Eulemur macaco	species	SexualMaturityAge_mo	548 days	18	18	months	sexual maturity to be attained at 548 days as printed, converted to 18 months under SexualMaturityAge_mo (the vocabulary's day forms of the maturity variable are sex-specific and the account does not separate the sexes; 548 days = 18 months); stated jointly for E. fulvus and E. macaco and carried under each	520	Doyle 1979	secondary
+Eulemur macaco	species	SocialGroupSize	4-15	4	15	individuals	investigation indicates a group size of	520	Pollock 1979	secondary
+Eulemur macaco	species	WeaningAge_d	135 days	135	135	days	weaning to occur at; stated jointly for E. fulvus and E. macaco and carried under each (the Muntiacus joint-sentence precedent)	520	Doyle 1979	secondary
+Eulemur mongoz	species	GestationLen_d	128 days	128	128	days	listed among the precise gestation periods	520	Doyle 1979	secondary
+Eulemur mongoz	species	SocialGroupSize	a permanently bonded adult pair and not more than 2 young	NA	4	individuals	small family groups comprising a permanently bonded adult pair and not more than 2 young; carried as an upper bound of 4 (the pair plus the maximum young), no lower bound printed	520	Pollock 1979; Tattersall 1978a	secondary
+Eulemur rubriventer	species	GestationLen_d	127 days	127	127	days	listed among the precise gestation periods	520	Doyle 1979	secondary
+Eulemur rubriventer	species	SocialGroupSize	5 or fewer	NA	5	individuals	has been observed in groups of; upper bound only as printed	520	Pollock 1979	secondary
+Eulemur rubriventer	species	SocialGroupSize	2-10	2	10	individuals	generally occur in groups of, including several adults of both sexes; stated jointly for L. coronatus and L. rubriventer and carried under each (the Muntiacus joint-sentence precedent)	520	Harcourt and Thornback 1990	secondary

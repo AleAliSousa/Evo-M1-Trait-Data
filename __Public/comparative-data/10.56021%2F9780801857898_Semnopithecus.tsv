@@ -1,0 +1,24 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+Semnopithecus entellus	species	AdultBodyMass_kg	5.4–23.6	5.4	23.6	kg		600	Brandon-Jones 1984	secondary
+Semnopithecus entellus	species	HeadBodyLen_mm	410–780	410	780	mm		600	Brandon-Jones 1984	secondary
+Semnopithecus entellus	species	TailLen_mm	690–1,080	690	1080	mm		600	Brandon-Jones 1984	secondary
+Semnopithecus entellus	species	EstrousCycle_d	about 24 days	24	24	days	about; the estrous cycle is about 24 days long	601	Winkler, Loch, and Vogel 1984	secondary
+Semnopithecus entellus	species	EstrusDuration_d	5–7	5	7	days		601	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Semnopithecus entellus	species	GestationLen_d	about 190–210	190	210	days	about; the gestation period	601	Roonwal and Mohnot 1977	secondary
+Semnopithecus entellus	species	HomeRange_ha	17–18	17	18	ha	Sri Lanka; home range sizes listed as only 17-18 ha. in Sri Lanka	601	Bennett and Davies 1994	secondary
+Semnopithecus entellus	species	HomeRange_km2	about 0.05–13.00	0.05	13	sq km	groups made up of both males and females (mixed-sex groups); about; the sentence carries no citation	601		secondary
+Semnopithecus entellus	species	HomeRange_km2	7–22	7	22	sq km	all-male groups; the sentence carries no citation	601		secondary
+Semnopithecus entellus	species	HomeRange_km2	2–12	2	12	sq km	the Himalayas; home range sizes listed for the Himalayas	601	Bennett and Davies 1994	secondary
+Semnopithecus entellus	species	InterbirthInterval_mo	about 15–24	15	24	months	about; the normal interbirth interval	601	Roonwal and Mohnot 1977	secondary
+Semnopithecus entellus	species	LitterSize	usually 1	1	1	young	there usually is a single young, but twins are said to occur frequently in the Himalayas; the sentence breaks across the pp. 601-602 turn and its citation stands at the top of p. 602, closing the sentence (the p. 601 photo caption stands between the fragments); the row stands on p. 601, where its words stand	601	Roonwal and Mohnot 1977	secondary
+Semnopithecus entellus	species	PopulationDensity_n_per_km2	up to 904/sq km	NA	904	n/km2	population densities of up to 904/sq km 'have been reported' -- a one-sided figure; no lower bound is printed	601	Roonwal and Mohnot 1977	secondary
+Semnopithecus entellus	species	PopulationDensity_n_per_km2	about 3/sq km	3	3	n/km2	grass and cropland; the more usual density -- the sentence prints the span across the two habitats as a range ('seems to range from about 3/sq km in grass and cropland to 130/sq km in forest'); the two habitat figures stand as two point rows, one per habitat (the Trachypithecus pileatus split-density precedent)	601	Oppenheimer 1977	secondary
+Semnopithecus entellus	species	PopulationDensity_n_per_km2	130/sq km	130	130	n/km2	forest; the more usual density (see the grass-and-cropland row for the sentence's range construction)	601	Oppenheimer 1977	secondary
+Semnopithecus entellus	species	SocialGroupSize	5–125	5	125	individuals	heterosexual (mixed-sex) groups; reported group size, but perhaps the larger figures involve temporary aggregations of several social units (the printed caveat); the sentence carries no citation	601		secondary
+Semnopithecus entellus	species	SocialGroupSize	13–37	13	37	individuals	heterosexual (mixed-sex) groups; the more normal group size range; the sentence carries no citation	601		secondary
+Semnopithecus entellus	species	SocialGroupSize	2–32	2	32	individuals	additional males; groups of additional males, including adults, subadults, and a few juveniles; additional males may also live alone; the sentence carries no citation	601		secondary
+Semnopithecus entellus	species	MaxLongevity_yr	after 25 years	25	NA	years	a captive specimen was still alive after 25 years -- 'still alive' as printed: the figure is a floor, not a completed lifespan (the Indri precedent for a still-living record)	602	Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995	secondary
+Semnopithecus entellus	species	NeonateBodyMass_kg	500 grams	0.5	0.5	kg	a birth weight of 500 grams was listed; converted to kg, the printed grams in value_as_printed	602	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Semnopithecus entellus	species	SexualMaturityAge_female_yr	3–4	3	4	years	adulthood (as printed) is reached by females at 3-4 years; uncited; carried under the sex-specific year form SexualMaturityAge_female_yr (the Gorilla-coined form)	602		secondary
+Semnopithecus entellus	species	SexualMaturityAge_male_yr	6–7	6	7	years	adulthood (as printed) is reached by males at 6-7 years; uncited; carried under the sex-specific year form SexualMaturityAge_male_yr (the Gorilla-coined form)	602		secondary
+Semnopithecus entellus	species	WeaningAge_mo	about 10–12	10	12	months	about; weaning is completed at about 10-12 months; the sentence carries no citation	602		secondary

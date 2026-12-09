@@ -1,0 +1,14 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	700–1,700 grams	0.7	1.7	kg	generally, as printed; printed in grams, carried in kg	545		secondary
+	genus	HeadBodyLen_mm	300–705	300	705	mm		545		secondary
+	genus	PopulationDensity_n_per_km2	7.5–30.0	7.5	30	n/km2	in Peru, as printed; the sentence names no species, so the figure stands at genus scope	545	Neville et al. 1976	secondary
+	genus	TailLen_mm	255–545	255	545	mm		545		secondary
+Pithecia pithecia	species	HomeRange_ha	8–13.5 ha	8	13.5	ha	groups used home ranges of 8-13.5 ha in Brazil, as printed	545	Oliveira et al. 1985	secondary
+Pithecia pithecia	species	PopulationDensity_n_per_km2	40	40	40	n/km2	in Brazil, as printed	545	Oliveira et al. 1985	secondary
+Pithecia monachus	species	SocialGroupSize	4.5	4.5	4.5	individuals	mean size of four groups observed in Peru, as printed; carried as a point row	546	Happel 1982	secondary
+Pithecia pithecia	species	EstrousCycle_d	18 days	18	18	days	estimated, as printed; from Shoemaker's captive study of P. pithecia (births throughout the year in captivity)	546	Shoemaker 1982b	secondary
+Pithecia pithecia	species	GestationLen_d	163–76 days	163	176	days	printed in the compressed form '163-76 days' and expanded to 163-176 (the Galagoides / Saguinus compressed-form precedent); the printed form stands in value_as_printed and the snapshot keeps it untouched	546	Eisenberg 1989	secondary
+Pithecia pithecia	species	LitterSize	a single young	1	1	young	PASSAGE SCOPE: the sentence names no species and cites no authority; it stands inside the Shoemaker (1982b) sequence on P. pithecia in captivity, between his estrous-cycle sentence and the individual-infant sentence, so the figure is carried under pithecia (the Erythrocebus passage precedent)	546		secondary
+Pithecia pithecia	species	MaxLongevity_yr	approximately 35 years	35	NA	years	approximately, as printed; the specimen was still living at the Pittsburgh Zoo at the end of 1994, so the record is a lower bound only, no upper bound printed	546	Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995	secondary
+Pithecia pithecia	species	SocialGroupSize	1 to 5	1	5	individuals	in Guyana, as printed	546	Vessey, Mortenson, and Muckenhirn 1978	secondary
+Pithecia pithecia	species	SocialGroupSize	3.3	3.3	3.3	individuals	average, as printed; in Guyana; carried as a separate point row (the Colobus precedent for printed averages)	546	Vessey, Mortenson, and Muckenhirn 1978	secondary

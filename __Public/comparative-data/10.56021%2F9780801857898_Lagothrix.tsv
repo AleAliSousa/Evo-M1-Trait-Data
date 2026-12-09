@@ -1,0 +1,20 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	5.5–10.8 kg	5.5	10.8	kg	Captives may be much heavier (a clause of the genus statement, printing no figure; qualifier text only, never a bound)	538		secondary
+	genus	HeadBodyLen_mm	about 508–686	508	686	mm	about	538		secondary
+	genus	TailLen_mm	about 600–720	600	720	mm	about	538		secondary
+	genus	PopulationDensity_n_per_km2	12–46/sq km	12	46	n/km2	estimated for Peru; the sentence names no species, so the figure stands at genus scope	539	Neville et al. 1976	secondary
+Lagothrix flavicauda	species	SocialGroupSize	4–35	4	35	individuals	available information on L. flavicauda indicates a group size of 4–35	539	Mittermeier et al. 1977	secondary
+Lagothrix flavicauda	species	SocialGroupSize	13	13	13	individuals	with an average of 13 individuals; an average, standing as a point row (the Colobus / Schaller average precedent)	539	Mittermeier et al. 1977	secondary
+Lagothrix lagotricha	species	EstrousCycle_d	12–49	12	49	days		539	Eisenberg 1977; Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Lagothrix lagotricha	species	EstrusDuration_d	3–4	3	4	days	estrus lasts 3–4 days	539	Eisenberg 1977; Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Lagothrix lagotricha	species	GestationLen_d	about 225	225	225	days	about; the gestation period is about 225 days; a hedged figure standing as a point row	539	Eisenberg 1977; Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Lagothrix lagotricha	species	HomeRange_km2	at least 4 sq km	4	NA	sq km	home range was at least 4 sq km for four groups of L. lagotricha, in the upper Amazon region of Colombia; a one-sided figure as printed ('at least')	539	Izawa 1976; Nishimura and Izawa 1975	secondary
+Lagothrix lagotricha	species	HomeRange_km2	11 sq km	11	11	sq km	one group of 42–43 individuals used a nomadic range of 11 sq km	539	Izawa 1976; Nishimura and Izawa 1975	secondary
+Lagothrix lagotricha	species	LitterSize	1	1	1	young	normal litter size is 1	539	Eisenberg 1977; Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Lagothrix lagotricha	species	MaxLongevity_yr_mo	24 years and 9 months	24.75	24.75	years	a specimen of L. lagotricha lived for 24 years and 9 months in captivity; carried as 24 + 9/12 years	539	Jones 1982	secondary
+Lagothrix lagotricha	species	NeonateBodyMass_kg	140 grams	0.14	0.14	kg	printed in grams, carried in kg	539	Eisenberg 1977; Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Lagothrix lagotricha	species	SexualMaturityAge_female_yr	6–8 years	6	8	years	females; full sexual maturity is attained at 6–8 years by females. Carried under the sex-specific year form SexualMaturityAge_female_yr, coined in the Gorilla item: the account separates the sexes and prints the ages in years (see the reader header)	539	Eisenberg 1977; Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Lagothrix lagotricha	species	SexualMaturityAge_male_yr	more than 5 years	5	NA	years	males; full sexual maturity is attained at more than 5 years by males; a one-sided figure as printed ('more than 5 years'). The sex-specific year form SexualMaturityAge_male_yr (see the females row)	539	Eisenberg 1977; Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Lagothrix lagotricha	species	SocialGroupSize	20–70	20	70	individuals	overall group size range in this region (the upper Amazon region of Colombia); there usually being 30–40 -- the usual sub-range stands here, not as its own row	539	Izawa 1976; Nishimura and Izawa 1975	secondary
+Lagothrix lagotricha	species	SocialGroupSize	4–6	4	6	individuals	groups observed in Colombia, always including a rather old adult male	539	Hernandez-Camacho and Cooper 1976	secondary
+Lagothrix lagotricha	species	WeaningAge_mo	9–12 months	9	12	months	the account prints a lactation duration ('lactation is estimated to continue for 9–12 months'), carried as the weaning-age figure (the Callithrix / Colobus lactation precedents); the printed word 'lactation' is preserved here	539	Eisenberg 1977; Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary

@@ -1,0 +1,33 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	up to 18	NA	18	kg	other species reach up to; a genus-level maximum, upper bound only as printed	580		secondary
+	genus	HeadBodyLen_mm	up to 764	NA	764	mm	other species reach up to; a genus-level maximum, upper bound only as printed	580		secondary
+Macaca sinica	species	AdultBodyMass_kg	about 2.5-6.1	2.5	6.1	kg	about; the smallest species	580	Fooden 1979	secondary
+Macaca sinica	species	HeadBodyLen_mm	367-528	367	528	mm	the smallest species	580	Fooden 1979	secondary
+	genus	HomeRange_ha	300-ha.	300	300	ha	core area that troops use exclusively; an area-use figure carried under HomeRange_ha	583	Fooden 1976b	secondary
+	genus	SocialGroupSize	about 10 to 100	10	100	individuals	about; troops	583		secondary
+Macaca arctoides	species	HomeRange_km2	0.5-3.9	0.5	3.9	sq km		583	Fooden 1988	secondary
+Macaca fascicularis	species	PopulationDensity_n_per_km2	2	2	2	n/km2	density estimated from a survey of only part of the range; the census counts and survey areas behind it are not carried	583	Southwick and Siddiqi 1977	secondary
+Macaca fuscata	species	HomeRange_km2	0.2-22.0	0.2	22	sq km		583	Furuya 1969	secondary
+Macaca mulatta	species	HomeRange_km2	0.1-5.6	0.1	5.6	sq km		583	Lindburg 1971	secondary
+Macaca mulatta	species	PopulationDensity_n_per_km2	0.7	0.7	0.7	n/km2	density estimated from a survey of only part of the range; the census counts and survey areas behind it are not carried	583	Southwick and Siddiqi 1977	secondary
+Macaca nemestrina	species	PopulationDensity_n_per_km2	5	5	5	n/km2	density estimated from a survey of only part of the range; the census counts and survey areas behind it are not carried	583	Southwick and Siddiqi 1977	secondary
+Macaca radiata	species	HomeRange_km2	0.4-5.2	0.4	5.2	sq km		583	Sugiyama 1971	secondary
+Macaca radiata	species	PopulationDensity_n_per_km2	1.3	1.3	1.3	n/km2	density estimated from a survey of only part of the range; the census counts and survey areas behind it are not carried	583	Southwick and Siddiqi 1977	secondary
+Macaca silenus	species	HomeRange_km2	0.2-2.3	0.2	2.3	sq km		583	Green and Minkowski 1977	secondary
+Macaca sinica	species	HomeRange_km2	0.2-3.6	0.2	3.6	sq km		583	Dittus 1977b	secondary
+Macaca sinica	species	PopulationDensity_n_per_km2	0.6	0.6	0.6	n/km2	density estimated from a survey of only part of the range; the census counts and survey areas behind it are not carried	583	Southwick and Siddiqi 1977	secondary
+	genus	EstrousCycle_d	28-34	28	34	days		586	Hafez 1971	secondary
+	genus	GestationLen_d	about 165	165	165	days	about	586	Rowell, Hinde, and Spencer-Booth 1964	secondary
+	genus	LitterSize	usually only 1	1	1	offspring	usually	586	Rowell, Hinde, and Spencer-Booth 1964	secondary
+	genus	MaxLongevity_yr	generally about 20-30	20	30	years	generally; life span in captivity; a hedged general range, not an individual record	586	Lindburg 1971	secondary
+	genus	TeatNumber	a single pair	2	2	teats	usually; the female has a single pair of nipples; printed as a pair, carried as the count	586		secondary
+	genus	WeaningAge_mo	up to 1 year	NA	12	months	young nurse for up to; printed in years and converted to months (no year form of WeaningAge in the vocabulary); some females continue suckling for up to 2 years (Lindburg 1971), recorded here, not carried as the figure	586	Lindburg 1971	secondary
+Macaca fascicularis	species	SexualMaturityAge_yr	about 5.5	5.5	5.5	years	about; usually; females	586	Lindburg 1971	secondary
+Macaca fascicularis	species	SexualMaturityAge_yr	4.5	4.5	4.5	years	males	586	Fooden 1979	secondary
+Macaca fuscata	species	SexualMaturityAge_yr	about 5.0	5	5	years	about; females	586	Lindburg 1971	secondary
+Macaca fuscata	species	SexualMaturityAge_yr	4.5-6.5	4.5	6.5	years	males	586	Kawai 1965	secondary
+Macaca mulatta	species	MaxLongevity_yr	about 39	39	39	years	about; the record; in captivity (the paragraph's context)	586	Jones 1982	secondary
+Macaca mulatta	species	SexualMaturityAge_yr	about 3.5	3.5	3.5	years	about; females	586	Lindburg 1971	secondary
+Macaca mulatta	species	SexualMaturityAge_yr	about 4.5	4.5	4.5	years	about; males	586	Lindburg 1971	secondary
+Macaca radiata	species	HomeRange_km2	about 0.2-5.2	0.2	5.2	sq km	about; from the displaced sentence printed without a species name after the life-span paragraph ('The performing monkey of southern India'); carried under radiata, the bonnet macaque of peninsular India, as an interpretation -- see README	586	Fooden 1988	secondary
+Macaca radiata	species	SocialGroupSize	about 7-76	7	76	individuals	about; from the displaced sentence printed without a species name after the life-span paragraph ('The performing monkey of southern India'); carried under radiata, the bonnet macaque of peninsular India, as an interpretation -- see README	586	Fooden 1988	secondary

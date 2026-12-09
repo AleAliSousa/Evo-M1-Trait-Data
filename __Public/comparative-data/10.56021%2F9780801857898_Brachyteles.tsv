@@ -1,0 +1,14 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	HeadBodyLen_mm	460–630	460	630	mm		541		secondary
+	genus	TailLen_mm	650–800	650	800	mm		541		secondary
+	genus	AdultBodyMass_kg	12–15	12	15	kg	Milton (1984) indicated that weight is 12-15 kg, which would make Brachyteles the largest New World monkey; the figure stands in the continuation of the measurements sentence across the page turn	542	Milton 1984	secondary
+	genus	AdultBodyMass_kg	about 7–10	7	10	kg	about; recent weights of live-captured animals; Peres (1994) questioned the 12-15 kg range of Milton (1984), noting these weights; his further remark that individuals of a Pleistocene population may have weighed up to 20 kg is not extracted (an extinct population, not the living genus)	542	Peres 1994	secondary
+	genus	HomeRange_female_ha	about 70 ha	70	70	ha	estimated; home ranges of females, including a core area of 4 ha. where the animal often rests and sleeps	542	Milton 1984, 1985	secondary
+	genus	HomeRange_ha	168 ha	168	168	ha	the main study group at the start of a nine-year study of two groups in an 800-ha. private reserve; the group grew from about 24 members to 42, mainly through births, and its range nearly doubled in size over the study	542	Strier et al. 1993	secondary
+	genus	AgeAtFirstBreeding_yr	7.5	7.5	7.5	years	the earliest known age of reproduction in a female; carried as age at first breeding, not as a maturity age (the Cercopithecus / Dicerorhinus precedent)	543		secondary
+	genus	EstrousCycle_wk	about 4 weeks	4	4	weeks	about; females apparently are polyestrous and have an estrous cycle of about 4 weeks; carried in the weeks it is printed in, under the week form of the estrous-cycle variable (the Bos / Trachypithecus precedent); no conversion to days has been made	543		secondary
+	genus	EstrusDuration_d	2–3	2	3	days		543		secondary
+	genus	GestationLen_mo	7–8.5	7	8.5	months		543		secondary
+	genus	InterbirthInterval_yr	about once every 3 years	3	3	years	about; females seem to give birth about once every 3 years	543		secondary
+	genus	LitterSize	usually a single young	1	1	young	usually; but twins have been observed on rare occasions	543		secondary
+	genus	WeaningAge_mo	18–30	18	30	months		543		secondary

@@ -1,0 +1,13 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+Nycticebus coucang	species	AdultBodyMass_kg	375–2,000 grams	0.375	2	kg	printed in grams, carried in kg	497	Roonwal and Mohnot 1977	secondary
+Nycticebus coucang	species	HeadBodyLen_mm	265–380	265	380	mm		497	Roonwal and Mohnot 1977	secondary
+Nycticebus pygmaeus	species	HeadBodyLen_mm	about 180–210	180	210	mm	about	497		secondary
+Nycticebus coucang	species	EstrousCycle_d	29–45	29	45	days	captive group in Germany (Zimmermann 1989)	498	Zimmermann 1989	secondary
+Nycticebus coucang	species	EstrusDuration_d	1–5	1	5	days	captive group in Germany (Zimmermann 1989)	498	Zimmermann 1989	secondary
+Nycticebus coucang	species	GestationLen_d	185–97	185	197	days	captive group in Germany; printed in the compressed form '185-97 days', expanded to 185-197 (the Galagoides compressed-form precedent; the printed form stands in value_as_printed)	498	Zimmermann 1989	secondary
+Nycticebus coucang	species	LitterSize	always one	1	1	young	litter size was always one in the two captive colonies (the North Carolina colony, Izard, Weisenseel, and Ange 1988, and the captive group in Germany, Zimmermann 1989); occasional twins have been reported elsewhere; the sentence carries no citation of its own, so nowak_source is empty; the row stands under N. coucang per the account's framing (see the README)	498		secondary
+Nycticebus coucang	species	MaxLongevity_yr	more than 26 years	26	NA	years	one individual was still living in December 1994 at an estimated age of more than 26 years -- an estimated age and an incomplete lifespan, so the row is one-sided; a number of individuals have lived in captivity for more than 20 years (same sentence); the species is not named in the sentence, but it stands in the part of the account that applies to N. coucang (see the README)	498	Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995	secondary
+Nycticebus coucang	species	NeonateBodyMass_kg	30{endash}60 grams	0.03	0.06	kg	printed literally as '30{endash}60 grams': the book prints the characters {endash} where the en dash belongs, a typesetting error in the original; the figures are 30 and 60 grams, carried as 0.030-0.060 kg; the snapshot keeps the printed form untouched	498		secondary
+Nycticebus coucang	species	SexualMaturityAge_female_mo	18–24	18	24	months	females reach sexual maturity at 18-24 months	498		secondary
+Nycticebus coucang	species	SexualMaturityAge_male_mo	17 months	17	17	months	males 'may be physiologically capable of reproduction at 17 months' (the printed phrasing)	498		secondary
+Nycticebus coucang	species	WeaningAge_mo	5–7	5	7	months	the young 'are weaned after 5-7 months'	498		secondary

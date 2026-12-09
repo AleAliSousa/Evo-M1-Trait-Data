@@ -1,0 +1,14 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	up to 2,000 grams	NA	2	kg	up to; printed in grams ('the genus can weigh up to 2,000 grams'), carried in kg; an upper bound only, no lower bound printed; kept separate from the moloch range, a different statement from a different authority	550	Hershkovitz 1990c	secondary
+	genus	HeadBodyLen_mm	230–460	230	460	mm		550		secondary
+	genus	TailLen_mm	260–560	260	560	mm		550		secondary
+Callicebus moloch	species	AdultBodyMass_kg	510–730 grams	0.51	0.73	kg	printed in grams ('the weight range of C. moloch is 510-730 grams'), carried in kg	550	Jones and Anderson 1978	secondary
+	genus	GestationLen_mo	5–6	5	6	months		551	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+	genus	InterbirthInterval_yr	1 year	1	1	years		551	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+	genus	LitterSize	one	1	1	young	as printed: 'Litter size in this genus is one'	551		secondary
+	genus	PopulationDensity_n_per_km2	2–31	2	31	individuals per sq km		551	Wolfheim 1983	secondary
+	genus	SocialGroupSize	two to seven	2	7	individuals	printed in words ('two to seven individuals'), the numerals carried here	551	Jones and Anderson 1978; Kinzey 1977; Mittermeier and Coimbra-Filho 1977	secondary
+	genus	WeaningAge_wk	12–16	12	16	weeks	printed as a 'lactation period of 12-16 weeks', carried as the weaning age in the printed weeks with the word 'lactation' standing here (the Macaca / Callithrix lactation precedents)	551	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Callicebus moloch	species	MaxLongevity_yr	at least 25	25	NA	years	at least; a captive specimen, still living at that age; a lower bound only, no upper bound printed (the Aotus trivirgatus precedent)	551	Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995	secondary
+Callicebus moloch	species	NeonateBodyMass_kg	about 70 grams	0.07	0.07	kg	about; printed in grams ('Birth weight is about 70 grams'), carried in kg. SCOPE JUDGEMENT: the sentence names no species; it stands immediately after 'Births in wild C. moloch occur from December to April' in a passage whose only named subject is moloch, and is carried under moloch on that context (see the reader header and README)	551		secondary
+Callicebus torquatus	species	HomeRange_ha	about 20 ha	20	20	ha	about; a group home range, printed in hectares	551	Kinzey et al. 1977	secondary

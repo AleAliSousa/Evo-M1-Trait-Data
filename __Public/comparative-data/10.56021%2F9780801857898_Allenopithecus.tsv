@@ -1,0 +1,10 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+Allenopithecus nigroviridis	species	AdultBodyMass_kg	an average weight of about 6 kg for males	6	6	kg	average; males; printed in kilograms, carried under the pooled form with the sex here (the sex-specific mass forms in the Nowak vocabulary are gram forms; the Alouatta precedent)	576	Gautier 1985	secondary
+Allenopithecus nigroviridis	species	AdultBodyMass_kg	3.5 kg for females	3.5	3.5	kg	average; females; printed in kilograms, carried under the pooled form with the sex here (the sex-specific mass forms in the Nowak vocabulary are gram forms; the Alouatta precedent)	576	Gautier 1985	secondary
+Allenopithecus nigroviridis	species	HeadBodyLen_mm	400-510	400	510	mm		576	Van Hoof in Grzimek 1990	secondary
+Allenopithecus nigroviridis	species	SocialGroupSize	more than 40	40	NA	individuals	troops in swamp forests in Zaire, with regular sleeping sites on riverbanks; including several adult males; 'more than' is a floor, so the row is one-sided	576	Gautier 1985	secondary
+Allenopithecus nigroviridis	species	TailLen_mm	350-520	350	520	mm		576	Van Hoof in Grzimek 1990	secondary
+Allenopithecus nigroviridis	species	LitterSize	the single young	1	1	young	the account prints no separate litter-size statement; its birth-weight sentence speaks of 'the single young', and the figure stands on that wording (see the README)	577	Van Hoof in Grzimek 1990	secondary
+Allenopithecus nigroviridis	species	MaxLongevity_yr	23	23	23	years	the record known longevity for Allenopithecus	577	Jones 1982	secondary
+Allenopithecus nigroviridis	species	NeonateBodyMass_kg	about 200 grams	0.2	0.2	kg	about; printed in grams, carried in kg	577	Van Hoof in Grzimek 1990	secondary
+Allenopithecus nigroviridis	species	WeaningAge_mo	2.5	2.5	2.5	months		577	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary

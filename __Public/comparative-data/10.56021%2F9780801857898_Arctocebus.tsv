@@ -1,0 +1,12 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	266–465 grams	0.266	0.465	kg	printed in grams, carried in kg	495	Napier and Napier 1967	secondary
+	genus	EstrousCycle_d	36–45	36	45	days	recorded in a captive female	495	Van Horn and Eaton 1979	secondary
+	genus	GestationLen_d	131–36	131	136	days	printed in the compressed form '131-36 days', expanded to 131-136 (the Galagoides compressed-form precedent; the printed form stands in value_as_printed)	495		secondary
+	genus	HeadBodyLen_mm	229–305	229	305	mm		495		secondary
+	genus	LitterSize	one young per birth	1	1	young		495		secondary
+	genus	MaxLongevity_yr	13	13	13	years	record longevity	495	Jones 1982	secondary
+	genus	NeonateBodyMass_kg	24–30 grams	0.024	0.03	kg	printed in grams, carried in kg	495		secondary
+	genus	PopulationDensity_n_per_km2	2/sq km	2	2	n/km2	in primary forest	495	Charles-Dominique 1977; Charles-Dominique and Bearder 1979; Hladik 1979; Walker 1979	secondary
+	genus	PopulationDensity_n_per_km2	7/sq km	7	7	n/km2	in clearings and secondary forest	495	Charles-Dominique 1977; Charles-Dominique and Bearder 1979; Hladik 1979; Walker 1979	secondary
+	genus	SexualMaturityAge_mo	8–10	8	10	months	adult weight and sexual maturity are attained at 8-10 months; one age for the genus, no sex distinction printed	495	Charles-Dominique 1977	secondary
+	genus	WeaningAge_mo	about 3–4	3	4	months	about; the young clings to the belly of the female for about 3-4 months, 'after which time it is weaned' -- the clinging period ending in weaning, carried as the weaning age with the printed wording here (see the README)	495		secondary

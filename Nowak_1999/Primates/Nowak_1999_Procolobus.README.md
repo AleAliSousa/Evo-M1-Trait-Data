@@ -1,0 +1,46 @@
+# Nowak_1999_Procolobus
+
+Genus PROCOLOBUS account (Olive Colobus Monkey), Nowak (1999) *Walker's Mammals of the World*, 6th ed., printed pp. 607–608 (volume 1). The account recognises a **single species**, *P. verus*, introduced in the opening paragraph (there is no separate species list). Its figures are stated for the species, so **all seven statements stand at species scope under *verus*** (the Allenopithecus precedent for a single-species account). The account begins in the right-hand column of p. 607, immediately after the end of the Piliocolobus account, and ends on p. 608 in the left-hand column; the HYLOBATES account follows it on the same page. Its opening paragraph runs continuously across the page turn, breaking mid-sentence ("The upper parts are" / "olive gray or olive brown …").
+
+## Files
+
+- `Nowak_1999_Procolobus_snapshot.R` — hand transcription of the account text (HOWTO method 5), held as **five section blocks** following the account's own structure and printed positions (heading — the order/family/genus line and the common name; taxonomy — the opening paragraph, carrying the single species and its distribution, the taxonomic discussion, the account's framing sentence, the measurements and the colour description's first fragment; description — the colour and morphology paragraph's continuation on p. 608; ecology — the rainforest paragraph, carrying the density, the group size, the home range, the inferred gestation and the mouth-carrying of infants; status — the closing paragraph), each row stamped with the locator "Nowak 1999, Procolobus account, pp. 607-608". Transcribed from the BookReader **page images** only: this scan's text layer is not trusted for names or figures. The filed transcription is `transcriptions/Procolobus_pp607-608.md`, and the snapshot is token-identical to it (587 tokens). Running heads are not part of the blocks.
+- `Nowak_1999_Procolobus_snapshot.csv` — the frozen snapshot (5 section blocks).
+- `Nowak_1999_Procolobus.R` — reader: pattern-extracts the account's quantitative statements from the snapshot; holds no values of its own.
+- `Nowak_1999_Procolobus.csv` — the built statements table (7 statements, all species-level).
+- `reference_tables/Nowak_1999_Procolobus_definitions.csv`, `reference_tables/Nowak_1999_Procolobus_species_key_proposed.csv`.
+- Public TSV: `__Public/comparative-data/10.56021%2F9780801857898_Procolobus.tsv` (the item's registry-encoded name; the registry row is prepared in `registry_changes_nowak1999_procolobus.csv` and is applied with the combined Tier-2 Primates registration).
+
+## Why this item exists
+
+*Procolobus* is one of the Tier-2 (Ernest-cited) Nowak genera. Its account is short — barely a page — and its set is correspondingly small: measurements, a density, a group size, a home range and a gestation, with no litter, weaning, maturity or longevity figure printed anywhere. Two of the build's disciplines matter most here: the framing attribution, under which four of the seven rows take their source from the account's own statement of where its remainder comes from, and the gestation, which is an inference from observed seasons rather than a measurement and is flagged as such everywhere it appears, so it cannot be pooled with measured gestations unnoticed.
+
+## Notes (judgement calls)
+
+- **All seven statements stand at species scope.** The account's single species is *P. verus*; no figure is attributed to anything else, so there are no genus-scope rows.
+- **The framing source.** The account states, in its opening paragraph: "Except as noted, the information for the remainder of this account was taken from Napier and Napier (1967, 1985)." The sentences inside that remainder which carry no citation of their own — the measurements sentence, which stands immediately after the framing sentence, and the group-size sentence — carry `nowak_source` "Napier and Napier 1967, 1985" on that framing basis, stated in the reader header, in each such row's qualifier and here, so the attachment is not mistaken for a sentence-level citation (the Erythrocebus Hall framing precedent; the Perodicticus Charles-Dominique framing precedent). Sentences with their own printed citations carry those instead: the density (Davies 1994), the home range (Oates 1994) and the gestation (Oates 1994).
+- **The head-body length is expanded from its compressed printed form.** The book prints "430–90 mm"; the row carries 430–490, the printed form standing in `value_as_printed` and the expansion named in the qualifier (the Galagoides compressed-form precedent). "430–90" is exactly the compression of 430–490 — a plausible olive colobus head-body range sitting directly below the printed tail range of 570–640 mm — and cannot be a reversed range of the Tragulus/Alouatta kind, which are kept verbatim with NA bounds instead.
+- **The group size stands at 5–20**, "commonly 10–15" standing in the qualifier only, not as a second row.
+- **The home range is one group's.** "One group used a home range of about 28 ha." — a point row at 28 with the single-group basis in the qualifier. The sentence's punctuation stands as printed in the snapshot: "about 28 ha. but did not appear", with a full stop after "ha." where a comma might be expected; nothing is silently corrected.
+- **The gestation is an inference, not a measurement.** The account prints no measured gestation period. Oates (1994) reports that in Sierra Leone most matings were seen from March to August and very small infants only from November to April, "suggesting a distinct breeding season and a gestation period of about 6 months". The row stands as a `GestationLen_mo` point at 6 because it is the account's only gestation figure, and its qualifier opens "INFERRED, NOT MEASURED" and gives the whole basis, so the figure cannot be read as a measured value. The mating and infant months themselves are seasons and are not extracted as figures.
+- **No litter, weaning, maturity or longevity row stands**, because the account prints no such figure anywhere; a table check enforces the absence.
+
+## Figures in print but not extracted
+
+The number audit — the printed matter that stands in the snapshot only, with its reason:
+
+- The mating months: "most matings have been seen to occur from March to August" (Oates 1994) — a season; it stands in the gestation row's qualifier as the inference's basis.
+- The infant months: "very small infants were seen only from November to April" (Oates 1994) — a season; it stands in the gestation row's qualifier as the inference's basis.
+- The mouth-carrying duration: "A newborn infant is carried in its mother's mouth for several months" — a behaviour duration printing no number, so no figure can stand on it.
+- The specimen year: "Its presence in Nigeria was unknown until a single specimen was taken in 1967" — a date in a historical statement, not a trait figure. A table check enforces that no 1967 value stands in the table.
+- The tooth-cusp counts (five cusps on the lower third molar in *Procolobus*, six in *Colobus*) — anatomical counts, not among the Nowak item variables.
+- The status classification (near threatened by the IUCN; on appendix 2 of the CITES) — conservation status, not a trait; snapshot only, and recorded in the species key.
+- The authority years in the taxonomy and citation strings (1887, 1967, 1977, 1982, 1984, 1985, 1988, 1991, 1993, 1994 and the like) — citation years, not trait figures.
+
+## Table checks
+
+The reader runs twelve in-memory table checks (reported via `message()`/`warning()`, never written to a file): the snapshot's five sections and locator; the scope counts (7 rows, all species-scope under *Procolobus verus*, all secondary); the head-body length (the printed "430–90" standing in `value_as_printed`, carried expanded 430–490, on the framing source, the expansion and the framing basis documented); the tail (570–640) and weight (2.9–4.4 kg), both on the framing source with the basis in the qualifier; the density (a point at 21, Davies 1994); the group size (5–20 on the framing source, "commonly 10–15" in the qualifier only, one row); the home range (a `HomeRange_ha` point at 28, Oates 1994, the single-group basis in the qualifier); the gestation (a point at 6 months, Oates 1994, the inferential basis stated in the qualifier); the deliberate absences (no litter, weaning, maturity or longevity row; no 1967 value); the variable set exactly as expected (7 variables); the bounds (no NA bounds — every figure is a range or a point — and every range ordered); and the pages (3 rows on p. 607, 4 on p. 608).
+
+## Human visual check
+
+Pending human RA — the snapshot was transcribed by the AI assistant from the page images; no human has yet checked it against the printed pages. The check should in particular confirm the measurements sentence (head-body 430–90 mm as printed; tail 570–640 mm; weight 2.9–4.4 kg), the framing sentence ("Except as noted, the information for the remainder of this account was taken from Napier and Napier (1967, 1985)"), the density sentence (21/sq km, Davies 1994), the group-size sentence (5–20, commonly 10–15), the home-range sentence ("about 28 ha." with its printed full stop, Oates 1994), and the gestation sentence (the March-to-August matings, the November-to-April infants, and the inferred gestation of about 6 months, Oates 1994).

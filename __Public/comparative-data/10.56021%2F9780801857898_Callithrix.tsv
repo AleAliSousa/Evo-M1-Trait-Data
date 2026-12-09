@@ -1,0 +1,15 @@
+species_as_printed	scope	variable	value_as_printed	value_low	value_high	unit	qualifier	source_page	nowak_source	data_role
+	genus	AdultBodyMass_kg	usually 230–453 grams	0.23	0.453	kg	usually; printed in grams, carried in kg	564		secondary
+	genus	HeadBodyLen_mm	180–300	180	300	mm		564		secondary
+	genus	HomeRange_ha	0.5–28.0 ha.	0.5	28	ha	overlapping home ranges; territories not defended	564	Sussman and Kinzey 1984	secondary
+	genus	SocialGroupSize	about 4–15	4	15	individuals	about	564	Sussman and Kinzey 1984	secondary
+	genus	TailLen_mm	172–405	172	405	mm		564		secondary
+	genus	MaxLongevity_yr	up to 16	NA	16	years	Life span in the genus seems to be about 10 years in the wild and up to 16 years in captivity; the row carries the stated maximum (in captivity); the about-10-years wild figure is a typical span, not a maximum, and does not stand as its own row	566		secondary
+Callithrix jacchus	species	EstrousCycle_d	about 30	30	30	days	about	566	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Callithrix jacchus	species	GestationLen_d	around 130–50	130	150	days	around; printed in the compressed form '130–50', carried as 130-150	566	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Callithrix jacchus	species	InterbirthInterval_mo	about 6	6	6	months	about; in that species (C. jacchus)	566	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Callithrix jacchus	species	LitterSize	1–4	1	4	offspring	more than half of recorded births resulting in twins (a frequency, not a bound)	566	Hershkovitz 1977	secondary
+Callithrix jacchus	species	NeonateBodyMass_kg	20–35 grams	0.02	0.035	kg	printed in grams, carried in kg	566	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Callithrix jacchus	species	SexualMaturityAge_female_mo	14–24	14	24	months	females	566	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Callithrix jacchus	species	SexualMaturityAge_male_mo	11–15	11	15	months	males	566	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary
+Callithrix jacchus	species	WeaningAge_d	lactation lasts up to 100 days	NA	100	days	up to; the account prints a lactation duration, carried as the weaning-age figure (the nursing period; the Macaca nursing precedent); no other weaning figure is printed	566	Hayssen, Van Tienhoven, and Van Tienhoven 1993	secondary

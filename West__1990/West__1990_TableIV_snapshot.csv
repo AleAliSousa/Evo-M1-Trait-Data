@@ -1,0 +1,23 @@
+"TABLE IV. Estimates of N, number of neurons, and V, volume of the subdivisions (mm3) for each of the subdivisions of the hippocampus of humans and Wistar rats (unilateral values). Values in scientific notation as printed (x 10^n); the coefficient of variation (CV) of each estimate is in the column beside it. T (neuron territory) carries no CV in print.",,,,,
+,Humans,(CV),Wistar,(CV),Humans/Wistar
+FD,,,,,
+N,1.54 × 10^7,0.28,1.08 × 10^6,0.15,14.3
+V,3.84 × 10^2,0.24,7.88,0.04,48.7
+T,2.49 × 10^4,,7.30 × 10^3,,3.4
+Hilus,,,,,
+N,1.98 × 10^6,0.16,4.91 × 10^4,0.14,40.4
+V,3.56 × 10^2,0.21,1.85,0.03,192.4
+T,1.80 × 10^5,,3.77 × 10^4,,4.8
+RI,,,,,
+N,2.70 × 10^6,0.21,2.02 × 10^5,0.17,13.4
+V,4.92 × 10^2,0.21,9.83,0.04,50.1
+T,1.82 × 10^5,,4.87 × 10^4,,3.7
+RS,,,,,
+N,1.64 × 10^7,0.32,3.61 × 10^5,0.09,45.5
+V,1.90 × 10^3,0.07,1.24 × 10^1,0.02,154
+T,1.16 × 10^5,,3.43 × 10^4,,3.4
+Subic.,,,,,
+N,4.51 × 10^6,0.20,3.03 × 10^5,0.10,14.9
+V,7.22 × 10^2,0.16,7.93,0.02,91
+T,1.60 × 10^5,,2.62 × 10^4,,6.1
+"Beside each estimate can be seen the coefficient of variation (S.D./mean). The neuron territory, T, or volume of the subdivision per neuron V/N (um3/neuron) is also shown for each subdivision. The individual estimates of N and V were made in the same 5 human hippocampi. The individual estimates of N and V in Wistar rats were made in two separate groups of 5 specimens each. The ratios of N, V, and T in man to N, V, and T in rats, respectively, are shown in the right column.",,,,,

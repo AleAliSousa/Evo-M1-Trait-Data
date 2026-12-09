@@ -1,0 +1,7 @@
+axis,tick_label_as_printed,tick_value,gridline_centre_row_px,note
+y,80,80,42.0,"y axis of Supplementary Fig. 1 (Relative length); linear scale; gridlines are the printed (153,153,153) grey lines of the native bitmap embedded in the supplement PDF (1020 x 435 px), extracted untouched with pdfimages and kept as Almécija_etal_2015_SupplementaryFigure1_source.png; least squares fit on row-centre coordinates (Y = row + 0.5): value = -0.305405 * Y + 93.0229; residuals within 0.114 units; the fit places value 0 at Y = 304.59, matching the axis line at rows 304-305; gridlines for 20, 10 and 0 are hidden behind the bars and are not used"
+y,70,70,75.0,
+y,60,60,108.0,
+y,50,50,140.0,
+y,40,40,173.0,
+y,30,30,206.0,

@@ -1,0 +1,4 @@
+species_as_published,proposed_species_sci,match_level,note
+Humans,Homo sapiens,common_name_as_printed,"man; Table I: 5 adult males 47-85 years, Giemsa-stained methacrylate material; estimates from West & Gundersen 1990"
+Wistar,Rattus norvegicus,strain_label,"Wistar strain albino laboratory rat, 28-day males (Table I); Table I prints the name as 'Mus norvegicus albinus' [sic] -- the laboratory rat is Rattus norvegicus; estimates from Slomianka et al. 1989"
+Humans/Wistar,Homo sapiens : Rattus norvegicus,not_a_taxon,"printed ratio column (Humans/Wistar) of Table IV; not a taxon"

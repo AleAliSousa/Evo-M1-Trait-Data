@@ -1,0 +1,10 @@
+species_as_published,strain,proposed_species_sci,match_level,note
+Erinaceus europaeus,,Erinaceus europaeus,species_as_printed,European hedgehog; Table I: 5 adult males listed for volume estimates but Table II prints N = 4 (the West & Schwerdtfeger 1985 material was four specimens)
+Micromys minutus,,Micromys minutus,species_as_printed,harvest mouse; Table I: 5 adult males; no earlier source named
+DBA/2J mouse,DBA/2J,Mus musculus,strain_label,"laboratory mouse strain DBA/2J; Table I gives the binomial (Mus musculus); 5 adult males; no earlier source named"
+Apodemus flavicollis,,Apodemus flavicollis,species_as_printed,yellow-necked wood mouse; Table I: 5 adult males; source Slomianka & West 1989
+Wistar rat,Wistar,Rattus norvegicus,strain_label,"Wistar strain albino laboratory rat; Table I prints the name as 'Mus norvegicus albinus' [sic] -- the laboratory rat is Rattus norvegicus; 28-day males (Table I V_n = 5 vs Table II N = 6, kept as printed in each table)"
+Fisher 344 rat,Fisher 344,Rattus norvegicus,strain_label,"Fisher-344 albino laboratory rat (Table II prints 'Fisher 344 rat', Table I 'Fisher-344'); Table I likewise prints 'Mus norvegicus albinus' [sic]; 365-day males, N = 6 in both tables"
+Tupaia glis,,Tupaia glis,species_as_printed,tree shrew; Table I: 2 adult males; source West & Schwerdtfeger 1985
+Callithrix jacchus,,Callithrix jacchus,species_as_printed,marmoset monkey; Table I: 2 adult males; source West & Schwerdtfeger 1985
+Homo sapiens,,Homo sapiens,species_as_printed,man; Table I: 5 adult males 47-85 years; source West & Gundersen 1990

@@ -1,0 +1,49 @@
+action,item_name,column,value,note
+new,West__1990_TableII,Citation (APA 7th-Annotated),"West, M. J. (1990). Stereological studies of the hippocampus: A comparison of the hippocampal subdivisions of diverse species including hedgehogs, laboratory rodents, wild mice and men. In J. Storm-Mathisen, J. Zimmer, & O. P. Ottersen (Eds.), Progress in Brain Research (Vol. 83, pp. 13–36). Elsevier. https://doi.org/10.1016/S0079-6123(08)61238-8",West 1990 registration prep 2026-12-09
+new,West__1990_TableII,DOI if different from article or doi Alt,10.1016/S0079-6123(08)61238-8,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Item number,Table II,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Item full original title,TABLE II. Mean volumes of the hippocampal subdivisions in mm3 (bilateral values),West 1990 registration prep 2026-12-09
+new,West__1990_TableII,"Source format (table, figure, text; legibility notes)","table; publisher PDF (Elsevier), printed p. 25; transcribed from the rendered page image (300 dpi)",West 1990 registration prep 2026-12-09
+new,West__1990_TableII,"Source filetype (pdf, xlsx, csv…)",pdf,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,N.B.,"Primary-data candidate H04. Owner decision 2026-12-08: build Tables II and IV only (Table III progression indices NOT built). 65 analysis rows (9 species/groups x 8 structures; 7 printed-dash cells omitted). Provenance per the chapter's Table I: Erinaceus/Tupaia/Callithrix = West & Schwerdtfeger 1985 (body-size-standardized), Apodemus = Slomianka & West 1989, Wistar = Slomianka et al. 1989, Fisher 344 = Coleman et al. 1987, Homo = West & Gundersen 1990; Micromys and DBA/2J primary here. Count re-reported values once, at the primary source.",West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Progress stage,"Built 2026-12-08 (Buddy): manual snapshot from page images, R reader run on the VM, in-reader table checks pass (composite sums 15/15); public TSV withheld pending this registration.",West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Snapshot frozen date (script is frozen OR no script / manual),2026-12-08,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Snashot locked,manual; frozen,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,"Snapshot filetype (csv, xlsx, tsv…)",csv,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Flags pre-addressed,"Table II N vs Table I specimen counts (Erinaceus 4 vs 5; Wistar 6 vs 5): Table II's own N carried, documented in the item README",West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Flags possible,"Homo body weight printed '70.000' (period as thousands separator) against Telen. '1,040,000' (comma) on the same row: parsed and documented in the reader and README",West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Topic,hippocampal formation,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Taxon,Erinaceus europaeus; Micromys minutus; Mus musculus (DBA/2J); Apodemus flavicollis; Rattus norvegicus (Wistar; Fisher 344); Tupaia glis; Callithrix jacchus; Homo sapiens,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Main Trait(s),"hippocampal subdivision volumes (group means, bilateral, mm3) with coefficients of variation; telencephalon volume; body mass",West 1990 registration prep 2026-12-09
+new,West__1990_TableII,"Material type (e.g. histological, MRI)",histological (methacrylate-embedded sections; Timm staining),West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Method,stereological volume estimation (source studies),West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Measure type,group mean (mm3) with coefficient of variation,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Team,West,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Data role (primary/secondary/both),both,West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Source (if secondary),West & Schwerdtfeger (1985); Slomianka & West (1989); Slomianka et al. (1989); Coleman et al. (1987); West & Gundersen (1990),West 1990 registration prep 2026-12-09
+new,West__1990_TableII,recommendation,"Register, then re-run the reader to release the public TSV.",West 1990 registration prep 2026-12-09
+new,West__1990_TableII,Human visual check of snapshot,Pending,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Citation (APA 7th-Annotated),"West, M. J. (1990). Stereological studies of the hippocampus: A comparison of the hippocampal subdivisions of diverse species including hedgehogs, laboratory rodents, wild mice and men. In J. Storm-Mathisen, J. Zimmer, & O. P. Ottersen (Eds.), Progress in Brain Research (Vol. 83, pp. 13–36). Elsevier. https://doi.org/10.1016/S0079-6123(08)61238-8",West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,DOI if different from article or doi Alt,10.1016/S0079-6123(08)61238-8,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Item number,Table IV,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Item full original title,"TABLE IV. Estimates of N, number of neurons, and V, volume of the subdivisions (mm3) for each of the subdivisions of the hippocampus of humans and Wistar rats (unilateral values)",West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,"Source format (table, figure, text; legibility notes)","table; publisher PDF (Elsevier), printed p. 28; transcribed from the rendered page image (300 dpi)",West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,"Source filetype (pdf, xlsx, csv…)",pdf,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,N.B.,"Primary-data candidate H04. 45 analysis rows (5 subdivisions x 2 groups x 3 measures = 30 estimates, plus the 15 printed Humans/Wistar ratios). Human estimates re-report West & Gundersen 1990 (verified: printed FD neuron number is the mean of that item's five Table 2 counts); Wistar estimates re-report Slomianka et al. 1989; T and the ratios are computed in this chapter. Count once, at the primary source.",West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Progress stage,"Built 2026-12-08 (Buddy): manual snapshot from page images, R reader run on the VM, in-reader checks pass (T = V/N 10/10; printed ratios 15/15; cross-table vs Table II 9/10 with the Wistar FD warning documented); public TSV withheld pending this registration.",West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Snapshot frozen date (script is frozen OR no script / manual),2026-12-08,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Snashot locked,manual; frozen,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,"Snapshot filetype (csv, xlsx, tsv…)",csv,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Flags pre-addressed,"Cross-table: 2 x Table IV V vs Table II bilateral means agree within 0.3% except Wistar FD (15.76 vs 15.6, 1.0%); both tables kept as printed, warning documented in the item README",West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Flags possible,Table V caption (same page) misprints its input source as 'Table III' where Table IV is meant; Table V not built,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Topic,hippocampal formation,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Taxon,Homo sapiens; Rattus norvegicus (Wistar),West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Main Trait(s),"hippocampal subdivision neuron numbers, volumes and neuron territory (group means, unilateral) with coefficients of variation; printed human/rat ratios",West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,"Material type (e.g. histological, MRI)",histological (methacrylate-embedded sections; Giemsa staining),West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Method,stereological neuron-number and volume estimation (source studies),West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Measure type,"group mean (count, mm3, um3/neuron) with coefficient of variation",West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Team,West,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Data role (primary/secondary/both),both,West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Source (if secondary),West & Gundersen (1990); Slomianka et al. (1989),West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,recommendation,"Register, then re-run the reader to release the public TSV.",West 1990 registration prep 2026-12-09
+new,West__1990_TableIV,Human visual check of snapshot,Pending,West 1990 registration prep 2026-12-09

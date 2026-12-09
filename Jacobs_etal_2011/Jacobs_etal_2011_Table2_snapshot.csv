@@ -1,0 +1,46 @@
+"TABLE 2. Summary statistics for elephant neurons in frontal and occipital cortex. Values as printed: one row for each of the 41 individual neurons illustrated in Figs. 5, 6 and 7 (table footnote a), under the printed Frontal (22 neurons) and Occipital (19 neurons) subheadings. Column headings as printed, carrying the table's footnote letters: Cell (a), Vol. (b), TDL (c), MSL (c), DSC (d), DSN (e), DSD (f), Soma size (g), Soma depth (h); the footnotes are transcribed in the closing note. The printed dash in DSN and DSD marks neurons for which no spine count is printed (the aspiny neurons of Fig. 7, except bipolar 7F and multipolar 7J and 7K, which do print spine counts). MSL and DSD are the table's two derived ratio columns (MSL = TDL/DSC; DSD = DSN/TDL): they are transcribed here in full and verified by recomputation in the reader, but are not built as analysis rows.",,,,,,,,,
+Type,Cell,Vol.,TDL,MSL,DSC,DSN,DSD,Soma size,Soma depth
+Frontal,,,,,,,,,
+Crab-like,5A,"5,732","4,249",83,51,"2,863",0.67,439,424
+Superficial pyramidal,5B,"8,233","4,574",82,56,"2,036",0.45,286,741
+Superficial pyramidal,5C,"17,880","6,740",95,71,"4,162",0.62,478,691
+Superficial pyramidal,5D,"30,300","7,603",104,98,"4,839",0.64,479,818
+Superficial pyramidal,5E,"17,250","8,233",106,78,"5,379",0.65,506,875
+Fork,5F,"55,256","8,050",117,69,"4,685",0.58,"1,154","1,436"
+Inverted pyramidal,5G,"13,937","5,634",95,59,"2,608",0.46,681,"1,101"
+Inverted pyramidal,5H,"18,055","7,370",93,79,"3,012",0.41,706,"1,203"
+Matriarch,5I,"27,149","7,716",100,77,"2,489",0.32,"1,061","1,066"
+Matriarch,5J,"33,500","10,838",111,97,"5,856",0.54,766,"1,299"
+Matriarch,5K,"43,904","8,269",115,72,"3,977",0.48,973,"1,317"
+Matriarch,5L,"28,360","10,377",113,92,"5,430",0.52,799,"1,423"
+Multiapical pyramidal,5M,"54,261","6,742",98,69,"2,340",0.35,"1,552","1,662"
+Multipolar,7A,"10,843","6,879",186,37,–,–,387,"1,124"
+Multipolar,7B,"9,311","5,152",152,34,–,–,611,"1,069"
+Multipolar,7C,"11,905","3,778",114,33,–,–,801,"1,811"
+Multipolar,7D,"24,569","5,839",195,30,–,–,"1,375","2,027"
+Bipolar,7E,"13,497","5,883",115,51,–,–,757,"1,811"
+Bipolar,7F,"9,186","4,129",118,35,193,0.05,494,"1,132"
+Bipolar,7G,"8,510","3,996",125,32,–,–,351,"1,203"
+Bipolar,7H,"5,851","1,946",97,20,–,–,411,"1,893"
+Bipolar,7I,"13,160","4,248",112,38,–,–,737,"1,641"
+Occipital,,,,,,,,,
+Inverted pyramidal,6A,"5,173","3,465",96,36,"1,346",0.39,398,823
+Crab-like,6B,"4,596","2,500",104,24,"1,214",0.49,407,806
+Superficial pyramidal,6C,"10,897","5,921",82,72,"3,346",0.57,505,722
+Superficial pyramidal,6D,"16,264","5,509",115,48,"3,630",0.66,643,746
+Superficial pyramidal,6E,"11,312","6,752",83,81,"3,914",0.58,256,650
+Magnopyramidal,6F,"18,924","8,752",115,76,"4,094",0.47,780,"1,470"
+Magnopyramidal,6G,"76,591","7,925",113,70,"3,148",0.40,"2,015","1,487"
+Magnopyramidal,6H,"46,090","6,895",90,77,"2,296",0.33,"2,004","1,525"
+Horizontal pyramidal,6I,"29,131","7,554",113,67,"3,521",0.47,988,"1,571"
+Horizontal pyramidal,6J,"28,811","6,411",88,73,"2,853",0.44,941,"1,090"
+Multiapical pyramidal,6K,"35,055","4,428",84,53,"1,311",0.30,"1,562","1,536"
+Multiapical pyramidal,6L,"32,114","6,375",133,48,"2,291",0.36,"1,284","1,734"
+Flattened pyramidal,6M,"58,109","6,187",115,54,"2,293",0.37,"1,694","1,456"
+Flattened pyramidal,6N,"36,137","4,346",92,47,"1,706",0.39,"1,222","1,407"
+Crab-like,6O,"13,679","4,938",60,83,"1,949",0.39,689,"2,003"
+Flattened pyramidal,6P,"57,494","6,476",93,70,"2,674",0.41,"1,092","2,233"
+Multipolar,7J,"9,241","2,981",110,27,210,0.07,479,672
+Multipolar,7K,"5,788","2,134",71,30,34,0.02,423,704
+Neurogliaform,7L,"26,959","14,818",44,337,–,–,857,528
+"Footnotes as printed: a 'Refers to tracings of individual cells as indentified in Figs. 5, 6, 7' [sic: 'indentified' is the printed spelling]. b 'Volume in um3'. c 'Length in um'. d 'Number of segments per neuron'. e 'Number of spines per neuron'. f 'Number of spines per um of dendritic length'. g 'Soma size in um2'. h 'Soma depth in um from the pial surface'. The measures are defined on printed p. 277: Vol. is dendritic volume (determined from dendritic diameter throughout the cell); TDL is the summed length of all dendritic segments; MSL is the average length of each dendritic segment; DSC is the number of dendritic segments; DSN is the total number of spines on dendritic segments; DSD is the average number of spines per micron of dendritic length; soma size is the apparent surface area, traced at the soma's widest point in the two-dimensional plane; soma depth is from the pial surface. Recomputation from the printed values: MSL against round(TDL/DSC) reproduces the printed MSL exactly for 38 of the 41 neurons; the recomputation is one higher than printed for 5J (111.7 against 111) and one lower for 6O (59.5 against 60); for 5D it gives 78 against a printed 104 (from TDL 7,603 and DSC 98), so one of that row's three printed values is internally inconsistent. DSD against round(DSN/TDL, 2) reproduces the printed DSD for 31 of the 32 neurons with spine counts; 6J gives 0.45 against a printed 0.44. All values are kept exactly as printed. The study traced 75 neurons in two elephants (LA1, n = 46; LA3, n = 29; printed pp. 275-276); this table lists only the 41 neurons drawn in Figs. 5, 6 and 7, and it does not say which elephant any listed neuron came from. Neurons are listed in the printed order.",,,,,,,,,

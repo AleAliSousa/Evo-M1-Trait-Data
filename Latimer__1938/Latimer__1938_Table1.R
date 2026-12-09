@@ -32,8 +32,19 @@
 ## Provenance (author provenance at data-point level): the 104 adult cats (52
 ## males, 52 females) were dissected and weighed fresh for this study -- the
 ## same material as the body-weight paper (Latimer, 1936), but the nervous-
-## system weights are first published here, so every row is data_role =
-## "primary". Two downstream re-reports are documented in the folder README,
+## system weights are first published here, so the 28 sex-specific rows are
+## data_role = "primary". The 14 rows for the printed DIFFERENCE / P.E. DIFF.
+## column are data_role = "derived statistic": Latimer computed them from
+## this table's male and female averages and their probable errors (the
+## definition is printed on p. 398); they are not measurements.
+##
+## AMENDMENT (2026-12-09, owner's decision): as first registered (PR #186,
+## registry row 1490) this item kept the difference column in the snapshot
+## only, verified by the recomputation check (5) below. The owner then
+## decided the 14 printed difference values are carried as analysis rows,
+## flagged "derived statistic", bringing the item to 42 analysis rows. The
+## snapshot is unchanged by the amendment. Two downstream re-reports are
+## documented in the folder README,
 ## not here: Latimer (1956), Table 2, re-reports the male means for the cat in
 ## mg (brain stem 2980 = mesencephalon + medulla, prosencephalon 20610,
 ## cerebellum 3960), and a compilation already in the dataset carries the male
@@ -125,16 +136,41 @@ for (i in seq_len(nrow(dat))) {
       data_role = "primary", provenance = prov,
       source = item_name, stringsAsFactors = FALSE)
   }
+  ## The printed DIFFERENCE / P.E. DIFF. column: one derived-statistic row per
+  ## printed row (owner's decision, 2026-12-09). sex follows the registered
+  ## Latimer_Sawin_1955 items' label for sex-comparison rows.
+  dprov <- paste0("derived statistic computed by Latimer from this table's male and female ",
+                  "averages and their probable errors (printed p. 398: the difference between ",
+                  "the means divided by the probable error of the difference); not a measurement; ",
+                  "the male and female averages it derives from are the two rows above it in this item")
+  if (dat$structure[i] %in% names(prov_extra)) dprov <- paste0(dprov, prov_extra[[dat$structure[i]]])
+  rows[[length(rows) + 1L]] <- data.frame(
+    species_as_published = "cat", species = "Felis catus", common_name = "Cat",
+    strain = "", sex = "male vs female", age_class = "adult", n_specimens = 104L,
+    table_part = dat$table_part[i], structure = dat$structure[i],
+    measure = "difference between the sex means / probable error of the difference",
+    value_mean = dat$Diff[i],
+    value_dispersion_printed = NA_real_,
+    coefficient_of_variation_pct = NA_real_,
+    cv_dispersion_printed = NA_real_,
+    dispersion_measure = "not applicable: the value is itself the ratio of the sex-mean difference to its probable error; no +/- is printed for this column",
+    data_role = "derived statistic", provenance = dprov,
+    source = item_name, stringsAsFactors = FALSE)
 }
 final.dataframe <- do.call(rbind, rows)
 
 ## In-memory table checks (never written to a file). Mismatches warn; values
 ## stay as printed and are explained in the item README.
-stopifnot(nrow(final.dataframe) == 28L,
-          all(final.dataframe$value_mean > 0),
-          all(final.dataframe$value_dispersion_printed > 0),
-          all(final.dataframe$coefficient_of_variation_pct > 0),
-          all(final.dataframe$cv_dispersion_printed > 0))
+prim <- final.dataframe[final.dataframe$data_role == "primary", ]
+diffs <- final.dataframe[final.dataframe$data_role == "derived statistic", ]
+stopifnot(nrow(final.dataframe) == 42L, nrow(prim) == 28L, nrow(diffs) == 14L,
+          all(prim$value_mean > 0),
+          all(prim$value_dispersion_printed > 0),
+          all(prim$coefficient_of_variation_pct > 0),
+          all(prim$cv_dispersion_printed > 0),
+          !anyNA(diffs$value_mean), all(diffs$value_mean >= 0),
+          all(is.na(diffs$value_dispersion_printed)),
+          all(is.na(diffs$coefficient_of_variation_pct)))
 getv <- function(part, structure, sex, col = "value_mean") {
   v <- final.dataframe[[col]][final.dataframe$table_part == part &
                               final.dataframe$structure == structure &
@@ -193,18 +229,18 @@ message(item_name, ": text average-CV checks reproduced: ", n_avg_ok, "/8")
 ## the part A females Eyeballs CV +/- (printed 0.79, recomputed 0.63).
 pe_cv <- function(cv) 0.6745 * cv / sqrt(2 * 52)
 n_pe_ok <- 0L; pe_bad <- character()
-for (i in seq_len(nrow(final.dataframe))) {
-  rec <- pe_cv(final.dataframe$coefficient_of_variation_pct[i])
-  if (abs(rec - final.dataframe$cv_dispersion_printed[i]) <= 0.10) {
+for (i in seq_len(nrow(prim))) {
+  rec <- pe_cv(prim$coefficient_of_variation_pct[i])
+  if (abs(rec - prim$cv_dispersion_printed[i]) <= 0.10) {
     n_pe_ok <- n_pe_ok + 1L
   } else {
-    pe_bad <- c(pe_bad, paste0(final.dataframe$table_part[i], " ", final.dataframe$structure[i],
-                               " (", final.dataframe$sex[i], "s): printed +/- ",
-                               final.dataframe$cv_dispersion_printed[i],
+    pe_bad <- c(pe_bad, paste0(prim$table_part[i], " ", prim$structure[i],
+                               " (", prim$sex[i], "s): printed +/- ",
+                               prim$cv_dispersion_printed[i],
                                ", recomputed ", round(rec, 2)))
   }
 }
-message(item_name, ": CV +/- probable-error consistency: ", n_pe_ok, "/28")
+message(item_name, ": CV +/- probable-error consistency: ", n_pe_ok, "/", nrow(prim))
 if (length(pe_bad)) warning(item_name, ": CV +/- values failing the probable-error ",
                             "recomputation (kept as printed, see README): ",
                             paste(pe_bad, collapse = "; "))
@@ -237,7 +273,8 @@ for (p in c("B", "C")) for (st in names(t3[[p]])) for (k in 1:2) {
 }
 message(item_name, ": Table 3 adult-column cross-check: ", n_t3, "/14")
 if (n_t3 < 14L) warning(item_name, ": a part B/C average disagrees with Table 3")
-message(item_name, ": table checks done (28 analysis rows from 14 printed rows)")
+message(item_name, ": table checks done (42 analysis rows from 14 printed rows: ",
+        "28 primary sex-specific averages + 14 derived difference statistics)")
 
 utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")),
                  row.names = FALSE, na = "NA")

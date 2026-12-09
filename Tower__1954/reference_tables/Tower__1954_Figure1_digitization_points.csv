@@ -1,0 +1,19 @@
+point_id,series_as_printed,plot_symbol,taxon_as_printed,brain_weight_g_as_captioned,centre_x_px,centre_y_px,centre_method,note
+x01,"Tower and Elliott ('52a) and present study",cross,Mouse,0.4,712.0,534.0,"connected-component bounding-box centre, confirmed by template fit against the rat cross (best placements 712/533.5 and 712/534.5, tied)","cross sits on the dashed regression line; a dash segment touches its upper right but does not extend the bounding box"
+x02,"Tower and Elliott ('52a) and present study",cross,Rat,1.6,916.0,578.5,connected-component bounding-box centre,
+x03,"Tower and Elliott ('52a) and present study",cross,Guinea pig,4.75,1075.5,682.0,connected-component bounding-box centre,"cross plotted slightly below the dashed line, as printed"
+x04,"Tower and Elliott ('52a) and present study",cross,Rabbit,9.3,1174.5,709.5,connected-component bounding-box centre,
+x05,"Tower and Elliott ('52a) and present study",cross,Cat,31,1354.5,761.0,connected-component bounding-box centre,
+x06,"Tower and Elliott ('52a) and present study",cross,Dog,65,1463.0,796.0,connected-component bounding-box centre,
+x07,"Tower and Elliott ('52a) and present study",cross,"monkey (Macaca)",88.5,1510.0,815.5,connected-component bounding-box centre,"caption prints 'monkey (Macaca)'; the label above the plot prints 'MACACCA' [sic]"
+x08,"Tower and Elliott ('52a) and present study",cross,Beef,375,1724.5,887.0,connected-component bounding-box centre,
+x09,"Tower and Elliott ('52a) and present study",cross,Man,1320,1912.5,932.0,connected-component bounding-box centre,"Tower and Elliott's human material came from patients with focal cortical seizures (text, printed p. 26); the paper excludes this point from its correlation"
+x10,"Tower and Elliott ('52a) and present study",cross,Elephant,6075,2135.0,979.5,"template fit: the elephant and fin whale crosses overlap into one component; two placements of the rat-cross template were fitted jointly (symmetric difference 90 px, next best 94); centre is the left placement","reading half-width 3 px (overlap); the text average for the same material is 6900 neurones per cu. mm. (3 sections, 6700-7100)"
+x11,"Tower and Elliott ('52a) and present study",cross,Fin whale,6785,2149.0,981.5,"template fit, right placement of the joint fit described for x10","reading half-width 3 px (overlap); the text average for the same material is 6800 neurones per cu. mm. (14 sections from brains Cst I and C293, 6500-7100)"
+d01,"Shariff ('53)",filled circle,Tarsius,4,1049.0,521.5,connected-component bounding-box centre,
+d02,"Shariff ('53)",filled circle,Hapale,8,1154.0,610.0,connected-component bounding-box centre,
+d03,"Shariff ('53)",filled circle,Cercopithecus,67,1468.0,658.0,connected-component bounding-box centre,
+d04,"Shariff ('53)",filled circle,Chimpanzee,375,1725.0,689.5,connected-component bounding-box centre,"plotted above the dotted regression line, as printed"
+d05,"Shariff ('53)",filled circle,Man,1320,1911.5,838.5,connected-component bounding-box centre,
+s01,"Sugita ('18a)",circle with centre point,Rat,1.6,914.0,618.0,connected-component bounding-box centre,"value averaged by Tower from Sugita's data; the text (printed p. 27) gives about 80000 neurones per cu. mm."
+e01,"von Economo ('26)",open circle,Man,1320,1910.5,794.5,connected-component bounding-box centre,"value calculated by Tower from von Economo's data; the text (printed p. 27) gives about 24300 neurones per cu. mm."

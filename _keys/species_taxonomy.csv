@@ -33,7 +33,7 @@ Abyssorchomene plebs,Amphipoda,Lysianassidae,Curated genus fallback: https://www
 Acacia rat,Rodentia,Muridae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv,Thallomys
 Acadian flycatcher,Passeriformes,Tyrannidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Empidonax
 Acanthagenys rufogularis,Passeriformes,Meliphagidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Acanthagenys
-Acanthamoeba sp.,Amoebida,Acanthamoebidae,Family-to-order lookup (Acanthamoebidae; species reference / published taxonomy),Acanthamoeba
+Acanthamoeba,Amoebida,Acanthamoebidae,Family-to-order lookup (Acanthamoebidae; species reference / published taxonomy),Acanthamoeba
 Acanthamoeba castellanii,Amoebida,Acanthamoebidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Acanthamoeba
 Acanthamoeba palestinensis,Amoebida,Acanthamoebidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Acanthamoeba
 Acanthamoeba rhysodes,Amoebida,Acanthamoebidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Acanthamoeba
@@ -50,12 +50,12 @@ Acanthiza uropygialis,Passeriformes,Acanthizidae,Published taxonomy (exact label
 Acanthochromis polyacanthus,Perciformes,Pomacentridae,Family-to-order lookup (Pomacentridae; species reference / published taxonomy),Acanthochromis
 Acanthodactylus pardalis,Squamata,Lacertidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Acanthodactylus
 Acanthoderes circumflexa,Coleoptera,Cerambycidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Acanthoderes
-Acanthomysis sp.,Mysida,Mysidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=236553,Acanthomysis
+Acanthomysis,Mysida,Mysidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=236553,Acanthomysis
 Acanthopagrus schlegelii,Perciformes,Sparidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Acanthopagrus
 Acanthorhynchus tenuirostris,Passeriformes,Meliphagidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Acanthorhynchus
 Acanthosaura armata,Squamata,Agamidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Acanthosaura
 Acantiomysis pseudomacropsis,Mysida,Mysidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Acanthomysis+pseudomacropsis&kingdom=Animalia; Source-reviewed classification query Acanthomysis pseudomacropsis; EXACT synonym: Acanthomysis pseudomacropsis; matched Acanthomysis pseudomacropsis,Xenacanthomysis
-Acartia sp.,Calanoida,Acartiidae,Family-to-order lookup (Acartiidae; species reference / published taxonomy),Acartia
+Acartia,Calanoida,Acartiidae,Family-to-order lookup (Acartiidae; species reference / published taxonomy),Acartia
 Acartia australis,Calanoida,Acartiidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Acartia
 Acartia clausi,Calanoida,Acartiidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Acartia
 Acartia longiremis,Calanoida,Acartiidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Acartia
@@ -931,7 +931,7 @@ Belding's ground squirrel,Rodentia,Sciuridae,Published taxonomy (exact label): 1
 Belomys pearsonii,Rodentia,Sciuridae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Belomys
 Berardius arnuxii,Artiodactyla,Ziphiidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Berardius
 Berardius bairdii,Artiodactyla,Ziphiidae,Family-to-order lookup (Ziphiidae; species reference / published taxonomy),Berardius
-Beroe sp.,Beroida,Beroidae,Family-to-order lookup (Beroidae; species reference / published taxonomy),Beroe
+Beroe,Beroida,Beroidae,Family-to-order lookup (Beroidae; species reference / published taxonomy),Beroe
 Beroe cucumia,Beroida,Beroidae,Family-to-order lookup (Beroidae; species reference / published taxonomy),Beroe
 Beroe cucumis,Beroida,Beroidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Beroe
 Beroe ovata,Beroida,Beroidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Beroe
@@ -1035,7 +1035,7 @@ Botaurus lentiginosus,Pelecaniformes,Ardeidae,Published taxonomy (exact label): 
 Botaurus poiciloptilus,Pelecaniformes,Ardeidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Botaurus
 Botta's pocket gopher,Rodentia,Geomyidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Thomomys
 Brachaelurus waddi,Orectolobiformes,Brachaeluridae,Species reference: NCBI:taxid; class=Chondrichthyes,Brachaelurus
-Brachiomonas sp.,Chlamydomonadales,Chlamydomonadaceae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=284741,Brachiomonas
+Brachiomonas,Chlamydomonadales,Chlamydomonadaceae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=284741,Brachiomonas
 Brachiones przewalskii,Rodentia,Muridae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Brachiones
 Brachygastra smithii,Hymenoptera,Vespidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Brachygastra
 Brachylagus idahoensis,Lagomorpha,Leporidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Brachylagus
@@ -1175,12 +1175,12 @@ Calabar angwantibo,Primates,Lorisidae,Published taxonomy (exact label): 10.1093%
 Calamanthus campestris,Passeriformes,Acanthizidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Calamanthus
 Calamanthus fuliginosus,Passeriformes,Acanthizidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Calamanthus
 Calamospiza melanocorys,Passeriformes,,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Calamospiza
-Calanoides sp.,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Calanoides
+Calanoides,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Calanoides
 Calanoides acutus,Calanoida,Calanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Calanoides
-Calanopia sp.,Calanoida,Pontellidae,Family-to-order lookup (Pontellidae; species reference / published taxonomy),Calanopia
+Calanopia,Calanoida,Pontellidae,Family-to-order lookup (Pontellidae; species reference / published taxonomy),Calanopia
 Calanopia eliptica,Calanoida,Pontellidae,Family-to-order lookup (Pontellidae; species reference / published taxonomy),Calanopia
 Calanopia elliptica,Calanoida,Pontellidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Calanopia
-Calanus sp.,Calanoida,Calanidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Calanidae&kingdom=Animalia; Source-reviewed classification query Calanidae; EXACT name: Calanidae; matched Calanidae,Calanus
+Calanus,Calanoida,Calanidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Calanidae&kingdom=Animalia; Source-reviewed classification query Calanidae; EXACT name: Calanidae; matched Calanidae,Calanus
 Calanus cristatus,Calanoida,Calanidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Calanus+cristatus&kingdom=Animalia; EXACT synonym: Calanus cristatus; matched Calanus cristatus,Neocalanus
 Calanus finmarchicus,Calanoida,Calanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Calanus
 Calanus glacialis,Calanoida,Calanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Calanus
@@ -1562,7 +1562,7 @@ Centrocercus urophasianus,Galliformes,Phasianidae,Published taxonomy (exact labe
 Centronycteris centralis,Chiroptera,Emballonuridae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Centronycteris
 Centronycteris maximiliani,Chiroptera,Emballonuridae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Centronycteris
 Centropagea brachiatus,Calanoida,Centropagidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Centropages+brachiatus&kingdom=Animalia; Source-reviewed classification query Centropages brachiatus; EXACT name: Centropages brachiatus; matched Centropages brachiatus,Centropages
-Centropages sp.,Calanoida,Centropagidae,Family-to-order lookup (Centropagidae; species reference / published taxonomy),Centropages
+Centropages,Calanoida,Centropagidae,Family-to-order lookup (Centropagidae; species reference / published taxonomy),Centropages
 Centropages abdominalis,Calanoida,Centropagidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Centropages
 Centropages abdominaris,Calanoida,Centropagidae,Family-to-order lookup (Centropagidae; species reference / published taxonomy),Centropages
 Centropages brachiatus,Calanoida,Centropagidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Centropages
@@ -1736,7 +1736,7 @@ Chaerophon limbatus,Chiroptera,Molossidae,Published taxonomy (exact label): 10.1
 Chaeropus ecaudatus,Peramelemorphia,Chaeropodidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Chaeropus
 Chaetocauda sichuanensis,Rodentia,Gliridae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Chaetocauda
 Chaetocercus mulsant,Apodiformes,Trochilidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Chaetocercus
-Chaetoceros sp.,Chaetocerotales,Chaetocerotaceae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=49237,Chaetoceros
+Chaetoceros,Chaetocerotales,Chaetocerotaceae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=49237,Chaetoceros
 Chaetodipterus faber,Ephippiformes,Ephippidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=75017,Chaetodipterus
 Chaetodipus arenarius,Rodentia,Heteromyidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Chaetodipus
 Chaetodipus artus,Rodentia,Heteromyidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Chaetodipus
@@ -2494,7 +2494,7 @@ Cryptotis squamipes,Eulipotyphla,Soricidae,Published taxonomy (exact label): 10.
 Cryptotis tamensis,Eulipotyphla,Soricidae,Family-to-order lookup (Soricidae; species reference / published taxonomy),Cryptotis
 Cryptotis thomasi,Eulipotyphla,Soricidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Cryptotis
 Cryptotis tropicalis,Eulipotyphla,Soricidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Cryptotis
-Crystallomia sp.,Siphonophorae,Agalmatidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Crystallomia&kingdom=Animalia; EXACT synonym: Crystallomia; matched Crystallomia,Agalma
+Crystallomia,Siphonophorae,Agalmatidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Crystallomia&kingdom=Animalia; EXACT synonym: Crystallomia; matched Crystallomia,Agalma
 Ctenodactylus gundi,Rodentia,Ctenodactylidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Ctenodactylus
 Ctenodactylus vali,Rodentia,Ctenodactylidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Ctenodactylus
 Ctenomys argentinus,Rodentia,Ctenomyidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Ctenomys
@@ -2875,7 +2875,7 @@ Diaemus youngi,Chiroptera,Phyllostomidae,Published taxonomy (exact label): 10.10
 Diaemus youngi (DES),Chiroptera,,Inferred from genus (one recorded order; species reference / published taxonomy),Diaemus
 Diamondback terrapin,Testudines,Emydidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv,Malaclemys
 Diaphus theta,Myctophiformes,Myctophidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Diaphus
-Diastylis sp.,Cumacea,Diastylidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27414,Diastylis
+Diastylis,Cumacea,Diastylidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27414,Diastylis
 Dicaeum hirundinaceum,Passeriformes,Dicaeidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Dicaeum
 Dicentrarchus labrax,Perciformes,Moronidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv,Dicentrarchus
 Diceroprocta apache,Hemiptera,Cicadidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Diceroprocta
@@ -2915,7 +2915,7 @@ Didelphis spp,Didelphimorphia,Didelphidae,Family-to-order lookup (Didelphidae; s
 Didelphis virginiana,Didelphimorphia,Didelphidae,Species reference: NCBI:taxid,Didelphis
 Didinium nasutum,Haptorida,Didiniidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Didinium
 Diencephalon,,,Not recorded,
-Difflugia sp.,Arcellinida,Difflugiidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1165355,Difflugia
+Difflugia,Arcellinida,Difflugiidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1165355,Difflugia
 Dileptus cygnus,Dileptida,Dileptidae,Family-to-order lookup (Dileptidae; species reference / published taxonomy),Dileptus
 Dinaromys bogdanovi,Rodentia,Cricetidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Dinaromys
 Dinomys branickii,Rodentia,Dinomyidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Dinomys
@@ -2923,8 +2923,8 @@ Diomedea chrysostoma,Procellariiformes,Diomedeidae,Family-to-order lookup (Diome
 Diomedea exulans,Procellariiformes,Diomedeidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Diomedea
 Diomedea immutabilis,Procellariiformes,Diomedeidae,Family-to-order lookup (Diomedeidae; species reference / published taxonomy),Diomedea
 Diomys crumpi,Rodentia,Muridae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Diomys
-Diophrys sp.,Euplotida,Uronychiidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=132686,Diophrys
-Diphyes sp.,Siphonophorae,,Inferred from genus (one recorded order; species reference / published taxonomy),Diphyes
+Diophrys,Euplotida,Uronychiidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=132686,Diophrys
+Diphyes,Siphonophorae,,Inferred from genus (one recorded order; species reference / published taxonomy),Diphyes
 Diphyes antarctica,Siphonophorae,Diphyidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Diphyes
 Diphyes dispar,Siphonophorae,Diphyidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Diphyes
 Diphylla ecaudata,Chiroptera,Phyllostomidae,Species reference: NCBI:taxid,Diphylla
@@ -3388,7 +3388,7 @@ Eubalaena australis,Artiodactyla,Balaenidae,Species reference: NCBI verified 202
 Eubalaena glacialis,Artiodactyla,Balaenidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Eubalaena
 Eubalaena japonica,Artiodactyla,Balaenidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Eubalaena
 Eublaberus posticus,Blattodea,Blaberidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Eublaberus
-Eucalanus sp.,Calanoida,Eucalanidae,Family-to-order lookup (Eucalanidae; species reference / published taxonomy),Eucalanus
+Eucalanus,Calanoida,Eucalanidae,Family-to-order lookup (Eucalanidae; species reference / published taxonomy),Eucalanus
 Eucalanus attenuatus,Calanoida,Eucalanidae,Family-to-order lookup (Eucalanidae; species reference / published taxonomy),Eucalanus
 Eucalanus bungii,Calanoida,Eucalanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Eucalanus
 Eucalanus subcrassus,Calanoida,Eucalanidae,Family-to-order lookup (Eucalanidae; species reference / published taxonomy),Eucalanus
@@ -4762,7 +4762,7 @@ Lampanyctus ritteri,Myctophiformes,Myctophidae,Curated genus fallback: https://w
 Lampetra fluviatilis,Petromyzontiformes,Petromyzontidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv,Lampetra
 Lampornis clemenciae,Apodiformes,Trochilidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Lampornis
 Lampronycteris brachyotis,Chiroptera,Phyllostomidae,Species reference: NCBI:taxid,Lampronycteris
-Lamprops sp.,Cumacea,Lampropidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1100066,Lamprops
+Lamprops,Cumacea,Lampropidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1100066,Lamprops
 Lanius collurio,Passeriformes,Laniidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Lanius
 Lanius cristatus,Passeriformes,Laniidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Lanius
 Lanius excubitor,Passeriformes,Laniidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Lanius
@@ -4938,7 +4938,7 @@ Leporillus conditor,Rodentia,Muridae,Published taxonomy (exact label): 10.1093%2
 Leptadapis magnus,Primates,Adapidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Leptadapis+magnus&kingdom=Animalia; EXACT synonym: Leptadapis magnus; matched Leptadapis magnus,Leptadapis
 Leptadapis sp.,Primates,Adapidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Leptadapis&kingdom=Animalia; EXACT name: Leptadapis; matched Leptadapis,Leptadapis
 Leptailurus serval,Carnivora,Felidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Leptailurus
-Leptocuma sp.,Cumacea,Bodotriidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=199733,Leptocuma
+Leptocuma,Cumacea,Bodotriidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=199733,Leptocuma
 Leptocylindricus danicus,Leptocylindrales,Leptocylindraceae,Navigation taxonomy fallback (PBDB): https://paleobiodb.org/data1.2/taxa/list.json?name=Leptocylindrus&show=class%2Cref; Source-reviewed classification query Leptocylindrus danicus; exact name: Leptocylindrus; matched Leptocylindrus,Leptocylindrus
 Leptocylindrus danicus,Leptocylindrales,Leptocylindraceae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Leptocylindrus
 Leptogenys attenuata,Hymenoptera,Formicidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Leptogenys
@@ -5670,7 +5670,7 @@ Mesechinus hughi,Eulipotyphla,Erinaceidae,Published taxonomy (exact label): 10.1
 Mesembriomys gouldii,Rodentia,Muridae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Mesembriomys
 Mesembriomys macrurus,Rodentia,Muridae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Mesembriomys
 Mesencephalon,,,Not recorded,
-Mesocalanus sp.,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Mesocalanus
+Mesocalanus,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Mesocalanus
 Mesocalanus tenuicornis,Calanoida,Calanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Mesocalanus
 Mesocapromys angelcabrerai,Rodentia,Capromyidae,Family-to-order lookup (Capromyidae; species reference / published taxonomy),Mesocapromys
 Mesocapromys auritus,Rodentia,Capromyidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Mesocapromys
@@ -5716,7 +5716,7 @@ Metaphidippus vitis,Araneae,Salticidae,Published taxonomy (exact label): 10.1038
 Metasthenurus newtonae,Diprotodontia,Macropodidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Metasthenurus+newtonae&kingdom=Animalia; EXACT name: Metasthenurus newtonae; matched Metasthenurus newtonae,Metasthenurus
 Metazygia rogenhoferi,Araneae,Araneidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Metazygia
 Metopsilus porcellus,Lepidoptera,Sphingidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Metopsilus+porcellus&kingdom=Animalia; EXACT synonym: Metopsilus porcellus; matched Metopsilus porcellus,Deilephila
-Metridia sp.,Calanoida,Metridinidae,Family-to-order lookup (Metridinidae; species reference / published taxonomy),Metridia
+Metridia,Calanoida,Metridinidae,Family-to-order lookup (Metridinidae; species reference / published taxonomy),Metridia
 Metridia gerlachei,Calanoida,Metridinidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Metridia
 Metridia longa,Calanoida,Metridinidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Metridia
 Metridia pacifica,Calanoida,Metridinidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Metridia
@@ -6542,7 +6542,7 @@ Nanger granti,Artiodactyla,Bovidae,Species reference: NCBI:taxid,Nanger
 Nanger soemmerringii,Artiodactyla,Bovidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Nanger
 Nannobrachium regale,Myctophiformes,Myctophidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Nannobrachium
 Nannobrachium ritteri,Myctophiformes,Myctophidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Nannobrachium
-Nannocalanus sp.,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Nannocalanus
+Nannocalanus,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Nannocalanus
 Nannocalanus minor,Calanoida,Calanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Nannocalanus
 Nannodectes gidleyi,Primates,Plesiadapidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Nannodectes+gidleyi&kingdom=Animalia; EXACT synonym: Nannodectes gidleyi; matched Nannodectes gidleyi,Nannodectes
 Nannodectes intermedius,Primates,Plesiadapidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Nannodectes+intermedius&kingdom=Animalia; EXACT synonym: Nannodectes intermedius; matched Nannodectes intermedius,Nannodectes
@@ -6624,7 +6624,7 @@ Nematobrachion flexipes,Euphausiacea,Euphausiidae,Curated genus fallback: https:
 Nematobrachion sexspinosum,Euphausiacea,Euphausiidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=149065,Nematobrachion
 Nematobrachion sexspinosus,Euphausiacea,Euphausiidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=149065,Nematobrachion
 Nematoscelis megalops,Euphausiacea,Euphausiidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3092283,Nematoscelis
-Neocalanus sp.,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Neocalanus
+Neocalanus,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Neocalanus
 Neocalanus cristatus,Calanoida,Calanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Neocalanus
 Neocalanus gracilis,Calanoida,Calanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Neocalanus
 Neocalanus plumchrus,Calanoida,Calanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Neocalanus
@@ -7041,7 +7041,7 @@ Ochotona thibetana,Lagomorpha,Ochotonidae,Published taxonomy (exact label): 10.1
 Ochotona thomasi,Lagomorpha,Ochotonidae,Family-to-order lookup (Ochotonidae; species reference / published taxonomy),Ochotona
 Ochotona turuchanensis,Lagomorpha,Ochotonidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Ochotona
 Ochotona whartoni,Lagomorpha,Ochotonidae,Family-to-order lookup (Ochotonidae; species reference / published taxonomy),Ochotona
-Ochromonas sp.,Chromulinales,Chromulinaceae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2985,Ochromonas
+Ochromonas,Chromulinales,Chromulinaceae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2985,Ochromonas
 Ochrotomys nuttalli,Rodentia,Cricetidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Ochrotomys
 Ocreatus underwoodii,Apodiformes,Trochilidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Ocreatus
 Octodon bridgesi,Rodentia,Octodontidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Octodon
@@ -7449,7 +7449,7 @@ Pappogeomys spp,Rodentia,Geomyidae,Family-to-order lookup (Geomyidae; species re
 Pappogeomys tylorhinus,Rodentia,Geomyidae,Family-to-order lookup (Geomyidae; species reference / published taxonomy),Pappogeomys
 Pappogeomys zinseri,Rodentia,Geomyidae,Family-to-order lookup (Geomyidae; species reference / published taxonomy),Pappogeomys
 Parabuteo unicinctus,Accipitriformes,Accipitridae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Parabuteo
-Paracalanus sp.,Calanoida,Paracalanidae,Family-to-order lookup (Paracalanidae; species reference / published taxonomy),Paracalanus
+Paracalanus,Calanoida,Paracalanidae,Family-to-order lookup (Paracalanidae; species reference / published taxonomy),Paracalanus
 Paracalanus aculeatus,Calanoida,Paracalanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Paracalanus
 Paracalanus parvus,Calanoida,Paracalanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Paracalanus
 Paraceros fragilis,Artiodactyla,Cervidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Paraceros+fragilis&kingdom=Animalia; EXACT synonym: Paraceros fragilis; matched Paraceros fragilis,Paraceros
@@ -7640,6 +7640,7 @@ Perognathus nelsoni,Rodentia,,Inferred from genus (one recorded order; species r
 Perognathus parvus,Rodentia,Heteromyidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Perognathus
 Perognathus penicillatus,Rodentia,,Inferred from genus (one recorded order; species reference / published taxonomy),Perognathus
 Perognathus xanthanotus,Rodentia,,Inferred from genus (one recorded order; species reference / published taxonomy),Perognathus
+Peromyscus,Rodentia,Cricetidae,Family-to-order lookup (Cricetidae; species reference / published taxonomy),Peromyscus
 Peromyscus attwateri,Rodentia,Cricetidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Peromyscus
 Peromyscus aztecus,Rodentia,Cricetidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Peromyscus
 Peromyscus beatae,Rodentia,Cricetidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Peromyscus
@@ -7793,7 +7794,7 @@ Pezoporus wallicus,Psittaciformes,,Published taxonomy (exact label): 10.1038%2Fs
 Phacochoerus aethiopicus,Artiodactyla,Suidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Phacochoerus
 Phacochoerus africanus,Artiodactyla,Suidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Phacochoerus
 Phaenomys ferrugineus,Rodentia,Cricetidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Phaenomys
-Phaeocystis sp.,Phaeocystales,Phaeocystaceae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=33656,Phaeocystis
+Phaeocystis,Phaeocystales,Phaeocystaceae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=33656,Phaeocystis
 Phaeodactylum tricornutum,Naviculales,Phaeodactylaceae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Phaeodactylum
 Phaethon lepturus,Phaethontiformes,Phaethontidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Phaethon
 Phaethon rubricauda,Phaethontiformes,Phaethontidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Phaethon
@@ -8109,6 +8110,7 @@ Pitymys multiplex,Rodentia,Cricetidae,Navigation taxonomy fallback (MDD v2.5): h
 Pitymys ochrogaster,Rodentia,Cricetidae,Navigation taxonomy fallback (MDD v2.5): https://www.mammaldiversity.org/taxon/1002093; exact documented synonym: Pitymys ochrogaster; matched Microtus ochrogaster,Microtus
 Pitymys sikimensis,Rodentia,Cricetidae,Navigation taxonomy fallback (MDD v2.5): https://www.mammaldiversity.org/taxon/1002120; exact documented synonym: Pitymys sikimensis; matched Neodon sikimensis,Neodon
 Pitymys subterraneus,Rodentia,Cricetidae,Navigation taxonomy fallback (MDD v2.5): https://www.mammaldiversity.org/taxon/1002104; exact documented synonym: Pitymys subterraneus; matched Microtus subterraneus,Microtus
+Placus,Prorodontida,Placidae,Family-to-order lookup (Placidae; species reference / published taxonomy),Placus
 Placus sp.,Prorodontida,Placidae,Family-to-order lookup (Placidae; species reference / published taxonomy),Placus
 Plagiodontia aedium,Rodentia,Capromyidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Plagiodontia
 Plagiodontia araeum,Rodentia,Capromyidae,Family-to-order lookup (Capromyidae; species reference / published taxonomy),Plagiodontia
@@ -8304,7 +8306,7 @@ Pongo sp.,Primates,Hominidae,Species reference: NCBI:name; taxid reconciled agai
 Pongo spp,Primates,Hominidae,Family-to-order lookup (Hominidae; species reference / published taxonomy),Pongo
 Pongo tapanuliensis,Primates,Hominidae,Family-to-order lookup (Hominidae; species reference / published taxonomy),Pongo
 Pontella danae,Calanoida,Pontellidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Pontella
-Pontogeneia sp.,Amphipoda,Pontogeneiidae,Family-to-order lookup (Pontogeneiidae; species reference / published taxonomy),Pontogeneia
+Pontogeneia,Amphipoda,Pontogeneiidae,Family-to-order lookup (Pontogeneiidae; species reference / published taxonomy),Pontogeneia
 Pontoporia blainvillei,Artiodactyla,Pontoporiidae,Species reference: NCBI:taxid,Pontoporia
 Pooecetes gramineus,Passeriformes,,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Pooecetes
 Popilius sp.,Coleoptera,Passalidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Popilius
@@ -8475,7 +8477,7 @@ Profelis aurata,Carnivora,Felidae,Published taxonomy (exact label): 10.1093%2Fna
 Progne subis,Passeriformes,Hirundinidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Progne
 Prolagus sardus,Lagomorpha,Prolagidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Prolagus
 Prolemur simus,Primates,Lemuridae,Published taxonomy (exact label): https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1328070,Prolemur
-Promachus sp.,Diptera,Asilidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=247552,Promachus
+Promachus,Diptera,Asilidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=247552,Promachus
 Prometheomys schaposchnikowi,Rodentia,Cricetidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Prometheomys
 Promops centralis,Chiroptera,Molossidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Promops
 Promops davisoni,Chiroptera,Molossidae,Family-to-order lookup (Molossidae; species reference / published taxonomy),Promops
@@ -8550,7 +8552,7 @@ Pseudantechinus woolleyae,Dasyuromorphia,Dasyuridae,Published taxonomy (exact la
 Pseudoautomeris salmonea,Lepidoptera,Saturniidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Pseudoautomeris
 Pseudobathylagus milleri,Osmeriformes,Bathylagidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Pseudobathylagus
 Pseudoberylmys muongbangensis,Rodentia,Muridae,Navigation taxonomy fallback (MDD v2.5): https://www.mammaldiversity.org/taxon/1003505; exact documented synonym: Pseudoberylmys muongbangensis; matched Berylmys bowersii,Berylmys
-Pseudocalanus sp.,Calanoida,Clausocalanidae,Family-to-order lookup (Clausocalanidae; species reference / published taxonomy),Pseudocalanus
+Pseudocalanus,Calanoida,Clausocalanidae,Family-to-order lookup (Clausocalanidae; species reference / published taxonomy),Pseudocalanus
 Pseudocalanus elongatus,Calanoida,Clausocalanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Pseudocalanus
 Pseudocheirus canescens,Diprotodontia,Pseudocheiridae,Family-to-order lookup (Pseudocheiridae; species reference / published taxonomy),Pseudocheirus
 Pseudocheirus caroli,Diprotodontia,Pseudocheiridae,Family-to-order lookup (Pseudocheiridae; species reference / published taxonomy),Pseudocheirus
@@ -8576,7 +8578,7 @@ Pseudochirulus larvatus,Diprotodontia,Pseudocheiridae,Family-to-order lookup (Ps
 Pseudochirulus mayeri,Diprotodontia,Pseudocheiridae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Pseudochirulus
 Pseudochirulus schlegeli,Diprotodontia,Pseudocheiridae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Pseudochirulus
 Pseudochirulus schlegelli,Diprotodontia,Pseudocheiridae,Family-to-order lookup (Pseudocheiridae; species reference / published taxonomy),Pseudochirulus
-Pseudodiaptomus sp.,Calanoida,Pseudodiaptomidae,Family-to-order lookup (Pseudodiaptomidae; species reference / published taxonomy),Pseudodiaptomus
+Pseudodiaptomus,Calanoida,Pseudodiaptomidae,Family-to-order lookup (Pseudodiaptomidae; species reference / published taxonomy),Pseudodiaptomus
 Pseudodiaptomus hessei,Calanoida,Pseudodiaptomidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Pseudodiaptomus
 Pseudodiaptomus marinus,Calanoida,Pseudodiaptomidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Pseudodiaptomus
 Pseudohydromys berniceae,Rodentia,Muridae,Family-to-order lookup (Muridae; species reference / published taxonomy),Pseudohydromys
@@ -9011,7 +9013,7 @@ Rheomys thomasi,Rodentia,Cricetidae,Published taxonomy (exact label): 10.1890%2F
 Rheomys underwoodi,Rodentia,Cricetidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Rheomys
 Rhescyntis hippodamia,Lepidoptera,Saturniidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Rhescyntis
 Rhigophila dearborni,Perciformes,Zoarcidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Rhigophila+dearborni&kingdom=Animalia; EXACT synonym: Rhigophila dearborni; matched Rhigophila dearborni,Lycodichthys
-Rhincalanus sp.,Calanoida,Rhincalanidae,Family-to-order lookup (Rhincalanidae; species reference / published taxonomy),Rhincalanus
+Rhincalanus,Calanoida,Rhincalanidae,Family-to-order lookup (Rhincalanidae; species reference / published taxonomy),Rhincalanus
 Rhincalanus gigas,Calanoida,Rhincalanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Rhincalanus
 Rhinella marina,Anura,Bufonidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv,Rhinella
 Rhinobatos productus,Rhinobatiformes,Rhinobatidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv,Rhinobatos
@@ -9601,7 +9603,7 @@ Simulium venustum,Diptera,Simuliidae,Published taxonomy (exact label): 10.1038%2
 Sinomegaceros ordosianus,Artiodactyla,Cervidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Sinomegaceros&kingdom=Animalia; EXACT name: Sinomegaceros; matched Sinomegaceros,Sinomegaceros
 Sinomegaceros yabei,Artiodactyla,Cervidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Sinomegaceros&kingdom=Animalia; EXACT name: Sinomegaceros; matched Sinomegaceros,Sinomegaceros
 Siren lacertina,Caudata,Sirenidae,Species reference: NCBI:taxid; class=Amphibia,Siren
-Siriella sp.,Mysida,Mysidae,Family-to-order lookup (Mysidae; species reference / published taxonomy),Siriella
+Siriella,Mysida,Mysidae,Family-to-order lookup (Mysidae; species reference / published taxonomy),Siriella
 Siriella thompsoni,Mysida,Mysidae,Family-to-order lookup (Mysidae; species reference / published taxonomy),Siriella
 Siriella thompsonii,Mysida,Mysidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Siriella
 Sisyphus fasciculatus,Coleoptera,Scarabaeidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Sisyphus
@@ -9982,7 +9984,7 @@ Stripe-faced dunnart,Dasyuromorphia,Dasyuridae,Published taxonomy (exact label):
 Striped field mouse,Rodentia,Muridae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Apodemus
 Striped hyena,Carnivora,Hyaenidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Hyaena
 Strix occidentalis,Strigiformes,Strigidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Strix
-Strombidium sp.,Strombidiida,Strombidiidae,Family-to-order lookup (Strombidiidae; species reference / published taxonomy),Strombidium
+Strombidium,Strombidiida,Strombidiidae,Family-to-order lookup (Strombidiidae; species reference / published taxonomy),Strombidium
 Strombidium capitatum,Strombidiida,Strombidiidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Strombidium
 Strunira ludovici,Chiroptera,Phyllostomidae,Navigation taxonomy fallback (MDD v2.5): https://www.mammaldiversity.org/taxon/1005082; Source-reviewed classification query Sturnira ludovici; exact accepted name: Sturnira ludovici; matched Sturnira ludovici,Sturnira
 Struthidea cinerea,Passeriformes,Corcoracidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Struthidea
@@ -10148,7 +10150,7 @@ Synaptomys cooperi,Rodentia,Cricetidae,Species reference: NCBI verified 2026-10-
 Synbranchus marmoratus,Synbranchiformes,Synbranchidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Synbranchus
 Syncerus caffer,Artiodactyla,Bovidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Syncerus
 Syncerus caffer caffer,Artiodactyla,Bovidae,Family-to-order lookup (Bovidae; species reference / published taxonomy),Syncerus
-Synechococcus sp.,Synechococcales,Synechococcaceae,Family-to-order lookup (Synechococcaceae; species reference / published taxonomy),Synechococcus
+Synechococcus,Synechococcales,Synechococcaceae,Family-to-order lookup (Synechococcaceae; species reference / published taxonomy),Synechococcus
 Synechococcus A2169strain,Synechococcales,Synechococcaceae,Family-to-order lookup (Synechococcaceae; species reference / published taxonomy),Synechococcus
 Synechococcus WH7803strain,Synechococcales,Synechococcaceae,Family-to-order lookup (Synechococcaceae; species reference / published taxonomy),Synechococcus
 Synoeca septentrionalis,Hymenoptera,Vespidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Synoeca
@@ -10389,7 +10391,7 @@ Tetramorium caespitum,Hymenoptera,Formicidae,Published taxonomy (exact label): 1
 Tetramorium immigrans,Hymenoptera,Formicidae,Family-to-order lookup (Formicidae; species reference / published taxonomy),Tetramorium
 Tetranychus cinnabarinus,Trombidiformes,Tetranychidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv,Tetranychus
 Tetrao urogallus,Galliformes,Phasianidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Tetrao
-Tetraselmis sp.,Chlorodendrales,Chlorodendraceae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3164,Tetraselmis
+Tetraselmis,Chlorodendrales,Chlorodendraceae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3164,Tetraselmis
 Thainycteris aureocallaris,Chiroptera,Vespertilionidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3371075,Thainycteris
 Thalarctos maritimus,Carnivora,Ursidae,Published taxonomy (exact label): https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=29073,Thalarctos
 Thalassarche cauta,Procellariiformes,Diomedeidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Thalassarche
@@ -10561,11 +10563,11 @@ Tonkinomys daovantieni,Rodentia,Muridae,Navigation taxonomy fallback (MDD v2.5):
 Toromys grandis,Rodentia,Echimyidae,Navigation taxonomy fallback (MDD v2.5): https://www.mammaldiversity.org/taxon/1001442; exact accepted name: Toromys grandis; matched Toromys grandis,Toromys
 Toromys rhipidurus,Rodentia,Echimyidae,Navigation taxonomy fallback (MDD v2.5): https://www.mammaldiversity.org/taxon/1001443; exact accepted name: Toromys rhipidurus; matched Toromys rhipidurus,Toromys
 Torrea candida,Phyllodocida,Alciopedidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=397576,Torrea
-Tortanus sp.,Calanoida,Tortanidae,Family-to-order lookup (Tortanidae; species reference / published taxonomy),Tortanus
+Tortanus,Calanoida,Tortanidae,Family-to-order lookup (Tortanidae; species reference / published taxonomy),Tortanus
 Tortanus discaudatus,Calanoida,Tortanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Tortanus
 Tortanus gracilis,Calanoida,Tortanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Tortanus
 Toxodon platensis,Notoungulata,Toxodontidae,Navigation taxonomy fallback (PBDB): https://paleobiodb.org/data1.2/taxa/list.json?name=Toxodon+platensis&show=class%2Cref; exact name: Toxodon platensis; matched Toxodon platensis,Toxodon
-Tracheloraphis sp.,Protostomatida,Trachelocercidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37866,Tracheloraphis
+Tracheloraphis,Protostomatida,Trachelocercidae,Curated genus fallback: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37866,Tracheloraphis
 Trachemys scripta,Testudines,Emydidae,Species reference: NCBI:taxid; class=Testudines,Trachemys
 Trachemys sscripta HBS108687,Testudines,Emydidae,Family-to-order lookup (Emydidae; species reference / published taxonomy),Trachemys
 Trachops cirrhosus,Chiroptera,Phyllostomidae,Species reference: NCBI:taxid,Trachops
@@ -10762,9 +10764,10 @@ Tyto novaehollandiae,Strigiformes,Tytonidae,Published taxonomy (exact label): 10
 Tyto tenebricosa,Strigiformes,Tytonidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Tyto
 Udaspes folus,Lepidoptera,Hesperiidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Udaspes+folus&kingdom=Animalia; EXACT name: Udaspes folus; matched Udaspes folus,Udaspes
 Uncia uncia,Carnivora,Felidae,Published taxonomy (exact label): 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv; https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=29064,Uncia
-Undinula sp.,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Undinula
+Undinula,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Undinula
 Undinula darwinii,Calanoida,Calanidae,Family-to-order lookup (Calanidae; species reference / published taxonomy),Undinula
 Undinula vulgaris,Calanoida,Calanidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Undinula
+Undinulla,Calanoida,Calanidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Undinula&kingdom=Animalia; Source-reviewed classification query Undinula; EXACT name: Undinula; matched Undinula,Undinula
 Unknown,,,Not recorded,
 Upupa epops,Bucerotiformes,Upupidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; 10.1093%2Fnar%2Fgkad927_anagedata.txt.tsv; 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Upupa
 Uranomys ruddi,Rodentia,Muridae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Uranomys
@@ -10904,7 +10907,7 @@ Vespertilio murinus ),Chiroptera,Vespertilionidae,Family-to-order lookup (Vesper
 Vespertilio serotinus,Chiroptera,Vespertilionidae,Published taxonomy (exact label): 10.1038%2Fs41597-022-01364-9_Observations.tsv; https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3371021,Vespertilio
 Vespertilio sinensis,Chiroptera,Vespertilionidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Vespertilio
 Vespertilio superans,Chiroptera,Vespertilionidae,Family-to-order lookup (Vespertilionidae; species reference / published taxonomy),Vespertilio
-Vibilia sp.,Amphipoda,Vibiliidae,Family-to-order lookup (Vibiliidae; species reference / published taxonomy),Vibilia
+Vibilia,Amphipoda,Vibiliidae,Family-to-order lookup (Vibiliidae; species reference / published taxonomy),Vibilia
 Vibilia antarctica,Amphipoda,Vibiliidae,Published taxonomy (exact label): 10.1038%2Fs41597-025-05868-y_SciDataPub.tsv,Vibilia
 Viblia antarctica,Amphipoda,Vibiliidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Vibilia+antarctica&kingdom=Animalia; Source-reviewed classification query Vibilia antarctica; EXACT name: Vibilia antarctica; matched Vibilia antarctica,Vibilia
 Victoriapithecus macinnesi,Primates,Cercopithecidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Victoriapithecus+macinnesi&kingdom=Animalia; EXACT name: Victoriapithecus macinnesi; matched Victoriapithecus macinnesi,Victoriapithecus
@@ -11105,7 +11108,7 @@ Zyzomys palatilis,Rodentia,Muridae,Published taxonomy (exact label): 10.1093%2Fn
 Zyzomys pedunculatus,Rodentia,Muridae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Zyzomys
 Zyzomys woodwardi,Rodentia,Muridae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Zyzomys
 actigraphy,,,Not recorded,
-Cyclosalpa sp.,Salpida,Salpidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Cyclosalpa&kingdom=Animalia; EXACT name: Cyclosalpa; matched Cyclosalpa,Cyclosalpa
+cyclosalpa,Salpida,Salpidae,Navigation taxonomy fallback (GBIF): https://api.gbif.org/v2/species/match?scientificName=Cyclosalpa&kingdom=Animalia; EXACT name: Cyclosalpa; matched Cyclosalpa,Cyclosalpa
 east-central group,Primates,Cercopithecidae,Navigation taxonomy fallback (Source-table taxonomy): https://doi.org/10.1016/j.jhevol.2008.08.004; Order explicitly supported by source table; original group/synthesis label retained; matched Semnopithecus,Semnopithecus
 human synthesis,Primates,Hominidae,Navigation taxonomy fallback (Source-table taxonomy): https://doi.org/10.1002/ajpa.23427; Order explicitly supported by source table; original group/synthesis label retained; matched Homo,Homo
 limbic structures,,,Not recorded,

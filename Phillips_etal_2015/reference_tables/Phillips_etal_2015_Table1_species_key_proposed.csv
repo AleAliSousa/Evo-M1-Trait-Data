@@ -1,0 +1,15 @@
+species_as_published,strain,proposed_species_sci,match_level,note
+Homo sapiens,,Homo sapiens,species_as_printed,two individuals in the table: female aged 45 (brain 1250 g) and male aged 54 (brain 1625 g); labelled Homo sapiens 1 and 2 in the paper's Figure 5, in table order; brains collected at autopsy, El Paso county coroner's office, Colorado Springs
+Gorilla gorilla,,Gorilla gorilla,species_as_printed,western gorilla; one male aged 49
+Pan paniscus,,Pan paniscus,species_as_printed,bonobo; one male aged 34
+Pan troglodytes,,Pan troglodytes,species_as_printed,common chimpanzee; one male aged 31
+Pongo pygmaeus,,Pongo pygmaeus,species_as_printed,Bornean orangutan; one male aged 33
+Symphalangus syndactylus,,Symphalangus syndactylus,species_as_printed,siamang; one female aged 17; the name wraps over two printed lines in the table
+Cercocebus agilis,,Cercocebus agilis,species_as_printed,agile mangabey; one female aged 19
+Colobus guereza,,Colobus guereza,species_as_printed,mantled guereza; one female aged 15
+Macaca nemestrina,,Macaca nemestrina,printed_name_conflict,"southern pig-tailed macaque as printed in Table 1 (one female aged 7); CONFLICT: the paper's Methods (printed p. 2), Figure 1 (p. 3), Figure 3 caption (p. 5) and Figure 5 panel (p. 6) all name the macaque Macaca maura (Moor macaque), a different species. The table's name is kept as printed; the paper does not resolve which macaque was measured."
+Papio hamadryas,,Papio hamadryas,species_as_printed,hamadryas baboon; one female aged 31
+Alouatta caraya,,Alouatta caraya,species_as_printed,black howler monkey; one male aged 21
+Pithecia pithecia,,Pithecia pithecia,species_as_printed,white-faced saki; one female aged 1 year (not adult)
+Saguinus geoffroyi,,Saguinus geoffroyi,species_as_printed,Geoffroy's tamarin; one male aged 15
+Saimiri sciureus,,Saimiri sciureus,species_as_printed,common squirrel monkey; one female aged 27

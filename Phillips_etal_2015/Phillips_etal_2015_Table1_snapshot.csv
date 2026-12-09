@@ -1,0 +1,18 @@
+"TABLE 1. List of individuals, axon diameter (median and the largest diameter axons) and estimated cross-brain conduction times of fibres of the corpus callosum. (Data are for the average of all corpus callosum regions sampled. All brains were removed and immersion fixed in 10% buffered formalin after variable postmortem intervals, which never exceeded 15 h.) Values as printed: one row per individual (15 individuals, 14 species). The two estimated cross-brain conduction time columns are the authors' derived estimates; they are retained here in full and verified by recomputation in the reader, not built as analysis rows.",,,,,,,
+Species,Sex,Age (years),Brain mass (g),Axon diameter median (µm),Axon diameter 95th percentile (µm),Estimated cross-brain conduction time median (ms),Estimated cross-brain conduction time 95th percentile (ms)
+Homo sapiens,F,45,1250,0.62,2.88,37.52,8.13
+Homo sapiens,M,54,1625,0.93,3.43,27.56,7.47
+Gorilla gorilla,M,49,477,0.68,2.26,24.91,7.55
+Pan paniscus,M,34,313,0.48,1.72,30.82,8.56
+Pan troglodytes,M,31,407,0.59,1.96,27.35,8.23
+Pongo pygmaeus,M,33,287,0.60,2.06,23.88,6.95
+Symphalangus syndactylus,F,17,107,0.53,1.80,19.47,5.72
+Cercocebus agilis,F,19,95,0.43,1.41,22.86,7.06
+Colobus guereza,F,15,84,0.52,2.16,18.45,4.42
+Macaca nemestrina,F,7,86,0.44,1.38,21.70,6.96
+Papio hamadryas,F,31,140,0.53,1.78,21.36,6.34
+Alouatta caraya,M,21,56,0.62,1.80,13.38,4.61
+Pithecia pithecia,F,1,30,0.52,1.92,12.96,3.53
+Saguinus geoffroyi,M,15,11,0.43,1.74,11.18,2.74
+Saimiri sciureus,F,27,19,0.43,1.20,13.63,4.86
+"Species are listed in the printed order. The table prints 'Macaca nemestrina' for the macaque, but the rest of the paper names the macaque Macaca maura: Material and methods (printed p. 2: 'All subjects, except Macaca maura, died of natural causes'), the Figure 1 phylogeny (printed p. 3), the Figure 3 caption (printed p. 5) and the Figure 5 panel heading (printed p. 6). The table's name is kept here as printed; the conflict is unresolved in the paper. The caption's 'never exceeded 15 h' for postmortem intervals sits against Material and methods (printed p. 3), where non-human brains were fixed after intervals that 'never exceeded 14 hours' and the two human brains were fixed 14 (female) or 15 (male) h after death. The conduction times are the authors' estimates: conduction velocity v = 5.7 x D (v in m s-1, D the outer axon diameter in µm; printed p. 4, their ref. [11]) and cross-brain conduction time = brain diameter / v, with brain diameter taken as the diameter of the sphere of the reported brain mass; the paper prints the time formula as 'v*brain diameter', with the multiplication asterisk it uses in 'v = 5.7*D', but the tabled times reproduce only as diameter divided by v (all 30 within 1.6% from the printed masses and diameters; the authors used unrounded diameters). The abstract and text (printed pp. 1 and 4) describe the 95th percentile conduction times as spanning 3-9 ms, but the table prints 2.74 ms for Saguinus geoffroyi. The Symphalangus syndactylus row wraps over two printed lines. The Pithecia pithecia individual was 1 year old. Axon density was measured in this study but no per-individual density values are printed in Table 1 (density appears only in Figures 5-6 and in the PGLS coefficients of Table 2, printed p. 7, which are analysis statistics and are not built). Data accessibility (printed p. 8): 'The dataset associated with this study is provided in table 1 and figures 4 and 5.'",,,,,,,

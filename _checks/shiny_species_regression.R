@@ -76,13 +76,15 @@ test_that("NCBI gaps continue to other authorities and disambiguate full species
   expect_equal(unname(full_order[app$unalias(names(expected))]), unname(expected))
   basis <- app$species_index$Order_basis[match("Laonastes aenigmamus", app$species_index$Species)]
   expect_match(basis, "https://www.ncbi.nlm.nih.gov/Taxonomy/")
-  expect_equal(unname(full_order[c("Ariadne ariadne ariadne", "Sergia grandis")]),
+  expect_equal(unname(full_order[c("Ariadne ariadne", "Sergia grandis")]),
                c("Lepidoptera", "Decapoda"))
   # The bare label "Aloutta palliata" is no longer in the compiled table; its subspecies
   # label keeps the reviewed spelling query (_keys/navigation_label_queries.csv). "L. chrysomelas"
   # (Redin-Hurtado et al. 2023 Table 1's abbreviation) is filed under Leontopithecus chrysomelas
   # since step 24 (a species-key row), so it is no longer a species of its own.
-  expect_equal(unname(app$tax_order[c("Adapis parisiensis", "Possum", "Aloutta palliata palliata")]),
+  # Step 36 (owner, 9 December 2026): "Ariadne ariadne ariadne" and "Aloutta palliata palliata" are filed as subspecies of Ariadne ariadne and
+  # Alouatta palliata, and "Possum" is Trichosurus vulpecula (Meyer 1981 names the species), so they are no longer labels: the lookups use the species.
+  expect_equal(unname(app$tax_order[c("Adapis parisiensis", "Trichosurus vulpecula", "Alouatta palliata")]),
                c("Primates", "Diprotodontia", "Primates"))
   expect_false("L. chrysomelas" %in% app$species_index$Species)
   fallback <- app$species_index$Order_basis[match("Adapis parisiensis", app$species_index$Species)]

@@ -8,7 +8,7 @@ Primary-data candidate **B08** of `_Evo-M1 primary-data candidates (updated 2026
 
 - **Lange__1975_Table1** — Table 1 (printed p. 119): group mean numbers of cells per 0.001 mm³ in the molecular layer, Purkinje cell layer, Purkinje cells, granular layer and whole cerebellar cortex, each with its printed ± value, for 20 species. 100 analysis rows.
 
-**Table 2 (printed p. 122) was NOT built**: it holds Purkinje:granule ratios computed from these counts and the layer volumes of Lange (1970), and the man, rhesus monkey and cat ratios are explicitly the Lange (1972) values — derived and partly re-reported, not primary measurement.
+**Table 2 (printed p. 122) was NOT built**: it holds Purkinje:granule ratios computed from these counts and the layer volumes of Lange (1970), and the man, rhesus monkey and cat ratios are explicitly the Lange (1972) values — derived and partly re-reported, not primary measurement. A frozen snapshot of Table 2 now exists in this folder, `Lange__1975_Table2_snapshot.csv` (20 rows, one per species, in printed ratio order), transcribed 2026-12-09 by Buddy from the rendered printed p. 122 image only, no text layer used as numerical authority; the man, rhesus monkey and cat ratios (1:2991, 1:1898, 1:1580) were checked against the image and match the Lange (1972) values. Human visual check of snapshot: **Pending human RA**. Table 2 remains not built as data rows.
 
 ## Provenance in one paragraph
 

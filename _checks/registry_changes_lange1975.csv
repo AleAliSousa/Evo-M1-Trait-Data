@@ -1,0 +1,24 @@
+action,item_name,column,value,note
+new,Lange__1975_Table1,Citation (APA 7th-Annotated),"Lange, W. (1975). Cell number and cell density in the cerebellar cortex of man and some other mammals. Cell and Tissue Research, 157(1), 115–124. https://doi.org/10.1007/BF00223234",Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,DOI if different from article or doi Alt,10.1007/BF00223234,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Item number,Table 1,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Item full original title,Table 1. Number of cells per 0.001 mm3 in the different layers and cell density per 0.001 mm3 in the cerebellar cortex.,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,"Source format (table, figure, text; legibility notes)","table; publisher PDF (Springer), printed p. 119; transcribed from the rendered page image (300 dpi)",Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,"Source filetype (pdf, xlsx, csv…)",pdf,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,N.B.,"Primary-data candidate B08. 100 analysis rows (20 species x 5 measures: molecular layer, Purkinje cell layer, Purkinje cells, granular layer, total; each a group mean with a printed +/- value). Counts made for this study in the vermal part of lobule IX (uvula); no earlier source named for Table 1 values. Density, not total number: keep as its own measure (sheet check). Pig (Sus domestica, N = 2) is listed in Materials and Methods but has no Table 1 row. The +/- values are not named as SD or SE anywhere in the paper. Table 2 (Purkinje:granule ratios, partly re-reporting Lange 1972) NOT built.",Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Progress stage,"Built 2026-12-09 (Buddy): manual snapshot from page images, R reader run on the VM, in-reader table checks pass (P.C. < P.C.L. 20/20; total within layer range 20/20); public TSV withheld pending this registration.",Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Snapshot frozen date (script is frozen OR no script / manual),2026-12-09,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Snashot locked,manual; frozen,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,"Snapshot filetype (csv, xlsx, tsv…)",csv,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Flags pre-addressed,"+/- values printed even for N = 1 species (elephant, common purpoise): cannot be a between-specimen SD; carried as printed with the measure unnamed, documented in the item README",Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Flags possible,"Printed 'Opposum' / 'Didelphys virginiana' (correct: opossum / Didelphis virginiana); kept as printed in species_as_published, harmonised in species. Man, rhesus monkey and cat were also studied in Lange (1972): whether the 1975 uvula counts re-use 1972 material cannot be settled from this paper; Lange 1972 is not in the repo.",Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Topic,cerebellar cortex,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Taxon,Loxodonta africana; Globicephala macrorhyncha; Tursiops truncatus; Homo sapiens; Phocaena phocaena; Equus caballus; Bos taurus; Ovis aries; Macaca mulatta; Cercopithecus aethiops; Vulpes vulpes; Felis domestica; Saimiri sciureus; Oryctolagus cuniculus; Didelphis virginiana; Cavia cobaya; Erinaceus europaeus; Rattus norvegicus; Talpa europaea; Mus musculus domesticus,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Main Trait(s),"cerebellar cortex cell density per layer (cells per 0.001 mm3, group means with printed +/- values); Purkinje cell density",Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,"Material type (e.g. histological, MRI)",histological (paraffin-embedded sections; Einarson staining),Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Method,"cell counts by Haug's method, corrected by the Floderus formula",Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Measure type,group mean cell density (cells per 0.001 mm3) with printed +/- value (measure unnamed in the paper),Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Team,Lange,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Data role (primary/secondary/both),primary,Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,recommendation,"Register, then re-run the reader to release the public TSV.",Lange 1975 registration prep 2026-12-09
+new,Lange__1975_Table1,Human visual check of snapshot,Pending,Lange 1975 registration prep 2026-12-09

@@ -1,0 +1,23 @@
+"Table 2. Ratio of Purkinje cells to granule cell in man and some other mammals",,
+Common name,Binomial (as printed),Ratio (as printed)
+Man,Homo sapiens,1 : 2991
+Vervet monkey,Cercopithecus aethiops,1 : 2128
+Rhesus monkey,Macaca mulatta,1 : 1898
+Elephant,Loxodonta africana,1 : 1866
+Squirrel monkey,Saimiri sciureus,1 : 1864
+Bottle-nose dolphin,Tursiops truncatus,1 : 1812
+Pilot whale,Globicephala macrorhyncha,1 : 1790
+Common porpoise,Phocaena phocaena,1 : 1762
+Fox,Vulpes vulpes,1 : 1739
+Horse,Equus caballus,1 : 1612
+Cat,Felis domestica,1 : 1580
+Sheep,Ovis aries,1 : 1568
+Bull,Bos taurus,1 : 1508
+Guinea pig,Cavia cobaya,1 : 959
+Opposum,Didelphys virginiana,1 : 952
+Rabbit,Oryctolagus cuniculus,1 : 931
+Rat,Rattus norvegicus,1 : 897
+Mouse,Mus musculus domesticus,1 : 778
+Mole,Talpa europaea,1 : 706
+Hedgehog,Erinaceus europaeus,1 : 609
+"Table 2 is printed as two columns of 10 species each (left column Man to Horse, right column Cat to Hedgehog); the snapshot flattens it to one row per species in printed ratio order, highest first (Man 1:2991) to lowest (Hedgehog 1:609). Ratios are printed with spaces around the colon (e.g. '1 : 2991'); the three-digit ratios are right-aligned with the four-digit ones in print, so the gap after the colon looks wider for them. Printed forms kept verbatim, including 'Opposum (Didelphys virginiana)' (correct: opossum, Didelphis virginiana). The ratios are derived from the Table 1 counts and the Lange (1970) layer volumes, and the man, rhesus monkey and cat ratios are explicitly the Lange (1972) values; Table 2 is NOT built as data rows. No footnote is printed with the table.",,

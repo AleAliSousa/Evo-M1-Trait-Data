@@ -57,7 +57,7 @@ Mapped in `__merging_supplementary/supplementary_sources.csv` (dataset **Supplem
 - `V1_L4B_CO_band (category)`
 - `V1_L4A_NPNF_vertical_elements (category)`
 - `V1_L4A_NPNF_bridging_bands (category)`
-- `V1_L4A_NPNF_mesh_Preuss1999 (category)`
+- `V1_L4A_NPNF_mesh (category)`
 - `V1_L4A_MAP2_mesh (category)`
 
 Rows were written by a Python mirror of `supplementary_compiled.R` (R NOT RUN); definitions are in `__merging_supplementary/supplementary_label_definitions.csv`. The deployed app reads GitHub, so the change shows after the R steps and a push.

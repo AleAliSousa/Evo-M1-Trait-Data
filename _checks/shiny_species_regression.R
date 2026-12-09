@@ -51,7 +51,8 @@ test_that("all Ctenomys records remain available under Rodentia", {
   # 41 until 24 November 2026: EltonTraits genus and family averages (13 diet labels
   # for Ctenomys) are not served since then (owner's decision, commit 346a5cd).
   # 29 since step 34 (8 December 2026): the three Zhu 2023 Yes/No flags (Solitary, Pair, Group living; derivable from Social_organization) are retired; 32 before
-  expect_gte(nrow(t), 29L)
+  # 28 since step 35 (9 December 2026): Sexual_maturity_age is retired and Ctenomys opimus had no other maturity value; 29 after step 34, 32 before
+  expect_gte(nrow(t), 28L)
   expect_true(all(t$Species_with_data <= length(sp)))
   shared <- app$trait_coverage(app$compiled, sp, shared = TRUE)
   expect_true(all(shared$Species_with_data == length(sp)))
@@ -153,7 +154,7 @@ test_that("server selectors, species subsets and model comparison work together"
                       r_control = "body", r_body = "Body_Mass (g)", r_log = TRUE,
                       r_method = "OLS", r_clade = "All", r_cohort = "")
     expect_gte(length(e_selected()), 60L)
-    expect_gte(nrow(e_traits()), 29L) # 41 until 24 November 2026, 32 until step 34 (see the Ctenomys test)
+    expect_gte(nrow(e_traits()), 28L) # 41 until 24 November 2026, 32 until step 34, 29 until step 35 (see the Ctenomys test)
     session$setInputs(e_species = c("Ctenomys talarum", "Ctenomys australis"), e_coverage = "all")
     expect_equal(length(e_selected()), 2L)
     expect_true(all(e_traits()$Species_with_data == 2L))

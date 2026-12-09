@@ -19,7 +19,7 @@ count of a named thing,"same unit, counted entity differs",mean count/subject,14
 binary 0/1,same coding,0/1,22,Vocal_character_1_Type_2_quavered (0/1),,,,,Not a unit; both mean presence/absence or yes/no.
 binary 0/1,same coding,binary,12,Cathemeral_Nunn2018 (binary),,,,,Not a unit; both mean presence/absence or yes/no.
 fraction of a whole (0-1),same unit,fraction,2,Group_male_fraction (fraction),UO:0000191,fraction,,,'proportion correct' adds a qualifier. Same quantity as percent at 1/100 the magnitude.
-fraction of a whole (0-1),same unit,proportion,11,Mirror_dye_mark_pass_fraction_Chang2015_somatosensory_trained_home_cage (proportion),UO:0000191,fraction,,,'proportion correct' adds a qualifier. Same quantity as percent at 1/100 the magnitude.
+fraction of a whole (0-1),same unit,proportion,11,Mirror_dye_mark_pass_fraction_somatosensory_trained_home_cage (proportion),UO:0000191,fraction,,,'proportion correct' adds a qualifier. Same quantity as percent at 1/100 the magnitude.
 fraction of a whole (0-1),same unit,proportion correct,4,ShortTermMemory_prop_correct (proportion correct),UO:0000191,fraction,,,'proportion correct' adds a qualifier. Same quantity as percent at 1/100 the magnitude.
 ordinal score,"same kind, scales differ",ordinal,7,Hand–eye,,,,,Not units; each has its own scale and they must not be merged. 'as printed' here is an ordinal 1-8 score.
 ordinal score,"same kind, scales differ",ordinal 0-2,1,CST_termination_grade (ordinal 0-2),,,,,Not units; each has its own scale and they must not be merged. 'as printed' here is an ordinal 1-8 score.

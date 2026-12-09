@@ -119,18 +119,18 @@ def classify(label, dataset, vd_by_label):
     # ---- mirror tests ---------------------------------------------------------------
     if label.startswith("Mirror_"):
         fam = None
-        m = re.match(r"^(Mirror_mark_result)_.+_(Suarez1981) \(category\)$", label)
-        if m: fam = "%s_%s" % (m.group(1), m.group(2)); cls = "mirror_mark_test"
-        m = re.match(r"^Mirror_(Pretest|Test)_(brow|wrist)_.+_(Suarez1981) \(count\)$", label)
-        if m: fam = "Mirror_%s_%s_%s" % m.groups(); cls = "mirror_mark_test"
+        m = re.match(r"^(Mirror_mark_result) \(category\)$", label)
+        if m: fam = "%s_Suarez1981" % m.group(1); cls = "mirror_mark_test"
+        m = re.match(r"^Mirror_(Pretest|Test)_(brow|wrist) \(count\)$", label)
+        if m: fam = "Mirror_%s_%s_Suarez1981" % m.groups(); cls = "mirror_mark_test"
         m = re.match(r"^(Mirror_.+)_(Covered|Marked|Uncovered)_(count) \(count\)$", label)
         if m: fam = "%s_%s_Xebo_Posada2007" % (m.group(1), m.group(3)); cls = "mirror_behaviour_counts"
         m = re.match(r"^(Mirror_(?:GR|GU))_(?:control|trained) \(mean count/subject\)$", label)
         if m: fam = m.group(1) + "_Chang2015"; cls = "mirror_behaviour_counts"
         m = re.match(r"^(Mirror_(?!GR_|GU_).+)_(?:control|trained) \(mean count/subject\)$", label)
         if m: fam = m.group(1) + "_Chang2017"; cls = "mirror_behaviour_counts"
-        m = re.match(r"^(Mirror_mark_response_Gallup1970)_(?:experimental|naive_controls) \(category\)$", label)
-        if m: fam = m.group(1); cls = "mirror_mark_test"
+        m = re.match(r"^Mirror_mark_response_(?:experimental|naive_controls) \(category\)$", label)
+        if m: fam = "Mirror_mark_response_Gallup1970"; cls = "mirror_mark_test"
         if fam:
             return R(BEH, cls, fam, fam, note="Mirror test. Individual, test condition (covered/marked/uncovered; "
                      "control/trained) and the count itself are features of one trait, so they share a family and group.")

@@ -176,6 +176,7 @@ XW <- rbind(
   # definition should come from the source column each one is drawn from, not be composed
   # from the new label (see _keys/sensory_method_basis.csv for why they are separate).
   c("Visual_acuity_anatomical.cdeg",           "visual_acuity_cdeg",                  "Veilleux_Kirk"),
+  c("Visual_acuity_behavioural.cdeg",          "visual_acuity_cdeg",                  "Veilleux_Kirk"),
   c("Visual_acuity_mixed_method.cdeg",         "visual_acuity_cdeg",                  "Heffner_Heffner_1992"),
   c("Visual_acuity_method_unstated.cdeg",      "visual_acuity_cdeg",                  "Heffner_Heffner_1992"),
   c("CFF_behavioural.Hz",                      "cff_hz",                              "Haarlem"),

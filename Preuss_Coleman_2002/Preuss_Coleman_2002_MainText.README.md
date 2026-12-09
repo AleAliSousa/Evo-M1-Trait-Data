@@ -52,8 +52,8 @@ The export workbook is left untouched in this folder.
 ## In the app (5 Nov 2026)
 
 Mapped in `__merging_supplementary/supplementary_sources.csv` (dataset **Supplementary sources**, domain cellular composition, class `v1_layer4_architecture`, text states with Units `category`):
-- `V1_L4A_Cat301_mesh_Preuss2002 (category)`
-- `V1_L4A_CB_pattern_Preuss2002 (category)`
+- `V1_L4A_Cat301_mesh (category)`
+- `V1_L4A_CB_pattern (category)`
 - `V1_Cat301_densest_layer (category)`
 - `V1_L4A_CB_Cat301_complementary (category)`
 

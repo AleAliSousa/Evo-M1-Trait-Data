@@ -1,17 +1,11 @@
 mapped_in_slice,label,term_kind,project_term,term_in_links,term_has_ontology_link
 Behaviour,Acoustic_cluster_count (count),trait,Acoustic_cluster_count,True,True
-Behaviour,Active_period_Chivers1984 (min/day),trait,Active_period,True,True
-Behaviour,Active_period_MorroghBernard2008 (min/day),trait,Active_period,True,True
-Behaviour,Activity_cycle_PanTHERIA (category),trait,Activity_cycle,True,True
+Behaviour,Active_period (min/day),trait,Active_period,True,True
+Behaviour,Activity_cycle_class (category),trait,Activity_cycle,True,True
 Behaviour,Activity_pattern,trait,Activity_pattern,True,True
 Behaviour,Activity_pattern (category),trait,Activity_pattern,True,True
-Behaviour,Activity_pattern_Galan2019 (category),trait,Activity_pattern,True,True
-Behaviour,Activity_pattern_Zimmermann2017 (category),trait,Activity_pattern,True,True
-Behaviour,Activity_period_Nunn2018 (category),trait,Activity_period,True,True
 Behaviour,Activity_timing,trait,ActivityTiming,True,True
-Behaviour,Adult_females_Kamilar2013 (count),trait,Adult_females,True,False
 Behaviour,Adult_females.N (N),trait,Adult_females.N,True,False
-Behaviour,Adult_males_Kamilar2013 (count),trait,Adult_males,True,False
 Behaviour,Adult_males.N (N),trait,Adult_males.N,True,False
 Behaviour,Adult_sex_ratio (ratio),trait,Adult_sex_ratio,True,False
 Behaviour,Angular_utilization_index_FL (percent),trait,Angular_utilization_index_FL,True,True
@@ -21,7 +15,7 @@ Behaviour,Audible_freq_high_60dB.kHz,trait,Audible_freq_high_60dB,True,True
 Behaviour,Audible_freq_low_60dB.kHz,trait,Audible_freq_low_60dB,True,True
 Behaviour,Behavioural_repertoire_size (count),trait,Behavioural_repertoire_size,True,False
 Behaviour,Binocular_field.deg,trait,Binocular_field,True,True
-Behaviour,Binocular_field_compiled_Heesy2004 (deg),trait,Binocular_field,True,True
+Behaviour,Binocular_field_maximum_overlap (deg),trait,Binocular_field,True,True
 Behaviour,Caffeine_avoidance_30mM_sucrose_background (mM),trait,Caffeine_avoidance_30mM_sucrose_background,True,True
 Behaviour,CFF_behavioural.Hz,trait,CFF_behavioural,True,True
 Behaviour,CFF_electrophysiological.Hz,trait,CFF_electrophysiological,True,True
@@ -55,8 +49,7 @@ Behaviour,Groom_time.pct_May (percent),trait,Groom_time.pct,True,True
 Behaviour,Groom_time.pct_Nov (percent),trait,Groom_time.pct,True,True
 Behaviour,Groom_time.pct_Oct (percent),trait,Groom_time.pct,True,True
 Behaviour,Groom_time.pct_Sep (percent),trait,Groom_time.pct,True,True
-Behaviour,Grooming_Grueter2013 (percent),trait,Grooming,True,True
-Behaviour,Grooming_McComb2005 (percent),trait,Grooming,True,True
+Behaviour,Time_grooming (percent),trait,Grooming,True,True
 Behaviour,Handedness_index_mean (HI),trait,Handedness_index_mean,True,False
 Behaviour,Handedness_strength_mean (abs(HI)),trait,Handedness_strength_mean,True,False
 Behaviour,Hand–eye,trait,HandEyeCoordination,True,True
@@ -89,8 +82,8 @@ Behaviour,Mirror_Contingent_Marked_count (count),trait,Mirror_Contingent_count,T
 Behaviour,Mirror_Contingent_Uncovered_count (count),trait,Mirror_Contingent_count,True,False
 Behaviour,Mirror_Directing_the_hindquarter_to_the_mirror_and_looking_behind_toward_the_mirror_control (mean count/subject),trait,Mirror_Directing_the_hindquarter_to_the_mirror_and_looking_behind_toward_the_mirror,True,False
 Behaviour,Mirror_Directing_the_hindquarter_to_the_mirror_and_looking_behind_toward_the_mirror_trained (mean count/subject),trait,Mirror_Directing_the_hindquarter_to_the_mirror_and_looking_behind_toward_the_mirror,True,False
-Behaviour,Mirror_dye_mark_pass_fraction_Chang2015_somatosensory_trained_home_cage (proportion),trait,Mirror_dye_mark_pass_fraction,True,False
-Behaviour,Mirror_dye_mark_pass_fraction_Chang2017_proprioceptive_trained (proportion),trait,Mirror_dye_mark_pass_fraction,True,False
+Behaviour,Mirror_dye_mark_pass_fraction_somatosensory_trained_home_cage (proportion),trait,Mirror_dye_mark_pass_fraction,True,False
+Behaviour,Mirror_dye_mark_pass_fraction_proprioceptive_trained (proportion),trait,Mirror_dye_mark_pass_fraction,True,False
 Behaviour,Mirror_Exploratory_Covered_count (count),trait,Mirror_Exploratory_count,True,True
 Behaviour,Mirror_Exploratory_Marked_count (count),trait,Mirror_Exploratory_count,True,True
 Behaviour,Mirror_Exploratory_Uncovered_count (count),trait,Mirror_Exploratory_count,True,True
@@ -108,44 +101,32 @@ Behaviour,Mirror_GU_trained (mean count/subject),trait,Mirror_GU,True,False
 Behaviour,Mirror_Guided_Covered_count (count),trait,Mirror_Guided_count,True,False
 Behaviour,Mirror_Guided_Marked_count (count),trait,Mirror_Guided_count,True,False
 Behaviour,Mirror_Guided_Uncovered_count (count),trait,Mirror_Guided_count,True,False
-Behaviour,Mirror_head_mark_pass_fraction_Suddendorf2009 (proportion),trait,Mirror_head_mark_pass_fraction,True,False
 Behaviour,Mirror_head_touches.N_first_mark_day (count),trait,Mirror_head_touches.N,True,False
 Behaviour,Mirror_Looking_at_the_mirror_and_touching_his_own_face_head_or_teeth_or_pulling_his_own_face_or_head_hair_and_then_looking_at_or_smelling_at_his_fingers_control (mean count/subject),trait,Mirror_Looking_at_the_mirror_and_touching_his_own_face_head_or_teeth_or_pulling_his_own_face_or_head_hair_and_then_looking_at_or_smelling_at_his_fingers,True,False
 Behaviour,Mirror_Looking_at_the_mirror_and_touching_his_own_face_head_or_teeth_or_pulling_his_own_face_or_head_hair_and_then_looking_at_or_smelling_at_his_fingers_trained (mean count/subject),trait,Mirror_Looking_at_the_mirror_and_touching_his_own_face_head_or_teeth_or_pulling_his_own_face_or_head_hair_and_then_looking_at_or_smelling_at_his_fingers,True,False
 Behaviour,Mirror_Looking_at_the_mirror_then_touching_body_parts_control (mean count/subject),trait,Mirror_Looking_at_the_mirror_then_touching_body_parts,True,False
 Behaviour,Mirror_Looking_at_the_mirror_then_touching_body_parts_trained (mean count/subject),trait,Mirror_Looking_at_the_mirror_then_touching_body_parts,True,False
 Behaviour,Mirror_mark_orientation_session_fraction_phase2 (proportion),trait,Mirror_mark_orientation_session_fraction,True,False
-Behaviour,Mirror_mark_pass_fraction_Povinelli1993 (proportion),trait,Mirror_mark_pass_fraction,True,False
-Behaviour,Mirror_mark_response_Gallup1970_experimental (category),trait,Mirror_mark_response,True,False
-Behaviour,Mirror_mark_response_Gallup1970_naive_controls (category),trait,Mirror_mark_response,True,False
-Behaviour,Mirror_mark_result_Dyak_Suarez1981 (category),trait,Mirror_mark_result,True,False
-Behaviour,Mirror_mark_result_Homer_Suarez1981 (category),trait,Mirror_mark_result,True,False
-Behaviour,Mirror_mark_result_Inaki_Suarez1981 (category),trait,Mirror_mark_result,True,False
-Behaviour,Mirror_mark_result_Jini_Suarez1981 (category),trait,Mirror_mark_result,True,False
-Behaviour,Mirror_mark_result_Kanting_Suarez1981 (category),trait,Mirror_mark_result,True,False
-Behaviour,Mirror_mark_result_Katoomba_Suarez1981 (category),trait,Mirror_mark_result,True,False
-Behaviour,Mirror_mark_result_Ozoum_Suarez1981 (category),trait,Mirror_mark_result,True,False
-Behaviour,Mirror_mark_result_Tai_Suarez1981 (category),trait,Mirror_mark_result,True,False
+Behaviour,Mirror_mark_pass_fraction (proportion),trait,Mirror_mark_pass_fraction,True,False
+Behaviour,Mirror_mark_response_experimental (category),trait,Mirror_mark_response,True,False
+Behaviour,Mirror_mark_response_naive_controls (category),trait,Mirror_mark_response,True,False
+Behaviour,Mirror_mark_result (category),trait,Mirror_mark_result,True,False
 Behaviour,Mirror_mirror_associated_mark_touches.N_first_mark_day (count),trait,Mirror_mirror_associated_mark_touches.N,True,False
 Behaviour,Mirror_mirror_associated_sham_touches.N_first_mark_day (count),trait,Mirror_mirror_associated_sham_touches.N,True,False
-Behaviour,Mirror_Pretest_brow_Hoboh_Suarez1981 (count),trait,Mirror_Pretest_brow,True,False
-Behaviour,Mirror_Pretest_brow_William_Suarez1981 (count),trait,Mirror_Pretest_brow,True,False
-Behaviour,Mirror_Pretest_wrist_Hoboh_Suarez1981 (count),trait,Mirror_Pretest_wrist,True,False
-Behaviour,Mirror_Pretest_wrist_William_Suarez1981 (count),trait,Mirror_Pretest_wrist,True,False
-Behaviour,Mirror_self_directed_behaviour_Inoue1997 (category),trait,Mirror_self_directed_behaviour,True,False
-Behaviour,Mirror_Self_directed_Covered_count_Xebo_Posada2007 (count),trait,Mirror_Self_directed_count,True,False
-Behaviour,Mirror_Self_directed_Marked_count_Xebo_Posada2007 (count),trait,Mirror_Self_directed_count,True,False
-Behaviour,Mirror_Self_directed_Uncovered_count_Xebo_Posada2007 (count),trait,Mirror_Self_directed_count,True,False
+Behaviour,Mirror_Pretest_brow (count),trait,Mirror_Pretest_brow,True,False
+Behaviour,Mirror_Pretest_wrist (count),trait,Mirror_Pretest_wrist,True,False
+Behaviour,Mirror_self_directed_behaviour (category),trait,Mirror_self_directed_behaviour,True,False
+Behaviour,Mirror_Self_directed_Covered_count (count),trait,Mirror_Self_directed_count,True,False
+Behaviour,Mirror_Self_directed_Marked_count (count),trait,Mirror_Self_directed_count,True,False
+Behaviour,Mirror_Self_directed_Uncovered_count (count),trait,Mirror_Self_directed_count,True,False
 Behaviour,Mirror_Self_referred_Covered_count (count),trait,Mirror_Self_referred_count,True,False
 Behaviour,Mirror_Self_referred_Marked_count (count),trait,Mirror_Self_referred_count,True,False
 Behaviour,Mirror_Self_referred_Uncovered_count (count),trait,Mirror_Self_referred_count,True,False
 Behaviour,Mirror_Stare_Covered_count (count),trait,Mirror_Stare_count,True,True
 Behaviour,Mirror_Stare_Marked_count (count),trait,Mirror_Stare_count,True,True
 Behaviour,Mirror_Stare_Uncovered_count (count),trait,Mirror_Stare_count,True,True
-Behaviour,Mirror_Test_brow_Hoboh_Suarez1981 (count),trait,Mirror_Test_brow,True,False
-Behaviour,Mirror_Test_brow_William_Suarez1981 (count),trait,Mirror_Test_brow,True,False
-Behaviour,Mirror_Test_wrist_Hoboh_Suarez1981 (count),trait,Mirror_Test_wrist,True,False
-Behaviour,Mirror_Test_wrist_William_Suarez1981 (count),trait,Mirror_Test_wrist,True,False
+Behaviour,Mirror_Test_brow (count),trait,Mirror_Test_brow,True,False
+Behaviour,Mirror_Test_wrist (count),trait,Mirror_Test_wrist,True,False
 Behaviour,Mother-infant_play_share_of_play_time_infants (percent),trait,Mother-infant_play_share_of_play_time_infants,True,True
 Behaviour,MSG_Weber_ratio_across_tested_conditions (ratio),trait,MSG_Weber_ratio_across_tested_conditions,True,True
 Behaviour,NaCl_Weber_ratio_across_tested_conditions (ratio),trait,NaCl_Weber_ratio_across_tested_conditions,True,True
@@ -178,18 +159,13 @@ Behaviour,Play_time.pct_Oct (percent),trait,Play_time.pct,True,True
 Behaviour,Play_time.pct_Sep (percent),trait,Play_time.pct,True,True
 Behaviour,Play_time_all_activity (percent),trait,Play_time_all_activity,True,True
 Behaviour,Population_group_size (count),trait,Population_group_size,True,False
-Behaviour,Population_group_size_colony_Modlinska2016 (count),trait,Population_group_size_colony,True,False
 Behaviour,Population_group_size,trait,PopulationGroupSize.count,True,False
 Behaviour,Quinine_HCl_avoidance_30mM_sucrose_background (mM),trait,Quinine_HCl_avoidance_30mM_sucrose_background,True,True
 Behaviour,Quinine_HCl_legacy_threshold (mM),trait,Quinine_HCl_legacy_threshold,True,True
-Behaviour,REM_duration_Nunn2018 (hours/day),trait,REM_duration,True,True
+Behaviour,REM_duration (hours/day),trait,REM_duration,True,True
 Behaviour,REM_sleep_pct,trait,REMSleep.pct,True,True
 Behaviour,Retinal_linear_magnification (mm/deg),trait,Retinal_linear_magnification,True,True
-Behaviour,Retinal_pigment_L_cone_peak_Bowmaker1991 (nm),trait,Retinal_pigment_L_cone_peak,True,True
-Behaviour,Retinal_pigment_M_cone_peak_Bowmaker1991 (nm),trait,Retinal_pigment_M_cone_peak,True,True
 Behaviour,ML_cone_lambda_max (nm),trait,Retinal_pigment_M_L_shared_peak,True,True
-Behaviour,Retinal_pigment_Rod_peak_Bowmaker1991 (nm),trait,Retinal_pigment_Rod_peak,True,True
-Behaviour,Retinal_pigment_S_cone_peak_Bowmaker1991 (nm),trait,Retinal_pigment_S_cone_peak,True,True
 Behaviour,Rod_lambda_max (nm),trait,Rod_lambda_max,True,True
 Behaviour,S_cone_lambda_max (nm),trait,S_cone_lambda_max,True,True
 Behaviour,Salicin_avoidance_30mM_sucrose_background (mM),trait,Salicin_avoidance_30mM_sucrose_background,True,True
@@ -197,14 +173,9 @@ Behaviour,ShortTermMemory_prop_correct (proportion correct),trait,ShortTermMemor
 Behaviour,ShortTermMemory_prop_correct_long (proportion correct),trait,ShortTermMemory_prop_correct,True,True
 Behaviour,ShortTermMemory_prop_correct_medium (proportion correct),trait,ShortTermMemory_prop_correct,True,True
 Behaviour,ShortTermMemory_prop_correct_short (proportion correct),trait,ShortTermMemory_prop_correct,True,True
-Behaviour,Sleep_Campbell1984 (h/day),trait,Sleep,True,True
-Behaviour,Sleep_Nunn2018 (hours/day),trait,Sleep,True,True
 Behaviour,Sleeping_trees_used (count),trait,Sleeping_trees_used,True,True
 Behaviour,Social_group_size (count),trait,Social_group_size,True,False
-Behaviour,Social_group_size_colony_Devillard2003 (count),trait,Social_group_size_colony,True,False
-Behaviour,Social_group_size_foraging_Dunn2018 (count),trait,Social_group_size_foraging,True,False
-Behaviour,Social_group_size_population_Dunn2018 (count),trait,Social_group_size_population,True,False
-Behaviour,Social_group_size_population_mean_Ziege2016 (count),trait,Social_group_size_population_mean,True,False
+Behaviour,Social_group_size_colony (count),trait,Social_group_size_colony,True,False
 Behaviour,Social_learning_report_count (reports),trait,Social_learning_report_count,True,True
 Behaviour,Social_network_centralisation (index),trait,Social_network_centralisation,True,True
 Behaviour,Social_network_connections (count),trait,Social_network_connections,True,True
@@ -212,12 +183,9 @@ Behaviour,Social_network_density (fraction),trait,Social_network_density,True,Tr
 Behaviour,Social_network_diameter (count),trait,Social_network_diameter,True,True
 Behaviour,Social_network_dyadic_efficiency (index),trait,Social_network_dyadic_efficiency,True,True
 Behaviour,Social_network_global_efficiency (index),trait,Social_network_global_efficiency,True,True
-Behaviour,Social_organization_Jaeggi2020 (category),trait,Social_organization,True,False
-Behaviour,Social_organization_Qiu2022 (category),trait,Social_organization,True,False
-Behaviour,Social_organization_Zhu2023 (category),trait,Social_organization,True,False
+Behaviour,Social_organization (category),trait,Social_organization,True,False
 Behaviour,Social_organization_score_strepsirrhine (score),trait,Social_organization_score_strepsirrhine,True,False
 Behaviour,Social_play_share_of_play_time_infants (percent),trait,Social_play_share_of_play_time_infants,True,True
-Behaviour,Social_system_Zimmermann2017 (category),trait,Social_system,True,False
 Behaviour,Social_group_size,trait,SocialGroupSize.count,True,False
 Behaviour,Social_system,trait,SocialSystem,True,False
 Behaviour,Solitary_play_share_of_play_time_infants (percent),trait,Solitary_play_share_of_play_time_infants,True,True
@@ -231,13 +199,13 @@ Behaviour,Sucrose_preference_threshold (mM),trait,Sucrose_preference_threshold,T
 Behaviour,SWS_total_pct,trait,SWSTotal.pct,True,True
 Behaviour,Tannic_acid_inhibition_threshold (mM),trait,Tannic_acid_inhibition_threshold,True,True
 Behaviour,Technical_innovation_count (count),trait,Technical_innovation_count,True,False
-Behaviour,Time_feeding_Kamilar2013 (percent),trait,Time_feeding,True,True
-Behaviour,Time_feeding_MorroghBernard2008 (percent),trait,Time_feeding,True,True
-Behaviour,Time_moving_Kamilar2013 (percent),trait,Time_moving,True,True
-Behaviour,Time_resting_Kamilar2013 (percent),trait,Time_resting,True,False
-Behaviour,Time_resting_MorroghBernard2008 (percent),trait,Time_resting,True,False
+Behaviour,Time_feeding (percent),trait,Time_feeding,True,True
+Behaviour,Feeding_share_of_12h_day (percent),trait,Time_feeding,True,True
+Behaviour,Time_moving (percent),trait,Time_moving,True,True
+Behaviour,Time_resting (percent),trait,Time_resting,True,False
+Behaviour,Resting_share_of_12h_day (percent),trait,Time_resting,True,False
 Behaviour,Time_social (percent),trait,Time_social,True,True
-Behaviour,Time_traveling (percent),trait,Time_traveling,True,True
+Behaviour,Travel_share_of_12h_day (percent),trait,Travel_share_of_12h_day,True,True
 Behaviour,Tool_Manufacture (category),trait,Tool_Manufacture,True,False
 Behaviour,Tool_use (category),trait,Tool_use,True,False
 Behaviour,Tool_use_reduced_report_count (reports),trait,Tool_use_reduced_report_count,True,False
@@ -252,7 +220,7 @@ Behaviour,Travel_time (min/day),trait,Travel_time,True,True
 Behaviour,True_Tool_Use (category),trait,True_Tool_Use,True,False
 Behaviour,USWS_pctTST,trait,USWS.pctTST,True,True
 Behaviour,Visual_acuity_anatomical.cdeg,trait,Visual_acuity_anatomical,True,True
-Behaviour,Visual_acuity_behavioural_compiled (c/deg),trait,Visual_acuity_behavioural,True,True
+Behaviour,Visual_acuity_behavioural.cdeg,trait,Visual_acuity_behavioural,True,True
 Behaviour,Visual_acuity_method_unstated.cdeg,trait,Visual_acuity_method_unstated,True,True
 Behaviour,Visual_acuity_mixed_method.cdeg,trait,Visual_acuity_mixed_method,True,True
 Behaviour,Vocal_acoustic_max (Hz),trait,Vocal_acoustic_max,True,True
@@ -282,8 +250,6 @@ Behaviour,Vocal_character_9_Adult_male_category_1_loud_calls_present (0/1),trait
 Behaviour,Vocal_cluster_ARI (index),trait,Vocal_cluster_ARI,True,True
 Behaviour,Vocal_contagion (category),trait,Vocal_contagion,True,True
 Behaviour,Vocal_repertoire_size (count),trait,Vocal_repertoire_size,True,True
-Behaviour,Vocal_repertoire_size_Zimmermann2017 (count),trait,Vocal_repertoire_size,True,True
-Behaviour,VocalRepertoire (count),trait,VocalRepertoire,True,True
 Life history,Age_at_eye_opening_days,trait,Age_at_eye_opening,True,True
 Life history,Age_at_first_birth (days),trait,Age_at_first_birth,True,True
 Life history,Age_at_first_breeding_F_mnths,trait,Age_at_first_breeding,True,True
@@ -297,13 +263,10 @@ Life history,Female_sexual_maturity (days),trait,Female_sexual_maturity,True,Tru
 Life history,Female_sexual_maturity_days,trait,Female_sexual_maturity,True,True
 Life history,Male_sexual_maturity (days),trait,Male_sexual_maturity,True,True
 Life history,Male_sexual_maturity_days,trait,Male_sexual_maturity,True,True
-Life history,Sexual_maturity_age (days),trait,Sexual_maturity_age,True,True
 Life history,Gestation (days),trait,Gestation,True,True
-Life history,Gestation_Kamilar2013 (days),trait,Gestation,True,True
 Life history,Gestation_days,trait,Gestation,True,True
 Life history,Inter-litter_interval_days,trait,Interbirth_interval,True,False
 Life history,Interbirth_interval (days),trait,Interbirth_interval,True,False
-Life history,Interbirth_interval_Kamilar2013 (days),trait,Interbirth_interval,True,False
 Life history,Juvenility_days,trait,Juvenility,True,True
 Life history,Juvenility_primates_years,trait,Juvenility,True,True
 Life history,Litter_size,trait,Litter_size,True,True
@@ -312,7 +275,6 @@ Life history,Litters_per_year,trait,Litters_per_year,True,False
 Life history,Litters_per_year (count/yr),trait,Litters_per_year,True,False
 Life history,Maximum_lifespan_yrs,trait,Maximum_longevity,True,True
 Life history,Maximum_longevity (yr),trait,Maximum_longevity,True,True
-Life history,Maximum_longevity_Kamilar2013 (months),trait,Maximum_longevity,True,True
 Life history,Neonate_body_mass (g),trait,Neonate_body_mass,True,True
 Life history,Weight_at_birth_g,trait,Neonate_body_mass,True,True
 Life history,Weaning_weight (g),trait,Weaning_weight,True,True
@@ -322,7 +284,6 @@ Life history,Postnatal_growth_rate (1/day),trait,Postnatal_growth_rate,True,True
 Life history,Seasonality_r (index),trait,Seasonality_r,True,False
 Life history,Teat_number (count),trait,Teat_number,True,True
 Life history,Weaning_age (days),trait,Weaning_age,True,True
-Life history,Weaning_age_Kamilar2013 (days),trait,Weaning_age,True,True
 Life history,Weaning_period_days,trait,Weaning_age,True,True
 Life history,BMR_wholeanimal (mL O2/h),trait,BMR_wholeanimal,True,True
 Life history,Basal_metabolic_rate,trait,BMR_wholeanimal,True,True
@@ -335,7 +296,6 @@ Life history,Hindlimb_Length (mm),trait,Hindlimb_length,True,True
 Life history,Body weight kg,trait,Body_mass,True,True
 Life history,Body_Mass (g),trait,Body_mass,True,True
 Life history,Body_Mass.g,trait,Body_mass,True,True
-Life history,Body_mass_Dunn2018 (g),trait,Body_mass,True,True
 Life history,Body_weight,trait,Body_mass,True,True
 Life history,Female_body_mass (g),trait,Female_body_mass,True,True
 Life history,Male_body_mass (g),trait,Male_body_mass,True,True
@@ -382,44 +342,31 @@ Life history,PI_hindfoot_digits3and4 (index),trait,PI_hindfoot_digits3and4,True,
 Life history,real_size (index),trait,real_size,True,True
 Life history,relative_size (index),trait,relative_size,True,True
 Life history,% Fruit and seeds,trait,Diet_fruit_and_seeds,True,True
-Life history,Animal_matter_in_diet_Chivers1984 (%),trait,Diet_animal_matter,True,True
-Life history,Diet_animal_Galan2019 (percent),trait,Diet_animal_matter,True,True
-Life history,Diet_fauna_Kamilar2013 (percent),trait,Diet_animal_matter,True,True
+Life history,Diet_animal (percent),trait,Diet_animal_matter,True,True
 Life history,Diet,trait,Diet_category,True,False
 Life history,Diet_bark (percent),trait,Diet_bark,True,False
 Life history,Diet_breadth,trait,Diet_breadth,True,False
 Life history,Diet_breadth (count),trait,Diet_breadth,True,False
 Life history,Diet_breadth_category_sum (count),trait,Diet_breadth,True,False
-Life history,Diet_breadth_PanTHERIA (count),trait,Diet_breadth,True,False
+Life history,Diet_breadth_8_categories (count),trait,Diet_breadth,True,False
 Life history,Diet_dominant,trait,Diet_dominant,True,False
 Life history,Diet_dominant (category),trait,Diet_dominant,True,False
-Life history,Diet_Flowers_MorroghBernard2008 (percent),trait,Diet_flowers,True,False
-Life history,Diet_flowers_Galan2019 (percent),trait,Diet_flowers,True,False
+Life history,Diet_flowers (percent),trait,Diet_flowers,True,False
 Life history,Diet_Fruit,trait,Diet_fruit,True,True
 Life history,Diet_Fruit (%),trait,Diet_fruit,True,True
-Life history,Diet_Fruits_MorroghBernard2008 (percent),trait,Diet_fruit,True,True
-Life history,Diet_fruit_Galan2019 (percent),trait,Diet_fruit,True,True
-Life history,Diet_fruit_Kamilar2013 (percent),trait,Diet_fruit,True,True
 Life history,Diet_gums (percent),trait,Diet_gums,True,True
 Life history,Diet_Inv,trait,Diet_invertebrates,True,True
 Life history,Diet_Inv (%),trait,Diet_invertebrates,True,True
-Life history,Diet_Invertebrates_MorroghBernard2008 (percent),trait,Diet_invertebrates,True,True
-Life history,Diet_Leaves_MorroghBernard2008 (percent),trait,Diet_leaves,True,True
-Life history,Diet_leaves_Galan2019 (percent),trait,Diet_leaves,True,True
-Life history,Diet_leaves_Kamilar2013 (percent),trait,Diet_leaves,True,True
-Life history,Leaves_in_diet_Chivers1984 (%),trait,Diet_leaves,True,True
+Life history,Diet_leaves (percent),trait,Diet_leaves,True,True
 Life history,Diet_Nect,trait,Diet_nectar,True,True
 Life history,Diet_Nect (%),trait,Diet_nectar,True,True
-Life history,Diet_nectar_Galan2019 (percent),trait,Diet_nectar,True,True
-Life history,Diet_Other_MorroghBernard2008 (percent),trait,Diet_other,True,False
-Life history,Diet_other_Galan2019 (percent),trait,Diet_other,True,False
+Life history,Diet_other (percent),trait,Diet_other,True,False
 Life history,Diet_PlantO,trait,Diet_other_plant_material,True,True
 Life history,Diet_PlantO (%),trait,Diet_other_plant_material,True,True
 Life history,Diet_Scav,trait,Diet_scavenging,True,True
 Life history,Diet_Scav (%),trait,Diet_scavenging,True,True
 Life history,Diet_Seed,trait,Diet_seeds,True,True
 Life history,Diet_Seed (%),trait,Diet_seeds,True,True
-Life history,Diet_seeds_Galan2019 (percent),trait,Diet_seeds,True,True
 Life history,Diet_Vect,trait,Diet_ectothermic_vertebrates,True,True
 Life history,Diet_Vect (%),trait,Diet_ectothermic_vertebrates,True,True
 Life history,Diet_Vend,trait,Diet_endothermic_vertebrates,True,True
@@ -444,9 +391,8 @@ Life history,Folivory (binary),trait,Folivory,True,True
 Life history,Diet_fruit_and_flowers (%),trait,Diet_fruit_and_flowers,True,True
 Life history,Trophic_guild,trait,Trophic_guild,True,True
 Life history,Trophic_guild (category),trait,Trophic_guild,True,True
-Life history,Trophic_guild_Galan2019 (category),trait,Trophic_guild,True,True
+Life history,Trophic_guild_6_classes (category),trait,Trophic_guild,True,True
 Life history,Trophic_level,trait,Trophic_level,True,True
-Life history,Trophic_level_PanTHERIA (category),trait,Trophic_level,True,True
 Life history,Actual_evapotranspiration (mm),trait,Actual_evapotranspiration,True,True
 Life history,Potential_evapotranspiration (mm),trait,Potential_evapotranspiration,True,True
 Life history,Range_precipitation (mm),trait,Range_precipitation,True,True
@@ -454,7 +400,7 @@ Life history,Range_temperature (C),trait,Range_temperature,True,True
 Life history,Midrange_latitude (degrees),trait,Midrange_latitude,True,False
 Life history,Arboreality,trait,Arboreality,True,True
 Life history,Biogeographic_realm (category),trait,Biogeographic_realm,True,True
-Life history,Foraging_unit_size_Zimmermann2017 (count),trait,Foraging_unit_size,True,False
+Life history,Foraging_unit_size (count),trait,Foraging_unit_size,True,False
 Life history,ForStrat_stratum,trait,Foraging_stratum,True,False
 Life history,ForStrat_stratum (category),trait,Foraging_stratum,True,False
 Life history,Habitat_breadth,trait,Habitat_breadth,True,False
@@ -468,22 +414,17 @@ Life history,Habitat_Rocky_areas (binary),trait,Habitat_Rocky_areas,True,True
 Life history,Habitat_Desert (binary),trait,Habitat_Desert,True,True
 Life history,Habitat (category),trait,Habitat_type,True,True
 Life history,IUCN_historical (category),trait,IUCN_status_historical,True,False
-Life history,Locomotion_Galan2019 (category),trait,Locomotion,True,True
 Life history,Locomotor_mode (category),trait,Locomotion,True,True
 Life history,Open_habitat (binary),trait,Open_habitat,True,False
 Life history,Population_density (n/km2),trait,Population_density,True,True
 Life history,Group_density (groups/km2),trait,Population_density,True,True
 Life history,Population_trend_historical (category),trait,Population_trend_historical,True,True
 Life history,Predation_risk (category),trait,Predation_risk,True,False
-Life history,Terrestrial_Nunn2018 (binary),trait,Terrestriality,True,True
-Life history,Terrestriality_PanTHERIA (category),trait,Terrestriality,True,True
+Life history,Terrestriality_ground_vs_above_ground (category),trait,Terrestriality,True,True
 Life history,Territoriality (ratio),trait,Territoriality_index,True,False
 Life history,Biomass_per_home_range_area (kg/km2),trait,Biomass_per_home_range_area,True,False
-Life history,Day_range_Chivers1984 (m/day),trait,Day_range,True,False
-Life history,Day_range_Kamilar2013 (km),trait,Day_range,True,False
-Life history,Day_range_Nunn2018 (km),trait,Day_range,True,False
+Life history,Day_range (km),trait,Day_range,True,False
 Life history,Home_range (km2),trait,Home_range,True,False
-Life history,Home_range_Chivers1984 (ha),trait,Home_range,True,False
 Life history,Max_home_range_ha,trait,Max_home_range,True,False
 Life history,Territory_area (ha),trait,Territory_area,True,True
 Cells,Amygdala_N.n,cell_type,neurons,True,True
@@ -493,7 +434,6 @@ Cells,Amygdala_accessory_basal_neuron_number (count),cell_type,neurons,True,True
 Cells,Amygdala_basal_neuron_number (count),cell_type,neurons,True,True
 Cells,Amygdala_central_neuron_number (count),cell_type,neurons,True,True
 Cells,Amygdala_lateral_neuron_number (count),cell_type,neurons,True,True
-Cells,Amygdala_neuron_number (count),cell_type,neurons,True,True
 Cells,Amygdala_p.C.N,cell_type,neurons,True,True
 Cells,BA10_HSD.um,cell_type,neurons,True,True
 Cells,BA17_HSD.um,cell_type,neurons,True,True
@@ -526,7 +466,6 @@ Cells,Hippocampus_N.n,cell_type,neurons,True,True
 Cells,Hippocampus_N.p.mg,cell_type,neurons,True,True
 Cells,Hippocampus_O.p.N,cell_type,neurons,True,True
 Cells,Hippocampus_p.C.N,cell_type,neurons,True,True
-Cells,M1_neuron_number (count),cell_type,neurons,True,True
 Cells,Medulla_N.n,cell_type,neurons,True,True
 Cells,Medulla_N.p.mg,cell_type,neurons,True,True
 Cells,Medulla_O.p.N,cell_type,neurons,True,True
@@ -1096,21 +1035,20 @@ Cells,PFC_area9_WM_EAAT2_astrocyte_soma_volume (um3),molecule,EAAT2,True,True
 Cells,PFC_area9_WM_astrocyte_EAAT2_density [stereology] (cells/mm3),molecule,EAAT2,True,True
 Cells,PFC_area9_GLUT1_vessel_area_fraction (%),molecule,GLUT1,True,True
 Cells,PFC_area9_GLUT1_vessel_volume (mm3 as printed),molecule,GLUT1,True,True
-Cells,V1_L4A_CO_dense_band_Preuss1999 (category),molecule,CO,True,True
-Cells,V1_L4A_CO_dense_band_Preuss2002Fig11 (category),molecule,CO,True,True
+Cells,V1_L4A_CO_dense_band (category),molecule,CO,True,True
 Cells,V1_L4B_CO_band (category),molecule,CO,True,True
 Cells,V1_L4A_NPNF_bridging_bands (category),molecule,NPNF,True,True
-Cells,V1_L4A_NPNF_mesh_Preuss1999 (category),molecule,NPNF,True,True
-Cells,V1_L4A_NPNF_pattern_Preuss2002Fig11 (category),molecule,NPNF,True,True
+Cells,V1_L4A_NPNF_mesh (category),molecule,NPNF,True,True
+Cells,V1_L4A_NPNF_pattern (category),molecule,NPNF,True,True
 Cells,V1_L4A_NPNF_vertical_elements (category),molecule,NPNF,True,True
 Cells,V1_L4A_MAP2_mesh (category),molecule,MAP2,True,True
 Cells,V1_Cat301_densest_layer (category),molecule,Cat301,True,True
 Cells,V1_L4A_CB_Cat301_complementary (category),molecule,Cat301,True,True
-Cells,V1_L4A_Cat301_mesh_Preuss2002 (category),molecule,Cat301,True,True
-Cells,V1_L4A_Cat301_pattern_Preuss2002Fig11 (category),molecule,Cat301,True,True
+Cells,V1_L4A_Cat301_mesh (category),molecule,Cat301,True,True
+Cells,V1_L4A_Cat301_pattern (category),molecule,Cat301,True,True
 Cells,V1_L4A_CB_Cat301_complementary (category),molecule,CB,True,True
-Cells,V1_L4A_CB_level_Preuss2002Fig11 (category),molecule,CB,True,True
-Cells,V1_L4A_CB_pattern_Preuss2002 (category),molecule,CB,True,True
+Cells,V1_L4A_CB_level (category),molecule,CB,True,True
+Cells,V1_L4A_CB_pattern (category),molecule,CB,True,True
 Cells,Cerebellum_I.n,molecule,Iba1,True,True
 Cells,Cerebellum_I.p.C,molecule,Iba1,True,True
 Cells,Cerebellum_I.p.mg,molecule,Iba1,True,True
@@ -1301,7 +1239,6 @@ Cells,Amygdala_accessory_basal_neuron_number (count),measure_class,cellular_comp
 Cells,Amygdala_basal_neuron_number (count),measure_class,cellular_composition,True,True
 Cells,Amygdala_central_neuron_number (count),measure_class,cellular_composition,True,True
 Cells,Amygdala_lateral_neuron_number (count),measure_class,cellular_composition,True,True
-Cells,Amygdala_neuron_number (count),measure_class,cellular_composition,True,True
 Cells,Amygdala_p.C.N,measure_class,cellular_composition,True,True
 Cells,Cerebellum_C.n,measure_class,cellular_composition,True,True
 Cells,Cerebellum_I.n,measure_class,cellular_composition,True,True
@@ -1396,7 +1333,6 @@ Cells,ILA Subpial Dorsal,measure_class,cellular_composition,True,True
 Cells,ILA Subpial Ventral,measure_class,cellular_composition,True,True
 Cells,ILA linear density,measure_class,cellular_composition,True,True
 Cells,ILA total processes,measure_class,cellular_composition,True,True
-Cells,M1_neuron_number (count),measure_class,cellular_composition,True,True
 Cells,Medulla_C.n,measure_class,cellular_composition,True,True
 Cells,Medulla_N.n,measure_class,cellular_composition,True,True
 Cells,Medulla_N.p.mg,measure_class,cellular_composition,True,True
@@ -1461,18 +1397,17 @@ Cells,SpinalCord_p.C.N,measure_class,cellular_composition,True,True
 Cells,SubcorticalForebrain_N.n,measure_class,cellular_composition,True,True
 Cells,V1_Cat301_densest_layer (category),measure_class,cellular_composition,True,True
 Cells,V1_L4A_CB_Cat301_complementary (category),measure_class,cellular_composition,True,True
-Cells,V1_L4A_CB_level_Preuss2002Fig11 (category),measure_class,cellular_composition,True,True
-Cells,V1_L4A_CB_pattern_Preuss2002 (category),measure_class,cellular_composition,True,True
-Cells,V1_L4A_CO_dense_band_Preuss1999 (category),measure_class,cellular_composition,True,True
-Cells,V1_L4A_CO_dense_band_Preuss2002Fig11 (category),measure_class,cellular_composition,True,True
-Cells,V1_L4A_Cat301_mesh_Preuss2002 (category),measure_class,cellular_composition,True,True
-Cells,V1_L4A_Cat301_pattern_Preuss2002Fig11 (category),measure_class,cellular_composition,True,True
+Cells,V1_L4A_CB_level (category),measure_class,cellular_composition,True,True
+Cells,V1_L4A_CB_pattern (category),measure_class,cellular_composition,True,True
+Cells,V1_L4A_CO_dense_band (category),measure_class,cellular_composition,True,True
+Cells,V1_L4A_Cat301_mesh (category),measure_class,cellular_composition,True,True
+Cells,V1_L4A_Cat301_pattern (category),measure_class,cellular_composition,True,True
 Cells,V1_L4A_MAP2_mesh (category),measure_class,cellular_composition,True,True
 Cells,V1_L4A_NPNF_bridging_bands (category),measure_class,cellular_composition,True,True
-Cells,V1_L4A_NPNF_mesh_Preuss1999 (category),measure_class,cellular_composition,True,True
-Cells,V1_L4A_NPNF_pattern_Preuss2002Fig11 (category),measure_class,cellular_composition,True,True
+Cells,V1_L4A_NPNF_mesh (category),measure_class,cellular_composition,True,True
+Cells,V1_L4A_NPNF_pattern (category),measure_class,cellular_composition,True,True
 Cells,V1_L4A_NPNF_vertical_elements (category),measure_class,cellular_composition,True,True
-Cells,V1_L4A_direct_LGN_input_Preuss2002Fig11 (category),measure_class,cellular_composition,True,True
+Cells,V1_L4A_direct_LGN_input (category),measure_class,cellular_composition,True,True
 Cells,V1_L4B_CO_band (category),measure_class,cellular_composition,True,True
 Cells,V1_PSD_length_nm,measure_class,cellular_composition,True,True
 Cells,V1_mitochondria_density_per_mm2,measure_class,cellular_composition,True,True
@@ -1980,8 +1915,6 @@ Cells,Amygdala_accessory_basal_neuron_number (count),measure_class,neuron_number
 Cells,Amygdala_basal_neuron_number (count),measure_class,neuron_number,True,True
 Cells,Amygdala_central_neuron_number (count),measure_class,neuron_number,True,True
 Cells,Amygdala_lateral_neuron_number (count),measure_class,neuron_number,True,True
-Cells,Amygdala_neuron_number (count),measure_class,neuron_number,True,True
-Cells,M1_neuron_number (count),measure_class,neuron_number,True,True
 Cells,FI_all_neurons_reference_neuron_count [fractionator] (count),measure_class,reference_neuron_count,True,True
 Cells,Amygdala_O.n,measure_class,O.n,True,True
 Cells,Cerebellum_O.n,measure_class,O.n,True,True
@@ -2145,19 +2078,18 @@ Cells,BA3_HSD.um,measure_class,HSD.um,True,True
 Cells,BA4_HSD.um,measure_class,HSD.um,True,True
 Cells,V1_Cat301_densest_layer (category),measure_class,V1_layer4_staining_pattern,True,True
 Cells,V1_L4A_CB_Cat301_complementary (category),measure_class,V1_layer4_staining_pattern,True,True
-Cells,V1_L4A_CB_level_Preuss2002Fig11 (category),measure_class,V1_layer4_staining_pattern,True,True
-Cells,V1_L4A_CB_pattern_Preuss2002 (category),measure_class,V1_layer4_staining_pattern,True,True
-Cells,V1_L4A_CO_dense_band_Preuss1999 (category),measure_class,V1_layer4_staining_pattern,True,True
-Cells,V1_L4A_CO_dense_band_Preuss2002Fig11 (category),measure_class,V1_layer4_staining_pattern,True,True
-Cells,V1_L4A_Cat301_mesh_Preuss2002 (category),measure_class,V1_layer4_staining_pattern,True,True
-Cells,V1_L4A_Cat301_pattern_Preuss2002Fig11 (category),measure_class,V1_layer4_staining_pattern,True,True
+Cells,V1_L4A_CB_level (category),measure_class,V1_layer4_staining_pattern,True,True
+Cells,V1_L4A_CB_pattern (category),measure_class,V1_layer4_staining_pattern,True,True
+Cells,V1_L4A_CO_dense_band (category),measure_class,V1_layer4_staining_pattern,True,True
+Cells,V1_L4A_Cat301_mesh (category),measure_class,V1_layer4_staining_pattern,True,True
+Cells,V1_L4A_Cat301_pattern (category),measure_class,V1_layer4_staining_pattern,True,True
 Cells,V1_L4A_MAP2_mesh (category),measure_class,V1_layer4_staining_pattern,True,True
 Cells,V1_L4A_NPNF_bridging_bands (category),measure_class,V1_layer4_staining_pattern,True,True
-Cells,V1_L4A_NPNF_mesh_Preuss1999 (category),measure_class,V1_layer4_staining_pattern,True,True
-Cells,V1_L4A_NPNF_pattern_Preuss2002Fig11 (category),measure_class,V1_layer4_staining_pattern,True,True
+Cells,V1_L4A_NPNF_mesh (category),measure_class,V1_layer4_staining_pattern,True,True
+Cells,V1_L4A_NPNF_pattern (category),measure_class,V1_layer4_staining_pattern,True,True
 Cells,V1_L4A_NPNF_vertical_elements (category),measure_class,V1_layer4_staining_pattern,True,True
 Cells,V1_L4B_CO_band (category),measure_class,V1_layer4_staining_pattern,True,True
-Cells,V1_L4A_direct_LGN_input_Preuss2002Fig11 (category),measure_class,direct_LGN_input,True,False
+Cells,V1_L4A_direct_LGN_input (category),measure_class,direct_LGN_input,True,False
 Cells,ILA Pial Dorsal,measure_class,ila_presence,True,True
 Cells,ILA Pial Ventral,measure_class,ila_presence,True,True
 Cells,ILA Subpial Dorsal,measure_class,ila_presence,True,True
@@ -3270,19 +3202,14 @@ Anatomy,Amygdala_accessory_basal_neuron_number (count),structure,Amygdala,True,T
 Anatomy,Amygdala_basal_neuron_number (count),structure,Amygdala,True,True
 Anatomy,Amygdala_central_neuron_number (count),structure,Amygdala,True,True
 Anatomy,Amygdala_lateral_neuron_number (count),structure,Amygdala,True,True
-Anatomy,Amygdala_neuron_number (count),structure,Amygdala,True,True
 Anatomy,Frontal_cortex_pct_of_cortex_volume (%),structure,FrontalCortex,True,True
 Anatomy,Frontal_dorsal_cortex_Vol (mm3),structure,FrontalCortex,True,True
 Anatomy,Frontal_lobe_Vol (mm3),structure,FrontalLobe,True,True
 Anatomy,Frontal_mesial_cortex_Vol (mm3),structure,FrontalCortex,True,True
 Anatomy,Frontal_orbital_cortex_Vol (mm3),structure,FrontalCortex,True,True
-Anatomy,Insula_Vol (mm3),structure,Insula,True,True
-Anatomy,LateralCerebellum_Vol (mm3),structure,Cerebellum,True,True
-Anatomy,MedialCerebellum_Vol (mm3),structure,Cerebellum,True,True
 Anatomy,ParietoOccipital_lobe_Vol (mm3),structure,ParietoOccipital,True,True
 Anatomy,Temporal_lobe_Vol (mm3),structure,TemporalLobe,True,True
 Anatomy,Head_body_length (mm),structure,Body,True,True
-Anatomy,M1_neuron_number (count),structure,M1,True,True
 Anatomy,Neonate_brain_mass (g),structure,WholeBrain,True,True
 Anatomy,CaudateNucleus_GFAP (µg/g),structure,Caudate_nucleus,True,True
 Anatomy,CaudateNucleus_MBP (µg/g),structure,Caudate_nucleus,True,True
@@ -3397,18 +3324,17 @@ Anatomy,PFC_area9_GLUT1_vessel_volume (mm3 as printed),structure,PFC_area9,True,
 Anatomy,PFC_area9_GLUT1_vessel_area_fraction (%),structure,PFC_area9,True,True
 Anatomy,V1_Cat301_densest_layer (category),structure,V1,True,True
 Anatomy,V1_L4A_CB_Cat301_complementary (category),structure,V1,True,True
-Anatomy,V1_L4A_CB_level_Preuss2002Fig11 (category),structure,V1,True,True
-Anatomy,V1_L4A_CB_pattern_Preuss2002 (category),structure,V1,True,True
-Anatomy,V1_L4A_CO_dense_band_Preuss1999 (category),structure,V1,True,True
-Anatomy,V1_L4A_CO_dense_band_Preuss2002Fig11 (category),structure,V1,True,True
-Anatomy,V1_L4A_Cat301_mesh_Preuss2002 (category),structure,V1,True,True
-Anatomy,V1_L4A_Cat301_pattern_Preuss2002Fig11 (category),structure,V1,True,True
+Anatomy,V1_L4A_CB_level (category),structure,V1,True,True
+Anatomy,V1_L4A_CB_pattern (category),structure,V1,True,True
+Anatomy,V1_L4A_CO_dense_band (category),structure,V1,True,True
+Anatomy,V1_L4A_Cat301_mesh (category),structure,V1,True,True
+Anatomy,V1_L4A_Cat301_pattern (category),structure,V1,True,True
 Anatomy,V1_L4A_MAP2_mesh (category),structure,V1,True,True
 Anatomy,V1_L4A_NPNF_bridging_bands (category),structure,V1,True,True
-Anatomy,V1_L4A_NPNF_mesh_Preuss1999 (category),structure,V1,True,True
-Anatomy,V1_L4A_NPNF_pattern_Preuss2002Fig11 (category),structure,V1,True,True
+Anatomy,V1_L4A_NPNF_mesh (category),structure,V1,True,True
+Anatomy,V1_L4A_NPNF_pattern (category),structure,V1,True,True
 Anatomy,V1_L4A_NPNF_vertical_elements (category),structure,V1,True,True
-Anatomy,V1_L4A_direct_LGN_input_Preuss2002Fig11 (category),structure,V1,True,True
+Anatomy,V1_L4A_direct_LGN_input (category),structure,V1,True,True
 Anatomy,V1_L4B_CO_band (category),structure,V1,True,True
 Anatomy,Amygdala_centromedial_Vol.mm3,structure,Amygdala centromedial,True,True
 Anatomy,Amygdala_laterobasal_Vol.mm3,structure,Amygdala laterobasal,True,True
@@ -3418,7 +3344,6 @@ Anatomy,Cingulate_cortex_CBF (mL/100g/min),structure,Cingulate cortex,True,True
 Anatomy,Cingulate_cortex_CMRO2 (umol/100g/min),structure,Cingulate cortex,True,True
 Anatomy,Corpus_callosum_CMRgl (umol/100g/min),structure,Corpus callosum,True,True
 Anatomy,DentateGyrus_Vol.mm3,structure,DentateGyrus,True,True
-Anatomy,Flocculonodular_lobe_volume_Smaers2011 (mm3),structure,Flocculonodular lobe,True,True
 Anatomy,Frontal_cortex_CBF (mL/100g/min),structure,Frontal cortex,True,True
 Anatomy,HippocampoAmygdaloidTransitionArea_Vol.mm3,structure,HippocampoAmygdaloidTransitionArea,True,True
 Anatomy,Hippocampus_CA1to3_Vol.mm3,structure,Hippocampus CA1to3,True,True
@@ -3426,7 +3351,7 @@ Anatomy,PosteriorCerebellarHemisphere_left_volume (mm3),structure,PCH left,True,
 Anatomy,Mammillary_body_CMRgl (umol/100g/min),structure,Mammillary body,True,True
 Anatomy,Occipital_cortex_CBF (mL/100g/min),structure,Occipital cortex,True,True
 Anatomy,PosteriorCerebellarHemisphere_right_volume (mm3),structure,PCH right,True,True
-Anatomy,Spinocerebellum_volume_Smaers2011 (mm3),structure,Spinocerebellum,True,True
+Anatomy,Spinocerebellum_Vol.mm3,structure,Spinocerebellum,True,True
 Anatomy,Temporal_cortex_CBF (mL/100g/min),structure,Temporal cortex,True,True
 Anatomy,PFC_area9_L1_astrocyte_GFAP_density [stereology] (cells/mm3),structure,PFC_area9,True,True
 Anatomy,PFC_area9_L1_astrocyte_GFAP_fraction_of_glia [stereology] (ratio),structure,PFC_area9,True,True
@@ -3485,14 +3410,10 @@ Anatomy,Fold_wavelength (mm),structure,Cerebrum,True,True
 Anatomy,Fold_depth (mm),structure,Cerebrum,True,True
 Anatomy,Cerebral_surface_area (mm2),structure,Cerebrum,True,True
 Anatomy,Cerebral_volume (mm3),structure,Cerebrum,True,True
-Units,Active_period_Chivers1984 (min/day),unit,min/day,True,True
-Units,Active_period_MorroghBernard2008 (min/day),unit,min/day,True,True
-Units,Activity_cycle_PanTHERIA (category),unit,category,True,False
+Units,Active_period (min/day),unit,min/day,True,True
+Units,Activity_cycle_class (category),unit,category,True,False
 Units,Activity_pattern,unit,category,True,False
 Units,Activity_pattern (category),unit,category,True,False
-Units,Activity_pattern_Galan2019 (category),unit,category,True,False
-Units,Activity_pattern_Zimmermann2017 (category),unit,category,True,False
-Units,Activity_period_Nunn2018 (category),unit,category,True,False
 Units,Activity_timing,unit,category,True,False
 Units,Angular_utilization_index_FL (percent),unit,percent,True,True
 Units,Angular_utilization_index_HL (percent),unit,percent,True,True
@@ -3503,19 +3424,18 @@ Units,Feeding_share_of_active_period (%),unit,%,True,True
 Units,Feeding_time (min/day),unit,min/day,True,True
 Units,Foot_Posture (category),unit,category,True,False
 Units,Gait (category),unit,category,True,False
-Units,Grooming_McComb2005 (percent),unit,percent,True,True
 Units,Intermembral_index (ratio),unit,ratio,True,True
 Units,Limb_posture (category),unit,category,True,False
 Units,Locomotor_diversity_index (index),unit,index,True,True
 Units,Locomotor_habit (category),unit,category,True,False
 Units,Phase (percent),unit,percent,True,True
-Units,Time_feeding_Kamilar2013 (percent),unit,percent,True,True
-Units,Time_feeding_MorroghBernard2008 (percent),unit,percent,True,True
-Units,Time_moving_Kamilar2013 (percent),unit,percent,True,True
-Units,Time_resting_Kamilar2013 (percent),unit,percent,True,True
-Units,Time_resting_MorroghBernard2008 (percent),unit,percent,True,True
+Units,Time_feeding (percent),unit,percent,True,True
+Units,Feeding_share_of_12h_day (percent),unit,percent,True,True
+Units,Time_moving (percent),unit,percent,True,True
+Units,Time_resting (percent),unit,percent,True,True
+Units,Resting_share_of_12h_day (percent),unit,percent,True,True
 Units,Time_social (percent),unit,percent,True,True
-Units,Time_traveling (percent),unit,percent,True,True
+Units,Travel_share_of_12h_day (percent),unit,percent,True,True
 Units,Top_speed (category),unit,category,True,False
 Units,Travel_share_of_active_period (%),unit,%,True,True
 Units,Travel_time (min/day),unit,min/day,True,True
@@ -3563,8 +3483,6 @@ Units,Vocal_character_9_Adult_male_category_1_loud_calls_present (0/1),unit,0/1,
 Units,Vocal_cluster_ARI (index),unit,index,True,True
 Units,Vocal_contagion (category),unit,category,True,False
 Units,Vocal_repertoire_size (count),unit,count,True,True
-Units,Vocal_repertoire_size_Zimmermann2017 (count),unit,count,True,True
-Units,VocalRepertoire (count),unit,count,True,True
 Units,Dexterity (1-7 scale),unit,1-7 scale,True,False
 Units,Extractive_foraging (category),unit,category,True,False
 Units,Hand–eye,unit,ordinal,True,False
@@ -3607,8 +3525,8 @@ Units,Mirror_Contingent_Marked_count (count),unit,count,True,True
 Units,Mirror_Contingent_Uncovered_count (count),unit,count,True,True
 Units,Mirror_Directing_the_hindquarter_to_the_mirror_and_looking_behind_toward_the_mirror_control (mean count/subject),unit,mean count/subject,True,True
 Units,Mirror_Directing_the_hindquarter_to_the_mirror_and_looking_behind_toward_the_mirror_trained (mean count/subject),unit,mean count/subject,True,True
-Units,Mirror_dye_mark_pass_fraction_Chang2015_somatosensory_trained_home_cage (proportion),unit,proportion,True,True
-Units,Mirror_dye_mark_pass_fraction_Chang2017_proprioceptive_trained (proportion),unit,proportion,True,True
+Units,Mirror_dye_mark_pass_fraction_somatosensory_trained_home_cage (proportion),unit,proportion,True,True
+Units,Mirror_dye_mark_pass_fraction_proprioceptive_trained (proportion),unit,proportion,True,True
 Units,Mirror_Exploratory_Covered_count (count),unit,count,True,True
 Units,Mirror_Exploratory_Marked_count (count),unit,count,True,True
 Units,Mirror_Exploratory_Uncovered_count (count),unit,count,True,True
@@ -3626,59 +3544,43 @@ Units,Mirror_GU_trained (mean count/subject),unit,mean count/subject,True,True
 Units,Mirror_Guided_Covered_count (count),unit,count,True,True
 Units,Mirror_Guided_Marked_count (count),unit,count,True,True
 Units,Mirror_Guided_Uncovered_count (count),unit,count,True,True
-Units,Mirror_head_mark_pass_fraction_Suddendorf2009 (proportion),unit,proportion,True,True
 Units,Mirror_head_touches.N_first_mark_day (count),unit,count,True,True
 Units,Mirror_Looking_at_the_mirror_and_touching_his_own_face_head_or_teeth_or_pulling_his_own_face_or_head_hair_and_then_looking_at_or_smelling_at_his_fingers_control (mean count/subject),unit,mean count/subject,True,True
 Units,Mirror_Looking_at_the_mirror_and_touching_his_own_face_head_or_teeth_or_pulling_his_own_face_or_head_hair_and_then_looking_at_or_smelling_at_his_fingers_trained (mean count/subject),unit,mean count/subject,True,True
 Units,Mirror_Looking_at_the_mirror_then_touching_body_parts_control (mean count/subject),unit,mean count/subject,True,True
 Units,Mirror_Looking_at_the_mirror_then_touching_body_parts_trained (mean count/subject),unit,mean count/subject,True,True
 Units,Mirror_mark_orientation_session_fraction_phase2 (proportion),unit,proportion,True,True
-Units,Mirror_mark_pass_fraction_Povinelli1993 (proportion),unit,proportion,True,True
-Units,Mirror_mark_response_Gallup1970_experimental (category),unit,category,True,False
-Units,Mirror_mark_response_Gallup1970_naive_controls (category),unit,category,True,False
-Units,Mirror_mark_result_Dyak_Suarez1981 (category),unit,category,True,False
-Units,Mirror_mark_result_Homer_Suarez1981 (category),unit,category,True,False
-Units,Mirror_mark_result_Inaki_Suarez1981 (category),unit,category,True,False
-Units,Mirror_mark_result_Jini_Suarez1981 (category),unit,category,True,False
-Units,Mirror_mark_result_Kanting_Suarez1981 (category),unit,category,True,False
-Units,Mirror_mark_result_Katoomba_Suarez1981 (category),unit,category,True,False
-Units,Mirror_mark_result_Ozoum_Suarez1981 (category),unit,category,True,False
-Units,Mirror_mark_result_Tai_Suarez1981 (category),unit,category,True,False
+Units,Mirror_mark_pass_fraction (proportion),unit,proportion,True,True
+Units,Mirror_mark_response_experimental (category),unit,category,True,False
+Units,Mirror_mark_response_naive_controls (category),unit,category,True,False
+Units,Mirror_mark_result (category),unit,category,True,False
 Units,Mirror_mirror_associated_mark_touches.N_first_mark_day (count),unit,count,True,True
 Units,Mirror_mirror_associated_sham_touches.N_first_mark_day (count),unit,count,True,True
-Units,Mirror_Pretest_brow_Hoboh_Suarez1981 (count),unit,count,True,True
-Units,Mirror_Pretest_brow_William_Suarez1981 (count),unit,count,True,True
-Units,Mirror_Pretest_wrist_Hoboh_Suarez1981 (count),unit,count,True,True
-Units,Mirror_Pretest_wrist_William_Suarez1981 (count),unit,count,True,True
-Units,Mirror_self_directed_behaviour_Inoue1997 (category),unit,category,True,False
-Units,Mirror_Self_directed_Covered_count_Xebo_Posada2007 (count),unit,count,True,True
-Units,Mirror_Self_directed_Marked_count_Xebo_Posada2007 (count),unit,count,True,True
-Units,Mirror_Self_directed_Uncovered_count_Xebo_Posada2007 (count),unit,count,True,True
+Units,Mirror_Pretest_brow (count),unit,count,True,True
+Units,Mirror_Pretest_wrist (count),unit,count,True,True
+Units,Mirror_self_directed_behaviour (category),unit,category,True,False
+Units,Mirror_Self_directed_Covered_count (count),unit,count,True,True
+Units,Mirror_Self_directed_Marked_count (count),unit,count,True,True
+Units,Mirror_Self_directed_Uncovered_count (count),unit,count,True,True
 Units,Mirror_Self_referred_Covered_count (count),unit,count,True,True
 Units,Mirror_Self_referred_Marked_count (count),unit,count,True,True
 Units,Mirror_Self_referred_Uncovered_count (count),unit,count,True,True
 Units,Mirror_Stare_Covered_count (count),unit,count,True,True
 Units,Mirror_Stare_Marked_count (count),unit,count,True,True
 Units,Mirror_Stare_Uncovered_count (count),unit,count,True,True
-Units,Mirror_Test_brow_Hoboh_Suarez1981 (count),unit,count,True,True
-Units,Mirror_Test_brow_William_Suarez1981 (count),unit,count,True,True
-Units,Mirror_Test_wrist_Hoboh_Suarez1981 (count),unit,count,True,True
-Units,Mirror_Test_wrist_William_Suarez1981 (count),unit,count,True,True
+Units,Mirror_Test_brow (count),unit,count,True,True
+Units,Mirror_Test_wrist (count),unit,count,True,True
 Units,NREM_duration (hours/day),unit,hours/day,True,True
-Units,REM_duration_Nunn2018 (hours/day),unit,hours/day,True,True
+Units,REM_duration (hours/day),unit,hours/day,True,True
 Units,REM_sleep_pct,unit,%,True,True
-Units,Sleep_Campbell1984 (h/day),unit,h/day,True,True
 Units,Sleep_h_day,unit,h/day,True,True
-Units,Sleep_Nunn2018 (hours/day),unit,hours/day,True,True
 Units,Sleeping_trees_used (count),unit,count,True,True
 Units,SWS_total_pct,unit,%,True,True
 Units,Torpor_bout_max_h,unit,h,True,True
 Units,Torpor_Tb_min_C,unit,C,True,True
 Units,Torpor_type,unit,category,True,False
 Units,USWS_pctTST,unit,%,True,True
-Units,Adult_females_Kamilar2013 (count),unit,count,True,True
 Units,Adult_females.N (N),unit,N,True,True
-Units,Adult_males_Kamilar2013 (count),unit,count,True,True
 Units,Adult_males.N (N),unit,N,True,True
 Units,Adult_sex_ratio (ratio),unit,ratio,True,True
 Units,Community_band_size (count),unit,count,True,True
@@ -3695,37 +3597,29 @@ Units,Groom_time.pct_May (percent),unit,percent,True,True
 Units,Groom_time.pct_Nov (percent),unit,percent,True,True
 Units,Groom_time.pct_Oct (percent),unit,percent,True,True
 Units,Groom_time.pct_Sep (percent),unit,percent,True,True
-Units,Grooming_Grueter2013 (percent),unit,percent,True,True
+Units,Time_grooming (percent),unit,percent,True,True
 Units,Group_male_fraction (fraction),unit,fraction,True,True
 Units,Neocortex_ratio (ratio),unit,ratio,True,True
 Units,Population_group_size,unit,count,True,True
 Units,Population_group_size (count),unit,count,True,True
-Units,Population_group_size_colony_Modlinska2016 (count),unit,count,True,True
 Units,Social_group_size,unit,count,True,True
 Units,Social_group_size (count),unit,count,True,True
-Units,Social_group_size_colony_Devillard2003 (count),unit,count,True,True
-Units,Social_group_size_foraging_Dunn2018 (count),unit,count,True,True
-Units,Social_group_size_population_Dunn2018 (count),unit,count,True,True
-Units,Social_group_size_population_mean_Ziege2016 (count),unit,count,True,True
+Units,Social_group_size_colony (count),unit,count,True,True
 Units,Social_network_centralisation (index),unit,index,True,True
 Units,Social_network_connections (count),unit,count,True,True
 Units,Social_network_density (fraction),unit,fraction,True,True
 Units,Social_network_diameter (count),unit,count,True,True
 Units,Social_network_dyadic_efficiency (index),unit,index,True,True
 Units,Social_network_global_efficiency (index),unit,index,True,True
-Units,Social_organization_Jaeggi2020 (category),unit,category,True,False
-Units,Social_organization_Qiu2022 (category),unit,category,True,False
 Units,Social_organization_score_strepsirrhine (score),unit,score,True,False
-Units,Social_organization_Zhu2023 (category),unit,category,True,False
+Units,Social_organization (category),unit,category,True,False
 Units,Social_system,unit,category,True,False
-Units,Social_system_Zimmermann2017 (category),unit,category,True,False
 Units,Adult_head_body_length_mm,unit,mm,True,True
 Units,Head_body_length (mm),unit,mm,True,True
 Units,Hindlimb_Length (mm),unit,mm,True,True
 Units,Body weight kg,unit,kg,True,True
 Units,Body_Mass (g),unit,g,True,True
 Units,Body_mass_dimorphism (ratio),unit,ratio,True,True
-Units,Body_mass_Dunn2018 (g),unit,g,True,True
 Units,Body_Mass.g,unit,g,True,True
 Units,Body_weight,unit,g,True,True
 Units,Female_body_mass (g),unit,g,True,True
@@ -3778,7 +3672,6 @@ Units,Amygdala_central_neuron_number (count),unit,count,True,True
 Units,Amygdala_lateral_neuron_number (count),unit,count,True,True
 Units,Amygdala_N.n,unit,count,True,True
 Units,Amygdala_N.p.mg,unit,cells/mg,True,True
-Units,Amygdala_neuron_number (count),unit,count,True,True
 Units,Amygdala_O.n,unit,count,True,True
 Units,Amygdala_O.p.mg,unit,cells/mg,True,True
 Units,Amygdala_O.p.N,unit,ratio,True,True
@@ -3882,7 +3775,6 @@ Units,ILA Pial Ventral,unit,category,True,False
 Units,ILA Subpial Dorsal,unit,category,True,False
 Units,ILA Subpial Ventral,unit,category,True,False
 Units,ILA total processes,unit,count,True,True
-Units,M1_neuron_number (count),unit,count,True,True
 Units,Medulla_C.n,unit,count,True,True
 Units,Medulla_N.n,unit,count,True,True
 Units,Medulla_N.p.mg,unit,cells/mg,True,True
@@ -3946,18 +3838,17 @@ Units,SpinalCord_p.C.CNS.neurons,unit,%,True,True
 Units,SpinalCord_p.C.N,unit,%,True,True
 Units,SubcorticalForebrain_N.n,unit,count,True,True
 Units,V1_Cat301_densest_layer (category),unit,category,True,False
-Units,V1_L4A_Cat301_mesh_Preuss2002 (category),unit,category,True,False
-Units,V1_L4A_Cat301_pattern_Preuss2002Fig11 (category),unit,category,True,False
+Units,V1_L4A_Cat301_mesh (category),unit,category,True,False
+Units,V1_L4A_Cat301_pattern (category),unit,category,True,False
 Units,V1_L4A_CB_Cat301_complementary (category),unit,category,True,False
-Units,V1_L4A_CB_level_Preuss2002Fig11 (category),unit,category,True,False
-Units,V1_L4A_CB_pattern_Preuss2002 (category),unit,category,True,False
-Units,V1_L4A_CO_dense_band_Preuss1999 (category),unit,category,True,False
-Units,V1_L4A_CO_dense_band_Preuss2002Fig11 (category),unit,category,True,False
-Units,V1_L4A_direct_LGN_input_Preuss2002Fig11 (category),unit,category,True,False
+Units,V1_L4A_CB_level (category),unit,category,True,False
+Units,V1_L4A_CB_pattern (category),unit,category,True,False
+Units,V1_L4A_CO_dense_band (category),unit,category,True,False
+Units,V1_L4A_direct_LGN_input (category),unit,category,True,False
 Units,V1_L4A_MAP2_mesh (category),unit,category,True,False
 Units,V1_L4A_NPNF_bridging_bands (category),unit,category,True,False
-Units,V1_L4A_NPNF_mesh_Preuss1999 (category),unit,category,True,False
-Units,V1_L4A_NPNF_pattern_Preuss2002Fig11 (category),unit,category,True,False
+Units,V1_L4A_NPNF_mesh (category),unit,category,True,False
+Units,V1_L4A_NPNF_pattern (category),unit,category,True,False
 Units,V1_L4A_NPNF_vertical_elements (category),unit,category,True,False
 Units,V1_L4B_CO_band (category),unit,category,True,False
 Units,V1_mitochondria_density_per_mm2,unit,1/mm2,True,True
@@ -4439,7 +4330,6 @@ Units,White_matter_CBF (mL/100g/min),unit,mL/100g/min,True,True
 Units,Whole_brain_CBF (mL/100g/min),unit,mL/100g/min,True,True
 Units,Brain mass (all usable sources) (g),unit,g,True,True
 Units,Brain volume (all usable sources) (mL),unit,mL,True,True
-Units,Brain_volume_Dunn2018 (mm3),unit,mm3,True,True
 Units,Brain_weight_g,unit,g,True,True
 Units,Endocranial_volume (mL),unit,mL,True,True
 Units,Endocranial_volume_female (mL),unit,mL,True,True
@@ -4607,7 +4497,6 @@ Units,Cerebellum_grey_matter_Vol.mm3,unit,mm3,True,True
 Units,Cerebellum_Vol.mm3,unit,mm3,True,True
 Units,Cerebellum_white_matter_Vol.mm3,unit,mm3,True,True
 Units,Cerebral_hemispheres_Vol.mm3,unit,mm3,True,True
-Units,Cerebral_Vol_Demirci2023 (mm3),unit,mm3,True,True
 Units,Cerebral_volume (mm3),unit,mm3,True,True
 Units,Cerebrocerebellum_volume (mm3),unit,mm3,True,True
 Units,Commissura_anterior_Vol.mm3,unit,mm3,True,True
@@ -4632,7 +4521,6 @@ Units,Epithalamus_Vol.mm3,unit,mm3,True,True
 Units,Facial_motor_nucleus_left_Vol.mm3,unit,mm3,True,True
 Units,Facial_motor_nucleus_Vol.mm3,unit,mm3,True,True
 Units,Fascia_dentata_Vol.mm3,unit,mm3,True,True
-Units,Flocculonodular_lobe_volume_Smaers2011 (mm3),unit,mm3,True,True
 Units,FlocculonodularLobe_Vol.mm3,unit,mm3,True,True
 Units,Forebrain_white_matter_Vol.mm3,unit,mm3,True,True
 Units,Frontal_cortex_pct_of_cortex_volume (%),unit,%,True,True
@@ -4662,15 +4550,12 @@ Units,Hypoglossal_nucleus_Vol.mm3,unit,mm3,True,True
 Units,Hypothalamus_Vol.mm3,unit,mm3,True,True
 Units,Insula_left_Vol.mm3,unit,mm3,True,True
 Units,Insula_right_Vol.mm3,unit,mm3,True,True
-Units,Insula_Vol (mm3),unit,mm3,True,True
 Units,Insula_Vol.mm3,unit,mm3,True,True
 Units,Interpositus_cerebellar_nuclei_Vol.mm3,unit,mm3,True,True
 Units,Lateral_cerebellar_nuclei_Vol.mm3,unit,mm3,True,True
-Units,LateralCerebellum_Vol (mm3),unit,mm3,True,True
 Units,PosteriorCerebellarHemisphere_left_volume (mm3),unit,mm3,True,True
 Units,Lobus_piriformis_Vol.mm3,unit,mm3,True,True
 Units,Medial_cerebellar_nuclei_Vol.mm3,unit,mm3,True,True
-Units,MedialCerebellum_Vol (mm3),unit,mm3,True,True
 Units,Medulla_oblongata_Vol.mm3,unit,mm3,True,True
 Units,Medulla_Vol.mm3,unit,mm3,True,True
 Units,Meninges_hypophysis_nerves_etc_Vol.mm3,unit,mm3,True,True
@@ -4727,7 +4612,7 @@ Units,PosteriorCerebellarHemisphere_right_volume (mm3),unit,mm3,True,True
 Units,Schizo_cortex_Vol.mm3,unit,mm3,True,True
 Units,Septum_Vol.mm3,unit,mm3,True,True
 Units,SpinalCord_Length.mm,unit,mm,True,True
-Units,Spinocerebellum_volume_Smaers2011 (mm3),unit,mm3,True,True
+Units,Spinocerebellum_Vol.mm3,unit,mm3,True,True
 Units,Striatum_excluding_globus_pallidus_Vol.mm3,unit,mm3,True,True
 Units,Striatum_including_globus_pallidus_Vol.mm3,unit,mm3,True,True
 Units,Striatum_Vol.mm3,unit,mm3,True,True
@@ -4761,43 +4646,31 @@ Units,source_printing,unit,text,True,False
 Units,Journal_search_article_count (articles),unit,articles,True,True
 Units,Zoological_record_article_count (articles),unit,articles,True,True
 Units,% Fruit and seeds,unit,%,True,True
-Units,Animal_matter_in_diet_Chivers1984 (%),unit,%,True,True
 Units,Diet,unit,ordinal,True,False
-Units,Diet_animal_Galan2019 (percent),unit,percent,True,True
+Units,Diet_animal (percent),unit,percent,True,True
 Units,Diet_bark (percent),unit,percent,True,True
 Units,Diet_breadth,unit,count,True,True
 Units,Diet_breadth (count),unit,count,True,True
 Units,Diet_breadth_category_sum (count),unit,count,True,True
-Units,Diet_breadth_PanTHERIA (count),unit,count,True,True
+Units,Diet_breadth_8_categories (count),unit,count,True,True
 Units,Diet_dominant,unit,category,True,False
 Units,Diet_dominant (category),unit,category,True,False
-Units,Diet_fauna_Kamilar2013 (percent),unit,percent,True,True
-Units,Diet_flowers_Galan2019 (percent),unit,percent,True,True
-Units,Diet_Flowers_MorroghBernard2008 (percent),unit,percent,True,True
+Units,Diet_flowers (percent),unit,percent,True,True
 Units,Diet_Fruit,unit,%,True,True
 Units,Diet_Fruit (%),unit,%,True,True
-Units,Diet_fruit_Galan2019 (percent),unit,percent,True,True
-Units,Diet_fruit_Kamilar2013 (percent),unit,percent,True,True
-Units,Diet_Fruits_MorroghBernard2008 (percent),unit,percent,True,True
 Units,Diet_gums (percent),unit,percent,True,True
 Units,Diet_Inv,unit,%,True,True
 Units,Diet_Inv (%),unit,%,True,True
-Units,Diet_Invertebrates_MorroghBernard2008 (percent),unit,percent,True,True
-Units,Diet_leaves_Galan2019 (percent),unit,percent,True,True
-Units,Diet_leaves_Kamilar2013 (percent),unit,percent,True,True
-Units,Diet_Leaves_MorroghBernard2008 (percent),unit,percent,True,True
+Units,Diet_leaves (percent),unit,percent,True,True
 Units,Diet_Nect,unit,%,True,True
 Units,Diet_Nect (%),unit,%,True,True
-Units,Diet_nectar_Galan2019 (percent),unit,percent,True,True
-Units,Diet_other_Galan2019 (percent),unit,percent,True,True
-Units,Diet_Other_MorroghBernard2008 (percent),unit,percent,True,True
+Units,Diet_other (percent),unit,percent,True,True
 Units,Diet_PlantO,unit,%,True,True
 Units,Diet_PlantO (%),unit,%,True,True
 Units,Diet_Scav,unit,%,True,True
 Units,Diet_Scav (%),unit,%,True,True
 Units,Diet_Seed,unit,%,True,True
 Units,Diet_Seed (%),unit,%,True,True
-Units,Diet_seeds_Galan2019 (percent),unit,percent,True,True
 Units,Diet_Vect,unit,%,True,True
 Units,Diet_Vect (%),unit,%,True,True
 Units,Diet_Vend,unit,%,True,True
@@ -4820,16 +4693,14 @@ Units,Feeding_opportunities_taken_Other_fruit (count),unit,count,True,True
 Units,Feeding_opportunities_taken_Young_leaves (count),unit,count,True,True
 Units,Folivory (binary),unit,binary,True,False
 Units,Diet_fruit_and_flowers (%),unit,%,True,True
-Units,Leaves_in_diet_Chivers1984 (%),unit,%,True,True
 Units,Trophic_guild,unit,category,True,False
 Units,Trophic_guild (category),unit,category,True,False
-Units,Trophic_guild_Galan2019 (category),unit,category,True,False
+Units,Trophic_guild_6_classes (category),unit,category,True,False
 Units,Trophic_level,unit,ordinal,True,False
-Units,Trophic_level_PanTHERIA (category),unit,category,True,False
 Units,Actual_evapotranspiration (mm),unit,mm,True,True
 Units,Arboreality,unit,ordinal,True,False
 Units,Biogeographic_realm (category),unit,category,True,False
-Units,Foraging_unit_size_Zimmermann2017 (count),unit,count,True,True
+Units,Foraging_unit_size (count),unit,count,True,True
 Units,ForStrat_stratum,unit,category,True,False
 Units,ForStrat_stratum (category),unit,category,True,False
 Units,Habitat_breadth,unit,count,True,True
@@ -4843,7 +4714,6 @@ Units,Habitat_Shrubland (binary),unit,binary,True,False
 Units,Habitat_Wetlands (binary),unit,binary,True,False
 Units,Habitat (category),unit,category,True,False
 Units,IUCN_historical (category),unit,category,True,False
-Units,Locomotion_Galan2019 (category),unit,category,True,False
 Units,Locomotor_mode (category),unit,category,True,False
 Units,Midrange_latitude (degrees),unit,degrees,True,True
 Units,Open_habitat (binary),unit,binary,True,False
@@ -4854,15 +4724,11 @@ Units,Potential_evapotranspiration (mm),unit,mm,True,True
 Units,Predation_risk (category),unit,category,True,False
 Units,Range_precipitation (mm),unit,mm,True,True
 Units,Range_temperature (C),unit,C,True,True
-Units,Terrestrial_Nunn2018 (binary),unit,binary,True,False
-Units,Terrestriality_PanTHERIA (category),unit,category,True,False
+Units,Terrestriality_ground_vs_above_ground (category),unit,category,True,False
 Units,Territoriality (ratio),unit,ratio,True,True
 Units,Biomass_per_home_range_area (kg/km2),unit,kg/km2,True,True
-Units,Day_range_Chivers1984 (m/day),unit,m/day,True,True
-Units,Day_range_Kamilar2013 (km),unit,km,True,True
-Units,Day_range_Nunn2018 (km),unit,km,True,True
+Units,Day_range (km),unit,km,True,True
 Units,Home_range (km2),unit,km2,True,True
-Units,Home_range_Chivers1984 (ha),unit,ha,True,True
 Units,Max_home_range_ha,unit,ha,True,True
 Units,Territory_area (ha),unit,ha,True,True
 Units,Age_at_eye_opening_days,unit,days,True,True
@@ -4878,10 +4744,8 @@ Units,Female_sexual_maturity (days),unit,days,True,True
 Units,Female_sexual_maturity_days,unit,days,True,True
 Units,Gestation (days),unit,days,True,True
 Units,Gestation_days,unit,days,True,True
-Units,Gestation_Kamilar2013 (days),unit,days,True,True
 Units,Inter-litter_interval_days,unit,days,True,True
 Units,Interbirth_interval (days),unit,days,True,True
-Units,Interbirth_interval_Kamilar2013 (days),unit,days,True,True
 Units,Juvenility_days,unit,days,True,True
 Units,Juvenility_primates_years,unit,years,True,True
 Units,Litter_size,unit,count,True,True
@@ -4892,15 +4756,12 @@ Units,Male_sexual_maturity (days),unit,days,True,True
 Units,Male_sexual_maturity_days,unit,days,True,True
 Units,Maximum_lifespan_yrs,unit,yr,True,True
 Units,Maximum_longevity (yr),unit,yr,True,True
-Units,Maximum_longevity_Kamilar2013 (months),unit,months,True,True
 Units,Neonate_body_mass (g),unit,g,True,True
 Units,Neurogenic_period_days,unit,days,True,True
 Units,Postnatal_growth_rate (1/day),unit,1/day,True,True
 Units,Seasonality_r (index),unit,index,True,True
-Units,Sexual_maturity_age (days),unit,days,True,True
 Units,Teat_number (count),unit,count,True,True
 Units,Weaning_age (days),unit,days,True,True
-Units,Weaning_age_Kamilar2013 (days),unit,days,True,True
 Units,Weaning_period_days,unit,days,True,True
 Units,Weaning_weight (g),unit,g,True,True
 Units,Weight_at_birth_g,unit,g,True,True
@@ -4939,10 +4800,10 @@ Units,Sucrose_detection_threshold (mM),unit,mM,True,True
 Units,Sucrose_octaacetate_avoidance_30mM_sucrose_background (mM),unit,mM,True,True
 Units,Sucrose_preference_threshold (mM),unit,mM,True,True
 Units,Tannic_acid_inhibition_threshold (mM),unit,mM,True,True
-Units,Visual_acuity_behavioural_compiled (c/deg),unit,c/deg,True,True
+Units,Visual_acuity_behavioural.cdeg,unit,c/deg,True,True
 Units,Visual_acuity_method_unstated.cdeg,unit,c/deg,True,True
 Units,Visual_acuity_mixed_method.cdeg,unit,c/deg,True,True
-Units,Binocular_field_compiled_Heesy2004 (deg),unit,deg,True,True
+Units,Binocular_field_maximum_overlap (deg),unit,deg,True,True
 Units,Binocular_field.deg,unit,deg,True,True
 Units,Field_of_best_vision.deg,unit,deg,True,True
 Units,Interaural_distance_functional.us,unit,us,True,True
@@ -4953,22 +4814,14 @@ Units,M_opsin_presence (category),unit,category,True,False
 Units,Melanopsin_lambda_max (nm),unit,nm,True,True
 Units,Orbit_convergence (deg),unit,deg,True,True
 Units,Retinal_linear_magnification (mm/deg),unit,mm/deg,True,True
-Units,Retinal_pigment_L_cone_peak_Bowmaker1991 (nm),unit,nm,True,True
-Units,Retinal_pigment_M_cone_peak_Bowmaker1991 (nm),unit,nm,True,True
 Units,ML_cone_lambda_max (nm),unit,nm,True,True
-Units,Retinal_pigment_Rod_peak_Bowmaker1991 (nm),unit,nm,True,True
-Units,Retinal_pigment_S_cone_peak_Bowmaker1991 (nm),unit,nm,True,True
 Units,Rod_lambda_max (nm),unit,nm,True,True
 Units,S_cone_lambda_max (nm),unit,nm,True,True
 Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
-(key),Active_period_Chivers1984 (min/day),measure_class,activity & movement,True,True
-(key),Active_period_MorroghBernard2008 (min/day),measure_class,activity & movement,True,True
-(key),Activity_cycle_PanTHERIA (category),measure_class,activity & movement,True,True
+(key),Active_period (min/day),measure_class,activity & movement,True,True
+(key),Activity_cycle_class (category),measure_class,activity & movement,True,True
 (key),Activity_pattern,measure_class,activity & movement,True,True
 (key),Activity_pattern (category),measure_class,activity & movement,True,True
-(key),Activity_pattern_Galan2019 (category),measure_class,activity & movement,True,True
-(key),Activity_pattern_Zimmermann2017 (category),measure_class,activity & movement,True,True
-(key),Activity_period_Nunn2018 (category),measure_class,activity & movement,True,True
 (key),Activity_timing,measure_class,activity & movement,True,True
 (key),Angular_utilization_index_FL (percent),measure_class,activity & movement,True,True
 (key),Angular_utilization_index_HL (percent),measure_class,activity & movement,True,True
@@ -4979,19 +4832,18 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Feeding_time (min/day),measure_class,activity & movement,True,True
 (key),Foot_Posture (category),measure_class,activity & movement,True,True
 (key),Gait (category),measure_class,activity & movement,True,True
-(key),Grooming_McComb2005 (percent),measure_class,activity & movement,True,True
 (key),Intermembral_index (ratio),measure_class,activity & movement,True,True
 (key),Limb_posture (category),measure_class,activity & movement,True,True
 (key),Locomotor_diversity_index (index),measure_class,activity & movement,True,True
 (key),Locomotor_habit (category),measure_class,activity & movement,True,True
 (key),Phase (percent),measure_class,activity & movement,True,True
-(key),Time_feeding_Kamilar2013 (percent),measure_class,activity & movement,True,True
-(key),Time_feeding_MorroghBernard2008 (percent),measure_class,activity & movement,True,True
-(key),Time_moving_Kamilar2013 (percent),measure_class,activity & movement,True,True
-(key),Time_resting_Kamilar2013 (percent),measure_class,activity & movement,True,True
-(key),Time_resting_MorroghBernard2008 (percent),measure_class,activity & movement,True,True
+(key),Time_feeding (percent),measure_class,activity & movement,True,True
+(key),Feeding_share_of_12h_day (percent),measure_class,activity & movement,True,True
+(key),Time_moving (percent),measure_class,activity & movement,True,True
+(key),Time_resting (percent),measure_class,activity & movement,True,True
+(key),Resting_share_of_12h_day (percent),measure_class,activity & movement,True,True
 (key),Time_social (percent),measure_class,activity & movement,True,True
-(key),Time_traveling (percent),measure_class,activity & movement,True,True
+(key),Travel_share_of_12h_day (percent),measure_class,activity & movement,True,True
 (key),Top_speed (category),measure_class,activity & movement,True,True
 (key),Travel_share_of_active_period (%),measure_class,activity & movement,True,True
 (key),Travel_time (min/day),measure_class,activity & movement,True,True
@@ -5039,8 +4891,6 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Vocal_cluster_ARI (index),measure_class,communication,True,True
 (key),Vocal_contagion (category),measure_class,communication,True,True
 (key),Vocal_repertoire_size (count),measure_class,communication,True,True
-(key),Vocal_repertoire_size_Zimmermann2017 (count),measure_class,communication,True,True
-(key),VocalRepertoire (count),measure_class,communication,True,True
 (key),Dexterity (1-7 scale),measure_class,manipulation & skill,True,True
 (key),Extractive_foraging (category),measure_class,manipulation & skill,True,True
 (key),Hand–eye,measure_class,manipulation & skill,True,True
@@ -5083,8 +4933,8 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Mirror_Contingent_Uncovered_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Directing_the_hindquarter_to_the_mirror_and_looking_behind_toward_the_mirror_control (mean count/subject),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Directing_the_hindquarter_to_the_mirror_and_looking_behind_toward_the_mirror_trained (mean count/subject),measure_class,self-recognition (mirror),True,True
-(key),Mirror_dye_mark_pass_fraction_Chang2015_somatosensory_trained_home_cage (proportion),measure_class,self-recognition (mirror),True,True
-(key),Mirror_dye_mark_pass_fraction_Chang2017_proprioceptive_trained (proportion),measure_class,self-recognition (mirror),True,True
+(key),Mirror_dye_mark_pass_fraction_somatosensory_trained_home_cage (proportion),measure_class,self-recognition (mirror),True,True
+(key),Mirror_dye_mark_pass_fraction_proprioceptive_trained (proportion),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Exploratory_Covered_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Exploratory_Marked_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Exploratory_Uncovered_count (count),measure_class,self-recognition (mirror),True,True
@@ -5102,59 +4952,43 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Mirror_Guided_Covered_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Guided_Marked_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Guided_Uncovered_count (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_head_mark_pass_fraction_Suddendorf2009 (proportion),measure_class,self-recognition (mirror),True,True
 (key),Mirror_head_touches.N_first_mark_day (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Looking_at_the_mirror_and_touching_his_own_face_head_or_teeth_or_pulling_his_own_face_or_head_hair_and_then_looking_at_or_smelling_at_his_fingers_control (mean count/subject),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Looking_at_the_mirror_and_touching_his_own_face_head_or_teeth_or_pulling_his_own_face_or_head_hair_and_then_looking_at_or_smelling_at_his_fingers_trained (mean count/subject),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Looking_at_the_mirror_then_touching_body_parts_control (mean count/subject),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Looking_at_the_mirror_then_touching_body_parts_trained (mean count/subject),measure_class,self-recognition (mirror),True,True
 (key),Mirror_mark_orientation_session_fraction_phase2 (proportion),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_pass_fraction_Povinelli1993 (proportion),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_response_Gallup1970_experimental (category),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_response_Gallup1970_naive_controls (category),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_result_Dyak_Suarez1981 (category),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_result_Homer_Suarez1981 (category),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_result_Inaki_Suarez1981 (category),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_result_Jini_Suarez1981 (category),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_result_Kanting_Suarez1981 (category),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_result_Katoomba_Suarez1981 (category),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_result_Ozoum_Suarez1981 (category),measure_class,self-recognition (mirror),True,True
-(key),Mirror_mark_result_Tai_Suarez1981 (category),measure_class,self-recognition (mirror),True,True
+(key),Mirror_mark_pass_fraction (proportion),measure_class,self-recognition (mirror),True,True
+(key),Mirror_mark_response_experimental (category),measure_class,self-recognition (mirror),True,True
+(key),Mirror_mark_response_naive_controls (category),measure_class,self-recognition (mirror),True,True
+(key),Mirror_mark_result (category),measure_class,self-recognition (mirror),True,True
 (key),Mirror_mirror_associated_mark_touches.N_first_mark_day (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_mirror_associated_sham_touches.N_first_mark_day (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Pretest_brow_Hoboh_Suarez1981 (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Pretest_brow_William_Suarez1981 (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Pretest_wrist_Hoboh_Suarez1981 (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Pretest_wrist_William_Suarez1981 (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_self_directed_behaviour_Inoue1997 (category),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Self_directed_Covered_count_Xebo_Posada2007 (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Self_directed_Marked_count_Xebo_Posada2007 (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Self_directed_Uncovered_count_Xebo_Posada2007 (count),measure_class,self-recognition (mirror),True,True
+(key),Mirror_Pretest_brow (count),measure_class,self-recognition (mirror),True,True
+(key),Mirror_Pretest_wrist (count),measure_class,self-recognition (mirror),True,True
+(key),Mirror_self_directed_behaviour (category),measure_class,self-recognition (mirror),True,True
+(key),Mirror_Self_directed_Covered_count (count),measure_class,self-recognition (mirror),True,True
+(key),Mirror_Self_directed_Marked_count (count),measure_class,self-recognition (mirror),True,True
+(key),Mirror_Self_directed_Uncovered_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Self_referred_Covered_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Self_referred_Marked_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Self_referred_Uncovered_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Stare_Covered_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Stare_Marked_count (count),measure_class,self-recognition (mirror),True,True
 (key),Mirror_Stare_Uncovered_count (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Test_brow_Hoboh_Suarez1981 (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Test_brow_William_Suarez1981 (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Test_wrist_Hoboh_Suarez1981 (count),measure_class,self-recognition (mirror),True,True
-(key),Mirror_Test_wrist_William_Suarez1981 (count),measure_class,self-recognition (mirror),True,True
+(key),Mirror_Test_brow (count),measure_class,self-recognition (mirror),True,True
+(key),Mirror_Test_wrist (count),measure_class,self-recognition (mirror),True,True
 (key),NREM_duration (hours/day),measure_class,sleep & torpor,True,True
-(key),REM_duration_Nunn2018 (hours/day),measure_class,sleep & torpor,True,True
+(key),REM_duration (hours/day),measure_class,sleep & torpor,True,True
 (key),REM_sleep_pct,measure_class,sleep & torpor,True,True
-(key),Sleep_Campbell1984 (h/day),measure_class,sleep & torpor,True,True
 (key),Sleep_h_day,measure_class,sleep & torpor,True,True
-(key),Sleep_Nunn2018 (hours/day),measure_class,sleep & torpor,True,True
 (key),Sleeping_trees_used (count),measure_class,sleep & torpor,True,True
 (key),SWS_total_pct,measure_class,sleep & torpor,True,True
 (key),Torpor_bout_max_h,measure_class,sleep & torpor,True,True
 (key),Torpor_Tb_min_C,measure_class,sleep & torpor,True,True
 (key),Torpor_type,measure_class,sleep & torpor,True,True
 (key),USWS_pctTST,measure_class,sleep & torpor,True,True
-(key),Adult_females_Kamilar2013 (count),measure_class,sociality,True,True
 (key),Adult_females.N (N),measure_class,sociality,True,True
-(key),Adult_males_Kamilar2013 (count),measure_class,sociality,True,True
 (key),Adult_males.N (N),measure_class,sociality,True,True
 (key),Adult_sex_ratio (ratio),measure_class,sociality,True,True
 (key),Community_band_size (count),measure_class,sociality,True,True
@@ -5171,37 +5005,29 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Groom_time.pct_Nov (percent),measure_class,sociality,True,True
 (key),Groom_time.pct_Oct (percent),measure_class,sociality,True,True
 (key),Groom_time.pct_Sep (percent),measure_class,sociality,True,True
-(key),Grooming_Grueter2013 (percent),measure_class,sociality,True,True
+(key),Time_grooming (percent),measure_class,sociality,True,True
 (key),Group_male_fraction (fraction),measure_class,sociality,True,True
 (key),Neocortex_ratio (ratio),measure_class,sociality,True,True
 (key),Population_group_size,measure_class,sociality,True,True
 (key),Population_group_size (count),measure_class,sociality,True,True
-(key),Population_group_size_colony_Modlinska2016 (count),measure_class,sociality,True,True
 (key),Social_group_size,measure_class,sociality,True,True
 (key),Social_group_size (count),measure_class,sociality,True,True
-(key),Social_group_size_colony_Devillard2003 (count),measure_class,sociality,True,True
-(key),Social_group_size_foraging_Dunn2018 (count),measure_class,sociality,True,True
-(key),Social_group_size_population_Dunn2018 (count),measure_class,sociality,True,True
-(key),Social_group_size_population_mean_Ziege2016 (count),measure_class,sociality,True,True
+(key),Social_group_size_colony (count),measure_class,sociality,True,True
 (key),Social_network_centralisation (index),measure_class,sociality,True,True
 (key),Social_network_connections (count),measure_class,sociality,True,True
 (key),Social_network_density (fraction),measure_class,sociality,True,True
 (key),Social_network_diameter (count),measure_class,sociality,True,True
 (key),Social_network_dyadic_efficiency (index),measure_class,sociality,True,True
 (key),Social_network_global_efficiency (index),measure_class,sociality,True,True
-(key),Social_organization_Jaeggi2020 (category),measure_class,sociality,True,True
-(key),Social_organization_Qiu2022 (category),measure_class,sociality,True,True
 (key),Social_organization_score_strepsirrhine (score),measure_class,sociality,True,True
-(key),Social_organization_Zhu2023 (category),measure_class,sociality,True,True
+(key),Social_organization (category),measure_class,sociality,True,True
 (key),Social_system,measure_class,sociality,True,True
-(key),Social_system_Zimmermann2017 (category),measure_class,sociality,True,True
 (key),Adult_head_body_length_mm,measure_class,body_dimensions,True,True
 (key),Head_body_length (mm),measure_class,body_dimensions,True,True
 (key),Hindlimb_Length (mm),measure_class,body_dimensions,True,True
 (key),Body weight kg,measure_class,body_mass,True,True
 (key),Body_Mass (g),measure_class,body_mass,True,True
 (key),Body_mass_dimorphism (ratio),measure_class,body_mass,True,True
-(key),Body_mass_Dunn2018 (g),measure_class,body_mass,True,True
 (key),Body_Mass.g,measure_class,body_mass,True,True
 (key),Body_weight,measure_class,body_mass,True,True
 (key),Female_body_mass (g),measure_class,body_mass,True,True
@@ -5254,7 +5080,6 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Amygdala_lateral_neuron_number (count),measure_class,cellular_composition,True,True
 (key),Amygdala_N.n,measure_class,cellular_composition,True,True
 (key),Amygdala_N.p.mg,measure_class,cellular_composition,True,True
-(key),Amygdala_neuron_number (count),measure_class,cellular_composition,True,True
 (key),Amygdala_O.n,measure_class,cellular_composition,True,True
 (key),Amygdala_O.p.mg,measure_class,cellular_composition,True,True
 (key),Amygdala_O.p.N,measure_class,cellular_composition,True,True
@@ -5358,7 +5183,6 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),ILA Subpial Dorsal,measure_class,cellular_composition,True,True
 (key),ILA Subpial Ventral,measure_class,cellular_composition,True,True
 (key),ILA total processes,measure_class,cellular_composition,True,True
-(key),M1_neuron_number (count),measure_class,cellular_composition,True,True
 (key),Medulla_C.n,measure_class,cellular_composition,True,True
 (key),Medulla_N.n,measure_class,cellular_composition,True,True
 (key),Medulla_N.p.mg,measure_class,cellular_composition,True,True
@@ -5422,18 +5246,17 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),SpinalCord_p.C.N,measure_class,cellular_composition,True,True
 (key),SubcorticalForebrain_N.n,measure_class,cellular_composition,True,True
 (key),V1_Cat301_densest_layer (category),measure_class,cellular_composition,True,True
-(key),V1_L4A_Cat301_mesh_Preuss2002 (category),measure_class,cellular_composition,True,True
-(key),V1_L4A_Cat301_pattern_Preuss2002Fig11 (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_Cat301_mesh (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_Cat301_pattern (category),measure_class,cellular_composition,True,True
 (key),V1_L4A_CB_Cat301_complementary (category),measure_class,cellular_composition,True,True
-(key),V1_L4A_CB_level_Preuss2002Fig11 (category),measure_class,cellular_composition,True,True
-(key),V1_L4A_CB_pattern_Preuss2002 (category),measure_class,cellular_composition,True,True
-(key),V1_L4A_CO_dense_band_Preuss1999 (category),measure_class,cellular_composition,True,True
-(key),V1_L4A_CO_dense_band_Preuss2002Fig11 (category),measure_class,cellular_composition,True,True
-(key),V1_L4A_direct_LGN_input_Preuss2002Fig11 (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_CB_level (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_CB_pattern (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_CO_dense_band (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_direct_LGN_input (category),measure_class,cellular_composition,True,True
 (key),V1_L4A_MAP2_mesh (category),measure_class,cellular_composition,True,True
 (key),V1_L4A_NPNF_bridging_bands (category),measure_class,cellular_composition,True,True
-(key),V1_L4A_NPNF_mesh_Preuss1999 (category),measure_class,cellular_composition,True,True
-(key),V1_L4A_NPNF_pattern_Preuss2002Fig11 (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_NPNF_mesh (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_NPNF_pattern (category),measure_class,cellular_composition,True,True
 (key),V1_L4A_NPNF_vertical_elements (category),measure_class,cellular_composition,True,True
 (key),V1_L4B_CO_band (category),measure_class,cellular_composition,True,True
 (key),V1_mitochondria_density_per_mm2,measure_class,cellular_composition,True,True
@@ -5915,7 +5738,6 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Whole_brain_CBF (mL/100g/min),measure_class,cerebral_perfusion,True,True
 (key),Brain mass (all usable sources) (g),measure_class,brain_size,True,True
 (key),Brain volume (all usable sources) (mL),measure_class,brain_size,True,True
-(key),Brain_volume_Dunn2018 (mm3),measure_class,brain_size,True,True
 (key),Brain_weight_g,measure_class,brain_size,True,True
 (key),Endocranial_volume (mL),measure_class,brain_size,True,True
 (key),Endocranial_volume_female (mL),measure_class,brain_size,True,True
@@ -6083,7 +5905,6 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Cerebellum_Vol.mm3,measure_class,structure_volume,True,True
 (key),Cerebellum_white_matter_Vol.mm3,measure_class,structure_volume,True,True
 (key),Cerebral_hemispheres_Vol.mm3,measure_class,structure_volume,True,True
-(key),Cerebral_Vol_Demirci2023 (mm3),measure_class,structure_volume,True,True
 (key),Cerebral_volume (mm3),measure_class,structure_volume,True,True
 (key),Cerebrocerebellum_volume (mm3),measure_class,structure_volume,True,True
 (key),Commissura_anterior_Vol.mm3,measure_class,structure_volume,True,True
@@ -6108,7 +5929,6 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Facial_motor_nucleus_left_Vol.mm3,measure_class,structure_volume,True,True
 (key),Facial_motor_nucleus_Vol.mm3,measure_class,structure_volume,True,True
 (key),Fascia_dentata_Vol.mm3,measure_class,structure_volume,True,True
-(key),Flocculonodular_lobe_volume_Smaers2011 (mm3),measure_class,structure_volume,True,True
 (key),FlocculonodularLobe_Vol.mm3,measure_class,structure_volume,True,True
 (key),Forebrain_white_matter_Vol.mm3,measure_class,structure_volume,True,True
 (key),Frontal_cortex_pct_of_cortex_volume (%),measure_class,structure_volume,True,True
@@ -6138,15 +5958,12 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Hypothalamus_Vol.mm3,measure_class,structure_volume,True,True
 (key),Insula_left_Vol.mm3,measure_class,structure_volume,True,True
 (key),Insula_right_Vol.mm3,measure_class,structure_volume,True,True
-(key),Insula_Vol (mm3),measure_class,structure_volume,True,True
 (key),Insula_Vol.mm3,measure_class,structure_volume,True,True
 (key),Interpositus_cerebellar_nuclei_Vol.mm3,measure_class,structure_volume,True,True
 (key),Lateral_cerebellar_nuclei_Vol.mm3,measure_class,structure_volume,True,True
-(key),LateralCerebellum_Vol (mm3),measure_class,structure_volume,True,True
 (key),PosteriorCerebellarHemisphere_left_volume (mm3),measure_class,structure_volume,True,True
 (key),Lobus_piriformis_Vol.mm3,measure_class,structure_volume,True,True
 (key),Medial_cerebellar_nuclei_Vol.mm3,measure_class,structure_volume,True,True
-(key),MedialCerebellum_Vol (mm3),measure_class,structure_volume,True,True
 (key),Medulla_oblongata_Vol.mm3,measure_class,structure_volume,True,True
 (key),Medulla_Vol.mm3,measure_class,structure_volume,True,True
 (key),Meninges_hypophysis_nerves_etc_Vol.mm3,measure_class,structure_volume,True,True
@@ -6203,7 +6020,7 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Schizo_cortex_Vol.mm3,measure_class,structure_volume,True,True
 (key),Septum_Vol.mm3,measure_class,structure_volume,True,True
 (key),SpinalCord_Length.mm,measure_class,structure_volume,True,True
-(key),Spinocerebellum_volume_Smaers2011 (mm3),measure_class,structure_volume,True,True
+(key),Spinocerebellum_Vol.mm3,measure_class,structure_volume,True,True
 (key),Striatum_excluding_globus_pallidus_Vol.mm3,measure_class,structure_volume,True,True
 (key),Striatum_including_globus_pallidus_Vol.mm3,measure_class,structure_volume,True,True
 (key),Striatum_Vol.mm3,measure_class,structure_volume,True,True
@@ -6237,43 +6054,31 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Journal_search_article_count (articles),measure_class,research_effort,True,False
 (key),Zoological_record_article_count (articles),measure_class,research_effort,True,False
 (key),% Fruit and seeds,measure_class,diet,True,True
-(key),Animal_matter_in_diet_Chivers1984 (%),measure_class,diet,True,True
 (key),Diet,measure_class,diet,True,True
-(key),Diet_animal_Galan2019 (percent),measure_class,diet,True,True
+(key),Diet_animal (percent),measure_class,diet,True,True
 (key),Diet_bark (percent),measure_class,diet,True,True
 (key),Diet_breadth,measure_class,diet,True,True
 (key),Diet_breadth (count),measure_class,diet,True,True
 (key),Diet_breadth_category_sum (count),measure_class,diet,True,True
-(key),Diet_breadth_PanTHERIA (count),measure_class,diet,True,True
+(key),Diet_breadth_8_categories (count),measure_class,diet,True,True
 (key),Diet_dominant,measure_class,diet,True,True
 (key),Diet_dominant (category),measure_class,diet,True,True
-(key),Diet_fauna_Kamilar2013 (percent),measure_class,diet,True,True
-(key),Diet_flowers_Galan2019 (percent),measure_class,diet,True,True
-(key),Diet_Flowers_MorroghBernard2008 (percent),measure_class,diet,True,True
+(key),Diet_flowers (percent),measure_class,diet,True,True
 (key),Diet_Fruit,measure_class,diet,True,True
 (key),Diet_Fruit (%),measure_class,diet,True,True
-(key),Diet_fruit_Galan2019 (percent),measure_class,diet,True,True
-(key),Diet_fruit_Kamilar2013 (percent),measure_class,diet,True,True
-(key),Diet_Fruits_MorroghBernard2008 (percent),measure_class,diet,True,True
 (key),Diet_gums (percent),measure_class,diet,True,True
 (key),Diet_Inv,measure_class,diet,True,True
 (key),Diet_Inv (%),measure_class,diet,True,True
-(key),Diet_Invertebrates_MorroghBernard2008 (percent),measure_class,diet,True,True
-(key),Diet_leaves_Galan2019 (percent),measure_class,diet,True,True
-(key),Diet_leaves_Kamilar2013 (percent),measure_class,diet,True,True
-(key),Diet_Leaves_MorroghBernard2008 (percent),measure_class,diet,True,True
+(key),Diet_leaves (percent),measure_class,diet,True,True
 (key),Diet_Nect,measure_class,diet,True,True
 (key),Diet_Nect (%),measure_class,diet,True,True
-(key),Diet_nectar_Galan2019 (percent),measure_class,diet,True,True
-(key),Diet_other_Galan2019 (percent),measure_class,diet,True,True
-(key),Diet_Other_MorroghBernard2008 (percent),measure_class,diet,True,True
+(key),Diet_other (percent),measure_class,diet,True,True
 (key),Diet_PlantO,measure_class,diet,True,True
 (key),Diet_PlantO (%),measure_class,diet,True,True
 (key),Diet_Scav,measure_class,diet,True,True
 (key),Diet_Scav (%),measure_class,diet,True,True
 (key),Diet_Seed,measure_class,diet,True,True
 (key),Diet_Seed (%),measure_class,diet,True,True
-(key),Diet_seeds_Galan2019 (percent),measure_class,diet,True,True
 (key),Diet_Vect,measure_class,diet,True,True
 (key),Diet_Vect (%),measure_class,diet,True,True
 (key),Diet_Vend,measure_class,diet,True,True
@@ -6296,16 +6101,14 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Feeding_opportunities_taken_Young_leaves (count),measure_class,diet,True,True
 (key),Folivory (binary),measure_class,diet,True,True
 (key),Diet_fruit_and_flowers (%),measure_class,diet,True,True
-(key),Leaves_in_diet_Chivers1984 (%),measure_class,diet,True,True
 (key),Trophic_guild,measure_class,diet,True,True
 (key),Trophic_guild (category),measure_class,diet,True,True
-(key),Trophic_guild_Galan2019 (category),measure_class,diet,True,True
+(key),Trophic_guild_6_classes (category),measure_class,diet,True,True
 (key),Trophic_level,measure_class,diet,True,True
-(key),Trophic_level_PanTHERIA (category),measure_class,diet,True,True
 (key),Actual_evapotranspiration (mm),measure_class,ecology,True,True
 (key),Arboreality,measure_class,ecology,True,True
 (key),Biogeographic_realm (category),measure_class,ecology,True,True
-(key),Foraging_unit_size_Zimmermann2017 (count),measure_class,ecology,True,True
+(key),Foraging_unit_size (count),measure_class,ecology,True,True
 (key),ForStrat_stratum,measure_class,ecology,True,True
 (key),ForStrat_stratum (category),measure_class,ecology,True,True
 (key),Habitat_breadth,measure_class,ecology,True,True
@@ -6319,7 +6122,6 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Habitat_Wetlands (binary),measure_class,ecology,True,True
 (key),Habitat (category),measure_class,ecology,True,True
 (key),IUCN_historical (category),measure_class,ecology,True,True
-(key),Locomotion_Galan2019 (category),measure_class,ecology,True,True
 (key),Locomotor_mode (category),measure_class,ecology,True,True
 (key),Midrange_latitude (degrees),measure_class,ecology,True,True
 (key),Open_habitat (binary),measure_class,ecology,True,True
@@ -6330,15 +6132,11 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Predation_risk (category),measure_class,ecology,True,True
 (key),Range_precipitation (mm),measure_class,ecology,True,True
 (key),Range_temperature (C),measure_class,ecology,True,True
-(key),Terrestrial_Nunn2018 (binary),measure_class,ecology,True,True
-(key),Terrestriality_PanTHERIA (category),measure_class,ecology,True,True
+(key),Terrestriality_ground_vs_above_ground (category),measure_class,ecology,True,True
 (key),Territoriality (ratio),measure_class,ecology,True,True
 (key),Biomass_per_home_range_area (kg/km2),measure_class,range,True,False
-(key),Day_range_Chivers1984 (m/day),measure_class,range,True,False
-(key),Day_range_Kamilar2013 (km),measure_class,range,True,False
-(key),Day_range_Nunn2018 (km),measure_class,range,True,False
+(key),Day_range (km),measure_class,range,True,False
 (key),Home_range (km2),measure_class,range,True,False
-(key),Home_range_Chivers1984 (ha),measure_class,range,True,False
 (key),Max_home_range_ha,measure_class,range,True,False
 (key),Territory_area (ha),measure_class,range,True,False
 (key),Age_at_eye_opening_days,measure_class,life_history,True,True
@@ -6354,10 +6152,8 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Female_sexual_maturity_days,measure_class,life_history,True,True
 (key),Gestation (days),measure_class,life_history,True,True
 (key),Gestation_days,measure_class,life_history,True,True
-(key),Gestation_Kamilar2013 (days),measure_class,life_history,True,True
 (key),Inter-litter_interval_days,measure_class,life_history,True,True
 (key),Interbirth_interval (days),measure_class,life_history,True,True
-(key),Interbirth_interval_Kamilar2013 (days),measure_class,life_history,True,True
 (key),Juvenility_days,measure_class,life_history,True,True
 (key),Juvenility_primates_years,measure_class,life_history,True,True
 (key),Litter_size,measure_class,life_history,True,True
@@ -6368,15 +6164,12 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Male_sexual_maturity_days,measure_class,life_history,True,True
 (key),Maximum_lifespan_yrs,measure_class,life_history,True,True
 (key),Maximum_longevity (yr),measure_class,life_history,True,True
-(key),Maximum_longevity_Kamilar2013 (months),measure_class,life_history,True,True
 (key),Neonate_body_mass (g),measure_class,life_history,True,True
 (key),Neurogenic_period_days,measure_class,life_history,True,True
 (key),Postnatal_growth_rate (1/day),measure_class,life_history,True,True
 (key),Seasonality_r (index),measure_class,life_history,True,True
-(key),Sexual_maturity_age (days),measure_class,life_history,True,True
 (key),Teat_number (count),measure_class,life_history,True,True
 (key),Weaning_age (days),measure_class,life_history,True,True
-(key),Weaning_age_Kamilar2013 (days),measure_class,life_history,True,True
 (key),Weaning_period_days,measure_class,life_history,True,True
 (key),Weaning_weight (g),measure_class,life_history,True,True
 (key),Weight_at_birth_g,measure_class,life_history,True,True
@@ -6415,10 +6208,10 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Sucrose_octaacetate_avoidance_30mM_sucrose_background (mM),measure_class,sensory performance,True,True
 (key),Sucrose_preference_threshold (mM),measure_class,sensory performance,True,True
 (key),Tannic_acid_inhibition_threshold (mM),measure_class,sensory performance,True,True
-(key),Visual_acuity_behavioural_compiled (c/deg),measure_class,sensory performance,True,True
+(key),Visual_acuity_behavioural.cdeg,measure_class,sensory performance,True,True
 (key),Visual_acuity_method_unstated.cdeg,measure_class,sensory performance,True,True
 (key),Visual_acuity_mixed_method.cdeg,measure_class,sensory performance,True,True
-(key),Binocular_field_compiled_Heesy2004 (deg),measure_class,sensory structure,True,True
+(key),Binocular_field_maximum_overlap (deg),measure_class,sensory structure,True,True
 (key),Binocular_field.deg,measure_class,sensory structure,True,True
 (key),Field_of_best_vision.deg,measure_class,sensory structure,True,True
 (key),Interaural_distance_functional.us,measure_class,sensory structure,True,True
@@ -6429,22 +6222,14 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Melanopsin_lambda_max (nm),measure_class,sensory structure,True,True
 (key),Orbit_convergence (deg),measure_class,sensory structure,True,True
 (key),Retinal_linear_magnification (mm/deg),measure_class,sensory structure,True,True
-(key),Retinal_pigment_L_cone_peak_Bowmaker1991 (nm),measure_class,sensory structure,True,True
-(key),Retinal_pigment_M_cone_peak_Bowmaker1991 (nm),measure_class,sensory structure,True,True
 (key),ML_cone_lambda_max (nm),measure_class,sensory structure,True,True
-(key),Retinal_pigment_Rod_peak_Bowmaker1991 (nm),measure_class,sensory structure,True,True
-(key),Retinal_pigment_S_cone_peak_Bowmaker1991 (nm),measure_class,sensory structure,True,True
 (key),Rod_lambda_max (nm),measure_class,sensory structure,True,True
 (key),S_cone_lambda_max (nm),measure_class,sensory structure,True,True
 (key),Visual_acuity_anatomical.cdeg,measure_class,sensory structure,True,True
-(key),Active_period_Chivers1984 (min/day),domain,behaviour,True,True
-(key),Active_period_MorroghBernard2008 (min/day),domain,behaviour,True,True
-(key),Activity_cycle_PanTHERIA (category),domain,behaviour,True,True
+(key),Active_period (min/day),domain,behaviour,True,True
+(key),Activity_cycle_class (category),domain,behaviour,True,True
 (key),Activity_pattern,domain,behaviour,True,True
 (key),Activity_pattern (category),domain,behaviour,True,True
-(key),Activity_pattern_Galan2019 (category),domain,behaviour,True,True
-(key),Activity_pattern_Zimmermann2017 (category),domain,behaviour,True,True
-(key),Activity_period_Nunn2018 (category),domain,behaviour,True,True
 (key),Activity_timing,domain,behaviour,True,True
 (key),Angular_utilization_index_FL (percent),domain,behaviour,True,True
 (key),Angular_utilization_index_HL (percent),domain,behaviour,True,True
@@ -6455,19 +6240,18 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Feeding_time (min/day),domain,behaviour,True,True
 (key),Foot_Posture (category),domain,behaviour,True,True
 (key),Gait (category),domain,behaviour,True,True
-(key),Grooming_McComb2005 (percent),domain,behaviour,True,True
 (key),Intermembral_index (ratio),domain,behaviour,True,True
 (key),Limb_posture (category),domain,behaviour,True,True
 (key),Locomotor_diversity_index (index),domain,behaviour,True,True
 (key),Locomotor_habit (category),domain,behaviour,True,True
 (key),Phase (percent),domain,behaviour,True,True
-(key),Time_feeding_Kamilar2013 (percent),domain,behaviour,True,True
-(key),Time_feeding_MorroghBernard2008 (percent),domain,behaviour,True,True
-(key),Time_moving_Kamilar2013 (percent),domain,behaviour,True,True
-(key),Time_resting_Kamilar2013 (percent),domain,behaviour,True,True
-(key),Time_resting_MorroghBernard2008 (percent),domain,behaviour,True,True
+(key),Time_feeding (percent),domain,behaviour,True,True
+(key),Feeding_share_of_12h_day (percent),domain,behaviour,True,True
+(key),Time_moving (percent),domain,behaviour,True,True
+(key),Time_resting (percent),domain,behaviour,True,True
+(key),Resting_share_of_12h_day (percent),domain,behaviour,True,True
 (key),Time_social (percent),domain,behaviour,True,True
-(key),Time_traveling (percent),domain,behaviour,True,True
+(key),Travel_share_of_12h_day (percent),domain,behaviour,True,True
 (key),Top_speed (category),domain,behaviour,True,True
 (key),Travel_share_of_active_period (%),domain,behaviour,True,True
 (key),Travel_time (min/day),domain,behaviour,True,True
@@ -6515,8 +6299,6 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Vocal_cluster_ARI (index),domain,behaviour,True,True
 (key),Vocal_contagion (category),domain,behaviour,True,True
 (key),Vocal_repertoire_size (count),domain,behaviour,True,True
-(key),Vocal_repertoire_size_Zimmermann2017 (count),domain,behaviour,True,True
-(key),VocalRepertoire (count),domain,behaviour,True,True
 (key),Dexterity (1-7 scale),domain,behaviour,True,True
 (key),Extractive_foraging (category),domain,behaviour,True,True
 (key),Hand–eye,domain,behaviour,True,True
@@ -6559,8 +6341,8 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Mirror_Contingent_Uncovered_count (count),domain,behaviour,True,True
 (key),Mirror_Directing_the_hindquarter_to_the_mirror_and_looking_behind_toward_the_mirror_control (mean count/subject),domain,behaviour,True,True
 (key),Mirror_Directing_the_hindquarter_to_the_mirror_and_looking_behind_toward_the_mirror_trained (mean count/subject),domain,behaviour,True,True
-(key),Mirror_dye_mark_pass_fraction_Chang2015_somatosensory_trained_home_cage (proportion),domain,behaviour,True,True
-(key),Mirror_dye_mark_pass_fraction_Chang2017_proprioceptive_trained (proportion),domain,behaviour,True,True
+(key),Mirror_dye_mark_pass_fraction_somatosensory_trained_home_cage (proportion),domain,behaviour,True,True
+(key),Mirror_dye_mark_pass_fraction_proprioceptive_trained (proportion),domain,behaviour,True,True
 (key),Mirror_Exploratory_Covered_count (count),domain,behaviour,True,True
 (key),Mirror_Exploratory_Marked_count (count),domain,behaviour,True,True
 (key),Mirror_Exploratory_Uncovered_count (count),domain,behaviour,True,True
@@ -6578,59 +6360,43 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Mirror_Guided_Covered_count (count),domain,behaviour,True,True
 (key),Mirror_Guided_Marked_count (count),domain,behaviour,True,True
 (key),Mirror_Guided_Uncovered_count (count),domain,behaviour,True,True
-(key),Mirror_head_mark_pass_fraction_Suddendorf2009 (proportion),domain,behaviour,True,True
 (key),Mirror_head_touches.N_first_mark_day (count),domain,behaviour,True,True
 (key),Mirror_Looking_at_the_mirror_and_touching_his_own_face_head_or_teeth_or_pulling_his_own_face_or_head_hair_and_then_looking_at_or_smelling_at_his_fingers_control (mean count/subject),domain,behaviour,True,True
 (key),Mirror_Looking_at_the_mirror_and_touching_his_own_face_head_or_teeth_or_pulling_his_own_face_or_head_hair_and_then_looking_at_or_smelling_at_his_fingers_trained (mean count/subject),domain,behaviour,True,True
 (key),Mirror_Looking_at_the_mirror_then_touching_body_parts_control (mean count/subject),domain,behaviour,True,True
 (key),Mirror_Looking_at_the_mirror_then_touching_body_parts_trained (mean count/subject),domain,behaviour,True,True
 (key),Mirror_mark_orientation_session_fraction_phase2 (proportion),domain,behaviour,True,True
-(key),Mirror_mark_pass_fraction_Povinelli1993 (proportion),domain,behaviour,True,True
-(key),Mirror_mark_response_Gallup1970_experimental (category),domain,behaviour,True,True
-(key),Mirror_mark_response_Gallup1970_naive_controls (category),domain,behaviour,True,True
-(key),Mirror_mark_result_Dyak_Suarez1981 (category),domain,behaviour,True,True
-(key),Mirror_mark_result_Homer_Suarez1981 (category),domain,behaviour,True,True
-(key),Mirror_mark_result_Inaki_Suarez1981 (category),domain,behaviour,True,True
-(key),Mirror_mark_result_Jini_Suarez1981 (category),domain,behaviour,True,True
-(key),Mirror_mark_result_Kanting_Suarez1981 (category),domain,behaviour,True,True
-(key),Mirror_mark_result_Katoomba_Suarez1981 (category),domain,behaviour,True,True
-(key),Mirror_mark_result_Ozoum_Suarez1981 (category),domain,behaviour,True,True
-(key),Mirror_mark_result_Tai_Suarez1981 (category),domain,behaviour,True,True
+(key),Mirror_mark_pass_fraction (proportion),domain,behaviour,True,True
+(key),Mirror_mark_response_experimental (category),domain,behaviour,True,True
+(key),Mirror_mark_response_naive_controls (category),domain,behaviour,True,True
+(key),Mirror_mark_result (category),domain,behaviour,True,True
 (key),Mirror_mirror_associated_mark_touches.N_first_mark_day (count),domain,behaviour,True,True
 (key),Mirror_mirror_associated_sham_touches.N_first_mark_day (count),domain,behaviour,True,True
-(key),Mirror_Pretest_brow_Hoboh_Suarez1981 (count),domain,behaviour,True,True
-(key),Mirror_Pretest_brow_William_Suarez1981 (count),domain,behaviour,True,True
-(key),Mirror_Pretest_wrist_Hoboh_Suarez1981 (count),domain,behaviour,True,True
-(key),Mirror_Pretest_wrist_William_Suarez1981 (count),domain,behaviour,True,True
-(key),Mirror_self_directed_behaviour_Inoue1997 (category),domain,behaviour,True,True
-(key),Mirror_Self_directed_Covered_count_Xebo_Posada2007 (count),domain,behaviour,True,True
-(key),Mirror_Self_directed_Marked_count_Xebo_Posada2007 (count),domain,behaviour,True,True
-(key),Mirror_Self_directed_Uncovered_count_Xebo_Posada2007 (count),domain,behaviour,True,True
+(key),Mirror_Pretest_brow (count),domain,behaviour,True,True
+(key),Mirror_Pretest_wrist (count),domain,behaviour,True,True
+(key),Mirror_self_directed_behaviour (category),domain,behaviour,True,True
+(key),Mirror_Self_directed_Covered_count (count),domain,behaviour,True,True
+(key),Mirror_Self_directed_Marked_count (count),domain,behaviour,True,True
+(key),Mirror_Self_directed_Uncovered_count (count),domain,behaviour,True,True
 (key),Mirror_Self_referred_Covered_count (count),domain,behaviour,True,True
 (key),Mirror_Self_referred_Marked_count (count),domain,behaviour,True,True
 (key),Mirror_Self_referred_Uncovered_count (count),domain,behaviour,True,True
 (key),Mirror_Stare_Covered_count (count),domain,behaviour,True,True
 (key),Mirror_Stare_Marked_count (count),domain,behaviour,True,True
 (key),Mirror_Stare_Uncovered_count (count),domain,behaviour,True,True
-(key),Mirror_Test_brow_Hoboh_Suarez1981 (count),domain,behaviour,True,True
-(key),Mirror_Test_brow_William_Suarez1981 (count),domain,behaviour,True,True
-(key),Mirror_Test_wrist_Hoboh_Suarez1981 (count),domain,behaviour,True,True
-(key),Mirror_Test_wrist_William_Suarez1981 (count),domain,behaviour,True,True
+(key),Mirror_Test_brow (count),domain,behaviour,True,True
+(key),Mirror_Test_wrist (count),domain,behaviour,True,True
 (key),NREM_duration (hours/day),domain,behaviour,True,True
-(key),REM_duration_Nunn2018 (hours/day),domain,behaviour,True,True
+(key),REM_duration (hours/day),domain,behaviour,True,True
 (key),REM_sleep_pct,domain,behaviour,True,True
-(key),Sleep_Campbell1984 (h/day),domain,behaviour,True,True
 (key),Sleep_h_day,domain,behaviour,True,True
-(key),Sleep_Nunn2018 (hours/day),domain,behaviour,True,True
 (key),Sleeping_trees_used (count),domain,behaviour,True,True
 (key),SWS_total_pct,domain,behaviour,True,True
 (key),Torpor_bout_max_h,domain,behaviour,True,True
 (key),Torpor_Tb_min_C,domain,behaviour,True,True
 (key),Torpor_type,domain,behaviour,True,True
 (key),USWS_pctTST,domain,behaviour,True,True
-(key),Adult_females_Kamilar2013 (count),domain,behaviour,True,True
 (key),Adult_females.N (N),domain,behaviour,True,True
-(key),Adult_males_Kamilar2013 (count),domain,behaviour,True,True
 (key),Adult_males.N (N),domain,behaviour,True,True
 (key),Adult_sex_ratio (ratio),domain,behaviour,True,True
 (key),Community_band_size (count),domain,behaviour,True,True
@@ -6647,37 +6413,29 @@ Units,Visual_acuity_anatomical.cdeg,unit,c/deg,True,True
 (key),Groom_time.pct_Nov (percent),domain,behaviour,True,True
 (key),Groom_time.pct_Oct (percent),domain,behaviour,True,True
 (key),Groom_time.pct_Sep (percent),domain,behaviour,True,True
-(key),Grooming_Grueter2013 (percent),domain,behaviour,True,True
+(key),Time_grooming (percent),domain,behaviour,True,True
 (key),Group_male_fraction (fraction),domain,behaviour,True,True
 (key),Neocortex_ratio (ratio),domain,behaviour,True,True
 (key),Population_group_size,domain,behaviour,True,True
 (key),Population_group_size (count),domain,behaviour,True,True
-(key),Population_group_size_colony_Modlinska2016 (count),domain,behaviour,True,True
 (key),Social_group_size,domain,behaviour,True,True
 (key),Social_group_size (count),domain,behaviour,True,True
-(key),Social_group_size_colony_Devillard2003 (count),domain,behaviour,True,True
-(key),Social_group_size_foraging_Dunn2018 (count),domain,behaviour,True,True
-(key),Social_group_size_population_Dunn2018 (count),domain,behaviour,True,True
-(key),Social_group_size_population_mean_Ziege2016 (count),domain,behaviour,True,True
+(key),Social_group_size_colony (count),domain,behaviour,True,True
 (key),Social_network_centralisation (index),domain,behaviour,True,True
 (key),Social_network_connections (count),domain,behaviour,True,True
 (key),Social_network_density (fraction),domain,behaviour,True,True
 (key),Social_network_diameter (count),domain,behaviour,True,True
 (key),Social_network_dyadic_efficiency (index),domain,behaviour,True,True
 (key),Social_network_global_efficiency (index),domain,behaviour,True,True
-(key),Social_organization_Jaeggi2020 (category),domain,behaviour,True,True
-(key),Social_organization_Qiu2022 (category),domain,behaviour,True,True
 (key),Social_organization_score_strepsirrhine (score),domain,behaviour,True,True
-(key),Social_organization_Zhu2023 (category),domain,behaviour,True,True
+(key),Social_organization (category),domain,behaviour,True,True
 (key),Social_system,domain,behaviour,True,True
-(key),Social_system_Zimmermann2017 (category),domain,behaviour,True,True
 (key),Adult_head_body_length_mm,domain,body size & morphology,True,True
 (key),Head_body_length (mm),domain,body size & morphology,True,True
 (key),Hindlimb_Length (mm),domain,body size & morphology,True,True
 (key),Body weight kg,domain,body size & morphology,True,True
 (key),Body_Mass (g),domain,body size & morphology,True,True
 (key),Body_mass_dimorphism (ratio),domain,body size & morphology,True,True
-(key),Body_mass_Dunn2018 (g),domain,body size & morphology,True,True
 (key),Body_Mass.g,domain,body size & morphology,True,True
 (key),Body_weight,domain,body size & morphology,True,True
 (key),Female_body_mass (g),domain,body size & morphology,True,True
@@ -6758,7 +6516,6 @@ Units,Amygdala_lateral_unilateral_neuron_number (count),unit,count,True,True
 (key),Amygdala_lateral_unilateral_neuron_number (count),domain,brain cells & molecules,True,True
 (key),Amygdala_N.n,domain,brain cells & molecules,True,True
 (key),Amygdala_N.p.mg,domain,brain cells & molecules,True,True
-(key),Amygdala_neuron_number (count),domain,brain cells & molecules,True,True
 Cells,Amygdala_unilateral_neuron_number (count),cell_type,neurons,True,True
 Cells,Amygdala_unilateral_neuron_number (count),measure_class,cellular_composition,True,True
 Cells,Amygdala_unilateral_neuron_number (count),measure_class,neuron_number,True,True
@@ -6869,7 +6626,6 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),ILA Subpial Dorsal,domain,brain cells & molecules,True,True
 (key),ILA Subpial Ventral,domain,brain cells & molecules,True,True
 (key),ILA total processes,domain,brain cells & molecules,True,True
-(key),M1_neuron_number (count),domain,brain cells & molecules,True,True
 (key),Medulla_C.n,domain,brain cells & molecules,True,True
 (key),Medulla_N.n,domain,brain cells & molecules,True,True
 (key),Medulla_N.p.mg,domain,brain cells & molecules,True,True
@@ -6933,18 +6689,17 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),SpinalCord_p.C.N,domain,brain cells & molecules,True,True
 (key),SubcorticalForebrain_N.n,domain,brain cells & molecules,True,True
 (key),V1_Cat301_densest_layer (category),domain,brain cells & molecules,True,True
-(key),V1_L4A_Cat301_mesh_Preuss2002 (category),domain,brain cells & molecules,True,True
-(key),V1_L4A_Cat301_pattern_Preuss2002Fig11 (category),domain,brain cells & molecules,True,True
+(key),V1_L4A_Cat301_mesh (category),domain,brain cells & molecules,True,True
+(key),V1_L4A_Cat301_pattern (category),domain,brain cells & molecules,True,True
 (key),V1_L4A_CB_Cat301_complementary (category),domain,brain cells & molecules,True,True
-(key),V1_L4A_CB_level_Preuss2002Fig11 (category),domain,brain cells & molecules,True,True
-(key),V1_L4A_CB_pattern_Preuss2002 (category),domain,brain cells & molecules,True,True
-(key),V1_L4A_CO_dense_band_Preuss1999 (category),domain,brain cells & molecules,True,True
-(key),V1_L4A_CO_dense_band_Preuss2002Fig11 (category),domain,brain cells & molecules,True,True
-(key),V1_L4A_direct_LGN_input_Preuss2002Fig11 (category),domain,brain cells & molecules,True,True
+(key),V1_L4A_CB_level (category),domain,brain cells & molecules,True,True
+(key),V1_L4A_CB_pattern (category),domain,brain cells & molecules,True,True
+(key),V1_L4A_CO_dense_band (category),domain,brain cells & molecules,True,True
+(key),V1_L4A_direct_LGN_input (category),domain,brain cells & molecules,True,True
 (key),V1_L4A_MAP2_mesh (category),domain,brain cells & molecules,True,True
 (key),V1_L4A_NPNF_bridging_bands (category),domain,brain cells & molecules,True,True
-(key),V1_L4A_NPNF_mesh_Preuss1999 (category),domain,brain cells & molecules,True,True
-(key),V1_L4A_NPNF_pattern_Preuss2002Fig11 (category),domain,brain cells & molecules,True,True
+(key),V1_L4A_NPNF_mesh (category),domain,brain cells & molecules,True,True
+(key),V1_L4A_NPNF_pattern (category),domain,brain cells & molecules,True,True
 (key),V1_L4A_NPNF_vertical_elements (category),domain,brain cells & molecules,True,True
 (key),V1_L4B_CO_band (category),domain,brain cells & molecules,True,True
 (key),V1_mitochondria_density_per_mm2,domain,brain cells & molecules,True,True
@@ -7426,7 +7181,6 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Whole_brain_CBF (mL/100g/min),domain,brain metabolism & blood flow,True,True
 (key),Brain mass (all usable sources) (g),domain,brain structure & size,True,True
 (key),Brain volume (all usable sources) (mL),domain,brain structure & size,True,True
-(key),Brain_volume_Dunn2018 (mm3),domain,brain structure & size,True,True
 (key),Brain_weight_g,domain,brain structure & size,True,True
 (key),Endocranial_volume (mL),domain,brain structure & size,True,True
 (key),Endocranial_volume_female (mL),domain,brain structure & size,True,True
@@ -7594,7 +7348,6 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Cerebellum_Vol.mm3,domain,brain structure & size,True,True
 (key),Cerebellum_white_matter_Vol.mm3,domain,brain structure & size,True,True
 (key),Cerebral_hemispheres_Vol.mm3,domain,brain structure & size,True,True
-(key),Cerebral_Vol_Demirci2023 (mm3),domain,brain structure & size,True,True
 (key),Cerebral_volume (mm3),domain,brain structure & size,True,True
 (key),Cerebrocerebellum_volume (mm3),domain,brain structure & size,True,True
 (key),Commissura_anterior_Vol.mm3,domain,brain structure & size,True,True
@@ -7619,7 +7372,6 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Facial_motor_nucleus_left_Vol.mm3,domain,brain structure & size,True,True
 (key),Facial_motor_nucleus_Vol.mm3,domain,brain structure & size,True,True
 (key),Fascia_dentata_Vol.mm3,domain,brain structure & size,True,True
-(key),Flocculonodular_lobe_volume_Smaers2011 (mm3),domain,brain structure & size,True,True
 (key),FlocculonodularLobe_Vol.mm3,domain,brain structure & size,True,True
 (key),Forebrain_white_matter_Vol.mm3,domain,brain structure & size,True,True
 (key),Frontal_cortex_pct_of_cortex_volume (%),domain,brain structure & size,True,True
@@ -7649,15 +7401,12 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Hypothalamus_Vol.mm3,domain,brain structure & size,True,True
 (key),Insula_left_Vol.mm3,domain,brain structure & size,True,True
 (key),Insula_right_Vol.mm3,domain,brain structure & size,True,True
-(key),Insula_Vol (mm3),domain,brain structure & size,True,True
 (key),Insula_Vol.mm3,domain,brain structure & size,True,True
 (key),Interpositus_cerebellar_nuclei_Vol.mm3,domain,brain structure & size,True,True
 (key),Lateral_cerebellar_nuclei_Vol.mm3,domain,brain structure & size,True,True
-(key),LateralCerebellum_Vol (mm3),domain,brain structure & size,True,True
 (key),PosteriorCerebellarHemisphere_left_volume (mm3),domain,brain structure & size,True,True
 (key),Lobus_piriformis_Vol.mm3,domain,brain structure & size,True,True
 (key),Medial_cerebellar_nuclei_Vol.mm3,domain,brain structure & size,True,True
-(key),MedialCerebellum_Vol (mm3),domain,brain structure & size,True,True
 (key),Medulla_oblongata_Vol.mm3,domain,brain structure & size,True,True
 (key),Medulla_Vol.mm3,domain,brain structure & size,True,True
 (key),Meninges_hypophysis_nerves_etc_Vol.mm3,domain,brain structure & size,True,True
@@ -7714,7 +7463,7 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Schizo_cortex_Vol.mm3,domain,brain structure & size,True,True
 (key),Septum_Vol.mm3,domain,brain structure & size,True,True
 (key),SpinalCord_Length.mm,domain,brain structure & size,True,True
-(key),Spinocerebellum_volume_Smaers2011 (mm3),domain,brain structure & size,True,True
+(key),Spinocerebellum_Vol.mm3,domain,brain structure & size,True,True
 (key),Striatum_excluding_globus_pallidus_Vol.mm3,domain,brain structure & size,True,True
 (key),Striatum_including_globus_pallidus_Vol.mm3,domain,brain structure & size,True,True
 (key),Striatum_Vol.mm3,domain,brain structure & size,True,True
@@ -7748,43 +7497,31 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Journal_search_article_count (articles),domain,dataset metadata,True,False
 (key),Zoological_record_article_count (articles),domain,dataset metadata,True,False
 (key),% Fruit and seeds,domain,diet,True,True
-(key),Animal_matter_in_diet_Chivers1984 (%),domain,diet,True,True
 (key),Diet,domain,diet,True,True
-(key),Diet_animal_Galan2019 (percent),domain,diet,True,True
+(key),Diet_animal (percent),domain,diet,True,True
 (key),Diet_bark (percent),domain,diet,True,True
 (key),Diet_breadth,domain,diet,True,True
 (key),Diet_breadth (count),domain,diet,True,True
 (key),Diet_breadth_category_sum (count),domain,diet,True,True
-(key),Diet_breadth_PanTHERIA (count),domain,diet,True,True
+(key),Diet_breadth_8_categories (count),domain,diet,True,True
 (key),Diet_dominant,domain,diet,True,True
 (key),Diet_dominant (category),domain,diet,True,True
-(key),Diet_fauna_Kamilar2013 (percent),domain,diet,True,True
-(key),Diet_flowers_Galan2019 (percent),domain,diet,True,True
-(key),Diet_Flowers_MorroghBernard2008 (percent),domain,diet,True,True
+(key),Diet_flowers (percent),domain,diet,True,True
 (key),Diet_Fruit,domain,diet,True,True
 (key),Diet_Fruit (%),domain,diet,True,True
-(key),Diet_fruit_Galan2019 (percent),domain,diet,True,True
-(key),Diet_fruit_Kamilar2013 (percent),domain,diet,True,True
-(key),Diet_Fruits_MorroghBernard2008 (percent),domain,diet,True,True
 (key),Diet_gums (percent),domain,diet,True,True
 (key),Diet_Inv,domain,diet,True,True
 (key),Diet_Inv (%),domain,diet,True,True
-(key),Diet_Invertebrates_MorroghBernard2008 (percent),domain,diet,True,True
-(key),Diet_leaves_Galan2019 (percent),domain,diet,True,True
-(key),Diet_leaves_Kamilar2013 (percent),domain,diet,True,True
-(key),Diet_Leaves_MorroghBernard2008 (percent),domain,diet,True,True
+(key),Diet_leaves (percent),domain,diet,True,True
 (key),Diet_Nect,domain,diet,True,True
 (key),Diet_Nect (%),domain,diet,True,True
-(key),Diet_nectar_Galan2019 (percent),domain,diet,True,True
-(key),Diet_other_Galan2019 (percent),domain,diet,True,True
-(key),Diet_Other_MorroghBernard2008 (percent),domain,diet,True,True
+(key),Diet_other (percent),domain,diet,True,True
 (key),Diet_PlantO,domain,diet,True,True
 (key),Diet_PlantO (%),domain,diet,True,True
 (key),Diet_Scav,domain,diet,True,True
 (key),Diet_Scav (%),domain,diet,True,True
 (key),Diet_Seed,domain,diet,True,True
 (key),Diet_Seed (%),domain,diet,True,True
-(key),Diet_seeds_Galan2019 (percent),domain,diet,True,True
 (key),Diet_Vect,domain,diet,True,True
 (key),Diet_Vect (%),domain,diet,True,True
 (key),Diet_Vend,domain,diet,True,True
@@ -7807,16 +7544,14 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Feeding_opportunities_taken_Young_leaves (count),domain,diet,True,True
 (key),Folivory (binary),domain,diet,True,True
 (key),Diet_fruit_and_flowers (%),domain,diet,True,True
-(key),Leaves_in_diet_Chivers1984 (%),domain,diet,True,True
 (key),Trophic_guild,domain,diet,True,True
 (key),Trophic_guild (category),domain,diet,True,True
-(key),Trophic_guild_Galan2019 (category),domain,diet,True,True
+(key),Trophic_guild_6_classes (category),domain,diet,True,True
 (key),Trophic_level,domain,diet,True,True
-(key),Trophic_level_PanTHERIA (category),domain,diet,True,True
 (key),Actual_evapotranspiration (mm),domain,ecology & ranging,True,True
 (key),Arboreality,domain,ecology & ranging,True,True
 (key),Biogeographic_realm (category),domain,ecology & ranging,True,True
-(key),Foraging_unit_size_Zimmermann2017 (count),domain,ecology & ranging,True,True
+(key),Foraging_unit_size (count),domain,ecology & ranging,True,True
 (key),ForStrat_stratum,domain,ecology & ranging,True,True
 (key),ForStrat_stratum (category),domain,ecology & ranging,True,True
 (key),Habitat_breadth,domain,ecology & ranging,True,True
@@ -7830,7 +7565,6 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Habitat_Wetlands (binary),domain,ecology & ranging,True,True
 (key),Habitat (category),domain,ecology & ranging,True,True
 (key),IUCN_historical (category),domain,ecology & ranging,True,True
-(key),Locomotion_Galan2019 (category),domain,ecology & ranging,True,True
 (key),Locomotor_mode (category),domain,ecology & ranging,True,True
 (key),Midrange_latitude (degrees),domain,ecology & ranging,True,True
 (key),Open_habitat (binary),domain,ecology & ranging,True,True
@@ -7841,15 +7575,11 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Predation_risk (category),domain,ecology & ranging,True,True
 (key),Range_precipitation (mm),domain,ecology & ranging,True,True
 (key),Range_temperature (C),domain,ecology & ranging,True,True
-(key),Terrestrial_Nunn2018 (binary),domain,ecology & ranging,True,True
-(key),Terrestriality_PanTHERIA (category),domain,ecology & ranging,True,True
+(key),Terrestriality_ground_vs_above_ground (category),domain,ecology & ranging,True,True
 (key),Territoriality (ratio),domain,ecology & ranging,True,True
 (key),Biomass_per_home_range_area (kg/km2),domain,ecology & ranging,True,True
-(key),Day_range_Chivers1984 (m/day),domain,ecology & ranging,True,True
-(key),Day_range_Kamilar2013 (km),domain,ecology & ranging,True,True
-(key),Day_range_Nunn2018 (km),domain,ecology & ranging,True,True
+(key),Day_range (km),domain,ecology & ranging,True,True
 (key),Home_range (km2),domain,ecology & ranging,True,True
-(key),Home_range_Chivers1984 (ha),domain,ecology & ranging,True,True
 (key),Max_home_range_ha,domain,ecology & ranging,True,True
 (key),Territory_area (ha),domain,ecology & ranging,True,True
 (key),Age_at_eye_opening_days,domain,life history,True,True
@@ -7865,10 +7595,8 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Female_sexual_maturity_days,domain,life history,True,True
 (key),Gestation (days),domain,life history,True,True
 (key),Gestation_days,domain,life history,True,True
-(key),Gestation_Kamilar2013 (days),domain,life history,True,True
 (key),Inter-litter_interval_days,domain,life history,True,True
 (key),Interbirth_interval (days),domain,life history,True,True
-(key),Interbirth_interval_Kamilar2013 (days),domain,life history,True,True
 (key),Juvenility_days,domain,life history,True,True
 (key),Juvenility_primates_years,domain,life history,True,True
 (key),Litter_size,domain,life history,True,True
@@ -7879,15 +7607,12 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Male_sexual_maturity_days,domain,life history,True,True
 (key),Maximum_lifespan_yrs,domain,life history,True,True
 (key),Maximum_longevity (yr),domain,life history,True,True
-(key),Maximum_longevity_Kamilar2013 (months),domain,life history,True,True
 (key),Neonate_body_mass (g),domain,life history,True,True
 (key),Neurogenic_period_days,domain,life history,True,True
 (key),Postnatal_growth_rate (1/day),domain,life history,True,True
 (key),Seasonality_r (index),domain,life history,True,True
-(key),Sexual_maturity_age (days),domain,life history,True,True
 (key),Teat_number (count),domain,life history,True,True
 (key),Weaning_age (days),domain,life history,True,True
-(key),Weaning_age_Kamilar2013 (days),domain,life history,True,True
 (key),Weaning_period_days,domain,life history,True,True
 (key),Weaning_weight (g),domain,life history,True,True
 (key),Weight_at_birth_g,domain,life history,True,True
@@ -7926,10 +7651,10 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Sucrose_octaacetate_avoidance_30mM_sucrose_background (mM),domain,sensory,True,True
 (key),Sucrose_preference_threshold (mM),domain,sensory,True,True
 (key),Tannic_acid_inhibition_threshold (mM),domain,sensory,True,True
-(key),Visual_acuity_behavioural_compiled (c/deg),domain,sensory,True,True
+(key),Visual_acuity_behavioural.cdeg,domain,sensory,True,True
 (key),Visual_acuity_method_unstated.cdeg,domain,sensory,True,True
 (key),Visual_acuity_mixed_method.cdeg,domain,sensory,True,True
-(key),Binocular_field_compiled_Heesy2004 (deg),domain,sensory,True,True
+(key),Binocular_field_maximum_overlap (deg),domain,sensory,True,True
 (key),Binocular_field.deg,domain,sensory,True,True
 (key),Field_of_best_vision.deg,domain,sensory,True,True
 (key),Interaural_distance_functional.us,domain,sensory,True,True
@@ -7940,11 +7665,7 @@ Units,Amygdala_unilateral_neuron_number (count),unit,count,True,True
 (key),Melanopsin_lambda_max (nm),domain,sensory,True,True
 (key),Orbit_convergence (deg),domain,sensory,True,True
 (key),Retinal_linear_magnification (mm/deg),domain,sensory,True,True
-(key),Retinal_pigment_L_cone_peak_Bowmaker1991 (nm),domain,sensory,True,True
-(key),Retinal_pigment_M_cone_peak_Bowmaker1991 (nm),domain,sensory,True,True
 (key),ML_cone_lambda_max (nm),domain,sensory,True,True
-(key),Retinal_pigment_Rod_peak_Bowmaker1991 (nm),domain,sensory,True,True
-(key),Retinal_pigment_S_cone_peak_Bowmaker1991 (nm),domain,sensory,True,True
 (key),Rod_lambda_max (nm),domain,sensory,True,True
 (key),S_cone_lambda_max (nm),domain,sensory,True,True
 (key),Visual_acuity_anatomical.cdeg,domain,sensory,True,True

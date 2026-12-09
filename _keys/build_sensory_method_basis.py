@@ -19,6 +19,11 @@ Haarlem compilation carries a per-row `method` of Electrophysiology or
 Behavioural. A behavioural threshold and a number computed from cell density
 are not the same measurement and must not be averaged into one species value.
 
+Veilleux & Kirk's acuity column carries both kinds: their measurement_type is
+A = anatomical estimate, B = behavioral measurement. Until step 35 the whole column was recorded as
+anatomical; since step 35 the type B rows are `behavioural_threshold` (poolable_group
+`acuity_behavioural`, served under Visual_acuity_behavioural.cdeg) and the others stay anatomical.
+
 Granularity. The basis is recorded finely (which cell class, which criterion)
 and the poolable_group coarsely, so cone-density and ganglion-cell acuity pool
 -- both are a peak-sampling-density estimate, and the source chooses between
@@ -27,10 +32,13 @@ This is the brain-size rule: `state` records fresh vs fixed, `poolable_group`
 decides what may be averaged.
 
 Honesty rule, same as the brain-size key. A basis is recorded only where the
-source SAYS it. Heffner & Heffner's acuity footnotes 24, 25, 27, 28 and 30 name
-another study ("Schusterman ('72)", "Baker and Emerson ('83)") without saying
+source SAYS it. Heffner & Heffner's acuity footnotes 24, 25 and 27 name
+another study ("Schusterman ('72)", "Cavonius and Robbins ('73)") without saying
 how that study measured; those rows are `unstated_external_source`, not
-"behavioural", however well known the cited work is. Footnotes 26 and 29 do
+"behavioural", however well known the cited work is. Footnotes 28 (cat) and 30
+(gerbil) name studies that Veilleux & Kirk 2014 print as measurement_type B
+("behavioral measurement"); since step 35 they are recorded from that statement
+(behavioural_threshold), the cited papers themselves unread. Footnotes 26 and 29 do
 state a method and are recorded from their own words.
 
 Every `statement` below is checked against the file named in
@@ -135,6 +143,9 @@ ASSIGN = {
         "CFF measurement method: Electrophysiology (n=221) / Behavioural (n=59)", HA, True),
 }
 
+# Veilleux & Kirk's own definition of measurement_type (verbatim in VK)
+MT_STATEMENT = "Measurement type (MT): A = anatomical estimate, B = behavioral measurement"
+
 # Row-level rules, where one column carries more than one basis and the source marks
 # which per row. The merge applies these; the key records them so the rule is auditable.
 ROW_RULES = [
@@ -159,14 +170,22 @@ ROW_RULES = [
          statement_source=HHF,
          note="the printed value is already an average of two methods"),
     dict(item="Heffner_Heffner_1992_a_TABLE1", column="visual_acuity_cdeg",
-         selector="acuity_footnote", when="24|25|27|28|30",
+         selector="acuity_footnote", when="24|25|27",
          basis="unstated_external_source", poolable_group="acuity_method_unstated",
          statement="", statement_source="",
-         note="footnotes 24 (Cavonius and Robbins), 25 (Schusterman), 27 (Cowey and Ellis; "
-              "Cavonius and Robbins), 28 (Belleville and Wilkinson; Jacobson et al.) and 30 "
-              "(Baker and Emerson) give a citation only, with no method stated. Do not infer "
+         note="footnotes 24 (Cavonius and Robbins), 25 (Schusterman) and 27 (Cowey and Ellis; "
+              "Cavonius and Robbins) give a citation only, with no method stated. Do not infer "
               "a method from the cited paper -- resolve it by reading that paper and adding "
-              "it here."),
+              "it here. (Footnotes 28 and 30 were resolved in step 35, see the rule for footnotes 28|30.)"),
+    dict(item="Heffner_Heffner_1992_a_TABLE1", column="visual_acuity_cdeg",
+         selector="acuity_footnote", when="28|30",
+         basis="behavioural_threshold", poolable_group="acuity_behavioural", is_percept=True,
+         statement=MT_STATEMENT, statement_source=VK,
+         note="step 35: footnotes 28 (cat: Belleville and Wilkinson; Jacobson et al.) and 30 (gerbil: "
+              "Baker and Emerson) give a citation only and Heffner & Heffner state no method. "
+              "Veilleux & Kirk 2014 print the same studies (Jacobson et al. 1976; Baker & Emerson 1983) "
+              "as measurement_type B, behavioral measurement, and that is the basis recorded here "
+              "(resolved by that source; the cited papers were not read)."),
     dict(item="Veilleux_Kirk_2014_SupplementalTable1", column="visual_acuity_cdeg",
          selector="va_cone_density_footnote2", when="TRUE",
          basis="anatomical_cone_density", poolable_group=A_GANGLION,
@@ -182,7 +201,17 @@ ROW_RULES = [
          statement="TRUE where the printed superscript 2 marks acuity calculated from peak cone "
                    "density (haplorhines, no retinal summation) rather than ganglion cell density",
          statement_source=VK,
-         note="the FALSE arm of the same printed footnote"),
+         note="the FALSE arm of the same printed footnote (rows of measurement_type A and the 2 "
+              "untyped rows; the type B rows are the measurement_type rule)"),
+    dict(item="Veilleux_Kirk_2014_SupplementalTable1", column="visual_acuity_cdeg",
+         selector="measurement_type", when="B",
+         basis="behavioural_threshold", poolable_group="acuity_behavioural", is_percept=True,
+         statement=MT_STATEMENT, statement_source=VK,
+         note="step 35: the 42 species of type B are behavioural measurements and are served under "
+              "Visual_acuity_behavioural.cdeg (until step 35 under Visual_acuity_anatomical.cdeg). "
+              "de Sousa et al. 2022 classifies the 78 species it shares with V&K the same way "
+              "(38 of 38 anatomical = A, 38 of 38 behavioural = B). Takes precedence over the "
+              "footnote-2 rules for these rows."),
     dict(item="Haarlem_etal_2026_CFFdataset", column="cff_hz",
          selector="method", when="Behavioural", basis="behavioural_threshold",
          poolable_group="cff_behavioural",
@@ -349,7 +378,7 @@ for r in ROW_RULES:
         item=r["item"], column=r["column"],
         quantity=base[0] if base else "", method_basis=r["basis"],
         poolable_group=r["poolable_group"], row_rule="TRUE",
-        is_percept=base[5] and "TRUE" or "FALSE" if base else "",
+        is_percept=("TRUE" if r.get("is_percept", base[5] if base else False) else "FALSE") if base else "",
         basis_note=BASIS_NOTES[r["basis"]], statement=r["statement"],
         statement_source=r["statement_source"],
         selector=r["selector"], selector_value=r["when"], note=r["note"]))

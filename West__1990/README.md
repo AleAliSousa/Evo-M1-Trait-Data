@@ -9,7 +9,11 @@ Primary-data candidate **H04** of `_Evo-M1 primary-data candidates (updated 2026
 - **West__1990_TableII** — Table II (printed p. 25): group mean volumes of the hippocampal subdivisions (bilateral, mm³) for 9 species/groups. 65 analysis rows.
 - **West__1990_TableIV** — Table IV (printed p. 28): neuron numbers, volumes and neuron territory (unilateral) for humans and Wistar rats, with the printed Humans/Wistar ratios. 45 analysis rows.
 
-**Table III (printed p. 27) was NOT built**, by the owner's decision of 2026-12-08: it holds progression indices (derived ratios against an isoponderous hedgehog baseline), not primary measurements. A verbatim transcription of Table III is retained in the build workspace (`evom1-candidates-build/west1990/transcription_tableIII.md`) in case it is ever wanted. Table V (printed p. 28) was likewise not built; note its caption misprints the source of its inputs as "Table III" where Table IV is meant.
+**Table III (printed p. 27) was NOT built**, by the owner's decision of 2026-12-08: it holds progression indices (derived ratios against an isoponderous hedgehog baseline), not primary measurements. A verbatim transcription of Table III is retained in the build workspace (`evom1-candidates-build/west1990/transcription_tableIII.md`) in case it is ever wanted. Table V (printed p. 28) was likewise not built; note its caption misprints the source of its inputs as "Table III" where Table IV is meant. A frozen snapshot CSV of Table III, transcribed from the rendered page image, is retained in this folder (`West__1990_TableIII_snapshot.csv`), created 2026-12-09; it is a transcription only, not a built item, and Table III remains not built.
+
+## Table III snapshot (transcription only, not a built item)
+
+`West__1990_TableIII_snapshot.csv` — frozen snapshot of Table III (printed p. 27), transcribed 2026-12-09 from the rendered page image (300 dpi) and verified cell by cell against that image; all 63 data cells match the existing verbatim transcription, no discrepancies. Transcription only: no reader, no analysis CSV, no registry rows. Table III remains NOT built, by the owner's decision of 2026-12-08. Human visual check of the snapshot: **Pending human RA**.
 
 ## Provenance in one paragraph
 

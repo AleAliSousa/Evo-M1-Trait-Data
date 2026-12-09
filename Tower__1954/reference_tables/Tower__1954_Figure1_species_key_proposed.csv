@@ -1,0 +1,16 @@
+species_as_published,strain,proposed_species_sci,match_level,note
+Mouse,,Mus musculus,assigned_from_common_name,laboratory mouse of Tower and Elliott (1952a); no binomial printed in this paper
+Rat,,Rattus norvegicus,assigned_from_common_name,"laboratory rat; the same proposed species serves both rat points (Tower and Elliott 1952a cross; Sugita 1918a circled point, whose material was also laboratory rat cortex)"
+Guinea pig,,Cavia porcellus,assigned_from_common_name,domestic guinea pig; no binomial printed
+Rabbit,,Oryctolagus cuniculus,assigned_from_common_name,domestic rabbit; no binomial printed
+Cat,,Felis catus,assigned_from_common_name,domestic cat; no binomial printed
+Dog,,Canis familiaris,assigned_from_common_name,domestic dog; no binomial printed
+"monkey (Macaca)",,Macaca,genus_as_printed,"caption prints 'monkey (Macaca)'; the label above the plot prints 'MACACCA' [sic]; species not stated in this paper, so the row stays at genus level"
+Beef,,Bos taurus,assigned_from_common_name,domestic cattle; no binomial printed
+Man,,Homo sapiens,assigned_from_common_name,"human; serves all three man points (Tower and Elliott 1952a cross -- material from patients with focal cortical seizures; Shariff 1953 circle; von Economo 1926 open circle)"
+Elephant,,Elephas maximus,species_identified_in_text,"Indian elephant of the paper's title; the specimen is the 50-year-old female 'Alice' (brain M 140-43), printed pp. 21-22"
+Fin whale,,Balaenoptera physalus,binomial_printed,"binomial printed in the paper's title and text (Balaenoptera physalus L.); two brains, Cst I (68-foot female) and C293 (67-foot male)"
+Tarsius,,Tarsius,genus_as_printed,"genus printed (italic) in the caption for Shariff's series; species not stated in this paper"
+Hapale,,Hapale,genus_as_printed,"genus printed (italic) in the caption for Shariff's series; Hapale is a junior synonym of Callithrix (marmosets), but the printed genus is retained because Shariff's species is not stated in this paper"
+Cercopithecus,,Cercopithecus,genus_as_printed,"genus printed (italic) in the caption for Shariff's series; species not stated in this paper"
+Chimpanzee,,Pan troglodytes,assigned_from_common_name,common chimpanzee; no binomial printed

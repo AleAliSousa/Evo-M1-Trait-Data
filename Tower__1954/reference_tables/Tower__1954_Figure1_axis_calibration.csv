@@ -1,0 +1,20 @@
+axis,tick_label_as_printed,tick_value,tick_centre_px,note
+x,0.5,0.5,744.0,"brain weight axis (BRAIN WEIGHT - IN GRAMS); log scale; tick marks point down from the axis line at y = 1263-1267; centres are the midpoints of the tick strokes detected in the native bitmap"
+x,1,1,845.5,
+x,2,2,946.5,
+x,5,5,1082.5,
+x,10,10,1185.5,
+x,20,20,1288.5,
+x,50,50,1423.0,
+x,100,100,1526.5,
+x,200,200,1631.0,
+x,500,500,1768.0,
+x,1000,1000,1870.0,
+x,2000,2000,1972.0,
+x,5000,5000,2106.5,
+y,200,200,483.5,"neurone density axis (THOUSANDS OF NEURONES PER CU. MM.); log scale; tick values in thousands of neurones per cu. mm.; centres are the midpoints of the tick strokes left of the axis line at x = 641-644"
+y,100,100,586.5,
+y,50,50,687.5,
+y,20,20,823.0,
+y,10,10,925.0,
+y,5,5,1027.5,

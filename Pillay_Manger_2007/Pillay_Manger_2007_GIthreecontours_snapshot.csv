@@ -1,0 +1,34 @@
+"TABLE 1. Brain weight and GIs of all the mammalian species used in the analyses included in the present study. Values as printed: one row per species (one representative individual of each species), in the printed groupings (Primates; Carnivores; Ungulates; Rodent 1; Rodent 2). Mouse, hamster and rat are printed twice, with identical values, once under each rodent grouping (27 printed rows, 24 distinct species -- the text and abstract state 25 species, but Table 1 as printed names only 24; see the item README). The note under the table reads: 'Note the GIs were calculated using three different methods (see Fig. 2).' Column headings as printed; the method-2 heading is printed 'GI (gyral vs sulcal)', although the Materials and methods (printed p. 2706) define method 2 as the ratio of sulcal to gyral cortex and Fig. 4 plots it as 'GI - sulcal/gyral' -- see the item README.",,,,, 
+Common name,Species name,Brain weight (g),GI (Zilles'),GI (gyral vs sulcal),GI (complete vs inner)
+Primates,,,,,
+Slow loris,Nycticebus coucang,13.35,1.31,0.41,1.51
+Owl monkey,Aotus trivirgatus,18,1.26,0.3,1.38
+Mongoose lemur,Eulemur mongoz,21.8,1.33,0.35,1.42
+Squirrel monkey,Saimiri sciureus,22.68,1.56,0.66,1.34
+Rhesus monkey,Macaca mulatta,90,1.75,0.91,1.22
+Mandrill,Mandrillus sphinx,155.9,2.18,1.37,1.23
+Chimpanzee,Pan troglodytes,405.5,2.3,1.55,1.15
+Human,Homo sapiens,1400,2.99,2.51,1.15
+Carnivores,,,,,
+Mierkat,Cynictis penicillata,14.53,1.35,0.39,1.32
+Domestic cat,Felis catus,36.9,1.5,0.57,1.29
+Hyena,Crocuta crocuta,162.5,1.74,0.88,1.28
+African lion,Panthera leo,258,1.85,0.96,1.22
+Polar bear,Ursus maritimus,458.6,2.04,1.36,1.16
+Ungulates,,,,,
+Domestic pig,Sus scrofa domesticus,95.3,2.16,1.87,1.16
+White-tailed deer,Odocoileus virginianus,160,2.27,1.88,1.13
+Llama,Lama glama domesticus,200.3,2.7,2.82,1.13
+Zebu,Bos taurus indicus,474,2.53,2.34,1.1
+Zebra,Equus burchellii,520.5,2.94,2.78,1.03
+Rodent 1,,,,,
+Mouse,Mus musculus,0.65,1.03,0.03,1.72
+Hamster,Mesocricetus auratus,0.9,1.01,0.02,1.85
+Rat,Rattus norvegicus,2.48,1.02,0.02,1.9
+Agouti,Dasyprocta leporina,17.2,1.23,0.31,1.48
+Capybara,Hydrochaeris hydrochaeris,51,1.3,0.4,1.32
+Rodent 2,,,,,
+Mouse,Mus musculus,0.65,1.03,0.03,1.72
+Hamster,Mesocricetus auratus,0.9,1.01,0.02,1.85
+Rat,Rattus norvegicus,2.48,1.02,0.02,1.9
+North American beaver,Castor canadensis,38.5,1.02,0.03,1.57

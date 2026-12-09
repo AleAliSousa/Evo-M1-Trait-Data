@@ -1,0 +1,75 @@
+species_as_published,strain,proposed_species_sci,match_level,note
+Lemur catta,,Lemur catta,species_as_printed,ring-tailed lemur; 5 subjects
+Lemur macaco,,Eulemur macaco,genus_changed,black lemur; 2 subjects; placed in Eulemur in current taxonomy
+Lemur variegatus,,Varecia variegata,genus_changed,ruffed lemur; 2 subjects; placed in Varecia in current taxonomy (epithet gender changes with the genus)
+Callithrix penicillata,,Callithrix penicillata,species_as_printed,black-tufted marmoset; 2 subjects
+Callithrix jacchus,,Callithrix jacchus,species_as_printed,common marmoset; 3 subjects
+Callithrix argentata,,Mico argentatus,genus_changed,silvery marmoset; 2 subjects; placed in Mico in current taxonomy
+Saguinus weddelli,,Leontocebus weddellii,genus_changed,"Weddell's saddle-back tamarin; 4 subjects; printed spelling 'weddelli' (one final i) kept as printed -- the accepted epithet is weddellii, and the species is now placed in Leontocebus"
+Saguinus labiatus,,Saguinus labiatus,species_as_printed,red-bellied tamarin; 3 subjects
+Saguinus mystax,,Saguinus mystax,species_as_printed,moustached tamarin; 2 subjects
+Saguinus midas,,Saguinus midas,species_as_printed,red-handed tamarin; 2 subjects
+Ateles geoffroyi,,Ateles geoffroyi,species_as_printed,Geoffroy's spider monkey; 2 subjects
+Ateles belzebuth,,Ateles belzebuth,species_as_printed,white-bellied spider monkey; 2 subjects
+Ateles paniscus,,Ateles paniscus,species_as_printed,red-faced spider monkey; 1 subject; one of the three species the text names as housed individually (printed p. 184)
+Lagothrix lagotricha,,Lagothrix lagotricha,species_as_printed,brown woolly monkey; 2 subjects
+Cebus nigrivittatus,,Cebus nigrivittatus,species_as_printed,"weeper capuchin; 5 subjects; sometimes subsumed in Cebus olivaceus (as subspecies or synonym) -- the printed name is retained as proposed because the treatment is not settled"
+Cebus capucinus,,Cebus capucinus,species_as_printed,white-faced capuchin; 3 subjects
+Cebus apella,,Sapajus apella,genus_changed,tufted capuchin; 7 subjects (the largest group in the table); placed in Sapajus in current taxonomy -- the candidates sheet's sequenced-species list likewise gives Sapajus apella for this candidate
+Cebus albifrons,,Cebus albifrons,species_as_printed,white-fronted capuchin; 5 subjects
+Saimiri sciureus,,Saimiri sciureus,species_as_printed,common squirrel monkey; 6 subjects; one of the four species the text places in none of its 11 analysis groups (printed p. 186)
+Callicebus moloch,,Plecturocebus moloch,genus_changed,dusky titi; 3 subjects; placed in Plecturocebus in current taxonomy; ungrouped in the paper's analysis groups
+Aotus trivirgatus,,Aotus trivirgatus,species_as_printed,three-striped night monkey; 2 subjects; ungrouped in the paper's analysis groups
+Macaca sylvanus,,Macaca sylvanus,species_as_printed,Barbary macaque; 3 subjects
+Macaca fuscata fuscata,,Macaca fuscata fuscata,subspecies_as_printed,Japanese macaque (Honshu subspecies); 3 subjects; printed in full (the list's first Macaca entry after M. sylvanus is this trinomial)
+Macaca fuscata yakui,,Macaca fuscata yakui,subspecies_as_printed,Yakushima macaque; 4 subjects; printed abbreviated 'M. f. yakui'
+Macaca arctoides,,Macaca arctoides,species_as_printed,stump-tailed macaque; 3 subjects
+Macaca thibetana,,Macaca thibetana,species_as_printed,Tibetan macaque; 2 subjects; the name wraps over a printed line break ('M. thibe-tana')
+Macaca nemestrina,,Macaca nemestrina,species_as_printed,southern pig-tailed macaque; 2 subjects
+Macaca mulatta,,Macaca mulatta,species_as_printed,rhesus macaque; 3 subjects
+Macaca assamensis,,Macaca assamensis,species_as_printed,Assam macaque; 2 subjects
+Macaca cyclopis,,Macaca cyclopis,species_as_printed,Formosan rock macaque; 4 subjects
+Macaca sinica,,Macaca sinica,species_as_printed,toque macaque; 2 subjects
+Macaca radiata,,Macaca radiata,species_as_printed,bonnet macaque; 4 subjects
+Macaca fascicularis,,Macaca fascicularis,species_as_printed,crab-eating macaque; 4 subjects
+Macaca silenus,,Macaca silenus,species_as_printed,lion-tailed macaque; 2 subjects
+Macaca maura,,Macaca maura,species_as_printed,Moor macaque; 2 subjects
+Cercopithecus hamlyni,,Cercopithecus hamlyni,species_as_printed,Hamlyn's monkey; 3 subjects
+Cercopithecus petaurista,,Cercopithecus petaurista,species_as_printed,lesser spot-nosed guenon; 3 subjects
+Cercopithecus aethiops,,Chlorocebus aethiops,genus_changed,grivet; 5 subjects; placed in Chlorocebus in current taxonomy
+Cercopithecus albogularis,,Cercopithecus albogularis,species_as_printed,Sykes' monkey; 2 subjects
+Cercopithecus ascanius,,Cercopithecus ascanius,species_as_printed,red-tailed monkey; 2 subjects; the name wraps over a printed line break ('C. ascan-ius')
+Cercopithecus l'hoesti,,Cercopithecus l'hoesti,species_as_printed,L'Hoest's monkey; 3 subjects (sometimes placed in Allochrocebus)
+Cercopithecus talapoin,,Miopithecus talapoin,genus_changed,Angolan talapoin; 2 subjects; placed in Miopithecus in current taxonomy
+Cercopithecus cephus,,Cercopithecus cephus,species_as_printed,moustached guenon; 2 subjects
+Cercopithecus neglectus,,Cercopithecus neglectus,species_as_printed,De Brazza's monkey; 2 subjects
+Cercopithecus mona,,Cercopithecus mona,species_as_printed,mona monkey; 4 subjects
+Cercopithecus nigroviridis,,Allenopithecus nigroviridis,genus_changed,Allen's swamp monkey; 2 subjects; placed in Allenopithecus in current taxonomy
+Cercocebus torquatus,,Cercocebus torquatus,species_as_printed,red-capped mangabey; 2 subjects
+Cercocebus torquatus lunulatus,,Cercocebus torquatus lunulatus,subspecies_as_printed,white-naped mangabey; 5 subjects; printed abbreviated 'C. t. lunulatus'
+Cercocebus atys,,Cercocebus atys,species_as_printed,sooty mangabey; 2 subjects
+Cercocebus albigena,,Lophocebus albigena,genus_changed,grey-cheeked mangabey; 1 subject; placed in Lophocebus in current taxonomy; one of only four single-subject entries
+Cercocebus galeritus,,Cercocebus galeritus,species_as_printed,Tana River mangabey; 2 subjects; the text names C. galeritus (with C. albigena) as housed in a cage (printed p. 184)
+Cercocebus galeritus chrysogaster,,Cercocebus galeritus chrysogaster,subspecies_as_printed,golden-bellied mangabey; 2 subjects; printed abbreviated 'C. g. chrysogaster'
+Erythrocebus patas,,Erythrocebus patas,species_as_printed,patas monkey; 2 subjects; ungrouped in the paper's analysis groups
+Mandrillus leucophaeus,,Mandrillus leucophaeus,species_as_printed,drill; 5 subjects
+Mandrillus sphinx,,Mandrillus sphinx,species_as_printed,mandrill; 2 subjects
+Papio hamadryas,,Papio hamadryas,species_as_printed,hamadryas baboon; 2 subjects
+Papio cynocephalus,,Papio cynocephalus,species_as_printed,yellow baboon; 2 subjects
+Papio anubis,,Papio anubis,species_as_printed,olive baboon; 4 subjects
+Theropithecus gelada,,Theropithecus gelada,species_as_printed,gelada; 2 subjects
+Colobus guereza,,Colobus guereza,species_as_printed,mantled guereza; 1 subject; one of the three species the text names as housed individually (printed p. 184)
+Presbytis francoisi,,Trachypithecus francoisi,genus_changed,Francois' langur; 2 subjects; placed in Trachypithecus in current taxonomy
+Presbytis obscurus,,Trachypithecus obscurus,genus_changed,dusky leaf monkey; 2 subjects; placed in Trachypithecus in current taxonomy
+Presbytis pileatus,,Trachypithecus pileatus,genus_changed,capped langur; 2 subjects; placed in Trachypithecus in current taxonomy
+Presbytis entellus,,Semnopithecus entellus,genus_changed,Hanuman langur; 3 subjects; placed in Semnopithecus in current taxonomy
+Presbytis cristatus,,Trachypithecus cristatus,genus_changed,silvery lutung; 5 subjects; placed in Trachypithecus in current taxonomy
+Nasalis larvatus,,Nasalis larvatus,species_as_printed,proboscis monkey; 5 subjects
+Hylobates lar,,Hylobates lar,species_as_printed,lar gibbon; 2 subjects
+Hylobates agillis,,Hylobates agilis,spelling_as_printed,"agile gibbon; 2 subjects; printed spelling 'agillis' (double l) kept as printed, verified letter by letter at 600 dpi -- the accepted epithet is agilis"
+Hylobates moloch,,Hylobates moloch,species_as_printed,silvery gibbon; 1 subject; one of the three species the text names as housed individually (printed p. 184)
+Hylobates klosii,,Hylobates klossii,spelling_as_printed,"Kloss's gibbon; 2 subjects; printed spelling 'klosii' (one s) kept as printed, verified letter by letter at 600 dpi -- the accepted epithet is klossii"
+Symphalangus syndactylus,,Symphalangus syndactylus,species_as_printed,siamang; 2 subjects
+Pongo pygmaeus,,Pongo pygmaeus,species_as_printed,Bornean orangutan; 4 subjects
+Pan troglodytes,,Pan troglodytes,species_as_printed,common chimpanzee; 5 subjects
+Gorilla gorilla,,Gorilla gorilla,species_as_printed,western gorilla; 2 subjects

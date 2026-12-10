@@ -1,0 +1,13 @@
+# Menetes (Nowak 1999, vol. 2, printed pp. 1287–1288)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. [p. N] markers are page boundaries as observed. Heading in the right-hand column of p. 1287, immediately after Tamiops; the account ends in the left-hand column of p. 1288, where Rhinosciurus follows. Compressed range kept as printed: tail "140–77 mm".
+
+[p. 1287]
+RODENTIA; SCIURIDAE; Genus MENETES Thomas, 1908
+Berdmore's, or Multistriped, Palm Squirrel
+The single species, M. berdmorei, is found from eastern Burma to southern Viet Nam and the northern part of the Malay Peninsula (Lekagul and McNeely 1977). It occurs in the Mergui Archipelago off the west coast of Tenasserim and peninsular Thailand, but its range apparently does not extend as far south as mainland Malaysia.
+Head and body length is 177–210 mm, tail length is 140–77 mm, and weight is about 195 grams. The pelage is dense, soft, and full. Coloration is grayish brown on the back, grayish on the head, light gray on the sides, and whitish to buffy on the underparts. The side stripes, which extend from the back of the shoulders and the front of the thighs, are particularly conspicuous: the upper stripe is a faint black line; below this is a buff line, then a fairly distinct black line, and then a suggestion of a buffy stripe. In some subspecies there is a faint middorsal line of black. The tail is relatively full and nearly the same color as the back, or slightly lighter. The head is sharply pointed. The incisor teeth are deep orange. Females have six mammae.
+This squirrel occurs from sea level to elevations of about 1,225 meters. In some parts of its range it frequents rocks surrounded by thick shrubs. It may occur near cultivated areas, in open fields, or in forests. Although essentially a ground squirrel, it is occasionally observed climbing about in clumps of bamboo at short distances from the ground. It is plentiful along the edges of rice fields and in long grass, especially in the early evenings. It resembles the tree shrews in its movements, and it hides at the smallest noise and does not come out again until the danger seems to have passed. Its habits are thought to be like those of Funambulus palmarum. Marvin L. Jones (Zoological Society of San Diego, pers. comm., 1995) reported that a captive lived 4 years and 8 months.
+[p. 1288 — photograph caption]
+Berdmore's palm squirrel (Menetes berdmorei), photo by Ernest P. Walker.
+[Menetes ends in the left-hand column of p. 1288. Rhinosciurus follows.]

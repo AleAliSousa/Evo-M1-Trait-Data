@@ -1,0 +1,48 @@
+"West, M. J., & Andersen, A. H. (1980). An allometric study of the area dentata in the rat and mouse. Brain Research Reviews, 2(1-3), 317-348. Tables I-VII (printed pp. 329-334) and Appendix I (printed p. 345) transcribed in full below, in printed order. Values exactly as printed, including the printed inconsistencies flagged in the item README; each estimate is followed by its printed +/- value in a separate column (the Lange 1975 snapshot convention). Scientific-notation values are written as printed in the form 'a x 10^b' (the printed multiplication sign is a cross).",
+"TABLE I (printed p. 329). Mean volumes (cu. mm) of the telencephalon and hippocampal region (one hemisphere) of adult Wistar albino rats and DBA/2J mice and the per cent of the telencephalon occupied by the hippocampal region. n = 5 for each species.",
+,Telencephalon,Hippocampal region,Hipp./Tel. x 100,(+/-)
+Rat,473.5,44.02,9.30,0.62
+Mouse,118.5,9.23,7.79,0.27
+"TABLE II (printed p. 329). Mean volumes (cu. mm) of the fascia dentata and its two layers in the adult Wistar rat and DBA/2J mouse along with the R/M ratios (rat mean divided by mouse mean) and their standard errors (S.E.). n = 5 for each species.",
+,St. moleculare,(+/-),St. granulosum,(+/-),Fascia dentata,(+/-)
+Rat,8.94,,2.27,,11.21,
+Mouse,1.66,,0.420,,2.08,
+R/M ratio,5.39,0.32,5.41,0.29,5.39,0.28
+"TABLE III (printed p. 330). Mean volumes (cu. mm) of the stratum moleculare and the three Timm-stained zones of this layer in the adult Wistar rat and DBA/2J mouse along with their R/M ratios and standard errors (S.E.). n = 5 for each species. The first column heading is printed 'Superfical zone' [sic].",
+,Superfical zone,(+/-),Intermediate zone,(+/-),Deep zone,(+/-),St. moleculare,(+/-)
+Rat,3.68,,3.14,,2.13,,8.94,
+Mouse,0.753,,0.627,,0.280,,1.66,
+R/M ratio,4.89,0.25,5.01,0.39,7.61,0.52,5.39,0.32
+"TABLE IV (printed p. 330). Estimates of the granule cell density (nuclei per cu. mm stratum granulosum), volume of the stratum granulosum and the total number of granule cells in the stratum granulosum in adult Wistar rats and DBA/2J mice along with their R/M ratios and standard errors (S.E.).",
+,Number of granule cells/cu. mm stratum granulosum,(+/-),Volume stratum granulosum (cu. mm),(+/-),Total number of granule cells,(+/-)
+Rat,9.57 x 10^5,0.60 x 10^5,2.27,,21.7 x 10^5,1.7 x 10^5
+Mouse,17.0 x 10^5,1.0 x 10^5,0.420,,7.14 x 10^5,0.51 x 10^5
+R/M ratio,0.563,0.051,5.41,0.29,3.04,0.32
+"TABLE V (printed p. 332). Mean surface area of the isomorphic plane of the fascia dentata (FD) and estimates of the total number of granule cells and the number of granule cells per unit surface area in adult Wistar rats and DBA/2J mice and their standard errors (S.E.). The R/M ratios and their S.E.s are also presented for these parameters. n = 6 for the rat, n = 5 for the mouse.",
+,Mean surface of FD (sq. mm),(+/-),Total number of granule cells,(+/-),Number of cells per sq. mm surface,(+/-)
+Rat,16.93,1.71,21.7 x 10^5,1.7 x 10^5,1.28 x 10^5,0.11 x 10^5
+Mouse,4.84,0.55,7.13 x 10^5,0.51 x 10^5,1.47 x 10^5,0.13 x 10^5
+R/M ratio,3.50,0.23,3.04,0.32,0.87,0.11
+"TABLE VI (printed p. 333). Estimates of the number of synaptic contacts per cu. mm of the stratum moleculare (density), the volume of the stratum moleculare per granule cell (cell territory) and the number of synaptic contacts per granule cell along with the R/M ratios for these parameters and their standard errors (S.E.) in the fascia dentata of the adult Wistar rat and DBA/2J mouse. In the printed table the S.E. parentheses of the Rat and Mouse rows of the third column appear without the +/- sign (the R/M row has it); the values are transcribed in the (+/-) column regardless.",
+,Number of synaptic contacts/cu. mm,(+/-),Volume of molecular layer (cu. mm) per granule cell,(+/-),Number of synaptic contacts/neuron,(+/-)
+Rat,2.44 x 10^9,0.28 x 10^9,4.12 x 10^-6,0.52 x 10^-6,10.0 x 10^3,1.71 x 10^3
+Mouse,2.58 x 10^9,0.22 x 10^9,2.33 x 10^-6,0.26 x 10^-6,6.01 x 10^3,0.94 x 10^3
+R/M ratio,0.95,0.13,1.77,0.30,1.66,0.39
+"TABLE VII (printed p. 334). The mean volumes (cu. mm) of the hilus, the fascia dentata (FD), and the three zones of the stratum moleculare in adult Wistar rats and DBA/2J mice, and the R/M ratios and their standard errors (S.E.). n = 5 for both species.",
+,Hilus,(+/-),FD,(+/-),Deep zone,(+/-),Intermediate zone,(+/-),Superficial zone,(+/-)
+Rat,2.51,,11.21,,2.13,,3.14,,3.68,
+Mouse,0.330,,2.08,,0.280,,0.627,,0.753,
+R/M ratio,7.61,0.32,5.39,0.28,7.61,0.52,5.01,0.39,4.89,0.25
+"APPENDIX I (printed p. 345). Means and standard deviations (S.D.) of the volumes of the structures measured in cubic millimeters (cu. mm). R/M ratio is the ratio of the mean volume of a structure in the Wistar albino rat to the mean volume of the same structure in the DBA/2J mouse. Standard errors (S.E.) are presented for the R/M ratios [the preamble says S.E.; the ratio column heading is nevertheless printed '(S.D.)', as transcribed in the header row below]. The means are calculated from one hemisphere of five animals of each species.",
+,Albino rat,(S.D.),DBA/2J mouse,(S.D.),R/M ratio,(S.D.)
+(1) Telencephalon,473.5,67.8,118.5,2.7,4.00,0.26
+(2) Ammon's horn/area dentata,44.02,1.76,9.23,0.68,4.77,0.18
+(3) Ammon's horn,30.30,0.91,6.82,0.53,4.44,0.16
+(4) Area dentata,13.72,1.05,2.41,0.17,5.69,0.27
+(5) Fascia dentata,11.21,0.92,2.08,0.17,5.39,0.28
+(6) Stratum granulosum,2.27,0.21,0.420,0.032,5.41,0.29
+(7) Stratum moleculare fascia dentata,8.94,0.91,1.66,0.140,5.39,0.32
+(8) Deep zone of stratum moleculare,2.13,0.28,0.280,0.020,7.61,0.52
+(9) Intermediate zone of stratum moleculare,3.14,0.44,0.627,0.062,5.01,0.39
+(10) Superficial zone of stratum moleculare,3.68,0.23,0.753,0.071,4.89,0.25
+(11) Hilus fasciae dentatae,2.51,0.23,0.330,0.068,7.61,0.32

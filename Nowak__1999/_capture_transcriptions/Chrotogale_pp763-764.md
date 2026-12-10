@@ -1,0 +1,19 @@
+# Nowak (1999) — Genus CHROTOGALE account, vol. 1, pp. 763–764
+
+Transcription from the page images (archive.org BookReader, vol. 1 loan), Dec 9, 2026. Verbatim; image-checked.
+
+---
+
+[p. 763]
+CARNIVORA; VIVERRIDAE; Genus CHROTOGALE Thomas, 1912
+Owston's Palm Civet
+The single species, C. owstoni, was described by Thomas (1912) from a specimen collected in Tonkin, Viet Nam. The distribution was long thought to be restricted to northern Viet Nam, but now is known from about 40 specimens taken in Yunnan and Guangxi provinces in extreme southern China, Laos, and northern and central Viet Nam (Rozhnov, Kuznetzov, and Anh 1992; Schreiber et al. 1989).
+Head and body length is 400–570 mm, tail length is 350–400 mm, and weight is 2.5–3.6 kg. The upper parts are pale buff with four dark bands across the back, sides of the neck, forelimbs and thighs, and flanks. Four seems to be the maximum number of dorsal bands. It has been suggested that this striking pattern serves as a warning signal as Chrotogale is thought to possess a particularly foul-smelling anal gland secretion. The underparts are pale buffy, and a narrow orange midventral line runs from the chest to the inguinal region. The terminal two-thirds of the tail is completely black.
+Form and markings are strikingly similar to those of Hemigalus derbyanus, but the hairs on the back of the neck of Chrotogale are not reversed in direction. Chrotogale is also distinguished by cranial and dental characters. The dental formula is 3/3, 1/1, 4/4, 2/2 = 40. The molars are broad, the first upper molar is especially broad, and the teeth differ from those of Hemigalus in that the second upper molar is as large as the second lower molar, the first upper premolar is large, and the cheek teeth are less sharp and are more like the cheek teeth of marsupials. The other teeth and the skull are also peculiar, indicating habits and a mode of life different from that of other genera in the family Viverridae.
+
+[p. 764]
+Owston's palm civet (Chrotogale owstoni), photo from Hanoi Zoo through Jorg Adler.
+The incisor teeth are remarkable in that they are broad, close-set, and arranged in practically a semicircle, a type unique among carnivores and only approached in certain of the marsupials.
+The natural history of this genus was almost unknown until considerable new information was provided by Dang, Anh, and Huynh (1992). Chrotogale prefers forests and other areas of dense vegetation in the vicinity of streams and lakes. It makes simple dens under large tree trunks or in thick brush and also frequently uses natural holes in trees, rocks, or the ground. It is terrestrial but can climb well and often enters trees in search of food. Activity is mainly nocturnal, usually commencing at dusk and ending early in the morning. The natural diet consists mostly of earthworms but also includes small vertebrates, insects, and fruit. Captives readily accept beef, chicken, and bananas.
+Although the genus is reported to be solitary in the wild, several individuals of both sexes have lived together peacefully in captivity and have accepted new members to the group without any show of aggression. They are generally silent and mark their home area with secretions from the anal-genital region. Mating seems to occur mainly from January to March but may continue until November, and there are one or two litters annually. The gestation period is about 60 days, there are one to three young, and newborn weight is 75–88 grams.
+Habitat loss and intensive hunting during the last few decades have greatly reduced the range and numbers of Chrotogale, and it now is legally protected as an endangered species in Viet Nam. Schreiber et al. (1989), however, indicated that it can survive close to villages and even approaches houses in search of kitchen wastes. It is classified as vulnerable by the IUCN.

@@ -1,0 +1,18 @@
+# Nowak (1999) — Genus CERDOCYON account, vol. 1, pp. 651–652
+
+Verbatim transcription from the page images (archive.org BookReader, vol. 1 loan), Dec 9, 2026, third pass — supersedes the condensed first pass and the rejected second pass. Corrections vs the first pass: head and body 550–1,000 mm (not 600–1,000), tail 260–400 mm, weight 4.5–7.7 kg; gestation 52–59 days, litter 3–6 (Brady 1978, 1979). Misprint kept: young "120–60 grams" at birth.
+
+---
+
+[p. 651]
+Crab-eating fox (Cerdocyon thous), photo from San Diego Zoological Garden.
+CARNIVORA; CANIDAE; Genus CERDOCYON Hamilton-Smith, 1839
+Crab-eating Fox
+The single species, C. thous, occurs throughout South America east of the Andes, from Colombia to northern Argentina, including parts of Amazonia (Berta 1982, 1987; Cabrera 1957; Ginsberg and Macdonald 1990). Cerdocyon was recognized as a distinct genus by Berta (1982, 1987), Cabrera (1957), and Langguth (1975a), as a part of Dusicyon by Clutton-Brock, Corbet, and Hills (1976), and as a subgenus of Canis by Van Gelder (1978).
+Head and body length is 550–1,000 mm, tail length is 260–400 mm, shoulder height is 250–400 mm, and weight is 4.5–7.7 kg.
+The body is brownish gray, with dark gray along the back, neck, and upper side of the tail, and the head is brownish. The upper parts of the hind legs are black, and the underside is light in color. The skull and teeth resemble those of Pseudalopex, and Cerdocyon is thought to be closely related to that genus (Berta 1987; Clutton-Brock, Corbet, and Hills 1976).
+Except as noted, the information for the remainder of this account was taken from Brady (1978, 1979).
+Cerdocyon is found in forests and on the edges of savannahs, often near water. It has been observed to be especially common in coastal lowlands, probably because of the abundance of crabs there. Its home range evidently is less than 1 sq km, based on a study of an adult pair. The diet includes frogs, crabs, carrion, fruit, eggs, fish, and invertebrates, as well as rodents, birds, reptiles, and some insects. The percentage of food items in fecal samples for the dry season was: vertebrates, 48; crabs, 31; insects, 16; carrion, 3; and fruit, 2. In the wet season the percentage breakdown is: insects, 54; vertebrates, 20; fruit, 18; and carrion, 7. Cerdocyon does not seem to be very selective in food choice, but it sometimes eats relatively large rodents. Cerdocyon is basically nocturnal but has been observed to be active during the day, especially in the mornings. It may rest in a burrow or in a rocky crevice or may dig its own hole. It also is reported to occur in pairs, and one individual was observed to help another cross a small stream by grasping it by the tail. Population densities of 4/sq km and group territory sizes of 5–10 sq km have been reported. The social organization of the species was studied in detail by Brady (1978, 1979) in the llanos of Venezuela, where most animals lived in male-female pairs. There are usually one male and one female, with young, in a group, but sometimes there is also another adult female. The female may have two litters in a year, in December and in March. Both parents care for the young. Gestation lasts 52–59 days. Litter size ranges from 3 to 6. The young weigh 120–60 grams at birth [as printed], open their eyes after 14 days, and leave the den after 30 days. A captive lived 11 years and 6 months (Jones 1982). Smielowski (1985) found a population density of 0.28 animals/sq km in a study site in Colombia.
+
+[p. 652]
+Cerdocyon is now on appendix 2 of the CITES. Ginsberg and Macdonald (1990), however, noted that it is widespread and common. It is hunted, but its pelt has little value.

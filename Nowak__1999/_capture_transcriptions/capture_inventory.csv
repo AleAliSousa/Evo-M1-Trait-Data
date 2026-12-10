@@ -329,9 +329,9 @@ Elephantulus,Macroscelidea,2,,worklist-not-captured,genera_worklist.csv
 Macroscelides,Macroscelidea,2,,worklist-not-captured,genera_worklist.csv
 Petrodromus,Macroscelidea,2,,worklist-not-captured,genera_worklist.csv
 Rhynchocyon,Macroscelidea,2,,worklist-not-captured,genera_worklist.csv
-Ceratotherium,Perissodactyla,2,,worklist-not-captured,genera_worklist.csv
+Ceratotherium,Perissodactyla,2,1037-1040,transcribed,"transcriptions/Ceratotherium_pp1037-1040.md (vol. 2, Dec 10, 2026)"
 Dicerorhinus,Perissodactyla,2,1030-1032,built,genera_worklist.csv; item live on main in Nowak__1999/Perissodactyla/
-Diceros,Perissodactyla,2,,worklist-not-captured,genera_worklist.csv
+Diceros,Perissodactyla,2,1034-1037,transcribed,"transcriptions/Diceros_pp1034-1037.md (vol. 2, Dec 10, 2026)"
 Equus,Perissodactyla,2,1008-1025,transcribed,"transcriptions/Equus_genus_pp1008-1011.md + Equus_species_part1-4 (vol. 2, Dec 10, 2026; strict re-reads after first pass rejected)"
 Rhinoceros,Perissodactyla,2,,worklist-not-captured,genera_worklist.csv
 Tapirus,Perissodactyla,2,1025-1028,transcribed,"transcriptions/Tapirus_pp1025-1028.md (vol. 2, Dec 10, 2026)"

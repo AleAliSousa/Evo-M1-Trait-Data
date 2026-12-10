@@ -1,0 +1,37 @@
+# Semnopithecus — Nowak 1999, vol. 1, pp. 600–602
+
+Transcribed from page images (archive.org, walkersmammalsof0000nowa), 2026-12-08. Verbatim as printed. The account starts on p. 600, after the Presbytis account, and ends on p. 602; the following genus is TRACHYPITHECUS. Single species S. entellus (no subspecies list in the printed account). The p. 601 photo caption stands at its printed position. The litter sentence runs across the pp. 601–602 turn, its citation "(Roonwal and Mohnot 1977)" standing at the top of p. 602. Quotes stand as straight ASCII per the filed transcription. No [illegible] spots.
+
+---
+
+[p. 600]
+
+PRIMATES; CERCOPITHECIDAE; Genus SEMNOPITHECUS Desmarest, 1822
+
+Hanuman Langur
+
+The single species, S. entellus, is found in extreme southern Tibet, Nepal, Sikkim, northern Pakistan, Kashmir, India, Bangladesh, Sri Lanka (Corbet and Hill 1992; Ellerman and Morrison-Scott 1966). Although this species often is considered to be simply a distinctive member of the genus Presbytis, Eudey (1987), based on studies by V. Weitzel and C. P. Groves, regarded it as the representative of a separate genus. Eudey did not accept Brandon-Jones's (1984) recognition of S. hypoleucos of southwestern India as a species distinct from S. entellus. Semnopithecus was treated as a monotypic genus by Groves (1989 and in Wilson and Reeder 1993) and Oates, Davies, and Delson (1994) but was considered by Corbet and Hill (1992) to include Trachypithecus (see account thereof).
+
+According to Brandon-Jones (1984), head and body length is 410–780 mm, tail length is 690–1,080 mm, and weight is 5.4–23.6 kg. The upper parts are various shades of gray, brown, or buff, the crown and underparts are white, orange-white, or yellowish. The coat of the newborn is blackish brown. From Presbytis, Semnopithecus is distinguished by its prominent, shelflike brow ridges. Napier and Napier (1967) stated also that the brow hairs are directed forward, and the crown hairs backward, by a whorl on the forepart of the crown. Postcranial morphology is like that of Presbytis.
+
+The Hanuman langur is found in many environments, from desert edge to wet tropical forest and alpine scrub, and from sea level to more than 4,000 meters. In some areas where trees are scarce it has adapted well and spends most of its time on the ground (Oppenheimer 1977). On the ground it walks or runs on all four feet. In the trees it is remarkably agile; it can make horizontal leaps of 3–5 meters or cover up to 13 meters with some loss of height (Roonwal and Mohnot 1977). It is generally most active in the early morning and late afternoon, and it sleeps at midday. Like all langurs, it is almost entirely a vegetarian; leaves
+
+[p. 601]
+
+make up most of its diet, but fruits, flowers, and cultivated crops are also eaten. Groups may forage over several kilometers in the course of a day.
+
+Population densities of up to 904/sq km have been reported (Roonwal and Mohnot 1977), but more usual density seems to range from about 3/sq km in grass and cropland to 130/sq km in forest (Oppenheimer 1977). Home range is about 0.05–13.00 sq km for groups made up of both males and females and 7–22 sq km for all-male groups. Bennett and Davies (1994) listed home range sizes of 2–12 sq km in the Himalayas but only 17–18 ha. in Sri Lanka. A portion of the home range is a core area where most time is spent, but there may be much overlap of entire ranges and there appears to be no strictly territorial defense. The most outstanding vocalization is a booming whoop, frequently given in a morning chorus and apparently functioning to space groups.
+
+Social structure is variable (Bennett and Davies 1994; Oppenheimer 1977; Roonwal and Mohnot 1977). In areas where populations are below carrying capacity of the habitat, groups containing both sexes may include more than a single adult male. In areas where the environment is subject to at least seasonal stress heterosexual troops may have only a single adult male, and there may also be separate all-male groups. Reported group size for heterosexual groups is 5–125 individuals, but perhaps the larger figures involve temporary aggregations of several social units. The more normal group size range is 13–37, and there are usually about 2 adult females for each adult male. Additional males may live alone or in groups of 2–32 individuals, including adults, subadults, and a few juveniles. Intragroup structure is generally stable once the males establish a dominance hierarchy through fighting. Both males and females sometimes migrate between heterosexual groups, but males do so more often.
+
+The leading male may eventually be ousted from his position by a younger male, or the younger individual may succeed in splitting off some of the females to form a new group of his own. Females also have a rank order, but it is not pronounced, and a dominant male is the leader and defender of the group. One male is known to have remained in control of a group for 10 years. Relations between heterosexual troops are generally peaceful, but in some areas these troops are subject to attack from all-male groups. If an outside male succeeds in defeating the dominant male of a heterosexual group, his next action may be to kill the infants of the group. This measure will bring the females into estrus within two weeks and allow the new group leader to mate and father progeny of his own. Births may occur at any time of the year but are concentrated in the dry season during April–May in northern India and in December–March in southern India.
+
+There is much intergroup movement of males during the breeding season, and birth periods in groups have been reported to shift or to cease altogether in the face of persistent attacks by outside males (Bennett and Davies 1994; Oppenheimer 1977). In western India there is a definite season of births, November–March, and in Sri Lanka the young are born from March to May and in September (Roonwal and Mohnot 1977). The estrous cycle is about 24 days long (Winkler, Loch, and Vogel 1984). Estrus lasts 5–7 days (Hayssen, Van Tienhoven, and Van Tienhoven 1993). If an infant is lost, cycles can resume within 8 days (Oppenheimer 1977). The normal interbirth interval is about 15–24 months, and the gestation period is about 190–210 days (Roonwal and Mohnot 1977). There usually is a single young, but twins are said to occur frequently in the Himalayas
+
+Hanuman langur (Semnopithecus entellus), photo from Zoological Society of San Diego.
+
+[p. 602]
+
+(Roonwal and Mohnot 1977). A birth weight of 500 grams was listed by Hayssen, Van Tienhoven, and Van Tienhoven (1993). Weaning is completed at about 10–12 months. Adulthood is reached by females at 3–4 years and by males at 6–7 years. Subadult males may be driven from a group by the dominant male. A captive specimen was still alive after 25 years (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995).
+
+The Hanuman langur is classified as endangered by the USDI and as near threatened by the IUCN and is on appendix 1 of the CITES. Although considered the most widely distributed nonhuman primate in India, it is declining through loss of habitat to agriculture and forest clearance. It is regarded as sacred to the Hindu religion, but its raids on crops may no longer be tolerated in the face of human population increases and food shortages. The total population in India is estimated at only 233,800 individuals (Southwick and Lindburg 1986).

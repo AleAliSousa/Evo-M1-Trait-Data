@@ -1,0 +1,28 @@
+# Nowak (1999) — Genus SPILOGALE account, vol. 1, pp. 733–735
+
+Transcription from the page images (archive.org BookReader, vol. 1 loan), Dec 9, 2026. Verbatim; image-checked. Compressed range kept as printed (pregnancy "230–50 days"). The ferret badger photo on p. 733 belongs to the preceding Melogale account and is not part of this account.
+
+---
+
+[p. 733]
+CARNIVORA; MUSTELIDAE; Genus SPILOGALE
+Gray, 1865
+Spotted Skunks
+There are three species (Dragoo et al. 1993; E. R.. Hall 1981) [as printed]:
+S. pygmaea, Pacific coast of Mexico from southern Sinaloa to Oaxaca;
+S. gracilis, southern British Columbia and central Wyoming to Costa Rica and central Texas, Baja California, Channel Islands;
+S. putorius, eastern Wyoming, Minnesota, and southern Pennsylvania to northeastern Mexico and Florida.
+E. R. Hall (1981) and Wozencraft (in Wilson and Reeder 1993) included S. gracilis in S. putorius, but the two were regarded as distinct species by Dragoo et al. (1993) and Jones et al. (1992). The association of these two taxa is unusual. They are entirely allopatric, their ranges meeting all along a line through Wyoming, Colorado, Texas, and northeastern Mexico. On a morphological basis they do not appear to be more than subspecifically separable, but molecular analysis indicates a greater distinction. These data support earlier investigations showing a profound difference between the breeding patterns and seasons of the two species, effectively making them reproductively isolated from one another (see below).
+Head and body length is 115–345 mm, tail length is 70–220 mm, and weight is usually 200–1,000 grams. Of the three genera of skunks Spilogale has the finest fur. The hairs are longest on the tail and shortest on the face. The basic color pattern consists of six white stripes extending along the back and sides; these are broken into smaller stripes and spots on the rump. There is a triangular patch in the middle of the forehead, and the tail is usually tipped with white. The variations are infinite as no two individuals have been found to have exactly the same pattern. This genus may be distinguished from the other two genera by its small size, forehead patch, and pattern of stripes and spots, the white never being massed. There is a pair of scent glands under the base of the tail, from which a jet of strong-
+
+[p. 734]
+Spotted skunk (Spilogale putorius), photo by Ernest P. Walker.
+smelling fluid can be emitted through the anus. Females have 10 mammae (Lowery 1974).
+Spotted skunks occur in a variety of brushy, rocky, and wooded habitats but avoid dense forests and wetlands. They generally remain under cover more than striped skunks (Mephitis). They usually den underground but can climb well and sometimes shelter in trees. The dens are lined with dry vegetation. Spotted skunks are largely nocturnal and are active all year. The omnivorous diet consists mainly of vegetation and insects in the summer and of rodents and other small animals in the winter.
+The white-plumed tail is used to warn other animals that spotted skunks should not be molested. If, however, the sudden erection of the tail is not sufficient deterrence, Spilogale may stand on its forefeet and sometimes even advance toward its adversary. Finally, the fluid from the anal glands is discharged at the enemy, usually after the skunk has returned its forefeet to the ground and assumed a horseshoe position (Lowery 1974).
+According to Banfield (1974), population densities reach 5/sq km in good agricultural land and winter home range is approximately 64 ha. In spring the males wander over an area of about 5–10 sq km, but females have smaller ranges. Spotted skunks are very playful with one another. As many as eight individuals sometimes share a den.
+The reproductive pattern is not the same in all parts of the range (Foresman and Mead 1973; Mead 1968a, 1968b). Populations in South Dakota and Florida (S. putorius) apparently mate mainly in March and April. Implantation of the fertilized eggs in the uterus occurs only 14–16 days later, with births from April to June. The total period of pregnancy thus lasts 230–50 days, but actual embryonic development takes only 28–31 days. The number of young per litter is two to nine, usually three to six. The young weigh about 22.5 grams at birth, have adult coloration after 21 days, open their eyes at 32 days, can spray musk at 46 days, are weaned at about 54 days, and attain adult size at about 15 weeks. A captive specimen lived 9 years and 10 months (Egoscue, Bittmenn, and Petrovich 1970).
+Spotted skunks have been reported to carry rabies and occasionally to take poultry and eggs but generally benefit people through their destruction of rodents and insects. The pelts are very attractive and durable, but they generally sold for well under $1.00 each until about 1970 (Jackson 1961; Lowery 1974). In the 1976–77 trapping season the reported harvest in the United States was 41,952 skins, with an average selling price of $4.00 (Deems and Pursley 1978). The subspecies S. putorius interrupta, which apparently expanded into Minnesota and Wisconsin only in the early twentieth century in response to favorable agricultural development, now is in decline throughout the northern part of its range as its habitat undergoes further human modification (Boppel and Long 1994). The species S. pygmaea occupies a restricted area of generally deteriorating habitat and apparently has become rare (Schreiber et al. 1989). The subspecies S. gracilis amphiala, found only on
+
+[p. 735]
+Santa Cruz and Santa Rosa in the Channel Islands off southern California, also appears to have become very rare (Crooks 1994).

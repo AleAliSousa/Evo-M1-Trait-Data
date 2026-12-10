@@ -12,8 +12,8 @@
 #
 # Guards (any failure: exit status 1):
 #   1. the register is well formed: the columns exist, every action is one of the seven, every label is listed once (also
-#      ignoring case and spacing), every entry has a reason, a resolved / filed / renamed entry has a target, `step` is 36 or
-#      37, `confidence` starts with high, medium or low (or is empty), and a renamed_genus target has the house form 'Genus sp.';
+#      ignoring case and spacing), every entry has a reason, a resolved / filed / renamed entry has a target, `step` is 36, 37 or
+#      38, `confidence` starts with high, medium or low (or is empty), and a renamed_genus target has the house form 'Genus sp.';
 #   2. a label the register marks resolved, filed_as_subspecies, renamed_genus or removed_from_species_column is not served
 #      as a Species label of compiled_long.csv.gz;
 #   3. the target of a resolved, filed or renamed entry is served: a Species label of the table, or served under another
@@ -21,8 +21,9 @@
 #      entry the Subspecies column of the target's rows carries the filed name (subspecies_value, or the label itself);
 #   4. two entries do not collide: a target is not itself a label of an entry that is resolved, filed, renamed or removed
 #      (a chain), and a filed or renamed entry's target is not a removed label;
-#   5. a removed label has data points in datapoints.csv.gz under its name, none of them served, and at least one with the
-#      status 'not_served: not a species-level taxon: ...'; a renamed label's printed name is recorded in the data points
+#   5. a removed label has data points in datapoints.csv.gz under its name (a label of step 38, a value withheld as a stand-in, also by
+#      its printed name), none of them served, and at least one with the status 'not_served: not a species-level taxon: ...' (a label of
+#      step 38: any status 'not_served: ...'); a renamed label's printed name is recorded in the data points
 #      (species_printed) under the target;
 #   6. a label the register keeps (kept_as_printed, undetermined, deferred_medium_or_low) is still served as a Species label;
 #   7. (optional, --audit=FILE) the register holds exactly the labels of an audit table (a csv with the column `label`): every
@@ -64,8 +65,8 @@ if (any(!nzchar(trimws(reg$label)))) add("a register entry has no label")
 nr <- reg$label[!nzchar(trimws(reg$reason))]; if (length(nr)) add("NO REASON: ", length(nr), " entr(ies):\n    ", show(nr))
 nt <- reg$label[reg$action %in% c("resolved", "filed_as_subspecies", "renamed_genus") & !nzchar(trimws(reg$target))]
 if (length(nt)) add("NO TARGET: ", length(nt), " resolved / filed / renamed entr(ies) without a target:\n    ", show(nt))
-bs <- setdiff(unique(reg$step), c("36", "37"))
-if (length(bs)) add("STEP: step must be 36 or 37, found: ", paste(bs, collapse = ", "))
+bs <- setdiff(unique(reg$step), c("36", "37", "38"))
+if (length(bs)) add("STEP: step must be 36, 37 or 38, found: ", paste(bs, collapse = ", "))
 bc <- unique(reg$confidence[!grepl("^(high|medium|low)\\b", reg$confidence) & nzchar(reg$confidence)])
 if (length(bc)) add("CONFIDENCE: a confidence must start with high, medium or low: ", paste(bc, collapse = "; "))
 rg <- reg[reg$action == "renamed_genus" & nzchar(trimws(reg$target)), , drop = FALSE]
@@ -116,11 +117,12 @@ if (length(tr)) add("COLLISION: ", length(tr), " target(s) are removed labels:\n
 
 # 5. data points: removed labels stay as points, not served; the printed name of a renamed label is recorded
 for (l in rem) {
-  p <- dp$status[dp$species == l]
+  s38 <- reg$step[match(l, reg$label)] == "38"   # step 38: a value withheld as a stand-in; the label may be filed under a species
+  p <- dp$status[dp$species == l | (s38 & dp$species_printed == l)]
   if (!length(p)) add("DATA POINTS: removed label '", l, "' has no data point under its name")
   else {
     if (any(p == "served")) add("DATA POINTS: removed label '", l, "' still has ", sum(p == "served"), " served data point(s)")
-    if (!any(grepl("^not_served: not a species-level taxon", p))) add("DATA POINTS: removed label '", l, "' has no data point with the status 'not_served: not a species-level taxon: ...'")
+    if (!any(grepl(if (s38) "^not_served: " else "^not_served: not a species-level taxon", p))) add("DATA POINTS: removed label '", l, "' has no data point with the status 'not_served: not a species-level taxon: ...'")
   }
 }
 rn <- reg[reg$action == "renamed_genus", , drop = FALSE]

@@ -76,7 +76,9 @@ test_that("NCBI gaps continue to other authorities and disambiguate full species
   expect_equal(unname(full_order[app$unalias(names(expected))]), unname(expected))
   basis <- app$species_index$Order_basis[match("Laonastes aenigmamus", app$species_index$Species)]
   expect_match(basis, "https://www.ncbi.nlm.nih.gov/Taxonomy/")
-  expect_equal(unname(full_order[c("Ariadne ariadne", "Sergia grandis")]),
+  # Step 38 (owner, 10 December 2026): "Ariadne ariadne" had one value, a Haarlem family-mean body mass (a stand-in, not served), so it is no
+  # longer a species of the table; "Hasora chromus" (order inferred from its genus, as Ariadne ariadne's was) takes its place.
+  expect_equal(unname(full_order[c("Hasora chromus", "Sergia grandis")]),
                c("Lepidoptera", "Decapoda"))
   # The bare label "Aloutta palliata" is no longer in the compiled table; its subspecies
   # label keeps the reviewed spelling query (_keys/navigation_label_queries.csv). "L. chrysomelas"

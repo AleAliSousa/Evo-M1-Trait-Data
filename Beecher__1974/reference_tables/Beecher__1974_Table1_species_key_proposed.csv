@@ -1,0 +1,9 @@
+species_as_published,strain,proposed_species_sci,match_level,note
+Slow loris,,Nycticebus coucang,exact,"Binomial from the cited paper's title as printed in the References: Heffner & Masterton (1970), 'Hearing in primitive primates: Slow loris (Nycticebus coucang) and potto (Perodicticus potto)'."
+Potto,,Perodicticus potto,exact,Binomial from the cited paper's title as printed in the References (Heffner & Masterton 1970).
+Bushbaby,,Galago senegalensis,exact,"Binomial from the cited paper's title as printed in the References: Heffner, Ravizza & Masterton (1969b), 'Hearing in the bushbaby (Galago senegalensis)'."
+Owl monkey,,Aotus trivirgatus,exact,"The article's own species, binomial printed in its title."
+Tree shrew,,Tupaia glis,exact,"Binomial from the cited paper's title as printed in the References: Heffner, Ravizza & Masterton (1969a), 'Hearing in the tree shrew (Tupaia glis)'."
+Ringtail lemur,,Lemur catta,exact,"The ring-tailed lemur is Lemur catta, the only species of its common name; the cited paper (Gillette et al. 1973) names only 'the lemur' in its title as printed in the References."
+Squirrel monkey,,Saimiri sciureus,exact,"Binomial from the cited in-press paper's title as printed in the References: Beecher, 'Pure-tone thresholds of the squirrel monkey (Saimiri sciureus)'."
+Old World monkeys,,Macaca arctoides; Macaca fascicularis; Macaca mulatta; Macaca nemestrina; Cercopithecus aethiops; Erythrocebus patas; Papio papio,group,Group row (footnote b): Stebbins (1973) uses an average for the group; the value is not a single-species observation.

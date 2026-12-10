@@ -1,0 +1,9 @@
+"check","table_I_value","figures_item_value","tolerance","pass"
+"Pig lowest threshold = pig mean threshold at the best frequency (8 kHz)",9,"8.8","+/-2 dB",TRUE
+"Goat lowest threshold = goat mean threshold at the best frequency (2 kHz)",-11,"-10.3","+/-2 dB",TRUE
+"Pig best frequency = frequency of the pig mean minimum",8,"8","exact",TRUE
+"Goat best frequency = frequency of the goat mean minimum",2,"2","exact",TRUE
+"Pig low-frequency limit vs log-interpolation of the digitised means",42,"42.6","+/-3 Hz",TRUE
+"Goat low-frequency limit vs log-interpolation of the digitised means",78,"79.2","+/-3 Hz",TRUE
+"Pig high-frequency limit bracketed by the digitised means (32 kHz < 60 dB < 45 kHz)",40.5,"32 kHz 24.2 dB; 45 kHz 69.2 dB","structural",TRUE
+"Goat high-frequency limit bracketed by the digitised means (32 kHz < 60 dB < 45 kHz)",37,"32 kHz 41.1 dB; 45 kHz 79.6 dB","structural",TRUE

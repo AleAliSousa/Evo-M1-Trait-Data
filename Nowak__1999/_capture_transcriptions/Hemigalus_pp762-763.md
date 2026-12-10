@@ -1,0 +1,16 @@
+# Nowak (1999) — Genus HEMIGALUS account, vol. 1, pp. 762–763
+
+Transcription from the page images (archive.org BookReader, vol. 1 loan), Dec 9, 2026. Verbatim; image-checked.
+
+---
+
+[p. 762]
+CARNIVORA; VIVERRIDAE; Genus HEMIGALUS Jourdan, 1837
+Banded Palm Civet
+The single species, H. derbyanus, occurs on the Malay Peninsula, including Tenasserim and southern Thailand, and on Sumatra, the Mentawai Islands (Siberut, Sipura, South Pagai), and Borneo (Chasen 1940; Corbet and Hill 1992; Ellerman and Morrison-Scott 1966; Lekagul and McNeely 1977; Medway 1977). The genera Diplogale and Chrotogale (see accounts thereof) sometimes are included in Hemigalus.
+Head and body length is 410–620 mm, tail length is 255–383 mm, and weight is usually 1.75–3.0 kg. On the head a narrow, median dark streak extends nose to nape; on either side of this streak a broader dark stripe encircles eye and passes backward over base of ear. Two broad stripes, sometimes more or less broken into shorter stripes or spots, run backward from the neck and curve downward to elbow. Behind these are two shorter stripes. The back behind shoulders is marked with four or five broad transverse stripes separated by pale, usually narrower spaces, and there are two imperfect stripes at the base of the tail. The ground color is whitish to orange buff, usually lighter and more buffy below, and tail is usually black. The tips of the hairs on the back of the neck point forward. The five-toed feet have strongly curved claws that are retractile like those of cats. Small scent glands are present.
+On Malay Peninsula H. derbyanus is restricted to tall forest and apparently is largely terrestrial (Medway 1978); however, it is at least partly arboreal and climbs well (Lekagul and McNeely 1977). All specimens of Hemigalus taken by Davis (1962) in Borneo were collected on the ground. Davis observed that the animals were exclusively nocturnal and apparently foraged on the forest floor, picking food up from the surface. Orthopterans and worms made up 80 percent of the contents of 12 stomachs, the remaining 20 percent consisted mostly of other invertebrates.
+The single species, H. derbyanus, is found on Borneo and Sumatra and in the Malay Peninsula, where it is generally rare (Medway 1978). It is nocturnal, and rests during the day in a hole in a tree or in dense undergrowth. Its food is said to consist largely of worms, grubs, and insects, but it also takes other invertebrates and small vertebrates, as well as fruit. It is reputed to be a good climber, and it digs with its long claws. It may be solitary or in pairs, and it is also said to be somewhat fierce and to fight with its claws. It apparently gives birth to two young. The females have two pairs of mammae, and the young may be born in a hole in a tree or on the ground among the roots. A female at the Wassenaar Zoo, Netherlands, had two young. They weighed 125 grams at birth, opened their eyes after 8–12 days, and first took solid food at about 70 days (Ewer 1973). One specimen lived in captivity for about 18 years (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995). The species H. derbyanus is on appendix 2 of the CITES.
+
+[p. 763]
+Banded palm civet (Hemigalus derbyanus), photo from Duisburg Zoo.

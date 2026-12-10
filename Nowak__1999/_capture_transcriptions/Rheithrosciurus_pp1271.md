@@ -1,0 +1,13 @@
+# Rheithrosciurus (Nowak 1999, vol. 2, printed p. 1271)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. [p. N] markers are page boundaries as observed. Heading in the left-hand column of p. 1271, immediately after Prosciurillus; the account ends on p. 1271, immediately before the Tamiasciurus heading in the right-hand column of the same page.
+
+[p. 1271]
+RODENTIA; SCIURIDAE; Genus RHEITHROSCIURUS Gray, 1867
+Groove-toothed Squirrel
+The single species, R. macrotis, is one of the few mammals confined to Borneo. There are records from all but the extreme north and the southeast of the island (Medway 1977).
+Head and body length is 279–534 mm, tail length is 279 to almost 356 mm, and weight is usually 1–2 kg. The upper parts of this beautiful squirrel are light chocolate or chestnut brown. The sides are marked with a buffy or white stripe extending from just behind the shoulder to the flank, and below it is a dark brown stripe. The sides of the face are gray, the forefeet are blackish, the hind feet and the hips are bright brown, and the underparts are white. The tail resembles a plume, the hairs increasing in length toward the tip. The hairs on the upper side of the tail, especially those near the apex, have long gray or white tips that produce a hoary effect. On the back of the long ears grow long, stiff hairs that project beyond the ears as conspicuous tufts. The skull differs in shape from that of most squirrels, being broader and flatter. The fronts of the broadened and rounded incisors are longitudinally marked with 7–10 minute grooves.
+Forest is the preferred habitat of the groove-toothed squirrel. Most records are from steeply sloping hills (Payne, Francis, and Phillipps 1985). Although it had been conjectured that the well-developed tail aids this animal in jumping and climbing about in trees, subsequent observations indicated that this squirrel is active mainly on the ground. It is a swift runner and carries its tail bent over its back or held straight out. It has been observed taking refuge among rocks and feeding on fallen fruits. This squirrel sometimes sits upright and practically envelops itself in its bushy tail, its long ears sticking out on each side. In some areas it reportedly damages gardens. Natives use the tail as an ornament on the sheath of the parang, a large knife.
+[p. 1271 — photograph caption]
+Groove-toothed squirrel (Rheithrosciurus macrotis), photo from Proc. Zool. Soc. London.
+[Rheithrosciurus ends on p. 1271. Tamiasciurus follows.]

@@ -1,0 +1,11 @@
+# Moschiola (Nowak 1999, vol. 2, printed p. 1082)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Compressed range kept as printed ("150–60 days"). The whole account is on printed p. 1082: begins in the left-hand column, ends in the right-hand column, where Tragulus begins (already captured). No photograph caption inside the account.
+
+[p. 1082]
+ARTIODACTYLA; TRAGULIDAE; Genus MOSCHIOLA Hodgson, 1843
+Indian Spotted Chevrotain
+The single species, M. meminna, occurs in peninsular India, northwest to Rajasthan, and Sri Lanka; early reports as far north as Nepal have not been confirmed. Although frequently treated as a subgenus of Tragulus, Moschiola was considered a full genus by Corbet and Hill (1992), Groves and Grubb (1987), and Grubb (in Wilson and Reeder 1993).
+Head and body length is 460–600 mm, tail length is 20–60 mm, shoulder height is 250–300 mm, and weight is 2.2–2.7 kg. The upper parts are grayish and finely speckled, the flanks and rump have a white and brown pattern of spots and stripes, there are 5–7 white lines on the throat, and the underparts are whitish. Moschiola differs from Tragulus, and resembles Hyemoschus, in the pattern of the pelage on the flanks and in lacking a large gland between the mandibles at the front of the lower jaw. As in the other genera, there are no antlers or horns, but there are prominent canine teeth (Corbet and Hill 1992; Robin in Grzimek 1990).
+The habits and habitat of Moschiola probably are much like those of Tragulus, but little specific information is available. Robin (in Grzimek 1990) noted that it apparently lives in dense vegetation, is strictly nocturnal, and feeds on leaves, buds, and fruits. Hayssen, Van Tienhoven, and Van Tienhoven (1993) cited data indicating that mating occurs in June and July, births take place at the end of the rainy season in southern India and possibly throughout the year in Sri Lanka, the gestation period is 150–60 days, there are one or two young, and mean weight at birth is 319 grams. Jones (1993) reported that a captive specimen lived 6 years 9 months.
+[Moschiola ends on p. 1082, right-hand column. Tragulus begins immediately after.]

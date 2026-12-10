@@ -1,0 +1,15 @@
+# Malacothrix (Nowak 1999, vol. 2, printed p. 1488)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the lower part of the left-hand column of p. 1488, below the end of Megadendromus; the account ends in the right-hand column of the same page, where Dendroprionomys follows. Its photograph caption stands in the right-hand column of p. 1488, above the continuation of the text, and is placed here at the end. Note the heading prints the authority on its own line ("Wagner, 1843"), as shown.
+
+[p. 1488]
+RODENTIA; MURIDAE; Genus MALACOTHRIX
+Wagner, 1843
+Gerbil Mouse, or Long-eared Mouse
+The single species, M. typica, occurs in southern Angola, Namibia, southern Botswana, and South Africa (F. Petter in Meester and Setzer 1977; Smithers 1971).
+Head and body length is 65–95 mm and tail length is 28–42 mm. Smithers (1983) gave the weight as 7–20 grams. The pelage is long, dense, and silky. The upper parts range from pale brownish or buffish to reddish brown and have a more or less distinct dark dorsal stripe and a dark crown spot. There is a sprinkling of black or brown hairs on the back and sides. The underparts, feet, and tail are white, the latter being scantily haired. The hind feet have only four toes each, the soles are hairy, the limbs are slender, and the ears are large. The teeth are similar to those of Dendromus and Steatomys. Females have eight mammae.
+The gerbil mouse is associated with sandy plains and inland grassy velds. It is nocturnal and terrestrial. It constructs a burrow by digging a passageway that slants downward to a depth of 60–120 cm, where it excavates a chamber and uses the soil to fill up the original tunnel. A nest is made of grass and often of feathers. From the nest chamber a new tunnel is made to the surface. The soil from this tunnel is also transported to the original passageway beyond the chamber, so that a mound of dirt is not formed near the tunnel exit. The deceiving pile of freshly excavated soil is some distance away. The gerbil mouse may travel as far as 4 km from its burrow. It generally follows cattle tracks, footpaths, or sandy roads, and its presence is frequently noted by tiny footprints along these routes. It returns to its burrow before dawn. According to Smithers (1971), the natural diet appears to consist entirely of green vegetable matter.
+Smithers (1971) stated that the breeding season in Botswana appears to fall during the warmer, wetter months of the year, from about August to March. More than one litter may be produced during this season. The gestation period evidently can vary from 22 to 35 days but usually is around 22–26 days. Litters consist of two to seven young, which are born naked and weigh about 1.1 gram. They may reach sexual maturity at 51 days.
+[p. 1488 — photograph caption, right-hand column]
+Long-eared mouse, or gerbil mouse (Malacothrix typica), photo by John Visser.
+[Malacothrix ends in the right-hand column of p. 1488. Dendroprionomys follows.]

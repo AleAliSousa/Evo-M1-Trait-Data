@@ -1,0 +1,18 @@
+# Paradipus (Nowak 1999, vol. 2, printed pp. 1335–1337)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout (the text layer inserts a "[by]" in the tapping-sound sentence that does not appear in print). [p. N] markers are page boundaries as observed. Heading in the right-hand column of p. 1335; the text ends in the left-hand column of p. 1336, and the photograph caption is on p. 1337. The heading's authority is printed on its own line, as shown. Compressed ranges kept as printed: head and body "110–55 mm", tail "206–21 mm".
+
+[p. 1335]
+RODENTIA; DIPODIDAE; Genus PARADIPUS
+Vinogradov, 1930
+Comb-toed Jerboa
+The single species, P. ctenodactylus, occurs from the Syr Darya River in south-central Kazakhstan to the shores of the Caspian Sea in southwestern Turkmenistan (Corbet 1978). The remainder of this account is based largely on works by Ognev (1963) and Naumov and Lobachev (1975).
+Head and body length is 110–55 mm, tail length is 206–21 mm, and hind foot length is 73–82 mm. The upper parts are hazel to pinkish cinnamon, and the underparts are white. There is a broad white zone around each eye, and there are rusty yellow patches on each cheek and the chest. The long tail has a large, white terminal tuft. The ears, about 33–38 mm long, are longer than those of most other jerboas. The upper incisors are white and ungrooved. There are no premolar teeth.
+The hind feet of Paradipus have three digits, the medial one being noticeably the longest. Along each side of each hind digit is a comb of stiff hairs. These bristles are longest on the middle toe and on the internal edges of the two lateral toes. This arrangement is thought to assist Paradipus in moving about on sandy surfaces. The forelimbs lack such hairy digits but have prominent claws up to 7 mm long, which are employed in burrowing.
+The comb-toed jerboa inhabits sandy deserts with a sparse covering of shrubby vegetation. Its relatively simple burrow extends down at nearly a right angle to the slope of a sand dune. The entrance tunnel, about 10 cm in diameter, is not kept sealed. There usually are no side passages or emergency exits. The nest chambers of summer burrows are located about 1.5–2.5 meters below the surface. Some summer burrows are occupied for only a day, but others are used for as long as 30 days. During winter hibernation the burrow is located on the protected side of a dune, and the nest chamber, often 4–5 meters deep, is lined with vegetation.
+[p. 1336]
+Paradipus is nocturnal and basically terrestrial, but it can climb bushes and small trees. It is reportedly among the fastest of jerboas, being able to cover up to 3 meters in a single leap and 180 meters per minute. Individuals travel 7–11 km per night depending on the distance to feeding areas. Hibernation occurs from early December to mid-February, a period when food supplies are low. The diet consists entirely of desert vegetation, and all parts of plants are utilized—shoots, stems, buds, seeds, flowers, and fruits.
+Each individual occupies a home range with a radius of 1.5–2.0 km, but ranges overlap considerably. The observed number of burrows and tracks indicates that Paradipus is common in the area it inhabits. A characteristic tapping sound of two quick beats followed by a long pause has been reported to occur when an animal is in its burrow. There seem to be two periods of reproduction, April–May and July. The recorded number of embryos per pregnant female is two to six.
+[p. 1337 — photograph caption]
+Comb-toed jerboa (Paradipus ctenodactylus), photo from Zeitschr. Saugetierk.
+[Paradipus text ends on p. 1336; caption p. 1337. Euchoreutes follows.]

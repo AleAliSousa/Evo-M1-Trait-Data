@@ -1,0 +1,14 @@
+# Auliscomys (Nowak 1999, vol. 2, printed pp. 1406–1407)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. [p. N] markers are page boundaries as observed. Heading in the right-hand column of p. 1406; the account ends in the left-hand column of p. 1407, where Galenomys follows. No common-name line is printed for this genus, and no photograph caption belongs to it (the photograph at the top of p. 1407 belongs to Phyllotis). The heading's authority is printed on its own line, as shown.
+
+[p. 1406]
+RODENTIA; MURIDAE; Genus AULISCOMYS
+Osgood, 1915
+There are two species (Hershkovitz 1962; Pearson and Patton 1976; Simonetti and Spotorno 1980):
+A. pictus, Andes from central Peru to northwestern Bolivia;
+A. sublimis, highlands of southern Peru, western Bolivia, northern Chile, and northern Argentina.
+Cabrera (1961) treated Auliscomys as a subgenus of Phyllotis, and Hershkovitz (1962) did not use it as a genus or subgenus. Based largely on karyological studies, however, Auliscomys was given generic rank by Pearson and Patton (1976) and Gardner and Patton (1976). Such status was supported by the morphological studies of Braun (1993) and Steppan (1995). Two additional species often have been assigned to Auliscomys, but Braun (1993) assigned one (A. micropus) to the separate genus Loxodontomys (see account thereof) and the other (A. boliviensis) to the newly described genus Maresomys (see account thereof). Steppan (1995) supported the former procedure but not the latter.
+The following descriptions are taken from Hershkovitz (1962). In A. pictus head and body length is 100–147 mm; tail length is 75–118 mm; the head and shoulders are grizzled, contrasting with the brownish back and sides of the trunk; the rump, the base of the tail, and the outer thighs are more tawny or ochraceous than the back; and the underparts are gray to dirty white. In A. sublimis head and body length is 96–125 mm; tail length is 43–62 mm; the upper parts are buffy, finely mixed with black; the sides are paler; the cheeks are whitish; and the underparts are whitish to pale gray.
+According to Hershkovitz (1962), the above species are found at high altitudes, from around 3,400 to 5,500 meters. A. pictus is active day and night and seems to prefer grassy places, especially near water. A. sublimis is nocturnal, shelters among rocks, and possibly remains below ground during much of the wet summer. A mean population density of 0.27/ha. has been reported for A. sublimis in Peru (O'Connell 1982). Hershkovitz (1962) stated that A. sublimis seems gregarious and that nine individuals reportedly were found in a single burrow. In A. pictus breeding apparently begins in September or October; a pregnant female with five embryos was taken near Cuzco, Peru, on 13 April.
+[Auliscomys ends in the left-hand column of p. 1407. Galenomys follows.]

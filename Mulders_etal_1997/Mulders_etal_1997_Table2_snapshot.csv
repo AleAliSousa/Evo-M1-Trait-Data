@@ -1,0 +1,32 @@
+"TABLE 2. Detailed Data for the Retrohippocampal Region of Rat 4 Showing Section Number and Number of Nuclei Q- Counted in Each Section in Each Subdivision -- Mulders, West & Slomianska (1997), Journal of Comparative Neurology 385:83-94, printed p. 90. Values exactly as printed; blank cells are blank in print (the subdivision is absent from that section). The summary rows below the section rows are printed as labelled: sum of Q- counted; 1/ssf (section sampling fraction reciprocal); 1/asf (area sampling fraction reciprocal); t/h (section thickness / disector height); the combined multiplier 1/ssf.1/asf.t/h; N (the resulting estimate of total neuron number); VAR SRS; VAR(N); CE MQA (Matheron's quadratic approximation); CE(sum Q-) (with the nugget effect). Footnote 1: 'For abbreviations, see Results.' This table is the raw counting data and sampling parameters for ONE animal (Rat 4) whose estimates appear as the Animal 4 column of Table 1; it is snapshotted whole under the no-partial-tables rule but is NOT built into analysis rows (see the item README). Transcribed by hand from the rendered page image (300 dpi); no OCR/text layer was used as numerical authority; the transcription is verified arithmetically -- every column of section counts sums exactly to the printed sum-of-Q- row. Snapshot frozen 2026-12-09; human visual check pending."
+Section,Presubiculum II/III,Parasubiculum II/III,Pre- and parasubiculum V/VI,MEA II,MEA III,MEA V/VI,LEA II,LEA III,LEA V/VI
+66,17,,9,,,,,,
+78,34,,21,,,,,,
+90,41,,13,,,,,,
+102,34,10,18,,,,,,
+114,14,8,10,53,6,17,,,
+126,14,5,5,16,10,18,,,
+138,13,7,11,15,8,24,,,
+150,5,8,6,17,12,26,,,
+162,12,8,3,26,20,26,,,
+174,10,5,5,26,23,31,,,
+186,8,4,6,3,12,22,20,10,13
+198,8,6,8,15,11,19,11,7,17
+210,11,8,10,8,10,22,22,6,20
+222,10,8,7,21,5,9,31,18,25
+234,7,5,9,13,15,23,9,25,21
+246,3,6,6,16,9,13,21,24,33
+258,1,4,2,22,10,27,22,30,40
+270,,5,4,18,14,17,34,24,44
+282,,,,,14,11,37,21,23
+294,,,,,12,11,,,
+SUM Q-,242,97,153,269,191,316,207,165,236
+1/ssf,12,12,12,12,12,12,12,12,12
+1/asf,61.38,61.38,61.38,13.52,27.03,27.03,13.52,27.03,27.03
+t/h,1.84,1.84,1.84,1.84,1.84,1.84,1.84,1.84,1.84
+1/ssf.1/asf.t/h,1355.3,1355.3,1355.3,298.52,596.82,596.82,298.52,596.82,596.82
+N,327977,131462,207357,80287,114014,188630,61782,98493,140876
+VAR SRS,4.08,0,14.83,601.5,5.08,83.08,242.17,21.17,15.33
+VAR(N),246.08,97,167.83,870.5,196.08,399.08,449.17,186.17,251.33
+CE MQA,0.03,0.04,0.05,0.10,0.04,0.04,0.08,0.05,0.04
+CE (SUM Q-),0.06,0.10,0.08,0.11,0.07,0.06,0.10,0.08,0.07

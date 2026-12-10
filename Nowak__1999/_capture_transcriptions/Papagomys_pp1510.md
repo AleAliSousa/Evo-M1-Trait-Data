@@ -1,0 +1,15 @@
+# Papagomys (Nowak 1999, vol. 2, printed pp. 1510, 1512)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout (the text layer misreads the caption's species name as "armanavillei"). Heading in the left-hand column of p. 1510, below the end of Eropeplus; the text ends in the right-hand column of the same page, where Komodomys follows. Its photograph caption stands on p. 1512, in the left-hand column under a photograph of two rats, and is placed here after the text. Note the heading prints the authority on its own line ("Sody, 1941"), as shown, and the compressed ranges (410–50 mm, 330–70 mm) are kept as printed.
+
+[p. 1510]
+RODENTIA; MURIDAE; Genus PAPAGOMYS
+Sody, 1941
+Flores Giant Rats
+There are two species (Musser 1981a; Musser and Carleton in Wilson and Reeder 1993): P. armandvillei, known only from Flores Island in the East Indies both by living specimens and by subfossil fragments estimated to be 3,000–4,000 years old; P. theodorverhoeveni, known with certainty only by subfossil material collected on Flores and estimated to be 3,000–4,000 years old but possibly still living on the island. The same deposits in which the subfossil remains of Papagomys were found also contained the remains of the extinct genus Paulamys, which may be closely related to Papagomys.
+Head and body length of P. armandvillei is 410–50 mm and tail length is 330–70 mm. According to Musser (1981a), the upper parts are dark brown or tan, the middle of the head and body is darker than the sides, and the underparts are pale gray with a slight tan suffusion. The pelage is dense and harsh, especially on the upper parts, where it consists of flattened, flexible spines mixed with regular hairs. The stout tail, shorter than the head and body, appears naked but is covered with large scales, each with three short, stiff hairs emerging from the base. The basal two-thirds of the tail is blackish brown, and the distal third may be either the same color, pale brown, or white. The ears are small, rounded, and covered with fine hairs. The front feet are short and wide, and the hind feet are long and wide.
+Papagomys has sometimes been considered to have phylogenetic affinity to Mallomys, but the two are not closely related. Papagomys is distinguished by its larger size, its tail being shorter (rather than longer) than the head and body, short and harsh (rather than long, soft, and woolly) pelage, a long and slender (rather than short and wide) rostrum, relatively much larger bullae, and numerous other cranial and dental characters (Musser 1981a).
+The body structure of Papagomys is like that of a rat adapted for life on the ground and refuge in burrows. The diet may include leaves, buds, fruits, and certain kinds of insects (Musser 1981a). The IUCN classifies P. armandvillei as vulnerable and P. theodorverhoeveni as extinct.
+[p. 1512 — photograph caption, left-hand column]
+Flores giant rats (Papagomys armandvillei), photo by M. Sukaeri through Guy G. Musser.
+[Papagomys ends in the right-hand column of p. 1510. Komodomys follows.]

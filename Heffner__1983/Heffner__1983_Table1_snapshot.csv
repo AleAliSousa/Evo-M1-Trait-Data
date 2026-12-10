@@ -1,0 +1,10 @@
+TABLE 1. Descriptions of the five dogs, with actual and predicted high-frequency hearing cutoffs. Values as printed.,,,,,
+Dog,Breed,Age (in yr),Maximum Δt (in µsec) [a],High-frequency cutoff Predicted (in kHz) [c],High-frequency cutoff Actual (in kHz) [b]
+A,Chihuahua,2,320,40,47
+B,Dachshund,4,370,38,41
+C,Poodle,2,400,36,46
+D,Pointer,1,510,33,45
+E,St. Bernard,1,650,29,47
+"[a] Maximum interaural distance measured around the head divided by the speed of sound in air.",,,,,
+"[b] Highest frequency audible at 60 dB (SPL).",,,,,
+"[c] Predicted from the relation between interaural distance and high-frequency hearing.",,,,,

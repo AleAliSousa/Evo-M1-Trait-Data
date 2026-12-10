@@ -1,0 +1,47 @@
+record_id,row_type,point_id,series_as_printed,species_as_published,plot_symbol,frequency_khz_nominal,frequency_basis,frequency_khz_from_x,threshold_db_spl,digitisation_note,source_page,source_x_px,source_y_px
+r0001,data,P01,A,Dog,letter A,0.063,axis tick .063,0.0629,69.7,,5,1464,780
+r0002,data,P02,A,Dog,letter A,0.125,axis tick .125,0.1145,50.1,"Printed as the touching pair 'A,E' at the same threshold; A is the left glyph; located by template matching.",5,1623,1063
+r0003,data,P03,A,Dog,letter A,0.25,axis tick .250,0.2472,38.5,,5,1827,1232
+r0004,data,P04,A,Dog,letter A,0.5,axis tick .500,0.4588,23.5,"Printed as the pair 'A,B' at the same threshold; A is the left glyph; located by template matching.",5,1991,1448
+r0005,data,P05,A,Dog,letter A,1,axis tick 1,1.0015,17.2,Printed in a touching vertical stack of three glyphs at 1 kHz (E over B over A); located by template matching.,5,2198,1540
+r0006,data,P06,A,Dog,letter A,2,axis tick 2,1.982,5.1,,5,2379,1715
+r0007,data,P07,A,Dog,letter A,4,axis tick 4,3.9519,2.3,,5,2562,1755
+r0008,data,P08,A,Dog,letter A,8,axis tick 8,7.9096,-2,,5,2746,1818
+r0009,data,P09,A,Dog,letter A,16,axis tick 16,15.7119,2.4,,5,2928,1754
+r0010,data,P10,A,Dog,letter A,32,axis tick 32,32.0454,10.3,,5,3117,1640
+r0011,data,P11,A,Dog,letter A,50,read from axis position (no printed tick),50.3845,73.1,"Highest point of the curve, printed right of the 32 kHz tick, which has no tick of its own; the nominal frequency is the nearest test frequency (50 kHz) to the read position.",5,3237,731
+r0012,data,P12,B,Dog,letter B,0.063,axis tick .063,0.0617,58.8,Glyph merged with its own curve line; located by template matching against a clean B glyph.,5,1459,938
+r0013,data,P13,B,Dog,letter B,0.125,axis tick .125,0.1221,41.8,,5,1640,1184
+r0014,data,P14,B,Dog,letter B,0.25,axis tick .250,0.251,24.6,,5,1831,1432
+r0015,data,P15,B,Dog,letter B,0.5,axis tick .500,0.5335,23.5,"Printed as the pair 'A,B' at the same threshold; B is the right glyph; located by template matching.",5,2031,1449
+r0016,data,P16,B,Dog,letter B,1,axis tick 1,1.0015,20.1,Printed in a touching vertical stack of three glyphs at 1 kHz (E over B over A); located by template matching.,5,2198,1498
+r0017,data,P17,B,Dog,letter B,2,axis tick 2,1.9894,11.9,,5,2380,1616
+r0018,data,P18,B,Dog,letter B,4,axis tick 4,3.9222,6.7,,5,2560,1692
+r0019,data,P19,B,Dog,letter B,8,axis tick 8,7.9695,0.6,,5,2748,1780
+r0020,data,P20,B,Dog,letter B,16,axis tick 16,16.1321,14.8,,5,2935,1574
+r0021,data,P21,B,Dog,letter B,32,axis tick 32,32.1664,30.6,,5,3118,1346
+r0022,data,P22,B,Dog,letter B,45,read from axis position (no printed tick),43.6578,70.8,"Highest point of the curve, printed right of the 32 kHz tick, which has no tick of its own; the nominal frequency is the nearest test frequency (45 kHz) to the read position.",5,3199,764
+r0023,data,P23,C,Dog,letter C,0.04,read from axis position (no printed tick),0.0407,59.3,"Lowest point of the Poodle curve, printed left of the .063 tick, which has no tick of its own; glyph centre from component analysis of the 600-dpi render; the nominal frequency is the nearest test frequency to the read position.",5,1348.5,930.5
+r0024,data,P24,C,Dog,letter C,0.063,axis tick .063,0.0622,50.1,,5,1461,1064
+r0025,data,P25,C,Dog,letter C,0.125,axis tick .125,0.1221,34.7,,5,1640,1286
+r0026,data,P26,C,Dog,letter C,0.25,axis tick .250,0.2481,20.2,,5,1828,1497
+r0027,data,P27,C,Dog,letter C,0.5,axis tick .500,0.4892,10.4,,5,2008,1638
+r0028,data,P28,C,Dog,letter C,1,axis tick 1,1.0034,-2.8,,5,2198.5,1829.5
+r0029,data,P29,C,Dog,letter C,2,axis tick 2,1.982,-0.6,,5,2379,1797
+r0030,data,P30,C,Dog,letter C,4,axis tick 4,3.9818,-5.1,,5,2564,1862
+r0031,data,P31,C,Dog,letter C,8,axis tick 8,7.9695,-4.9,,5,2748,1860
+r0032,data,P32,C,Dog,letter C,16,axis tick 16,15.8308,-0.3,,5,2930,1793
+r0033,data,P33,C,Dog,letter C,32,axis tick 32,31.5656,15.5,Glyph printed on the merged steep bundle of the four curves; located by template matching.,5,3113,1564
+r0034,data,P34,C,Dog,letter C,50,read from axis position (no printed tick),50.0059,64.7,"Highest point of the curve, printed right of the 32 kHz tick, which has no tick of its own; the nominal frequency is the nearest test frequency (50 kHz) to the read position.",5,3235,852
+r0035,data,P35,E,Dog,letter E,0.045,read from axis position (no printed tick),0.0466,71.2,"Lowest point of the Saint Bernard curve, printed left of the .063 tick, which has no tick of its own; glyph centre from component analysis of the 600-dpi render; the nominal frequency is the nearest test frequency to the read position.",5,1384.5,757.5
+r0036,data,P36,E,Dog,letter E,0.063,axis tick .063,0.0624,67.1,,5,1462,818
+r0037,data,P37,E,Dog,letter E,0.125,axis tick .125,0.1337,50.1,"Printed as the touching pair 'A,E' at the same threshold; E is the right glyph; located by template matching.",5,1664,1064
+r0038,data,P38,E,Dog,letter E,0.25,axis tick .250,0.25,27.1,,5,1830,1396
+r0039,data,P39,E,Dog,letter E,0.5,axis tick .500,0.4985,20.1,,5,2013,1498
+r0040,data,P40,E,Dog,letter E,1,axis tick 1,1.0091,22.6,Printed in a touching vertical stack of three glyphs at 1 kHz (E over B over A); located by template matching.,5,2200,1462
+r0041,data,P41,E,Dog,letter E,2,axis tick 2,1.9708,17.6,,5,2377.5,1533.5
+r0042,data,P42,E,Dog,letter E,4,axis tick 4,3.9222,9.6,,5,2560,1650
+r0043,data,P43,E,Dog,letter E,8,axis tick 8,7.9695,4.2,,5,2748,1728
+r0044,data,P44,E,Dog,letter E,16,axis tick 16,15.8308,5,,5,2930,1717
+r0045,data,P45,E,Dog,letter E,32,axis tick 32,31.4468,18,Glyph printed on the merged steep bundle of the four curves; located by template matching.,5,3112,1528
+r0046,data,P46,E,Dog,letter E,50,read from axis position (no printed tick),49.8177,68,"Highest point of the curve, printed right of the 32 kHz tick, which has no tick of its own; the nominal frequency is the nearest test frequency (50 kHz) to the read position.",5,3234,804

@@ -1,0 +1,13 @@
+# Eozapus (Nowak 1999, vol. 2, printed pp. 1332–1333)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. [p. N] markers are page boundaries as observed. Heading in the left-hand column of p. 1332, below the end of Zapus; the account ends at the top of the left-hand column of p. 1333, where Napaeozapus follows. The heading's authority is printed on the same line, as shown. Note on the p. 1332 photograph: only the skin photograph is shown on the page (labelled "EOZAPUS" within the photograph), though the caption credits both skin and skull photographs — as printed.
+
+[p. 1332]
+RODENTIA; DIPODIDAE; Genus EOZAPUS Preble, 1899
+Chinese Jumping Mouse
+The single species, E. setchuanus, occurs in central China, in southeastern Qinghai, southern Gansu, Ningxia, Shaanxi, western Sichuan, and northwestern Yunnan. Eozapus was included in Zapus by Corbet and Hill (1992) but was treated as a distinct genus by Corbet (1978), Corbet and Hill (1991), and Holden (in Wilson and Reeder 1993).
+Head and body length is 80–100 mm, tail length is 100–150 mm, and hind foot length is 25–33 mm. The upper parts are tawny orangish, the underparts are white, with or without a median tawny or buffy stripe, and the tail is dark above and white below. As in Zapus and Napaeozapus, the hind legs, hind feet, and tail of Eozapus are very long. Eozapus is distinguished from the American jumping mice by the pattern of its molar teeth, the dark streak down the middle of its breast and belly, and the white tip on its tail.
+Only about a dozen specimens are known to have been collected. These are in the Paris Museum of Natural History, the Museum of the Academy of Sciences in St. Petersburg, the British Museum of Natural History, the U.S. National Museum of Natural History in Washington, D.C., the American Museum of Natural History in New York, and the Academy of Sciences in Philadelphia. The specimens have come from high mountain elevations, 3,000–4,000 meters according to Corbet and Hill (1992), and there is some indication that the preferred habitat of Eozapus is beside streams in cool forests. Wang, Zheng, and Kobayashi (1989) expressed concern about the destruction of such forest habitat, and the IUCN now designates Eozapus as vulnerable.
+[p. 1332 — photograph caption]
+Chinese jumping mouse (Eozapus setchuanus), photos by Howard E. Uible (skin) and P. F. Wright (skull) of specimens in U.S. National Museum of Natural History.
+[Eozapus ends at the top of the left-hand column of p. 1333. Napaeozapus follows.]

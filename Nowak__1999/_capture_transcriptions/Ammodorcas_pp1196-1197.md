@@ -1,0 +1,16 @@
+# Ammodorcas (Nowak 1999, vol. 2, printed pp. 1196–1197)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. [p. N] markers are page boundaries as observed. Heading in the right-hand column of p. 1196, immediately after Aepyceros; the account ends in the left-hand column of p. 1197, where Litocranius follows.
+
+[p. 1196]
+ARTIODACTYLA; BOVIDAE; Genus AMMODORCAS Thomas, 1891
+Dibatag
+The single species, A. clarkei, is endemic to the Ogaden region of eastern Ethiopia and adjacent parts of northern and central Somalia (Yalden, Largen, and Kock 1984).
+Head and body length is 1,520–1,680 mm, tail length is 300–360 mm, shoulder height is 800–880 mm, and weight is 22–35 kg (Walther in Grzimek 1990). The dark upperparts are purplish rufous, the underparts are white, and the buttocks are light and lack a dark band on the flank. The streak down the middle of the face is rich chestnut and the tail is black. The peculiar purplish tint of the rufous coat blends so well with the surroundings that the dibatag is difficult to see.
+Ammodorcas is slender and resembles Gazella in body form and Redunca in horn structure. The neck and tail are long, the skull is flat, and the hooves are small. The horns, borne only by males, are 150–250 mm long; the basal half is ringed and curved backward, and the terminal half is smooth and curved forward. The ears of Ammodorcas are rounded, whereas those of Litocranius are pointed.
+The dibatag frequents sandy areas with a scattered growth of thorn scrub and grass. It is not readily seen in its natural habitat as it conceals its body behind vegetation and peers over the top. The neck is so slender, the head so pointed, and the coloration so much like that of the natural cover that the animal is practically invisible. It remains motionless until discovered. Ammodorcas bounds away with its head arched back and its tail thrown forward, whereas Litocranius runs with its head and tail outstretched in line with the body. The long neck of the dibatag, which allows it to reach a considerable height when browsing on shrubs, is reminiscent of the giraffe's. Ammodorcas often stands on its hind legs, with its forefeet in a tree, to reach as high as possible. The long upper lip also facilitates browsing. The dibatag probably can exist without free water.
+[p. 1197]
+Ammodorcas probably maintains defended territories that it marks by urination, defecation, and secretions from the preorbital glands (Walther, Mungall, and Grau 1983). It generally travels alone or in family parties of three to six individuals. Females are thought to give birth in October and November. A gestation period of 204 days has been recorded (Dittrich 1972). The dibatag is classified as vulnerable by the IUCN and as endangered by the USDI. Its numbers appear to have dropped because of heavy poaching, the effects of drought, and competition from domestic livestock (East 1988).
+[p. 1197 — photograph caption]
+Dibatags (Ammodorcas clarkei), photos from Zoological Garden of Naples, Italy.
+[Ammodorcas ends in the left-hand column of p. 1197. Litocranius follows.]

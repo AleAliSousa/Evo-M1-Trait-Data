@@ -1,0 +1,51 @@
+record_id,row_type,point_id,panel,series_as_printed,series_animal,species_as_published,plot_symbol,angle_deg_nominal,angle_basis,angle_deg_from_x,performance,reading_precision,digitisation_note,source_page,source_x_px,source_y_px
+1,point,P01,A,"A (700 ms, 3 bursts)",D,naked mole rat,letter D,6,angle cluster at the printed tick series,6.0,0.189,0.02,isolated letter; component centroid,424,2965,1512
+2,point,P02,A,"A (700 ms, 3 bursts)",B,naked mole rat,letter B,6,angle cluster at the printed tick series,6.0,0.136,0.02,isolated letter; component centroid,424,2965,1558
+3,point,P03,A,"A (700 ms, 3 bursts)",A,naked mole rat,letter A,20,angle cluster at the printed tick series,19.7,0.344,0.02,isolated letter; component centroid,424,3086,1377
+4,point,P04,A,"A (700 ms, 3 bursts)",D,naked mole rat,letter D,20,angle cluster at the printed tick series,19.3,0.299,0.03,letters D/B merged in one component; centres split on the panel grid crop,424,3083,1416
+5,point,P05,A,"A (700 ms, 3 bursts)",B,naked mole rat,letter B,20,angle cluster at the printed tick series,19.3,0.267,0.03,letters D/B merged in one component; centres split on the panel grid crop,424,3083,1444
+6,point,P06,A,"A (700 ms, 3 bursts)",C,naked mole rat,letter C,20,angle cluster at the printed tick series,19.8,0.076,0.02,isolated letter; component centroid,424,3087,1610
+7,point,P07,A,"A (700 ms, 3 bursts)",D,naked mole rat,letter D,30,angle cluster at the printed tick series,29.4,0.676,0.02,isolated letter; component centroid,424,3172,1088
+8,point,P08,A,"A (700 ms, 3 bursts)",A,naked mole rat,letter A,30,angle cluster at the printed tick series,31.6,0.575,0.02,isolated letter; component centroid,424,3191,1176
+9,point,P09,A,"A (700 ms, 3 bursts)",C,naked mole rat,letter C,30,angle cluster at the printed tick series,27.9,0.571,0.02,isolated letter; component centroid,424,3159,1180
+10,point,P10,A,"A (700 ms, 3 bursts)",B,naked mole rat,letter B,30,angle cluster at the printed tick series,29.5,0.416,0.02,isolated letter; component centroid,424,3173,1315
+11,point,P11,A,"A (700 ms, 3 bursts)",D,naked mole rat,letter D,45,angle cluster at the printed tick series,43.5,0.745,0.03,letters stacked at this angle; centre from the panel grid crop,424,3296,1028
+12,point,P12,A,"A (700 ms, 3 bursts)",B,naked mole rat,letter B,45,angle cluster at the printed tick series,44.7,0.709,0.03,letters stacked at this angle; centre from the panel grid crop,424,3307,1060
+13,point,P13,A,"A (700 ms, 3 bursts)",A,naked mole rat,letter A,45,angle cluster at the printed tick series,43.3,0.694,0.03,letters stacked at this angle; centre from the panel grid crop,424,3295,1073
+14,point,P14,A,"A (700 ms, 3 bursts)",C,naked mole rat,letter C,45,angle cluster at the printed tick series,44.6,0.634,0.02,isolated letter; component centroid,424,3306,1125
+15,point,P15,A,"A (700 ms, 3 bursts)",D,naked mole rat,letter D,60,angle cluster at the printed tick series,60.2,0.924,0.03,letters D/A merged in one component; centres split on the panel grid crop,424,3444,873
+16,point,P16,A,"A (700 ms, 3 bursts)",A,naked mole rat,letter A,60,angle cluster at the printed tick series,60.3,0.895,0.03,letters D/A merged in one component; centres split on the panel grid crop,424,3445,898
+17,point,P17,A,"A (700 ms, 3 bursts)",B,naked mole rat,letter B,60,angle cluster at the printed tick series,60.3,0.837,0.02,isolated letter; component centroid,424,3445,948
+18,point,P18,A,"A (700 ms, 3 bursts)",C,naked mole rat,letter C,60,angle cluster at the printed tick series,59.8,0.688,0.02,isolated letter; component centroid,424,3440,1078
+19,point,P19,A,"A (700 ms, 3 bursts)",A,naked mole rat,letter A,90,angle cluster at the printed tick series,89.5,0.989,0.03,letters stacked at this angle; centre from the panel grid crop,424,3703,816
+20,point,P20,A,"A (700 ms, 3 bursts)",D,naked mole rat,letter D,90,angle cluster at the printed tick series,89.8,0.960,0.03,letters stacked at this angle; centre from the panel grid crop,424,3705,841
+21,point,P21,A,"A (700 ms, 3 bursts)",B,naked mole rat,letter B,90,angle cluster at the printed tick series,89.3,0.929,0.03,letters stacked at this angle; centre from the panel grid crop,424,3701,868
+22,point,P22,A,"A (700 ms, 3 bursts)",C,naked mole rat,letter C,90,angle cluster at the printed tick series,93.7,0.921,0.02,isolated letter; component centroid,424,3740,875
+23,point,P23,A,"A (700 ms, 3 bursts)",A,naked mole rat,letter A,120,angle cluster at the printed tick series,117.0,1.005,0.05,letter in a stacked pair offset from the mean line (pair printed above/below the line); centre read as printed - see README,424,3945,802
+24,point,P24,A,"A (700 ms, 3 bursts)",D,naked mole rat,letter D,120,angle cluster at the printed tick series,121.5,1.007,0.05,letter in a stacked pair offset from the mean line (pair printed above/below the line); centre read as printed - see README,424,3985,800
+25,point,P25,A,"A (700 ms, 3 bursts)",B,naked mole rat,letter B,120,angle cluster at the printed tick series,118.1,0.941,0.05,letter in a stacked pair offset from the mean line (pair printed above/below the line); centre read as printed - see README,424,3955,858
+26,point,P26,A,"A (700 ms, 3 bursts)",C,naked mole rat,letter C,120,angle cluster at the printed tick series,122.0,0.941,0.05,letter in a stacked pair offset from the mean line (pair printed above/below the line); centre read as printed - see README,424,3990,858
+27,point,P27,A,"A (700 ms, 3 bursts)",A,naked mole rat,letter A,180,angle cluster at the printed tick series,178.4,0.989,0.05,letter in a stacked pair offset from the mean line (pair printed above/below the line); centre read as printed - see README,424,4488,816
+28,point,P28,A,"A (700 ms, 3 bursts)",D,naked mole rat,letter D,180,angle cluster at the printed tick series,181.5,1.004,0.05,letter in a stacked pair offset from the mean line (pair printed above/below the line); centre read as printed - see README,424,4515,803
+29,point,P29,A,"A (700 ms, 3 bursts)",B,naked mole rat,letter B,180,angle cluster at the printed tick series,178.4,0.940,0.05,letter in a stacked pair offset from the mean line (pair printed above/below the line); centre read as printed - see README,424,4488,859
+30,point,P30,A,"A (700 ms, 3 bursts)",C,naked mole rat,letter C,180,angle cluster at the printed tick series,181.6,0.940,0.05,letter in a stacked pair offset from the mean line (pair printed above/below the line); centre read as printed - see README,424,4516,859
+31,point,P31,B,"B (400 ms, single burst)",D,naked mole rat,letter D,30,angle cluster at the printed tick series,30.5,0.152,0.02,isolated letter; component centroid; only animal plotted at 30 deg in panel B,424,3182,2694
+32,point,P32,B,"B (400 ms, single burst)",D,naked mole rat,letter D,45,angle cluster at the printed tick series,45.6,0.543,0.02,isolated letter; component centroid,424,3315,2352
+33,point,P33,B,"B (400 ms, single burst)",C,naked mole rat,letter C,45,angle cluster at the printed tick series,45.3,0.328,0.02,isolated letter; component centroid,424,3312,2540
+34,point,P34,B,"B (400 ms, single burst)",B,naked mole rat,letter B,45,angle cluster at the printed tick series,45.6,0.213,0.02,isolated letter; component centroid,424,3315,2640
+35,point,P35,B,"B (400 ms, single burst)",D,naked mole rat,letter D,60,angle cluster at the printed tick series,59.9,0.658,0.02,isolated letter; component centroid,424,3441,2251
+36,point,P36,B,"B (400 ms, single burst)",C,naked mole rat,letter C,60,angle cluster at the printed tick series,59.8,0.533,0.02,isolated letter; component centroid,424,3440,2361
+37,point,P37,B,"B (400 ms, single burst)",B,naked mole rat,letter B,60,angle cluster at the printed tick series,60.8,0.442,0.02,isolated letter; component centroid,424,3449,2440
+38,point,P38,B,"B (400 ms, single burst)",A,naked mole rat,letter A,60,angle cluster at the printed tick series,60.1,0.215,0.02,isolated letter; component centroid,424,3443,2639
+39,point,P39,B,"B (400 ms, single burst)",D,naked mole rat,letter D,80,angle cluster at the printed tick series,79.6,0.783,0.02,isolated letter; component centroid,424,3615,2142
+40,point,P40,B,"B (400 ms, single burst)",C,naked mole rat,letter C,80,angle cluster at the printed tick series,79.6,0.719,0.02,isolated letter; component centroid,424,3615,2198
+41,point,P41,B,"B (400 ms, single burst)",A,naked mole rat,letter A,80,angle cluster at the printed tick series,79.0,0.607,0.03,"letters A/B side by side, merged; centres split on the panel grid crop",424,3610,2296
+42,point,P42,B,"B (400 ms, single burst)",B,naked mole rat,letter B,80,angle cluster at the printed tick series,82.4,0.612,0.03,"letters A/B side by side, merged; centres split on the panel grid crop",424,3640,2292
+43,point,P43,B,"B (400 ms, single burst)",D,naked mole rat,letter D,120,angle cluster at the printed tick series,120.9,0.852,0.02,isolated letter; component centroid,424,3980,2082
+44,point,P44,B,"B (400 ms, single burst)",C,naked mole rat,letter C,120,angle cluster at the printed tick series,117.0,0.840,0.02,isolated letter; component centroid,424,3945,2092
+45,point,P45,B,"B (400 ms, single burst)",B,naked mole rat,letter B,120,angle cluster at the printed tick series,120.5,0.774,0.03,letter merged with the mean line; centre from the panel grid crop,424,3976,2150
+46,point,P46,B,"B (400 ms, single burst)",A,naked mole rat,letter A,120,angle cluster at the printed tick series,120.5,0.608,0.02,isolated letter; component centroid,424,3976,2295
+47,point,P47,B,"B (400 ms, single burst)",D,naked mole rat,letter D,180,angle cluster at the printed tick series,179.6,0.977,0.02,isolated letter; component centroid,424,4498,1973
+48,point,P48,B,"B (400 ms, single burst)",C,naked mole rat,letter C,180,angle cluster at the printed tick series,179.2,0.796,0.03,letters stacked at this angle; centre from the panel grid crop,424,4495,2131
+49,point,P49,B,"B (400 ms, single burst)",B,naked mole rat,letter B,180,angle cluster at the printed tick series,179.4,0.752,0.03,letters stacked at this angle; centre from the panel grid crop,424,4496,2169
+50,point,P50,B,"B (400 ms, single burst)",A,naked mole rat,letter A,180,angle cluster at the printed tick series,179.2,0.711,0.03,letters stacked at this angle; centre from the panel grid crop,424,4495,2205

@@ -1,0 +1,20 @@
+panel,axis,tick_label_as_printed,value_dB,value_performance,source_px,fit,max_residual
+Fig. 5 panel A,y,1.00,,1.0,991.5,performance = (2064.5 - y_px) / 1073.0,0.000
+Fig. 5 panel A,y,0.80,,0.8,1206.5,performance = (2064.5 - y_px) / 1073.0,0.000
+Fig. 5 panel A,y,0.60,,0.6,1420.5,performance = (2064.5 - y_px) / 1073.0,0.000
+Fig. 5 panel A,y,0.20,,0.2,1853.0,performance = (2064.5 - y_px) / 1073.0,0.003
+Fig. 5 panel A,y,0.00 (x-axis),,0,2064.5,performance = (2064.5 - y_px) / 1073.0,
+Fig. 5 panel B,y,1.00,,1.0,984.5,performance = (2057.0 - y_px) / 1073.0,0.000
+Fig. 5 panel B,y,0.80,,0.8,1201.5,performance = (2057.0 - y_px) / 1073.0,0.003
+Fig. 5 panel B,y,0.60,,0.6,1414.5,performance = (2057.0 - y_px) / 1073.0,0.001
+Fig. 5 panel B,y,0.40,,0.4,1629.5,performance = (2057.0 - y_px) / 1073.0,0.002
+Fig. 5 panel B,y,0.00 (x-axis),,0,2057.0,performance = (2057.0 - y_px) / 1073.0,
+Fig. 5 panel C,y,1.00,,1.0,2302.5,performance = (3371.0 - y_px) / 1069.0,0.000
+Fig. 5 panel C,y,0.80,,0.8,2515.5,performance = (3371.0 - y_px) / 1069.0,0.000
+Fig. 5 panel C,y,0.60,,0.6,2728.0,performance = (3371.0 - y_px) / 1069.0,0.001
+Fig. 5 panel C,y,0.00 (x-axis),,0,3371.0,performance = (3371.0 - y_px) / 1069.0,
+Fig. 5 panel D,y,1.00,,1.0,2300.5,performance = (3372.0 - y_px) / 1071.0,0.000
+Fig. 5 panel D,y,0.80,,0.8,2512.5,performance = (3372.0 - y_px) / 1071.0,0.003
+Fig. 5 panel D,y,0.60,,0.6,2728.5,performance = (3372.0 - y_px) / 1071.0,0.001
+Fig. 5 panel D,y,0.40,,0.4,2946.0,performance = (3372.0 - y_px) / 1071.0,0.002
+Fig. 5 panel D,y,0.00 (x-axis),,0,3372.0,performance = (3372.0 - y_px) / 1071.0,

@@ -1,0 +1,6 @@
+"check","expected","observed","tolerance","pass"
+"Mole-rat temporal integration: mean 100 ms threshold minus mean 1000 ms threshold (text p. 422: 1000 ms threshold averaging 8.5 dB lower)","8.5 dB","8.8 dB","+/-1 dB",TRUE
+"Chinchilla temporal integration (text p. 423: improved only 2 dB)","2 dB","1.8 dB","+/-1 dB",TRUE
+"Sensitivity gap at 1000 ms (text p. 423: chinchillas 35-40 dB more sensitive at all durations)","35-40 dB","34.97 dB","+/-1 dB on the stated range edges (the text's range is rounded; each mean carries ~0.5 dB reading precision)",TRUE
+"Sensitivity gap at 100 ms vs the same stated 35-40 dB range (documented soft discrepancy: the digitised gap is about 2 dB wider than the text's rounded range)","35-40 dB","41.9 dB","35-40 dB",FALSE
+"Row counts as printed: mole rats 4 durations x 4 animals; chinchillas 2 durations x 2 animals","4/4/4/4 and 2/2","2/2/4/4/4/4","structural",TRUE

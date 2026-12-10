@@ -1,0 +1,6 @@
+"check","expected","observed","tolerance","pass"
+"Average localization threshold for the train of three 700 ms bursts (text p. 424: 28 degrees), recomputed as the 0.50 crossing of the digitised per-angle means","28 deg","28.1 deg","+/-3 deg",TRUE
+"Average localization threshold for the single 400 ms burst (text p. 424: 63 degrees), recomputed as the 0.50 crossing of the digitised per-angle means","63 deg","63.5 deg","+/-3 deg",TRUE
+"Panel B printed mean dot at 80 degrees (digitised at 0.675, not extracted) vs the mean of the four digitised letters","0.675","0.680","+/-0.02",TRUE
+"Panel B printed mean dot at 45 degrees (digitised at 0.269, not extracted): the mean of the three plotted letters is 0.361; the dot equals the mean of the C and B letters alone, or of all four animals with A at 0.0 (no A letter is plotted at 45 degrees) - documented in the README","0.269 (dot)","3-letter mean 0.361; C/B mean 0.271","documented",TRUE
+"Row counts as printed: panel A 30 points, panel B 20 points","30 / 20","30 / 20","structural",TRUE

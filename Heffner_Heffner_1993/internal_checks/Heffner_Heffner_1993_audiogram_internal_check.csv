@@ -1,0 +1,8 @@
+"check","expected","observed","tolerance","pass"
+"Best sensitivity: mean of A/B/C/D at 4 kHz (text pp. 418, 422: average best sensitivity 35 dB at 4 kHz)","35 dB","36.0 dB","+/-2 dB",TRUE
+"Mean audiogram minimum at the stated best frequency (4 kHz)","4 kHz","4 kHz","structural",TRUE
+"Low-frequency limit at 60 dB (log-interpolation of the 63/125 Hz means), text: 65 Hz","65 Hz","66.3 Hz","+/-4 Hz",TRUE
+"High-frequency limit bracketed: mean at 11.2 kHz below 60 dB, mean at 16 kHz above 60 dB (stated limit 12.8 kHz)","bracket","11.2 kHz 58.0 dB; 16 kHz 88.5 dB","structural",TRUE
+"High-frequency limit by log-interpolation of the 11.2/16 kHz means vs the stated 12.8 kHz (documented discrepancy: the authors computed the limit from raw thresholds; the compiled dataset's second-hand value via Heffner & Heffner 1992 is 11.48 kHz, close to the interpolated 11.7 kHz)","12.8 kHz","11.71 kHz","+/-0.5 kHz",FALSE
+"Midrange means, 125 Hz-2 kHz (text p. 422: thresholds 'averaging around 40 dB' in the midrange)","each within 38-47 dB","0.125 kHz 45.4; 0.25 kHz 43.4; 0.5 kHz 44.0; 1 kHz 41.4; 2 kHz 39.4","38-47 dB",TRUE
+"Animals responded at both range extremes (text p. 422: 8 Hz to 16 kHz): 13 rows per animal including 8 Hz and 16 kHz","13 rows x 4 animals","13/13/13/13","structural",TRUE

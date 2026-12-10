@@ -1,0 +1,5 @@
+"check","expected","observed","tolerance","pass"
+"The animals could not localize the 0.1 s burst above chance regardless of intensity (Fig. 5 caption): every 0.1 s performance at or below its panel's digitised chance level (.01 level)","all 8 margins <= 0","margins -0.104, -0.21, -0.015, -0.062, -0.136, -0.011, -0.093, -0.008","+0.005",TRUE
+"The 1.0 s burst was localized well above chance at both intensities (caption/text): every 1.0 s performance at least 0.25 above its panel's chance level","all 8 margins >= 0.25","min margin 0.274","structural",TRUE
+"Hearing levels as labelled under the panels (A 18/28, B 19/30, C 19/25, D 23/30 dB)","18/28; 19/30; 19/25; 23/30","18/28; 19/30; 19/25; 23/30","structural",TRUE
+"Row counts as printed: 2 durations x 2 hearing levels x 4 animals","4/4/4/4","4/4/4/4","structural",TRUE

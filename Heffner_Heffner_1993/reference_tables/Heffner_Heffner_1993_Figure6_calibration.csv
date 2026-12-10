@@ -1,0 +1,21 @@
+panel,axis,tick_label_as_printed,value_deg,value_performance,source_px,fit,max_residual
+Fig. 6 (both panels),x,10 deg,10,,2999.5,angle_deg = -329.80 + 0.11325 * x_px,0.16 deg
+Fig. 6 (both panels),x,20 deg,20,,3089.5,angle_deg = -329.80 + 0.11325 * x_px,0.16 deg
+Fig. 6 (both panels),x,30 deg,30,,3177.5,angle_deg = -329.80 + 0.11325 * x_px,0.16 deg
+Fig. 6 (both panels),x,45 deg,45,,3310.5,angle_deg = -329.80 + 0.11325 * x_px,0.16 deg
+Fig. 6 (both panels),x,60 deg,60,,3442.5,angle_deg = -329.80 + 0.11325 * x_px,0.16 deg
+Fig. 6 (both panels),x,90 deg,90,,3706.5,angle_deg = -329.80 + 0.11325 * x_px,0.16 deg
+Fig. 6 (both panels),x,120 deg,120,,3970.5,angle_deg = -329.80 + 0.11325 * x_px,0.16 deg
+Fig. 6 (both panels),x,180 deg,180,,4502.5,angle_deg = -329.80 + 0.11325 * x_px,0.16 deg
+Fig. 6 panel A,y,1.0,,1.0,806.5,performance = (1676.5 - y_px) / 870.0,0.000
+Fig. 6 panel A,y,0.8,,0.8,981.5,performance = (1676.5 - y_px) / 870.0,0.001
+Fig. 6 panel A,y,0.6,,0.6,1157.5,performance = (1676.5 - y_px) / 870.0,0.003
+Fig. 6 panel A,y,0.4,,0.4,1330.5,performance = (1676.5 - y_px) / 870.0,0.002
+Fig. 6 panel A,y,0.2,,0.2,1504.5,performance = (1676.5 - y_px) / 870.0,0.002
+Fig. 6 panel A,y,0.0,,0.0,1676.5,performance = (1676.5 - y_px) / 870.0,0.000
+Fig. 6 panel B,y,1.0,,1.0,1952.5,performance = (2826.5 - y_px) / 874.0,0.000
+Fig. 6 panel B,y,0.8,,0.8,2128.5,performance = (2826.5 - y_px) / 874.0,0.001
+Fig. 6 panel B,y,0.6,,0.6,2302.0,performance = (2826.5 - y_px) / 874.0,0.000
+Fig. 6 panel B,y,0.4,,0.4,2474.5,performance = (2826.5 - y_px) / 874.0,0.003
+Fig. 6 panel B,y,0.2,,0.2,2650.5,performance = (2826.5 - y_px) / 874.0,0.001
+Fig. 6 panel B,y,0.0,,0.0,2826.5,performance = (2826.5 - y_px) / 874.0,0.000

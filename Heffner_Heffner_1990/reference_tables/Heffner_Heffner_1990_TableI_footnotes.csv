@@ -1,0 +1,4 @@
+marker,text,applies_to,note
+*,"Indicates that the mean for hoofed mammals is lower than the mean for terrestrial mammals (P < 0.05)","Mean (hoofed mammals) row, low-frequency limit (55*) and high-frequency limit (37.5*) cells","both asterisked means are indeed below the printed terrestrial means (55 < 180 Hz; 37.5 < 48 kHz); verified in the reader"
+(none),"The terrestrial-mammal values are based on audiograms of more than 40 species (text, p. 235).","Mean (terrestrial mammals) and Standard deviation (terrestrial mammals) rows","the standard-deviation row is printed in octaves for the three frequency columns (0.77, 0.2, 0.48) and in dB for the threshold column (7.6); carried as printed, with the unit held per cell in the analysis file"
+(none),"Limits are the frequencies at which the average audiogram reaches 60 dB; thresholds in dB re 20 uN/m2 (text, p. 235 and Methods, p. 232).","whole table",""

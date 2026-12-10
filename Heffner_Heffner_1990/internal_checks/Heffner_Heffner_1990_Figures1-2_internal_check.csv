@@ -1,0 +1,10 @@
+"check","expected","observed","tolerance","pass"
+"Pig best sensitivity (mean of A/B/C at 8 kHz), text p. 233 / abstract","9 dB","8.80 dB","+/-2 dB",TRUE
+"Goat best sensitivity (mean of A/B at 2 kHz), text p. 234 / abstract","-11 dB","-10.30 dB","+/-2 dB",TRUE
+"Pig low-frequency limit at 60 dB (log-interpolation of the 32/63 Hz means), text: 42 Hz","42 Hz","42.6 Hz","+/-3 Hz",TRUE
+"Goat low-frequency limit at 60 dB (log-interpolation of the 63/125 Hz means), text: 78 Hz","78 Hz","79.2 Hz","+/-3 Hz",TRUE
+"Pig high-frequency limit bracketed: mean at 32 kHz below 60 dB, responder mean at 45 kHz above 60 dB (stated limit 40.5 kHz)","bracket","32 kHz 24.2 dB; 45 kHz 69.2 dB","structural",TRUE
+"Goat high-frequency limit bracketed: mean at 32 kHz below 60 dB, mean at 45 kHz above 60 dB (stated limit 37 kHz)","bracket","32 kHz 41.1 dB; 45 kHz 79.6 dB","structural",TRUE
+"Pig C no response at 45 kHz (parenthesised); text p. 233: unable to hear 45 kHz at 84 dB","one no-response row; centre within one letter height (3.8 dB) of 84 dB","1 row(s); digitised centre 81.7 dB","+/-3.8 dB",TRUE
+"No pig heard 64 kHz at 74 dB (text p. 233): Fig. 1 plots no 64 kHz letters","0 rows at 64 kHz","0 rows","structural",TRUE
+"Per-animal minima at the stated best frequencies (8 kHz pigs; 2 kHz goats)","5 of 5 animals","5 of 5 animals","structural",TRUE

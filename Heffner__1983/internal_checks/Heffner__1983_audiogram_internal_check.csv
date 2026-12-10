@@ -1,0 +1,4 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"60-dB low limit of mean audiogram (Hz)","60-dB low-frequency limit of the mean audiogram (Hz)",66.7,67,-0.3,10,"pass","printed p. 313, Results: at 60 dB (SPL) the audiograms range from 67 Hz"
+"60-dB high limit, mean of the four dogs (kHz)","mean of the four individual 60-dB high-frequency crossings (kHz)",45.27,45,0.27,2,"pass","printed p. 313, Results: to 45 kHz"
+"Frequency of best sensitivity of mean audiogram (kHz)","frequency at which the mean audiogram reaches its minimum threshold (kHz)",8000,8000,0,1,"pass","printed p. 313: best sensitivity at about 8 kHz (observed and printed in Hz for this row)"

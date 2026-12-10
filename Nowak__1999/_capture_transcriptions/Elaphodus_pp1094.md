@@ -1,0 +1,15 @@
+# Elaphodus (Nowak 1999, vol. 2, printed p. 1094; photograph caption p. 1095)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. [p. N] markers are page boundaries as observed. Heading at the bottom of the left-hand column of p. 1094, immediately below Hydropotes; the text ends in the right-hand column of p. 1094, where Muntiacus begins (already captured). The account's photographs are on p. 1095.
+
+[p. 1094]
+ARTIODACTYLA; CERVIDAE; Genus ELAPHODUS Milne-Edwards, 1871
+Tufted Deer
+The single species, E. cephalophus, occurs across southern China from eastern Tibet to Zhejiang and Fujian provinces and in northern Burma (Corbet and Hill 1992; Ohtaishi and Gao 1990). This dainty deer is somewhat larger than Muntiacus, having a head and body length of 1,100–1,600 mm, a tail length of 70–150 mm, a shoulder height of 500–700 mm, and a weight of 17–50 kg. The body is covered with coarse, almost spinelike hairs that give it a shaggy appearance. The general color of the upper parts is deep chocolate brown, the underparts are white, and the head and neck are gray. In some cases a pale streak extends forward from the pedicel above the eye, and the tuft on the forehead is blackish brown. There are white markings on the back tips of the ears and on the underside of the tail.
+Elaphodus is similar to Muntiacus. Although the canines are comparable in size, the antlers of Elaphodus are much smaller, frequently completely hidden by the tuft on the forehead. Other distinguishing characteristics are that the bony pedicels, on which the antlers grow, are shorter than those of Muntiacus, do not form heavy ridges on the forehead, and converge at the tips.
+The tufted deer inhabits mountainous forests at elevations of 300–4,500 meters (Sheng and Lu 1982). It is said always to be found near water. When feeding, it carries its tail high; the tail flops with every bounce, displaying the white underside, much as does that of Odocoileus virginianus. The diet includes grasses and other vegetation.
+Elaphodus is usually solitary but occasionally travels in pairs. Both sexes 'bark' when suddenly alarmed and during the mating season. Mating occurs in late autumn and early winter, and births in late spring and early summer (Sheng and Lu 1982). Usually a single young is born after a gestation period of 210 days (Sheng and Ohtaishi 1993). The young is colored like the parents but has a row of spots along each side of the midline of the back. Females reportedly are sexually mature at 18 months (Hayssen, Van Tienhoven, and Van Tienhoven 1993). One specimen was still living after 12 years in captivity (Jones 1993).
+There are an estimated 500,000 tufted deer in China (Sheng and Ohtaishi 1993). The annual harvest is about 100,000 (Ohtaishi and Gao 1990).
+[p. 1095 — photograph caption]
+Tufted deer (Elaphodus cephalophus), photos from Zoological Society of San Diego.
+[Elaphodus text ends on p. 1094, right-hand column. Muntiacus begins immediately below.]

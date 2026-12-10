@@ -1,0 +1,67 @@
+record_id,row_type,point_id,series_as_printed,species_as_published,plot_symbol,frequency_khz_nominal,frequency_basis,frequency_khz_from_x,value_db_spl,digitisation_note,source_page,source_x_px,source_y_px
+r0001,data,P01,A,Domestic cat (Felis catus),letter glyph 'A',0.045,tested frequency at printed tick,0.044,76.5,,3,605,634
+r0002,data,P02,A,Domestic cat (Felis catus),letter glyph 'A',0.063,tested frequency at printed tick,0.063,50.0,,3,675,1009
+r0003,data,P03,A,Domestic cat (Felis catus),letter glyph 'A',0.125,tested frequency at printed tick,0.126,34.8,,3,816,1223
+r0004,data,P04,A,Domestic cat (Felis catus),letter glyph 'A',0.25,tested frequency at printed tick,0.253,14.7,,3,957,1508
+r0005,data,P05,A,Domestic cat (Felis catus),letter glyph 'A',0.5,tested frequency at printed tick,0.503,2.7,,3,1096,1678
+r0006,data,P06,A,Domestic cat (Felis catus),letter glyph 'A',1,tested frequency at printed tick,0.999,-5.9,,3,1235,1799
+r0007,data,P07,A,Domestic cat (Felis catus),letter glyph 'A',2,tested frequency at printed tick,2.005,-1.7,,3,1376,1740
+r0008,data,P08,A,Domestic cat (Felis catus),letter glyph 'A',4,tested frequency at printed tick,3.985,1.7,,3,1515,1692
+r0009,data,P09,A,Domestic cat (Felis catus),letter glyph 'A',8,tested frequency at printed tick,7.998,2.3,,3,1656,1683
+r0010,data,P10,A,Domestic cat (Felis catus),letter glyph 'A',16,tested frequency at printed tick,15.974,-2.1,,3,1796,1745
+r0011,data,P11,A,Domestic cat (Felis catus),letter glyph 'A',32,tested frequency at printed tick,32.223,4.5,,3,1938,1652
+r0012,data,P12,A,Domestic cat (Felis catus),letter glyph 'A',64,tested frequency at printed tick,64.359,25.2,,3,2078,1359
+r0013,data,P13,A,Domestic cat (Felis catus),letter glyph 'A',91,tested frequency at printed tick,89.617,76.3,Fig. 1 caption states cat A's 45 Hz threshold was 76 dB; the glyph centre reads 76.5 dB.,3,2145,636
+r0014,data,P14,B,Domestic cat (Felis catus),letter glyph 'B',0.045,tested frequency at printed tick,0.044,72.5,,3,604,690
+r0015,data,P15,B,Domestic cat (Felis catus),letter glyph 'B',0.063,tested frequency at printed tick,0.062,54.7,,3,674,942
+r0016,data,P16,B,Domestic cat (Felis catus),letter glyph 'B',0.125,tested frequency at printed tick,0.125,37.7,,3,815,1182
+r0017,data,P17,B,Domestic cat (Felis catus),letter glyph 'B',0.25,tested frequency at printed tick,0.25,28.5,,3,955,1312
+r0018,data,P18,B,Domestic cat (Felis catus),letter glyph 'B',0.5,tested frequency at printed tick,0.505,11.7,,3,1097,1550
+r0019,data,P19,B,Domestic cat (Felis catus),letter glyph 'B',1,tested frequency at printed tick,0.999,11.6,,3,1235,1552
+r0020,data,P20,B,Domestic cat (Felis catus),letter glyph 'B',2,tested frequency at printed tick,2.005,2.8,,3,1376,1676
+r0021,data,P21,B,Domestic cat (Felis catus),letter glyph 'B',4,tested frequency at printed tick,4.024,-0.7,,3,1517,1726
+r0022,data,P22,B,Domestic cat (Felis catus),letter glyph 'B',8,tested frequency at printed tick,7.998,-10.5,,3,1656,1864
+r0023,data,P23,B,Domestic cat (Felis catus),letter glyph 'B',16,tested frequency at printed tick,16.133,-4.3,,3,1798,1777
+r0024,data,P24,B,Domestic cat (Felis catus),letter glyph 'B',32,tested frequency at printed tick,32.223,0.0,,3,1938,1715
+r0025,data,P25,B,Domestic cat (Felis catus),letter glyph 'B',64,tested frequency at printed tick,63.412,35.3,"Fig. 1 caption gives cat B's two example-session thresholds at 64 kHz as 36 and 39 dB; the Fig. 2 glyph (final thresholds, sessions combined) reads 35.3 dB.",3,2075,1216
+r0026,data,P26,B,Domestic cat (Felis catus),letter glyph 'B',91,tested frequency at printed tick,90.956,81.4,,3,2148,564
+r0027,data,P27,mean,Domestic cat (Felis catus),filled dot on mean line,0.045,tested frequency at printed tick,0.044,74.3,,3,604,664
+r0028,data,P28,mean,Domestic cat (Felis catus),filled dot on mean line,0.063,tested frequency at printed tick,0.063,52.4,,3,676,975
+r0029,data,P29,mean,Domestic cat (Felis catus),line vertex (glyphs obscure the dot),0.125,tested frequency at printed tick,0.126,36.2,"No separable dot: the A and B glyphs are stacked on the line; value is the line vertex, within 0.1 dB of the glyph mean (37.7 + 34.8)/2 = 36.2 dB.",3,816,1203
+r0030,data,P30,mean,Domestic cat (Felis catus),filled dot on mean line,0.25,tested frequency at printed tick,0.257,22.0,,3,960,1405
+r0031,data,P31,mean,Domestic cat (Felis catus),filled dot on mean line,0.5,tested frequency at printed tick,0.503,7.2,The Neff & Hind 'N' glyph is plotted at the same position (the two audiograms cross here); one component serves both series.,3,1096,1614
+r0032,data,P32,mean,Domestic cat (Felis catus),filled dot on mean line,1,tested frequency at printed tick,0.999,3.3,,3,1235,1669
+r0033,data,P33,mean,Domestic cat (Felis catus),filled dot on mean line,2,tested frequency at printed tick,2.005,0.7,,3,1376,1705
+r0034,data,P34,mean,Domestic cat (Felis catus),line vertex (no dot printed),4,tested frequency at printed tick,4.004,0.4,"No dot printed: the A and B glyphs are stacked on the line (see build crops); value is the line vertex, within 0.1 dB of the glyph mean (1.7 - 0.7)/2 = 0.5 dB.",3,1516,1710
+r0035,data,P35,mean,Domestic cat (Felis catus),filled dot on mean line,8,tested frequency at printed tick,7.998,-4.0,,3,1656,1772
+r0036,data,P36,mean,Domestic cat (Felis catus),line vertex (no dot printed),16,tested frequency at printed tick,16.133,-3.3,"No dot printed: the A and B glyphs are stacked on the line; value is the line vertex, within 0.1 dB of the glyph mean (-2.1 - 4.3)/2 = -3.2 dB.",3,1798,1762
+r0037,data,P37,mean,Domestic cat (Felis catus),filled dot on mean line,32,tested frequency at printed tick,32.382,2.7,,3,1939,1678
+r0038,data,P38,mean,Domestic cat (Felis catus),filled dot on mean line,64,tested frequency at printed tick,64.041,30.2,,3,2077,1288
+r0039,data,P39,mean,Domestic cat (Felis catus),filled dot on mean line,91,tested frequency at printed tick,89.617,79.4,Dot merged with the steep line segment; centroid may be biased ~0.5 dB high. Glyph mean is 78.9 dB; the text states the average 91 kHz threshold was 80 dB.,3,2145,592
+r0040,data,P40,N,Domestic cat (Felis catus),letter glyph 'N',0.0625,"tested frequency (Neff & Hind), at the .063 tick column",0.063,47.5,Glyph merged with its connecting line; reading precision 2 dB.,3,675,1043
+r0041,data,P41,N,Domestic cat (Felis catus),letter glyph 'N',0.125,tested frequency at printed tick,0.126,31.9,,3,816,1264
+r0042,data,P42,N,Domestic cat (Felis catus),letter glyph 'N',0.25,tested frequency at printed tick,0.252,10.1,,3,956,1573
+r0043,data,P43,N,Domestic cat (Felis catus),letter glyph 'N',0.5,tested frequency at printed tick,0.503,7.2,Glyph merged with the present study's mean dot at the crossing of the two audiograms; same position serves both series.,3,1096,1614
+r0044,data,P44,N,Domestic cat (Felis catus),letter glyph 'N',1,tested frequency at printed tick,1.004,-3.4,Glyph merged with its connecting line; reading precision 2 dB.,3,1236,1764
+r0045,data,P45,N,Domestic cat (Felis catus),letter glyph 'N',2,tested frequency at printed tick,2.005,-9.4,,3,1376,1849
+r0046,data,P46,N,Domestic cat (Felis catus),letter glyph 'N',4,tested frequency at printed tick,4.004,-13.2,,3,1516,1902
+r0047,data,P47,N,Domestic cat (Felis catus),letter glyph 'N',8,tested frequency at printed tick,7.958,-17.3,Glyph merged with its connecting line just above the x-axis; reading precision 2 dB.,3,1655,1960
+r0048,data,P48,N,Domestic cat (Felis catus),letter glyph 'N',16,tested frequency at printed tick,16.213,-10.6,,3,1799,1866
+r0049,data,P49,N,Domestic cat (Felis catus),letter glyph 'N',25.9,digitised (no printed tick),25.926,-2.9,No printed tick: glyph centre reads 25.9 kHz through the axis calibration. Neff & Hind's nominal test frequency is not stated in this paper (likely their 25 kHz point).,3,1894,1757
+r0050,data,P50,N,Domestic cat (Felis catus),letter glyph 'N',34.9,digitised (no printed tick),34.874,-4.6,"No printed tick: glyph centre reads 34.9 kHz, ~0.1 octave right of the 32 kHz tick; possibly a typesetting offset or a non-octave test frequency in the original. Recorded as printed; flagged for the human RA.",3,1954,1781
+r0051,data,P51,N,Domestic cat (Felis catus),letter glyph 'N',48.1,digitised (no printed tick),48.083,14.5,No printed tick: glyph centre reads 48.1 kHz through the axis calibration. The glyph lies on the steep Neff & Hind segment between the 34.9 and 60 kHz glyphs and forms a distinct vertex there; Neff & Hind's nominal test frequency is not stated in this paper.,3,2019,1510
+r0052,data,P52,N,Domestic cat (Felis catus),letter glyph 'N',60,digitised (no printed tick),60.954,32.6,"Neff & Hind's highest test frequency (60 kHz, no printed tick; the present study's ticks are 64/91 kHz). Text: their average threshold at 60 kHz was 33 dB; the glyph reads 32.6 dB.",3,2067,1254
+r0053,data,P53,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.029,digitised (no printed tick),0.029,26.8,Dot centred on the y-axis edge; centroid approximate.,3,516,1337
+r0054,data,P54,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.031,digitised (no printed tick),0.031,23.9,,3,533,1377
+r0055,data,P55,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.036,digitised (no printed tick),0.036,22.9,,3,562,1391
+r0056,data,P56,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.04,digitised (no printed tick),0.04,22.1,,3,582,1403
+r0057,data,P57,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.044,digitised (no printed tick),0.044,18.8,,3,605,1449
+r0058,data,P58,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.049,digitised (no printed tick),0.049,18.9,,3,625,1448
+r0059,data,P59,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.055,digitised (no printed tick),0.055,18.0,,3,650,1461
+r0060,data,P60,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.063,digitised (no printed tick),0.063,16.9,,3,677,1476
+r0061,data,P61,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.071,digitised (no printed tick),0.071,18.0,,3,699,1461
+r0062,data,P62,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.08,digitised (no printed tick),0.08,14.7,,3,725,1508
+r0063,data,P63,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.091,digitised (no printed tick),0.091,14.0,,3,751,1517
+r0064,data,P64,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.102,digitised (no printed tick),0.102,12.9,,3,773,1533
+r0065,data,P65,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.114,digitised (no printed tick),0.114,12.6,,3,796,1538
+r0066,data,P66,noise,Domestic cat (Felis catus),"small dot (background noise, per caption)",0.127,digitised (no printed tick),0.127,10.9,,3,817,1562

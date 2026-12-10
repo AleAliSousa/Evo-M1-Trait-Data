@@ -1,0 +1,25 @@
+panel,axis,tick_label_as_printed,value_dB,value_log2_khz,source_px,fit,max_residual
+Fig. 2,y,80,80,,583.5,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,y,70,70,,725.5,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,y,60,60,,867.0,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,y,50,50,,1008.5,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,y,40,40,,1151.5,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,y,30,30,,1290.0,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,y,20,20,,1432.0,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,y,10,10,,1573.5,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,y,0,0,,1717.0,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,y,-10,-10,,1856.5,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,y,-20,-20,,1998.5,dB = -0.070696 * y_px + 121.285,0.12
+Fig. 2,x,0.045,,-4.474,608.5,log2(kHz) = 0.007129 * x_px - 8.8060,0.016 octaves
+Fig. 2,x,0.063,,-3.989,673.5,log2(kHz) = 0.007129 * x_px - 8.8060,0.016 octaves
+Fig. 2,x,0.125,,-3.0,816.0,log2(kHz) = 0.007129 * x_px - 8.8060,0.016 octaves
+Fig. 2,x,0.25,,-2.0,956.5,log2(kHz) = 0.007129 * x_px - 8.8060,0.016 octaves
+Fig. 2,x,1,,0.0,1233.5,log2(kHz) = 0.007129 * x_px - 8.8060,0.016 octaves
+Fig. 2,x,2,,1.0,1374.5,log2(kHz) = 0.007129 * x_px - 8.8060,0.016 octaves
+Fig. 2,x,4,,2.0,1515.5,log2(kHz) = 0.007129 * x_px - 8.8060,0.016 octaves
+Fig. 2,x,16,,4.0,1797.5,log2(kHz) = 0.007129 * x_px - 8.8060,0.016 octaves
+Fig. 2,x,32,,5.0,1936.0,log2(kHz) = 0.007129 * x_px - 8.8060,0.016 octaves
+Fig. 2,x,91,,6.508,2148.5,log2(kHz) = 0.007129 * x_px - 8.8060,0.016 octaves
+Fig. 2,x,0.5,,-1.0,1095.0,log2(kHz) = 0.007129 * x_px - 8.8060,tick not separately detected; position from the fit
+Fig. 2,x,8,,3.0,1656.0,log2(kHz) = 0.007129 * x_px - 8.8060,tick not separately detected; position from the fit
+Fig. 2,x,64,,6.0,2076.9,log2(kHz) = 0.007129 * x_px - 8.8060,tick not separately detected; position from the fit

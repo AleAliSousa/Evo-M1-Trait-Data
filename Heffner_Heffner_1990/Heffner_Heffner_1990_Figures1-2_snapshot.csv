@@ -1,0 +1,59 @@
+record_id,row_type,point_id,figure,series_as_printed,species_as_published,plot_symbol,frequency_khz_nominal,frequency_basis,frequency_khz_from_x,threshold_db_spl,response,match_score,digitisation_note,source_page,source_x_px,source_y_px
+1,point,P01,Fig. 1,A,pig,letter A,0.032,axis tick,0.032,76.5,threshold,0.86,series letters overlap at this frequency; template match score 0.86 (600-dpi render); tilt-corrected letter centre,4,2425,3701
+2,point,P02,Fig. 1,A,pig,letter A,0.063,axis tick,0.060,48.8,threshold,0.88,template match score 0.88 (600-dpi render); tilt-corrected letter centre,4,2536,3990
+3,point,P03,Fig. 1,A,pig,letter A,0.125,axis tick,0.120,33.4,threshold,0.84,series letters overlap at this frequency; template match score 0.84 (600-dpi render); tilt-corrected letter centre,4,2661,4151
+4,point,P04,Fig. 1,A,pig,letter A,0.25,axis tick,0.250,22.3,threshold,0.90,template match score 0.90 (600-dpi render); tilt-corrected letter centre,4,2792,4266
+5,point,P05,Fig. 1,A,pig,letter A,0.5,axis tick,0.469,20.2,threshold,0.84,series letters overlap at this frequency; template match score 0.84 (600-dpi render); tilt-corrected letter centre,4,2905,4287
+6,point,P06,Fig. 1,A,pig,letter A,1,axis tick,0.949,12.3,threshold,0.80,series letters overlap at this frequency; template match score 0.80 (600-dpi render); tilt-corrected letter centre,4,3031,4369
+7,point,P07,Fig. 1,A,pig,letter A,2,axis tick,1.763,17.9,threshold,0.78,series letters overlap at this frequency; template match score 0.78 (600-dpi render); tilt-corrected letter centre,4,3142,4309
+8,point,P08,Fig. 1,A,pig,letter A,4,axis tick,3.789,17.4,threshold,0.88,template match score 0.88 (600-dpi render); tilt-corrected letter centre,4,3279,4313
+9,point,P09,Fig. 1,A,pig,letter A,8,axis tick,7.161,10.8,threshold,0.89,template match score 0.89 (600-dpi render); tilt-corrected letter centre,4,3393,4381
+10,point,P10,Fig. 1,A,pig,letter A,16,axis tick,15.823,11.8,threshold,1.00,template match score 1.00 (600-dpi render); tilt-corrected letter centre,4,3535,4369
+11,point,P11,Fig. 1,A,pig,letter A,32,axis tick,28.124,22.7,threshold,0.95,template match score 0.95 (600-dpi render); tilt-corrected letter centre,4,3638,4254
+12,point,P12,Fig. 1,A,pig,letter A,45,minor axis tick; additional frequency stated in Methods (p. 232),45.206,65.9,threshold,0.95,template match score 0.95 (600-dpi render); tilt-corrected letter centre,4,3723,3800
+13,point,P13,Fig. 1,B,pig,letter B,0.032,axis tick,0.033,64.0,threshold,0.92,template match score 0.92 (600-dpi render); tilt-corrected letter centre,4,2428,3832
+14,point,P14,Fig. 1,B,pig,letter B,0.063,axis tick,0.063,37.9,threshold,0.94,template match score 0.94 (600-dpi render); tilt-corrected letter centre,4,2544,4105
+15,point,P15,Fig. 1,B,pig,letter B,0.125,axis tick,0.126,29.1,threshold,0.92,template match score 0.92 (600-dpi render); tilt-corrected letter centre,4,2670,4196
+16,point,P16,Fig. 1,B,pig,letter B,0.25,axis tick,0.250,12.7,threshold,1.00,template match score 1.00 (600-dpi render); tilt-corrected letter centre,4,2792,4367
+17,point,P17,Fig. 1,B,pig,letter B,0.5,axis tick,0.510,5.7,threshold,0.94,template match score 0.94 (600-dpi render); tilt-corrected letter centre,4,2920,4439
+18,point,P18,Fig. 1,B,pig,letter B,1,axis tick,1.103,12.9,threshold,0.93,template match score 0.93 (600-dpi render); tilt-corrected letter centre,4,3058,4362
+19,point,P19,Fig. 1,B,pig,letter B,2,axis tick,2.005,19.6,threshold,0.90,template match score 0.90 (600-dpi render); tilt-corrected letter centre,4,3165,4291
+20,point,P20,Fig. 1,B,pig,letter B,4,axis tick,4.051,5.7,threshold,0.93,template match score 0.93 (600-dpi render); tilt-corrected letter centre,4,3291,4436
+21,point,P21,Fig. 1,B,pig,letter B,8,axis tick,7.918,4.6,threshold,0.90,template match score 0.90 (600-dpi render); tilt-corrected letter centre,4,3411,4446
+22,point,P22,Fig. 1,B,pig,letter B,16,axis tick,16.001,6.6,threshold,0.91,template match score 0.91 (600-dpi render); tilt-corrected letter centre,4,3537,4424
+23,point,P23,Fig. 1,B,pig,letter B,32,axis tick,33.814,20.4,threshold,0.89,template match score 0.89 (600-dpi render); tilt-corrected letter centre,4,3671,4278
+24,point,P24,Fig. 1,B,pig,letter B,45,minor axis tick; additional frequency stated in Methods (p. 232),44.704,72.5,threshold,0.86,series letters overlap at this frequency; template match score 0.86 (600-dpi render); tilt-corrected letter centre,4,3721,3731
+25,point,P25,Fig. 1,C,pig,letter C,0.032,axis tick,0.032,73.0,threshold,0.88,template match score 0.88 (600-dpi render); tilt-corrected letter centre,4,2424,3737
+26,point,P26,Fig. 1,C,pig,letter C,0.063,axis tick,0.063,45.5,threshold,0.93,template match score 0.93 (600-dpi render); tilt-corrected letter centre,4,2546,4025
+27,point,P27,Fig. 1,C,pig,letter C,0.125,axis tick,0.131,35.8,threshold,0.90,template match score 0.90 (600-dpi render); tilt-corrected letter centre,4,2676,4125
+28,point,P28,Fig. 1,C,pig,letter C,0.25,axis tick,0.246,18.8,threshold,0.91,template match score 0.91 (600-dpi render); tilt-corrected letter centre,4,2789,4303
+29,point,P29,Fig. 1,C,pig,letter C,0.5,axis tick,0.552,20.7,threshold,0.92,template match score 0.92 (600-dpi render); tilt-corrected letter centre,4,2934,4281
+30,point,P30,Fig. 1,C,pig,letter C,1,axis tick,0.998,18.7,threshold,1.00,template match score 1.00 (600-dpi render); tilt-corrected letter centre,4,3040,4301
+31,point,P31,Fig. 1,C,pig,letter C,2,axis tick,2.410,18.5,threshold,0.93,template match score 0.93 (600-dpi render); tilt-corrected letter centre,4,3198,4302
+32,point,P32,Fig. 1,C,pig,letter C,4,axis tick,4.143,19.6,threshold,0.89,template match score 0.89 (600-dpi render); tilt-corrected letter centre,4,3295,4290
+33,point,P33,Fig. 1,C,pig,letter C,8,axis tick,8.514,11.0,threshold,0.91,template match score 0.91 (600-dpi render); tilt-corrected letter centre,4,3424,4379
+34,point,P34,Fig. 1,C,pig,letter C,16,axis tick,15.474,18.6,threshold,0.96,template match score 0.96 (600-dpi render); tilt-corrected letter centre,4,3531,4298
+35,point,P35,Fig. 1,C,pig,letter C,32,axis tick,30.410,29.5,threshold,0.92,template match score 0.92 (600-dpi render); tilt-corrected letter centre,4,3652,4182
+36,point,P36,Fig. 1,C,pig,letter C (parenthesised),45,minor axis tick; additional frequency stated in Methods (p. 232),43.473,81.7,no response,0.90,parenthesised in print: no response at the intensity shown; text (p. 233) states pig C was unable to hear 45 kHz at 84 dB; the digitised letter centre reads 81.7 dB (letter height ~3.8 dB); template match score 0.90; tilt-corrected letter centre,4,3716,3634
+37,point,G01,Fig. 2,A,goat,letter A,0.063,axis tick,0.054,65.4,threshold,0.92,template match score 0.92 (600-dpi render); tilt-corrected letter centre,5,578,541
+38,point,G02,Fig. 2,A,goat,letter A,0.125,axis tick,0.122,52.2,threshold,1.00,template match score 1.00 (600-dpi render); tilt-corrected letter centre,5,722,678
+39,point,G03,Fig. 2,A,goat,letter A,0.25,axis tick,0.246,25.4,threshold,0.91,template match score 0.91 (600-dpi render); tilt-corrected letter centre,5,847,957
+40,point,G04,Fig. 2,A,goat,letter A,0.5,axis tick,0.501,14.1,threshold,0.95,template match score 0.95 (600-dpi render); tilt-corrected letter centre,5,974,1074
+41,point,G05,Fig. 2,A,goat,letter A,1,axis tick,0.999,-0.5,threshold,0.93,template match score 0.93 (600-dpi render); tilt-corrected letter centre,5,1097,1225
+42,point,G06,Fig. 2,A,goat,letter A,2,axis tick,1.990,-6.6,threshold,0.93,template match score 0.93 (600-dpi render); tilt-corrected letter centre,5,1220,1288
+43,point,G07,Fig. 2,A,goat,letter A,4,axis tick,4.009,-4.9,threshold,0.92,template match score 0.92 (600-dpi render); tilt-corrected letter centre,5,1345,1269
+44,point,G08,Fig. 2,A,goat,letter A,8,axis tick,7.989,3.3,threshold,0.91,template match score 0.91 (600-dpi render); tilt-corrected letter centre,5,1468,1182
+45,point,G09,Fig. 2,A,goat,letter A,16,axis tick,14.966,7.1,threshold,0.77,series letters overlap at this frequency; template match score 0.77 (600-dpi render); tilt-corrected letter centre,5,1580,1141
+46,point,G10,Fig. 2,A,goat,letter A,32,axis tick,29.159,40.2,threshold,0.78,series letters overlap at this frequency; template match score 0.78 (600-dpi render); tilt-corrected letter centre,5,1699,794
+47,point,G11,Fig. 2,A,goat,letter A,45,minor axis tick; additional frequency stated in Methods (p. 232),43.168,83.3,threshold,0.96,template match score 0.96 (600-dpi render); tilt-corrected letter centre,5,1769,343
+48,point,G12,Fig. 2,B,goat,letter B,0.063,axis tick,0.066,65.8,threshold,0.95,template match score 0.95 (600-dpi render); tilt-corrected letter centre,5,611,537
+49,point,G13,Fig. 2,B,goat,letter B,0.125,axis tick,0.122,45.0,threshold,1.00,template match score 1.00 (600-dpi render); tilt-corrected letter centre,5,722,753
+50,point,G14,Fig. 2,B,goat,letter B,0.25,axis tick,0.246,21.6,threshold,0.95,template match score 0.95 (600-dpi render); tilt-corrected letter centre,5,847,996
+51,point,G15,Fig. 2,B,goat,letter B,0.5,axis tick,0.498,9.9,threshold,0.93,template match score 0.93 (600-dpi render); tilt-corrected letter centre,5,973,1117
+52,point,G16,Fig. 2,B,goat,letter B,1,axis tick,0.993,-4.4,threshold,0.92,template match score 0.92 (600-dpi render); tilt-corrected letter centre,5,1096,1266
+53,point,G17,Fig. 2,B,goat,letter B,2,axis tick,1.990,-14.0,threshold,0.93,template match score 0.93 (600-dpi render); tilt-corrected letter centre,5,1220,1365
+54,point,G18,Fig. 2,B,goat,letter B,4,axis tick,3.965,-11.1,threshold,0.91,template match score 0.91 (600-dpi render); tilt-corrected letter centre,5,1343,1333
+55,point,G19,Fig. 2,B,goat,letter B,8,axis tick,7.989,-1.0,threshold,0.90,template match score 0.90 (600-dpi render); tilt-corrected letter centre,5,1468,1227
+56,point,G20,Fig. 2,B,goat,letter B,16,axis tick,17.217,9.0,threshold,0.90,template match score 0.90 (600-dpi render); tilt-corrected letter centre,5,1605,1121
+57,point,G21,Fig. 2,B,goat,letter B,32,axis tick,33.733,42.0,threshold,0.93,template match score 0.93 (600-dpi render); tilt-corrected letter centre,5,1725,775
+58,point,G22,Fig. 2,B,goat,letter B,45,minor axis tick; additional frequency stated in Methods (p. 232),43.900,75.9,threshold,0.92,template match score 0.92 (600-dpi render); tilt-corrected letter centre,5,1772,420

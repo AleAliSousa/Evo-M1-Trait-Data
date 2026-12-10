@@ -1,0 +1,17 @@
+# Hapalomys (Nowak 1999, vol. 2, printed pp. 1498–1499)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the left-hand column of p. 1498, below the end of Pithecheir; the account ends in the left-hand column of p. 1499. Its photograph caption stands on p. 1499 and is placed here in position. Note the heading prints the separator as a colon ("MURIDAE:") and the authority inline ("Genus HAPALOMYS Blyth, 1859"), as shown; the compressed range "121–68 mm" is kept as printed, and the prose form "H. longicaudus" (distinct from "H. longicaudatus") is kept as printed.
+
+[p. 1498]
+RODENTIA; MURIDAE: Genus HAPALOMYS Blyth, 1859
+Asiatic Climbing Rats, or Marmoset Rats
+There are two species (Corbet and Hill 1992; Musser 1972b):
+H. longicaudatus, southeastern Burma, southern Thailand, Malay Peninsula; H. delacouri, northern Laos, central Viet Nam, Hainan.
+Head and body length is 121–68 mm and tail length is 140–203 mm. In some forms the tail is considerably longer than the head and body, but in others it is only slightly longer. The fur is thick and soft. The coloration above is buffy, dull reddish gray, or grayish brown; the sides are generally paler than the back; and the underparts, including all four legs to below the knee, are white. The limbs are usually buffy gray, and the hands and feet are buffy gray or brownish white. The tail is thinly haired and sometimes penciled terminally. The vibrissae are prominent and slightly longer than the head.
+The hind feet are specialized for arboreal life in that they have enlarged toe pads consisting of two flat plates with a groove between them. The toes are long and slender, the middle three being almost equal in length; the large toe is wide, without a claw, and opposable. There are four fingers; the second, third, and fourth have a small claw nearly embedded in the pad, and the first finger is said to be little more than a slight projection on the inner side of the hand and to have no trace of a nail. The general body form of Hapalomys is ratlike. Females have eight mammae.
+The incisor teeth are broadened and powerful. Hapalomys is the only murid genus with three rows of approximately equally developed cusps on the lower cheekteeth, a character that some authorities consider to be very primitive.
+These mice are arboreal and inhabit tropical forests. According to Medway (1964, 1978), H. longicaudus is a skillful climber and appears to be associated strictly with bamboo. By day it retires to a nest in the internodal cavities of dead or living bamboo stems. It gains access to the internodes by gnawing a circular hole about 35 mm in diameter in the outer wall. All nests examined have been lined exclusively with bamboo leaves. The natural diet appears to consist of the shoots, flowers, and fruit of bamboo.
+[p. 1499 — photograph caption]
+Asiatic climbing rat (Hapalomys longicaudatus), photos by Jane Burton. Inset: skull, photo by P. F. Wright of specimen in U.S. National Museum of Natural History.
+Muul (1989) indicated that the survival of H. longicaudus is threatened by human destruction of stands of bamboo. Wang, Zheng, and Kobayashi (1989) designated H. delacouri as endangered, also because of habitat loss. The IUCN now designates both species as near threatened.
+[Hapalomys ends in the left-hand column of p. 1499. Apodemus follows.]

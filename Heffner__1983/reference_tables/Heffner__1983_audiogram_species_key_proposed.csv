@@ -1,0 +1,2 @@
+species_as_published,strain,proposed_species_sci,match_level,note
+Dog,Chihuahua; Dachshund; Poodle; St. Bernard,Canis lupus familiaris,exact,"Domestic dogs; breed carried per row in strain_or_breed, dog letter (A, B, C, E) in animal_id. The paper prints no Latin name. Canis lupus familiaris follows Heffner__1998_Table1, whose Dog row resolves to Canis lupus familiaris; Heffner_Heffner_1985_Figure6 and the Koay_etal_1998 items use Canis familiaris for the same animal - one of the two names should be chosen when the key is merged."

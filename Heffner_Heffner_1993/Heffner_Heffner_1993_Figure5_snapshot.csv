@@ -1,0 +1,17 @@
+record_id,row_type,point_id,series_as_printed,panel,species_as_published,plot_symbol,duration_s,hearing_level_db,hearing_level_basis,performance,reading_precision,digitisation_note,source_page,source_x_px,source_y_px
+1,point,P01,A,Mole Rat A,naked mole rat,filled dot,1.0,18,axis label (printed under the panel),0.737,0.02,filled dot; component centroid (dot merged with the connecting line),424,954.8,1273.5
+2,point,P02,A,Mole Rat A,naked mole rat,filled dot,1.0,28,axis label (printed under the panel),0.761,0.02,filled dot; component centroid (dot merged with the connecting line),424,1280.2,1247.7
+3,point,P03,A,Mole Rat A,naked mole rat,open dot,0.1,18,axis label (printed under the panel),0.302,0.02,open dot; ring centre from the panel grid crop,424,955,1740
+4,point,P04,A,Mole Rat A,naked mole rat,open dot,0.1,28,axis label (printed under the panel),0.196,0.02,open dot; ring centre (component centroid agrees),424,1280,1854
+5,point,P05,B,Mole Rat B,naked mole rat,filled dot,1.0,19,axis label (printed under the panel),0.673,0.02,filled dot; component centroid (dot merged with the connecting line),424,1952.6,1335.1
+6,point,P06,B,Mole Rat B,naked mole rat,filled dot,1.0,30,axis label (printed under the panel),0.775,0.02,filled dot; component centroid (dot merged with the connecting line),424,2280.7,1225.4
+7,point,P07,B,Mole Rat B,naked mole rat,open dot,0.1,19,axis label (printed under the panel),0.384,0.03,open dot overlapping the chance dashes; ring centre from the panel grid crop,424,1951,1645
+8,point,P08,B,Mole Rat B,naked mole rat,open dot,0.1,30,axis label (printed under the panel),0.337,0.02,open dot; ring centre (component centroid agrees),424,2287,1695
+9,point,P09,C,Mole Rat C,naked mole rat,filled dot,1.0,19,axis label (printed under the panel),0.692,0.02,filled dot; component centroid (dot merged with the connecting line),424,963.6,2630.8
+10,point,P10,C,Mole Rat C,naked mole rat,filled dot,1.0,25,axis label (printed under the panel),0.790,0.02,filled dot merged with the connecting line; centre from the panel grid crop,424,1287,2526
+11,point,P11,C,Mole Rat C,naked mole rat,open dot,0.1,19,axis label (printed under the panel),0.280,0.02,open dot; ring centre (component centroid agrees),424,967,3072
+12,point,P12,C,Mole Rat C,naked mole rat,open dot,0.1,25,axis label (printed under the panel),0.405,0.03,open dot on the chance line; ring centre from the panel grid crop,424,1297,2938
+13,point,P13,D,Mole Rat D,naked mole rat,filled dot,1.0,23,axis label (printed under the panel),0.802,0.02,filled dot; component centroid (dot merged with the connecting line),424,1964.2,2513.3
+14,point,P14,D,Mole Rat D,naked mole rat,filled dot,1.0,30,axis label (printed under the panel),0.880,0.02,filled dot merged with the connecting line; centre from the panel grid crop,424,2285,2430
+15,point,P15,D,Mole Rat D,naked mole rat,open dot,0.1,23,axis label (printed under the panel),0.315,0.02,open dot; ring centre (component centroid agrees),424,1965,3035
+16,point,P16,D,Mole Rat D,naked mole rat,open dot,0.1,30,axis label (printed under the panel),0.400,0.03,open dot on the chance line; ring centre from the panel grid crop,424,2285,2944

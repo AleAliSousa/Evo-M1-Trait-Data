@@ -1,0 +1,21 @@
+record_id,row_type,point_id,series_as_printed,species_as_published,plot_symbol,duration_ms,duration_basis,value_db_spl,reading_precision_db,digitisation_note,source_page,source_x_px,source_y_px
+1,point,P01,A,mole rat,letter A,100,axis column (printed duration label),63.3,1,isolated letter; component centroid,423,1081,830
+2,point,P02,B,mole rat,letter B,100,axis column (printed duration label),62.1,1,isolated letter; component centroid,423,1125,861
+3,point,P03,C,mole rat,letter C,100,axis column (printed duration label),61.8,1,isolated letter; component centroid,423,1174,867
+4,point,P04,D,mole rat,letter D,100,axis column (printed duration label),58.1,1,isolated letter; component centroid,423,1128.8,961.1
+5,point,P05,A,mole rat,letter A,400,axis column (printed duration label),59.1,1,isolated letter; component centroid,423,1417.1,935.9
+6,point,P06,B,mole rat,letter B,400,axis column (printed duration label),55.0,2,letters B/D vertically merged; centres split on the column grid crop,423,1428,1038
+7,point,P07,C,mole rat,letter C,400,axis column (printed duration label),59.7,1,isolated letter; component centroid,423,1447.6,921.4
+8,point,P08,D,mole rat,letter D,400,axis column (printed duration label),53.4,2,letters B/D vertically merged; centres split on the column grid crop,423,1429,1079
+9,point,P09,A,mole rat,letter A,600,axis column (printed duration label),58.0,2,letters A/C overlap; centres split on the column grid crop,423,1622,962
+10,point,P10,B,mole rat,letter B,600,axis column (printed duration label),50.4,1,isolated letter; component centroid,423,1632.9,1152.7
+11,point,P11,C,mole rat,letter C,600,axis column (printed duration label),58.8,2,letters A/C overlap; centres split on the column grid crop,423,1666,944
+12,point,P12,D,mole rat,letter D,600,axis column (printed duration label),54.3,1,isolated letter; component centroid,423,1633.4,1055.1
+13,point,P13,A,mole rat,letter A,1000,axis column (printed duration label),52.8,1,isolated letter; component centroid,423,2039.5,1093
+14,point,P14,B,mole rat,letter B,1000,axis column (printed duration label),50.5,1,isolated letter; component centroid,423,2018.8,1149.7
+15,point,P15,C,mole rat,letter C,1000,axis column (printed duration label),55.9,1,isolated letter; component centroid,423,2034.5,1016
+16,point,P16,D,mole rat,letter D,1000,axis column (printed duration label),50.9,1,isolated letter; component centroid,423,2060.9,1140.5
+17,point,P17,A,chinchilla,letter A,100,axis column (printed duration label),20.9,1,isolated letter; component centroid,423,1129.3,1891.6
+18,point,P18,B,chinchilla,letter B,100,axis column (printed duration label),17.9,1,isolated letter; component centroid,423,1126.8,1968.3
+19,point,P19,A,chinchilla,letter A,1000,axis column (printed duration label),19.1,1,isolated letter; component centroid,423,2043.2,1938.3
+20,point,P20,B,chinchilla,letter B,1000,axis column (printed duration label),16.0,1,isolated letter; component centroid,423,2041.9,2016.5

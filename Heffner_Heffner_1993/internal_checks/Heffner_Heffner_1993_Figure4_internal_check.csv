@@ -1,0 +1,5 @@
+"check","expected","observed","tolerance","pass"
+"All animals localize bursts of 700 ms or longer above 0.80 (text p. 423)","all 12 values > 0.80","min 0.824","structural",TRUE
+"Animals A and C unable to localize bursts shorter than 300 ms: 100/200 ms performances below the digitised chance line (0.352)","all 4 below 0.352","0.023, 0.169, 0.196, 0.276","structural",TRUE
+"Animals B and D localize the 100 ms burst above chance (Fig. 4 caption; D only marginally, 0.375 vs 0.352, within reading precision of the line)","both above 0.352","0.529, 0.375","structural",TRUE
+"Row counts as printed: 9 durations x 4 animals","9/9/9/9","9/9/9/9","structural",TRUE

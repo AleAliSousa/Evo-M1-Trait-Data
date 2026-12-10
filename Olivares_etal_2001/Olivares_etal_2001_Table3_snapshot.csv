@@ -1,0 +1,7 @@
+"TABLE 3. Antidromic average interhemispheric delays between areas 17/18 in both hemispheres [Innocenti et al., 1995], estimated interhemispheric distances (measured as straight distance between both hemispheres) and conduction velocities for the mouse, rabbit, cat and monkey (printed p. 104). Values as printed: one row per species (common names as printed). The whole table is Innocenti et al.'s [1995] data as summarised here; nothing in it was measured for the present study. The last column's printed unit is '(ms)', a misprint for m/s: the values are the printed distance divided by the printed delay (10/8.3 = 1.2; 14.4/17 = 0.85; 30/2.5 = 12; 48/7 = 6.86), verified by recomputation in the reader. Following the derived-column precedent, the velocity column is retained here in the snapshot and verified by that recomputation, not built as data rows.",,,
+Species,Estimated IH distance (mm),Delay (range) (ms),Estimated velocity (ms)
+Mouse,10,8.3,1.2
+Rabbit,14.4,17 (2.4–39.8),0.85
+Cat,30,2.5 (1.2–6.8),12
+Monkey,48,7 (2.6–18),6.86
+"The delay column prints the mean delay with the range in parentheses (the mouse row prints no range). The caption attributes all three quantities to Innocenti et al. [1995]; the distances are described in the caption as estimated, measured as the straight distance between both hemispheres. The 'monkey' of Innocenti et al. [1995] is the macaque (their areas 17/18 antidromic study); the species key proposes Macaca mulatta with the basis stated there.",,,

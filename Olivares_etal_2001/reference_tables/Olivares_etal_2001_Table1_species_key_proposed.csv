@@ -1,0 +1,7 @@
+species_as_published,strain,proposed_species_sci,match_level,note
+Rattus,Sprague-Dawley strain,Rattus norvegicus,high,"Table 1 prints genus names only; species and strain are named in Materials and Methods (printed p. 99): 'rats (Rattus norvegicus, Sprague-Dawley strain)'."
+Oryctolagus,New Zealand strain,Oryctolagus cuniculus,high,"Materials and Methods (printed p. 99) prints 'rabbits (Oryctolagus cuniculi [sic], New Zealand strain)'; 'cuniculi' is a misprint for cuniculus and the accepted spelling is proposed."
+Felis,,Felis catus,high,"Materials and Methods (printed p. 99): 'cats (Felis catus)'."
+Canis,mid-size hybrids (20-30 kg),Canis familiaris,high,"Materials and Methods (printed p. 99): 'dogs (Canis familiaris)'; the dogs were 'mid-size hybrids weighing between 20 and 30 kg'."
+Equus,,Equus caballus,high,"Materials and Methods (printed p. 99): 'horses (Equus caballus)'."
+Bos,,Bos taurus,high,"Materials and Methods (printed p. 99): 'cows (Bos taurus)'."

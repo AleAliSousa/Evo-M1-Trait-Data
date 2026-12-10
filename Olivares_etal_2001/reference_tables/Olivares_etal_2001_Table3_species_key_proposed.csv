@@ -1,0 +1,5 @@
+species_as_published,strain,proposed_species_sci,match_level,note
+Mouse,,Mus musculus,high,"Laboratory mouse in Innocenti et al. (1995)."
+Rabbit,,Oryctolagus cuniculus,high,"Laboratory rabbit in Innocenti et al. (1995)."
+Cat,,Felis catus,high,"Domestic cat in Innocenti et al. (1995)."
+Monkey,,Macaca mulatta,moderate,"Table 3 names only 'monkey'. Innocenti et al.'s (1995) areas 17/18 antidromic work (the source of this table, per its caption) was macaque work; Macaca mulatta is proposed on that basis and flagged for RA review."

@@ -1,0 +1,14 @@
+# Zygogeomys (Nowak 1999, vol. 2, printed pp. 1315–1316)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. [p. N] markers are page boundaries as observed. Heading in the right-hand column of p. 1315, immediately after Orthogeomys; the account ends in the left-hand column of p. 1316, where Pappogeomys follows. Kept as printed: "Michoactn".
+
+[p. 1315]
+RODENTIA; GEOMYIDAE; Genus ZYGOGEOMYS Merriam, 1895
+Tuza
+The single species, Z. trichopus, is known only from four disjunct areas in the Sierra Madre of Michoactn, Mexico: Cerro Patamban, Cerro Tancitaro, Nahuatzen, and Patzcuaro (Hafner and Barkley 1984).
+Head and body length is 200–250 mm and tail length is 90–120 mm. Coloration of the upper parts varies from dark gray to seal brown and in some cases is finely suffused with rust. The underparts are dark plumbeous washed with fulvous. The upper surface of the hind feet ranges from slate gray to white. An irregular white patch appears on the throat. The tail is entirely naked, the upper surface of the feet is densely haired, and there is a conspicuous naked patch at the end of the nose. The upper incisors each have two grooves.
+Zygogeomys is restricted to areas of deep, friable soil in pine-spruce-alder forests at elevations higher than about 2,200 meters. It produces relatively tall, volcano-shaped mounds that lack a terminal opening or plug. Unlike other geomyids, it evidently does not emerge through the apex of its mounds to forage on the surface and may be entirely subterranean. The central portion of its burrow system, and probably the nest chamber, is located more than two meters below the surface. A pregnant female with a single embryo was captured in December (Hafner and Barkley 1984; Hafner and Hafner 1982).
+Long ago, E. W. Nelson found Zygogeomys to be plentiful and generally distributed over wooded mountain slopes, except in dense timber, and most numerous about the borders of small, grassy parks. In cultivated areas this rodent was said to sometimes damage corn, wheat, and potatoes. The situation now has changed (Hafner and Barkley 1984). Agricultural encroachment, along with elimination of forest buffer on mountain slopes, is resulting in an upward expansion of gophers of the genus Cratogeomys, with which Zygogeomys seems unable to compete. These factors already have resulted in disappearance of Zygogeomys from Nahuatzen, and forests now have been partly eliminated at Cerro Tancitaro and Patzcuaro. This genus may be in imminent danger of extinction. It is now classified as endangered by the IUCN.
+[p. 1316 — photograph caption]
+Tuza (Zygogeomys trichopus), photo by Mark S. Hafner.
+[Zygogeomys ends in the left-hand column of p. 1316. Pappogeomys follows.]

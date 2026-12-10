@@ -1,0 +1,13 @@
+# Spermophilopsis (Nowak 1999, vol. 2, printed pp. 1263–1264)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. [p. N] markers are page boundaries as observed. Heading in the right-hand column of p. 1263, immediately after Xerus; the account ends in the right-hand column of p. 1264, where Sciurus follows.
+
+[p. 1263]
+RODENTIA; SCIURIDAE; Genus SPERMOPHILOPSIS Blasius, 1884
+Long-clawed Ground Squirrel
+The single species, S. leptodactylus, is found in Central Asia from the southeastern shore of the Caspian Sea to Lake Balkhash and in northern Afghanistan and Iran (Corbet 1978; Lay 1967).
+[p. 1264]
+Head and body length is about 200–280 mm and tail length is 70–90 mm. The color of the upper parts is sand yellow to grayish yellow, and the underparts are white. The end half of the tail is black below and light above, with a black fringe. There are two molts each year. The pelage is rough and bristly in the summer and long and silky in the winter. This animal is unique among the ground squirrels in that it has several pairs of vibrissae on the underside of the body. These vibrissae may serve the animal when it is climbing in shrubs. The feet are very thickly furred in all seasons. Another unusual feature is the very long, thick, and powerful claws, more than 10 mm in length. No other genus in the Sciuridae except Hyosciurus possesses such well-developed claws. This ground squirrel inhabits sandy deserts. It lives in small family groups in burrows that are usually located in brushy areas. It ventures as far as 1,000 meters from the burrow when food is scarce. It is diurnal, and the extent of its activity depends upon the season: in summer it remains in its burrow during the hot middle part of the day; in winter it may be out at any time of day, though it is not often seen aboveground during very cold weather. There is no hibernation (Krapp in Grzimek 1990). The diet consists of fruits, seeds, bulbs, green vegetation, and insects. Mating occurs in February and March, and three to six young are born about April or May. This ground squirrel does not live near cultivated areas, so it is not considered a menace to farmers. In places where sand-consolidating plantings have been made, however, it digs out planted seed and destroys the plants eating the underground stems. The skin of this squirrel is marketed in substantial quantity in the fur trade.
+[p. 1264 — photograph caption]
+Long-clawed ground squirrel (Spermophilopsis leptodactylus), photo by F. Petter.
+[Spermophilopsis ends in the right-hand column of p. 1264. Sciurus follows.]

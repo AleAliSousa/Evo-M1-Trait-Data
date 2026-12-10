@@ -1,0 +1,15 @@
+# Trogopterus (Nowak 1999, vol. 2, printed pp. 1303–1304)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. [p. N] markers are page boundaries as observed. Heading in the right-hand column of p. 1303, immediately after Aeretes; the prose ends on p. 1303 and the photographs and caption are at the top of p. 1304, where Belomys follows. Compressed range kept as printed: tail "267–80 mm". The heading's authority is printed on its own line, as shown.
+
+[p. 1303]
+RODENTIA; SCIURIDAE; Genus TROGOPTERUS
+Heude, 1898
+Complex-toothed Flying Squirrel
+The single species, T. xanthipes, inhabits montane forests of China from northeastern Hubei to Yunnan and adjacent parts of southeastern Tibet (Corbet 1978). Belomys (see account thereof) was included in Trogopterus by Corbet and Hill (1992).
+Head and body length is 267–305 mm and tail length is 267–80 mm. The fur is full, dense, and moderately soft; it is not as fine and silky as that of most other genera of small flying squirrels. The basal part of the fur of the back is lead-colored, the terminal part is chestnut, and a few individual hairs are all black. The muzzle and eye rings are reddish, the tail is gray washed with rufous, and the underparts and throat are white. This genus exhibits no striking external peculiarities, but long tufts of black hair at the base of each ear are distinctive. The tail is slightly flattened on the underside.
+In a study of both captive and wild animals in Shanxi Province, Wang Fulin (1985) found Trogopterus to live in nests in grottoes or crevices, most of which were situated 30 meters high, in the middle of cliffs, at elevations of 1,360–1,470 meters (earlier reports indicate that the genus ranges up to 2,750 meters). The nests were round and 30–50 cm in diameter. Individuals rested in the nests by day and left at dusk or night to forage. The diet consisted of a variety of leaves, twigs, fruits, nuts, and acorns. Usually one squirrel occupied a nest, and newly collected animals did not at first get along well with those raised in captivity. However, there were no fights between individuals captured at the same cliff. The mating season was late December–January, births usually occurred in March and early April, and gestation lasted 74–89 days. Litter size was usually one or two young but occasionally three or four. The newborn opened their eyes after about 20–30 days and were weaned at 90–120 days. Both males and females attained sexual maturity at precisely 22 months. Captive individuals have lived 10–12 years.
+Mainly because of destruction of its forest habitat, Wang, Zheng, and Kobayashi (1989) considered Trogopterus to be endangered. The IUCN now also designates it as endangered, noting that it apparently has declined by at least 50 percent over the past decade because of habitat loss and excessive hunting.
+[p. 1304 — photograph caption]
+Complex-toothed flying squirrel (Trogopterus xanthipes), photos by Wang Sung.
+[Trogopterus ends at the top of p. 1304. Belomys follows.]

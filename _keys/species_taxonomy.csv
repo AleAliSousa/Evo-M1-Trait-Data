@@ -1111,7 +1111,7 @@ Budgerigar,Psittaciformes,Psittacidae,Published taxonomy (exact label): 10.1093%
 Budorcas taxicolor,Artiodactyla,Bovidae,Species reference: NCBI verified 2026-10-23; Zhu identity reconciliation,Budorcas
 Bufo americanus,Anura,Bufonidae,Family-to-order lookup (Bufonidae; species reference / published taxonomy),Bufo
 Bufo marinus,Anura,Bufonidae,Family-to-order lookup (Bufonidae; species reference / published taxonomy),Bufo
-Bufo sp,Anura,Bufonidae,Family-to-order lookup (Bufonidae; species reference / published taxonomy),Bufo
+Bufo sp.,Anura,Bufonidae,Family-to-order lookup (Bufonidae; species reference / published taxonomy),Bufo
 Bufo terrestris,Anura,Bufonidae,Family-to-order lookup (Bufonidae; species reference / published taxonomy),Bufo
 Bulbus olfactorius,,,Not recorded,
 Bullimus bagobus,Rodentia,Muridae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Bullimus
@@ -8070,7 +8070,7 @@ Pipistrellus rueppelli,Chiroptera,Vespertilionidae,Family-to-order lookup (Vespe
 Pipistrellus rueppellii,Chiroptera,Vespertilionidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Pipistrellus
 Pipistrellus rusticus,Chiroptera,Vespertilionidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Pipistrellus
 Pipistrellus savii,Chiroptera,Vespertilionidae,Family-to-order lookup (Vespertilionidae; species reference / published taxonomy),Pipistrellus
-Pipistrellus sp,Chiroptera,Vespertilionidae,Family-to-order lookup (Vespertilionidae; species reference / published taxonomy),Pipistrellus
+Pipistrellus sp.,Chiroptera,Vespertilionidae,Family-to-order lookup (Vespertilionidae; species reference / published taxonomy),Pipistrellus
 Pipistrellus stenopterus,Chiroptera,Vespertilionidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Pipistrellus
 Pipistrellus sturdeei,Chiroptera,Vespertilionidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Pipistrellus
 Pipistrellus subflavus,Chiroptera,Vespertilionidae,Published taxonomy (exact label): 10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv,Pipistrellus

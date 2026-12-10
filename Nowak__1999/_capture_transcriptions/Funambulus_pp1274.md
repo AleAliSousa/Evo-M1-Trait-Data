@@ -1,0 +1,21 @@
+# Funambulus (Nowak 1999, vol. 2, printed p. 1274)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. [p. N] markers are page boundaries as observed. Heading in the left-hand column of p. 1274, immediately after Tamiasciurus; the account ends in the right-hand column of p. 1274, where Ratufa follows. Compressed range kept as printed (verified at maximum zoom, NOT completed): head and body "115–78 mm".
+
+[p. 1274]
+RODENTIA; SCIURIDAE; Genus FUNAMBULUS Lesson, 1835
+Asiatic Striped Palm Squirrels
+There are two subgenera and five species (Corbet and Hill 1992; Moore and Tate 1965):
+subgenus Funambulus Lesson, 1835
+F. palmarum, central and southern India, Sri Lanka;
+F. tristriatus, southwestern India;
+F. layardi, extreme southern India, Sri Lanka;
+F. sublineatus, extreme southern India, southern Sri Lanka;
+subgenus Prasadsciurus Moore and Tate, 1965
+F. pennantii, extreme southeastern Iran, Pakistan, India, Nepal.
+Head and body length is 115–78 mm and tail length is about the same. The fur is soft and fairly dense. The upper parts range from a light grayish brown to almost black. The head is grayish or reddish brown; some forms have a distinctly reddish head from December to May. There are usually three stripes on the back, but some species have an additional short, faint stripe on the sides below the other stripes. In F. layardi the middorsal stripe is much brighter than the outer pale stripes, and in F. sublineatus the median stripes are darker than the outer stripes. The stripes in the other three species are all light in color. The underparts of F. layardi are deep red, and in all other species they are whitish to rich buffy or light brown. These attractive little squirrels bear a superficial resemblance to the chipmunks of the genera Eutamias and Tamias.
+The habitats of the five species differ greatly. Some prefer the open palm and scrub growth of the low altitudes; others frequent dense jungle and tall trees. The latter are rather rare; they stay in the treetops or forage on the ground, but little is known of their habits. Individuals found in open country show little fear of people and may live around settlements if they are not molested. Given a little encouragement, they become quite tame. These squirrels are diurnal. They forage actively on the ground and in trees for seeds, nuts, plant stems, young bark, buds, leaves, flowers, insects, and grubs. Sometimes they eat cocoa pods, as well as the buds and seeds of silk cotton trees (Ceiba), which produce kapok; and sometimes they damage twigs used in lac production. They are fond of the nectar of the silky oak (Grevillea robusta), and in obtaining it they become well powdered with the pollen, thus serving as important agents in pollination.
+For F. pennantii in the Rajasthan area of India, Prakash (1975) reported average home ranges of 0.21 ha. for males and 0.15 ha. for females. This species is gregarious; as many as 10 individuals have been seen in a single tree. Its shrill, birdlike call is constantly repeated (Mitchell 1979). Usually several males fight over one female. The victor mates and then departs within a day. Most females build a globular nest of plant fibers in a tree, within which they bear and raise their young. The gestation period is about 40–45 days, and lactation lasts about two months. Apparently, F. pennantii is capable of reproduction for most or all of the year, but there are two or three annual breeding peaks; at Jodhpur, in the Rajasthan area of India, these peaks occur during March–April and July–September (Chaudhry and Beg 1977; Prakash 1971, 1975). A female may bear young as many as three times a year. Litter size is one to five, usually about three. F. tristriatus also breeds throughout the year, though there is a peak during December–April and few pregnancies occur during the heavy rains of June–August (Bhat and Mathew 1984). Sexual maturity is attained at around 6–11 months (Hayssen, Van Tienhoven, and Van Tienhoven 1993).
+[p. 1274 — photograph caption]
+Asiatic striped palm squirrel (Funambulus tristriatus), photo by P. J. Deoras.
+[Funambulus ends in the right-hand column of p. 1274. Ratufa follows.]

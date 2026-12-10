@@ -1,6 +1,6 @@
 ## Brodmann K (1913) Verhandlungen der Gesellschaft Deutscher Naturforscher
-## und Ärzte 85(1):200-240; held source Table 1 on p.206.
-## Table 1 — total cortical surface, sulcal cortex, brain weight across mammals (Gesamtrindenfläche)
+## und Ärzte 85(1):200-240; held source Tabelle 1 on p.206.
+## Tabelle 1 — total cortical surface, sulcal cortex, brain weight across mammals (Gesamtrindenfläche)
 ## Build: frozen snapshot -> analysis CSV (+ public TSV).  See __HOWTO_build_a_dataset_file.md
 ##
 ## Scanned 1913 Fraktur: OCR is unreliable, so the snapshot was TRANSCRIBED from a rendered image of
@@ -19,7 +19,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder       <- dirname(.sp)
-item_name    <- "Brodmann__1913_Table1"                 # registry Item name (double underscore)
+item_name    <- "Brodmann__1913_Tabelle1"                 # registry Item name (double underscore)
 dataset_root <- local({ d<-folder
   while (dirname(d)!=d && !file.exists(file.path(d,"__ReadMe.xlsx"))) d<-dirname(d)
   if (file.exists(file.path(d,"__ReadMe.xlsx"))) d else NA_character_ })
@@ -77,7 +77,7 @@ out <- data.frame(
 options(scipen=999); write.csv(out, final_csv, row.names=FALSE, na="")
 fc <- read_excel(readme_xlsx, sheet="Sheet1")
 ie <- fc$`Item encoded`[match(item_name, fc$`Item name`)]
-if (is.na(ie)) stop("No Item encoded for ", item_name, " (register the held Brodmann 1913 Verhandlungen Table 1)")
+if (is.na(ie)) stop("No Item encoded for ", item_name, " (register the held Brodmann 1913 Verhandlungen Tabelle 1)")
 dir.create(public_tsv_dir, recursive=TRUE, showWarnings=FALSE)
 write.table(out, file.path(public_tsv_dir, paste0(ie, ".tsv")), sep="\t", row.names=FALSE, na="")
 message("Wrote ", nrow(out), " taxa -> ", ie, ".tsv")

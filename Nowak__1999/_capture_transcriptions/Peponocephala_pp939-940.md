@@ -1,0 +1,13 @@
+# Peponocephala (Nowak 1999, vol. 2, printed pp. 939–940)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 9, 2026. Page image governs over the viewer's text layer throughout. Misprints and compressed ranges kept as printed (250–80 cm). [p. N] markers are page boundaries as observed. Photograph and caption at the top of p. 939; text below it, continuing to the top of the left column of p. 940.
+
+[p. 939]
+Melon-headed whale (Peponocephala electra), photo by Michael M. Bryden.
+CETACEA; DELPHINIDAE; Genus PEPONOCEPHALA
+Nishiwaki and Norris, 1966
+Many-toothed Blackfish, or Melon-headed Whale
+The single species, P. electra, occurs in tropical and subtropical waters throughout the world (Rice 1977).
+Head and body length is about 250–80 cm. Males are slightly larger than females. The weight is about 135–275 kg, and a newborn is about 100 cm. The head is melon shaped, with a dorsal ridge, and the beak is indistinct. The coloration is dark gray to blackish brown on the dorsal side and slightly paler on the ventral side. There is a dark area around the eyes and between the eyes and the mouth. The lower jaw is usually light in color. The pectoral fins are long and falcate, and the dorsal fin is tall and falcate (Leatherwood, Caldwell, and Winn 1976; Mitchell 1975a). There are 20–26 teeth on each side of each jaw (Leatherwood, Caldwell, and Winn 1976; Rice 1977).
+Peponocephala is known as a pelagic species, but it sometimes approaches the shore, enters shallow coastal waters, and strands in shallow water. It sometimes enters the surf and moves with the waves. It seems to be abundant, and groups, usually of 15–1,500 individuals, can be seen moving together in close formation. There is no apparent leadership in these groups. They are fast swimmers and often ride the bow waves. The diet consists of squid and probably fish (Mitchell 1975b). Captive Peponocephala in Japan have been trained to respond to hand signals, and some have been trained to perform in captivity. Births have been reported in the spring, and mating apparently occurs in the spring, after a gestation period of about 12 months. Males seem to attain sexual maturity by the time they are 7 years old, and females by 12 years. A female is mature at 265 cm and 165 kg (Ross, 1984). Peponocephala has been taken in moderate numbers by fisheries in Japan, Indonesia, and other countries, but there is no evidence of any substantive effect on overall populations (Klinowska and Cooke 1991; Perryman et al. 1994). An estimated 45,400 individuals of this genus inhabit the eastern tropical Pacific Ocean (Wade and Gerrodette 1993). It is on appendix 2 of the CITES.
+[p. 940]

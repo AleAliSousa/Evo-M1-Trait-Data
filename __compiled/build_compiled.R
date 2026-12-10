@@ -36,7 +36,10 @@
 #         vocabulary_relation: for each label the single best accepted link of
 #         _keys/vocabulary/vocabulary_links.csv (rules in __compiled/vocabulary_columns.R).
 #         A sixth output, label_vocabulary.csv, lists every accepted link of every label.
-#         EVOM1_VOCAB_COLUMNS=off builds the 18-column table without them.
+#         Last (step 39): five Region Comparison columns, region, layer, cell_type, measure and n_printed, filled for the
+#         cells of the eight datasets Region Comparison reads and blank elsewhere: the first four from the hand-kept key
+#         _keys/vocabulary/region_labels.csv, n_printed from the served data points (rules in __compiled/region_columns.R).
+#         EVOM1_VOCAB_COLUMNS=off and EVOM1_REGION_COLUMNS=off build the 18-column table without them.
 #
 # The loader below was MOVED here from __ShinyApp/app.R, not rewritten: every
 # block marked "moved from app.R" or "copy of app.R" is that file's code,
@@ -586,6 +589,14 @@ source(file.path(repo, "__compiled", "vocabulary_columns.R"), local = TRUE)
 VOC <- if (tolower(Sys.getenv("EVOM1_VOCAB_COLUMNS", "on")) == "off") NULL else
   vocab_build(repo, unique(compiled$Variable), vardef, extra = strsplit(Sys.getenv("EVOM1_VOCAB_EXTRA", ""), ",")[[1]])
 
+# ---- Region Comparison columns (step 39) --------------------------------------
+# region, layer, cell_type, measure (key _keys/vocabulary/region_labels.csv) and n_printed (served data points), for the cells of
+# the eight datasets Region Comparison reads (__compiled/region_columns.R); blank for every other cell.
+source(file.path(repo, "__compiled", "region_columns.R"), local = TRUE)
+REG <- if (tolower(Sys.getenv("EVOM1_REGION_COLUMNS", "on")) == "off") NULL else region_build(compiled, dp_all, repo)
+if (!is.null(REG)) message(sprintf("region columns: %d cells of %d datasets; n_printed for %d (%d of them from some of their reports only); %d without served points (derived)",
+                                   REG$stats$rows, length(REG$stats$datasets), REG$stats$with_n, REG$stats$partial, REG$stats$derived_or_no_points))
+
 # ---- write ------------------------------------------------------------------
 COLS <- c(Species = "character", Dataset = "character", Variable = "character",
           Value = "character", Value_num = "numeric", Source = "character",
@@ -595,6 +606,7 @@ COLS <- c(Species = "character", Dataset = "character", Variable = "character",
           domain = "character", measure_class = "character", Subspecies = "character",
           Hemispheres = "character")
 if (!is.null(VOC)) for (.cn in c(VOC$stats$idcols, "vocabulary_relation")) COLS[[.cn]] <- "character"
+if (!is.null(REG)) for (.cn in REGION_COLS) COLS[[.cn]] <- "character"
 compiled$Species_feed <- NULL
 compiled <- compiled[c(setdiff(names(compiled), c("Subspecies", "Hemispheres")), "Subspecies", "Hemispheres")]
 if (!is.null(VOC)) {                      # appended after Hemispheres; the 18 columns above are untouched
@@ -602,6 +614,7 @@ if (!is.null(VOC)) {                      # appended after Hemispheres; the 18 c
   if (anyNA(.m)) stop("vocabulary columns: label(s) without a row: ", paste(head(unique(compiled$Variable[is.na(.m)]), 3), collapse = "; "), call. = FALSE)
   for (.cn in c(VOC$stats$idcols, "vocabulary_relation")) compiled[[.cn]] <- VOC$table[[.cn]][.m]
 }
+if (!is.null(REG)) for (.cn in REGION_COLS) compiled[[.cn]] <- REG$table[[.cn]]       # appended after vocabulary_relation; the columns above are untouched
 if (!identical(names(compiled), names(COLS)))
   stop("The loader produced columns [", paste(names(compiled), collapse = ", "),
        "]; expected [", paste(names(COLS), collapse = ", "), "].", call. = FALSE)

@@ -21,6 +21,7 @@ the one exception; see its README).
 | `build_compiled.R` | Builds the table. It holds the loader that used to run inside `app.R` at every start-up, moved here line for line, so the values are the ones the app has always shown. |
 | `item_columns.csv` | The map of the one route: one row per source column that is served from data points (see below). Written by hand. |
 | `datapoints.R` | The one route: reads the map, makes the data points, applies the rules, returns one row per species and trait. Sourced by `build_compiled.R`. |
+| `region_columns.R` | The five Region Comparison columns (step 39): reads `_keys/vocabulary/region_labels.csv` and the served data points and returns `region`, `layer`, `cell_type`, `measure` and `n_printed` for every row of the table. Sourced by `build_compiled.R`; rules in its header and in *Columns* below. |
 | `point_decisions.csv` | Written by hand: decisions about single data points (role, cited work, not served), each with its reason, evidence, who decided and when. |
 | `trait_definitions.csv` | Definitions of traits the one route serves whose definitions lived in a merge folder (picked up by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
 | `supplementary_label_definitions.csv` | Definitions of the pooled labels of Additional published datasets (moved from `__merging_supplementary/` in step 27; found by `_keys/build_variable_definitions.R` like any `*_definitions.csv`). |
@@ -73,7 +74,7 @@ def now(x):
 The 14 columns the app's `compiled` table has, in its order: `Species`, `Dataset`, `Variable`,
 `Value`, `Value_num`, `Source`, `Items`, `Source_details`, `Teams`, `N_sources`, `Variable_raw`,
 `Unit`, `Unit_raw`, `population_verdict`. Then two category columns, one name column, one
-note column and six vocabulary columns (step 31):
+note column, six vocabulary columns (step 31) and five Region Comparison columns (step 39):
 
 - `domain` and `measure_class`: the two tiers of the app's variable picker, from
   `_keys/variable_definitions.csv`. A label with no row there is `Unclassified`; a blank class is
@@ -102,10 +103,35 @@ note column and six vocabulary columns (step 31):
   thereby the same trait (`_keys/README.md`). Every accepted link, all kinds and the reason for each,
   is in `label_vocabulary.csv`. The columns are the last in the file, after `Hemispheres`; apps that
   name the columns they read are not affected by them.
+- `region`, `layer`, `cell_type`, `measure` and `n_printed` (step 39; owner, 10 December 2026): the columns Region Comparison needs,
+  the last five in the file, after `vocabulary_relation`. All text; a blank is an empty string. They are filled for the cells of eight
+  datasets (Brain-part weights, Brain-structure volumes, Cell counts, Cell type, size & morphology, Cerebral metabolic rate, Cortical
+  areas & surfaces, Cortical layer thickness, Grey-level index) and blank for every other cell; an old reader that selects columns by
+  name is not affected.
+    - `region`, `layer`, `cell_type`, `measure` are properties of the label, from the hand-kept key
+      `_keys/vocabulary/region_labels.csv` (label, dataset, region, layer, cell_type, measure, and `source`: where each element
+      comes from), found by label and dataset; the build stops if a cell of the eight datasets has no row there. `region` is the
+      label's own structure as the Region Comparison tab takes it from the label today (it keeps `_left`, `_right` and the layer
+      tokens of volume labels, which separate regions in the tab), so that the anatomy crosswalk join (`_keys/anatomy_crosswalk.csv`,
+      `domain` and `term`: the region, or the label itself for volumes, Cell counts and cortical areas) keeps working. `layer` is a
+      cortical layer or stratum where the label has one, else blank; cell morphology carries the vocabulary's words `not reported`
+      and `not applicable` as they stand. `cell_type` is the class the quantity is about (for Cell counts the class counted, from the
+      measure code; blank for masses, lengths and percents of mass). `measure` is the quantity (`Vol.mm3`, a Cell counts code such as
+      `N.n`, `CMRgl`, `absolute thickness (newborn)`, `spine_count` ...). The key's rows for Cell type, size & morphology are
+      derived from `_keys/vocabulary/cell_morphology/cell_morphology_labels.csv` by `_keys/sync_region_labels.py`; that file stays
+      the one place where they are kept. `_checks/check_region_columns.R` checks the key, the columns and `n_printed`.
+    - `n_printed`: the sum, over the reports that enter the served cell, of the sample sizes those reports print. A report's size is
+      the sum of the printed `n` of its served data points of the cell (`datapoints.csv.gz`, status `served`, column `n`); a report
+      that prints none adds nothing (a report whose points of the cell only partly print `n` adds the printed ones); where no report of the cell prints one the cell is blank (about four cells in five). Where only
+      some of a cell's reports print `n` the value is the sum of those that do, so it understates the cell (`N_sources` says how many
+      reports there are); the build prints how many such cells there are. A derived cell (a sum of parts, a ratio, a fill-only mass)
+      has no served data point of its own and is blank. A whole number is written as an integer, any other with its decimals. It is
+      not a count of animals: printed `n` counts animals, cells, neurons or hemispheres according to the source column, and two reports
+      may share animals. `EVOM1_REGION_COLUMNS=off` builds the table without these five columns.
 
 `Species` is one name per NCBI taxon (owner, 26 November 2026; see *Species names* below).
 `Dataset` names the merge a row came from (28 values). Missing cells are `NA`; text is always
-quoted, so an empty string stays distinct from missing (the six vocabulary columns are never `NA`:
+quoted, so an empty string stays distinct from missing (the six vocabulary columns and the five Region Comparison columns are never `NA`:
 a missing id is an empty string, as in `Subspecies` and `Hemispheres`). Rows are ordered by `Species`, then
 `Variable`, in byte order; ties stay in feed order.
 

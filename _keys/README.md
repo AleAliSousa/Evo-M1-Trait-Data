@@ -48,6 +48,10 @@ labels are listed in `__compiled/label_renames.csv`.
   (`structure_id`, `trait_id`, `cell_type_id`, `unit_id`, `measure_class_id`, `vocabulary_relation`;
   `__compiled/README.md`) and all of them are listed per label in `__compiled/label_vocabulary.csv`.
   An id is a pointer to a published term, not a decision that two labels are one trait.
+- **`vocabulary/region_labels.csv`** (step 39) — the label key of the table's Region Comparison columns (`region`, `layer`,
+  `cell_type`, `measure`; `n_printed` comes from the data points): one row per label of the eight datasets Region Comparison reads;
+  the rows of Cell type, size & morphology are derived from `vocabulary/cell_morphology/cell_morphology_labels.csv` by
+  `_keys/sync_region_labels.py`. See `__compiled/README.md` (*Columns*) and `vocabulary/README.md`.
 
 ## Wild/domestic pooling keys (added 2026-10-20, read-time only)
 

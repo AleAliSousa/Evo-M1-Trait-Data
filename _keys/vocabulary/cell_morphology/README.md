@@ -8,7 +8,7 @@ words the labels are made of.
 
 | File | What it is |
 |---|---|
-| `cell_morphology_labels.csv` | One row per served label (270): region, layer, cell type, measure, unit, method class, and the items that report it. Read by `_keys/build_cell_morphology_domain.py`, which stops if the map's labels for the dataset are not exactly these. Add a row here when a map row adds a label. |
+| `cell_morphology_labels.csv` | One row per served label (270): region, layer, cell type, measure, unit, method class, and the items that report it. Read by `_keys/build_cell_morphology_domain.py`, which stops if the map's labels for the dataset are not exactly these. Add a row here when a map row adds a label, then run `python3 _keys/sync_region_labels.py` (since step 39 this file is also the source of the dataset's rows of `../region_labels.csv`, the key of the table's Region Comparison columns). |
 | `cell_morphology_definitions.csv` | The 27 measures: definition, unit, what they apply to. Read by the domain builder (glossary terms). |
 | `region_crosswalk.csv` | Printed region names to the region codes of the labels; the canonical rows name the region (frontal pole is not area 10: owner, 4 November 2026). Read by the domain builder. |
 | `cell_type_crosswalk.csv`, `cell_type_definitions.csv` | Printed cell-type names to the cell-type codes, and what each code means. |

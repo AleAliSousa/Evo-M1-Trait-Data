@@ -239,7 +239,7 @@ Every trait value the app shows comes from ONE file,
 same GitHub-or-local route as its keys (TraitExplorer reads the same file).
 `__compiled/build_compiled.R` builds it from the merge outputs listed in
 `_keys/app_feeds.csv`; the loader that used to run inside `app.R` lives there
-now. The table also carries vocabulary id columns (step 31) for other readers; the app names the
+now. The table also carries vocabulary id columns (step 31) and five Region Comparison columns (step 39) for other readers; the app names the
 columns it reads and ignores the rest. `build_data.R` runs the builder as its last step, so the updater rebuilds
 the file before every push. A change to a merge or to a key the builder uses
 reaches the live app only when the rebuilt file is pushed;

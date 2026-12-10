@@ -16,6 +16,7 @@ links stay marked by `relation` and `confidence`; one link was rejected on revie
 | `units_variants.csv` | Unit spellings that denote the same unit (for example `%`, `pct`, `percent`). Nothing was changed. |
 | `../../__compiled/label_vocabulary.csv` | Written by every build (step 31): one row per variable label with every accepted link of its terms, `relation` and `confidence`. Not edited by hand; change a link here and rebuild. |
 | `notes/` | One note per slice: what was mapped, the least certain choices, what to look at first. |
+| `region_labels.csv` | Hand-kept (step 39): one row per label of the eight datasets Region Comparison reads: `region`, `layer`, `cell_type`, `measure` and `source` (where each element comes from). Read by `__compiled/build_compiled.R` (`__compiled/region_columns.R`), which writes them as columns of the table. The rows of Cell type, size & morphology are derived from `cell_morphology/cell_morphology_labels.csv` by `_keys/sync_region_labels.py`, not typed in twice. |
 | `cell_morphology/` | The vocabulary of the dataset "Cell type, size & morphology" (labels, measures, region and cell-type crosswalks; since step 23). Read by `_keys/build_cell_morphology_domain.py`; see its README. |
 
 ## How the links reach the table (step 31)

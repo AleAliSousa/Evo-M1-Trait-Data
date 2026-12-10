@@ -10503,3 +10503,1032 @@ Anatomy,V1_LayerV_Thickness_abs (um),structure,V1,True,True
 Anatomy,V1_LayerV_Thickness_abs_newborn (um),structure,V1,True,True
 Anatomy,V1_Layertotal_cortex_Thickness_abs (um),structure,V1,True,True
 Anatomy,V1_Layertotal_cortex_Thickness_abs_newborn (um),structure,V1,True,True
+(key),Audible_freq_low_60dB_underwater.kHz,domain,sensory,True,True
+(key),Audible_freq_low_60dB_underwater.kHz,measure_class,sensory performance,True,True
+Units,Audible_freq_low_60dB_underwater.kHz,unit,kHz,True,True
+(key),Best_hearing_frequency.kHz,domain,sensory,True,True
+(key),Best_hearing_frequency.kHz,measure_class,sensory performance,True,True
+Units,Best_hearing_frequency.kHz,unit,kHz,True,True
+(key),Best_hearing_frequency_underwater.kHz,domain,sensory,True,True
+(key),Best_hearing_frequency_underwater.kHz,measure_class,sensory performance,True,True
+Units,Best_hearing_frequency_underwater.kHz,unit,kHz,True,True
+(key),Best_hearing_threshold.dB_SPL,domain,sensory,True,True
+(key),Best_hearing_threshold.dB_SPL,measure_class,sensory performance,True,True
+Units,Best_hearing_threshold.dB_SPL,unit,dB SPL,False,False
+(key),Retinal_temperature_sensitivity_Q10.ratio,domain,sensory,True,True
+(key),Retinal_temperature_sensitivity_Q10.ratio,measure_class,sensory performance,True,True
+Units,Retinal_temperature_sensitivity_Q10.ratio,unit,ratio,True,True
+(key),Peak_cone_density.cells_mm2,domain,sensory,True,True
+(key),Peak_cone_density.cells_mm2,measure_class,sensory structure,True,True
+Units,Peak_cone_density.cells_mm2,unit,cells/mm2,True,True
+(key),LGN_magnocellular_N.n,domain,brain cells & molecules,True,True
+(key),LGN_magnocellular_N.n,measure_class,cellular_composition,True,True
+Units,LGN_magnocellular_N.n,unit,count,True,True
+Anatomy,LGN_magnocellular_N.n,structure,LGN_magnocellular,False,False
+Cells,LGN_magnocellular_N.n,cell_type,neurons,True,True
+Cells,LGN_magnocellular_N.n,measure_class,N.n,True,True
+(key),LGN_parvocellular_N.n,domain,brain cells & molecules,True,True
+(key),LGN_parvocellular_N.n,measure_class,cellular_composition,True,True
+Units,LGN_parvocellular_N.n,unit,count,True,True
+Anatomy,LGN_parvocellular_N.n,structure,LGN_parvocellular,False,False
+Cells,LGN_parvocellular_N.n,cell_type,neurons,True,True
+Cells,LGN_parvocellular_N.n,measure_class,N.n,True,True
+(key),Retina_cone_photoreceptors_N.n,domain,brain cells & molecules,True,True
+(key),Retina_cone_photoreceptors_N.n,measure_class,cellular_composition,True,True
+Units,Retina_cone_photoreceptors_N.n,unit,count,True,True
+Anatomy,Retina_cone_photoreceptors_N.n,structure,Retina,False,False
+Cells,Retina_cone_photoreceptors_N.n,cell_type,cone photoreceptors,False,False
+Cells,Retina_cone_photoreceptors_N.n,measure_class,N.n,True,True
+(key),Retina_rod_photoreceptors_N.n,domain,brain cells & molecules,True,True
+(key),Retina_rod_photoreceptors_N.n,measure_class,cellular_composition,True,True
+Units,Retina_rod_photoreceptors_N.n,unit,count,True,True
+Anatomy,Retina_rod_photoreceptors_N.n,structure,Retina,False,False
+Cells,Retina_rod_photoreceptors_N.n,cell_type,rod photoreceptors,False,False
+Cells,Retina_rod_photoreceptors_N.n,measure_class,N.n,True,True
+(key),PrefrontalCortex_N.pct_Cortex,domain,brain cells & molecules,True,True
+(key),PrefrontalCortex_N.pct_Cortex,measure_class,cellular_composition,True,True
+Units,PrefrontalCortex_N.pct_Cortex,unit,pct,True,True
+Anatomy,PrefrontalCortex_N.pct_Cortex,structure,PrefrontalCortex,True,True
+Cells,PrefrontalCortex_N.pct_Cortex,cell_type,neurons,True,True
+Cells,PrefrontalCortex_N.pct_Cortex,measure_class,N.pct_Cortex,False,False
+(key),PrefrontalCortex_white_matter_O.pct_Cortex,domain,brain cells & molecules,True,True
+(key),PrefrontalCortex_white_matter_O.pct_Cortex,measure_class,cellular_composition,True,True
+Units,PrefrontalCortex_white_matter_O.pct_Cortex,unit,pct,True,True
+Anatomy,PrefrontalCortex_white_matter_O.pct_Cortex,structure,PrefrontalCortex_white_matter,False,False
+Cells,PrefrontalCortex_white_matter_O.pct_Cortex,cell_type,other (non-neuronal) cells,True,True
+Cells,PrefrontalCortex_white_matter_O.pct_Cortex,measure_class,O.pct_Cortex,False,False
+(key),M1_Surface_Area.pct_Neocortex,domain,brain structure & size,True,True
+(key),M1_Surface_Area.pct_Neocortex,measure_class,cortical_surface,True,True
+Units,M1_Surface_Area.pct_Neocortex,unit,pct,True,True
+(key),Retina_Surface_Area.mm2,domain,sensory,True,True
+(key),Retina_Surface_Area.mm2,measure_class,sensory structure,True,True
+Units,Retina_Surface_Area.mm2,unit,mm2,True,True
+(key),PrefrontalCortex_grey_matter_Vol.pct_Cortex,domain,brain structure & size,True,True
+(key),PrefrontalCortex_grey_matter_Vol.pct_Cortex,measure_class,structure_volume,True,True
+Units,PrefrontalCortex_grey_matter_Vol.pct_Cortex,unit,pct,True,True
+Anatomy,PrefrontalCortex_grey_matter_Vol.pct_Cortex,structure,PrefrontalCortex_grey_matter,False,False
+(key),PrefrontalCortex_white_matter_Vol.pct_Cortex,domain,brain structure & size,True,True
+(key),PrefrontalCortex_white_matter_Vol.pct_Cortex,measure_class,structure_volume,True,True
+Units,PrefrontalCortex_white_matter_Vol.pct_Cortex,unit,pct,True,True
+Anatomy,PrefrontalCortex_white_matter_Vol.pct_Cortex,structure,PrefrontalCortex_white_matter,False,False
+(key),Braincase_length.mm,domain,body size & morphology,True,True
+(key),Braincase_length.mm,measure_class,body_dimensions,True,True
+Units,Braincase_length.mm,unit,mm,True,True
+Anatomy,Braincase_length.mm,structure,Skull,False,False
+(key),Braincase_width.mm,domain,body size & morphology,True,True
+(key),Braincase_width.mm,measure_class,body_dimensions,True,True
+Units,Braincase_width.mm,unit,mm,True,True
+Anatomy,Braincase_width.mm,structure,Skull,False,False
+(key),Braincase_height.mm,domain,body size & morphology,True,True
+(key),Braincase_height.mm,measure_class,body_dimensions,True,True
+Units,Braincase_height.mm,unit,mm,True,True
+Anatomy,Braincase_height.mm,structure,Skull,False,False
+(key),Foramen_magnum_breadth.mm,domain,body size & morphology,True,True
+(key),Foramen_magnum_breadth.mm,measure_class,body_dimensions,True,True
+Units,Foramen_magnum_breadth.mm,unit,mm,True,True
+Anatomy,Foramen_magnum_breadth.mm,structure,Skull,False,False
+(key),Skull_length.mm,domain,body size & morphology,True,True
+(key),Skull_length.mm,measure_class,body_dimensions,True,True
+Units,Skull_length.mm,unit,mm,True,True
+Anatomy,Skull_length.mm,structure,Skull,False,False
+Anatomy,Nucleus_tractus_solitarii_Vol.mm3,structure,Nucleus_tractus_solitarii,True,True
+Units,Nucleus_tractus_solitarii_Vol.mm3,unit,mm3,True,True
+(key),Nucleus_tractus_solitarii_Vol.mm3,measure_class,structure_volume,True,True
+(key),Nucleus_tractus_solitarii_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Funicular_nuclei_Vol.mm3,structure,Funicular_nuclei,True,True
+Units,Funicular_nuclei_Vol.mm3,unit,mm3,True,True
+(key),Funicular_nuclei_Vol.mm3,measure_class,structure_volume,True,True
+(key),Funicular_nuclei_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Nucleus_fascicularis_gracilis_Vol.mm3,structure,Nucleus_fascicularis_gracilis,True,True
+Units,Nucleus_fascicularis_gracilis_Vol.mm3,unit,mm3,True,True
+(key),Nucleus_fascicularis_gracilis_Vol.mm3,measure_class,structure_volume,True,True
+(key),Nucleus_fascicularis_gracilis_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Nucleus_fascicularis_cuneatus_medialis_Vol.mm3,structure,Nucleus_fascicularis_cuneatus_medialis,True,True
+Units,Nucleus_fascicularis_cuneatus_medialis_Vol.mm3,unit,mm3,True,True
+(key),Nucleus_fascicularis_cuneatus_medialis_Vol.mm3,measure_class,structure_volume,True,True
+(key),Nucleus_fascicularis_cuneatus_medialis_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Nucleus_fascicularis_cuneatus_externus_Vol.mm3,structure,Nucleus_fascicularis_cuneatus_externus,True,True
+Units,Nucleus_fascicularis_cuneatus_externus_Vol.mm3,unit,mm3,True,True
+(key),Nucleus_fascicularis_cuneatus_externus_Vol.mm3,measure_class,structure_volume,True,True
+(key),Nucleus_fascicularis_cuneatus_externus_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Nucleus_dorsalis_motorius_nervi_vagi_Vol.mm3,structure,Nucleus_dorsalis_motorius_nervi_vagi,True,True
+Units,Nucleus_dorsalis_motorius_nervi_vagi_Vol.mm3,unit,mm3,True,True
+(key),Nucleus_dorsalis_motorius_nervi_vagi_Vol.mm3,measure_class,structure_volume,True,True
+(key),Nucleus_dorsalis_motorius_nervi_vagi_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Nucleus_reticularis_lateralis_Vol.mm3,structure,Nucleus_reticularis_lateralis,True,True
+Units,Nucleus_reticularis_lateralis_Vol.mm3,unit,mm3,True,True
+(key),Nucleus_reticularis_lateralis_Vol.mm3,measure_class,structure_volume,True,True
+(key),Nucleus_reticularis_lateralis_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Complexus_olivaris_inferior_Vol.mm3,structure,Complexus_olivaris_inferior,True,True
+Units,Complexus_olivaris_inferior_Vol.mm3,unit,mm3,True,True
+(key),Complexus_olivaris_inferior_Vol.mm3,measure_class,structure_volume,True,True
+(key),Complexus_olivaris_inferior_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Nucleus_prepositus_hypoglossi_Vol.mm3,structure,Nucleus_prepositus_hypoglossi,True,True
+Units,Nucleus_prepositus_hypoglossi_Vol.mm3,unit,mm3,True,True
+(key),Nucleus_prepositus_hypoglossi_Vol.mm3,measure_class,structure_volume,True,True
+(key),Nucleus_prepositus_hypoglossi_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Auditory_nuclei_Vol.mm3,structure,Auditory_nuclei,False,False
+Units,Auditory_nuclei_Vol.mm3,unit,mm3,True,True
+(key),Auditory_nuclei_Vol.mm3,measure_class,structure_volume,True,True
+(key),Auditory_nuclei_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Cochlear_nuclei_Vol.mm3,structure,Cochlear_nuclei,True,True
+Units,Cochlear_nuclei_Vol.mm3,unit,mm3,True,True
+(key),Cochlear_nuclei_Vol.mm3,measure_class,structure_volume,True,True
+(key),Cochlear_nuclei_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Nucleus_cochlearis_dorsalis_Vol.mm3,structure,Nucleus_cochlearis_dorsalis,True,True
+Units,Nucleus_cochlearis_dorsalis_Vol.mm3,unit,mm3,True,True
+(key),Nucleus_cochlearis_dorsalis_Vol.mm3,measure_class,structure_volume,True,True
+(key),Nucleus_cochlearis_dorsalis_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Nucleus_cochlearis_ventralis_Vol.mm3,structure,Nucleus_cochlearis_ventralis,True,True
+Units,Nucleus_cochlearis_ventralis_Vol.mm3,unit,mm3,True,True
+(key),Nucleus_cochlearis_ventralis_Vol.mm3,measure_class,structure_volume,True,True
+(key),Nucleus_cochlearis_ventralis_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Complexus_olivaris_superior_Vol.mm3,structure,Complexus_olivaris_superior,True,True
+Units,Complexus_olivaris_superior_Vol.mm3,unit,mm3,True,True
+(key),Complexus_olivaris_superior_Vol.mm3,measure_class,structure_volume,True,True
+(key),Complexus_olivaris_superior_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Colliculi_inferiores_Vol.mm3,structure,Colliculi_inferiores,True,True
+Units,Colliculi_inferiores_Vol.mm3,unit,mm3,True,True
+(key),Colliculi_inferiores_Vol.mm3,measure_class,structure_volume,True,True
+(key),Colliculi_inferiores_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Colliculi_superiores_Vol.mm3,structure,Colliculi_superiores,True,True
+Units,Colliculi_superiores_Vol.mm3,unit,mm3,True,True
+(key),Colliculi_superiores_Vol.mm3,measure_class,structure_volume,True,True
+(key),Colliculi_superiores_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Nuclei_lemnisci_lateralis_Vol.mm3,structure,Nuclei_lemnisci_lateralis,True,True
+Units,Nuclei_lemnisci_lateralis_Vol.mm3,unit,mm3,True,True
+(key),Nuclei_lemnisci_lateralis_Vol.mm3,measure_class,structure_volume,True,True
+(key),Nuclei_lemnisci_lateralis_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Corpus_geniculatum_mediale_Vol.mm3,structure,Corpus_geniculatum_mediale,True,True
+Units,Corpus_geniculatum_mediale_Vol.mm3,unit,mm3,True,True
+(key),Corpus_geniculatum_mediale_Vol.mm3,measure_class,structure_volume,True,True
+(key),Corpus_geniculatum_mediale_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Corpus_geniculatum_laterale_dorsal_Vol.mm3,structure,Corpus_geniculatum_laterale_dorsal,True,True
+Units,Corpus_geniculatum_laterale_dorsal_Vol.mm3,unit,mm3,True,True
+(key),Corpus_geniculatum_laterale_dorsal_Vol.mm3,measure_class,structure_volume,True,True
+(key),Corpus_geniculatum_laterale_dorsal_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Corpus_geniculatum_laterale_ventral_Vol.mm3,structure,Corpus_geniculatum_laterale_ventral,True,True
+Units,Corpus_geniculatum_laterale_ventral_Vol.mm3,unit,mm3,True,True
+(key),Corpus_geniculatum_laterale_ventral_Vol.mm3,measure_class,structure_volume,True,True
+(key),Corpus_geniculatum_laterale_ventral_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Brain_length (mm),structure,WholeBrain,True,True
+Units,Brain_length (mm),unit,mm,True,True
+(key),Brain_length (mm),measure_class,brain_size,True,True
+(key),Brain_length (mm),domain,brain structure & size,True,True
+Anatomy,Hemisphere_length (mm),structure,Cerebral_hemisphere,True,True
+Units,Hemisphere_length (mm),unit,mm,True,True
+(key),Hemisphere_length (mm),measure_class,brain_size,True,True
+(key),Hemisphere_length (mm),domain,brain structure & size,True,True
+Anatomy,Hemisphere_width (mm),structure,Cerebral_hemisphere,True,True
+Units,Hemisphere_width (mm),unit,mm,True,True
+(key),Hemisphere_width (mm),measure_class,brain_size,True,True
+(key),Hemisphere_width (mm),domain,brain structure & size,True,True
+Anatomy,Hemisphere_height (mm),structure,Cerebral_hemisphere,True,True
+Units,Hemisphere_height (mm),unit,mm,True,True
+(key),Hemisphere_height (mm),measure_class,brain_size,True,True
+(key),Hemisphere_height (mm),domain,brain structure & size,True,True
+Anatomy,Corpus_callosum_length (mm),structure,Corpus_callosum,True,True
+Units,Corpus_callosum_length (mm),unit,mm,True,True
+(key),Corpus_callosum_length (mm),measure_class,brain_size,True,True
+(key),Corpus_callosum_length (mm),domain,brain structure & size,True,True
+Units,Self_control_cylinder_task_score (score),unit,score,True,False
+(key),Self_control_cylinder_task_score (score),measure_class,cognition,True,True
+(key),Self_control_cylinder_task_score (score),domain,behaviour,True,True
+Units,Self_control_A_not_B_task_score (score),unit,score,True,False
+(key),Self_control_A_not_B_task_score (score),measure_class,cognition,True,True
+(key),Self_control_A_not_B_task_score (score),domain,behaviour,True,True
+Units,Self_control_composite_score (score),unit,score,True,False
+(key),Self_control_composite_score (score),measure_class,cognition,True,True
+(key),Self_control_composite_score (score),domain,behaviour,True,True
+Units,Neopallium_cerebralisation_index (index),unit,index,True,True
+(key),Neopallium_cerebralisation_index (index),measure_class,brain_size,True,True
+(key),Neopallium_cerebralisation_index (index),domain,brain structure & size,True,True
+Units,Riechrinde_cerebralisation_index (index),unit,index,True,True
+(key),Riechrinde_cerebralisation_index (index),measure_class,brain_size,True,True
+(key),Riechrinde_cerebralisation_index (index),domain,brain structure & size,True,True
+Units,Cerebellum_cerebralisation_index (index),unit,index,True,True
+(key),Cerebellum_cerebralisation_index (index),measure_class,brain_size,True,True
+(key),Cerebellum_cerebralisation_index (index),domain,brain structure & size,True,True
+Units,Stammrest_cerebralisation_index (index),unit,index,True,True
+(key),Stammrest_cerebralisation_index (index),measure_class,brain_size,True,True
+(key),Stammrest_cerebralisation_index (index),domain,brain structure & size,True,True
+Units,Neopallium_pct_of_total_brain (percent),unit,percent,True,True
+(key),Neopallium_pct_of_total_brain (percent),measure_class,brain_size,True,True
+(key),Neopallium_pct_of_total_brain (percent),domain,brain structure & size,True,True
+Units,Riechrinde_pct_of_neopallium (percent),unit,percent,True,True
+(key),Riechrinde_pct_of_neopallium (percent),measure_class,brain_size,True,True
+(key),Riechrinde_pct_of_neopallium (percent),domain,brain structure & size,True,True
+Units,Cerebellum_pct_of_total_brain (percent),unit,percent,True,True
+(key),Cerebellum_pct_of_total_brain (percent),measure_class,brain_size,True,True
+(key),Cerebellum_pct_of_total_brain (percent),domain,brain structure & size,True,True
+Units,Stammrest_pct_of_total_brain (percent),unit,percent,True,True
+(key),Stammrest_pct_of_total_brain (percent),measure_class,brain_size,True,True
+(key),Stammrest_pct_of_total_brain (percent),domain,brain structure & size,True,True
+Units,Lateral_cerebellar_nuclei_ventral_half_Vol.mm3,unit,mm3,True,True
+(key),Lateral_cerebellar_nuclei_ventral_half_Vol.mm3,measure_class,structure_volume,True,True
+(key),Lateral_cerebellar_nuclei_ventral_half_Vol.mm3,domain,brain structure & size,True,True
+Units,Lateral_cerebellar_nuclei_dorsal_half_Vol.mm3,unit,mm3,True,True
+(key),Lateral_cerebellar_nuclei_dorsal_half_Vol.mm3,measure_class,structure_volume,True,True
+(key),Lateral_cerebellar_nuclei_dorsal_half_Vol.mm3,domain,brain structure & size,True,True
+Anatomy,Pons_Mass (g),structure,Pons,True,True
+Units,Pons_Mass (g),unit,g,True,True
+(key),Pons_Mass (g),measure_class,structure_mass,True,True
+(key),Pons_Mass (g),domain,brain structure & size,True,True
+Units,OlfactoryTubercle_Mass (g),unit,g,True,True
+(key),OlfactoryTubercle_Mass (g),measure_class,structure_mass,True,True
+(key),OlfactoryTubercle_Mass (g),domain,brain structure & size,True,True
+Units,Amygdala_plus_pyriform_cortex_Mass (g),unit,g,True,True
+(key),Amygdala_plus_pyriform_cortex_Mass (g),measure_class,structure_mass,True,True
+(key),Amygdala_plus_pyriform_cortex_Mass (g),domain,brain structure & size,True,True
+(key),Activity_onset_after_sunrise (min),measure_class,activity & movement,True,True
+(key),Activity_onset_after_sunrise (min),domain,behaviour,True,True
+(key),Activity_end_before_sunset (min),measure_class,activity & movement,True,True
+(key),Activity_end_before_sunset (min),domain,behaviour,True,True
+Anatomy,Adult_hippocampal_neurogenesis (category),structure,Hippocampus,True,True
+Units,Adult_hippocampal_neurogenesis (category),unit,category,True,False
+(key),Adult_hippocampal_neurogenesis (category),measure_class,cellular_composition,True,True
+(key),Adult_hippocampal_neurogenesis (category),domain,brain cells & molecules,True,True
+Units,Male_competition_coalitions (category),unit,category,True,False
+(key),Male_competition_coalitions (category),measure_class,sociality,True,True
+(key),Male_competition_coalitions (category),domain,behaviour,True,True
+Units,Male_competition_intensity (category),unit,category,True,False
+(key),Male_competition_intensity (category),measure_class,sociality,True,True
+(key),Male_competition_intensity (category),domain,behaviour,True,True
+Units,Male_competition_frequency (category),unit,category,True,False
+(key),Male_competition_frequency (category),measure_class,sociality,True,True
+(key),Male_competition_frequency (category),domain,behaviour,True,True
+(key),Male_canine_crown_height_residual (residual),measure_class,sexual dimorphism,True,True
+(key),Male_canine_crown_height_residual (residual),domain,body size & morphology,True,True
+Units,Female_competition_coalitions (category),unit,category,True,False
+(key),Female_competition_coalitions (category),measure_class,sociality,True,True
+(key),Female_competition_coalitions (category),domain,behaviour,True,True
+Units,Female_competition_intensity (category),unit,category,True,False
+(key),Female_competition_intensity (category),measure_class,sociality,True,True
+(key),Female_competition_intensity (category),domain,behaviour,True,True
+Units,Female_competition_frequency (category),unit,category,True,False
+(key),Female_competition_frequency (category),measure_class,sociality,True,True
+(key),Female_competition_frequency (category),domain,behaviour,True,True
+(key),Female_canine_crown_height_residual (residual),measure_class,sexual dimorphism,True,True
+(key),Female_canine_crown_height_residual (residual),domain,body size & morphology,True,True
+Units,Femur_length_max (mm),unit,mm,True,True
+(key),Femur_length_max (mm),measure_class,body_dimensions,True,True
+(key),Femur_length_max (mm),domain,body size & morphology,True,True
+Units,Tibia_length_max (mm),unit,mm,True,True
+(key),Tibia_length_max (mm),measure_class,body_dimensions,True,True
+(key),Tibia_length_max (mm),domain,body size & morphology,True,True
+Units,Humerus_length_max (mm),unit,mm,True,True
+(key),Humerus_length_max (mm),measure_class,body_dimensions,True,True
+(key),Humerus_length_max (mm),domain,body size & morphology,True,True
+Units,Radius_length_max (mm),unit,mm,True,True
+(key),Radius_length_max (mm),measure_class,body_dimensions,True,True
+(key),Radius_length_max (mm),domain,body size & morphology,True,True
+Units,Forelimb_length_humerus_plus_radius (mm),unit,mm,True,True
+(key),Forelimb_length_humerus_plus_radius (mm),measure_class,body_dimensions,True,True
+(key),Forelimb_length_humerus_plus_radius (mm),domain,body size & morphology,True,True
+Anatomy,Hindlimb_length_femur_plus_tibia (mm),structure,hindlimb,True,True
+Units,Hindlimb_length_femur_plus_tibia (mm),unit,mm,True,True
+(key),Hindlimb_length_femur_plus_tibia (mm),measure_class,body_dimensions,True,True
+(key),Hindlimb_length_femur_plus_tibia (mm),domain,body size & morphology,True,True
+Units,Humerofemoral_index (ratio),unit,ratio,True,True
+(key),Humerofemoral_index (ratio),measure_class,hand & limb morphology,True,True
+(key),Humerofemoral_index (ratio),domain,body size & morphology,True,True
+Units,Brachial_index (ratio),unit,ratio,True,True
+(key),Brachial_index (ratio),measure_class,hand & limb morphology,True,True
+(key),Brachial_index (ratio),domain,body size & morphology,True,True
+Units,Crural_index (ratio),unit,ratio,True,True
+(key),Crural_index (ratio),measure_class,hand & limb morphology,True,True
+(key),Crural_index (ratio),domain,body size & morphology,True,True
+Anatomy,V1_L3_NPNF_dense (category),structure,V1,True,True
+Units,V1_L3_NPNF_dense (category),unit,category,True,False
+(key),V1_L3_NPNF_dense (category),measure_class,cellular_composition,True,True
+(key),V1_L3_NPNF_dense (category),domain,brain cells & molecules,True,True
+Anatomy,V1_L4A_NPNF_encapsulating_bands (category),structure,V1,True,True
+Units,V1_L4A_NPNF_encapsulating_bands (category),unit,category,True,False
+(key),V1_L4A_NPNF_encapsulating_bands (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_NPNF_encapsulating_bands (category),domain,brain cells & molecules,True,True
+Anatomy,V1_L4A_mesh_tangential (category),structure,V1,True,True
+Units,V1_L4A_mesh_tangential (category),unit,category,True,False
+(key),V1_L4A_mesh_tangential (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_mesh_tangential (category),domain,brain cells & molecules,True,True
+Anatomy,V1_L4A_CB_NPNF_complementary (category),structure,V1,True,True
+Units,V1_L4A_CB_NPNF_complementary (category),unit,category,True,False
+(key),V1_L4A_CB_NPNF_complementary (category),measure_class,cellular_composition,True,True
+(key),V1_L4A_CB_NPNF_complementary (category),domain,brain cells & molecules,True,True
+Units,Eye_axial_diameter.mm,unit,mm,True,True
+(key),Eye_axial_diameter.mm,measure_class,sensory structure,True,True
+(key),Eye_axial_diameter.mm,domain,sensory,True,True
+Units,Corneal_diameter.mm,unit,mm,True,True
+(key),Corneal_diameter.mm,measure_class,sensory structure,True,True
+(key),Corneal_diameter.mm,domain,sensory,True,True
+Units,PosteriorCranialFossa_Vol.mm3,unit,mm3,True,True
+(key),PosteriorCranialFossa_Vol.mm3,measure_class,structure_volume,True,True
+(key),PosteriorCranialFossa_Vol.mm3,domain,brain structure & size,True,True
+Units,Hand_preference_left_individuals (count),unit,count,True,True
+(key),Hand_preference_left_individuals (count),measure_class,manipulation & skill,True,True
+(key),Hand_preference_left_individuals (count),domain,behaviour,True,True
+Units,Hand_preference_ambidextrous_individuals (count),unit,count,True,True
+(key),Hand_preference_ambidextrous_individuals (count),measure_class,manipulation & skill,True,True
+(key),Hand_preference_ambidextrous_individuals (count),domain,behaviour,True,True
+Units,Hand_preference_right_individuals (count),unit,count,True,True
+(key),Hand_preference_right_individuals (count),measure_class,manipulation & skill,True,True
+(key),Hand_preference_right_individuals (count),domain,behaviour,True,True
+Cells,ACC_ven_ven_abundance [nissl_count] (category),cell_type,ven,True,True
+Cells,ACC_ven_ven_abundance [nissl_count] (category),measure_class,cellular_morphology,True,True
+Anatomy,ACC_ven_ven_abundance [nissl_count] (category),structure,ACC,True,True
+Units,ACC_ven_ven_abundance [nissl_count] (category),unit,category,True,False
+(key),ACC_ven_ven_abundance [nissl_count] (category),measure_class,cellular_morphology,True,True
+(key),ACC_ven_ven_abundance [nissl_count] (category),domain,brain cells & molecules,True,True
+Units,S2_Surface_Area.mm2,unit,mm2,True,True
+Units,S1_digits_Surface_Area.mm2,unit,mm2,True,True
+Units,S1_vibrissae_Surface_Area.mm2,unit,mm2,True,True
+Units,S1_rostrum_Surface_Area.mm2,unit,mm2,True,True
+Units,S1_hindlimb_trunk_Surface_Area.mm2,unit,mm2,True,True
+Units,CerebellarCortex_granule_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_granule_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_granule_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Purkinje_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Purkinje_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Purkinje_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Golgi_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Golgi_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Golgi_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_granular_layer_glia_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_granular_layer_glia_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_granular_layer_glia_number [stereology] (count),cell_type,glia,True,True
+Units,CerebellarCortex_molecular_layer_glia_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_molecular_layer_glia_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_molecular_layer_glia_number [stereology] (count),cell_type,glia,True,True
+Units,CerebellarCortex_molecular_layer_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_molecular_layer_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_molecular_layer_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,Lateral_cerebellar_nuclei_neuron_number [stereology] (count),unit,count,True,True
+Cells,Lateral_cerebellar_nuclei_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,Lateral_cerebellar_nuclei_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_anterior_granule_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_anterior_granule_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_granule_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_anterior_Purkinje_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_anterior_Purkinje_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_Purkinje_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_anterior_Golgi_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_anterior_Golgi_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_Golgi_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_anterior_granular_layer_glia_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_anterior_granular_layer_glia_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_granular_layer_glia_number [stereology] (count),cell_type,glia,True,True
+Units,CerebellarCortex_Pars_anterior_molecular_layer_glia_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_anterior_molecular_layer_glia_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_molecular_layer_glia_number [stereology] (count),cell_type,glia,True,True
+Units,CerebellarCortex_Pars_anterior_molecular_layer_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_anterior_molecular_layer_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_molecular_layer_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_posterior_granule_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_posterior_granule_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_granule_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_posterior_Purkinje_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_posterior_Purkinje_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_Purkinje_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_posterior_Golgi_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_posterior_Golgi_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_Golgi_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_posterior_granular_layer_glia_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_posterior_granular_layer_glia_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_granular_layer_glia_number [stereology] (count),cell_type,glia,True,True
+Units,CerebellarCortex_Pars_posterior_molecular_layer_glia_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_posterior_molecular_layer_glia_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_molecular_layer_glia_number [stereology] (count),cell_type,glia,True,True
+Units,CerebellarCortex_Pars_posterior_molecular_layer_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Pars_posterior_molecular_layer_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_molecular_layer_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Vermis_granule_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Vermis_granule_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_granule_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Vermis_Purkinje_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Vermis_Purkinje_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_Purkinje_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Vermis_Golgi_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Vermis_Golgi_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_Golgi_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Vermis_granular_layer_glia_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Vermis_granular_layer_glia_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_granular_layer_glia_number [stereology] (count),cell_type,glia,True,True
+Units,CerebellarCortex_Vermis_molecular_layer_glia_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Vermis_molecular_layer_glia_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_molecular_layer_glia_number [stereology] (count),cell_type,glia,True,True
+Units,CerebellarCortex_Vermis_molecular_layer_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Vermis_molecular_layer_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_molecular_layer_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_granule_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_granule_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_granule_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_Purkinje_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_Purkinje_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_Purkinje_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_Golgi_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_Golgi_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_Golgi_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_granular_layer_glia_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_granular_layer_glia_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_granular_layer_glia_number [stereology] (count),cell_type,glia,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_molecular_layer_glia_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_molecular_layer_glia_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_molecular_layer_glia_number [stereology] (count),cell_type,glia,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_molecular_layer_neuron_number [stereology] (count),unit,count,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_molecular_layer_neuron_number [stereology] (count),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_molecular_layer_neuron_number [stereology] (count),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_anterior_granule_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_anterior_granule_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_granule_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_anterior_Purkinje_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_anterior_Purkinje_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_Purkinje_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_anterior_Golgi_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_anterior_Golgi_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_Golgi_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_anterior_granular_layer_glia_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_anterior_granular_layer_glia_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_granular_layer_glia_density [stereology] (cells/mm3),cell_type,glia,True,True
+Units,CerebellarCortex_Pars_anterior_molecular_layer_glia_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_anterior_molecular_layer_glia_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_molecular_layer_glia_density [stereology] (cells/mm3),cell_type,glia,True,True
+Units,CerebellarCortex_Pars_anterior_molecular_layer_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_anterior_molecular_layer_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_anterior_molecular_layer_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_posterior_granule_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_posterior_granule_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_granule_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_posterior_Purkinje_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_posterior_Purkinje_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_Purkinje_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_posterior_Golgi_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_posterior_Golgi_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_Golgi_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_posterior_granular_layer_glia_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_posterior_granular_layer_glia_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_granular_layer_glia_density [stereology] (cells/mm3),cell_type,glia,True,True
+Units,CerebellarCortex_Pars_posterior_molecular_layer_glia_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_posterior_molecular_layer_glia_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_molecular_layer_glia_density [stereology] (cells/mm3),cell_type,glia,True,True
+Units,CerebellarCortex_Pars_posterior_molecular_layer_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Pars_posterior_molecular_layer_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Pars_posterior_molecular_layer_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Vermis_granule_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Vermis_granule_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_granule_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Vermis_Purkinje_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Vermis_Purkinje_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_Purkinje_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Vermis_Golgi_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Vermis_Golgi_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_Golgi_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Vermis_granular_layer_glia_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Vermis_granular_layer_glia_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_granular_layer_glia_density [stereology] (cells/mm3),cell_type,glia,True,True
+Units,CerebellarCortex_Vermis_molecular_layer_glia_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Vermis_molecular_layer_glia_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_molecular_layer_glia_density [stereology] (cells/mm3),cell_type,glia,True,True
+Units,CerebellarCortex_Vermis_molecular_layer_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Vermis_molecular_layer_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Vermis_molecular_layer_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_granule_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_granule_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_granule_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_Purkinje_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_Purkinje_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_Purkinje_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_Golgi_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_Golgi_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_Golgi_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_granular_layer_glia_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_granular_layer_glia_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_granular_layer_glia_density [stereology] (cells/mm3),cell_type,glia,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_molecular_layer_glia_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_molecular_layer_glia_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_molecular_layer_glia_density [stereology] (cells/mm3),cell_type,glia,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_molecular_layer_neuron_density [stereology] (cells/mm3),unit,cells/mm3,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_molecular_layer_neuron_density [stereology] (cells/mm3),measure_class,cellular_composition,True,True
+Cells,CerebellarCortex_Flocculonodular_lobe_molecular_layer_neuron_density [stereology] (cells/mm3),cell_type,neurons,True,True
+Units,CerebellarCortex_Pars_anterior_Vol.mm3,unit,mm3,True,True
+Units,CerebellarCortex_Pars_posterior_Vol.mm3,unit,mm3,True,True
+Units,CerebellarCortex_Vermis_Vol.mm3,unit,mm3,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_Vol.mm3,unit,mm3,True,True
+Units,CerebellarCortex_Pars_anterior_molecular_layer_thickness_mean (um),unit,um,True,True
+Units,CerebellarCortex_Pars_posterior_molecular_layer_thickness_mean (um),unit,um,True,True
+Units,CerebellarCortex_Vermis_molecular_layer_thickness_mean (um),unit,um,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_molecular_layer_thickness_mean (um),unit,um,True,True
+Units,CerebellarCortex_Pars_anterior_granular_layer_thickness_mean (um),unit,um,True,True
+Units,CerebellarCortex_Pars_posterior_granular_layer_thickness_mean (um),unit,um,True,True
+Units,CerebellarCortex_Vermis_granular_layer_thickness_mean (um),unit,um,True,True
+Units,CerebellarCortex_Flocculonodular_lobe_granular_layer_thickness_mean (um),unit,um,True,True
+Units,Area44_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area44_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area44_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area44_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area44_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area44_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area44_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area44_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area44_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area44_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area44_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area44_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area44_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area44_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area44_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area44_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area44_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area44_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area44_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area44_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area44_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area4a_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area4a_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area4a_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area4a_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area4a_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area4a_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area4a_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area4a_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area4a_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area4a_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area4a_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area4a_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area4a_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area4a_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area4a_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area4a_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area4a_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area4a_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area4a_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area4a_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area4a_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area7P_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area7P_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area7P_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area7P_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area7P_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area7P_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area7P_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area7P_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area7P_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area7P_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area7P_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area7P_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area7P_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,Area7P_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,Area7P_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area7P_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area7P_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area7P_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area7P_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area7P_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Area7P_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG1_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG1_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG1_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG1_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG1_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG1_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG1_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG1_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG1_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG1_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG1_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG1_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG1_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG1_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG1_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG1_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG1_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG1_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG1_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG1_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG1_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG3_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG3_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG3_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG3_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG3_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG3_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG3_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG3_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG3_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG3_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG3_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG3_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG3_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG3_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG3_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG3_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG3_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG3_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG3_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG3_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG3_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG4_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG4_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG4_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG4_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG4_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG4_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG4_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG4_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG4_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG4_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG4_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG4_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG4_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFG4_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFG4_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG4_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG4_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG4_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG4_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG4_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFG4_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFp1_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFp1_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFp1_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFp1_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFp1_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFp1_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFp1_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFp1_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFp1_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFp1_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFp1_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFp1_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFp1_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreaFp1_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreaFp1_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFp1_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFp1_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFp1_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFp1_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFp1_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreaFp1_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc1_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc1_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc1_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc1_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc1_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc1_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc1_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc1_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc1_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc1_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc1_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc1_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc1_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc1_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc1_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc1_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc1_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc1_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc1_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc1_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc1_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc2_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc2_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc2_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc2_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc2_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc2_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc2_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc2_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc2_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc2_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc2_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc2_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc2_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc2_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc2_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc2_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc2_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc2_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc2_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc2_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc2_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc3d_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc3d_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc3d_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc3d_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc3d_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc3d_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc3d_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc3d_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc3d_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc3d_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc3d_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc3d_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc3d_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc3d_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc3d_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc3d_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc3d_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc3d_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc3d_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc3d_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc3d_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc4d_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc4d_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc4d_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc4d_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc4d_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc4d_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc4d_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc4d_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc4d_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc4d_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc4d_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc4d_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc4d_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc4d_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc4d_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc4d_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc4d_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc4d_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc4d_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc4d_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc4d_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc5_LayerI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc5_LayerI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc5_LayerII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc5_LayerII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc5_LayerIII_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc5_LayerIII_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc5_LayerIV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc5_LayerIV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc5_LayerV_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc5_LayerV_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc5_LayerVI_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc5_LayerVI_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc5_cortex_cell_body_density [segmentation] (cells/mm3),unit,cells/mm3,True,True
+Cells,AreahOc5_cortex_cell_body_density [segmentation] (cells/mm3),measure_class,cellular_composition,True,True
+Units,AreahOc5_LayerI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc5_LayerII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc5_LayerIII_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc5_LayerIV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc5_LayerV_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc5_LayerVI_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,AreahOc5_Layertotal_cortex_Thickness_abs_uncorrected (um),unit,um,True,True
+Units,Cerebellum_C.p.mg,unit,cells/mg,True,True
+Anatomy,Cerebellum_C.p.mg,structure,Cerebellum,True,True
+Cells,Cerebellum_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Cerebellum_C.p.mg,measure_class,cellular_composition,True,True
+Cells,Cerebellum_C.p.mg,measure_class,C.p.mg,True,True
+Units,CerebralCortex_C.p.mg,unit,cells/mg,True,True
+Anatomy,CerebralCortex_C.p.mg,structure,CerebralCortex,True,True
+Cells,CerebralCortex_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,CerebralCortex_C.p.mg,measure_class,cellular_composition,True,True
+Cells,CerebralCortex_C.p.mg,measure_class,C.p.mg,True,True
+Units,Hippocampus_C.p.mg,unit,cells/mg,True,True
+Anatomy,Hippocampus_C.p.mg,structure,Hippocampus,True,True
+Cells,Hippocampus_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,Hippocampus_C.p.mg,measure_class,cellular_composition,True,True
+Cells,Hippocampus_C.p.mg,measure_class,C.p.mg,True,True
+Units,OlfactoryBulb_C.p.mg,unit,cells/mg,True,True
+Anatomy,OlfactoryBulb_C.p.mg,structure,OlfactoryBulb,True,True
+Cells,OlfactoryBulb_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,OlfactoryBulb_C.p.mg,measure_class,cellular_composition,True,True
+Cells,OlfactoryBulb_C.p.mg,measure_class,C.p.mg,True,True
+Units,RoB_C.p.mg,unit,cells/mg,True,True
+Anatomy,RoB_C.p.mg,structure,RoB,True,True
+Cells,RoB_C.p.mg,cell_type,cells (total: neurons plus non-neuronal cells),True,True
+Cells,RoB_C.p.mg,measure_class,cellular_composition,True,True
+Cells,RoB_C.p.mg,measure_class,C.p.mg,True,True
+Units,M2_pyramidal_L3_spine_head_area [LYinj] (um2),unit,um2,True,True
+Cells,M2_pyramidal_L3_spine_head_area [LYinj] (um2),cell_type,pyramidal_L3,True,True
+Cells,M2_pyramidal_L3_spine_head_area [LYinj] (um2),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,M2_pyramidal_L3_spine_head_area [LYinj] (um2),measure_class,cellular_morphology,True,True
+Units,M2_pyramidal_L3_spine_head_major_axis [LYinj] (um),unit,um,True,True
+Cells,M2_pyramidal_L3_spine_head_major_axis [LYinj] (um),cell_type,pyramidal_L3,True,True
+Cells,M2_pyramidal_L3_spine_head_major_axis [LYinj] (um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,M2_pyramidal_L3_spine_head_major_axis [LYinj] (um),measure_class,cellular_morphology,True,True
+Units,M2_pyramidal_L3_spine_head_minor_axis [LYinj] (um),unit,um,True,True
+Cells,M2_pyramidal_L3_spine_head_minor_axis [LYinj] (um),cell_type,pyramidal_L3,True,True
+Cells,M2_pyramidal_L3_spine_head_minor_axis [LYinj] (um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,M2_pyramidal_L3_spine_head_minor_axis [LYinj] (um),measure_class,cellular_morphology,True,True
+Units,M2_pyramidal_L3_spine_neck_length [LYinj] (um),unit,um,True,True
+Cells,M2_pyramidal_L3_spine_neck_length [LYinj] (um),cell_type,pyramidal_L3,True,True
+Cells,M2_pyramidal_L3_spine_neck_length [LYinj] (um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,M2_pyramidal_L3_spine_neck_length [LYinj] (um),measure_class,cellular_morphology,True,True
+Units,S2_pyramidal_L3_spine_head_area [LYinj] (um2),unit,um2,True,True
+Cells,S2_pyramidal_L3_spine_head_area [LYinj] (um2),cell_type,pyramidal_L3,True,True
+Cells,S2_pyramidal_L3_spine_head_area [LYinj] (um2),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,S2_pyramidal_L3_spine_head_area [LYinj] (um2),measure_class,cellular_morphology,True,True
+Units,S2_pyramidal_L3_spine_head_major_axis [LYinj] (um),unit,um,True,True
+Cells,S2_pyramidal_L3_spine_head_major_axis [LYinj] (um),cell_type,pyramidal_L3,True,True
+Cells,S2_pyramidal_L3_spine_head_major_axis [LYinj] (um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,S2_pyramidal_L3_spine_head_major_axis [LYinj] (um),measure_class,cellular_morphology,True,True
+Units,S2_pyramidal_L3_spine_head_minor_axis [LYinj] (um),unit,um,True,True
+Cells,S2_pyramidal_L3_spine_head_minor_axis [LYinj] (um),cell_type,pyramidal_L3,True,True
+Cells,S2_pyramidal_L3_spine_head_minor_axis [LYinj] (um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,S2_pyramidal_L3_spine_head_minor_axis [LYinj] (um),measure_class,cellular_morphology,True,True
+Units,S2_pyramidal_L3_spine_neck_length [LYinj] (um),unit,um,True,True
+Cells,S2_pyramidal_L3_spine_neck_length [LYinj] (um),cell_type,pyramidal_L3,True,True
+Cells,S2_pyramidal_L3_spine_neck_length [LYinj] (um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,S2_pyramidal_L3_spine_neck_length [LYinj] (um),measure_class,cellular_morphology,True,True
+Units,V2L_TeA_pyramidal_L3_spine_head_area [LYinj] (um2),unit,um2,True,True
+Cells,V2L_TeA_pyramidal_L3_spine_head_area [LYinj] (um2),cell_type,pyramidal_L3,True,True
+Cells,V2L_TeA_pyramidal_L3_spine_head_area [LYinj] (um2),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,V2L_TeA_pyramidal_L3_spine_head_area [LYinj] (um2),measure_class,cellular_morphology,True,True
+Units,V2L_TeA_pyramidal_L3_spine_head_major_axis [LYinj] (um),unit,um,True,True
+Cells,V2L_TeA_pyramidal_L3_spine_head_major_axis [LYinj] (um),cell_type,pyramidal_L3,True,True
+Cells,V2L_TeA_pyramidal_L3_spine_head_major_axis [LYinj] (um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,V2L_TeA_pyramidal_L3_spine_head_major_axis [LYinj] (um),measure_class,cellular_morphology,True,True
+Units,V2L_TeA_pyramidal_L3_spine_head_minor_axis [LYinj] (um),unit,um,True,True
+Cells,V2L_TeA_pyramidal_L3_spine_head_minor_axis [LYinj] (um),cell_type,pyramidal_L3,True,True
+Cells,V2L_TeA_pyramidal_L3_spine_head_minor_axis [LYinj] (um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,V2L_TeA_pyramidal_L3_spine_head_minor_axis [LYinj] (um),measure_class,cellular_morphology,True,True
+Units,V2L_TeA_pyramidal_L3_spine_neck_length [LYinj] (um),unit,um,True,True
+Cells,V2L_TeA_pyramidal_L3_spine_neck_length [LYinj] (um),cell_type,pyramidal_L3,True,True
+Cells,V2L_TeA_pyramidal_L3_spine_neck_length [LYinj] (um),molecule,"LYinj (Lucifer Yellow, method tag)",True,True
+Cells,V2L_TeA_pyramidal_L3_spine_neck_length [LYinj] (um),measure_class,cellular_morphology,True,True
+Cells,AnteriorFrontoinsular_layerV_nonneuron_count_per_field [thionin] (count/field),cell_type,other (non-neuronal) cells,True,True
+Cells,AnteriorFrontoinsular_layerV_neuron_count_per_field [thionin] (count/field),cell_type,neurons,True,True
+Cells,DentateGyrus_hilus_nonneuron_count_per_field [thionin] (count/field),cell_type,other (non-neuronal) cells,True,True
+Cells,DentateGyrus_hilus_neuron_count_per_field [thionin] (count/field),cell_type,neurons,True,True
+Cells,Hippocampus_left_Granule_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Hippocampus_left_Hilus_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Hippocampus_left_CA3_2_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Hippocampus_left_CA1_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Hippocampus_left_Subiculum_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Hippocampus_left_Total_hippocampus_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Hippocampus_left_glia_number [stereology] (cells),cell_type,glia,True,True
+Cells,CerebralWhiteMatter_neuron_number [stereology] (cells),cell_type,neurons,True,True
+Cells,CerebralWhiteMatter_microglia_number [stereology] (cells),cell_type,microglia,True,True
+Cells,Putamen_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Putamen_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Caudate_nucleus_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Caudate_nucleus_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Thalamus_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Thalamus_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Cornu_Ammonis_CA_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Cornu_Ammonis_CA_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,CA1_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,CA1_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,CA2_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,CA2_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,CA3_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,CA3_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,CA4_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,CA4_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Claustrum_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Claustrum_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Insular_claustrum_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Insular_claustrum_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Prepiriform_claustrum_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Prepiriform_claustrum_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Entorhinal_cortex_EC_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Entorhinal_cortex_EC_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,EC_Islands_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,EC_Islands_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,EC_III_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,EC_III_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,EC_V_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,EC_V_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,EC_VI_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,EC_VI_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Nucleus_accumbens_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Nucleus_accumbens_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Lateral_geniculate_body_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Lateral_geniculate_body_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Globus_pallidus_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Globus_pallidus_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,External_globus_pallidus_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,External_globus_pallidus_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Internal_globus_pallidus_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Internal_globus_pallidus_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Cerebellar_dentate_nucleus_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Cerebellar_dentate_nucleus_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Magnocellular_basal_complex_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Magnocellular_basal_complex_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Inferior_olive_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Inferior_olive_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Substantia_nigra_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Substantia_nigra_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Cerebellum_Purkinje_cells_unilateral_neuron_number [stereology] (neurons),cell_type,neurons,True,True
+Cells,Cerebellum_Purkinje_cells_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Amygdala_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Amygdala_basal_nucleus_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Amygdala_lateral_nucleus_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Amygdala_accessory_basal_nucleus_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Cells,Amygdala_central_nucleus_neuron_density_processed_tissue [stereology] (neurons/mm3),cell_type,neurons,True,True
+Units,Bulbus_olfactorius_Surface_Area.mm2,unit,mm2,True,True
+(key),Bulbus_olfactorius_Surface_Area.mm2,measure_class,cortical_surface,True,True
+(key),Bulbus_olfactorius_Surface_Area.mm2,domain,brain structure & size,True,True
+Units,Neocortex_Surface_Area.mm2,unit,mm2,True,True
+(key),Neocortex_Surface_Area.mm2,measure_class,cortical_surface,True,True
+(key),Neocortex_Surface_Area.mm2,domain,brain structure & size,True,True
+Units,Allocortex_Surface_Area.mm2,unit,mm2,True,True
+(key),Allocortex_Surface_Area.mm2,measure_class,cortical_surface,True,True
+(key),Allocortex_Surface_Area.mm2,domain,brain structure & size,True,True
+Units,Palaeocortex_plus_Schizocortex_Surface_Area.mm2,unit,mm2,True,True
+(key),Palaeocortex_plus_Schizocortex_Surface_Area.mm2,measure_class,cortical_surface,True,True
+(key),Palaeocortex_plus_Schizocortex_Surface_Area.mm2,domain,brain structure & size,True,True
+Units,Hippocampus_Surface_Area.mm2,unit,mm2,True,True
+(key),Hippocampus_Surface_Area.mm2,measure_class,cortical_surface,True,True
+(key),Hippocampus_Surface_Area.mm2,domain,brain structure & size,True,True
+Units,Cingulate_cortex_Surface_Area.mm2,unit,mm2,True,True
+(key),Cingulate_cortex_Surface_Area.mm2,measure_class,cortical_surface,True,True
+(key),Cingulate_cortex_Surface_Area.mm2,domain,brain structure & size,True,True
+Units,Semicortex_Surface_Area.mm2,unit,mm2,True,True
+(key),Semicortex_Surface_Area.mm2,measure_class,cortical_surface,True,True
+(key),Semicortex_Surface_Area.mm2,domain,brain structure & size,True,True
+Units,Schizocortex_Surface_Area.mm2,unit,mm2,True,True
+(key),Schizocortex_Surface_Area.mm2,measure_class,cortical_surface,True,True
+(key),Schizocortex_Surface_Area.mm2,domain,brain structure & size,True,True
+Units,Bicortex_Surface_Area.mm2,unit,mm2,True,True
+(key),Bicortex_Surface_Area.mm2,measure_class,cortical_surface,True,True
+(key),Bicortex_Surface_Area.mm2,domain,brain structure & size,True,True
+Units,Diet_quality_index (index),unit,index,True,True
+(key),Diet_quality_index (index),measure_class,diet,True,True
+(key),Diet_quality_index (index),domain,diet,True,True
+Units,Diet_plant_structural_parts (%),unit,%,True,True
+(key),Diet_plant_structural_parts (%),measure_class,diet,True,True
+(key),Diet_plant_structural_parts (%),domain,diet,True,True
+Units,Diet_plant_reproductive_parts (%),unit,%,True,True
+(key),Diet_plant_reproductive_parts (%),measure_class,diet,True,True
+(key),Diet_plant_reproductive_parts (%),domain,diet,True,True
+Units,Diet_class_3_categories (category),unit,category,True,False
+(key),Diet_class_3_categories (category),measure_class,diet,True,True
+(key),Diet_class_3_categories (category),domain,diet,True,True
+Units,Visual_acuity_electrophysiological.cdeg,unit,c/deg,True,True
+(key),Visual_acuity_electrophysiological.cdeg,measure_class,sensory performance,True,True
+(key),Visual_acuity_electrophysiological.cdeg,domain,sensory,True,True
+Units,Basilar_membrane_length.mm,unit,mm,True,True
+(key),Basilar_membrane_length.mm,measure_class,sensory structure,True,True
+(key),Basilar_membrane_length.mm,domain,sensory,True,True
+Units,Play_complexity_index (index),unit,index,True,True
+(key),Play_complexity_index (index),measure_class,play,True,True
+(key),Play_complexity_index (index),domain,behaviour,True,True
+Units,Play_wrestling_score (score),unit,score,True,False
+(key),Play_wrestling_score (score),measure_class,play,True,True
+(key),Play_wrestling_score (score),domain,behaviour,True,True
+Units,Play_fighting_score (score),unit,score,True,False
+(key),Play_fighting_score (score),measure_class,play,True,True
+(key),Play_fighting_score (score),domain,behaviour,True,True
+Units,Play_locomotor_score (score),unit,score,True,False
+(key),Play_locomotor_score (score),measure_class,play,True,True
+(key),Play_locomotor_score (score),domain,behaviour,True,True
+Units,Play_total_composite_score (score),unit,score,True,False
+(key),Play_total_composite_score (score),measure_class,play,True,True
+(key),Play_total_composite_score (score),domain,behaviour,True,True
+Units,Play_frequency_score (score),unit,score,True,False
+(key),Play_frequency_score (score),measure_class,play,True,True
+(key),Play_frequency_score (score),domain,behaviour,True,True
+Units,Placenta_type (category),unit,category,True,False
+(key),Placenta_type (category),measure_class,life_history,True,True
+(key),Placenta_type (category),domain,life history,True,True
+Units,Day_range_to_home_range_diameter_ratio (ratio),unit,ratio,True,True
+(key),Day_range_to_home_range_diameter_ratio (ratio),measure_class,range,True,False
+(key),Day_range_to_home_range_diameter_ratio (ratio),domain,ecology & ranging,True,True
+Units,Habitat_medium (category),unit,category,True,False
+(key),Habitat_medium (category),measure_class,ecology,True,True
+(key),Habitat_medium (category),domain,ecology & ranging,True,True
+Cells,M1_gigantopyramidal_soma_length_max [nissl_perikaryal] (um),cell_type,gigantopyramidal,True,True
+Cells,M1_gigantopyramidal_soma_length_max [nissl_perikaryal] (um),measure_class,cellular_morphology,True,True
+Anatomy,M1_gigantopyramidal_soma_length_max [nissl_perikaryal] (um),structure,M1,True,True
+Units,M1_gigantopyramidal_soma_length_max [nissl_perikaryal] (um),unit,um,True,True
+(key),M1_gigantopyramidal_soma_length_max [nissl_perikaryal] (um),measure_class,cellular_morphology,True,True
+(key),M1_gigantopyramidal_soma_length_max [nissl_perikaryal] (um),domain,brain cells & molecules,True,True
+Cells,M1_gigantopyramidal_soma_length_mean [nissl_perikaryal] (um),cell_type,gigantopyramidal,True,True
+Cells,M1_gigantopyramidal_soma_length_mean [nissl_perikaryal] (um),measure_class,cellular_morphology,True,True
+Anatomy,M1_gigantopyramidal_soma_length_mean [nissl_perikaryal] (um),structure,M1,True,True
+Units,M1_gigantopyramidal_soma_length_mean [nissl_perikaryal] (um),unit,um,True,True
+(key),M1_gigantopyramidal_soma_length_mean [nissl_perikaryal] (um),measure_class,cellular_morphology,True,True
+(key),M1_gigantopyramidal_soma_length_mean [nissl_perikaryal] (um),domain,brain cells & molecules,True,True
+Cells,M1_gigantopyramidal_soma_width_max [nissl_perikaryal] (um),cell_type,gigantopyramidal,True,True
+Cells,M1_gigantopyramidal_soma_width_max [nissl_perikaryal] (um),measure_class,cellular_morphology,True,True
+Anatomy,M1_gigantopyramidal_soma_width_max [nissl_perikaryal] (um),structure,M1,True,True
+Units,M1_gigantopyramidal_soma_width_max [nissl_perikaryal] (um),unit,um,True,True
+(key),M1_gigantopyramidal_soma_width_max [nissl_perikaryal] (um),measure_class,cellular_morphology,True,True
+(key),M1_gigantopyramidal_soma_width_max [nissl_perikaryal] (um),domain,brain cells & molecules,True,True
+Cells,M1_gigantopyramidal_soma_width_mean [nissl_perikaryal] (um),cell_type,gigantopyramidal,True,True
+Cells,M1_gigantopyramidal_soma_width_mean [nissl_perikaryal] (um),measure_class,cellular_morphology,True,True
+Anatomy,M1_gigantopyramidal_soma_width_mean [nissl_perikaryal] (um),structure,M1,True,True
+Units,M1_gigantopyramidal_soma_width_mean [nissl_perikaryal] (um),unit,um,True,True
+(key),M1_gigantopyramidal_soma_width_mean [nissl_perikaryal] (um),measure_class,cellular_morphology,True,True
+(key),M1_gigantopyramidal_soma_width_mean [nissl_perikaryal] (um),domain,brain cells & molecules,True,True
+Anatomy,Insula_operculation (category),structure,Insula,True,True
+Units,Insula_operculation (category),unit,category,True,False
+(key),Insula_operculation (category),measure_class,structure_morphology,True,True
+(key),Insula_operculation (category),domain,brain structure & size,True,True
+Anatomy,Insula_opercular_cover (category),structure,Insula,True,True
+Units,Insula_opercular_cover (category),unit,category,True,False
+(key),Insula_opercular_cover (category),measure_class,structure_morphology,True,True
+(key),Insula_opercular_cover (category),domain,brain structure & size,True,True
+Anatomy,Claustrum_anterior_bulb (category),structure,Claustrum,True,True
+Units,Claustrum_anterior_bulb (category),unit,category,True,False
+(key),Claustrum_anterior_bulb (category),measure_class,structure_morphology,True,True
+(key),Claustrum_anterior_bulb (category),domain,brain structure & size,True,True
+Anatomy,Claustrum_superior_triangular_expansion (category),structure,Claustrum,True,True
+Units,Claustrum_superior_triangular_expansion (category),unit,category,True,False
+(key),Claustrum_superior_triangular_expansion (category),measure_class,structure_morphology,True,True
+(key),Claustrum_superior_triangular_expansion (category),domain,brain structure & size,True,True
+Anatomy,Insula_superior_claustrum_free (category),structure,Insula,True,True
+Units,Insula_superior_claustrum_free (category),unit,category,True,False
+(key),Insula_superior_claustrum_free (category),measure_class,structure_morphology,True,True
+(key),Insula_superior_claustrum_free (category),domain,brain structure & size,True,True
+Behaviour,Best_hearing_frequency.kHz,trait,Best_hearing_frequency,True,True

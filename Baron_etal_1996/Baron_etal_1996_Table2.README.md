@@ -93,5 +93,8 @@ measurement) to disambiguate which slots are present.
 - no row has a `CCL` value without an accompanying `n2` (the print
   convention's own internal consistency rule), after the 8 documented fixes;
 - the 272-row Table 10/32 taxonomy/overlap audit does not yet cover Table 2's
-  additional subspecies-level rows; merge wiring remains on hold for the
-  same whole-source gate already recorded for Tables 10/32/13/16/19/22/25/28/30.
+  additional subspecies-level rows (the damaged names are repaired by species-key rows in step 40);
+- wired into the one route in step 40 (owner, 10 December 2026: the whole-source hold recorded in
+  `Baron_etal_1996_overlap_taxonomy_audit.md` is lifted): `__compiled/item_columns.csv` rows, point decisions and
+  species-key rows for the OCR-damaged names; rows that resolve to one species are averaged by the route; the seven
+  historical taxon concepts stay unserved until the owner decides.

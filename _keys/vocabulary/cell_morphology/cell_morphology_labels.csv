@@ -268,3 +268,38 @@ thal_LGN_magnocellular_thalamic_relay_soma_volume [nissl_perikaryal] (um3),thal_
 thal_LGN_parvocellular_thalamic_relay_soma_volume [nissl_perikaryal] (um3),thal_LGN_parvocellular,not applicable,thalamic_relay,soma_volume,um3,nissl_perikaryal,Armstrong__1979_Tables1-9
 thal_MGN_parvocellular_thalamic_relay_soma_volume [nissl_perikaryal] (um3),thal_MGN_parvocellular,not applicable,thalamic_relay,soma_volume,um3,nissl_perikaryal,Armstrong__1979_Tables1-9
 thal_VB_thalamic_relay_soma_volume [nissl_perikaryal] (um3),thal_VB,not applicable,thalamic_relay,soma_volume,um3,nissl_perikaryal,Armstrong__1979_Tables1-9
+ACC_ven_ven_abundance [nissl_count] (category),ACC,V,ven,ven_abundance,category,nissl_count,Nimchinsky_etal_1999_Table1
+M2_pyramidal_L3_spine_head_area [LYinj] (um2),M2,III,pyramidal_L3,spine_head_area,um2,LYinj,BallesterosYáñez_etal_2006_Table1
+M2_pyramidal_L3_spine_head_major_axis [LYinj] (um),M2,III,pyramidal_L3,spine_head_major_axis,um,LYinj,BallesterosYáñez_etal_2006_Table1
+M2_pyramidal_L3_spine_head_minor_axis [LYinj] (um),M2,III,pyramidal_L3,spine_head_minor_axis,um,LYinj,BallesterosYáñez_etal_2006_Table1
+M2_pyramidal_L3_spine_neck_length [LYinj] (um),M2,III,pyramidal_L3,spine_neck_length,um,LYinj,BallesterosYáñez_etal_2006_Table1
+S2_pyramidal_L3_spine_head_area [LYinj] (um2),S2,III,pyramidal_L3,spine_head_area,um2,LYinj,BallesterosYáñez_etal_2006_Table1
+S2_pyramidal_L3_spine_head_major_axis [LYinj] (um),S2,III,pyramidal_L3,spine_head_major_axis,um,LYinj,BallesterosYáñez_etal_2006_Table1
+S2_pyramidal_L3_spine_head_minor_axis [LYinj] (um),S2,III,pyramidal_L3,spine_head_minor_axis,um,LYinj,BallesterosYáñez_etal_2006_Table1
+S2_pyramidal_L3_spine_neck_length [LYinj] (um),S2,III,pyramidal_L3,spine_neck_length,um,LYinj,BallesterosYáñez_etal_2006_Table1
+V2L_TeA_pyramidal_L3_spine_head_area [LYinj] (um2),V2L_TeA,III,pyramidal_L3,spine_head_area,um2,LYinj,BallesterosYáñez_etal_2006_Table1
+V2L_TeA_pyramidal_L3_spine_head_major_axis [LYinj] (um),V2L_TeA,III,pyramidal_L3,spine_head_major_axis,um,LYinj,BallesterosYáñez_etal_2006_Table1
+V2L_TeA_pyramidal_L3_spine_head_minor_axis [LYinj] (um),V2L_TeA,III,pyramidal_L3,spine_head_minor_axis,um,LYinj,BallesterosYáñez_etal_2006_Table1
+V2L_TeA_pyramidal_L3_spine_neck_length [LYinj] (um),V2L_TeA,III,pyramidal_L3,spine_neck_length,um,LYinj,BallesterosYáñez_etal_2006_Table1
+CL2_all_neurons_soma_area [golgi] (um2),CL2,not reported,all_neurons,soma_area,um2,golgi,Reyes_etal_2016_Table2
+CL2_all_neurons_total_dendritic_length [golgi] (um),CL2,not reported,all_neurons,total_dendritic_length,um,golgi,Reyes_etal_2016_Table2
+CL2_all_neurons_mean_segment_length [golgi] (um),CL2,not reported,all_neurons,mean_segment_length,um,golgi,Reyes_etal_2016_Table2
+CL2_all_neurons_dendritic_segment_count [golgi] (count),CL2,not reported,all_neurons,dendritic_segment_count,count,golgi,Reyes_etal_2016_Table2
+CL2_all_neurons_spine_count [golgi] (count),CL2,not reported,all_neurons,spine_count,count,golgi,Reyes_etal_2016_Table2
+CL2_all_neurons_spine_density [golgi] (spines/um),CL2,not reported,all_neurons,spine_density,spines/um,golgi,Reyes_etal_2016_Table2
+DL1_all_neurons_soma_area [golgi] (um2),DL1,not reported,all_neurons,soma_area,um2,golgi,Reyes_etal_2016_Table2
+DL1_all_neurons_total_dendritic_length [golgi] (um),DL1,not reported,all_neurons,total_dendritic_length,um,golgi,Reyes_etal_2016_Table2
+DL1_all_neurons_mean_segment_length [golgi] (um),DL1,not reported,all_neurons,mean_segment_length,um,golgi,Reyes_etal_2016_Table2
+DL1_all_neurons_dendritic_segment_count [golgi] (count),DL1,not reported,all_neurons,dendritic_segment_count,count,golgi,Reyes_etal_2016_Table2
+DL1_all_neurons_spine_count [golgi] (count),DL1,not reported,all_neurons,spine_count,count,golgi,Reyes_etal_2016_Table2
+DL1_all_neurons_spine_density [golgi] (spines/um),DL1,not reported,all_neurons,spine_density,spines/um,golgi,Reyes_etal_2016_Table2
+DL4_all_neurons_soma_area [golgi] (um2),DL4,not reported,all_neurons,soma_area,um2,golgi,Reyes_etal_2016_Table2
+DL4_all_neurons_total_dendritic_length [golgi] (um),DL4,not reported,all_neurons,total_dendritic_length,um,golgi,Reyes_etal_2016_Table2
+DL4_all_neurons_mean_segment_length [golgi] (um),DL4,not reported,all_neurons,mean_segment_length,um,golgi,Reyes_etal_2016_Table2
+DL4_all_neurons_dendritic_segment_count [golgi] (count),DL4,not reported,all_neurons,dendritic_segment_count,count,golgi,Reyes_etal_2016_Table2
+DL4_all_neurons_spine_count [golgi] (count),DL4,not reported,all_neurons,spine_count,count,golgi,Reyes_etal_2016_Table2
+DL4_all_neurons_spine_density [golgi] (spines/um),DL4,not reported,all_neurons,spine_density,spines/um,golgi,Reyes_etal_2016_Table2
+M1_gigantopyramidal_soma_width_max [nissl_perikaryal] (um),M1,V,gigantopyramidal,soma_width_max,um,nissl_perikaryal,Garey__2006_Table5
+M1_gigantopyramidal_soma_length_max [nissl_perikaryal] (um),M1,V,gigantopyramidal,soma_length_max,um,nissl_perikaryal,Garey__2006_Table5
+M1_gigantopyramidal_soma_width_mean [nissl_perikaryal] (um),M1,V,gigantopyramidal,soma_width_mean,um,nissl_perikaryal,Garey__2006_Table5
+M1_gigantopyramidal_soma_length_mean [nissl_perikaryal] (um),M1,V,gigantopyramidal,soma_length_mean,um,nissl_perikaryal,Garey__2006_Table5

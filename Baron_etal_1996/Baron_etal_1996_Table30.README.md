@@ -38,8 +38,10 @@ tables (Table31) are derived and are deliberately not transcribed.
 - the extractor re-derives the frozen Table 10 and Table 32 snapshots on every
   run and stops unless every species string and every value matches exactly;
 - OCR letterform repairs are explicit and listed in the extractor;
-- merge wiring remains on the whole-source hold recorded in
-  `Baron_etal_1996_overlap_taxonomy_audit.md`.
+- wired into the one route in step 40 (owner, 10 December 2026: the whole-source hold recorded in
+  `Baron_etal_1996_overlap_taxonomy_audit.md` is lifted): `__compiled/item_columns.csv` rows, point decisions and
+  species-key rows for the OCR-damaged names; rows that resolve to one species are averaged by the route; the seven
+  historical taxon concepts stay unserved until the owner decides.
 
 
 ## Snapshot layout check (2026-11-27)

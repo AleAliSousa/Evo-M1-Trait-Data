@@ -26,3 +26,12 @@ ila_primary_processes,primary processes per pial interlaminar astrocyte,count,in
 ila_total_processes,total processes (branching nodes) per pial interlaminar astrocyte,count,interlaminar astrocyte,
 ila_total_length,summed process length per pial interlaminar astrocyte,um,interlaminar astrocyte,
 ila_complexity,Neurolucida complexity index of the pial interlaminar astrocyte arbor,index,interlaminar astrocyte,after Pillai et al. 2012
+ven_abundance,"abundance class of layer V spindle cells (von Economo neurons) in the region as printed (None, Rare, Frequent, Abundant, Abundant/clusters); ordered, qualitative, not a count",category,VEN,"Nimchinsky 1999 Table 1; categorical, ordered; None is a negative result, not a zero count"
+spine_head_area,"area of the head of a dendritic spine (lateral view of the 3-D reconstruction), mean over the spines sampled",um2,dendritic spines,Ballesteros-Yanez 2006 (printed mean; n = spines)
+spine_head_major_axis,"major axis of the head of a dendritic spine (lateral view), mean over the spines sampled",um,dendritic spines,Ballesteros-Yanez 2006
+spine_head_minor_axis,"minor axis of the head of a dendritic spine (lateral view), mean over the spines sampled",um,dendritic spines,Ballesteros-Yanez 2006
+spine_neck_length,"length of the neck of a dendritic spine, mean over the spines sampled",um,dendritic spines,Ballesteros-Yanez 2006
+soma_width_max,"width (shorter axis) of the largest cell bodies seen in the sections (a maximum, not a mean)",um,neuron soma,"Brodmann 1909 / Garey 2006 Table 5, Betz cells of area 4; Nissl sections measured with a micrometer"
+soma_length_max,"length (longest axis) of the largest cell bodies seen in the sections (a maximum, not a mean)",um,neuron soma,"Brodmann 1909 / Garey 2006 Table 5, Betz cells of area 4; Nissl sections measured with a micrometer"
+soma_width_mean,"width of the average cell bodies, printed as a range (served as an interval)",um,neuron soma,"Brodmann 1909 / Garey 2006 Table 5: the ""average"" cell is printed as a range of sizes"
+soma_length_mean,"length of the average cell bodies, printed as a range (served as an interval)",um,neuron soma,"Brodmann 1909 / Garey 2006 Table 5: the ""average"" cell is printed as a range of sizes"

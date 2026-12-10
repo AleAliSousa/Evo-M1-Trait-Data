@@ -64,8 +64,10 @@ analysis CSV cell-identically. Human visual signoff remains independent.
   *Mormoops megalophylla*, *Choeroniscus minor*, *Rhinophylla pumilio*, and
   *Brachyphylla cavernarum*) is retained as printed - a real "no separable
   AOB" finding, not a missing value;
-- merge wiring remains on hold for the same whole-source gate already
-  recorded for Tables 10/32/13/16/19/22/25/28/30/2.
+- wired into the one route in step 40 (owner, 10 December 2026: the whole-source hold recorded in
+  `Baron_etal_1996_overlap_taxonomy_audit.md` is lifted): `__compiled/item_columns.csv` rows, point decisions and
+  species-key rows for the OCR-damaged names; rows that resolve to one species are averaged by the route; the seven
+  historical taxon concepts stay unserved until the owner decides.
 
 ## Extraction / build record
 

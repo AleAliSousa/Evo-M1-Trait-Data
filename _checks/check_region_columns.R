@@ -89,7 +89,7 @@ vd <- rd(file.path(repo, "_keys/variable_domain.csv")); vd <- vd[!duplicated(vd$
 lab <- lab8$Variable; dom <- unname(DOM[lab8$Dataset]); reg <- tb$region[match(lab, tb$Variable)]; lay <- tb$layer[match(lab, tb$Variable)]; mea <- tb$measure[match(lab, tb$Variable)]
 tab_structure <- character(length(lab))
 STR <- c("all_layers", "supragranular", "granular", "infragranular", "layerII", "layerIII", "layerV", "layerVI")
-LREG <- c(M1 = "primary motor cortex", V1 = "primary visual cortex", PFC = "prefrontal cortex", FrontalCortex = "frontal cortex", OccipitalCortex = "occipital cortex")
+LREG <- c(M1 = "primary motor cortex", V1 = "primary visual cortex", PFC = "prefrontal cortex", FrontalCortex = "frontal cortex", OccipitalCortex = "occipital cortex", Area44 = "Area 44 (IFG)", Area4a = "Area 4a (PreCG)", Area7P = "Area 7P (SPL)", AreaFG1 = "Area FG1 (FusG)", AreaFG3 = "Area FG3 (FusG)", AreaFG4 = "Area FG4 (FusG)", AreaFp1 = "Area Fp1 (FPole)", AreahOc1 = "Area hOc1 (V1, 17, CalcS)", AreahOc2 = "Area hOc2 (V2, 18)", AreahOc3d = "Area hOc3d (Cuneus)", AreahOc4d = "Area hOc4d (Cuneus)", AreahOc5 = "Area hOc5 (LOC)")
 cmr <- grepl("^.+_(CMRgl|CMRO2|CBF) \\([^)]*\\)$", lab)
 for (i in seq_along(lab)) { L <- lab[i]
   tab_structure[i] <- switch(dom[i],

@@ -1,0 +1,16 @@
+"TABLE 1. Total Number of Neurons in Rat Hippocampal Formation and Retrohippocampal Region (Unilateral values in millions) -- Mulders, West & Slomianska (1997), Journal of Comparative Neurology 385:83-94, printed p. 90. Values exactly as printed: for each of the 14 regions, the estimate N and its coefficient of error CE for Animals 1-5, and the Means columns N, CV and CE. Footnote 1 (printed under the table): 'Data taken from West et al., 1991. CE, variance of estimate; CV, coefficient of variation; MEA, medial entorhinal area; LEA, lateral entorhinal area.' Footnote 2 (marker on the Subiculum Means N): 'We (L.S., M.J.W.) apologize for the miscalculation of the average neuron number in the subiculum in West et al. (1991).' The first five regions (Granular layer to Subiculum) are the hippocampal-formation estimates of West et al. (1991) re-reported here (Results, printed p. 89: Table 1 'also includes the estimates of the total number of neurons in each of the major subdivisions of the hippocampus proper and the area dentata in the same rats (West et al., 1991)'); their CEs were recalculated for this paper with the nugget effect taken into account (West et al., 1996) and are slightly higher than in West et al. (1991). The remaining nine regions are this paper's new estimates. Transcribed by hand from the rendered page image (300 dpi); no OCR/text layer was used as numerical authority. Snapshot frozen 2026-12-09; human visual check pending."
+Region,Animal 1 N,Animal 1 CE,Animal 2 N,Animal 2 CE,Animal 3 N,Animal 3 CE,Animal 4 N,Animal 4 CE,Animal 5 N,Animal 5 CE,Means N,Means CV,Means CE
+Granular layer,1.340,0.08,1.210,0.10,1.240,0.07,1.060,0.10,1.140,0.12,1.200,0.10,0.10
+Hilus,0.053,0.11,0.048,0.12,0.058,0.11,0.047,0.12,0.061,0.12,0.053,0.13,0.12
+Regio inferior (CA3),0.255,0.08,0.246,0.09,0.247,0.08,0.275,0.09,0.229,0.08,0.250,0.08,0.08
+Regio superior (CA1),0.279,0.11,0.397,0.09,0.403,0.11,0.374,0.11,0.457,0.08,0.382,0.19,0.10
+Subiculum,0.268,0.11,0.281,0.11,0.308,0.09,0.332,0.09,0.313,0.09,0.300,0.09,0.10
+Presubiculum II/III,0.354,0.07,0.356,0.09,0.323,0.08,0.328,0.06,0.307,0.07,0.334,0.06,0.08
+Parasubiculum II/III,0.180,0.11,0.128,0.12,0.164,0.12,0.131,0.10,0.147,0.10,0.150,0.15,0.11
+Pre- and parasubiculum V/VI,0.254,0.08,0.235,0.11,0.233,0.08,0.207,0.08,0.170,0.10,0.218,0.14,0.09
+MEA II,0.067,0.08,0.051,0.08,0.069,0.07,0.080,0.11,0.065,0.07,0.066,0.16,0.08
+MEA III,0.151,0.07,0.111,0.09,0.136,0.07,0.114,0.07,0.129,0.08,0.128,0.13,0.08
+MEA V/VI,0.165,0.07,0.156,0.06,0.205,0.06,0.189,0.06,0.212,0.06,0.185,0.13,0.06
+LEA II,0.034,0.11,0.031,0.11,0.046,0.10,0.062,0.10,0.055,0.09,0.046,0.28,0.10
+LEA III,0.108,0.09,0.128,0.08,0.137,0.08,0.099,0.08,0.125,0.08,0.119,0.13,0.08
+LEA V/VI,0.123,0.08,0.108,0.10,0.171,0.06,0.141,0.07,0.176,0.07,0.144,0.21,0.08

@@ -1,0 +1,14 @@
+# Thalpomys (Nowak 1999, vol. 2, printed p. 1390)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the left-hand column of p. 1390; the account ends in the right-hand column of the same page, where Abrothrix follows. No common-name line is printed for this genus, and no photograph or caption belongs to it. The heading's authority is printed on its own line, as shown.
+
+[p. 1390]
+RODENTIA; MURIDAE; Genus THALPOMYS
+Thomas, 1916
+There are two species (Hershkovitz 1990a):
+T. lasiotis, open country in Minas Gerais and vicinity of Brasilia in east-central Brazil;
+T. cerradensis, open country in Minas Gerais and vicinity of Brasilia in east-central Brazil.
+Thalpomys frequently has been treated as a subgenus of Akodon. Bianchi et al. (1971) recognized it as a full genus, but Reig (1987) argued that it actually is a synonym of Bolomys. Subsequently, Hershkovitz (1990a) explained that although its cranial structure most closely resembles that of Bolomys, Thalpomys is a strikingly distinct genus. Reig (1987) also had supported Langguth (1975b) in the renaming of its type species, lasiotis, as reinhardti and thought it best to put it into the subgenus Akodon. Hershkovitz (1990a), however, showed that Thalpomys lasiotis is the valid designation for the type species and also described the new species T. cerradensis.
+According to Hershkovitz (1990a), head and body length is 83–109 mm, tail length is 38–70 mm, and weight is 13–40 grams. The upper parts are tawny with a strong admixture of blackish guard hairs, the sides of the body are ochraceous buff, the underparts are paler buff, there is an ochraceous orange eye ring, and the tail is brownish above and sharply defined buff beneath. The generally pale coloration contrasts strongly with the dusky olivaceous or blackish coat of Akodon and most related genera. Females have three pairs of mammae. The skull is characterized by strongly divergent supraorbital ledges and marked parietal ridges; such ridges are uncommon among smaller rodents and equal or exceed proportionally those of larger individuals of Bolomys. The incisors are orthodont, and more forward-projecting than in nearly all Akodon, but do not attain the prominent proodont condition of Bolomys. The absence of both an anterolingual conulid and an anteromedian flexid on the molars also distinguishes Thalpomys from Akodon and Bolomys.
+Thalpomys is found on the cerrado, a region of open grassland and low shrubs at elevations of about 400–1,300 meters. It appears to be common. Reproduction evidently is centered in the wet season, November–February. Pregnant females have contained two to three embryos.
+[Thalpomys ends in the right-hand column of p. 1390. Abrothrix follows.]

@@ -332,7 +332,7 @@ Rhynchocyon,Macroscelidea,2,,worklist-not-captured,genera_worklist.csv
 Ceratotherium,Perissodactyla,2,,worklist-not-captured,genera_worklist.csv
 Dicerorhinus,Perissodactyla,2,1030-1032,built,genera_worklist.csv; item live on main in Nowak__1999/Perissodactyla/
 Diceros,Perissodactyla,2,,worklist-not-captured,genera_worklist.csv
-Equus,Perissodactyla,2,,worklist-not-captured,genera_worklist.csv
+Equus,Perissodactyla,2,1008-1025,transcribed,"transcriptions/Equus_genus_pp1008-1011.md + Equus_species_part1-4 (vol. 2, Dec 10, 2026; strict re-reads after first pass rejected)"
 Rhinoceros,Perissodactyla,2,,worklist-not-captured,genera_worklist.csv
 Tapirus,Perissodactyla,2,,worklist-not-captured,genera_worklist.csv
 Manis,Pholidota,2,1239-1242,built,genera_worklist.csv; item live on main in Nowak__1999/Pholidota/

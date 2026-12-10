@@ -1,0 +1,302 @@
+"TABLE 2. Macro- and micro-vibrissa counts for 238 mammal species. Data include number of specimens (n), mean, minimum count (min), maximum count (max), and standard deviation (SD). Vibrissa count values are from one half of the face. A value of zero (0) indicates no vibrissae were present, and a dash (-) indicates that no data could be collected for that specimen. Species are listed in the printed order, under the printed group headings. Blank cells are blank in print. The table as printed contains 237 species rows, not 238 (see the item README). The marsupial family heading is printed 'Dasypodidae' in this table (Dasyuridae in Table 1); it is kept as printed."
+Species name,n,Macro Mean,Macro Min,Macro Max,Macro SD,Micro Mean,Micro Min,Micro Max,Micro SD
+Tenrecidae,,,,,,,,,
+Echinops telfairi,3,21,19,21,1.15,16,16,20,2.31
+Geogale aurita,3,26,23,29,3.00,18,16,21,2.52
+Hemicentetes semispinosus,3,15,13,16,1.53,14,12,15,1.53
+Microgale talazaci,3,38,36,40,2.00,18,12,19,3.79
+Potamogale velox,1,64,64,64,,21,21,21,
+Tenrec ecaudatus,3,19,16,19,1.73,16,15,20,2.65
+Artiodactyla,,,,,,,,,
+Suidae,,,,,,,,,
+Sus barbatus,2,13.5,12,15,2.12,51.5,51,52,0.71
+Carnivora,,,,,,,,,
+Canidae,,,,,,,,,
+Vulpes vulpes,3,24,19,27,4.04,18,16,22,3.06
+Felidae,,,,,,,,,
+Felis concolor,2,25,22,27,3.54,27,27,27,0.00
+Felis silvestris,2,25,25,25,0.00,27,25,30,3.33
+Lynx canadensis,2,22,21,22,0.71,20,16,24,5.66
+Panthera leo,3,31,28,36,4.04,12,10,12,1.15
+Panthera tigris,1,27,27,27,,49,49,49,
+Mustelidae,,,,,,,,,
+Eira barbara,2,10,10,10,0.00,40,40,41,0.71
+Mustela vison,3,27,26,30,2.08,37,37,41,2.30
+Taxidea taxus,1,15,15,15,,34,34,34,
+Procyonidae,,,,,,,,,
+Nasua nasua,3,24,23,24,0.58,50,49,52,1.53
+Procyon cancrivorus,1,24,24,24,,17,17,17,
+Procyon lotor,2,27,26,28,1.41,22,22,23,0.71
+Ursidae,,,,,,,,,
+Ursus arctos,1,–,–,–,–,27,27,27,
+Chiroptera,,,,,,,,,
+Emballonuridae,,,,,,,,,
+Balantiopteryx plicata,3,4,3,4,0.58,4,3,4,0.58
+Emballonura atrata,3,3,2,3,0.58,4,2,4,1.15
+Peropteryx kappleri,3,5,4,5,0.58,3,3,5,1.15
+Saccolaimus peli,3,5,3,5,1.15,4,4,4,0.00
+Saccopteryx bilineata,3,3,3,3,0.00,4,4,5,0.58
+Hipposideridae,,,,,,,,,
+Hipposideros commersoni,3,7,6,10,2.08,9,6,11,2.52
+Megadermatidae,,,,,,,,,
+Megaderma lyra,3,7,3,9,3.06,12,10,12,1.15
+Molossidae,,,,,,,,,
+Eumops perotis,3,5,4,6,1.00,5,3,6,1.53
+Molossus sinaloae,3,2,2,3,0.58,3,0,3,1.73
+Natalidae,,,,,,,,,
+Natalus stramineus,3,4,3,4,0.58,3,3,4,0.58
+Nycteridae,,,,,,,,,
+Nycteris thebaica,3,3,2,3,0.58,10,8,12,2.00
+Phyllostomidae,,,,,,,,,
+Anoura geoffroyi,3,7,7,8,0.58,11,10,12,1.00
+Artibeus fraterculus,3,10,9,11,1.00,9,8,11,1.53
+Brachyphylla cavernarum,3,9,7,9,1.15,10,9,12,1.53
+Carollia brevicauda,3,8,6,9,1.53,10,8,11,1.53
+Desmodus rotundus,3,6,5,7,1.00,8,7,8,0.58
+Glossophaga soricina,3,7,7,7,0.00,8,7,8,0.58
+Monophyllus redmani,3,8,8,9,0.58,9,8,12,2.08
+Phyllostomus discolor,3,8,6,10,2.00,11,3,12,4.93
+Platyrrhinus aurarius,3,10,7,11,2.08,10,10,11,0.58
+Rhinophylla pumilio,3,5,5,5,0.00,9,7,9,1.15
+Sturnira lilium,3,8,7,8,0.58,7,5,8,1.53
+Uroderma bilobatum,3,7,7,9,1.15,6,5,6,0.58
+Pteropodidae,,,,,,,,,
+Eonycteris spelaea,3,13,12,14,1.00,9,7,12,2.52
+Harpyionycteris whiteheadi,3,11,11,12,0.58,12,11,13,1.00
+Nyctimene albiventer,3,13,13,16,1.73,8,7,10,1.53
+Ptenochirus jagori,3,12,12,12,0.00,10,9,11,1.00
+Pteropus conspicillatus,1,21,21,21,,20,20,20,
+Pteropus neohibernicus,3,5,5,8,1.73,5,5,7,1.15
+Rousettus amplexicaudatus,3,9,9,9,0.00,12,11,14,1.52
+Rhinolophidae,,,,,,,,,
+Rhinolophus affinis,3,6,6,6,0.00,8,7,9,1.00
+Rhinolophus rufus,3,5,5,5,0.00,10,8,10,1.15
+Vespertilionidae,,,,,,,,,
+Kerivoula papillosa,3,4,3,4,0.58,3,3,3,0.00
+Miniopterus schreibersii,3,5,4,6,1.00,3,3,4,0.58
+Myotis nigricans,3,6,6,6,0.00,8,7,9,1.00
+Otonycteris hemprichii,3,7,6,8,1.00,4,4,6,0.57
+Scotophilus dinganii,3,5,4,5,0.58,4,3,5,1.00
+Cingulata,,,,,,,,,
+Dasypodidae,,,,,,,,,
+Dasypus novemcinctus,2,7,7,8,0.71,14,11,18,4.95
+Dermoptera,,,,,,,,,
+Cynocephalus volan,4,20,16,23,2.94,17,5,25,8.41
+Galeopterus variegates,5,18,16,21,1.87,10,8,19,4.87
+Erinaceomorpha,,,,,,,,,
+Erinaceidae,,,,,,,,,
+Atelerix algirus,2,13,13,14,0.71,27,23,32,6.36
+Erinaceus europaeus,3,15,14,15,0.58,20,20,22,1.56
+Hemiechinus auritus,3,14,14,15,0.58,22,19,22,1.73
+Lagomorpha,,,,,,,,,
+Leporidae,,,,,,,,,
+Oryctolagus cuniculus,2,16,16,17,0.71,,,,
+Sylvilagus audubonii,3,29,25,31,3.06,12,9,16,3.51
+Lepus americanus,3,29,27,31,2.00,17,12,19,3.61
+Ochotonidae,,,,,,,,,
+Ochotona princeps,3,21,20,27,3.79,15,14,22,4.36
+Primates,,,,,,,,,
+Aotidae,,,,,,,,,
+Aotus lemurinus,3,22,20,23,1.53,20,20,23,1.73
+Aotus nigriceps,3,23,20,24,2.08,17,16,24,4.36
+Aotus trivirgatus,3,25,17,35,9.02,19,17,24,3.61
+Atelidae,,,,,,,,,
+Alouatta belzebul,1,18,18,18,,37,37,37,
+Alouatta caraya,3,17,16,19,1.53,27,26,31,2.64
+Alouatta palliata,3,29,23,29,3.78,18,15,24,4.58
+Alouatta seniculus,2,14,14,15,0.71,23,22,24,1.41
+Ateles belzebuth,2,29,26,32,4.24,24,24,24,0.00
+Ateles fusciceps,1,30,30,30,,25,25,25,
+Ateles geoffroyi,3,19,12,26,7.00,31,22,34,6.24
+Lagothrix lagotricha,3,33,11,34,13.00,31,8,31,13.28
+Cebidae,,,,,,,,,
+Callimico goeldii,2,16,13,19,4.24,10,9,11,1.41
+Callithrix argentata,3,15,14,20,3.21,12,12,15,1.73
+Callithrix humeralifer,1,17,17,17,,13,13,13,
+Callithrix jacchus,3,11,9,13,2.00,17,12,25,6.56
+Callithrix pygmaea,3,11,10,13,1.53,10,7,10,1.73
+Cebus albifrons,3,26,25,32,2.00,35,34,37,1.53
+Cebus apella,3,17,17,24,4.04,32,19,26,1.53
+Cebus capucinus,3,8,3,15,6.03,30,29,30,0.58
+Leontopithecus rosalia,3,15,15,19,2.31,10,7,11,2.08
+Saguinus fuscicollis,3,13,12,14,1.00,17,8,17,5.20
+Saguinus geoffroyi,3,13,11,15,2.00,9,9,14,2.89
+Saguinus imperator,3,12,10,14,2.00,10,10,10,0.00
+Saguinus midas,2,17,15,20,3.54,21,19,23,2.83
+Saguinus mystax,3,14,9,19,5.00,8,6,10,2.00
+Saguinus oedipus,3,11,10,13,1.53,18,18,19,0.58
+Saimiri sciureus,6,46,40,54,4.80,23,22,34,4.62
+Cercopithecidae,,,,,,,,,
+Cercocebus ascanius,5,40,37,43,4.23,32,32,32,
+Cercopithecus diana,1,33,33,33,,40,40,40,
+Cercopithecus mitis,3,31,29,36,3.61,36,35,40,2.65
+Cercopithecus nictitans,1,31,31,31,,33,33,33,
+Cercopithecus talapoin,1,33,33,33,,,,,
+Chlorocebus aethiops,3,29,26,34,4.04,39,34,54,10.41
+Colobus guereza,2,31,30,32,1.41,23,20,25,3.54
+Erythrocebus patas,3,30,30,32,1.15,52,48,56,4.00
+Macaca assamensis,3,42,40,65,13.89,36,30,41,5.51
+Macaca fascicularis,3,35,35,39,2.31,52,52,55,3.62
+Macaca mulatta,3,46,38,46,4.61,43,42,45,2.12
+Macaca nemestrina,3,28,20,32,6.11,42,32,46,7.21
+Nasalis larvatus,3,33,33,40,4.04,31,28,32,2.08
+Papio hamadryas,3,59,58,61,1.73,57,53,62,2.83
+Presbytis entellus,1,41,41,41,,33,33,33,
+Pygathrix nemaeus,3,52,52,62,5.77,39,36,45,4.58
+Theropithecus gelada,3,53,45,57,6.11,58,50,60,5.29
+Trachypithecus obscurus,3,28,28,32,2.31,33,33,39,3.46
+Cheirogaleidae,,,,,,,,,
+Cheirogaleus major,2,19,17,22,3.54,6,5,7,1.41
+Microcebus murinus,3,21,19,22,1.53,12,9,12,1.73
+Galagidae,,,,,,,,,
+Galago demidoff,3,11,10,11,0.58,12,10,13,1.53
+Galago moholi,3,16,15,18,1.53,9,7,13,3.06
+Galago senegalensis,3,19,19,24,2.89,11,10,14,2.08
+Otolemur crassicaudatus,3,22,10,26,8.33,10,10,15,2.89
+Otolemur garnettii,3,22,22,25,1.73,12,10,12,1.15
+Hominidae,,,,,,,,,
+Gorilla gorilla,2,0,0,0,0.00,12,10,15,3.54
+Pan troglodytes,5,0,0,0,0.00,22,17,23,2.51
+Pongo pygmaeus,2,0,0,0,0.00,59,54,64,7.07
+Hylobatidae,,,,,,,,,
+Hylobates agilis,3,39,34,40,3.21,29,25,31,3.06
+Hylobates lar,3,27,21,34,6.51,34,28,34,3.46
+Hylobates muelleri,2,30,30,30,0.00,33,31,35,2.83
+Nomascus concolor,2,25,23,27,2.85,27,27,35,5.68
+Lemuridae,,,,,,,,,
+Eulemur fulvus,1,36,36,36,,14,14,14,
+Eulemur macaco,5,40,31,44,6.12,14,11,17,2.77
+Eulemur mongoz,3,34,24,45,10.50,14,13,16,1.53
+Eulemur rubriventer,2,28,25,31,4.24,12,10,15,3.54
+Lemur catta,2,29,28,31,2.12,9.5,9,10,0.71
+Varecia variegata,3,37,33,43,5.03,12,11,16,2.65
+Lorisidae,,,,,,,,,
+Arctocebus calabarensis,2,7,7,7,0.00,7,6,8,1.41
+Loris tardigradus,3,12,10,15,2.52,5,5,6,0.58
+Nycticebus coucang,3,25,23,29,3.06,15,15,20,2.89
+Perodicticus potto,2,24,22,27,3.54,13,11,15,2.83
+Pitheciidae,,,,,,,,,
+Cacajao calvus,3,25,23,27,2.00,26,25,26,0.58
+Cacajao melanocephalus,3,19,18,21,1.53,30,29,32,1.53
+Callicebus cupreus,3,22,21,24,1.53,22,21,24,1.53
+Callicebus moloch,1,19,19,19,,26,26,26,
+Chiropotes satanas,2,19,18,20,1.41,24,16,33,12.02
+Pithecia aequatorialis,3,16,11,17,3.21,28,23,28,2.89
+Pithecia monachus,2,9,8,11,2.12,27,25,30,3.54
+Tarsiidae,,,,,,,,,
+Tarsius bancanus,3,12,11,12,0.58,14,12,16,2.00
+Tarsius syrichta,3,15,15,19,2.31,11,11,12,0.58
+Tarsius tarsier,1,17,17,17,,15,15,15,
+Rodentia,,,,,,,,,
+Castoridae,,,,,,,,,
+Castor canadensis,4,21,19,23,1.62,26,24,26,1.15
+Dipodidae,,,,,,,,,
+Jaculus jaculus,3,59,54,65,5.51,53,53,54,4.93
+Muridae,,,,,,,,,
+Aethomys kaiseri,3,32,27,35,4.04,34,34,38,2.31
+Crateromys schadenbergi,3,37,34,38,2.06,35,30,37,3.61
+Dipodillus campestris,3,45,38,46,4.36,27,26,30,2.08
+Hydromys chrysogaster,1,55,55,55,,12,12,12,
+Leopoldamys sabanus,3,41,40,45,2.65,37,33,40,3.51
+Meriones crassus,3,43,34,44,5.51,21,20,25,2.65
+Otomys irroratus,3,52,50,53,1.53,26,23,27,2.08
+Rattus rattus,3,39,35,40,2.65,30,27,33,3.00
+Sciuridae,,,,,,,,,
+Callosciurus caniceps,3,27,27,30,1.73,23,23,29,3.46
+Callosciurus erythraeus,3,23,23,25,1.15,26,23,26,1.73
+Callosciurus finlaysoni,3,23,22,23,0.58,18,18,25,4.04
+Cynomys ludovicianus,3,27,23,27,2.31,26,25,27,1.00
+Dremomys pernyi,2,21,20,23,2.12,26,25,27,1.41
+Dremomys rufigenis,3,21,19,21,1.15,16,14,16,1.15
+Glaucomys sabrinus,3,25,23,25,1.15,16,14,17,1.53
+Glaucomys volans,3,25,23,25,1.15,12,9,15,3.00
+Hylopetes alboniger,1,20,20,20,,24,24,24,
+Marmota monax,3,23,23,23,0.00,35,31,40,6.36
+Microsciurus flaviventer,5,24,20,24,1.79,20,18,23,1.95
+Paraxerus ochraceus,3,22,21,22,0.58,21,19,22,1.53
+Paraxerus palliatus,3,21,21,22,0.58,22,10,27,8.74
+Protoxerus stangeri,3,21,19,21,1.15,26,24,28,2.83
+Ratufa affinis,3,21,20,25,2.65,24,23,26,1.53
+Ratufa bicolor,2,23,22,25,2.12,45,44,46,1.41
+Sciurotamias davidianus,3,27,26,28,1.00,27,22,28,3.21
+Sciurus aberti,2,22,22,23,0.71,24,22,26,2.83
+Sciurus carolinensis,3,21,21,22,0.58,25,22,28,3.00
+Sciurus niger,3,20,19,20,0.58,20,20,23,1.73
+Spermophilus leptodactylus,3,23,20,23,1.73,20,19,22,1.53
+Spermophilus beecheyi,3,25,23,27,2.00,29,28,32,2.08
+Spermophilus columbianus,3,19,16,20,2.08,16,15,18,1.53
+Spermophilus richardsonii,1,16,16,16,,20,20,20,
+Spermophilus spilosoma,3,17,16,17,0.58,17,16,17,0.58
+Spermophilus tridecemlineatus,3,17,16,18,1.00,15,14,16,1.00
+Tamiasciurus hudsonicus,3,25,21,26,2.65,18,18,19,0.58
+Tamiops macclellandi,3,21,20,23,1.53,13,11,15,2.00
+Xerus erythropus,3,13,13,14,0.58,18,18,18,0.00
+Tupaiidae,,,,,,,,,
+Dendrogale melanura,2,15,14,17,2.12,29,28,30,1.41
+Tupaia glis,3,11,11,15,2.31,6,5,10,2.65
+Tupaia javanica,1,15,15,15,,12,12,12,
+Tupaia minor,3,14,13,14,0.58,8,6,8,1.15
+Tupaia montana,3,14,13,15,1.00,18,10,18,4.62
+Tupaia palawanensis,3,22,19,24,2.52,12,10,15,2.52
+Solenodontidae,,,,,,,,,
+Solenodon paradoxus,1,42,42,42,,56,56,56,
+Soricidae,,,,,,,,,
+Blarina brevicauda,3,38,36,45,4.73,19,16,20,2.08
+Neomys fodiens,4,57,52,60,3.30,35,30,35,2.50
+Sorex araneus,3,57,56,58,1.00,16,13,17,2.08
+Suncus megalura,3,53,53,56,1.73,20,19,23,2.08
+Suncus murinus,3,43,42,44,1.00,16,16,16,0.00
+Crocidura hildegardeae,1,76,76,76,,28,28,28,
+Crocidura russula,3,38,36,40,2.00,17,15,20,2.52
+Talpidae,,,,,,,,,
+Condylura cristata,3,15,12,17,2.52,24,21,25,2.08
+Scalopus aquaticus,3,8,6,9,1.53,37,36,38,1.41
+Scaptonyx fusicaudus,1,19,19,19,,36,36,36,
+Talpa europaea,3,16,16,20,2.31,34,32,38,3.06
+Metatherian,,,,,,,,,
+Dasyuromorphia,,,,,,,,,
+Dasypodidae,,,,,,,,,
+Dasyuroides byrnei,1,39,39,39,,22,22,22,
+Dasyurus hallucatus,5,30,30,38,3.49,23,22,29,2.92
+Dasyurus maculatus,3,33,24,34,5.51,27,26,29,1.52
+Dasyurus viverrinus,1,26,26,26,,21,21,21,
+Antechinus swainsonii,3,28,25,35,5.13,19,16,25,4.58
+Didelphidae,,,,,,,,,
+Caluromys derbianus,3,34,32,34,1.15,15,10,15,2.89
+Caluromys lanatus,2,26,24,28,2.83,14,14,14,0.00
+Caluromys philander,1,25,25,25,,16,16,16,
+Didelphis albiventris,3,22,20,23,1.53,19,19,20,0.58
+Didelphis marsupialis,3,26,19,28,4.73,22,20,26,3.06
+Marmosa murina,3,23,21,24,1.53,16,15,19,2.08
+Metachirus nudicaudatus,3,25,25,29,2.31,17,12,20,4.04
+Monodelphis domestica,3,25,23,26,1.53,17,15,17,1.15
+Philander opossum,3,25,24,25,0.58,15,13,15,1.15
+Thylamys elegans,3,23,22,23,0.58,16,13,17,2.08
+Lutreolina crassicaudata,1,23,23,23,,17,17,17,
+Myrmecobiidae,,,,,,,,,
+Myrmecobius fasciatus,1,8,8,8,,8,8,8,
+Macropodidae,,,,,,,,,
+Thylogale billardierii,3,26,25,26,0.58,29,26,30,2.08
+Petauridae,,,,,,,,,
+Dactylopsila trivirgata,1,15,15,15,,17,17,17,
+Petaurus breviceps,3,19,18,19,0.58,14,13,17,2.08
+Phalangeridae,,,,,,,,,
+Phalanger orientalis,3,20,19,22,1.53,20,20,24,2.31
+Trichosurus caninus,2,35,32,39,4.95,35,35,35,0.00
+Trichosurus vulpecula,5,37,32,37,2.89,29,29,49,5.48
+Phascolarctidae,,,,,,,,,
+Phascolarctos cinereus,1,29,29,29,,10,10,10,
+Potoroidae,,,,,,,,,
+Aepyprymnus rufescens,3,25,25,33,4.62,15,11,15,2.31
+Bettongia penicillata,2,28,26,30,2.83,19,18,20,1.41
+Potorous tridactylus,2,23,23,23,0.00,17,16,19,2.12
+Pseudocheiridae,,,,,,,,,
+Hemibelideus lemuroides,2,24,24,25,0.71,16,14,18,2.83
+Petauroides volans,4,32,31,37,2.83,22,17,24,3.10
+Pseudochirops cupreus,3,39,37,42,2.52,22,21,30,4.93
+Vombatidae,,,,,,,,,
+Vombatus ursinus,4,58,52,60,3.56,50,48,53,9.39
+Peramelidae,,,,,,,,,
+Isoodon obesulus,3,–,–,–,–,11,7,14,2.88
+Perameles gunnii,3,15,13,18,2.52,10,9,14,2.65
+Perameles nasuta,1,17,17,17,,9,9,9,

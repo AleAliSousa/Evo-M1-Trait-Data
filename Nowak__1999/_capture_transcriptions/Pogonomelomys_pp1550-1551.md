@@ -1,0 +1,19 @@
+# Pogonomelomys (Nowak 1999, vol. 2, printed pp. 1550–1551)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the right-hand column of p. 1550, below the end of Coccymys; the account ends in the left-hand column of p. 1551, where Xenuromys follows. Its photograph caption stands at the foot of p. 1550 and is placed here in position. Note the heading prints the authority on its own line under the heading ("Rümmler, 1936"), as shown, and the compressed range "130–90 mm" is kept as printed.
+
+[p. 1550]
+RODENTIA; MURIDAE; Genus POGONOMELOMYS
+Rümmler, 1936
+Rümmler's Mosaic-tailed Rats
+There are three species (Flannery 1990b; Laurie and Hill 1954; Menzies and Dennis 1979):
+P. mayeri, mountains of northern and western New Guinea;
+P. bruijni, south-central mainland New Guinea, Salawati Island off extreme western New Guinea;
+P. sevia, mountains of northeastern New Guinea.
+The name Rattus shawmayeri, which was associated with Niviventer eha by Laurie and Hill (1954) and with the subgenus Stenomys of Rattus by Misonne (1969), is probably a synonym of Pogonomelomys ruemmleri (G. G. George 1979), which in turn has recently been transferred to the new genus Coccymys (see account thereof). Like ruemmleri, P. sevia differs substantially from the remaining two species of Pogonomelomys. Menzies (1990b) erected for it the separate genus Abeomelomys, but Musser and Carleton (in Wilson and Reeder 1993) did not consider the differences to warrant generic status.
+Head and body length is 130–90 mm and tail length is about 140–210 mm. Two adult male P. sevia weighed 57.1 and 64.7 grams (Dwyer 1975b), and two female P. mayeri weighed 75 and 110 grams (Flannery 1990a). The dorsal pelage of P. bruijni is slightly crisp, and that of P. sevia is long and dense. The upper parts are brownish, usually reddish brown or dark brown, and the underparts are white or grayish. The hands and feet are yellowish brown to white.
+[p. 1550 — photograph caption, at the foot of the page]
+Rümmler's mosaic-tailed rat (Pogonomelomys sp.), photo by J. I. Menzies.
+[p. 1551]
+The tail is prehensile. Each of the six-sided scales on the tail has one, three, or many hairs. The feet have large claws. Females have four mammae. According to Menzies (1990b), the skull of P. mayeri and P. bruijni is short and broad with more or less parallel zygomata; the zygomatic plate is narrow, without a shoulder; the incisive foramina are short, not reaching the level of the first molars; the second upper molar has an incipient or actual anterolabial cusp; and the third upper molar is comparatively large, with anterior and posterior lophs completely or partially separate. In P. sevia, which Menzies assigned to the new genus Abeomelomys, the skull is rather short but has an elongate cranium and the incisive foramina are relatively long. P. sevia also can be distinguished by its gray-based, rather than pure white, ventral fur. One species, P. bruijni, occurs in lowland rainforest, and the others inhabit montane forest or alpine grassland at elevations as high as 3,300 meters. Both P. bruijni and P. sevia are evidently solitary and arboreal and appear to nest in tree hollows off the ground beneath dead fronds of pandanus palms. Observations suggest that P. sevia begins to breed in early October and that pregnancy may be concurrent with lactation. Two females taken in October were pregnant, with a single embryo (Dwyer 1975b). A female P. mayeri taken in April had two young, and another taken in July probably had just ceased lactating (Flannery 1990b). The IUCN classifies P. bruijni as critically endangered, noting that it occurs in a very small area and is expected to decline through continued loss of habitat.
+[Pogonomelomys ends in the left-hand column of p. 1551. Xenuromys follows.]

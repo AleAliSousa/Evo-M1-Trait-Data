@@ -1,0 +1,17 @@
+# Berylmys (Nowak 1999, vol. 2, printed pp. 1575–1576)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the right-hand column of p. 1575, below the end of Leopoldamys; the account ends in the left-hand column of p. 1576 and has no photograph caption — the photograph at the top of p. 1575 is Leopoldamys's. Mastomys follows. Note the heading prints the authority on its own line under the heading ("Ellerman, 1947"), as shown, and the species list is printed as a single run-on paragraph separated by semicolons, as filed here.
+
+[p. 1575]
+RODENTIA; MURIDAE; Genus BERYLMYS
+Ellerman, 1947
+White-toothed Rats
+There are four species (Musser and Newcomb 1983):
+B. manipulus, Assam, northern and central Burma; B. berdmorei, southern Burma to Viet Nam, Con Son Island; B. mackenziei, Assam, central and southern Burma, Sichuan (south-central China), southern Viet Nam; B. bowersi, Assam to southeastern China and Malay Peninsula, northwestern Sumatra.
+Berylmys originally was described as a subgenus of Rattus. Misonne (1969), however, assigned its species to Bullimus, which he regarded as another subgenus of Rattus. Marshall (in Lekagul and McNeely 1977) again recognized Berylmys itself as a subgenus of Rattus. Musser and Newcomb (1983) considered it a full genus with affinity to perhaps Sundamys on the one hand and to Maxomys, Niviventer, and Leopoldamys on the other. Except as noted, the information for the remainder of this account was taken from Musser and Newcomb (1983).
+Head and body length is 135–300 mm, tail length is 140–310 mm, and weight is 177–650 grams. The pelage is dense and crisp. The upper parts of living animals are usually iron gray and sharply demarcated from the white underparts. The tail is monocolored in some populations and bicolored in others; in the latter case the basal portion is dark and the distal section or just the tip is white. The ears are large and dark brown. The upper surfaces of the feet are white, gray, or brown. The hind feet are long and narrow.
+[p. 1576]
+Females of B. bowersi have 8 mammae, and females of the other species have 10.
+From Rattus, Berylmys can be distinguished by the texture and coloration of the fur and by the sharp demarcation between dorsum and venter. In Berylmys the braincase is triangular in dorsal view, and its dorsolateral margins, as well as those of the postorbital and interorbital regions, are outlined by weak and low ridges. In Rattus the cranium is rectangular in dorsal outline, the most conspicuous feature being the high and thick ridges that define the dorsolateral margins from the interorbital region to the occiput. Also in Berylmys the incisor teeth are usually white to pale orange in color, whereas those of Rattus are always bright orange.
+All the species of Berylmys live in tropical forest or scrub, sometimes in marshy areas and sometimes around the margins of cultivated fields. They are primarily terrestrial and dwell in burrows in the ground. Specimens have been collected at elevations from about 80 to 2,800 feet. The diet includes leaves, grass, seeds, fruits, insects, molluscs, and earthworms. According to Medway (1978), B. bowersi is remarkably tame; even adults caught in the wild are immediately docile. Litter size in this species is two to five young, and some individuals caught as adults have survived 35 months in captivity.
+[Berylmys ends in the left-hand column of p. 1576. Mastomys follows.]

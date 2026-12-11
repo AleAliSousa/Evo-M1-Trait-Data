@@ -1,0 +1,23 @@
+# Peroryctes (Nowak 1999, vol. 1, printed p. 81)
+
+Transcription: strict verbatim from the rendered page images of Walker's Mammals of the World (6th ed.), archive.org item walkersmammalsof0000nowa, Dec 11, 2026, read at maximum zoom one column at a time. The page image governs over the viewer's text layer, which drops small words and contradicts the image on numbers. Misprints and compressed ranges are kept exactly as printed; [p. N] markers show printed-page boundaries. Heading: p. 81, left-hand column (authority on the heading line, as filed below); the account fills p. 81 and ends in the right-hand column; the next order, Notoryctemorpha, begins on p. 82. Peroryctes is a Tier 3 genus in the master checklist (not on the 527-genus worklist); this capture is banked for the Tier 3 build. Its index entry (69, 76, 81) was verified in the Dec 11, 2026 index re-read, resolving the long-standing open flag: the account page was never blank — the account is this single page. There is no photograph caption inside the account itself; two captions depicting Peroryctes fall outside the account span and are filed at the end of this file with their locations noted (p. 77, inside the Peroryctidae family account, and p. 80, the plate immediately before the heading).
+
+[p. 81]
+
+PERAMELEMORPHIA; PERORYCTIDAE;
+Genus PERORYCTES Thomas, 1906
+New Guinean Bandicoots
+
+There are two species (Flannery 1995; Ziegler 1977): P. raffrayana, New Guinea and Japen Island to northwest; P. broadbenti (giant bandicoot), southeastern New Guinea.
+
+Kirsch and Calaby (1977) did not separate P. broadbenti from P. raffrayana, but Ziegler (1977) argued that the two are distinct and seem to occur together in southeastern Papua New Guinea. The latter arrangement was accepted by Groves and Flannery (1990), who also transferred the species P. longicauda and P. papuensis to the genus Microperoryctes. Kirsch et al. (1990) agreed that P. longicauda is not immediately related to the other species of Peroryctes but suggested that it has closer affinity to Echymipera.
+
+Measurements (based in part on Lidicker and Ziegler 1968) are: P. raffrayana, head and body length 175–384 mm, tail length 110–230 mm; and P. broadbenti, head and body 394–558 mm, tail 118–335 mm. Flannery (1990b) listed weights of 650–1,000 grams for P. raffrayana, and George and Maynes (1990) referred to a specimen of P. broadbenti that weighed 4.9 kg. In P. raffrayana the upper parts are dark brown with a slight mixture of black, and the underparts are white, brownish yellow, or buff. P. broadbenti also is dark brown dorsally but has reddish buff on the flanks and is near white ventrally. The fur of Peroryctes is comparatively soft and long, not spinous as in Echymipera. Flannery (1990b) stated that Peroryctes has much longer and narrower hind feet than do other peroryctids and can be further differentiated from Microperoryctes by having a single pair of posterior palatal vacuities rather than two.
+
+New Guinean bandicoots dwell mainly in upland forests. Ziegler (1977) gave altitudinal ranges of 60–3,900 meters for P. raffrayana and 0–2,700 meters for P. broadbenti. He also noted that P. raffrayana is rare below 500 meters, occurs primarily in dense forest, and avoids grassland. The hind foot seems to be adapted for leaping in P. raffrayana. Collins (1973) wrote that New Guinean bandicoots are terrestrial, nocturnal, and apparently solitary. Flannery (1990b) reported that P. raffrayana apparently is a rare inhabitant of undisturbed forest, that it may feed on fruit, and that some specimens have been taken from nests; a female with a pouch young was found in August or September. Dwyer (1983) collected a 600-gram female P. raffrayana with a 13-gram pouch young in December. A specimen of P. raffrayana lived in captivity for three years and three months (Jones 1982).
+
+According to George and Maynes (1990), the great size of P. broadbenti renders it vulnerable to hunting pressure. It occupies a very restricted range, is presumably rare, and may already be extinct, though there remain extensive tracts of suitable habitat with a sparse human population. P. raffrayana is more widespread and common but also is subject to hunting.
+
+[Photograph captions depicting Peroryctes, outside the account span, locations as noted]
+[p. 77, in the Peroryctidae family account] New Guinean bandicoot (Peroryctes sp.), ventral view of pouch of the female and the long claws, photo from American Museum of Natural History, Archbold Expedition Collection.
+[p. 80, photo plate immediately before the Peroryctes heading] New Guinean bandicoot (Peroryctes raffrayana), photo by Pavel German.

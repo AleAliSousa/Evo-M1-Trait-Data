@@ -1,0 +1,12 @@
+# Canariomys (Nowak 1999, vol. 2, printed pp. 1601–1602)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the right-hand column of p. 1601, below the end of Aethomys; the account ends in the left-hand column of p. 1602, where Dasymys follows. There is no photograph or caption for Canariomys itself (the photographs at the tops of pp. 1601 and 1602 belong to Aethomys and Dasymys respectively). Note the heading prints the authority on its own line under the heading ("Crusafont-Pairo and Petter, 1964"), as shown. The genus is extinct, known from subfossil and fossil remains.
+
+[p. 1601]
+RODENTIA; MURIDAE; Genus CANARIOMYS
+Crusafont-Pairo and Petter, 1964
+Giant Canary Islands Rat
+The single Recent species, C. tamarani, is known only by subfossil remains found on Gran Canaria in the central Canary Islands. They are Holocene in age, the latest dating from about 2,000 years ago. Another species, C. bravoi, is known by Pliocene and early Pleistocene fossils from Tenerife Island in the eastern Canaries. C. tamarani apparently is related phylogenetically to Arvicanthis, but there is some question about the affinity of C. bravoi. As the latter is the type species of Canariomys, it may ultimately be necessary to transfer C. tamarani to another genus (Crusafont-Pairo and Petter, 1964; Hutterer, López-Martínez, and Michaux 1988; Musser and Carleton in Wilson and Reeder 1993).
+[p. 1602]
+Canariomys was a large rat with a skull more than twice as large as the skull of the other endemic Canary Islands rodent, Malpaisomys. Whereas the latter genus shows a close superficial resemblance to Nesoryzomys of the Galapagos Islands, Canariomys has a shape very similar to that of Megaoryzomys, a larger genus of the Galapagos. This is a remarkable example of convergent evolution in rodents of the Canaries and Galapagos, which belong to unrelated subfamilies of Muridae. The dental characters of Canariomys tamarani generally resemble those of Arvicanthis niloticus, which occurs on nearby mainland North Africa. However, in C. tamarani the teeth are semihypsodont (brachyodont in A. niloticus) and there are anterior median cusps and a large posterior cingulum on the first lower molar (absent in A. niloticus). C. tamarani is classed as extinct by the IUCN.
+[Canariomys ends in the left-hand column of p. 1602. Dasymys follows.]

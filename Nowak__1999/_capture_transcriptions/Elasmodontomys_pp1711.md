@@ -1,0 +1,11 @@
+# Elasmodontomys (Nowak 1999, vol. 2, printed p. 1711)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the left-hand column of p. 1711, immediately after Quemisia ends on that page; the account is a single paragraph and ends in the same column. The heading prints the family and genus on one line and the authority on the next, as shown: "RODENTIA; HEPTAXODONTIDAE; Genus ELASMODONTOMYS / Anthony, 1916". No common-name line is printed. Its photograph caption stands at the foot of the right-hand side of p. 1711, filed here in sequence (the caption at the foot of the left-hand side of p. 1711 is Quemisia's and is filed with that genus). Kept exactly as printed: the locality "Utado". Non-worklist genus: capture banked; no inventory row.
+
+[p. 1711]
+RODENTIA; HEPTAXODONTIDAE; Genus ELASMODONTOMYS
+Anthony, 1916
+The single species, E. obliquus, is known only by osseous material from cave deposits at Utado, Morovis, and Ciales in Puerto Rico (E. R. Hall 1981). The genus Heptaxodon Anthony, 1917, with the single species H. bidens, evidently was based on young individuals of E. obliquus and now is considered a synonym of the latter (Ray 1964). Elasmodontomys appears to have been about the size of a paca (Agouti) and to have had a heavy body. The skull resembles that of a nutria (Myocastor); it is flat-topped and has rather large, laterally compressed bullae. The short bones of the digits indicate that Elasmodontomys was terrestrial rather than arboreal. Available evidence suggests that this genus was distributed throughout the forested parts of Puerto Rico. Its remains are abundant, but it apparently was hunted to extinction by Amerindian peoples, disappearing prior to the arrival of European explorers (Morgan and Woods 1986; Woods 1989c). It is classified as extinct by the IUCN.
+[p. 1711 — photograph caption, the two photographs at the foot of the right-hand side of the page]
+Elasmodontomys obliquus, photos from American Museum of Natural History.
+[Elasmodontomys ends in the left-hand column of p. 1711. Amblyrhiza follows in the right-hand column of the same page.]

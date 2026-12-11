@@ -1,0 +1,17 @@
+# Stochomys (Nowak 1999, vol. 2, printed pp. 1599–1600)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the right-hand column of p. 1599, below the end of Mylomys; the account ends in the left-hand column of p. 1600, where Aethomys follows, and its photograph caption stands on p. 1600 — placed here at the end. Note the heading prints the authority on its own line under the heading ("Thomas, 1926"), as shown, and the compressed range "120–72 mm" is kept exactly as printed.
+
+[p. 1599]
+RODENTIA; MURIDAE; Genus STOCHOMYS
+Thomas, 1926
+Target Rat
+The single species, S. longicaudatus, is found from Togo to western Uganda. This species, along with Dephomys defua, sometimes has been placed in Rattus or Aethomys. Both Misonne (1969) and Rosevear (1969), however, used the generic names Stochomys for S. longicaudatus and Dephomys for D. defua. Some subsequent authorities (Cole 1975; Misonne in Meester and Setzer 1977; Misonne and Verschuren 1976) recognized Stochomys as a genus that includes Dephomys. Then Van der Straeten (1984) again concluded that Dephomys warrants generic rank, and this procedure was followed by Carleton and Musser (1984), Corbet and Hill (1991), and Musser and Carleton (in Wilson and Reeder 1993). Musser and Carleton noted further that Stochomys is not even related to Dephomys but is phylogenetically close to Aethomys.
+Except as noted, the remainder of this account is based on Happold (1987), Kingdon (1974b), and Rosevear (1969). Head and body length is 120–72 mm, tail length is 177–250 mm, and weight is 45–104 grams. The pelage is long and rather coarse. Remarkably long guard hairs project above the general coat contour. The common name of the genus is derived from the fancied resemblance of these bristles to arrows sticking in a target. The upper parts, face, and neck are reddish brown, becoming more gray on the flanks, and the underparts are white. Both the long tail and the small to moderate-sized ears appear to be naked but are sparsely covered with short hairs.
+Stochomys is readily distinguished from related murids by its large size, its relatively long and seemingly naked tail, and the peculiarities of its pelage. The hands and feet each have five digits. The thumb is greatly reduced and bears a flat nail. Females have six mammae.
+[p. 1600]
+The target rat is found principally in rainforest, where it has been collected in swampy and densely vegetated areas, but some individuals occur in secondary forest and oil palm plantations. Activity is mainly nocturnal and terrestrial. Captives have constructed spherical nests of shredded grass. Examination of stomach contents indicates that Stochomys feeds largely on fruit but also takes some green vegetation and insects (Misonne and Verschuren 1976; Rahm 1972). A female used a home range of only 0.15 ha. in a two-year period (Happold 1977).
+A pregnant female carrying two embryos was taken on 20 July in Cameroon, and young individuals were found there from 24 July to 3 August. In Nigeria pregnancies in this species were recorded in March and June, and young were found in January, June, and December; two litters each contained three young. Breeding appears to take place year-round in East Africa.
+[p. 1600 — photograph caption]
+Target rat (Stochomys longicaudatus), photo by J. R. Malcolm and J. C. Ray.
+[Stochomys ends in the left-hand column of p. 1600. Aethomys follows.]

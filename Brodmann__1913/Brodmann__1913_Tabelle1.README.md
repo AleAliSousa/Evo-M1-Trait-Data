@@ -43,10 +43,9 @@ this) + the public TSV `__Public/comparative-data/Verhandlungen%3A85%3A200-240_T
 ## Remaining Brodmann tables (not yet built)
 This paper has five more tables worth mining for additional species/regions:
 - **Tabelle 2** (p.~24) — individual European + brain-weight values.
-- **Tabelle 3** (p.25) — regional surface measurements (the block Smaers's 4 regions come from).
 - **Tabelle 4 & 5** (pp.29–36) — visual cortex (Sehfläche) surface, absolute & relative.
 - **Tabelle 6** (p.42) — olfactory cortex (Riechfläche) surface.
-Building these would capture the extra species/regions beyond Smaers's primate subset.
+**Tabelle 3** (printed p. 219) was built on 2026-12-10 — see `Brodmann__1913_Tabelle3.README.md` (registered in `__ReadMeAddON.xlsx`). Building the remaining tables would capture the extra species/regions beyond Smaers's primate subset.
 
 Pipeline: Source → Snapshot ✅ → Data readable ✅ → definitions ✅ → README ✅ → catalog row (added) · comparison vs Smaers subset ⬜.
 

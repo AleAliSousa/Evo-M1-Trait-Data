@@ -1,5 +1,9 @@
-# Original macaque tracer results from Tables 1–2 (p. 465) and three located passages.
-item_name <- "Boussaoud_etal_1990_Connectivity"
+# Original macaque tracer results from Table 1 (p. 465) and one located passage.
+# Split from the former combined Tables 1-2 item on 2026-12-10: Table 1 (strength
+# of label) and Table 2 (laminar distribution) are separate items. The two grids
+# share case rows and area columns; the correspondence checks that used to join
+# them are preserved in git history of the combined reader.
+item_name <- "Boussaoud_etal_1990_TABLE1"
 expected <- paste0(item_name, ".R")
 script <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE)[1])
 for (frame in rev(sys.frames())) {
@@ -20,11 +24,6 @@ read_grid <- function(path) {
                             na.strings = NULL, fileEncoding = "UTF-8"))
 }
 strength_grid <- read_grid(file.path(folder, paste0(item_name, "_snapshot.csv")))
-layer_grid <- read_grid(file.path(refs, "Boussaoud_etal_1990_Table2_snapshot.csv"))
-stopifnot(identical(dim(strength_grid), dim(layer_grid)),
-          identical(strength_grid[2:3, ], layer_grid[2:3, ]),
-          identical(strength_grid[-c(1, nrow(strength_grid)), 1],
-                    layer_grid[-c(1, nrow(layer_grid)), 1]))
 headers <- as.character(strength_grid[3, -1])
 group_rows <- grep(" Cases$", strength_grid[, 1])
 case_rows <- grep("^[0-9]+-[A-Za-z]+$", strength_grid[, 1])
@@ -39,13 +38,9 @@ direction <- unname(c(FB = "retro", DY = "retro", WGAr = "retro",
 injection <- sub(" Cases$", "", strength_grid[group_rows[findInterval(r, group_rows)], 1])
 remote <- headers[j - 1L]
 strength <- strength_grid[cbind(r, j)]
-layer <- layer_grid[cbind(r, j)]
 state <- c("no label reported", "indeterminate (infarct)", "intrinsic label",
            "detected", "detected", "detected")[match(strength, c("", "*", "—", "+", "++", "+++"))]
-stopifnot(!anyNA(direction), !anyNA(state), identical(strength == "", layer == ""),
-          identical(strength == "*", layer == "*"), identical(strength == "—", layer == "—"),
-          all(layer[direction == "retro"] %in% c("", "*", "—", "s", "i", "=", "IVB")),
-          all(layer[direction == "antero"] %in% c("", "*", "—", "B", "F", "I", "I/B", "I/F", "F/B")))
+stopifnot(!anyNA(direction), !anyNA(state))
 
 table_rows <- data.frame(
   source_record = paste(injection, direction, remote, sep = "-"),
@@ -58,16 +53,18 @@ table_rows <- data.frame(
   source_from = ifelse(direction == "retro", remote, injection),
   source_to = ifelse(direction == "retro", injection, remote),
   feature = ifelse(direction == "retro", "origin", "termination"),
-  strength_as_printed = strength, laminar_code_as_printed = layer, state = state,
-  source_locator = paste0("p. 465, Tables 1–2, ", injection, " Cases, ", source_case, ", ", remote),
+  strength_as_printed = strength, state = state,
+  source_locator = paste0("p. 465, Table 1, ", injection, " Cases, ", source_case, ", ", remote),
   snapshot_row = as.character(r), snapshot_column = as.character(j),
   source_wording = "", observed = "", sample = "",
   stringsAsFactors = FALSE
 )
-# Three text records preserve their own locators, explicit inference and study-level sample.
+# The one text record belonging to Table 1: the inferred MSTc return projection
+# to TEO (p. 489), which explains Table 1's blank TEO cell in the anterograde case.
 passages <- utils::read.csv(file.path(refs, "Boussaoud_etal_1990_additional_results.csv"),
                             colClasses = "character", na.strings = NULL, fileEncoding = "UTF-8")
-stopifnot(!anyDuplicated(passages$source_record), all(nzchar(passages$source_wording)))
+passages <- passages[passages$source_record == "MSTc-TEO-inferred", , drop = FALSE]
+stopifnot(nrow(passages) == 1L, all(nzchar(passages$source_wording)))
 text_rows <- table_rows[rep(1L, nrow(passages)), , drop = FALSE]
 for (name in names(text_rows)) text_rows[[name]] <- rep("", nrow(passages))
 for (name in intersect(names(text_rows), names(passages))) text_rows[[name]] <- passages[[name]]
@@ -77,7 +74,7 @@ text_rows$data_role <- "primary"
 text_rows$evidence_type <- ifelse(startsWith(text_rows$state, "inferred"),
                                   "author inference", "case-level tracer result")
 final.dataframe <- rbind(table_rows, text_rows)
-stopifnot(nrow(final.dataframe) == 367L, !anyDuplicated(final.dataframe$observation_id),
+stopifnot(nrow(final.dataframe) == 365L, !anyDuplicated(final.dataframe$observation_id),
           all(nzchar(final.dataframe$source_record)))
 utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")),
                  row.names = FALSE, na = "", fileEncoding = "UTF-8")

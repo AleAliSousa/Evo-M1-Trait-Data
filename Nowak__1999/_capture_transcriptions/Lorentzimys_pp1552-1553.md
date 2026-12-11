@@ -1,0 +1,15 @@
+# Lorentzimys (Nowak 1999, vol. 2, printed pp. 1552–1553)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the right-hand column of p. 1552, below Coryphomys; its photograph and caption stand in the right-hand column above the heading and are placed here first; the account ends in the left-hand column of p. 1553, where Macruromys follows. Note the heading prints the authority on its own line under the heading ("Jentink, 1911"), as shown; the compressed range "110–25 mm" is kept as printed; and the sentence "Females have six mammae" appears twice in the account, both times kept.
+
+[p. 1552 — photograph caption, in the right-hand column above the heading]
+New Guinea jumping mouse (Lorentzimys nouhuysi), photo by P. A. Woolley.
+RODENTIA; MURIDAE; Genus LORENTZIMYS
+Jentink, 1911
+New Guinea Jumping Mouse
+The single species, L. nouhuysi, is found throughout forested parts of New Guinea (Menzies and Dennis 1979).
+Head and body length is 55–90 mm, tail length is 110–25 mm, and weight is 10–23 grams (Flannery 1990b). In the subspecies L. n. nouhuysi, which occurs up to an elevation of about 900 meters, the pelage is relatively short and crisp. In the subspecies L. n. alticola, which occurs on mountain slopes from about 600 to 3,000 meters, the pelage is long, soft, and dense. The upper parts of Lorentzimys are reddish brown or grayish, and the underparts are buff or grayish white. The feet are white. The head is slaty around the eyes and ears, and the underside of the neck is whitish. In one form the hairs of the tail are white, and in the other they are black, but in both forms a pencil of hairs appears at the tip of the tail. The whiskers are numerous and fairly long. Females have six mammae.
+[p. 1553]
+This genus is distinguished by its cranial structure. The head is short and broad, and the upper incisor teeth are inclined slightly forward. The feet are slender, and the narrow ears taper to a rounded point. There are five fingers; four are armed with sharp, arched claws, but one is so small that only a flat nail is visible. Females have six mammae.
+Dwyer (1983) reported this jumping mouse to occur in forest and to sometimes be active during daylight. According to Menzies and Dennis (1979), Lorentzimys seems to be completely arboreal but may prefer open or disturbed forest with abundant low shrubbery rather than mature forest. It nests in Pandanus and similar trees. Its morphology suggests that it runs and jumps through the branches rather than climbs. Several individuals may live together in one nest, and one pregnant female carried two embryos. Flannery (1990b) found a group consisting of an adult male, four subadult males, and one additional animal and also collected a female carrying at least two and possibly four embryos in July. Jackson and Woolley (1993) found Lorentzimys relatively common; examination of 58 specimens indicated an omnivorous diet comprising insects, plant material, and fungi.
+[Lorentzimys ends in the left-hand column of p. 1553. Macruromys follows.]

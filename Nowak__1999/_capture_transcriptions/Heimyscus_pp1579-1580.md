@@ -1,0 +1,12 @@
+# Heimyscus (Nowak 1999, vol. 2, printed pp. 1579–1580)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the right-hand column of p. 1579, in the lower third, below the end of Hylomyscus; the text ends at the foot of the right-hand column of p. 1579, and its photograph caption stands in the left-hand column of p. 1580, above the Malacomys heading — placed here at the end. Malacomys follows. Note the heading prints the authority INLINE on the heading line ("Genus HEIMYSCUS Misonne, 1969"), as shown; there is no common-name line; and the punctuation in "0.4–2.7/ha. and females" and "2,500 sq meters" is kept exactly as printed.
+
+[p. 1579]
+RODENTIA; MURIDAE; Genus HEIMYSCUS Misonne, 1969
+The single species, H. fumosus, occurs in Cameroon, Gabon, and possibly the Central African Republic. It was named as a species of Hylomyscus by Brosset, Dubost, and Heim de Balsac (1965). Misonne (1969) thought that the dentition of this species differed widely from that of Hylomyscus but was close to that of Dephomys; he suggested a new generic name, Heimyscus, for the species. Robbins, Choate, and Robbins (1980) indicated that they planned a review of the status of the species. Heimyscus was listed as a full genus by Carleton and Musser (1984) and Musser and Carleton (in Wilson and Reeder 1993) but not by Corbet and Hill (1991).
+Based on three specimens, head and body length is 69–73 mm, tail length is 98–117 mm, and weight is 13.5–15.0 grams. The upper parts are generally dark smoky brown with reddish highlights, and the underparts are whitish. From Hylomyscus, Heimyscus is distinguished by its relatively shorter tail but relatively longer hind feet. The first and fifth digits of these feet, however, are shorter than those of Hylomyscus and have smaller plantar tubercles. The molar teeth of Heimyscus are more deeply sculptured and more separated from one another than are those of Hylomyscus.
+The specimens were collected in agricultural areas or secondary forest bordering farms. Duplantier (1989) found Heimyscus to be abundant in a rainforest of northeastern Gabon. Population density was 0.4–2.7/ha. and females occupied home ranges of about 2,500 sq meters. Breeding occurred year-round, with a marked peak from January to March.
+[p. 1580 — photograph caption]
+Heimyscus fumosus, photos by J. R. Malcolm and J. C. Ray.
+[Heimyscus text ends at the foot of the right-hand column of p. 1579. Malacomys follows.]

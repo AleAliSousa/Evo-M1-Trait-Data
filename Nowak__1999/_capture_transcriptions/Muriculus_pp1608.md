@@ -1,0 +1,15 @@
+# Muriculus (Nowak 1999, vol. 2, printed p. 1608)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the left-hand column of p. 1608; the account runs into the right-hand column of the same page, and its photograph caption stands at the foot of p. 1608 — placed here at the end. Muriculus is not on the 527-genus worklist; captured and banked.
+
+[p. 1608]
+RODENTIA; MURIDAE; Genus MURICULUS
+Thomas, 1902
+Stripe-backed Mouse
+The single species, M. imberbis, is known only from the highlands of Ethiopia. Misonne (1969) considered Muriculus to be a synonym of Mus, F. Petter (in Meester and Setzer 1977) wrote that it probably should be included in Mus, and Yalden, Largen, and Kock (1976) stated that it is at least debatable whether Muriculus is distinct from Mus. Nevertheless, Muriculus was recognized as a very distinct genus by Musser and Carleton (in Wilson and Reeder 1993).
+Head and body length is 70–95 mm and tail length is about 45–60 mm. The thick pelage is rather crisp, or it may be soft with no suggestion of spines. The hairs of the upperparts, at least in some individuals, have a dark blue gray base and a dark yellowish brown tip. A middorsal stripe is usually present from about the middle of the back to the base of the tail, though it may extend forward as a faint line almost to the shoulders. The underparts are tawny ochraceous, creamy, or almost white. Sometimes there is a tawny ochraceous tuft of hairs at the front base of the ears. The closely and finely haired tail is usually dark brown above and yellowish gray below.
+Muriculus resembles Mus in external appearance but is easily distinguished by the dark dorsal stripe; this stripe, however, may be poorly defined in some individuals. The head is relatively short, and the ears are of medium size and rounded. The claws are short. The incisor teeth are narrow and have a smooth front surface; they are inclined so far forward that the tips of the upper incisors do not curve backward toward the body.
+The stripe-backed mouse inhabits open slopes in grassy or rocky areas extending to the upper limit of forests. It shelters in holes in the ground and is associated with Arvicanthis abyssinicus, at least in some areas. Of Muriculus Yalden, Largen, and Kock (1976:32) wrote: "This little-known endemic mouse has been recorded from altitudes between 1900–3400 m on both sides of the Rift Valley. It has not been found by the most recent collectors and it seems possible that the species has become rarer since 1940, perhaps as a result of the conversion of its habitat to agricultural land." Schlitter (1989) reported the collection of a specimen near Addis Ababa in 1976. The IUCN classifies M. imberbis as vulnerable.
+[p. 1608 — photograph caption, at the foot of the page]
+Stripe-backed mouse (Muriculus imberbis), photo from Museum Senckenbergianum.
+[Muriculus ends on p. 1608. Leptomys follows in the right-hand column of the same page.]

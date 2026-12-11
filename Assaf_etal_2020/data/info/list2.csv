@@ -1,0 +1,201 @@
+Order,Sub-Order,Family,Sub-Family,Genus,Species,Filename
+Cetartiodactyla,Ruminantia,Bovidae,Hippotranginae,Addax,Addax Nasomaculatus,Addax
+Rodentia,Hystricomorpha,Dasyproctidae,Dasyprocta,Dasyprocta,Dasyprocta leporina,Agouti1
+Rodentia,Hystricomorpha,Dasyproctidae,Dasyprocta,Dasyprocta,Dasyprocta leporina,Agouti2
+Cingulata,,Chlamyphoridae,,Chaetophractus,Chaetophractus villosus,Armadillo
+Chiroptera,Microchiroptera,Phyllostomidae,Stenodermatinae,Artibeus,Artibeus jamaicensis,ArtibeusJamacien
+Chiroptera,Microchiroptera,Hipposideridae,Hipposideridae,Asellia,Asellia tridens,Asellia
+Carnivora,Caniformia,Mustelidae,Lutrinae,Amblonyx,Amblonyx cinerea,AsianOtter
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Papio,Baboon,Baboon1
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Papio,Baboon,Baboon2
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Papio,Baboon,Baboon3
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Papio,Papio hamadryas (Baboon),Baboon4
+Diprotodontia,MacropodiformesPotoroidae,,Potoroinae,Bettongia,Bettongia setosa,Battongia1
+Diprotodontia,MacropodiformesPotoroidae,,Potoroinae,Bettongia,Bettongia setosa,Battongia2
+Carnivora,Caniformia,Canidae,Caninae,Vulpes,Vulpes cana,BlanfordFox
+Rodentia,Myomorpha,Spalacidae,Spalacinae,Spalax,Spalax ehrenbergi,BlindMole1
+Rodentia,Myomorpha,Spalacidae,Spalacinae,Spalax,Spalax ehrenbergi,BlindMole2
+Cetartiodactyla,Odontoceti,Cetacea,Delphinidae,Tursiops,Tursiops truncatus,BottleNoseDolphin
+Primates,Strepsirrhini,Lemuridae,Eulemur,Eulemur,Brown Lemur,BrownLemur1
+Primates,Strepsirrhini,Lemuridae,Eulemur,Eulemur,Brown Lemur,BrownLemur2
+Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra Nubiana,CapraNubiana1
+Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra Nubiana,CapraNubiana2
+Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra Nubiana,CapraNubiana3
+Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra Nubiana,CapraNubiana4
+Primates,Haplorrhini,Cebidae,Cebinae,Cebus,Capuchin,Capuchin1
+Primates,Haplorrhini,Cebidae,Cebinae,Cebus,Capuchin,Capuchin2
+Primates,Haplorrhini,Cebidae,Cebinae,Cebus,Capuchin,Capuchin3
+Rodentia,Hystricomorpha,Caviidae,Hydrochoerinae,Hydrochoerus,Hydrochoerus hydrochaeris,Capybara
+Chiroptera,Microchiroptera,Phyllostomidae,Carolliinae,Carollia,Carollia perspicillata,CarolliaPerspicillata1
+Chiroptera,Microchiroptera,Phyllostomidae,Carolliinae,Carollia,Carollia perspicillata,CarolliaPerspicillata2
+Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat1
+Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat2
+Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat3
+Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat4
+Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat5
+Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat6 
+Chiroptera,Microchiroptera,Molossidae,Molossinae,Chaerephon,Chaerephon plicata,ChaerephonPlicata
+Primates,Haplorrhini,Hominidae,Homininae,Pan,Pan troglodytes (Chimpanzee),Chimpanzee
+Rodentia,Hystricomorpha,Chinchillidae,Chinchillinae,Chinchilla,Chinchilla chinchilla,Chinchila
+Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Axis,Axis Axis,Chital1
+Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Axis,Axis Axis,Chital2
+Primates,Haplorrhini,Cercopithecidae,Colobinae,Colobus,Angola Colobus,Colobus2
+Eulipotyphla,,Erinaceidae,Erinaceinae,Erinaceus,Erinaceus concolor,CommonHedgeHog1
+Eulipotyphla,,Erinaceidae,Erinaceinae,Erinaceus,Erinaceus concolor,CommonHedgeHog2
+Eulipotyphla,,Erinaceidae,Erinaceinae,Erinaceus,Erinaceus concolor,CommonHedgeHog3
+Scandentia,,Tupaiidae,,Tupaia,Tupaia glis,CommonTreeShrew
+Cetartiodactyla,Ruminantia,Bovidae,Bovinae,Bos,Bos taurus,Cow1
+Rodentia,Hystricomorpha,Myocastoridae,Myocastoridae,Myocastor,Myocastor Coypus,Coypu
+Chiroptera,Megachiroptera,Pteropodidae,Cynopterinae,Cynopterus,Cynopterus brachyotis,Cynopterus
+Cetartiodactyla,Ruminantia,Bovidae,Antilopinae,Gazella,Gazella Gazella,Deer1
+Cetartiodactyla,Ruminantia,Bovidae,Antilopinae,Gazella,Gazella Gazella,Deer2
+Rodentia,Hystricomorpha,Octodontidae,,Octodon,Ocotdon degus,Dego
+Cetartiodactyla,Ruminantia,Bovidae,Antilopinae,Madoqua,Madoqua kirkii (dikdik),Dikdik
+Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog1
+Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog2
+Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog3
+Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog4
+Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog5
+Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog6
+Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog7
+Perissodactyla,Hippomorpha,Equidae,Equinae,Equus,Equus africanus asinus,Donkey
+Chiroptera,Megachiroptera,Pteropodidae,Rousettinae,Eonycteris,Eonycteris spelaea,Eonycteris1
+Chiroptera,Megachiroptera,Pteropodidae,Rousettinae,Eonycteris,Eonycteris spelaea,Eonycteris2
+Chiroptera,Microchiroptera,Vespertilionidae,Vespertilioninae,Eptesicus,Eptesicus fuscus,Eptesicus1
+Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Dama,Dama Dama,FallowDeer1
+Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Dama,Dama Dama,FallowDeer2
+Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Dama,Dama Dama,FallowDeer3
+Carnivora,Caniformia,Canidae,Caninae,Vulpes,Vulpes zerda,FennekFox
+Carnivora,Caniformia,Mustelidae,Mustelinae,Mustela,Mustela putorius furo,Ferret1
+Carnivora,Caniformia,Mustelidae,Mustelinae,Mustela,Mustela putorius furo,Ferret2
+Carnivora,Caniformia,Mustelidae,Mustelinae,Mustela,Mustela putorius furo,Ferret3
+Carnivora,Caniformia,Mustelidae,Mustelinae,Mustela,Mustela putorius furo,Ferret4
+Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Rousettus,Rousettus aegyptiacus,FruitBat1
+Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Rousettus,Rousettus aegyptiacus,FruitBat2
+Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Rousettus,Rousettus aegyptiacus,FruitBat3
+Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Rousettus,Rousettus aegyptiacus,FruitBat4
+Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Rousettus,Rousettus aegyptiacus,FruitBat5
+Rodentia,Myomorpha,Muridae,Gerbillinae,Psammomys,Psammomys obesus,Gerbil
+Cetartiodactyla,Ruminantia,Giraffidae,Giraffa,Giraffa,Giraffa camelopardalis,Giraffe1
+Cetartiodactyla,Ruminantia,Giraffidae,Giraffa,Giraffa,Giraffa camelopardalis,Giraffe2
+Cetartiodactyla,Ruminantia,Giraffidae,Giraffa,Giraffa,Giraffa camelopardalis,Giraffe3
+Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra aegagrus hircus,Goat1
+Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra aegagrus hircus,Goat2
+Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra aegagrus hircus,Goat3
+Rodentia,Myomorpha,Muridae,Deomyinae,Acomys,Acomys russatus,GoldenSpinyMouse
+Primates,Haplorrhini,Hominidae,Homininae,Gorilla,Gorilla gorilla,Gorilla
+Diprotodontia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus giganteus,GrayKangaroo1
+Diprotodontia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus giganteus,GrayKangaroo3
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Chlorocebus,Green Monkey,GreenMonkey1
+Carnivora,Caniformia,Ursoidea,Ursidae,Ursus,Ursus arctos isabellinus,HimalianBear
+Chiroptera,Microchiroptera,Hipposideridae,Hipposideridae,Hipposideros,Hipposideros armiger,HippArmiger
+Carnivora,Caniformia,Mustelidae,Mellivorinae,Mellivora,Mellivora capensis,HoneyBadger
+Perissodactyla,Hippomorpha,Equidae,Equinae,Equus,Equus ferus caballus,Horse1
+Perissodactyla,Hippomorpha,Equidae,Equinae,Equus,Equus ferus caballus,Horse2
+Carnivora,Feliformia,Hyaenidae,Hyaeninae,Hyaena,Hyaena hyaena,Hyaena1
+Carnivora,Feliformia,Hyaenidae,Hyaeninae,Hyaena,Hyaena hyaena,Hyaena2
+Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Hyelaphus,Hyelaphus porcinus,IndHogDeer
+Carnivora,Feliformia,Felidae,Felinae,Felis,Felis chaus,JungleCat
+Primates,Strepsirrhini,Lemuridae,Eulemur,Eulemur,Lemur  ,Lemur
+Primates,Strepsirrhini,Lemuridae,Lemur,Lemur,Lemur Catta,LemurCatta1
+Primates,Strepsirrhini,Lemuridae,Lemur,Lemur,Lemur Catta,LemurCatta2
+Carnivora,Caniformia,Canidae,Caninae,Lycaon,Lycaon pictus,Lycaon1
+Carnivora,Caniformia,Canidae,Caninae,Lycaon,Lycaon pictus,Lycaon2
+Carnivora,Caniformia,Canidae,Caninae,Lycaon,Lycaon pictus,Lycaon3
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque1
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque10
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque2
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque3
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque4
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque5
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque7
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque9
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Black Macaque,MacaqueBlack
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Pig Tailed Macaque,MacaquePT
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Mandrillus,Mandrill,Mandrill1
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Mandrillus,Mandrill,Mandrill2
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Cercocebus,Mangabey,Mangebi
+Rodentia,Hystricomorpha,Caviidae,Dolichotinae,Dolichotis,D. Salinociola,Mara
+Primates,Haplorrhini,Callitrichidae,Cebuella,Cebuella,Cebuella pygmaea (Pygmy marmoset),Marmoset
+Carnivora,Feliformia,Herpestidae,Mungotinae,Suricata,Suricata suricata,Meerkat1
+Carnivora,Feliformia,Herpestidae,Mungotinae,Suricata,Suricata suricata,Meerkat2
+Carnivora,Feliformia,Herpestidae,Mungotinae,Suricata,Suricata suricata,Meerkat3
+Carnivora,Feliformia,Herpestidae,Mungotinae,Suricata,Suricata suricata,Meerkat4
+Carnivora,Feliformia,Herpestidae,Mungotinae,Suricata,Suricata suricata,Meerkat5
+Rodentia,Myomorpha,Muridae,Gerbillinae,Meriones,Meriones tristrami,Merion
+Chiroptera,Microchiroptera,Vespertilionidae,,Miniopterus,Miniopterus schreibersii,MiniopterusSchreibersii1
+Carnivora,Feliformia,Herpestidae,Herpestinae,Herpestes,Herpestes ichneumon,Mongoose
+Rodentia,Myomorpha,Muridae,Murinae,Mus,Mus musculus,Mouse
+Chiroptera,Microchiroptera,Vespertilionidae,Myotinae,Myotis,Myotis emarginatus,MyotisEmargenitus
+Chiroptera,Microchiroptera,Vespertilionidae,Myotinae,Myotis,Myotis myotis,MyotisMyotis
+Chiroptera,Microchiroptera,Vespertilionidae,Myotinae,Myotis,Myotis Vivesi,MyotisVivesi1
+Carnivora,Caniformia,Procyonidae,Nasuina,Nasua,Nasua nasua,Nasua1
+Carnivora,Caniformia,Procyonidae,Nasuina,Nasua,Nasua nasua,Nasua2
+Carnivora,Caniformia,Procyonidae,Nasuina,Nasua,Nasua nasua,Nasua3
+Perissodactyla,Hippomorpha,Equidae,Equinae,Equus,Equus hemionus,Onager
+Primates,Haplorrhini,Hominidae,Ponginae,Pongo,Pongo borneo,Orangutan1
+Primates,Haplorrhini,Hominidae,Ponginae,Pongo,Pongo borneo,Orangutan2
+Cetartiodactyla,Ruminantia,Bovidae,Hippotranginae,Oryx,Oryx leucoryx,Oryx1
+Cetartiodactyla,Ruminantia,Bovidae,Hippotranginae,Oryx,Oryx  Gazella,Oryx2
+Cetartiodactyla,Ruminantia,Bovidae,Hippotranginae,Oryx,Oryx  Gazella,Oryx3
+Carnivora,Caniformia,Mustelidae,Lutrinae,Lutra,Lutra lutra,Otter1
+Carnivora,Caniformia,Mustelidae,Lutrinae,Lutra,Lutra lutra,Otter2
+Carnivora,Caniformia,Mustelidae,Lutrinae,Lutra,Lutra lutra,Otter3
+Rodentia,Sciuromorpha,Sciuridae,Callosciurina,Funambulus,Funambulus palmarum,PalmSquirrel
+Cetartiodactyla,Suina,Tayassuidae,Tayassuidae,Pecari,Pecari,Pecari1
+Cetartiodactyla,Suina,Tayassuidae,Tayassuidae,Pecari,Pecari,Pecari2
+Carnivora,Feliformia,Felidae,Pantherinea,Panthera,Panthera pardus tulliana,PersianLeopard
+Chiroptera,Microchiroptera,Vespertilionidae,Vespertilioninae,Pipistrellus,Pipistrellus kuhlii,Pkuhlii2
+Chiroptera,Microchiroptera,Vespertilionidae,Vespertilioninae,Pipistrellus,Pipistrellus kuhlii,Pkuhlii3
+Cetartiodactyla,Suina,Suidae,Suinae,Sus,Sus Scrofa,Porcine1
+Rodentia,Hystricomorpha,Hystricidae,Hystrix,Hystrix,Hystrix Indica,Porcupine1
+Rodentia,Hystricomorpha,Hystricidae,Hystrix,Hystrix,Hystrix Indica,Porcupine2
+Rodentia,Sciuromorpha,Sciuridae,Xerinae,Cynomys,Cynomys ludovicianus,PrairieDog
+Cetartiodactyla,Suina,Suidae,Suinae,Sus,Sus Scrofa,Porcine2
+Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Pteropus,Pteropus lylei,PteropusLylei
+Lagomorpha,,Leporinae,Leporidae,Oryctolagus,Oryctolagus cuniculus,Rabbit
+Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat1
+Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat2
+Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat3
+Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat4
+Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat5
+Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat6
+Diprotodontia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus rufus,RedKangaroo1
+Diprotodontia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus rufus,RedKangaroo2
+Diprotodontia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus rufus,RedKangaroo3
+Diprotodontia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus rufogriseus,RedNeckWallaby
+Carnivora,Caniformia,Ailuridae,Ailurinae,Ailurus,Ailurus fulgens,RedPanda
+Chiroptera,Yinpterochiropteria,Rhinolophidae,,Rhinolophus,Rhinolophus ferrumequinum,Rhinolophus
+Chiroptera,Microchiroptera,Rhinopomatidae,Rhinopomatidae,Rhinopoma,Rhinopoma hardwickii,Rhinopoma
+Carnivora,Feliformia,Felidae,Felinae,Felis,Felis margarita,SandCat1
+Carnivora,Feliformia,Felidae,Felinae,Felis,Felis margarita,SandCat2
+Eulipotyphla,,Erinaceidae,Erinaceinae,Hemiechinus,Hemiechinus auritus,SandHedgeHog
+Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Ovis,Ovis aries,Sheep
+Rodentia,Hystricomorpha,Caviidae,Cavinae,Cavia,Cavia porcellus,SkinnyPig
+Rodentia,Myomorpha,Muridae,Deomyinae,Acomys,Acomys cahirinus,SpinyMouse
+Primates,Haplorrhini,Cebidae,Saimiriinae,Saimiri,Saimiri sciureus,SquirrelMonkey1
+Cetartiodactyla,Odontoceti,Cetacea,Delphinidae,Stenella,Stenella coeruleoalba,StrippedDolphin1
+Cetartiodactyla,Odontoceti,Cetacea,Delphinidae,Stenella,Stenella coeruleoalba,StrippedDolphin2
+Chiroptera,Microchiroptera,Phyllostomidae,Stenodermatinae,Sturnira,Sturnira lilium,SturniraLilium
+Chiroptera,Microchiroptera,Molossidae,Molossinae,Tadarida,Tadarida teniotis,TadaridaTeniotis1
+Chiroptera,Microchiroptera,Molossidae,Molossinae,Tadarida,Tadarida teniotis,TadaridaTeniotis2
+Primates,Haplorrhini,Callitrichidae,Saguinus,Saguinus,Saguinus oedipus,TamarinCottonTop1
+Primates,Haplorrhini,Callitrichidae,Saguinus,Saguinus,Saguinus oedipus,TamarinCottonTop2
+Primates,Haplorrhini,Callitrichidae,Saguinus,Saguinus,Emperor Tamarin,TamarinEmperor1
+Primates,Haplorrhini,Callitrichidae,Saguinus,Saguinus,Emperor Tamarin,TamarinEmperor2
+Primates,Haplorrhini,Callitrichidae,Saguinus,Saguinus,Golden Handed Tamarin,TamarinGoldenHands
+Perissodactyla,Ceratomorpha,Tapiridae,,Tapirus,,Tapir1
+Cetartiodactyla,Ruminantia,Bovidae,Antilopinae,Eudorcas,Eudorcas thomosonii,ThomsonGazelle
+Chiroptera,Microchiroptera,Phyllostomidae,Desmodontinae,Desmodus,Desmodus rotundus,VampireBat1
+Chiroptera,Microchiroptera,Phyllostomidae,Desmodontinae,Desmodus,Desmodus rotundus,VampireBat2
+Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Chlorocebus,Vervet,Vervet
+Rodentia,Myomorpha,Cricetidae,Arvicolinae,Microfus,Microfus arvalis,Vole
+Cetartiodactyla,Suina,Suidae,Suinae,Sus,Sus Scrofa,WildBoar1
+Cetartiodactyla,Suina,Suidae,Suinae,Sus,Sus Scrofa,WildBoar2
+Cetartiodactyla,Ruminantia,Bovidae,Alcelaphinae,Connochaetes,Wilderbeest,Wilderbeest
+Lagomorpha,,Leporinae,Leporidae,Oryctolagus,Oryctolagus cuniculus,WildRabbit1
+Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,WildRat1
+Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus,Wolf1
+Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus  ,Wolf2
+Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus  ,Wolf3
+Perissodactyla,Hippomorpha,Equidae,Equinae,Equus,Equus zebra,Zebra

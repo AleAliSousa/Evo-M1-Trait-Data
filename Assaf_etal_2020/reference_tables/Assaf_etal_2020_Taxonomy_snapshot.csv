@@ -1,0 +1,226 @@
+Id,Super-Order,Order,Sub-Order,Family,Sub-Family,Genus,Species,Name,Common-Name,Filename
+0,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Hippotranginae,Addax,Addax Nasomaculatus,Addax,Addax,Addax
+1,Euarchontoglires,Rodentia,Hystricomorpha,Dasyproctidae,Dasyprocta,Dasyprocta,Dasyprocta leporina,Agouti,Red-rumped agouti,Agouti1
+2,Euarchontoglires,Rodentia,Hystricomorpha,Dasyproctidae,Dasyprocta,Dasyprocta,Dasyprocta leporina,Agouti,Red-rumped agouti,Agouti2
+3,Xenarthra,Xenarthra,nan,Chlamyphoridae,nan,Chaetophractus,Chaetophractus villosus,Armadillo,Big hairy armadillo,Armadillo
+4,Laurasiatheria,Chiroptera,Microchiroptera,Phyllostomidae,Stenodermatinae,Artibeus,Artibeus jamaicensis,Artibeus Jamacien,"Jamaican fruitbat",ArtibeusJamacien
+5,Laurasiatheria,Chiroptera,Microchiroptera,Hipposideridae,Hipposideridae,Asellia,Asellia tridens,Asellia,Trident leaf-nosed bat,Asellia
+6,Laurasiatheria,Carnivora,Caniformia,Mustelidae,Lutrinae,Amblonyx,Amblonyx cinerea,Asian Otter,Asian small clawed otter,AsianOtter
+7,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Papio,Baboon,Baboon,Hemadryas baboon,Baboon1
+8,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Papio,Baboon,Baboon,Hemadryas baboon,Baboon2
+9,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Papio,Baboon,Baboon,Hemadryas baboon,Baboon3
+10,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Papio,Papio hamadryas (Baboon),Baboon,Hemadryas baboon,Baboon4
+11,Euarchontoglires,Primates,,Cercopithecidae,,,,Baboon,Hemadryas baboon,Baboon5
+12,Laurasiatheria,Cetartiodactyla,,Cervidae,,,,Bactrian Deer,Bactrian deer,BactrianDeer1
+13,Laurasiatheria,Cetartiodactyla,,Cervidae,,,,Bactrian Deer,Bactrian deer,BactrianDeer2
+14,No placenta,Marsupialia,MacropodiformesPotoroidae,Potoroidae,Potoroinae,Bettongia,Bettongia setosa,Battongia,"Rat Kangaroo(Rufous bettong)",Battongia1
+15,No placenta,Marsupialia,MacropodiformesPotoroidae,Potoroidae,Potoroinae,Bettongia,Bettongia setosa,Battongia,"Rat Kangaroo(Rufous bettong)",Battongia2
+16,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Vulpes,Vulpes cana,Blanford Fox,Blanford fox,BlanfordFox
+17,Euarchontoglires,Rodentia,Myomorpha,Spalacidae,Spalacinae,Spalax,Spalax ehrenbergi,Blind Mole,Blind mole rat,BlindMole1
+18,Euarchontoglires,Rodentia,Myomorpha,Spalacidae,Spalacinae,Spalax,Spalax ehrenbergi,Blind Mole,Blind mole rat,BlindMole2
+19,Laurasiatheria,Cetartiodactyla,Odontoceti,Delphinidae,Delphinidae,Tursiops,Tursiops truncatus,Bottle Nose Dolphin,Bottlenose dolphin,BottleNoseDolphin
+20,Euarchontoglires,Primates,Strepsirrhini,Lemuridae,Eulemur,Eulemur,Brown Lemur,Brown Lemur,"Common brownlemur",BrownLemur1
+21,Euarchontoglires,Primates,Strepsirrhini,Lemuridae,Eulemur,Eulemur,Brown Lemur,Brown Lemur,"Common brownlemur",BrownLemur2
+22,Euarchontoglires,Primates,,Lemuridae,,,,Brown Lemur,"Common brownlemur",BrownLemur3
+23,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra Nubiana,Capra Nubiana,Nubian ibex,CapraNubiana1
+24,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra Nubiana,Capra Nubiana,Nubian ibex,CapraNubiana2
+25,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra Nubiana,Capra Nubiana,Nubian ibex,CapraNubiana3
+26,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra Nubiana,Capra Nubiana,Nubian ibex,CapraNubiana4
+27,Euarchontoglires,Primates,Haplorrhini,Cebidae,Cebinae,Cebus,Capuchin,Capuchin,Wedge-capped capuchin,Capuchin1
+28,Euarchontoglires,Primates,Haplorrhini,Cebidae,Cebinae,Cebus,Capuchin,Capuchin,Wedge-capped capuchin,Capuchin2
+29,Euarchontoglires,Primates,Haplorrhini,Cebidae,Cebinae,Cebus,Capuchin,Capuchin,Wedge-capped capuchin,Capuchin3
+30,Euarchontoglires,Rodentia,Hystricomorpha,Caviidae,Hydrochoerinae,Hydrochoerus,Hydrochoerus hydrochaeris,Capybara,Capybara,Capybara
+31,Laurasiatheria,Carnivora,,Felidae,,,,Caracal,Caracal,Caracal
+32,Laurasiatheria,Chiroptera,,Phyllostomidae,,,,Carollia Perspicilatta,Seba's short-tailed bat,CarolliaPerspicilatta1
+33,Laurasiatheria,Chiroptera,,Phyllostomidae,,,,Carollia Perspicilatta,Seba's short-tailed bat,CarolliaPerspicilatta2
+34,Laurasiatheria,Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat,Domestic cat,Cat1
+35,Laurasiatheria,Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat,Domestic cat,Cat2
+36,Laurasiatheria,Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat,Domestic cat,Cat3
+37,Laurasiatheria,Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat,Domestic cat,Cat4
+38,Laurasiatheria,Carnivora,Feliformia,Felidae,Felinae,Felis,Felis Catus,Cat,Domestic cat,Cat5
+39,Laurasiatheria,Carnivora,,Felidae,,,,Cat,Domestic cat,Cat6
+40,Euarchontoglires,Rodentia,,Sciuridae,,,,Caucasian Squirrel,Caucasian squirrel,CaucasianSquirrel
+41,Laurasiatheria,Chiroptera,Microchiroptera,Molossidae,Molossinae,Chaerephon,Chaerephon plicata,Chaerephon Plicata,Wrinkle-lipped free tailed bat,ChaerephonPlicata
+42,Euarchontoglires,Primates,Haplorrhini,Hominidae,Homininae,Pan,Pan troglodytes (Chimpanzee),Chimpanzee,Chimpanzee,Chimpanzee
+43,Euarchontoglires,Rodentia,Hystricomorpha,Chinchillidae,Chinchillinae,Chinchilla,Chinchilla chinchilla,Chinchila,"Long tailedchinchilla",Chinchila
+44,Laurasiatheria,Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Axis,Axis Axis,Chital,"Chital (spotteddeer)",Chital1
+45,Laurasiatheria,Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Axis,Axis Axis,Chital,"Chital (spotteddeer)",Chital2
+46,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Colobinae,Colobus,Angola Colobus,Colobus,"Mantled (colobus)guereza",Colobus2
+47,Laurasiatheria,Carnivora,,Canidae,,,,Common Fox,Common (red) fox,CommonFox
+48,Laurasiatheria,Eulipotyphla,nan,Erinaceidae,Erinaceinae,Erinaceus,Erinaceus concolor,Common Hedge Hog,Southern white-breasted hedgehog,CommonHedgeHog1
+49,Laurasiatheria,Eulipotyphla,nan,Erinaceidae,Erinaceinae,Erinaceus,Erinaceus concolor,Common Hedge Hog,Southern white-breasted hedgehog,CommonHedgeHog2
+50,Laurasiatheria,Eulipotyphla,nan,Erinaceidae,Erinaceinae,Erinaceus,Erinaceus concolor,Common Hedge Hog,Southern white-breasted hedgehog,CommonHedgeHog3
+51,Euarchontoglires,Scandentia,nan,Tupaiidae,nan,Tupaia,Tupaia glis,Common Tree Shrew,Common treeshrew,CommonTreeShrew
+52,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Bovinae,Bos,Bos taurus,Cow,Cow,Cow1
+53,Euarchontoglires,Rodentia,Hystricomorpha,Echimyidae,Myocastoridae,Myocastor,Myocastor Coypus,Coypu,Coypu (nutria),Coypu
+54,Laurasiatheria,Chiroptera,Megachiroptera,Pteropodidae,Cynopterinae,Cynopterus,Cynopterus brachyotis,Cynopterus,Lesser short-nosed fruit bat,Cynopterus
+55,Laurasiatheria,Cetartiodactyla,Ruminantia,Cervidae,Antilopinae,Gazella,Gazella Gazella,Deer,Deer,Deer1
+56,Laurasiatheria,Cetartiodactyla,Ruminantia,Cervidae,Antilopinae,Gazella,Gazella Gazella,Deer,Deer,Deer2
+57,Euarchontoglires,Rodentia,Hystricomorpha,Octodontidae,nan,Octodon,Ocotdon degus,Dego,Common degu,Dego
+58,Laurasiatheria,Cetartiodactyla,,Bovidae,,,,Dik Dik,Dik dik,DikDik
+59,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog,Domestic dog,Dog1
+60,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog,Domestic dog,Dog2
+61,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog,Domestic dog,Dog3
+62,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog,Domestic dog,Dog4
+63,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog,Domestic dog,Dog5
+64,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog,Domestic dog,Dog6
+65,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus familiaris,Dog,Domestic dog,Dog7
+66,Laurasiatheria,Perissodactyla,Hippomorpha,Equidae,Equinae,Equus,Equus africanus asinus,Donkey,Donkey,Donkey
+67,Laurasiatheria,Chiroptera,Megachiroptera,Pteropodidae,Rousettinae,Eonycteris,Eonycteris spelaea,Eonycteris,Cave nectar bat,Eonycteris1
+68,Laurasiatheria,Chiroptera,Megachiroptera,Pteropodidae,Rousettinae,Eonycteris,Eonycteris spelaea,Eonycteris,Cave nectar bat,Eonycteris2
+69,Laurasiatheria,Chiroptera,Microchiroptera,Vespertilionidae,Vespertilioninae,Eptesicus,Eptesicus fuscus,Eptesicus,Big brown bat,Eptesicus1
+70,Laurasiatheria,Chiroptera,,Vespertilionidae,,,,Eptesicus,Big brown bat,Eptesicus2
+71,Laurasiatheria,Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Dama,Dama Dama,Fallow Deer,Fallow deer,FallowDeer1
+72,Laurasiatheria,Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Dama,Dama Dama,Fallow Deer,Fallow deer,FallowDeer2
+73,Laurasiatheria,Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Dama,Dama Dama,Fallow Deer,Fallow deer,FallowDeer3
+74,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Vulpes,Vulpes zerda,Fennek Fox,Fennec fox,FennekFox
+75,Laurasiatheria,Carnivora,Caniformia,Mustelidae,Mustelinae,Mustela,Mustela putorius furo,Ferret,Ferret,Ferret1
+76,Laurasiatheria,Carnivora,Caniformia,Mustelidae,Mustelinae,Mustela,Mustela putorius furo,Ferret,Ferret,Ferret2
+77,Laurasiatheria,Carnivora,Caniformia,Mustelidae,Mustelinae,Mustela,Mustela putorius furo,Ferret,Ferret,Ferret3
+78,Laurasiatheria,Carnivora,Caniformia,Mustelidae,Mustelinae,Mustela,Mustela putorius furo,Ferret,Ferret,Ferret4
+79,Laurasiatheria,Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Rousettus,Rousettus aegyptiacus,Fruit Bat,Egyptian fruit bat,FruitBat1
+80,Laurasiatheria,Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Rousettus,Rousettus aegyptiacus,Fruit Bat,Egyptian fruit bat,FruitBat2
+81,Laurasiatheria,Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Rousettus,Rousettus aegyptiacus,Fruit Bat,Egyptian fruit bat,FruitBat3
+82,Laurasiatheria,Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Rousettus,Rousettus aegyptiacus,Fruit Bat,Egyptian fruit bat,FruitBat4
+83,Laurasiatheria,Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Rousettus,Rousettus aegyptiacus,Fruit Bat,Egyptian fruit bat,FruitBat5
+84,Euarchontoglires,Rodentia,Myomorpha,Muridae,Gerbillinae,Psammomys,Psammomys obesus,Gerbil,Gerbil,Gerbil
+85,Laurasiatheria,Cetartiodactyla,Ruminantia,Giraffidae,Giraffa,Giraffa,Giraffa camelopardalis,Giraffe,Reticulated giraffe,Giraffe1
+86,Laurasiatheria,Cetartiodactyla,Ruminantia,Giraffidae,Giraffa,Giraffa,Giraffa camelopardalis,Giraffe,Reticulated giraffe,Giraffe2
+87,Laurasiatheria,Cetartiodactyla,Ruminantia,Giraffidae,Giraffa,Giraffa,Giraffa camelopardalis,Giraffe,Reticulated giraffe,Giraffe3
+88,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra aegagrus hircus,Goat,Domestic goat,Goat1
+89,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra aegagrus hircus,Goat,Domestic goat,Goat2
+90,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Capra,Capra aegagrus hircus,Goat,Domestic goat,Goat3
+91,Euarchontoglires,Rodentia,Myomorpha,Muridae,Deomyinae,Acomys,Acomys russatus,Golden Spiny Mouse,"Golden spinymouse",GoldenSpinyMouse
+92,Euarchontoglires,Primates,Haplorrhini,Hominidae,Homininae,Gorilla,Gorilla gorilla,Gorilla,"Western lowlandgorilla",Gorilla
+93,No placenta,Marsupialia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus giganteus,Gray Kangaroo,"Eastern greykangaroo",GrayKangaroo1
+94,No placenta,Marsupialia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus giganteus,Gray Kangaroo,"Eastern greykangaroo",GrayKangaroo3
+95,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Chlorocebus,Green Monkey,Green Monkey,"African greenmonkey (grivet)",GreenMonkey1
+96,Euarchontoglires,Primates,,Cercopithecidae,,,,Green Monkey,"African greenmonkey (grivet)",GreenMonkey2
+97,Euarchontoglires,Lagomorpha,,Leporidae,,,,Hare,Hare,Hare
+98,Laurasiatheria,Carnivora,Caniformia,Ursidae,Ursidae,Ursus,Ursus arctos isabellinus,Himalian Bear,"Himalayan blackbear",HimalianBear
+99,Laurasiatheria,Chiroptera,Microchiroptera,Hipposideridae,Hipposideridae,Hipposideros,Hipposideros armiger,Hipp Armiger,Great roundleaf bat,HippArmiger
+100,Laurasiatheria,Carnivora,Caniformia,Mustelidae,Mellivorinae,Mellivora,Mellivora capensis,Honey Badger,Honey badger,HoneyBadger
+101,Laurasiatheria,Perissodactyla,Hippomorpha,Equidae,Equinae,Equus,Equus ferus caballus,Horse,Horse,Horse1
+102,Laurasiatheria,Perissodactyla,Hippomorpha,Equidae,Equinae,Equus,Equus ferus caballus,Horse,Horse,Horse2
+103,Euarchontoglires,Primates,,Atelidae,,,,Howler Monkey,"Black and goldhowler",HowlerMonkey1
+104,Euarchontoglires,Primates,,Atelidae,,,,Howler Monkey,"Black and goldhowler",HowlerMonkey2
+105,Laurasiatheria,Carnivora,Feliformia,Hyaenidae,Hyaeninae,Hyaena,Hyaena hyaena,Hyaena,Stripped Hyaena,Hyaena1
+106,Laurasiatheria,Carnivora,Feliformia,Hyaenidae,Hyaeninae,Hyaena,Hyaena hyaena,Hyaena,Stripped Hyaena,Hyaena2
+107,Afrotheria,Hyracoidea,,Procaviidae,,,,Hyrax,Rock hyrax,Hyrax1
+108,Afrotheria,Hyracoidea,,Procaviidae,,,,Hyrax,Rock hyrax,Hyrax2
+109,Laurasiatheria,Cetartiodactyla,Ruminantia,Cervidae,Cervinae,Hyelaphus,Hyelaphus porcinus,Ind Hog Deer,Indian hog deer,IndHogDeer
+110,Laurasiatheria,Carnivora,Feliformia,Felidae,Felinae,Felis,Felis chaus,Jungle Cat,Jungle cat,JungleCat
+111,No placenta,Marsupialia,,Phascolarctidae,,,,Koala,Koala,Koala
+112,Laurasiatheria,Cetartiodactyla,,Camelidae,,,,Lama,Llama,Lama1
+113,Laurasiatheria,Cetartiodactyla,,Camelidae,,,,Lama,Llama,Lama2
+114,Euarchontoglires,Primates,Strepsirrhini,Lemuridae,Lemur,Lemur,Lemur Catta,Lemur Catta,Ring tailed lemur,LemurCatta1
+115,Euarchontoglires,Primates,Strepsirrhini,Lemuridae,Lemur,Lemur,Lemur Catta,Lemur Catta,Ring tailed lemur,LemurCatta2
+116,Laurasiatheria,Carnivora,,Felidae,,,,Leopard,Persian leopard,Leopard1
+117,Laurasiatheria,Carnivora,,Felidae,,,,Leopard,Persian leopard,Leopard2
+118,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Lycaon,Lycaon pictus,Lycaon,Lycaon,Lycaon1
+119,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Lycaon,Lycaon pictus,Lycaon,Lycaon,Lycaon2
+120,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Lycaon,Lycaon pictus,Lycaon,Lycaon,Lycaon3
+121,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque,"Crab eatingmacaque",Macaque1
+122,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque,"Crab eatingmacaque",Macaque10
+123,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque,"Crab eatingmacaque",Macaque2
+124,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque,"Crab eatingmacaque",Macaque3
+125,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque,"Crab eatingmacaque",Macaque4
+126,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque,"Crab eatingmacaque",Macaque5
+127,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque,"Crab eatingmacaque",Macaque7
+128,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Crab-Eating Macaque,Macaque,"Crab eatingmacaque",Macaque9
+129,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Black Macaque,Macaque Black,"Crested blackmacaque",MacaqueBlack
+130,Euarchontoglires,Primates,,Cercopithecidae,,,,Macaque Lion Tail,Lion-tailed macaque,MacaqueLionTail
+131,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Macaca,Pig Tailed Macaque,Macaque P T,Pig-tailed macaque,MacaquePT
+132,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Mandrillus,Mandrill,Mandrill,Mandrill,Mandrill1
+133,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Mandrillus,Mandrill,Mandrill,Mandrill,Mandrill2
+134,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Cercocebus,Mangabey,Mangebi,Grey-cheeked mangabey,Mangebi
+135,Euarchontoglires,Rodentia,Hystricomorpha,Caviidae,Dolichotinae,Dolichotis,D. Salinociola,Mara,Patagonian Mara,Mara
+136,Euarchontoglires,Primates,Haplorrhini,Callitrichidae,Cebuella,Cebuella,Cebuella pygmaea (Pygmy marmoset),Marmoset,Pygmy marmoset,Marmoset
+137,Laurasiatheria,Carnivora,Feliformia,Herpestidae,Mungotinae,Suricata,Suricata suricata,Meerkat,Meerkat,Meerkat1
+138,Laurasiatheria,Carnivora,Feliformia,Herpestidae,Mungotinae,Suricata,Suricata suricata,Meerkat,Meerkat,Meerkat2
+139,Laurasiatheria,Carnivora,Feliformia,Herpestidae,Mungotinae,Suricata,Suricata suricata,Meerkat,Meerkat,Meerkat3
+140,Laurasiatheria,Carnivora,Feliformia,Herpestidae,Mungotinae,Suricata,Suricata suricata,Meerkat,Meerkat,Meerkat4
+141,Laurasiatheria,Carnivora,Feliformia,Herpestidae,Mungotinae,Suricata,Suricata suricata,Meerkat,Meerkat,Meerkat5
+142,Euarchontoglires,Rodentia,Myomorpha,Muridae,Gerbillinae,Meriones,Meriones tristrami,Merion,Tristram's jird (merion),Merion
+143,Laurasiatheria,Chiroptera,Microchiroptera,Miniopteridae,nan,Miniopterus,Miniopterus schreibersii,Miniopterus Schreibersii,Common bent wing bat,MiniopterusSchreibersii1
+144,Laurasiatheria,Carnivora,Feliformia,Herpestidae,Herpestinae,Herpestes,Herpestes ichneumon,Mongoose,Mongoose,Mongoose
+145,Euarchontoglires,Rodentia,Myomorpha,Muridae,Murinae,Mus,Mus musculus,Mouse,Mouse,Mouse
+146,Laurasiatheria,Chiroptera,Microchiroptera,Vespertilionidae,Myotinae,Myotis,Myotis emarginatus,Myotis Emargenitus,Geoffroy's bat,MyotisEmargenitus
+147,Laurasiatheria,Chiroptera,Microchiroptera,Vespertilionidae,Myotinae,Myotis,Myotis myotis,Myotis Myotis,Greater mouse-eared bat,MyotisMyotis
+148,Laurasiatheria,Chiroptera,Microchiroptera,Vespertilionidae,Myotinae,Myotis,Myotis Vivesi,Myotis Vivesi,Fish eating bat,MyotisVivesi1
+149,Laurasiatheria,Carnivora,Caniformia,Procyonidae,Nasuina,Nasua,Nasua nasua,Nasua,Nasua,Nasua1
+150,Laurasiatheria,Carnivora,Caniformia,Procyonidae,Nasuina,Nasua,Nasua nasua,Nasua,Nasua,Nasua2
+151,Laurasiatheria,Carnivora,Caniformia,Procyonidae,Nasuina,Nasua,Nasua nasua,Nasua,Nasua,Nasua3
+152,Laurasiatheria,Perissodactyla,Hippomorpha,Equidae,Equinae,Equus,Equus hemionus,Onager,Onager,Onager
+153,Euarchontoglires,Primates,Haplorrhini,Hominidae,Ponginae,Pongo,Pongo borneo,Orangutan,"SumatranOrangutan",Orangutan1
+154,Euarchontoglires,Primates,Haplorrhini,Hominidae,Ponginae,Pongo,Pongo borneo,Orangutan,"SumatranOrangutan",Orangutan2
+155,Euarchontoglires,Primates,,Hominidae,,,,Orangutan,"SumatranOrangutan",Orangutan3
+156,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Hippotranginae,Oryx,Oryx leucoryx,Oryx,Oryx,Oryx1
+157,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Hippotranginae,Oryx,Oryx  Gazella,Oryx,Oryx,Oryx2
+158,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Hippotranginae,Oryx,Oryx  Gazella,Oryx,Oryx,Oryx3
+159,Laurasiatheria,Carnivora,Caniformia,Mustelidae,Lutrinae,Lutra,Lutra lutra,Otter,European otter,Otter1
+160,Laurasiatheria,Carnivora,Caniformia,Mustelidae,Lutrinae,Lutra,Lutra lutra,Otter,European otter,Otter2
+161,Laurasiatheria,Carnivora,Caniformia,Mustelidae,Lutrinae,Lutra,Lutra lutra,Otter,European otter,Otter3
+162,Euarchontoglires,Rodentia,Sciuromorpha,Sciuridae,Callosciurina,Funambulus,Funambulus palmarum,Palm Squirrel,"Northen palmsquirrel",PalmSquirrel
+163,Laurasiatheria,Cetartiodactyla,Suina,Tayassuidae,Tayassuidae,Pecari,Pecari,Pecari,Pecari,Pecari1
+164,Laurasiatheria,Cetartiodactyla,Suina,Tayassuidae,Tayassuidae,Pecari,Pecari,Pecari,Pecari,Pecari2
+165,Laurasiatheria,Chiroptera,Microchiroptera,Vespertilionidae,Vespertilioninae,Pipistrellus,Pipistrellus kuhlii,Pkuhlii,Kuhl's pipistrelle,Pkuhlii2
+166,Laurasiatheria,Chiroptera,Microchiroptera,Vespertilionidae,Vespertilioninae,Pipistrellus,Pipistrellus kuhlii,Pkuhlii,Kuhl's pipistrelle,Pkuhlii3
+167,Laurasiatheria,Cetartiodactyla,Suina,Suidae,Suinae,Sus,Sus Scrofa,Porcine,Domestic pig,Porcine1
+168,Laurasiatheria,Cetartiodactyla,Suina,Suidae,Suinae,Sus,Sus Scrofa,Porcine,Domestic pig,Porcine2
+169,Euarchontoglires,Rodentia,Hystricomorpha,Hystricidae,Hystrix,Hystrix,Hystrix Indica,Porcupine,"Indian crestedporcupine",Porcupine1
+170,Euarchontoglires,Rodentia,Hystricomorpha,Hystricidae,Hystrix,Hystrix,Hystrix Indica,Porcupine,"Indian crestedporcupine",Porcupine2
+171,Euarchontoglires,Rodentia,Sciuromorpha,Sciuridae,Xerinae,Cynomys,Cynomys ludovicianus,Prairie Dog,Black-tailed prairie dog,PrairieDog
+172,Laurasiatheria,Chiroptera,Megachiroptera,Pteropodidae,Pteropodinae,Pteropus,Pteropus lylei,Pteropus Lylei,Lyle's flying fox,PteropusLylei
+173,Euarchontoglires,Lagomorpha,nan,Leporidae,Leporidae,Oryctolagus,Oryctolagus cuniculus,Rabbit,Rabbit,Rabbit
+174,Euarchontoglires,Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat,Fat sand rat,Rat1
+175,Euarchontoglires,Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat,Fat sand rat,Rat2
+176,Euarchontoglires,Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat,Fat sand rat,Rat3
+177,Euarchontoglires,Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat,Fat sand rat,Rat4
+178,Euarchontoglires,Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat,Fat sand rat,Rat5
+179,Euarchontoglires,Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Rat,Fat sand rat,Rat6
+180,No placenta,Marsupialia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus rufus,Red Kangaroo,Red Kangaroo,RedKangaroo1
+181,No placenta,Marsupialia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus rufus,Red Kangaroo,Red Kangaroo,RedKangaroo2
+182,No placenta,Marsupialia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus rufus,Red Kangaroo,Red Kangaroo,RedKangaroo3
+183,No placenta,Marsupialia,MacropodiformesPotoroidae,Macropodidae,Macropodinae,Macropus,Macropus rufogriseus,Red Neck Wallaby,Red neck wallaby,RedNeckWallaby
+184,Laurasiatheria,Carnivora,Caniformia,Ailuridae,Ailurinae,Ailurus,Ailurus fulgens,Red Panda,Red panda,RedPanda
+185,Laurasiatheria,Chiroptera,Yinpterochiropteria,Rhinolophidae,nan,Rhinolophus,Rhinolophus ferrumequinum,Rhinolophus,Greater horseshow bat,Rhinolophus
+186,Laurasiatheria,Chiroptera,Microchiroptera,Rhinopomatidae,Rhinopomatidae,Rhinopoma,Rhinopoma hardwickii,Rhinopoma,Greater mouse-tailed bat,Rhinopoma
+187,Laurasiatheria,Carnivora,Feliformia,Felidae,Felinae,Felis,Felis margarita,Sand Cat,Sand cat,SandCat1
+188,Laurasiatheria,Carnivora,Feliformia,Felidae,Felinae,Felis,Felis margarita,Sand Cat,Sand cat,SandCat2
+189,Laurasiatheria,Eulipotyphla,nan,Erinaceidae,Erinaceinae,Hemiechinus,Hemiechinus auritus,Sand Hedge Hog,Long-eared hedgehog,SandHedgeHog
+190,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Caprinae,Ovis,Ovis aries,Sheep,Domestic sheep,Sheep
+191,Euarchontoglires,Primates,,Hylobatidae,,,,Siamang,Siamang,Siamang1
+192,Euarchontoglires,Rodentia,Hystricomorpha,Caviidae,Cavinae,Cavia,Cavia porcellus,Skinny Pig,"Guinea pig (hairlesscavia)",SkinnyPig
+193,Euarchontoglires,Rodentia,Myomorpha,Muridae,Deomyinae,Acomys,Acomys cahirinus,Spiny Mouse,Cairo spiny mouse,SpinyMouse
+194,Euarchontoglires,Primates,Haplorrhini,Cebidae,Saimiriinae,Saimiri,Saimiri sciureus,Squirrel Monkey,Common squirrel monkey,SquirrelMonkey1
+195,Laurasiatheria,Cetartiodactyla,Odontoceti,Delphinidae,Delphinidae,Stenella,Stenella coeruleoalba,Stripped Dolphin,Stripped dolphin,StrippedDolphin1
+196,Laurasiatheria,Cetartiodactyla,Odontoceti,Delphinidae,Delphinidae,Stenella,Stenella coeruleoalba,Stripped Dolphin,Stripped dolphin,StrippedDolphin2
+197,Laurasiatheria,Chiroptera,Microchiroptera,Phyllostomidae,Stenodermatinae,Sturnira,Sturnira lilium,Sturnira Lilium,Little yellow-shouldered bat,SturniraLilium
+198,Laurasiatheria,Chiroptera,Microchiroptera,Molossidae,Molossinae,Tadarida,Tadarida teniotis,Tadarida Teniotis,European free-tailed bat,TadaridaTeniotis1
+199,Laurasiatheria,Chiroptera,Microchiroptera,Molossidae,Molossinae,Tadarida,Tadarida teniotis,Tadarida Teniotis,European free-tailed bat,TadaridaTeniotis2
+200,Euarchontoglires,Primates,Haplorrhini,Callitrichidae,Saguinus,Saguinus,Saguinus oedipus,Tamarin Cotton Top,Cotton-top tamarin,TamarinCottonTop1
+201,Euarchontoglires,Primates,Haplorrhini,Callitrichidae,Saguinus,Saguinus,Saguinus oedipus,Tamarin Cotton Top,Cotton-top tamarin,TamarinCottonTop2
+202,Euarchontoglires,Primates,Haplorrhini,Callitrichidae,Saguinus,Saguinus,Emperor Tamarin,Tamarin Emperor,Emperor tamarin,TamarinEmperor1
+203,Euarchontoglires,Primates,Haplorrhini,Callitrichidae,Saguinus,Saguinus,Emperor Tamarin,Tamarin Emperor,Emperor tamarin,TamarinEmperor2
+204,Euarchontoglires,Primates,Haplorrhini,Callitrichidae,Saguinus,Saguinus,Golden Handed Tamarin,Tamarin Golden Hands,Golden-handed tamarin,TamarinGoldenHands
+205,Laurasiatheria,Perissodactyla,Ceratomorpha,Tapiridae,nan,Tapirus,nan,Tapir,South American Tapir,Tapir1
+206,Laurasiatheria,Perissodactyla,,Tapiridae,,,,Tapir,South American Tapir,Tapir2
+207,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Antilopinae,Eudorcas,Eudorcas thomosonii,Thomson Gazelle,Thomson gazelle,ThomsonGazelle
+208,Laurasiatheria,Carnivora,,Felidae,,,,Tiger,Bengal Tiger,Tiger
+209,Laurasiatheria,Chiroptera,Microchiroptera,Phyllostomidae,Desmodontinae,Desmodus,Desmodus rotundus,Vampire Bat,"Common vampirebat",VampireBat1
+210,Laurasiatheria,Chiroptera,Microchiroptera,Phyllostomidae,Desmodontinae,Desmodus,Desmodus rotundus,Vampire Bat,"Common vampirebat",VampireBat2
+211,Euarchontoglires,Primates,Haplorrhini,Cercopithecidae,Cercopithecinae,Chlorocebus,Vervet,Vervet,Vervet monkey,Vervet
+212,Euarchontoglires,Rodentia,Myomorpha,Cricetidae,Arvicolinae,Microfus,Microfus arvalis,Vole,Gunther's vole,Vole
+213,Laurasiatheria,Cetartiodactyla,Suina,Suidae,Suinae,Sus,Sus Scrofa,Wild Boar,Wild boar,WildBoar1
+214,Laurasiatheria,Cetartiodactyla,Suina,Suidae,Suinae,Sus,Sus Scrofa,Wild Boar,Wild boar,WildBoar2
+215,Laurasiatheria,Cetartiodactyla,Ruminantia,Bovidae,Alcelaphinae,Connochaetes,Wilderbeest,Wilderbeest,Wilderbeest (gnu),Wilderbeest
+216,Euarchontoglires,Lagomorpha,nan,Leporidae,Leporidae,Oryctolagus,Oryctolagus cuniculus,Wild Rabbit,European Rabbit,WildRabbit1
+217,Euarchontoglires,Lagomorpha,,Leporidae,,,,Wild Rabbit,European Rabbit,WildRabbit2
+218,Euarchontoglires,Lagomorpha,,Leporidae,,,,Wild Rabbit,European Rabbit,WildRabbit3
+219,Euarchontoglires,Rodentia,Myomorpha,Muridae,Murinae,Rattus,Rattus norvegicus,Wild Rat,Brown Rat,WildRat1
+220,Euarchontoglires,Rodentia,,Muridae,,,,Wild Rat,Brown Rat,WildRat2
+221,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus,Wolf,Gray wolf,Wolf1
+222,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus  ,Wolf,Gray wolf,Wolf2
+223,Laurasiatheria,Carnivora,Caniformia,Canidae,Caninae,Canis,Canis lupus  ,Wolf,Gray wolf,Wolf3
+224,Laurasiatheria,Perissodactyla,Hippomorpha,Equidae,Equinae,Equus,Equus zebra,Zebra,Grant's zebra,Zebra

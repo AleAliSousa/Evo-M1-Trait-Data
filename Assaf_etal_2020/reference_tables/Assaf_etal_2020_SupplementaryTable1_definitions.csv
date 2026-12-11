@@ -1,0 +1,34 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+Species,accepted binomial with lowercase epithet (deposit prints the epithet capitalised),,,,info,Mammalia (225 specimens; 125 species in deposit list1),Assaf_etal_2020_SupplementaryTable1,cleaned from info.csv Species,deposit info.csv
+Species_as_printed,binomial exactly as printed in the deposit's info.csv (epithet capitalised),,,,info,Mammalia,Assaf_etal_2020_SupplementaryTable1,preserved as printed,deposit info.csv
+Specimen_as_printed,specimen label in the deposit (Filename); replicates of a species carry a numeric suffix (Baboon1..Baboon5),,,,info,Mammalia,Assaf_etal_2020_SupplementaryTable1,join key to the connectivity matrices in data/connectivity/,deposit extra_info.csv + info.csv
+CommonName,common name from the deposit's info.csv,,,,info,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit info.csv
+Order_printed,order as given in the deposit's info.csv,,,,info,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit info.csv
+Family_printed,family as given in the deposit's info.csv,,,,info,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit info.csv
+Genus_printed,genus as given in the deposit's info.csv,,,,info,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit info.csv
+DTI_resolution,diffusion-MRI voxel resolution as deposited (deposit column 'DTI resolution'),brain,Length.mm,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,unit as in the deposit's Methods,deposit extra_info.csv
+SNR,signal-to-noise ratio of the diffusion scan as deposited,brain,,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+BrainOrientation,orientation of the brain in the scanner as deposited (e.g. RL),brain,,,info,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+GM.cm3,grey-matter volume,grey matter,Volume.cm3,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,cm3 as printed in the deposit,deposit extra_info.csv
+WM.cm3,white-matter volume,white matter,Volume.cm3,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,cm3 as printed in the deposit,deposit extra_info.csv
+log10GM,log10 of grey-matter volume as printed in the deposit,grey matter,log10 Volume,,secondary,Mammalia,Assaf_etal_2020_SupplementaryTable1,computed by the deposit on mm3 (log10 of GM.cm3 x 1000),deposit extra_info.csv
+log10WM,log10 of white-matter volume as printed in the deposit,white matter,log10 Volume,,secondary,Mammalia,Assaf_etal_2020_SupplementaryTable1,computed by the deposit on mm3,deposit extra_info.csv
+log10BrV,log10 of total brain volume as printed in the deposit,brain,log10 Volume,,secondary,Mammalia,Assaf_etal_2020_SupplementaryTable1,computed by the deposit on mm3,deposit extra_info.csv
+BrainVolume.cm3,total brain volume (deposit column BR = GM + WM),brain,Volume.cm3,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,cm3 as printed in the deposit,deposit extra_info.csv
+TotalFibres,total reconstructed fibre count (deposit column TotFib),white matter,Count,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+CC,corpus callosum fibre count,corpus callosum,Count,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+AC,anterior commissure fibre count,anterior commissure,Count,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+HC,hippocampal commissure fibre count,hippocampal commissure,Count,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+TotalCommissures,total commissural fibre count (CC + AC + HC),commissures,Count,,secondary,Mammalia,Assaf_etal_2020_SupplementaryTable1,deposit column 'Total Commisures' (spelling as deposited),deposit extra_info.csv
+CommissureRatio,commissural share as printed in the deposit (deposit column 'Com Ratio'),commissures,Ratio,,secondary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+TotalMSP,total mean shortest path of the connectome (deposit column 'Total MSP'),connectome,Steps,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,network measure; lower = stronger connectivity,deposit extra_info.csv
+HMSP_RA,hemispheric mean shortest path (right-anterior definition as deposited 'HMSP (RA)'),connectome,Steps,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+HMSP_LB,hemispheric mean shortest path (left-below definition as deposited 'HMSP (LB)'),connectome,Steps,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+AvHMSP,average hemispheric mean shortest path,connectome,Steps,,secondary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+TotalNetworkDensity,total network density (deposit column TNetDens),connectome,Density,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+HemiNetworkDensity,hemispheric network density (deposit column HNetDens),connectome,Density,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+StrongNetworkDensity_gt20,density of strong connections (>20) as deposited,connectome,Density,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+Hcost,hemispheric wiring cost (deposit column Hcost),connectome,Cost,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+Tcost,total wiring cost (deposit column Tcost),connectome,Cost,,primary,Mammalia,Assaf_etal_2020_SupplementaryTable1,,deposit extra_info.csv
+Method:source,"frozen snapshot is the deposit's extra_info.csv copied byte-identical (SHA-256 eec196ae03d4b9ceda56582c7dd15c1b01d937e6026a377106ad57f418bfd762); taxonomy frozen from the deposit's info.csv (SHA-256 660ff0dc5204e6373e9b1951136df357b56ed86a8b5a6b6abfb42273f52656e0)",,,,method,Mammalia,Assaf_etal_2020_SupplementaryTable1,,
+Method:completeness,"paper reports 123 species; deposit list1.csv counts 227 specimens over 125 species; extra_info.csv carries 225 specimen rows. This item builds the 225 deposited rows only.",,,,method,Mammalia,Assaf_etal_2020_SupplementaryTable1,,

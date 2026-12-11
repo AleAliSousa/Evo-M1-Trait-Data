@@ -1,0 +1,11 @@
+# Echinoprocta (Nowak 1999, vol. 2, printed p. 1652)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the left-hand column of p. 1652; the account ends at the top of the right-hand column of the same page, immediately before Coendou, and its photograph caption stands above the text on p. 1652 — placed here first. The heading prints the authority INLINE ("Gray, 1865"), as shown. Compressed ranges kept exactly as printed: "309–70 mm" and "105–50 mm". The running head on p. 1652 reads "RODENTIA; MURIDAE" in print, although the account is Erethizontidae — an apparent misprint in the book. Echinoprocta is the FIRST Erethizontidae genus in printed order. It is not on the 527-genus worklist; captured and banked.
+
+[p. 1652 — photograph caption, above the text]
+Upper Amazonian porcupine (Echinoprocta rufescens), photo by Eugene Maliniak.
+[p. 1652]
+RODENTIA; ERETHIZONTIDAE; Genus ECHINOPROCTA Gray, 1865
+Upper Amazonian Porcupine
+The single species, E. rufescens, is known only from the eastern cordillera of the Andes in central Colombia (Eisenberg 1989). Three specimens had a head and body length of 309–70 mm and a tail length of 105–50 mm (Eisenberg 1989). The tail is short, being about as long as the hind foot. The coloration of the back and sides is pale brown to blackish. The chin, throat, and undersides are pale brown, and the feet and tail are dark gray to black. There is a short white streak in the center of the nose, and there is a slight crest on the nape formed by a few white spines. The spines gradually become thicker, stronger, and shorter from the head to the rump. On the posterior part of the back, above the tail, the spines are well developed, short, and thick. The tail is hairy and not prehensile. The whiskers are black, and the incisor teeth are slender and yellow. The habits and biology of this porcupine are not well known. It is arboreal and appears to be fairly common around Bogota at elevations of 800–1,200 meters. Specimens are in the Paris Natural History Museum, the British Museum of Natural History, the American Museum of Natural History, and the La Salle Institute in Bogota.
+[Echinoprocta ends at the top of the right-hand column of p. 1652. Coendou follows on the same page.]

@@ -1,0 +1,14 @@
+# Echiothrix (Nowak 1999, vol. 2, printed pp. 1514–1515)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the lower part of the right-hand column of p. 1514, below the end of Palawanomys; the account ends in the right-hand column of p. 1515, where Paulamys follows. Its photograph caption stands on p. 1515, below the opening text of the Paulamys account, and is placed here after the text. Note the heading prints the authority INLINE on the heading line ("Genus ECHIOTHRIX Gray, 1867"), as shown, and the compressed range "235–58 mm" is kept as printed.
+
+[p. 1514]
+RODENTIA; MURIDAE; Genus ECHIOTHRIX Gray, 1867
+Sulawesian Spiny Rat, or Shrew Rat
+The single species, E. leucura, is known from northern and central Sulawesi (Laurie and Hill 1954). Misonne (1969) suggested a distant relationship between Echiothrix and the subfamily Hydromyinae. Musser (1969a) summarized other views on the affinities of Echiothrix and noted that specimens had been taken only on coastal plains and adjoining foothills. Recent studies of chromosomes (Musser 1991) and spermatozoal morphology (Breed and Musser 1991) are inconclusive but hint at possible association with Margaretamys, Rattus, or Maxomys.
+Head and body length is 200–250 mm and the tail has been reported to always be shorter. Nonetheless, in a series of eight specimens collected by Musser (1990) head and body length is 200–225 mm, tail length is 235–58 mm, and weight is 220–310 grams. The upper parts are grayish or dark gray brown, with black-tipped hairs on the back and sides. The underparts are whitish, yellowish, creamy buff, or reddish buff. The pelage contains both soft hairs and bristles. The nearly naked, cylindrical tail has rings of square scales. The head and nose are elongated, giving Echiothrix a somewhat shrewlike appearance.
+[p. 1515]
+The upper incisor teeth are short, and each has two faint longitudinal grooves. The lower incisors are elongated, arched, and widely divergent from each other, and "it is difficult to see how they can function, as they close on either side of the premaxillae, more or less, and evidently do not touch the upper incisors at all" (Ellerman 1941:269). Musser (1990) reported that the shrew rat inhabits tropical lowland evergreen rainforest. It is nocturnal and terrestrial, having been trapped on the forest floor, in runs along fallen tree trunks, and on rotting limbs and trunks that lay across ravines and streams. Its morphology reflects an ability to run along substrates, leap away from predators, and forage for earthworms, the primary component of its diet.
+[p. 1515 — photograph caption, below the opening text of the Paulamys account]
+Sulawesian spiny rat, or shrew rat (Echiothrix leucura), photo by Guy G. Musser.
+[Echiothrix ends in the right-hand column of p. 1515. Paulamys follows.]

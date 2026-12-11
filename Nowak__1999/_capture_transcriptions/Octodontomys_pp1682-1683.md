@@ -1,0 +1,15 @@
+# Octodontomys (Nowak 1999, vol. 2, printed pp. 1682–1683)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the right-hand column of p. 1682, about mid-page, immediately after Octodon ends; the account ends at the top of the left-hand column of p. 1683 (first five lines), where Octomys then begins, and its photograph caption stands on p. 1683 — placed here in sequence. The heading prints the authority on its own line under the genus name, as shown. TEXT-LAYER EXCLUSION: a detailed distribution list beginning "from Tarapaca … through Oruro, Cochabamba, La Paz, and Potosi" appears in the text layer but NOT in the printed book, and is excluded; the printed account gives the distribution in the opening sentence as filed here.
+
+[p. 1682]
+RODENTIA; OCTODONTIDAE; Genus OCTODONTOMYS
+Palmer, 1903
+Chozchoz (pl., chozchoris)
+The single species, O. gliroides, occurs in the highlands of southwestern Bolivia, northern Chile, and northwestern Argentina (Cabrera 1961; Pine, Miller, and Schamberger 1979). Except as noted, the information for this account was provided by B. J. Weir (Wellcome Institute, Zoological Society of London, pers. comm., c. 1970).
+Head and body length is about 180 mm, tail length is about the same, and weight is 100–200 grams. An adult female from Chile had a head and body length of 170 mm, a tail length of 132 mm, and a weight of 158 grams (Pine, Miller, and Schamberger 1979). The fur is like that of the Chinchilla, being dense and soft. The upper parts are pearly gray, and the underparts are white. The eyes and external ears are relatively large. The auditory bullae and the tail brush are larger than those of Octodon. There are no apparent modifications for fossorial life. Females have one inguinal and two lateral pairs of mammae (Weir 1974b).
+Octodontomys is found in mountainous and Altiplano regions at elevations of 3,500–5,000 meters. It makes burrows, usually at the bases of cacti and scrubby acacias, but also uses rock crevices, caves, and old Indian tombs. At least in northern Argentina, it is active only after dusk. It eats the pods of acacias in winter and the fruits of the cactus in summer. Burrows can be detected by the piles of empty yellow seed pods outside. Eisenberg (1974) stated that the threat vocalization of Octodontomys is a twitter.
+On 17 November, Pine, Miller, and Schamberger (1979) collected both a lactating female and a juvenile in northern Chile. Weir (1974b) reported that females have a postpartum estrus, gestation lasts 100–109 days, and litters contain one to three young, each weighing 15 grams at birth. The young are born fully furred and with their eyes open. One specimen was still living after 7 years and 4 months in captivity (Jones 1982).
+[p. 1683 — photograph caption]
+Chozchoz (Octodontomys gliroides), photo by Barbara J. Weir.
+[Octodontomys ends at the top of the left-hand column of p. 1683. Octomys follows.]

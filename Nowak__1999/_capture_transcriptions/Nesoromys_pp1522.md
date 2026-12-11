@@ -1,0 +1,12 @@
+# Nesoromys (Nowak 1999, vol. 2, printed pp. 1522–1523)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading at the foot of the left-hand column of p. 1522, below the end of Rattus; the text ends in the right-hand column of the same page, where Stenomys follows. Its two photographs (the whole animal above, the skull below, with the small plate label NESOROMYS) and their caption stand on p. 1523 and are placed here after the text. Note the heading prints the authority INLINE on the heading line ("Genus NESOROMYS Thomas, 1922"), as shown.
+
+[p. 1522]
+RODENTIA; MURIDAE; Genus NESOROMYS Thomas, 1922
+Seram Island Rat
+The single species, N. ceramicus, is known only from the island of Seram, between Sulawesi and New Guinea (Laurie and Hill 1954). The type specimen was trapped in heavy jungle on Mount Manusela at an elevation of about 1,800 meters. This species originally was placed in the genus Stenomys (see account thereof), which often has been treated as a subgenus of Rattus. Musser (1981a), Musser and Newcomb (1983), and Musser and Carleton (in Wilson and Reeder 1993) continued to place N. ceramicus in Stenomys. However, Misonne (1969) had observed that although Nesoromys seems to be related to Stenomys, it is differentiated enough to be a separate genus. Flannery (1995), though following Musser and Carleton in listing N. ceramicus as a species of Stenomys, disagreed with their assessment that it is morphologically related to Stenomys niobe of New Guinea. He noted that although it superficially resembles the latter species, it differs in cranial features and the two may not be closely related.
+Head and body length of the type specimen is 135 mm and tail length is 140 mm. The pelage is fine, soft, and thick. The general coloration of the upper parts is a fine speckling of olive brown. The underparts are somewhat lighter because of the dull, drab tips of the hairs. The short ears are almost black; the feet are dark brown; and the tail, which is almost naked, is also dark brown. Nesoromys is distinguished from Rattus by its long, narrow muzzle. The hind feet also are narrow.
+[p. 1523 — photograph caption, below the skull photograph]
+Seram Island rat (Nesoromys ceramicus), photos from British Museum (Natural History).
+[Nesoromys ends in the right-hand column of p. 1522. Stenomys follows.]

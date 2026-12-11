@@ -1,0 +1,23 @@
+# Millardia (Nowak 1999, vol. 2, printed pp. 1568–1569)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout (the text layer shortens "M. L. Jones" to "L. Jones"). Heading in the right-hand column of p. 1568, below the end of Erythronesokia; its photograph caption stands at the top of p. 1569 and is placed here in position; the account ends at the top of the right-hand column of p. 1569, where Cremnomys follows. Note the heading prints the authority on its own line under the heading ("Thomas, 1911"), as shown.
+
+[p. 1568]
+RODENTIA; MURIDAE; Genus MILLARDIA
+Thomas, 1911
+Asian Soft-furred Rats, or Cutch Rats
+There are four species (Corbet and Hill 1992; Ellerman and Morrison-Scott 1966; Mishra and Dhanda 1975; Misonne 1969):
+M. meltada, Pakistan, India, Nepal, Sri Lanka;
+M. kondana, near Bombay in southwestern India;
+M. kathleenae, central Burma;
+M. gleadowi, Pakistan, western India.
+Millardia sometimes is considered to be only a subgenus of Rattus; if regarded as a full genus, it sometimes is considered to include Cremnomys (see account thereof).
+The following descriptive data were taken in part from Mishra and Dhanda (1975). Head and body length is 80–200 mm and tail length is 68–186 mm. A specimen of M. meltada weighed 70 grams. The fur is soft. In M. meltada the upper parts are sandy gray, grayish brown, or whitish buff lined with brown; the underparts are whitish or grayish; and the tail is dark above and light below. In M. kondana the upper parts are dark brown, the underparts are grayish white, and the tail is dark above and grayish below. In M. gleadowi the upper parts are pale grayish brown or sometimes fawn-colored, the underparts are white, and the tail is light brown above and white below. M. kathleenae is a pale-colored species with a white-tipped tail.
+Millardia resembles Rattus in external appearance but has been characterized as follows: total or partial suppression of the pads of the soles of the feet; toes shortened, the fifth scarcely reaching the base of the fourth; tail usually subequal in length to the head and body; and palate long, exceeding half the occipitonasal length. In most species the ears are rather large and the tail is well haired. M. kondana, however, has relatively small ears and a poorly haired tail and also comparatively well developed pads on the feet. Female M. meltada and M. kondana have eight mammae; female M. gleadowi, six; and female M. kathleenae, four.
+The species M. meltada has been found in grasslands, swamps, broken rocky ground, and cultivated fields. It shelters in short burrows, stone heaps, and the abandoned burrows of other rodents. During the hot months it often seeks the cracks formed in drying soil. The diet consists of grain, seeds, and swamp vegetation. At times M. meltada may increase in numbers to plague proportion and cause considerable damage to crops. Roberts (1977) stated that both M. meltada and M. gleadowi are nocturnal and spend the day in shelters. M. gleadowi makes short burrows, usually under the roots of a bush, extending at an angle of about 45° to a depth of not more than 61 cm.
+[p. 1569 — photograph caption, below the two photographs at the top of the page]
+Asian soft-furred rat: Top, Millardia meltada, photo by K. Tsuchiya; Bottom, M. kondana, photo by A. C. Mishra.
+Prakash (1975) reported the average home range size for M. meltada in the Rajasthan Desert to be 1,217 sq meters. In at least some parts of India this species is said to live in groups of 2–6 individuals. In the Rajasthan Desert it apparently is capable of breeding throughout the year, with pregnancies reaching a peak in October and litter size ranging from 4 to 10 and averaging 5.9 young (Prakash 1971). Farther north, in the Punjab, Bindra and Sagar (1968) found captive M. meltada to breed during the hot months, March–May and August–October. Females produced 2–7 litters annually, gestation lasted about 20 days, and litter size ranged from 1 to 8 young, with averages of 3.4 in the laboratory and 6 in the field. Females attained sexual maturity at 3–4.5 months.
+Prakash (1971) observed breeding in M. gleadowi only from August to October in the Indian Desert. Litters consisted of two or three young. According to M. L. Jones (Zoological Society of San Diego, pers. comm., 1978), a captive M. gleadowi lived four years.
+M. kondana is known only from a single locality in an area subject to intensive environmental disturbance. The IUCN classifies it as endangered, noting that its habitat is expected to decline.
+[Millardia ends at the top of the right-hand column of p. 1569. Cremnomys follows.]

@@ -1,0 +1,15 @@
+# Stenocephalemys (Nowak 1999, vol. 2, printed pp. 1584–1585)
+
+Transcribed verbatim from page images, archive.org BookReader (vol. 2, walkersmammalsof0002nowa_d2q4), Dec 10, 2026. Page image governs over the viewer's text layer throughout. Heading in the right-hand column of p. 1584, below the end of Grammomys; the text ends in the left-hand column of p. 1585, immediately before Oenomys, and its photograph caption stands under the three photographs at the top of p. 1585 — placed here at the end. Note the heading prints the authority on its own line under the heading ("Frick, 1914"), as shown; the species list runs on into the first text paragraph, as filed here; and the compressed ranges "120–95 mm" and "114–65 mm" are kept exactly as printed.
+
+[p. 1584]
+RODENTIA; MURIDAE; Genus STENOCEPHALEMYS
+Frick, 1914
+Ethiopian Narrow-headed Rats
+There are two species (Yalden, Largen, and Kock 1976): S. albocaudata, northern and central Ethiopia; S. griseicauda, south-central Ethiopia. Head and body length is 120–95 mm and tail length is 114–65 mm (Van der Straeten 1981). Average weight is 137 grams in S. albocaudata and 99 grams in S. griseicauda (Yalden and Largen 1992). The thick fur is soft and long and the tail is fairly well haired. The coloration of the back is mottled umber, the mottling caused by intermixed black hairs; the sides are pinkish buff; and the underparts are gray. The outer parts of the upper arms and thighs are pinkish buff mixed with gray, and the inner parts are gray. The lower arms and legs and the hands and feet are generally white. In S. albocaudata the tail is mostly white, whereas in S. griseicauda the tail is usually gray on the dorsal side.
+Stenocephalemys has large ears and a small first digit on the hand, which has a nail instead of a claw. Stenocephalemys is distinguished from Rattus by the extremely constricted frontal bones of its skull. Dasymys also has narrow frontals but differs from Stenocephalemys in molar pattern and other cranial features. Misonne (1969) considered Stenocephalemys to be an advanced version of Thamnomys. Yalden, Largen, and Kock (1976) stated that Stenocephalemys is closely related to Praomys but is much larger and has a thicker coat.
+[p. 1585]
+According to Yalden, Largen, and Kock (1976), Stenocephalemys occurs in scrub and grassland at elevations of 3,000–4,000 meters. Yalden (University of Manchester, pers. comm., 1980) reported that S. albocaudata is strictly nocturnal and often uses burrows and runways that are utilized by Arvicanthis during the daytime. Pregnant female S. griseicauda have been found from May to December, a period centering on the rainy season, but not from January to April (Yalden and Largen 1992). Both species occur in limited habitat subject to increasing human encroachment and are designated as near threatened by the IUCN.
+[p. 1585 — photograph caption, under the three photographs at the top of the page]
+Ethiopian narrow-headed rat (Stenocephalemys albocaudata), photos by D. W. Yalden.
+[Stenocephalemys text ends in the left-hand column of p. 1585. Oenomys follows.]

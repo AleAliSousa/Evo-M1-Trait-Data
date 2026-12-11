@@ -2,11 +2,11 @@
 
 Shiwa, T. (1987). Corticocortical projections to the monkey temporal lobe with particular reference to the visual processing pathways. Archives italiennes de biologie, 125, 139-154.
 
-Retrograde tracer findings for the authors’ TEO, TEc and TEr regions and their pooled parahippocampal inputs. The published abstract has no dorsal/ventral resolution. Study coverage is recorded as Macaca sp. Each row retains the reported sample or injection context. [Original source](https://pubmed.ncbi.nlm.nih.gov/2821945/)
+Selected retrograde tracer findings for the authors’ TEO, TEc and TEr regions and pooled parahippocampal inputs. The full article reports ten Japanese macaques (*Macaca fuscata*); the four records below resolve to named cases where the Results permit it. They do not claim dorsal/ventral subdivisions or laminar distributions. [Original source](https://pubmed.ncbi.nlm.nih.gov/2821945/)
 
 ## Source and frozen evidence
 
-The [snapshot](Shiwa__1987_Connectivity_snapshot.csv) contains 4 located source records. Each record preserves a short source phrase or native label, the source reading, anatomical endpoints, method or sample context, and the location where it can be checked. The location field identifies the evidence available for each claim, including meeting or article abstracts where applicable.
+The [snapshot](Shiwa__1987_Connectivity_snapshot.csv) contains 4 located source records checked against the local full-article PDF. SH01 is supported by the Com 77 Results and discussion; SH02–03 by the Com 72 Results and discussion; SH04 summarizes the pooled TH/TF-to-TE statement, with Com 77 and Com 72 as case examples. The article's Results contain further projections outside this selected extraction. The former snapshot relied on the summary and gave the taxon as *Macaca* sp.; this revision records the species and case evidence printed in the article.
 
 ## Analysis and scope
 

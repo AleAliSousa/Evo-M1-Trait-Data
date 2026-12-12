@@ -47,6 +47,6 @@ Supplementary Fig. 8's printed IHP colour-scale maximum (0.804) equals the Au. s
 read from Figure 1. Details are in the item READMEs. Both items are pending a human RA
 digitisation check.
 
-Sources in this folder: `almecija_etal_2015_article.pdf`, `almecija_etal_2015_supplement.pdf`.
+Sources held in the private source repository: `Almécija_etal_2015/almecija_etal_2015_article.pdf`, `Almécija_etal_2015/almecija_etal_2015_supplement.pdf`.
 Registry rows: `Almécija_etal_2015_registry_rows.csv` (both items; public TSVs are withheld
 until registration, per the readers).

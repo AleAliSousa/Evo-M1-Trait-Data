@@ -2,7 +2,7 @@
 
 Jacobs, G. H., & Deegan, J. F. (2003). Cone pigment variations in four genera of new world monkeys. Vision Research, 43(3), 227–236. https://doi.org/10.1016/S0042-6989(02)00565-5
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Jacobs_Deegan_2003/Jacobs-2003-Cone pigment variations in four ge.pdf. Locus: PDF p.9 / printed p.235. Source table snapshot: `Jacobs_Deegan_2003_Table1_snapshot.csv` and `Jacobs_Deegan_2003_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 12 snapshot rows; grain: common-name cohort × pigment position.
+Source: held in the private source repository: Jacobs_Deegan_2003/Jacobs-2003-Cone pigment variations in four ge.pdf. Locus: PDF p.9 / printed p.235. Source table snapshot: `Jacobs_Deegan_2003_Table1_snapshot.csv` and `Jacobs_Deegan_2003_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 12 snapshot rows; grain: common-name cohort × pigment position.
 
 Mixed newly measured and reused estimates; retain evidence from Methods/Results for each row. Some common-name groups require taxonomic resolution.
 

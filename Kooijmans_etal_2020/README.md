@@ -2,7 +2,7 @@
 
 Kooijmans, R. N., Sierhuis, W., Self, M. W., & Roelfsema, P. R. (2020). A quantitative comparison of inhibitory interneuron size and distribution between mouse and macaque V1, using calcium-binding proteins. *Cerebral Cortex Communications*, 1(1), tgaa068. https://doi.org/10.1093/texcom/tgaa068 (open access, CC BY 4.0; PMC8152890)
 
-**Sources:** the PMC full text (HTML, read 4 Dec 2026) for the text item; the journal PDF `Kooijmans-2020-A Quantitative Comparison of In.pdf` (in this folder since 5 Dec 2026; 14 pages, printed page = PDF page) for the figure items, digitised from the native embedded bitmaps.
+**Sources:** the PMC full text (HTML, read 4 Dec 2026) for the text item; the journal PDF `Kooijmans-2020-A Quantitative Comparison of In.pdf` (held in the private source repository: `Kooijmans_etal_2020/Kooijmans-2020-A Quantitative Comparison of In.pdf`, added 5 Dec 2026; 14 pages, printed page = PDF page) for the figure items, digitised from the native embedded bitmaps.
 
 ## Items (part of primary-data candidate C06)
 | Item | Source | Rows × cols | Content |

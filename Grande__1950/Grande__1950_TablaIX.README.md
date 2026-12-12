@@ -9,7 +9,7 @@ Grande, F. (1950). El consumo de oxígeno del cerebro. *Revista Clínica Españo
 
 ## Source
 
-PDF in this folder: `Grande-1950-[Cerebral consumption of oxygen].pdf` (17 pages = printed pp. 1-17; copied here from `/Users/crossmodal/Documents/References.Data/PDF/3829176228/`). Tabla IX is on PDF page 12 (printed p. 12); the three footnote paragraphs under the table are part of the snapshot.
+PDF held in the private source repository: `Grande__1950/Grande-1950-[Cerebral consumption of oxygen].pdf` (17 pages = printed pp. 1-17; originally copied into the paper folder from `/Users/crossmodal/Documents/References.Data/PDF/3829176228/`). Tabla IX is on PDF page 12 (printed p. 12); the three footnote paragraphs under the table are part of the snapshot.
 
 ## Pipeline
 

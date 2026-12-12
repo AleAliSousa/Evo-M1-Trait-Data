@@ -2,7 +2,7 @@
 
 Jacobs, R. L., Veilleux, C. C., Louis, E. E., Herrera, J. P., Hiramatsu, C., Frankel, D. C., Irwin, M. T., Melin, A. D., & Bradley, B. J. (2019). Less is more: Lemurs (Eulemur spp.) may benefit from loss of trichromatic vision. Behavioral Ecology and Sociobiology, 73(2), 22. https://doi.org/10.1007/s00265-018-2629-9
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Jacobs_etal_2019/source_files/265_2018_2629_MOESM4_ESM.docx. Locus: MOESM4 DOCX; Supplementary Tables. Source table snapshot: `Jacobs_etal_2019_TableS1_snapshot.docx` and `Jacobs_etal_2019_TableS1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 52 snapshot rows; grain: species.
+Source: held in the private source repository: Jacobs_etal_2019/source_files/265_2018_2629_MOESM4_ESM.docx. Locus: MOESM4 DOCX; Supplementary Tables. Source table snapshot: `Jacobs_etal_2019_TableS1_snapshot.docx` and `Jacobs_etal_2019_TableS1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 52 snapshot rows; grain: species.
 
 Keep per-row references and “This study” flags. Some labels are genus sp.; presence of an allele is not proof of trichromacy in every individual.
 

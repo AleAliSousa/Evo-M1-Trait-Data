@@ -21,6 +21,21 @@
 ## row for 51 -- rows are deduplicated by reference number, sorted ascending.
 ## =============================================================================
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 options(stringsAsFactors = FALSE)
 
 
@@ -129,10 +144,7 @@ supp_xlsx <- file.path(
   "41559_2019_969_MOESM3_ESM.xlsx"
 )
 
-pdf_file <- file.path(
-  paper_dir,
-  "DeCasien-2019-Primate mosaic brain evolution r.pdf"
-)
+pdf_file <- evom1_source_file("DeCasien_Higham_2019", "DeCasien-2019-Primate mosaic brain evolution r.pdf")
 
 output_csv <- file.path(
   paper_dir,

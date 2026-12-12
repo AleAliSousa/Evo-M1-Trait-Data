@@ -4,7 +4,7 @@ Kamilar, J. M., & Cooper, N. (2013). Phylogenetic signal in primate behaviour, e
 
 ## Source and extraction
 
-Original `rstb20120341supp2.xlsx` copied byte-for-byte to `Kamilar_Cooper_2013_S2_snapshot.xlsx`. SHA-256 `3f4c32fbda9e1661173abea39396dc0b8f783c94106358ef9a3529f4568c80e7`. Reader: Codex, 2026-10-21, using readxl for XLSX and xml2 for DOCX, with independent Python value checks. No transcription or human visual sign-off is claimed for these author-tabulated digital files.
+Original `rstb20120341supp2.xlsx` (held in the private source repository: `Kamilar_Cooper_2013/rstb20120341supp2.xlsx`) copied byte-for-byte to `Kamilar_Cooper_2013_S2_snapshot.xlsx`. SHA-256 `3f4c32fbda9e1661173abea39396dc0b8f783c94106358ef9a3529f4568c80e7`. Reader: Codex, 2026-10-21, using readxl for XLSX and xml2 for DOCX, with independent Python value checks. No transcription or human visual sign-off is claimed for these author-tabulated digital files.
 
 S2 sheet 1: rows 2–214 hold 213 species; bibliography starts at row 218. Empty trailing columns and empty worksheets are not data. Cached Excel formula results are read without recalculating or modifying the source. There are 30 numeric columns in the supplied matrix; the paper’s 31-variable analysis also discusses derived variables not supplied as separate matrix columns. Endocranial volumes are from Isler 2008 and converted from cm3 to mm3. Body masses are already g. Maximum longevity remains months. AdultSexRatio is female/male in the supplied formulas. References are split into joinable keys with the exact original source cells retained. Bibliography ambiguities and year mismatches remain flagged; they are not silent corrections.
 

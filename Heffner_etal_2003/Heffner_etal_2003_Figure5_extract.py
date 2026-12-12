@@ -32,6 +32,21 @@ with a neighbour and are NOT in the snapshot.  All 3 triangles were resolved.
 Run (conda env "python": pymupdf, numpy, scipy, pandas, pillow):
     python Heffner_etal_2003_Figure5_extract.py
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import io, os, sys
 import numpy as np, pandas as pd, pymupdf
 from PIL import Image
@@ -39,7 +54,7 @@ from scipy import ndimage as ndi
 from scipy.signal import fftconvolve
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PDF  = os.path.join(HERE, "Heffner_etal_2003.pdf")
+PDF  = str(evom1_source_file('Heffner_etal_2003', 'Heffner_etal_2003.pdf'))
 SNAP = os.path.join(HERE, "Heffner_etal_2003_Figure5_snapshot.csv")
 PAGE, SHAPE = 6, (755, 945)
 Y_ROWS = [100, 169, 198, 232, 330, 409, 541, 670]

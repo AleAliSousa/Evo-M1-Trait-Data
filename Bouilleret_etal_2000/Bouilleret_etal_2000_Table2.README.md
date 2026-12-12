@@ -11,7 +11,7 @@ Bouilleret, V., Boyet, S., Marescaux, C., & Nehlig, A. (2000). Mapping of the pr
 
 ## Source
 
-PDF in this folder: `Bouilleret-2000-Mapping of the progressive met.pdf`, MOVED here from `cereb metabol refs/`.
+PDF held in the private source repository: `Bouilleret_etal_2000/Bouilleret-2000-Mapping of the progressive met.pdf`, originally moved into the paper folder from `cereb metabol refs/`.
 
 ## Pipeline
 

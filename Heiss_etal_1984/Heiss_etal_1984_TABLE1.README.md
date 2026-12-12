@@ -11,7 +11,7 @@ Heiss, W.-D., Pawlik, G., Herholz, K., Wagner, R., Goldner, H., & Wienhard, K. (
 
 ## Source
 
-PDF in this folder: `Heiss_etal_1984_article.pdf`, copied from the EndNote library (Alexandra de Sousa's library; the file the reference-PDF programme filed in this folder). The paper's anatomical scope is assessed in `ANATOMICAL_MATCHING.md`: the thalamus is a broad sampled region, not an identified nucleus or a complete modern mask; midbrain and lentiform nucleus are composite territories; original anatomical labels are kept.
+PDF held in the private source repository: `Heiss_etal_1984/Heiss_etal_1984_article.pdf`, copied from the EndNote library (Alexandra de Sousa's library; the file the reference-PDF programme filed in this paper's folder; now held in the private source repository: `Heiss_etal_1984/Heiss_etal_1984_article.pdf`). The paper's anatomical scope is assessed in `ANATOMICAL_MATCHING.md`: the thalamus is a broad sampled region, not an identified nucleus or a complete modern mask; midbrain and lentiform nucleus are composite territories; original anatomical labels are kept.
 
 ## Pipeline
 

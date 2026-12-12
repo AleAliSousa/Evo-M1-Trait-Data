@@ -2,7 +2,7 @@
 
 ## Source
 
-PDF: `Matano-1985-Volume comparisons i 2.pdf` (in this folder; 22 pp.). Paper: Matano, S., Baron, G., Stephan, H., & Frahm, H. D. (1985), *Volume comparisons in the cerebellar complex of primates. II. Cerebellar nuclei*, Folia Primatol. 44(3-4), 182–203. https://doi.org/10.1159/000156212. Registry sequence **a**, Item number **Table 1**.
+PDF: `Matano-1985-Volume comparisons i 2.pdf` (held in the private source repository: `Matano_etal_1985_a/Matano-1985-Volume comparisons i 2.pdf`; 22 pp.). Paper: Matano, S., Baron, G., Stephan, H., & Frahm, H. D. (1985), *Volume comparisons in the cerebellar complex of primates. II. Cerebellar nuclei*, Folia Primatol. 44(3-4), 182–203. https://doi.org/10.1159/000156212. Registry sequence **a**, Item number **Table 1**.
 
 **Table I — body weights and the cerebellar-nuclei volumes** (total TCN, medial MCN, interpositus ICN, lateral LCN) for 56 species (Insectivora, Scandentia, Prosimians, Simians). The printed table also carries size indices and ratios/percentages of the three nuclei; those are **derived/relative** and recomputed downstream, so only the **body-weight and four nuclear-volume** columns are snapshotted.
 

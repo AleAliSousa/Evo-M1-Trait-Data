@@ -2,7 +2,7 @@
 
 Pillay, P., & Manger, P. R. (2007). Order-specific quantitative patterns of cortical gyrification. *European Journal of Neuroscience*, *25*(9), 2705–2712. https://doi.org/10.1111/j.1460-9568.2007.05524.x
 
-Primary-data candidate **E02** of `_Evo-M1 primary-data candidates (updated 2026-12-04).xlsx`. The paper PDF in this folder (`Pillay-2007-Order-specific quantitative patter.pdf`, Wiley publisher PDF, 8 pp. = printed pp. 2705–2712, complete) was verified against the sheet's citation from its title page before building; it is the 2007 paper, and its Table 1 is exactly what the sheet describes — gyrification index from serial sections under three contour definitions (complete vs outer; gyral vs sulcal; outer vs inner), with brain weight — no mislabel. The sheet's provisional item label "GI three contours" is adopted as the Item number, giving the item name `Pillay_Manger_2007_GIthreecontours` as pre-named in the sheet.
+Primary-data candidate **E02** of `_Evo-M1 primary-data candidates (updated 2026-12-04).xlsx`. The paper PDF (held in the private source repository: `Pillay_Manger_2007/Pillay-2007-Order-specific quantitative patter.pdf`, Wiley publisher PDF, 8 pp. = printed pp. 2705–2712, complete) was verified against the sheet's citation from its title page before building; it is the 2007 paper, and its Table 1 is exactly what the sheet describes — gyrification index from serial sections under three contour definitions (complete vs outer; gyral vs sulcal; outer vs inner), with brain weight — no mislabel. The sheet's provisional item label "GI three contours" is adopted as the Item number, giving the item name `Pillay_Manger_2007_GIthreecontours` as pre-named in the sheet.
 
 ## Items built
 

@@ -18,6 +18,13 @@ how to organise the analysis table.
   and precise location. When several passages support an observation, retain
   the wording and location of each and link them to that observation.
 
+Publisher-origin originals (article and book PDFs, publisher supplements, web captures) are not in this
+repository: they are in the private repository `Evo-M1-Trait-Data-sources` under the same `<paper>/<file>` path,
+listed in `_SOURCE_DISPOSITION/private_source_register.csv`. A script that needs one reads it only through
+`evom1_source_file("<paper>", "<file>")` (`_helpers/source_files.R`; Python `_helpers/sources_root.py`) and stops
+with `PRIVATE SOURCE NOT MOUNTED: <paper>/<file>` where that repository is absent. The frozen input of an item
+(a source-native data file, a born-digital snapshot) stays beside the item.
+
 The item reader builds the analysis CSV/TSV from the frozen evidence. Give
 each observation the identifiers, fields, units and definitions needed to
 interpret it, including its observation level and any stated uncertainty.
@@ -118,7 +125,8 @@ For a file over 100 MiB, use the first of these that fits:
 
 1. **Slice it into meaningful parts**, with a slice map giving each part's
    range, size and SHA-256. Hayssen et al. 1993 is cut into one PDF per order
-   (`pdf_by_order/`, `Hayssen_etal_1993_pdf_slices.csv`) and built as one item
+   (`pdf_by_order/`, held in the private source repository and read with
+   `evom1_source_file()`; `Hayssen_etal_1993_pdf_slices.csv` stays here) and built as one item
    per order.
 2. **Keep it whole outside Git** in the OneDrive large-file folder
    `Evo-M1-Trait-Data-large`, beside `Evo-M1-Trait-Data-restricted` in the
@@ -126,7 +134,10 @@ For a file over 100 MiB, use the first of these that fits:
    In the repo, leave `<file>.OUTSIDE_REPO.txt` with the location, size,
    SHA-256, date and how to rebuild or re-obtain the file, and say the same in
    the item README. Scripts find the folder through `EVOM1_LARGE` (set in
-   `~/.Renviron`), else beside the restricted repo. Use this when a file must
+   `~/.Renviron`), else beside the restricted repo. The private source repository
+   `Evo-M1-Trait-Data-sources` is found the same way, through `EVOM1_SOURCES`, else beside the
+   restricted repo (marker file `_SOURCES_ROOT.md`); scripts reach it only through
+   `evom1_source_file()`. Use this when a file must
    stay whole, such as a database download. Files already kept elsewhere in
    OneDrive stay where they are: Hawrylycz et al. 2012's 118 MB expression
    matrix (`Analysis_region_celltype_human/abagen_julich_v31/`) and Hayssen's

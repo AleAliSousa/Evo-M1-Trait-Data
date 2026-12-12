@@ -14,7 +14,7 @@ journal workbook, retaining its title, headers, original row order and every
 worksheet cell. The build reads that frozen copy.
 
 - **Source:** journal supplement `pbio.1002000.s013.xlsx` (Table S1; sheet `Sheet1`, row 1 = title,
-  row 2 = header), kept in this folder. (Table S2 definitions = `pbio.1002000.s014.xlsx`; Table S9
+  row 2 = header), held in the private source repository: `Lewitus_etal_2014/pbio.1002000.s013.xlsx`. (Table S2 definitions = `pbio.1002000.s014.xlsx`; Table S9
   neuron numbers = `pbio.1002000.s020.xlsx`.)
 - **Reformat:** `Lewitus_etal_2014_TableS1.R` reads the snapshot, **corrects the journal's
   three header typos** (`Neuronal_denisty` → `Neuronal_density`, `Glial_cell_denisty` →

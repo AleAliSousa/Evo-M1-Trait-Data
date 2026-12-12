@@ -20,7 +20,7 @@ prints a single representative/average value; per-subject spreads are in the pap
 
 ## Source → Snapshot → Data readable
 SA/V read from the vector text of the publisher's full-resolution Fig. 1
-(`1-s2.0-S1053811923004342-gr1_lrg.jpg`, in this folder) into sheet `Fig1` of
+(`1-s2.0-S1053811923004342-gr1_lrg.jpg`, held in the private source repository: `Demirci_etal_2023/1-s2.0-S1053811923004342-gr1_lrg.jpg`) into sheet `Fig1` of
 `Demirci_etal_2023_Fig.1_snapshot.xlsx`; subject context (N, sex, age, scan status, source archive)
 transcribed from Table 1 onto sheet `Table1` ("Homo Sapiens" capitalization kept as printed there,
 normalized to *Homo sapiens* in cleaning). `Demirci_etal_2023_Fig.1.R` →

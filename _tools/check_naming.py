@@ -31,7 +31,7 @@ WHAT IT DOES NOT GOVERN:
   or lack an underscore entirely -- and are entered by hand in each script. This checker
   skips them, and also skips mentions of them inside otherwise-governed files.
 """
-import os, re, csv, sys, zipfile, argparse, collections
+import os, re, csv, sys, zipfile, argparse, collections, unicodedata
 from xml.etree import ElementTree as ET
 
 NS = '{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'
@@ -66,7 +66,50 @@ HISTORICAL_PREFIX = ('specimen_registry/archive/', '_checks/archive/', '_bk2/', 
                      'Weigl__2005/review/')
 HISTORICAL_DATED = re.compile(r'_(20\d{6}|20\d\d-\d\d-\d\d)\.(csv|md|tsv|xlsx)$')
 SKIPDIR = {'.git', '__pycache__', '.Rproj.user', '.claude', 'node_modules'}
-SELF_OUTPUT = ('naming_check', 'underscore_naming_audit', 'underscore_fixes_applied')
+
+
+# Step 42: publisher-origin files are held in the private source repository. Their NAMES still count here (a folder
+# or file name that moved is checked as before; its content is not scanned). Source of the names: the public register
+# _SOURCE_DISPOSITION/private_source_register.csv, else the sources root when it is mounted, else nothing.
+def _moved_paths():
+    sys.path.insert(0, os.path.join(ROOT, '_helpers'))
+    from sources_root import evom1_register, evom1_sources
+    rows = evom1_register(ROOT)
+    if rows:
+        return [r['path'] for r in rows]
+    src, out = evom1_sources(quiet=True), []
+    if src is not None:
+        for dp, dn, fn in os.walk(src):
+            dn[:] = [d for d in dn if d not in SKIPDIR]
+            out += [unicodedata.normalize('NFC', os.path.relpath(os.path.join(dp, f), src).replace(os.sep, '/'))
+                    for f in fn if f != '_SOURCES_ROOT.md']
+    return out
+
+
+MOVED = _moved_paths()
+
+
+def walk_repo(lab, root):
+    """os.walk(root); for the public repository it also yields the moved file names and the folders that exist only
+    in the private source repository (no content: such a name is not a file on this disk)."""
+    extra = {}
+    if lab == 'PUB':
+        for rel in MOVED:
+            d, _, f = rel.rpartition('/')
+            extra.setdefault(d, []).append(f)
+    seen = set()
+    for dp, dn, fn in os.walk(root):
+        rd = unicodedata.normalize('NFC', os.path.relpath(dp, root).replace(os.sep, '/'))
+        rd = '' if rd == '.' else rd
+        seen.add(rd)
+        yield dp, dn, fn + [f for f in extra.pop(rd, []) if f not in fn]
+    dirs = set()
+    for rd in extra:
+        parts = rd.split('/') if rd else []
+        dirs.update('/'.join(parts[:k]) for k in range(1, len(parts) + 1))
+    for rd in sorted(dirs - seen):
+        yield os.path.join(root, *rd.split('/')), [], extra.get(rd, [])
+SELF_OUTPUT = ('naming_check', 'underscore_naming_audit', 'underscore_fixes_applied', 'private_source_register')   # step 42: the register lists publisher file names as printed
 
 TEXT_EXT = {'.r', '.rmd', '.py', '.md', '.txt', '.csv', '.tsv', '.json', '.yml', '.yaml',
             '.sh', '.rproj', '.bib', '.log', '.qmd'}
@@ -224,6 +267,7 @@ def main():
             for x in os.listdir(rc):
                 if os.path.isdir(os.path.join(rc, x)) and not x.startswith(('_', '.')):
                     canon.add(x)
+    canon.update(m.split('/')[0] for m in MOVED if '/' in m and not m.startswith(('_', '.')))   # step 42
     canon = {c for c in canon if pubportion(c.split('_'))}
     cmap = collections.defaultdict(set)
     for c in canon:
@@ -279,7 +323,7 @@ def main():
     # ---- 2. folders, filenames, file contents --------------------------------------
     disk_base = collections.defaultdict(set)
     for lab, root in repos:
-        for dp, dn, fn in os.walk(root):
+        for dp, dn, fn in walk_repo(lab, root):
             dn[:] = [d for d in dn if d not in SKIPDIR]
             for f in fn:
                 disk_base[f].add((lab, os.path.relpath(os.path.join(dp, f), root)))
@@ -288,7 +332,7 @@ def main():
         base_nu[nu(b)].add(b)
 
     for lab, root in repos:
-        for dp, dn, fn in os.walk(root):
+        for dp, dn, fn in walk_repo(lab, root):
             dn[:] = [d for d in dn if d not in SKIPDIR]
             for f in fn + [os.path.basename(dp)]:
                 if f.startswith('.'):

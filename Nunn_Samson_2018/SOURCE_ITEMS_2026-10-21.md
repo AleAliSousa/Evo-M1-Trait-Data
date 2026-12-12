@@ -4,7 +4,7 @@ Build status update, 2026-10-21 (supersedes earlier pending inventory below): al
 
 Reviewed 2026-10-21 by Codex (AI source screening). This is an inventory, not a completed extraction or human visual check.
 
-Main source: `/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Nunn_Samson_2018/Nunn-2018-Sleep in a comparative context_ Inve.pdf`
+Main source: held in the private source repository: `Nunn_Samson_2018/Nunn-2018-Sleep in a comparative context_ Inve.pdf`
 
 Core items: 1; extended items: 0; retrieval leads: 1. Related items can reuse the same observations; item counts are not counts of independent datasets.
 

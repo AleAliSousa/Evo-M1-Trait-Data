@@ -91,11 +91,16 @@ working material stays where it is allowed to be.
 comparison unpublishable, however published the other inputs are. This is the rule that decides the
 hard cases; the placement table above is just its consequences.
 
-**I2 — Exactly one read crosses the boundary.** A public build may read
-`unpublished_data/`, and only through `_helpers/restricted_data.R` (`evom1_restricted_file(...)`), never
-a hardcoded path. No public script may read anything under `restricted_checks/`. Currently **no**
-build crosses: the one that did, `DosSantos_etal_2020/DosSantos_etal_2020_unpublished.R`, moved to the
-private repo on 2026-11-21 when the cell-counts merge returned to the published Table 1.
+**I2 — Exactly two reads cross the boundary, each through one helper.** A public build may read
+`unpublished_data/` of the restricted repository, and only through `_helpers/restricted_data.R`
+(`evom1_restricted_file(...)`), never a hardcoded path. Since step 42 a public script may also read the
+publisher-origin source files of the private source repository `Evo-M1-Trait-Data-sources`, and only through
+ONE helper: `evom1_source_file(paper, name)` in `_helpers/source_files.R` (R) or its Python twin
+`_helpers/sources_root.py`, never a hardcoded path and never the sources root directly. The served route
+(`__compiled/`) and the apps never read either root: a build with every publisher file removed is
+byte-identical. No public script may read anything under `restricted_checks/`. Currently **no** build crosses
+into the restricted repository: the one that did, `DosSantos_etal_2020/DosSantos_etal_2020_unpublished.R`, moved
+to the private repo on 2026-11-21 when the cell-counts merge returned to the published Table 1.
 
 **I3 — Nothing private writes into the public repo.** Private checks read the public data and write
 their reports next to themselves. A private script that needs to change a public file is a request for
@@ -264,11 +269,46 @@ and an audit-report CSV from one script — see section 6, item 1.
 
 ---
 
+## 8. Publisher sources (step 42)
+
+Added 2026-12-11 (owner's decisions of 11 December 2026). Publisher-origin files are not kept in this public
+repository; they live in the private repository `Evo-M1-Trait-Data-sources`.
+
+**What leaves.** Every publisher-origin file: article and book PDFs, publisher supplements, journal full texts,
+web captures and the EBRAINS and Ecological Archives downloads whose licence is not recorded as open (the
+non-commercial / no-derivatives deposits of Dickscheid et al. 2021, Palomero-Gallagher et al. and Hansen et al. 2022,
+the four Ecological Archives data papers: Ernest 2003, Jones 2009, Myhrvold 2015, Wilman 2014, and every file
+without licence evidence in this repository's own records). The register of what left is
+`_SOURCE_DISPOSITION/private_source_register.csv` (path, bytes, sha256, tier); there are no per-folder pointer
+files. A public sentence that became false says: "held in the private source repository: <relative path>".
+
+**What stays.**
+- the frozen inputs of the items (born-digital snapshots, registered supplements and the other source-native
+  data files that an item reader opens as its frozen input);
+- open-repository deposits with a recorded identifier (their licence line is added later);
+- the Nowak 1999 page transcriptions, until the capture ends.
+
+**Where.** A new private repository, plain Git, no LFS, same `<paper folder>/<file>` relative paths. Local folder
+`~/Library/CloudStorage/OneDrive-AllenInstitute/Evo-M1-Trait-Data-sources` (a sibling of the restricted
+repository), marker file `_SOURCES_ROOT.md`, environment variable `EVOM1_SOURCES` (set it in `~/.Renviron` only if
+the repository is not beside the others).
+
+**The one-helper rule (I2).** A public script reads a source file only through `evom1_source_file(paper, name)`
+(`_helpers/source_files.R`; Python: `_helpers/sources_root.py`). The helper returns the file in this tree if it is
+there (so one script runs before and after the move, and for the frozen inputs that stay) and otherwise the file in
+the sources root. If neither has it, the script stops with a message that begins `PRIVATE SOURCE NOT MOUNTED:
+<paper>/<name>`; `_run_all_scripts_v2.R` logs such a script as SKIPPED, not FAILED. A snapshot maker that needs the
+PDF therefore stops cleanly where the private repository is absent. The route and the apps never call the helper,
+and a script never builds a path into the sources root by hand. Directory trees of downloads
+(`evom1_source_dir`) and listings by file-name pattern (`evom1_source_list`, Python `evom1_source_glob`) go through
+the same helper file.
+
 ## Where to look next
 
 - Section 7 above — what moved on 2026-08-19, and the git-history caveat
 - `_skills/build-dataset-item/references/__HOWTO_build_a_dataset_file.md` — the per-folder build procedure
 - `SOURCE_DISPOSITION_REGISTER.md` — which sources are skipped, superseded, or excluded, and why
-- `_helpers/restricted_data.R` — the only sanctioned read across the boundary
+- `_helpers/restricted_data.R` — the sanctioned read of the restricted repository; `_helpers/source_files.R` and
+  `_helpers/sources_root.py` — the sanctioned read of the private source repository (section 8)
 - private `README__comparison_migration.md` — the migration record and the triage table
 - private `_triage_comparison_inputs.csv` — publishable vs restricted, per folder

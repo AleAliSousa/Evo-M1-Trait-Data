@@ -21,7 +21,7 @@ The paper was present as raw supplement (`mota.sm.xlsx`, `mota.sm.pdf`) and regi
 This build adds the house pipeline.
 
 ## Source → snapshot → CSV
-- **Source:** `mota.sm.xlsx` (sheet "Table 2" = the supplement's Table S1), in this folder.
+- **Source:** `mota.sm.xlsx` (sheet "Table 2" = the supplement's Table S1), held in the private source repository: `Mota_HerculanoHouzel_2015/mota.sm.xlsx`.
 - **Snapshot:** `Mota_HerculanoHouzel_2015_TableS1_snapshot.xlsx` (sheet `TableS1`) — a **verbatim** copy of
   the supplement sheet, preserving the two-tier header ("Our dataset" / "Other datasets"), the
   taxonomic section-header rows, the species *Globicephala macrorhyncha* printed **split across two

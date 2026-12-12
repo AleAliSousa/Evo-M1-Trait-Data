@@ -8,7 +8,7 @@
 
 ## Source
 
-Journal PDF (publisher's version, downloaded from Karger 6 December 2026; the file the owner added to the repo root as `Avelino-de-Souz-2026-Anatomical and Volumetric.pdf`, kept in this folder under the same name). Table 2 is on journal p. 5 (PDF page 6).
+Journal PDF (publisher's version, downloaded from Karger 6 December 2026; the file the owner added to the repo root as `Avelino-de-Souz-2026-Anatomical and Volumetric.pdf`, kept under the same name (held in the private source repository: `AvelinodeSouza_etal_2026/Avelino-de-Souz-2026-Anatomical and Volumetric.pdf`)). Table 2 is on journal p. 5 (PDF page 6).
 
 ## Snapshot
 

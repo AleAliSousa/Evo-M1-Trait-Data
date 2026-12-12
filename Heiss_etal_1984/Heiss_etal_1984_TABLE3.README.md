@@ -11,7 +11,7 @@ Heiss, W.-D., Pawlik, G., Herholz, K., Wagner, R., Goldner, H., & Wienhard, K. (
 
 ## Source
 
-PDF in this folder: `Heiss_etal_1984_article.pdf`, copied from the EndNote library. Anatomical scope: see `ANATOMICAL_MATCHING.md`. In particular the **Size column is the sampled region-of-interest size, not the volume of the whole anatomical structure** (the sampled thalamic volume is about 4.0 cm3); it is carried as printed, given no volume measure code, and must not be pooled as a structure volume.
+PDF held in the private source repository: `Heiss_etal_1984/Heiss_etal_1984_article.pdf`, copied from the EndNote library. Anatomical scope: see `ANATOMICAL_MATCHING.md`. In particular the **Size column is the sampled region-of-interest size, not the volume of the whole anatomical structure** (the sampled thalamic volume is about 4.0 cm3); it is carried as printed, given no volume measure code, and must not be pooled as a structure volume.
 
 ## Pipeline
 

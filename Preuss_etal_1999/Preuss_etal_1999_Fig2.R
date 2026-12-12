@@ -20,6 +20,21 @@
 ## Data role: primary.
 
 ## ---- 0. Paths: self-locating, so it runs from any working directory ----
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -44,7 +59,7 @@ source(file.path(root, "_tools", "dataset_builder", "load_dataset_builder.R"))
 folder    <- basename(item_dir)                         # "Preuss_etal_1999" = species_key source_publication
 item_name <- sub("\\.R$", "", basename(.sp))            # "Preuss_etal_1999_Fig2"
 frozen    <- file.path(item_dir, paste0(item_name, "_snapshot.csv"))
-pdf_file  <- file.path(item_dir, "preuss_etal_1999.pdf")             # used only to check the quoted wording
+pdf_file  <- evom1_source_file("Preuss_etal_1999", "preuss_etal_1999.pdf", must_exist = FALSE)             # used only to check the quoted wording
 data_role <- "primary"
 
 ## ---- 1. Read the frozen snapshot (all character; blanks stay blank) ----

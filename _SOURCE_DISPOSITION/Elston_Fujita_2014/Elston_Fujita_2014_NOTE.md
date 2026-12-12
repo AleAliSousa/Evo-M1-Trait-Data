@@ -2,7 +2,7 @@
 
 Elston, G. N., & Fujita, I. (2014). Pyramidal cell development: postnatal spinogenesis, dendritic
 growth, axon growth, and electrophysiology. *Frontiers in Neuroanatomy*, 8, 78.
-doi:10.3389/fnana.2014.00078. PDF in this folder: `Elston-2014-Pyramidal cell devel.pdf` (20 pp.).
+doi:10.3389/fnana.2014.00078. PDF held in the private source repository: `_SOURCE_DISPOSITION/Elston_Fujita_2014/Elston-2014-Pyramidal cell devel.pdf` (20 pp.).
 
 ## Screening result (28 Oct 2026, AI assistant)
 - **No tables.** The text layer (born-digital PDF) contains no `Table` element; all 15 items are figures.

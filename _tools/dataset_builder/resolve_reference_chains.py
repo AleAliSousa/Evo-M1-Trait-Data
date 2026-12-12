@@ -45,6 +45,20 @@ import pandas as pd, networkx as nx
 ROOT = sys.argv[1] if len(sys.argv) > 1 else \
     os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HERE = os.path.join(ROOT, "_tools", "dataset_builder", "reference_chains")
+# Step 42: a paper PDF is a publisher-origin file held in the private source repository. Its path is still recorded
+# in the review queue: the public register (_SOURCE_DISPOSITION/private_source_register.csv) or, when the register is
+# not in this tree, the sources root says which PDFs exist.
+sys.path.insert(0, os.path.join(ROOT, "_helpers"))
+try:
+    from sources_root import evom1_register, evom1_sources
+    PRIVATE_PDFS = sorted(unicodedata.normalize("NFC", r["path"]) for r in evom1_register(ROOT)
+                          if r["path"].lower().endswith(".pdf"))
+    if not PRIVATE_PDFS and evom1_sources(quiet=True) is not None:
+        _s = str(evom1_sources(quiet=True))
+        PRIVATE_PDFS = sorted(unicodedata.normalize("NFC", os.path.relpath(f, _s).replace(os.sep, "/"))
+                              for f in glob.glob(os.path.join(_s, "*", "*.pdf")) + glob.glob(os.path.join(_s, "*", "*", "*.pdf")))
+except ImportError:
+    PRIVATE_PDFS = []
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "out")
 FINDINGS = sys.argv[3] if len(sys.argv) > 3 else os.path.join(HERE, "findings")
 os.makedirs(OUT, exist_ok=True); os.makedirs(FINDINGS, exist_ok=True)
@@ -524,9 +538,11 @@ def queue_letter(q):
     return "K"                                    # registry role blank/secondary -> registry fix
 def paper_pdf(folder):
     d = os.path.join(ROOT, folder)
-    if not os.path.isdir(d): return ""
-    p = sorted(glob.glob(os.path.join(d, "*.pdf")) + glob.glob(os.path.join(d, "*", "*.pdf")))
-    return os.path.relpath(p[0], d) if p else ""
+    p = sorted(glob.glob(os.path.join(d, "*.pdf")) + glob.glob(os.path.join(d, "*", "*.pdf"))) if os.path.isdir(d) else []
+    if p: return os.path.relpath(p[0], d)
+    key = unicodedata.normalize("NFC", folder) + "/"       # step 42: the PDF may be held in the private repository
+    held = [h for h in PRIVATE_PDFS if h.startswith(key) and h.count("/") <= 2]
+    return held[0][len(key):] if held else ""
 def item_of(f):
     b = os.path.basename(str(f))
     return re.sub(r"(_[Rr]eferences?.*|_reference.*)\.csv$", "", b) if b.endswith(".csv") and "_keys/" not in str(f) else ""

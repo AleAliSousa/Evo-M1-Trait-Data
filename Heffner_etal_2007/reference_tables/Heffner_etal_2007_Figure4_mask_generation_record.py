@@ -1,6 +1,21 @@
 """Construction record for the reviewed retinal mask. Never writes item tables.
 Requires scipy/scikit-image; output is explicitly separate from frozen sources.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 from pathlib import Path
 import numpy as np
 from PIL import Image,ImageDraw
@@ -10,7 +25,7 @@ import csv
 # Historical construction record; outputs go to a caller-specified temporary folder.
 import argparse
 parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,required=True);args=parser.parse_args()
-p=args.output;p.mkdir(parents=True,exist_ok=True);src=Path(__file__).resolve().parent/'Heffner_etal_2007_Figure4_source.png';a=np.array(Image.open(src).convert('L'));result=np.zeros(a.shape,np.uint8);rows=[]
+p=args.output;p.mkdir(parents=True,exist_ok=True);src=evom1_source_file('Heffner_etal_2007', 'reference_tables/Heffner_etal_2007_Figure4_source.png');a=np.array(Image.open(src).convert('L'));result=np.zeros(a.shape,np.uint8);rows=[]
 for name,c0,c1,scale,seeds,odseed in [('Ph',0,460,75,[(290,250),(299,291)],(218,238)),('Cp',460,906,124,[(714,157)],(675,238))]:
  z=a[90:436,c0:c1];lab,n=ndi.label(z<248,np.ones((3,3)));sizes=np.bincount(lab.ravel());sizes[0]=0;retina=ndi.binary_fill_holes(lab==sizes.argmax())
  labels=np.zeros(z.shape,np.uint8)

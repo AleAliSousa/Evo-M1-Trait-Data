@@ -17,7 +17,7 @@ wild-vs-domesticated comparative design, same house measurement lineage, applied
 
 ## Source → snapshot → CSV
 
-- **Source:** `Kruska-2014-Comparative quantitative investiga.pdf`, in this folder. This is a
+- **Source:** `Kruska-2014-Comparative quantitative investiga.pdf`, held in the private source repository: `Kruska__2014/Kruska-2014-Comparative quantitative investiga.pdf`. This is a
   born-digital PDF (not scanned) with a clean, accurate text layer; every value was nonetheless
   cross-checked against a 200 dpi page-image render (page 4 of 10) and matched exactly, including
   three-decimal-place volumes.

@@ -29,6 +29,21 @@
 ## ============================================================================
 
 ## ---- self-locating header ---------------------------------------------------
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 script_path <- local({
   me   <- "Sherwood_etal_2007_Table2_snapshot.R"
   argv <- commandArgs(trailingOnly = FALSE)
@@ -50,7 +65,7 @@ script_path <- local({
 folder <- dirname(script_path)
 base   <- sub("_snapshot\\.R$", "", basename(script_path))
 
-html_path <- file.path(folder, "fulltext.html")
+html_path <- evom1_source_file("Sherwood_etal_2007", "fulltext.html")
 if (!file.exists(html_path)) stop("PMC full text not found in ", folder)
 doc <- xml2::read_html(html_path)
 clean <- function(x) trimws(gsub("\\s+", " ", xml2::xml_text(x)))

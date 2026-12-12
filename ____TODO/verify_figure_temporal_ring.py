@@ -1,4 +1,19 @@
 """Verify the additional Chugani temporal ring and the original ages, values and IDs."""
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv
 import hashlib
 from pathlib import Path
@@ -26,7 +41,7 @@ def verify():
     for row in read(CAP / 'manifest.csv'):
         for field, digest in [('before', 'sha256_before'), ('legacy', 'sha256_legacy')]:
             if row[field]:
-                assert hashlib.sha256((ROOT / row[field]).read_bytes()).hexdigest() == row[digest]
+                assert hashlib.sha256(evom1_source_file(*row[field].split('/', 1)).read_bytes()).hexdigest() == row[digest]
     snapshot = PAPER / (ITEM + '_snapshot.csv')
     output = PAPER / (ITEM + '.csv')
     for path in (snapshot, output):
@@ -40,7 +55,7 @@ def verify():
     assert marker['record_id'] == obs['record_id'] == 'r0102'
     assert obs['point_id'] == 'A_x1192_y583'
     assert read(output) == read(ROOT / '__Public/comparative-data/10.1002%2Fana.410220408_Figure2A.tsv', '\t')
-    pdf = PAPER / 'Chugani-1987-Positron emission to.pdf'
+    pdf = evom1_source_file('Chugani_etal_1987', 'Chugani-1987-Positron emission to.pdf')
     assert hashlib.sha256(pdf.read_bytes()).hexdigest() == '7c6c52c975f8fa10100771beeb5c493453be2a5c442c4394f8294c4c1f9acbff'
     with tempfile.TemporaryDirectory() as tmp:
         stem = Path(tmp) / 'figure'
@@ -74,7 +89,7 @@ def verify():
         assert sum(low < age < high for age in cohort_ages) == int(row['1987_Table1_cohort_count'])
     assert len(figure_ages) == 28 and len(cohort_ages) == 29
     lead = json.loads((PAPER / 'reference_tables/Goyal_etal_2014_TableS1_source_review.json').read_text())
-    with zipfile.ZipFile(PAPER / 'reference_tables' / lead['source_archive']) as archive:
+    with zipfile.ZipFile(evom1_source_file('Chugani_etal_1987', 'reference_tables', lead['source_archive'])) as archive:
         for role in ('publisher_table', 'publisher_supplement_notes'):
             assert hashlib.sha256(archive.read(lead[role + '_member'])).hexdigest() == lead[role + '_sha256']
     return dict(unchanged_prior_rows=101, current_rows=102, added_patient_unassigned=1,

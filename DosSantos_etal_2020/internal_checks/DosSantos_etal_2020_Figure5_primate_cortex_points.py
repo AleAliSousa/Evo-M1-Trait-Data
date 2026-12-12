@@ -36,6 +36,21 @@ Writes (next to this script):
   DosSantos_etal_2020_Figure5_primate_cortex_points.csv
   DosSantos_etal_2020_Figure5_primate_cortex_points_overlay.png   (markers found, for the eye)
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import io
 import sys
 from pathlib import Path
@@ -49,7 +64,7 @@ from scipy import ndimage as ndi
 HERE = Path(__file__).resolve().parent
 PAPER = HERE.parent
 ITEM = "DosSantos_etal_2020_Figure5_primate_cortex_points"
-PDF = PAPER / "Dos Santos-2020-Similar Microglial Cell Densit.pdf"
+PDF = evom1_source_file('DosSantos_etal_2020', 'Dos Santos-2020-Similar Microglial Cell Densit.pdf')
 SNAPSHOT = PAPER / "DosSantos_etal_2020_Table1_snapshot.csv"
 CLADES = HERE / "DosSantos_etal_2020_Table1_clades.csv"
 PDF_PAGE_INDEX = 16                    # p. 4638

@@ -2,7 +2,7 @@
 
 Campbell, S. S., & Tobler, I. (1984). Animal sleep: A review of sleep duration across phylogeny. Neuroscience & Biobehavioral Reviews, 8(3), 269–300. https://doi.org/10.1016/0149-7634(84)90054-X
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Campbell_Tobler_1984/Campbell-1984-Animal sleep_ a review of sleep.pdf. Locus: PDF pp.16–23 / printed pp.284–291. Source table snapshot: `Campbell_Tobler_1984_Table1_snapshot.csv` and `Campbell_Tobler_1984_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 169 snapshot rows; grain: species/strain/recording condition.
+Source: held in the private source repository: Campbell_Tobler_1984/Campbell-1984-Animal sleep_ a review of sleep.pdf. Locus: PDF pp.16–23 / printed pp.284–291. Source table snapshot: `Campbell_Tobler_1984_Table1_snapshot.csv` and `Campbell_Tobler_1984_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 169 snapshot rows; grain: species/strain/recording condition.
 
 One table across eight pages, not eight tables. Nonmammals excluded downstream. Read annotated species accounts and cited studies to interpret measurement methods.
 

@@ -45,6 +45,21 @@
 ##   printed SUBSCRIPT digit (5424 followed by 5424_1 and 5424_2 on printed p. 832).
 ## =============================================================================
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 options(scipen = 999, stringsAsFactors = FALSE, width = 200)
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value=TRUE)
@@ -76,8 +91,8 @@ if(!file.exists(slice_map_file)) stop("Missing input: ", slice_map_file, call.=F
 slice_map <- read_csv(slice_map_file, show_col_types = FALSE)
 lit_row <- slice_map[slice_map$section == "LiteratureCited", ]
 if(nrow(lit_row) != 1) stop("Slice map must have exactly one LiteratureCited row", call.=FALSE)
-lit_pdf <- file.path(pdf_dir, lit_row$file)
-app_pdf <- file.path(pdf_dir, slice_map$file[slice_map$section == "Appendices_Indexes"])
+lit_pdf <- evom1_source_file(paper, "pdf_by_order", lit_row$file)
+app_pdf <- evom1_source_file(paper, "pdf_by_order", slice_map$file[slice_map$section == "Appendices_Indexes"])
 for(f in c(lit_pdf, app_pdf)) if(!file.exists(f)) stop("Missing input: ", f, call.=FALSE)
 
 ## ---- SHA-256 of the source slice must match the slice map -------------------
@@ -515,7 +530,7 @@ order_rows <- slice_map %>% filter(!(section %in% c("FrontMatter", "LiteratureCi
 if(nrow(order_rows) != 20) stop("Expected 20 order slices, found ", nrow(order_rows), call.=FALSE)
 tok_re <- "^\\d{1,5}[a-z]?$"
 cited <- bind_rows(lapply(seq_len(nrow(order_rows)), function(k) {
-  fk <- file.path(pdf_dir, order_rows$file[k]); if(!file.exists(fk)) stop("Missing slice: ", fk, call.=FALSE)
+  fk <- evom1_source_file(paper, "pdf_by_order", order_rows$file[k]); if(!file.exists(fk)) stop("Missing slice: ", fk, call.=FALSE)
   w <- pdf_data(fk, font_info = FALSE)
   bind_rows(lapply(seq_along(w), function(i) {
     p <- w[[i]]; if(nrow(p) == 0) return(NULL)

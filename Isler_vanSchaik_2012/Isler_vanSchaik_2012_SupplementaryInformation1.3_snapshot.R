@@ -2,6 +2,21 @@
 ## Reads the two-column single-species list column by column. Species numbers are data-row identifiers, not citations.
 ## R (pdftools/poppler) reproduces the frozen CSV byte for byte, so no Python snapshot script is needed.
 ## Writes only <item_name>_snapshot.csv.
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value=TRUE)
   if(length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -46,7 +61,7 @@ freeze <- function(item_name, rows) {
   writeBin(as.raw(c(0xef, 0xbb, 0xbf)), con); writeBin(charToRaw(txt), con)
   invisible(p)
 }
-pd <- pdf_data(file.path(folder, "1-s2.0-S0047248412000577-mmc1.pdf"))
+pd <- pdf_data(evom1_source_file("Isler_vanSchaik_2012", "1-s2.0-S0047248412000577-mmc1.pdf"))
 
 ## First preserve the printed taxon/group-level scope blocks (pages 3-4, below the running header, above the species list).
 lines <- list()

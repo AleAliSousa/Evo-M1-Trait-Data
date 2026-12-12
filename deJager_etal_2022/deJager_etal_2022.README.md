@@ -53,7 +53,7 @@ Back-transform with `10^(...)`. **No smearing / retransformation correction is g
 
 ### Table 1 source and analysis
 
-Table 1 is on printed p. 450 (PDF p. 4). Its frozen CSV preserves the caption, the RF/LF/RA/LA column order, the six vertebral section headings, each printed Mean/Range pair and the overall Mean/Range pair, which has no vertebral heading. The ranges remain single cells, including the printed C5 RF range of 17.0–52.99 mm². [Source PDF](<de Jager-2022-Exploring the relationship betwe.pdf>) · [Frozen Table 1](deJager_etal_2022_Table1_snapshot.csv)
+Table 1 is on printed p. 450 (PDF p. 4). Its frozen CSV preserves the caption, the RF/LF/RA/LA column order, the six vertebral section headings, each printed Mean/Range pair and the overall Mean/Range pair, which has no vertebral heading. The ranges remain single cells, including the printed C5 RF range of 17.0–52.99 mm². Source PDF (held in the private source repository: `deJager_etal_2022/de Jager-2022-Exploring the relationship betwe.pdf`) · [Frozen Table 1](deJager_etal_2022_Table1_snapshot.csv)
 
 The Table 1 reader expands each Mean/Range pair into four analysis rows, in printed column order. It decodes the structure and side, separates the two range limits, and labels the final pair `level = all`. The printed overall LF mean of 32.24 mm² is preserved. The mean of the six LF level means is 32.40 mm². The reader carries the study-wide sample size of 16 from Methods §2.1, printed p. 448 (PDF p. 2). That passage describes “16 individuals (including 5 females and 11 males)”. Each analysis row is a summary of the study cohort. [Table 1 reader](deJager_etal_2022_Table1.R) · [Analysis CSV](deJager_etal_2022_Table1.csv) · [Field definitions](reference_tables/deJager_etal_2022_definitions.csv)
 

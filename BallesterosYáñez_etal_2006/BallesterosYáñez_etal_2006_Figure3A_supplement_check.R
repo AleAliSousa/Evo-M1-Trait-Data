@@ -1,5 +1,20 @@
 # Read-only comparison with the related Benavides-Piccione 2006 author supplement.
 # Original Figure3A values/endpoints and uncertainty labels are never rewritten.
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 a <- grep('^--file=', commandArgs(FALSE), value=TRUE)
 stopifnot(length(a)==1L)
 folder <- dirname(normalizePath(sub('^--file=', '', a)))
@@ -8,7 +23,7 @@ item <- 'BallesterosYáñez_etal_2006_Figure3A'
 suppressPackageStartupMessages(library(readxl))
 prefix <- 'BenavidesPiccione_etal_2006_'
 member <- 'bhj041supptab1.xls'
-archive <- file.path(ref, paste0(prefix, 'Supplementary_Data.zip'))
+archive <- evom1_source_file('BallesterosYáñez_etal_2006', 'reference_tables', paste0(prefix, 'Supplementary_Data.zip'))
 workbook <- utils::unzip(archive, files=member, exdir=tempdir())
 manifest <- jsonlite::fromJSON(file.path(ref, paste0(prefix, 'supplement_source.json')))
 manifest_entry <- endsWith(names(manifest$source_files), paste0('/', prefix, member))

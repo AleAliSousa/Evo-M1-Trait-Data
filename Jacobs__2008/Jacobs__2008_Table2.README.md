@@ -2,7 +2,7 @@
 
 Jacobs, G. H. (2008). Primate color vision: A comparative perspective. Visual Neuroscience, 25(5–6), 619–633. https://doi.org/10.1017/S0952523808080760
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Jacobs__2008/Jacobs-2008-Primate color vision.pdf. Locus: PDF p.6 / printed p.624. Source table snapshot: `Jacobs__2008_Table2_snapshot.csv` and `Jacobs__2008_Table2_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 5 snapshot rows; grain: pigment class with genus list.
+Source: held in the private source repository: Jacobs__2008/Jacobs-2008-Primate color vision.pdf. Locus: PDF p.6 / printed p.624. Source table snapshot: `Jacobs__2008_Table2_snapshot.csv` and `Jacobs__2008_Table2_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 5 snapshot rows; grain: pigment class with genus list.
 
 Genus-level pigment combinations, not one phenotype per species. Preserve taxonomic level; do not expand to all species.
 

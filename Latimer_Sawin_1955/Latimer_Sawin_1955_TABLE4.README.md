@@ -20,7 +20,7 @@ This README also carries the **paper-level note** on how TABLES 4, 5 and 7 feed 
 
 ## Source
 
-PDF in this folder: `Latimer-1955-The weight of the brain, of its p.pdf` (27 pages, pp. 513–539), a 1955 journal scan
+PDF held in the private source repository: `Latimer_Sawin_1955/Latimer-1955-The weight of the brain, of its p.pdf` (27 pages, pp. 513–539), a 1955 journal scan
 (Acrobat Paper Capture OCR over 300-ppi bitonal page images). Every value was read from a 300-dpi render of PDF page 12.
 
 ## Pipeline

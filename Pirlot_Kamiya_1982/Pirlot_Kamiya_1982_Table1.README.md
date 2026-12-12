@@ -16,7 +16,7 @@ a percentage plus a min–max volume range across those 7 species.
 
 ## Source → snapshot → CSV
 
-- **Source:** `Pirlot-1982-Relative Size of Bra.pdf`, in this folder. The PDF's text layer garbles
+- **Source:** `Pirlot-1982-Relative Size of Bra.pdf`, held in the private source repository: `Pirlot_Kamiya_1982/Pirlot-1982-Relative Size of Bra.pdf`. The PDF's text layer garbles
   the numeric columns of Tables 1 and 3 (columns collapse/drop under `pdftotext`), so **Table 1 and
   Table 3 were transcribed from a 200 dpi page render** (page 4 of 9) and cross-checked; Table 2
   extracted cleanly from the text layer and was cross-checked against the same page image.

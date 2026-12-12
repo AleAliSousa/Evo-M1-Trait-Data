@@ -29,6 +29,21 @@ Run:  conda run -n neuro-atlas python PalomeroGallagher_etal_2018_snapshot.py [-
       ITEM_NAME restricts the run to the named registry items.
 Network: search.kg.ebrains.eu (KG search API) and data-proxy.ebrains.eu (files).
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_dir
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv, hashlib, io, json, os, re, shutil, sys, datetime
 import requests
 import openpyxl
@@ -40,7 +55,7 @@ KG_API    = "https://search.kg.ebrains.eu/api/groups/public"
 
 HERE        = os.path.dirname(os.path.abspath(__file__))
 series_name = os.path.splitext(os.path.basename(__file__))[0].removesuffix("_snapshot")   # PalomeroGallagher_etal_2018
-dl_dir      = os.path.join(HERE, "ebrains_downloads")
+dl_dir      = str(evom1_source_dir("PalomeroGallagher_etal_2018", "ebrains_downloads"))
 kg_dir      = os.path.join(dl_dir, "kg_records")
 ref_dir     = os.path.join(HERE, "reference_tables")
 manifest_csv = os.path.join(dl_dir, "download_manifest.csv")

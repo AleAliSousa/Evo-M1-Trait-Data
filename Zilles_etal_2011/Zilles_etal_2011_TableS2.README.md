@@ -10,7 +10,7 @@ Zilles, K., Amunts, K., & Smaers, J. B. (2011). Three brain collections for comp
 
 Locus: **Supporting Information Table S2. Zilles collection vertebrates** (listed under "Supporting information" at the end of the article; the article body refers to it under "Short catalogs of the collections", p. E95). Catalogue of the Zilles collection: serial sections of reptile, marsupial, insectivore, rodent, lagomorph and nonhuman-primate brains (paper text: prepared c. 1977 onward by Karl Zilles).
 
-Source format is a digital-native journal supplement workbook, `nyas_5978_sm_table2.xls` (legible; machine-readable cell values, no OCR involved). Legibility is source-format metadata, not a measurement-confidence score. The article PDF `Zilles-2011-Three brain collecti.pdf` is held in this folder for context only; the table itself is not printed in the article.
+Source format is a digital-native journal supplement workbook, `nyas_5978_sm_table2.xls` (legible; machine-readable cell values, no OCR involved). Legibility is source-format metadata, not a measurement-confidence score. The article PDF `Zilles-2011-Three brain collecti.pdf` is held in the private source repository: `Zilles_etal_2011/Zilles-2011-Three brain collecti.pdf` for context only; the table itself is not printed in the article.
 
 `Zilles_etal_2011_TableS2_snapshot.xlsx` (sheet `TableS2`) is a cell-grid copy of the publisher XLS supplement, rebuilt by `Zilles_etal_2011_TableS2_snapshot.py`. It keeps the source title, header, internal blank rows, cell coordinates and line breaks. The untouched publisher `.xls` remains alongside the snapshot. Independent human source comparison is still separate.
 

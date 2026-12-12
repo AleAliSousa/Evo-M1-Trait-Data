@@ -2,7 +2,7 @@
 
 Table 1 on journal p. 309 (PDF page 2) reports species means and standard
 errors of the mean (SEM) for body weight, brain volume and cerebellum volume.
-The eleven rows describe 44 subjects. [Source paper](rilling_insel_1998.pdf)
+The eleven rows describe 44 subjects. Source paper (held in the private source repository: `Rilling_Insel_1998/rilling_insel_1998.pdf`)
 
 ## Frozen evidence
 

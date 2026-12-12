@@ -16,6 +16,42 @@ import openpyxl
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / '_helpers'))
+from sources_root import evom1_register, evom1_sources  # noqa: E402
+
+# Step 42: publisher-origin files are held in the private source repository. A file that is not in the public
+# tree is looked up in the sources root (EVOM1_SOURCES; its content is then checked as before) and, when the root
+# is not mounted, in the public register _SOURCE_DISPOSITION/private_source_register.csv (presence only: the item
+# is then counted as 'held in the private source repository', not as an error).
+SOURCES = evom1_sources(quiet=True)
+PRIVATE = {r['path'] for r in evom1_register(ROOT)}
+
+
+class PrivateHeld(Exception):
+    """The file is listed in the register of the private source repository, which is not mounted."""
+
+
+def private_key(folder, relative):
+    return normalize('NFC', f'{folder.name}/{Path(relative).as_posix()}')
+
+
+def held_somewhere(folder, relative):
+    key = private_key(folder, relative)
+    return (locate(folder, relative) is not None or key in PRIVATE
+            or (SOURCES is not None and (SOURCES / key).is_file()))
+
+
+def private_view(folder, relative):
+    """The file in the sources root (a Path), None if neither the root nor the register knows it; PrivateHeld if only
+    the register lists it."""
+    key = private_key(folder, relative)
+    if SOURCES is not None and (SOURCES / key).is_file():
+        return SOURCES / key
+    if key in PRIVATE:
+        raise PrivateHeld(key)
+    return None
+
+
 PREFIX = {p + '__' + y: p + '_etal_' + y for p, y in
           [('Sønderby', '2021'), ('Sun', '2020'), ('Walton', '2022')]}
 EXTENSIONS = {'.csv', '.tsv', '.xls', '.xlsx', '.xlsm', '.txt', '.doc', '.docx',
@@ -90,6 +126,8 @@ def locate(folder, relative):
 
 def required(folder, relative):
     path = locate(folder, relative)
+    if path is None:
+        path = private_view(folder, relative)    # step 42; PrivateHeld when only the register lists it
     if path is None or not path.is_file() or not path.stat().st_size:
         raise ValueError(f'missing or empty {folder.name}/{relative}')
     return path
@@ -124,6 +162,8 @@ def source_files(folder, item, declared, analysis_csv):
         named = locate(folder, declared)
     if named and not named.is_file():
         named = None
+    if declared and not named and not candidates:     # step 42: a declared input held in the private source repository
+        named = private_view(folder, declared)
     discovery = 'conventional' if candidates else 'registry-declared' if named else None
     paths = []
     if item in CAPTURES:
@@ -146,7 +186,7 @@ def source_files(folder, item, declared, analysis_csv):
         manifest = records(required(folder, 'reference_tables/download_provenance.csv'))
         record, = [r for r in manifest if r['snapshot'] == item.replace('Sønderby_', 'Sonderby_') + '_snapshot.xlsx']
         member = record['source_url'].rsplit('/', 1)[-1]
-        if locate(folder, archive):
+        if held_somewhere(folder, archive):
             with zipfile.ZipFile(required(folder, archive)) as source:
                 workbook = source.read(member)
             paths = [archive]
@@ -239,6 +279,7 @@ def main():
     counts, parity = Counter(), Counter()
     item_rows, encoded_rows = {}, {}
     errors = aliases = tabular = excluded = 0
+    held_items = []
     for number, row in enumerate(rows, 2):
         publication, item, encoded, declared = [row[i] for i in fields]
         if not any((publication, item, encoded)):
@@ -278,6 +319,9 @@ def main():
                     print(f'Sheet1 {number}, {item}: CSV/TSV mismatch: {detail}', file=sys.stderr)
                     errors += 1
             counts[source_files(folder, item, declared, local_csv)] += 1
+        except PrivateHeld as held:
+            counts['held in the private source repository (register only)'] += 1
+            held_items.append(f'Sheet1 {number}, {item}: {held}')
         except (ValueError, OSError, KeyError, zipfile.BadZipFile) as error:
             errors += 1
             print(f'Sheet1 {number}, {item}: {error}', file=sys.stderr)
@@ -287,6 +331,9 @@ def main():
     if args.check_exports:
         statuses = ['literal', 'missing token', 'numeric display', 'writer quoting', 'mismatch']
         print('Export pairs:', ', '.join(f'{s}={parity[s]}' for s in statuses))
+    if held_items:
+        print(f'{len(held_items)} items checked by the register only: their frozen input is held in the private source '
+              f'repository, which is not mounted (set EVOM1_SOURCES to check its content).')
     print(f'{errors} errors. File availability is separate from human scientific signoff.')
     return int(bool(errors))
 

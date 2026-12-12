@@ -8,7 +8,7 @@ https://doi.org/10.1002/(SICI)1096-9861(19970818)385:1<83::AID-CNE5>3.0.CO;2-8
 
 ## Source
 
-The Wiley publisher PDF in this folder
+The Wiley publisher PDF held in the private source repository: `Mulders_etal_1997/Mulders-1997-Neuron numbers in the presubiculu.pdf`
 (`Mulders-1997-Neuron numbers in the presubiculu.pdf`, 12 pp. = printed
 pp. 83–94, complete; supplied by the owner 2026-12-09). The DOI above is
 confirmed by the publisher's own download stamp printed on every page of

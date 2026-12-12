@@ -8,7 +8,7 @@
 
 ## Source
 
-Journal PDF (publisher's version, downloaded from Wiley Online Library; kept in this folder as `Keogh-2008-Neuronal fiber composition of the c.pdf`, the filename it carries on main). Table 1 is on journal p. 782 (PDF page 2).
+Journal PDF (publisher's version, downloaded from Wiley Online Library; kept as `Keogh-2008-Neuronal fiber composition of the c.pdf`, held in the private source repository: `Keogh_Ridgway_2008/Keogh-2008-Neuronal fiber composition of the c.pdf`, the filename it carries on main). Table 1 is on journal p. 782 (PDF page 2).
 
 ## Snapshot
 

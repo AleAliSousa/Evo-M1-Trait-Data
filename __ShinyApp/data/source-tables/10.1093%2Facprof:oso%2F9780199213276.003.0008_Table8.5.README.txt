@@ -2,7 +2,7 @@
 
 Morrogh-Bernard, H. C., Husson, S. J., Knott, C. D., Wich, S. A., van Schaik, C. P., van Noordwijk, M. A., Lackman-Ancrenaz, I., Marshall, A. J., Kanamori, T., Kuze, N., & bin Sakong, R. (2008). Orangutan activity budgets and diet: A comparison between species, populations and habitats. In S. A. Wich et al. (Eds.), Orangutans: Geographic Variation in Behavioral Ecology and Conservation (pp. 119–134). Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199213276.003.0008
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/MorroghBernard_etal_2008/Morrogh-Bernard-2009-Orangutan activity budget.pdf. Locus: PDF p.9 / printed p.127. Source table snapshot: `MorroghBernard_etal_2008_Table8.5_snapshot.csv` and `MorroghBernard_etal_2008_Table8.5_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 8 snapshot rows; grain: site.
+Source: held in the private source repository: MorroghBernard_etal_2008/Morrogh-Bernard-2009-Orangutan activity budget.pdf. Locus: PDF p.9 / printed p.127. Source table snapshot: `MorroghBernard_etal_2008_Table8.5_snapshot.csv` and `MorroghBernard_etal_2008_Table8.5_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 8 snapshot rows; grain: site.
 
 Preserve site, year, sex/age, taxonomic labels and study sources. Do not turn active-period length into measured sleep duration.
 

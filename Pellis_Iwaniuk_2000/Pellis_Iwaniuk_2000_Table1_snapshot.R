@@ -33,6 +33,21 @@
 ## the "Play absent (0) or present (1)" cell is blank on the page.
 
 ## 0. PATHS (no setwd) --------------------------------------------------------
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   for (fr in rev(sys.frames())) {                       # source() ("ofile") / sys.source() ("file")
     f <- get0("ofile", envir = fr, inherits = FALSE)
@@ -48,7 +63,7 @@
   stop("Run with Rscript, or source from RStudio (save the file first).", call. = FALSE)
 })
 paper_dir <- dirname(.sp)
-pdf_file  <- list.files(paper_dir, pattern = "^Pellis-2000-.*\\.pdf$", full.names = TRUE)
+pdf_file  <- evom1_source_list("Pellis_Iwaniuk_2000", must_exist = TRUE, pattern = "^Pellis-2000-.*\\.pdf$", full.names = TRUE)
 if (length(pdf_file) != 1L) stop("Expected exactly one source PDF in ", paper_dir, call. = FALSE)
 if (!requireNamespace("pdftools", quietly = TRUE)) stop("Install pdftools", call. = FALSE)
 snapshot_csv <- file.path(paper_dir, "Pellis_Iwaniuk_2000_Table1_snapshot.csv")

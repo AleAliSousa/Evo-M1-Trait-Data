@@ -2,7 +2,7 @@
 
 ## Source check on 2026-12-02
 
-The frozen item contains six distance rows and six plotted series. The reader produces 36 observations, one mean per cortical area, method and radius. The original source is Figure 3A on printed p. 406 (PDF p. 4). The 969 × 1683 publisher JPEG preserves line and marker detail used to read the crowded points. [Publisher image](reference_tables/BallesterosYanez_2006_Figure3_publisher_source.jpg)
+The frozen item contains six distance rows and six plotted series. The reader produces 36 observations, one mean per cortical area, method and radius. The original source is Figure 3A on printed p. 406 (PDF p. 4). The 969 × 1683 publisher JPEG preserves line and marker detail used to read the crowded points. Publisher image (held in the private source repository: `BallesterosYáñez_etal_2006/reference_tables/BallesterosYanez_2006_Figure3_publisher_source.jpg`)
 
 | Radius | What the original panel shows | Approximate mean intersections now in the snapshot |
 | --- | --- | --- |

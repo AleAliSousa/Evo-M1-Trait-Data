@@ -4,7 +4,7 @@ Bjugn, R., & Gundersen, H. J. G. (1993). Estimate of the total number of neurons
 
 ## Source and scope
 
-The exact source PDF is held as `Bjugn-1993-Estimate of the total number of neu.pdf` in this folder. This item is Table 5 on PDF page 5 (printed page 410). The frozen CSV snapshot was made by manual transcription from the scanned printed table; OCR was used only to locate cells, in source row and column order, and checked against a rendered page by Codex on 2026-11-24. Four regional means across five rats for gray-matter volume and glial, endothelial and neuron numbers. White-matter regional cell counts are not printed in this table. Regional rounded counts need not sum exactly to the more precise whole-cord means in Table 2.
+The exact source PDF held in the private source repository: `Bjugn_Gundersen_1993/Bjugn-1993-Estimate of the total number of neu.pdf`. This item is Table 5 on PDF page 5 (printed page 410). The frozen CSV snapshot was made by manual transcription from the scanned printed table; OCR was used only to locate cells, in source row and column order, and checked against a rendered page by Codex on 2026-11-24. Four regional means across five rats for gray-matter volume and glial, endothelial and neuron numbers. White-matter regional cell counts are not printed in this table. Regional rounded counts need not sum exactly to the more precise whole-cord means in Table 2.
 
 ## Build and validation
 

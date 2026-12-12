@@ -1,7 +1,7 @@
 # deSousa_etal_2009_Table1
 
 ## Source
-de Sousa, A. A., Sherwood, C. C., Schleicher, A., Amunts, K., MacLeod, C. E., Hof, P. R., & Zilles, K. (2009/2010). Comparative cytoarchitectural analyses of striate and extrastriate areas in hominoids. *Cereb Cortex* 20(4), 966-981. Registry Item **Table 1**; DOI-coded TSV `10.1093%2Fcercor%2Fbhp158_Table1.tsv`. Held as the Advance Access PDF (`desousa_etal_2009_AdvanceAccess.pdf`, published 23 September 2009), which is why the folder is dated 2009.
+de Sousa, A. A., Sherwood, C. C., Schleicher, A., Amunts, K., MacLeod, C. E., Hof, P. R., & Zilles, K. (2009/2010). Comparative cytoarchitectural analyses of striate and extrastriate areas in hominoids. *Cereb Cortex* 20(4), 966-981. Registry Item **Table 1**; DOI-coded TSV `10.1093%2Fcercor%2Fbhp158_Table1.tsv`. The source is the Advance Access PDF (`desousa_etal_2009_AdvanceAccess.pdf`, published 23 September 2009; held in the private source repository: `deSousa_etal_2009/desousa_etal_2009_AdvanceAccess.pdf`), which is why the folder is dated 2009.
 
 **Samples used in analyses of V1, V2, and VP** — nine specimens of seven catarrhine species from the **Zilles comparative neuroanatomy collection** (C&O Vogt Institute, Düsseldorf), with the brain, body and visual-system variables the paper scaled its GLI data against. Volumes in mm³ (body g, brain mg), areas in mm².
 

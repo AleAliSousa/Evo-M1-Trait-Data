@@ -8,7 +8,7 @@
 
 ## Source
 
-Scanned publisher PDF (Karger, downloaded via the journal site; filed in this folder as `Tarpley-1994-Corpus callosum size in delphinid.pdf`, the filename it carries on main). Table 1 is on journal pp. 159–160 (PDF pp. 4–5).
+Scanned publisher PDF (Karger, downloaded via the journal site; filed as `Tarpley-1994-Corpus callosum size in delphinid.pdf`, held in the private source repository: `Tarpley_Ridgway_1994/Tarpley-1994-Corpus callosum size in delphinid.pdf`, the filename it carries on main). Table 1 is on journal pp. 159–160 (PDF pp. 4–5).
 
 ## Snapshot
 

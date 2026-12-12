@@ -8,7 +8,7 @@ The bounded reader repair of 2026-10-14 switches the input to the faithful XLSX 
 
 Pirlot, P. (1981). A quantitative approach to the marsupial brain in an eco-ethological perspective. *Revue Canadienne de Biologie*, 40(2), 229–250. PMID:7280305 (registry `DOI (or Alt)`: `PMID%3A7280305`).
 
-Locus: **TABLE I, "List of material"**, printed pp. 230–231 (PDF pages 2–3 of `pirlot_1981.pdf`, held unchanged in this folder).
+Locus: **TABLE I, "List of material"**, printed pp. 230–231 (PDF pages 2–3 of `pirlot_1981.pdf`, held unchanged in the private source repository: `Pirlot__1981/pirlot_1981.pdf`).
 
 Source format: library-supplied scan (Canon iR3225) with an Adobe Paper Capture OCR text layer. The printed table is legible on the page image, but the OCR layer has character errors (e.g. `Bioi.` for `Biol.`, `11` for `II`), so the text layer is not a numerical authority.
 

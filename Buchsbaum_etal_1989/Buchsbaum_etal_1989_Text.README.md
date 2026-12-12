@@ -10,7 +10,7 @@ Buchsbaum, M. S., Gillin, J. C., Wu, J., Hazlett, E., Sicotte, N., Dupont, R. M.
 
 ## Source
 
-PDF in this folder: `Buchsbaum-1989-Regional cerebral glucose metab.pdf`, MOVED here from `cereb metabol refs/`.
+PDF held in the private source repository: `Buchsbaum_etal_1989/Buchsbaum-1989-Regional cerebral glucose metab.pdf`, originally moved into the paper folder from `cereb metabol refs/`.
 
 The Summary also states the study involved 36 volunteers; the table arms are n = 10 / 12 / 12 (2 awake subjects lacked blood samples).
 

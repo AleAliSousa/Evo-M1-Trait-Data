@@ -9,7 +9,7 @@ Elia, M. (1997). Tissue distribution and energetics in weight loss and undernutr
 
 ## Source
 
-PDF in this folder: `elia_1997 p384-411.pdf`, COPIED (bytes identical) from the EndNote library (References.Data/PDF/2566130226/). The chapter's printed pages are 383-411 (the PDF starts at the first page of the chapter). The scan of p. 401 is landscape and its OCR text layer is garbled in the table region.
+PDF held in the private source repository: `Elia__1997/elia_1997 p384-411.pdf`, COPIED (bytes identical) from the EndNote library (References.Data/PDF/2566130226/). The chapter's printed pages are 383-411 (the PDF starts at the first page of the chapter). The scan of p. 401 is landscape and its OCR text layer is garbled in the table region.
 
 **Scope decision.** The request was to build the chapter only if it prints a comparable organ table with the 225 kcal/kg/day brain value. **TABLE 8 does** (brain weight, brain kcal/kg/day = 225 for the normal child, brain kcal/day, body and FFM-minus-brain energy, for a 12-month-old normal and marasmic child) and is built. The other tables are **not** organ partitions and were skipped: TABLE 1-2 (ways of expressing BMR in malnutrition), TABLE 3-4 (% loss of organ weights), TABLE 5 (body composition of atrophic infants), TABLE 6 (not examined; not located in the text layer), TABLE 7 (brain and forearm O2 consumption during total starvation: primary PET/AV-difference values from refs 65-67; a candidate for a separate item, not built here).
 

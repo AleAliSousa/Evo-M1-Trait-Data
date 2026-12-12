@@ -8,7 +8,7 @@ sources and as sources of the neuron reconstructions. Kept as a lookup so the sh
 ("Jacobs et al. 2018") can be resolved to full references.
 
 ## Source and frozen input
-- `429_2026_3243_MOESM1_ESM.pdf`, PDF page 9 (heading "References"): born-digital PDF with a clean text layer. The owner placed the article PDF (`Jang-2026-Dendritic caliber scales with brain.pdf`) and the two supplementary files (`429_2026_3243_MOESM1_ESM.pdf`, `429_2026_3243_MOESM2_ESM.xlsx`) in this folder on 3 Dec 2026; the journal lists them under Supplementary Information on the article page (DOI link above).
+- `429_2026_3243_MOESM1_ESM.pdf`, PDF page 9 (heading "References"): born-digital PDF with a clean text layer. The owner placed the article PDF (`Jang-2026-Dendritic caliber scales with brain.pdf`) and the two supplementary files (`429_2026_3243_MOESM1_ESM.pdf`, `429_2026_3243_MOESM2_ESM.xlsx`) in this paper's folder on 3 Dec 2026 (now held in the private source repository: `Jang__2026/`); the journal lists them under Supplementary Information on the article page (DOI link above).
 - Snapshot `Jang__2026_SupplementaryMaterialReferences_snapshot.csv`, written by
   `Jang__2026_SupplementaryMaterialReferences_snapshot.R`: the heading row, then one row per printed entry in printed order,
   the entry's lines joined with a space.

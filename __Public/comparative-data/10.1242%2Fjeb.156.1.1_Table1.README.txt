@@ -2,7 +2,7 @@
 
 Bowmaker, J. K., Astell, S., Hunt, D. M., & Mollon, J. D. (1991). Photosensitive and photostable pigments in the retinae of Old World monkeys. Journal of experimental Biology, 156(1), 1-19.
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Bowmaker_etal_1991/bowmaker_etal_1991.pdf. Locus: PDF p.6 / printed p.6. Source table snapshot: `Bowmaker_etal_1991_Table1_snapshot.csv` and `Bowmaker_etal_1991_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 12 snapshot rows; grain: individual × receptor class.
+Source: held in the private source repository: Bowmaker_etal_1991/bowmaker_etal_1991.pdf. Locus: PDF p.6 / printed p.6. Source table snapshot: `Bowmaker_etal_1991_Table1_snapshot.csv` and `Bowmaker_etal_1991_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 12 snapshot rows; grain: individual × receptor class.
 
 Retain individual/sex identity. Non-primate tree-shrew data are in mammal scope. Cell sample sizes are not animal sample sizes.
 

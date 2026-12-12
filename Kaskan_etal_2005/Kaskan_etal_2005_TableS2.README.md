@@ -37,7 +37,7 @@ species' visual peripheries.
 
 ## Source → snapshot → CSV
 
-- **Source:** `pb050091supp.pdf` (the paper's electronic supplement), in this folder. Appendix B
+- **Source:** `pb050091supp.pdf` (the paper's electronic supplement), held in the private source repository: `Kaskan_etal_2005/pb050091supp.pdf`. Appendix B
   Table 2 on page 3 is an image table, so its layout was checked against the rendered page rather
   than the PDF text layer. The main paper PDF (`Kaskan-2005-Peripheral variability and
   central.pdf`) contains no additional tabulated data usable here.

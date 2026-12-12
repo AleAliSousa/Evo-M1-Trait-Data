@@ -7,7 +7,7 @@ Sherwood, C. C., & Manger, P. R. (2015). The neocortex of cetartiodactyls. II. N
 morphology of the visual and motor cortices in the giraffe (*Giraffa camelopardalis*).
 *Brain Structure and Function*, 220, 2851-2872. DOI `10.1007/s00429-014-0830-9`.
 
-The PDF came from the user's EndNote library and was already present in this folder. SHA-256:
+The PDF came from the user's EndNote library and was already present in the paper folder (now held in the private source repository: `Jacobs_etal_2015/Jacobs-2015-The neocortex of cetartiodactyls.pdf`). SHA-256:
 `0c2fd8152532159af9bfb5afa04ac2633fbfcfa0f599a29cb9f19f93c579983f`.
 
 ## Build

@@ -81,6 +81,21 @@
 #        here; HEADING_SPACING restores the frozen spelling (no value changes).
 #  * An existing frozen snapshot that differs is never overwritten.
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -92,7 +107,7 @@
 })
 HERE <- dirname(.sp)
 item_name <- sub("_snapshot\\.R$", "", basename(.sp))   # Baron_etal_1996_Table5
-PDF <- file.path(HERE, "baron_etal_1996 book Comparative Neurobiology.pdf")
+PDF <- evom1_source_file("Baron_etal_1996", "baron_etal_1996 book Comparative Neurobiology.pdf")
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 
 SKIP_LINE_PATTERNS <- c(

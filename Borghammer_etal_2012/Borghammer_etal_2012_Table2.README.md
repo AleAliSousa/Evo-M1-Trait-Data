@@ -2,7 +2,7 @@
 
 **Citation:** Borghammer, P., et al. (2012). Glucose metabolism in small subcortical structures in Parkinson's disease. *Acta Neurologica Scandinavica*, 125(5), 303–310. DOI: 10.1111/j.1600-0404.2011.01556.x.
 
-**Source locus:** Table 2, “Normalized CMRglc values in subcortical VOIs,” journal p.307, PDF page 5 of `Borghammer-2012-Glucose metabolism in small su.pdf`. The original folder was named `Borghammer_etal_2011` after the DOI year; it was aligned to the article and registry year, 2012. The supplied `ane_1556_sm_tablesi_s2-figures1.doc` remains an untouched supplementary source in this folder.
+**Source locus:** Table 2, “Normalized CMRglc values in subcortical VOIs,” journal p.307, PDF page 5 of `Borghammer-2012-Glucose metabolism in small su.pdf`. The original folder was named `Borghammer_etal_2011` after the DOI year; it was aligned to the article and registry year, 2012. The supplied `ane_1556_sm_tablesi_s2-figures1.doc` remains an untouched supplementary source (held in the private source repository: `Borghammer_etal_2012/ane_1556_sm_tablesi_s2-figures1.doc`).
 
 ## Build
 

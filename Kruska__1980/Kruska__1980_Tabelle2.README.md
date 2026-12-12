@@ -18,7 +18,7 @@ alpaca specimens (brain volume (180502 + 182432)/2 = 181467 mm³ =
 
 ## Source → Snapshot → Data readable → Online database
 
-- **Source:** the publisher PDF scan of the paper, held in this folder
+- **Source:** the publisher PDF scan of the paper, held in the private source repository: `Kruska__1980/Kruska-1980-Domestikationsbeding.pdf`
   (`Kruska-1980-Domestikationsbeding.pdf`, supplied by Michael Proulx
   2026-11-18); the paper is paywalled at Wiley and has no open copy.
 - **Snapshot:** `Kruska__1980_Tabelle2_snapshot.csv` — the table

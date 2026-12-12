@@ -6,7 +6,7 @@ scaling rules for the brains of Glires (rodents/lagomorphs). Brain,
 Behavior and Evolution, 78(4), 302–314.
 https://doi.org/10.1159/000330825 — open access, PMCID PMC3237106.
 
-2. Frozen sources kept verbatim in this folder: the publisher PDF of
+2. Frozen sources kept verbatim (held in the private source repository: `HerculanoHouzel_etal_2011/Herculano-Houzel-2011-Updated_neuronal_sca.pdf`): the publisher PDF of
 the article (Herculano-Houzel-2011-Updated_neuronal_sca.pdf, supplied
 by the curator) and the PubMed Central full text
 (fulltext.html, https://pmc.ncbi.nlm.nih.gov/articles/PMC3237106/).

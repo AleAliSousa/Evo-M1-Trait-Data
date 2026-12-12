@@ -18,7 +18,7 @@ panel A. Panels B and C show similar data for the normal and dwarf males and fem
 
 ## Source
 
-PDF in this folder: `Latimer-1955-The weight of the brain, of its p.pdf` (27 pages, pp. 513–539). A 1955 journal scan:
+PDF held in the private source repository: `Latimer_Sawin_1955/Latimer-1955-The weight of the brain, of its p.pdf` (27 pages, pp. 513–539). A 1955 journal scan:
 Acrobat Paper Capture OCR laid over 300-ppi bitonal page images. The OCR text layer is unreliable (see *OCR traps*),
 so every value was read from the page images.
 

@@ -11,7 +11,7 @@ Hevner, R. F., & Wong-Riley, M. T. T. (1990). Regulation of cytochrome oxidase p
 
 ## Source
 
-PDF in this folder: `Hevner-1990-Regulation of cytochrome oxidase p.pdf` (SfN scan with OCR layer, 10 pages = journal pp. 1331–1340). DOI as registered. Table 1 (densitometry) is the sibling item `Hevner_WongRiley_1990_Table1`.
+PDF held in the private source repository: `Hevner_WongRiley_1990/Hevner-1990-Regulation of cytochrome oxidase p.pdf` (SfN scan with OCR layer, 10 pages = journal pp. 1331–1340). DOI as registered. Table 1 (densitometry) is the sibling item `Hevner_WongRiley_1990_Table1`.
 
 ## What this item is — and is not
 

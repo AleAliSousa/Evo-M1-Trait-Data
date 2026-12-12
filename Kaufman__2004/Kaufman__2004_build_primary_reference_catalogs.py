@@ -13,6 +13,21 @@ entry remains unresolved rather than being completed from the internet.
 """
 
 from __future__ import annotations
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 
 import csv
 import os
@@ -530,7 +545,7 @@ def build() -> None:
         )
 
     karb_bib = parse_numbered_bibliography(
-        pdftotext(KARBOWSKI / "Karbowski-2007-Global and regional.pdf")
+        pdftotext(evom1_source_file("Karbowski__2007", "Karbowski-2007-Global and regional.pdf"))
     )
     karb_counts, karb_tables = karbowski_reference_counts()
     karb_rows = []

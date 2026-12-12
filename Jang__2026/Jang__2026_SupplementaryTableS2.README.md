@@ -10,7 +10,7 @@ per-neuron measurement table and code at https://github.com/jyj3010/dendritic-ca
 https://doi.org/10.5281/zenodo.24401105; not downloaded).
 
 ## Source and frozen input (digital-native)
-- `429_2026_3243_MOESM2_ESM.xlsx` (Electronic Supplementary Material 2), sheet "Table S2". The owner placed the article PDF (`Jang-2026-Dendritic caliber scales with brain.pdf`) and the two supplementary files (`429_2026_3243_MOESM1_ESM.pdf`, `429_2026_3243_MOESM2_ESM.xlsx`) in this folder on 3 Dec 2026; the journal lists them under Supplementary Information on the article page (DOI link above).
+- `429_2026_3243_MOESM2_ESM.xlsx` (Electronic Supplementary Material 2), sheet "Table S2". The owner placed the article PDF (`Jang-2026-Dendritic caliber scales with brain.pdf`) and the two supplementary files (`429_2026_3243_MOESM1_ESM.pdf`, `429_2026_3243_MOESM2_ESM.xlsx`) in this paper's folder on 3 Dec 2026 (now held in the private source repository: `Jang__2026/`); the journal lists them under Supplementary Information on the article page (DOI link above).
 - Snapshot `Jang__2026_SupplementaryTableS2_snapshot.xlsx`: the download copied and renamed, bytes untouched (same SHA-256),
   never opened and re-saved. No PDF-to-snapshot visual check applies (`Not applicable: tabulated and digital already`).
 

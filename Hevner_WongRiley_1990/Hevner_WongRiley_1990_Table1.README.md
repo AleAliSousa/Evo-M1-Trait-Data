@@ -11,7 +11,7 @@ Hevner, R. F., & Wong-Riley, M. T. T. (1990). Regulation of cytochrome oxidase p
 
 ## Source
 
-PDF in this folder: `Hevner-1990-Regulation of cytochrome oxidase p.pdf` (scanned journal pages with an OCR text layer). DOI verified against CrossRef on 2026-11-18 (`10.1523/jneurosci.10-04-01331.1990`: The Journal of Neuroscience 10(4): 1331-1340, 1990-04-01, authors Hevner RF, Wong-Riley MT) and against the running head of the PDF ("The Journal of Neuroscience, April 1990, 10(4): 1331-1340").
+PDF held in the private source repository: `Hevner_WongRiley_1990/Hevner-1990-Regulation of cytochrome oxidase p.pdf` (scanned journal pages with an OCR text layer). DOI verified against CrossRef on 2026-11-18 (`10.1523/jneurosci.10-04-01331.1990`: The Journal of Neuroscience 10(4): 1331-1340, 1990-04-01, authors Hevner RF, Wong-Riley MT) and against the running head of the PDF ("The Journal of Neuroscience, April 1990, 10(4): 1331-1340").
 
 ## Folder-name / registry-name mismatch (needs owner decision)
 

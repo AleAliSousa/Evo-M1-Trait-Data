@@ -2,7 +2,7 @@
 
 Wong, P., Peebles, J. K., Asplund, C. L., Collins, C. E., Herculano-Houzel, S., & Kaas, J. H. (2013). Faster scaling of auditory neurons in cortical areas relative to subcortical structures in primate brains. *Brain, Behavior and Evolution*, *81*(4), 209–218. https://doi.org/10.1159/000350709
 
-Primary-data candidate **B07** of `_Evo-M1 primary-data candidates (updated 2026-12-04).xlsx`. The paper PDF in this folder (`Wong-2013-Faster scaling of au.pdf`, Karger publisher PDF, 10 pp. = printed pp. 209–218, complete) was verified against the citation from its title page before building; it is the 2013 paper, and Table 1 is its only table.
+Primary-data candidate **B07** of `_Evo-M1 primary-data candidates (updated 2026-12-04).xlsx`. The paper PDF (held in the private source repository: `Wong_etal_2013/Wong-2013-Faster scaling of au.pdf`, Karger publisher PDF, 10 pp. = printed pp. 209–218, complete) was verified against the citation from its title page before building; it is the 2013 paper, and Table 1 is its only table.
 
 ## Items built
 

@@ -27,6 +27,21 @@ caption/footnote are all kept exactly as printed. NO correction is applied here 
 particular the values are the ORIGINAL 2014 printing, not the 2015 corrigendum
 (doi:10.3389/fnana.2015.00039); see Kazu_etal_2014_Table1.README.md.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import os
 import re
 
@@ -35,7 +50,7 @@ import openpyxl
 from openpyxl.styles import Font
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PDF = os.path.join(HERE, "Kazu-2014-Cellular scaling rules for the brain.pdf")
+PDF = str(evom1_source_file('Kazu_etal_2014', 'Kazu-2014-Cellular scaling rules for the brain.pdf'))
 OUT = os.path.join(HERE, "Kazu_etal_2014_Table1_snapshot.xlsx")
 
 PAGE = 4                      # 0-based; printed article page 5

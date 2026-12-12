@@ -37,6 +37,21 @@
 ## A cell is a parse failure when no derivation consumes the whole string.
 ## =============================================================================
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 options(stringsAsFactors = FALSE, scipen = 999)
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value=TRUE)
@@ -63,9 +78,9 @@ if (length(miss)) stop("Install the required package(s): ", paste(miss, collapse
 suppressPackageStartupMessages({ library(readr); library(dplyr) })
 
 ## ---- paths & constants --------------------------------------------------------------------
-f_vals <- file.path(folder, "Data_Files", "Amniote_Database_Aug_2015.csv")
-f_refs <- file.path(folder, "Data_Files", "Amniote_Database_References_Aug_2015.csv")
-f_t2   <- file.path(folder, "Supplemental_Materials", "Supplemental_Table_2_Reference_Counts.csv")
+f_vals <- evom1_source_file("Myhrvold_etal_2015", "Data_Files/Amniote_Database_Aug_2015.csv")
+f_refs <- evom1_source_file("Myhrvold_etal_2015", "Data_Files/Amniote_Database_References_Aug_2015.csv")
+f_t2   <- evom1_source_file("Myhrvold_etal_2015", "Supplemental_Materials/Supplemental_Table_2_Reference_Counts.csv")
 out_dir <- file.path(folder, "reference_tables")
 for (f in c(f_vals, f_refs, f_t2)) if (!file.exists(f)) stop("Missing input: ", f, call.=FALSE)
 if (!dir.exists(out_dir)) dir.create(out_dir)

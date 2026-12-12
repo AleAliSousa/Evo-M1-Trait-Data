@@ -46,6 +46,6 @@ Five rows (macaque frontal/occipital, Visible Man buried/frontal/occipital) have
 Visible Man = *Homo sapiens*. Case 79-0 = *Macaca* sp.: Drury et al. (1996a) describe it as a commercially acquired macaque brain of unknown species. Species-key rows: `_keys/General/species_key.csv`, source `VanEssen_Drury_1997`.
 
 ## Owner notes (9 Nov 2026, kept)
-The source paper PDF is already in this folder. A scan of Filiminoff (spelled Filimonoff in the EndNote filename) 1932 was found in the local EndNote library and copied to `Filiminoff__1932/` for a future primary-source extraction. No Stensaas 1974 PDF was found in the local EndNote PDF directory; its DOI is [10.3171/jns.1974.40.6.0747](https://doi.org/10.3171/jns.1974.40.6.0747). Neither cited primary has been represented here as an independently verified case-level dataset.
+The source paper PDF is already held in the private source repository: `VanEssen_Drury_1997/Van Essen-1997-Structural and Functional Analy.pdf`. A scan of Filiminoff (spelled Filimonoff in the EndNote filename) 1932 was found in the local EndNote library and copied to `Filiminoff__1932/` for a future primary-source extraction. No Stensaas 1974 PDF was found in the local EndNote PDF directory; its DOI is [10.3171/jns.1974.40.6.0747](https://doi.org/10.3171/jns.1974.40.6.0747). Neither cited primary has been represented here as an independently verified case-level dataset.
 
 Case 79-0 is from Drury 1996a. Drury 1996a says it is a "macaque brain (species unknown) that had been acquired commercially (Carolina Biological. Burlington, NC)".

@@ -28,6 +28,21 @@ and its md5 is compared with the bucket ETag (the manifest column md5_matches_bu
 
 Run:  conda run -n neuro-atlas python Dickscheid_etal_2021_download.py     (needs pandas, openpyxl, requests)
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_dir
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv, datetime, hashlib, json, os, re, sys, time
 import concurrent.futures as cf
 import requests, pandas as pd, openpyxl
@@ -38,7 +53,7 @@ root   = HERE
 while not os.path.exists(os.path.join(root, "__ReadMe.xlsx")) and os.path.dirname(root) != root:
     root = os.path.dirname(root)
 registry_xlsx = os.path.join(root, "__ReadMe.xlsx")
-dl_dir        = os.path.join(HERE, "ebrains_downloads")
+dl_dir        = str(evom1_source_dir("Dickscheid_etal_2021", "ebrains_downloads"))
 kg_dir        = os.path.join(dl_dir, "kg_records")
 manifest_csv  = os.path.join(dl_dir, "download_manifest.csv")
 datasets_csv  = os.path.join(HERE, "reference_tables", series + "_datasets.csv")

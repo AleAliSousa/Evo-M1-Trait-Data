@@ -17,7 +17,7 @@ The nearby workbook rows 153–160 are figure-derived estimates of **all M1**. T
 - `Mayer_etal_2019_Fig6.R`: reproducible copy from the PDF transcription to the data CSV.
 - `reference_tables/Mayer_etal_2019_Fig6_definitions.csv`: field meanings.
 
-The article PDF was located in the local EndNote library and copied here as `Mayer_etal_2019.pdf`. No public TSV or cortical-area merge entry has been created; the hand-representation area needs a distinct standardized term.
+The article PDF was located in the local EndNote library and copied as `Mayer_etal_2019.pdf` (held in the private source repository: `Mayer_etal_2019/Mayer_etal_2019.pdf`). No public TSV or cortical-area merge entry has been created; the hand-representation area needs a distinct standardized term.
 
 ## Update 2026-11-09
 

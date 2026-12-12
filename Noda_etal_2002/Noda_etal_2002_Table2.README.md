@@ -10,7 +10,7 @@ Noda, A., Ohba, H., Kakiuchi, T., Futatsubashi, M., Tsukada, H., & Nishimura, S.
 
 ## Source
 
-PDF in this folder: `Noda-2002-Age-related changes in cerebral bloo.pdf`, MOVED here from `cereb metabol refs/`.
+PDF held in the private source repository: `Noda_etal_2002/Noda-2002-Age-related changes in cerebral bloo.pdf`, originally moved into the paper folder from `cereb metabol refs/`.
 
 Not built: Table 1 (physiological variables). Fig. 1 (individual rCBF vs rCMRglc points) was not digitised.
 

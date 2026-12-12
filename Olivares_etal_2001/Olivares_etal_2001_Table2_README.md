@@ -4,7 +4,7 @@
 
 **Item.** `Olivares_etal_2001_Table2` — Table 2 (printed p. 103), "Summary of data from previous studies regarding callosal fiber composition in different species."
 
-**Source.** The Karger publisher PDF held in this folder (8 pp. = the complete article), supplied by the owner 2026-12-09. The snapshot was transcribed by hand from the rendered page image (300 dpi); no OCR/text layer was used as numerical authority.
+**Source.** The Karger publisher PDF held in the private source repository: `Olivares_etal_2001/Olivares-2001-Species Differences and Similari.pdf` (8 pp. = the complete article), supplied by the owner 2026-12-09. The snapshot was transcribed by hand from the rendered page image (300 dpi); no OCR/text layer was used as numerical authority.
 
 ## What was built
 

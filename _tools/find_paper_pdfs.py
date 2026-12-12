@@ -24,6 +24,13 @@ Pipeline (each stage only runs for folders still unresolved):
 Nothing is copied unless --apply is given. Copies are named <Folder>.pdf and
 recorded in _checks/paper_pdf_provenance.csv (append-only).
 
+Step 42: a paper PDF is a publisher-origin file and is NOT kept in this public repository. --apply writes the
+copy into the private source repository Evo-M1-Trait-Data-sources (EVOM1_SOURCES, else the sibling folder) and
+stops with 'PRIVATE SOURCE NOT MOUNTED: <Folder>/<Folder>.pdf' when that repository is not mounted. A folder
+counts as having a PDF if the PDF is in this tree, in the sources root or in
+_SOURCE_DISPOSITION/private_source_register.csv (the audit step reads _checks/folder_audit.csv, which
+audit_folders.py builds from the same three places).
+
 Usage
     find_paper_pdfs.py                       # dry run, report only
     find_paper_pdfs.py --apply               # copy / download into folders
@@ -72,6 +79,9 @@ ROOT = os.path.dirname(HERE)
 CHECKS = os.path.join(ROOT, "_checks")
 sys.path.insert(0, HERE)
 import endnote as en  # noqa: E402  (read-only EndNote access)
+sys.path.insert(0, os.path.join(ROOT, "_helpers"))
+from sources_root import evom1_register, evom1_sources  # noqa: E402  (step 42: private source repository)
+HELD_REGISTER = {r["path"] for r in evom1_register(ROOT)}
 
 RESTRICTED = os.environ.get(
     "EVOM1_RESTRICTED",
@@ -382,12 +392,19 @@ def record_provenance(row):
 
 
 def place_pdf(folder, data_or_path, source_kind, source, apply, endnote_id="", doi="", confidence=""):
-    dst_dir = os.path.join(ROOT, folder)
+    # Step 42: the PDF belongs in the private source repository (sources root), never in this public tree.
+    src_root = evom1_sources(quiet=True)
+    dst_dir = os.path.join(str(src_root) if src_root is not None else ROOT, folder)
     dst = os.path.join(dst_dir, f"{folder}.pdf")
-    if os.path.exists(dst):
+    if (os.path.exists(dst) or os.path.exists(os.path.join(ROOT, folder, f"{folder}.pdf"))
+            or f"{folder}/{folder}.pdf" in HELD_REGISTER):
         return "already-present", dst
     if not apply:
         return "would-copy", dst
+    if src_root is None:
+        raise SystemExit(f"PRIVATE SOURCE NOT MOUNTED: {folder}/{folder}.pdf\n"
+                         "  --apply writes into the private source repository Evo-M1-Trait-Data-sources, "
+                         "which is not reachable. Set EVOM1_SOURCES=/path/to/Evo-M1-Trait-Data-sources.")
     os.makedirs(dst_dir, exist_ok=True)
     if isinstance(data_or_path, bytes):
         open(dst, "wb").write(data_or_path)
@@ -490,7 +507,8 @@ def main():
     unchecked = []
     if a.scan_dir and scan_targets:
         hits, unchecked = scan_local(a.scan_dir, scan_targets,
-                                     exclude_substrings=[os.sep + "References.Data" + os.sep, ROOT + os.sep])
+                                     exclude_substrings=[os.sep + "References.Data" + os.sep, ROOT + os.sep]
+                                     + ([str(evom1_sources(quiet=True)) + os.sep] if evom1_sources(quiet=True) is not None else []))
         for row in report:
             if row["status"] or row["folder"] not in hits:
                 continue

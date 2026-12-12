@@ -30,6 +30,21 @@
 # renders of PDF page 2, read row by row across the printed table.
 # ---------------------------------------------------------------------------
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -83,7 +98,7 @@ stopifnot(ncol(grid) == NCOL, nrow(grid) == N_ROWS)
 ## text layer of the same page. This catches a mistyped digit; it cannot catch
 ## a value placed in the wrong cell -- that is what the human row-by-row read
 ## against the page render is for (README).
-pdf_file <- list.files(folder, pattern = "\\.pdf$", full.names = TRUE)
+pdf_file <- evom1_source_list("McLaughlin_etal_2014", must_exist = TRUE, pattern = "\\.pdf$", full.names = TRUE)
 stopifnot(length(pdf_file) == 1L)
 if (requireNamespace("pdftools", quietly = TRUE)) {
   layer <- pdftools::pdf_text(pdf_file)[PDF_PAGE]

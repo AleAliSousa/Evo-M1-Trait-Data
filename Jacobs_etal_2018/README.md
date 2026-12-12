@@ -54,7 +54,7 @@ datum, as the cellcount lineage does.
 
 Nolan, M., Scott, C., Hof, P. R., & Ansorge, O. (2024). *Betz cells of the primary motor cortex.*
 **J Comp Neurol 532(1), e25567.** DOI **10.1002/cne.25567** · PMID **38289193** · EndNote `[9629]`.
-PDF filed here.
+PDF filed in the paper folder (now held in the private source repository: `Jacobs_etal_2018/Jacobs-2018-Comparative morphology of gigantop.pdf`).
 
 It is a narrative review with **no per-species quantitative table** — its three tables are Betz-cell
 transcriptomic terminology, Betz-cell neuropathology by disease, and unanswered questions. Every

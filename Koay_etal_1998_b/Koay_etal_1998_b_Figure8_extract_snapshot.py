@@ -26,12 +26,27 @@ Method (AI assistant, 2026-10-31):
 Run:  python Koay_etal_1998_b_Figure8_extract_snapshot.py   (needs pymupdf, numpy, scipy)
 Refuses to overwrite an existing, differing snapshot unless --force.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import sys, os, csv, io
 import numpy as np, pymupdf
 from scipy import ndimage
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PDF  = os.path.join(HERE, "Koay_etal_1998_b.pdf")
+PDF  = str(evom1_source_file('Koay_etal_1998_b', 'Koay_etal_1998_b.pdf'))
 OUT  = os.path.join(HERE, "Koay_etal_1998_b_Figure8_snapshot.csv")
 XREF = 32
 

@@ -25,7 +25,7 @@ Gait-mechanics traits plus context; the analysis transforms (logs, arcsines) sta
 - `Hindlimb_Length.mm`, `Body_Mass.g` — size (**secondary**; body mass compiled elsewhere)
 
 ## Source -> snapshot -> CSV
-- **Source:** `mammal_gait.txt` (tab-separated, kept in this folder).
+- **Source:** `mammal_gait.txt` (tab-separated; held in the private source repository: `Wimberly_etal_2021/mammal_gait.txt`).
 - **Snapshot:** `Wimberly_etal_2021_MammalGait_snapshot.xlsx` (sheet `MammalGait_snapshot`) — a frozen,
   faithful copy of the source grid, all 14 columns, including the blank first
   header. The R reader names that column `Species_printed` during reformatting.

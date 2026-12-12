@@ -32,6 +32,21 @@
 ## applies to this measure class.
 
 ## 0. PATHS -- self-contained ------------------------------------------------
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -61,7 +76,7 @@ readme_xlsx    <- file.path(dataset_root, "__ReadMe.xlsx")
 public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 datasets_csv   <- file.path(folder, "reference_tables", paste0(series, "_datasets.csv"))
 pdf_bars_csv   <- file.path(folder, "reference_tables", paste0(series, "_stats_pdf_bars.csv"))
-manifest_csv   <- file.path(folder, "ebrains_downloads", "download_manifest.csv")
+manifest_csv   <- evom1_source_file("Dickscheid_etal_2021", "ebrains_downloads/download_manifest.csv")
 
 ## 1. PACKAGES ---------------------------------------------------------------
 library(readxl)
@@ -86,11 +101,11 @@ for (item_name in items) {
   final_csv    <- file.path(folder, paste0(item_name, ".csv"))
 
   ## 3. READ FROZEN SOURCE GRIDS. The patch/layer join and cell counts happen here. ------------------------------
-  area_root <- file.path(folder, "ebrains_downloads", ds$area_dir, "v1.0")
+  area_root <- evom1_source_dir("Dickscheid_etal_2021", "ebrains_downloads", ds$area_dir, "v1.0")
   source_manifest <- manifest[manifest$area_dir==ds$area_dir &
                               manifest$file %in% c("info.txt","layerinfo.txt","segments.txt"),]
   stopifnot(nrow(source_manifest)==3L*as.integer(ds$n_patches))
-  source_paths <- file.path(folder,source_manifest$local_path)
+  source_paths <- vapply(source_manifest$local_path, function(p) evom1_source_file("Dickscheid_etal_2021", p), "", USE.NAMES = FALSE)
   stopifnot(all(file.exists(source_paths)),
             all(unname(tools::md5sum(source_paths))==source_manifest$bucket_md5))
   layer_files <- sort(list.files(area_root, pattern="^layerinfo[.]txt$",

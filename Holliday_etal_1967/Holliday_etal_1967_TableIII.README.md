@@ -9,7 +9,7 @@ Holliday, M. A., Potter, D., Jarrah, A., & Bearg, S. (1967). The relation of met
 
 ## Source
 
-PDF in this folder: `Holliday_etal_1967.pdf`. Sibling item `Holliday_etal_1967_TableII` (organ metabolic rates). This table prints organ weights only, no metabolic rate.
+PDF held in the private source repository: `Holliday_etal_1967/Holliday_etal_1967.pdf`. Sibling item `Holliday_etal_1967_TableII` (organ metabolic rates). This table prints organ weights only, no metabolic rate.
 
 ## Pipeline
 

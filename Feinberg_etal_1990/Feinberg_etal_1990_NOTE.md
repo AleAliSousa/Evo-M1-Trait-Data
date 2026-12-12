@@ -20,7 +20,7 @@
 
 Feinberg, I., Thode, H. C., Jr., Chugani, H. T., & March, J. D. (1990). Gamma distribution model
 describes maturational curves for delta wave amplitude, cortical metabolic rate and synaptic density.
-*Journal of Theoretical Biology*, 142, 149–161. PDF in this folder: `SynapticDensityDevelopment.pdf`
+*Journal of Theoretical Biology*, 142, 149–161. PDF held in the private source repository: `Feinberg_etal_1990/SynapticDensityDevelopment.pdf`
 (13 pp., scanned; OCR text layer unreliable — tables and references were read from page images).
 
 ## Screening result (28 Oct 2026, AI assistant)

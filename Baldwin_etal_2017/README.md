@@ -1,6 +1,6 @@
 # Baldwin et al. (2017)
 
-Baldwin, M. K. L., Cooke, D. F., & Krubitzer, L. (2017). Intracortical microstimulation maps of motor, somatosensory, and posterior parietal cortex in tree shrews (*Tupaia belangeri*) reveal complex movement representations. *Cerebral Cortex*, 27(2), 1439–1456. DOI: 10.1093/cercor/bhv329. Source: the open PMC PDF in this folder.
+Baldwin, M. K. L., Cooke, D. F., & Krubitzer, L. (2017). Intracortical microstimulation maps of motor, somatosensory, and posterior parietal cortex in tree shrews (*Tupaia belangeri*) reveal complex movement representations. *Cerebral Cortex*, 27(2), 1439–1456. DOI: 10.1093/cercor/bhv329. Source: the open PMC PDF held in the private source repository: `Baldwin_etal_2017/Baldwin-2017-Intracortical-microstimulation-maps.pdf`.
 
 ## Table items (built 2026-11-23)
 `Baldwin_etal_2017_Table2` (responsive/tested sites by case, train and area), `Baldwin_etal_2017_Table3` (complex and simple movements with LT ICMS) and `Baldwin_etal_2017_Table4` (mean thresholds by case and area). See their item READMEs. `Baldwin_etal_2017_ICMSmaps_handoff.md` is the 23 Nov digitisation plan; the figure items below carry it out.

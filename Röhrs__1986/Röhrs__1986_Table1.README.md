@@ -11,7 +11,7 @@ over 196 individuals in total).
 
 ## Source → Snapshot → Data readable → Online database
 
-- **Source:** the publisher PDF scan of the paper, held in this folder
+- **Source:** the publisher PDF scan of the paper, held in the private source repository: `Röhrs__1986/Röhrs-1986-Cephalisation, Telen.pdf`
   (`Ro_hrs-1986-Cephalisation__Telen.pdf`, supplied by Michael Proulx
   2026-11-18); Table 1 is printed on journal p. 161.
 - **Snapshot:** `Röhrs__1986_Table1_snapshot.csv` — the table

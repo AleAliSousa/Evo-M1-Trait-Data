@@ -11,7 +11,7 @@ Hevner, R. F., & Wong-Riley, M. T. T. (1992). Entorhinal cortex of the human, mo
 
 ## Source
 
-PDF in this folder: `Hevner-1992-Entorhinal cortex of the human, mo.pdf` (Wiley scan with OCR text layer, 19 pages = journal pp. 451–469). DOI verified against the page-head stamp and CrossRef on 2026-11-18 (J Comp Neurol 326: 451–469, 1992; Hevner & Wong-Riley). All 19 pages inspected: Figs. 1–9 are photomicrographs; no table, no plot, no densitometry — the paper is qualitative.
+PDF held in the private source repository: `Hevner_WongRiley_1992/Hevner-1992-Entorhinal cortex of the human, mo.pdf` (Wiley scan with OCR text layer, 19 pages = journal pp. 451–469). DOI verified against the page-head stamp and CrossRef on 2026-11-18 (J Comp Neurol 326: 451–469, 1992; Hevner & Wong-Riley). All 19 pages inspected: Figs. 1–9 are photomicrographs; no table, no plot, no densitometry — the paper is qualitative.
 
 ## What quantitative content the paper has
 

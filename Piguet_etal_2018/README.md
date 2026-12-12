@@ -2,7 +2,7 @@
 
 Piguet, O., Chareyron, L. J., Banta Lavenex, P., Amaral, D. G., & Lavenex, P. (2018). Stereological analysis of the rhesus monkey entorhinal cortex. *Journal of Comparative Neurology*, 526(13), 2115–2132. https://doi.org/10.1002/cne.24496 (author manuscript: PMC7304525).
 
-**Source:** the Wiley PDF in this folder (`Piguet-2018-Stereological analysis of the rhes.pdf`, added by the owner on 4 Dec 2026). Table 2 is on printed p. 2124 (PDF p. 10).
+**Source:** the Wiley PDF (held in the private source repository: `Piguet_etal_2018/Piguet-2018-Stereological analysis of the rhes.pdf`, added by the owner on 4 Dec 2026). Table 2 is on printed p. 2124 (PDF p. 10).
 
 ## Items (built 2026-12-04; primary-data candidate H06)
 | Item | Source | Rows | Content |

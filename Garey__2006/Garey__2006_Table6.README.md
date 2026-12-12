@@ -14,7 +14,7 @@ average the translation with its own source.
 
 ## What the data are
 40 rows: areas 4, 6, 17, 28 x 10 columns (Monkey is split into Macaque and Marmoset as printed). Each thickness carries a printed ratio `(1:n)`; the snapshot keeps the two printed lines per area, the analysis CSV joins them. Header carries footnote 12), whose text was not found in the extracted translation. The printed table page is rotated 90 degrees.
-Printed p. 79 of the 2006 Springer edition (the PDF in this folder, `Garey__2006_Brodmann_Localisation_in_the_Cerebral_Cortex.pdf`).
+Printed p. 79 of the 2006 Springer edition (the PDF held in the private source repository: `Garey__2006/Garey__2006_Brodmann_Localisation_in_the_Cerebral_Cortex.pdf`).
 
 ## Source -> Snapshot -> Data
 PDF text layer (born-digital) checked against the page -> `Garey__2006_Table6_snapshot.csv` (as printed, ranges and

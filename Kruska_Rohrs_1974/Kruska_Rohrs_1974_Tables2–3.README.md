@@ -17,7 +17,7 @@ same volumes — not separately registered, see below).
 
 ## Source → snapshot → CSV
 
-- **Source:** `Kruska-1974-Comparative--quantit.pdf`, in this folder. Text-layer extraction was
+- **Source:** `Kruska-1974-Comparative--quantit.pdf`, held in the private source repository: `Kruska_Rohrs_1974/Kruska-1974-Comparative--quantit.pdf`. Text-layer extraction was
   clean and numeric; every value was independently cross-checked against 200 dpi page-image
   renders (pages 5–6 of 13, printed pages 65–66) and all matched exactly, including the two
   "damaged olfactory bulb" footnote markers per table.

@@ -2,7 +2,7 @@
 
 ## Source
 
-PDF: `zilles_rehkamper_1988.pdf` (in this folder). Chapter: Zilles, K., & Rehkämper, G. (1988), *The brain, with special reference to the telencephalon*, in J. H. Schwartz (Ed.), **Orang-Utan Biology** (pp. 157–176), Oxford University Press. ISBN 9780195043716. Registry Item number **Table 12-2**.
+PDF: `zilles_rehkamper_1988.pdf` (held in the private source repository: `Zilles_Rehkämper_1988/zilles_rehkamper_1988.pdf`). Chapter: Zilles, K., & Rehkämper, G. (1988), *The brain, with special reference to the telencephalon*, in J. H. Schwartz (Ed.), **Orang-Utan Biology** (pp. 157–176), Oxford University Press. ISBN 9780195043716. Registry Item number **Table 12-2**.
 
 **Table 12-2 — "Volumes of Brain Components and Their Percentages of Total Brain Volume."** This is the chapter's primary volumetric contribution: the fresh volumes of the brain components of the **orang-utan (Pongo)**, with each as a percentage of total brain volume. (The companion **Table 12-3** gives the derived size/encephalization indices for Pongo and the other hominoids — not snapshotted here, by design; indices are derived and recomputed downstream.)
 

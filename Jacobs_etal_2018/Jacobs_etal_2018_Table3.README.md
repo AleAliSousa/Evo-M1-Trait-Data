@@ -57,7 +57,7 @@ Sherwood, C. C., & Manger, P. R. (2018). *Comparative morphology of gigantopyram
 primary motor cortex across mammals.* **Journal of Comparative Neurology 526(3):496–536.**
 DOI **10.1002/cne.24349** · PMID **29088505** · EndNote `[4950]`.
 
-PDF in this folder (`Jacobs-2018-Comparative morphology of gigantop.pdf`, from the EndNote library).
+PDF (held in the private source repository: `Jacobs_etal_2018/Jacobs-2018-Comparative morphology of gigantop.pdf`, from the EndNote library).
 
 **Printed source → snapshot required** (invariant 1). Table 3 is printed **rotated 90°** across
 pp. 504–505; there is no journal-supplied data file. Captured from the PDF text layer and then

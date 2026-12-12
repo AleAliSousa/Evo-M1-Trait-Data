@@ -7,7 +7,7 @@ https://doi.org/10.1098/rspb.2015.1853
 
 ## Source
 
-Publication PDF is in this folder:
+Publication PDF is held in the private source repository: `HerculanoHouzel__2015/Herculano-Houze-2015-Decreasing sleep requirem.pdf`:
 `Herculano-Houze-2015-Decreasing sleep requirem.pdf`
 
 Open-access HTML version (PubMed Central): https://pmc.ncbi.nlm.nih.gov/articles/PMC4614783/

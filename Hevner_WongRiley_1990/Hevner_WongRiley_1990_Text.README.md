@@ -11,7 +11,7 @@ Hevner, R. F., & Wong-Riley, M. T. T. (1990). Regulation of cytochrome oxidase p
 
 ## Source
 
-PDF in this folder: `Hevner-1990-Regulation of cytochrome oxidase p.pdf` (scanned pages, OCR text layer). DOI verified against CrossRef on 2026-11-18 (see the Table1 README).
+PDF held in the private source repository: `Hevner_WongRiley_1990/Hevner-1990-Regulation of cytochrome oxidase p.pdf` (scanned pages, OCR text layer). DOI verified against CrossRef on 2026-11-18 (see the Table1 README).
 
 ## Folder-name / registry-name mismatch (needs owner decision)
 

@@ -9,7 +9,7 @@ Grande, F. (1980). Energy expenditure of organs and tissues. In *Assessment of e
 
 ## Source
 
-PDF in this folder: `Grande_1980.pdf` (British Library On Demand copy; cover sheet = PDF page 1; PDF page 2 = printed p. 88, ... page 6 = p. 92; copied here from `/Users/crossmodal/Documents/References.Data/PDF/0304089163/`). The BL order sheet reads the year field as '1989' (OCR of the sheet) but the imprint line says c1980; the item uses 1980. Table 2 (Krebs-based log-log regressions) is not built.
+PDF held in the private source repository: `Grande__1980/Grande_1980.pdf` (British Library On Demand copy; cover sheet = PDF page 1; PDF page 2 = printed p. 88, ... page 6 = p. 92; originally copied into the paper folder from `/Users/crossmodal/Documents/References.Data/PDF/0304089163/`). The BL order sheet reads the year field as '1989' (OCR of the sheet) but the imprint line says c1980; the item uses 1980. Table 2 (Krebs-based log-log regressions) is not built.
 
 ## Pipeline
 

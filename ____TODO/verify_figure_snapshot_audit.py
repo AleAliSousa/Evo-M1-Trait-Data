@@ -5,6 +5,21 @@ This reads files only and writes the verification JSON. It does not build data,
 digitise figures, run a merge, or promote an assistant review to human signoff.
 Requires openpyxl for the authoritative registry workbook.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv
 import hashlib
 import io
@@ -335,7 +350,7 @@ def main():
     assert all(r['human_visual_signoff']=='pending' and r['unresolved'] for r in pet)
     si=ROOT/'Kuzawa_etal_2014'
     metadata=json.loads((si/'Kuzawa_etal_2014_source.json').read_text())
-    assert hashlib.sha256((si/'pnas.1323099111.sapp.pdf').read_bytes()).hexdigest()==metadata['sha256']
+    assert hashlib.sha256(evom1_source_file('Kuzawa_etal_2014', 'pnas.1323099111.sapp.pdf').read_bytes()).hexdigest()==metadata['sha256']
     for filename,digest in metadata['native_image_sha256'].items():
         assert hashlib.sha256((si/filename).read_bytes()).hexdigest()==digest
     points=csv_rows(si/'Kuzawa_etal_2014_FigureS1bc.csv')

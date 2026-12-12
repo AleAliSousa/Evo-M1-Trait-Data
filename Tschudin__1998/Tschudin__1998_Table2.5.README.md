@@ -6,7 +6,7 @@ dolphins: Comparisons with humans and implications for mental evolution*
 
 Registry item: **Table 2.5**, "Odontocete neuroanatomical volumes and ratios
 from MRI" — printed pp. 58–59 (PDF pages 68–69 of `Tschudin_Alain_1998.pdf`,
-an Adobe Paper Capture OCR scan held in this folder).
+an Adobe Paper Capture OCR scan held in the private source repository: `Tschudin__1998/Tschudin_Alain_1998.pdf`).
 
 ## What this covers
 

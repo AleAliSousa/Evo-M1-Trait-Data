@@ -8,7 +8,7 @@ Frozen source, R reader, analysis CSV, definitions and proposed species key are 
 
 Schlenska, G. (1974). Volumen- und Oberflächenmessungen an Gehirnen verschiedener Säugetiere im Vergleich zu einem errechneten Modell. Journal für Hirnforschung, 15(5–6), 401–408. ISSN 0021-8359. No DOI (pre-DOI journal).
 
-Locus: **Table 2, p. 404** (landscape table). Source PDF in this folder: `Schlenska-1974-Volumen-und oberflachenmessunge.pdf`. The snapshot retains the printed layout: all 13 animals with right (r), left (l) and whole-brain (g) rows; total and visible cortical surface (cm², each ± 3σM), cortex and Album volumes (cm³, each ± 3σM) with their percentages, Rest %, Faltungsindex and mean cortex thickness (cm), with decimal commas as printed. Reader: Buddy, 2026-12-08; hand transcription from the rendered page image (the page was rotated and read in two halves at 300 dpi); no OCR layer was used as numerical authority.
+Locus: **Table 2, p. 404** (landscape table). Source PDF held in the private source repository: `Schlenska__1974/Schlenska-1974-Volumen-und oberflachenmessunge.pdf`. The snapshot retains the printed layout: all 13 animals with right (r), left (l) and whole-brain (g) rows; total and visible cortical surface (cm², each ± 3σM), cortex and Album volumes (cm³, each ± 3σM) with their percentages, Rest %, Faltungsindex and mean cortex thickness (cm), with decimal commas as printed. Reader: Buddy, 2026-12-08; hand transcription from the rendered page image (the page was rotated and read in two halves at 300 dpi); no OCR layer was used as numerical authority.
 
 ## Snapshot → data readable
 

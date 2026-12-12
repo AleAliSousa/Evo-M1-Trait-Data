@@ -10,6 +10,21 @@ subscripts are part of the same header cells.
 The snapshot keeps the printed caption, one-row header, printed row order and
 the full footnote, with the species names exactly as printed (abbreviated genus, no spaces).
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 
 import os
 import re
@@ -18,7 +33,7 @@ import subprocess
 from openpyxl import Workbook
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PDF = os.path.join(HERE, "pnas.201610178si.pdf")
+PDF = str(evom1_source_file('Gabi_etal_2016', 'pnas.201610178si.pdf'))
 OUT = os.path.join(HERE, "Gabi_etal_2016_TableS1_snapshot.xlsx")
 
 CAPTION = "Table S1. Percent volume and number of cortical neurons in prefrontal region"

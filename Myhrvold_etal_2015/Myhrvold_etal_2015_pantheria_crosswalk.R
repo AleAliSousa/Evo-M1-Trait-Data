@@ -15,6 +15,21 @@
 ##    + reference_tables/Myhrvold_etal_2015_PanTHERIA_species_unresolved.csv
 ## =============================================================================
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 options(stringsAsFactors = FALSE, scipen = 999)
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value=TRUE)
@@ -40,11 +55,11 @@ if (length(miss)) stop("Install the required package(s): ", paste(miss, collapse
 suppressPackageStartupMessages({ library(readr); library(dplyr); library(xml2) })
 
 out_dir <- file.path(folder, "reference_tables")
-f_t9   <- file.path(folder, "Supplemental_Materials", "Supplemental_Table_9_Dataset_Field_Information.csv")
-f_t4   <- file.path(folder, "Supplemental_Materials", "Supplemental_Table_4_Mammalia_Name_Transformations.csv")
-f_t7   <- file.path(folder, "Supplemental_Materials", "Supplemental_Table_7_Mammalia_Synonyms.csv")
-f_vals <- file.path(folder, "Data_Files", "Amniote_Database_Aug_2015.csv")
-f_meta <- file.path(base, "Jones_etal_2009", "metadata.htm")
+f_t9   <- evom1_source_file("Myhrvold_etal_2015", "Supplemental_Materials/Supplemental_Table_9_Dataset_Field_Information.csv")
+f_t4   <- evom1_source_file("Myhrvold_etal_2015", "Supplemental_Materials/Supplemental_Table_4_Mammalia_Name_Transformations.csv")
+f_t7   <- evom1_source_file("Myhrvold_etal_2015", "Supplemental_Materials/Supplemental_Table_7_Mammalia_Synonyms.csv")
+f_vals <- evom1_source_file("Myhrvold_etal_2015", "Data_Files/Amniote_Database_Aug_2015.csv")
+f_meta <- evom1_source_file("Jones_etal_2009", "metadata.htm")
 f_pan  <- file.path(base, "Jones_etal_2009", "Jones_etal_2009_PanTHERIA1-0WR05Aug2008.txt.csv")
 f_resolver <- file.path(base, "_keys", "resolve_species.R")
 for (f in c(f_t9, f_t4, f_t7, f_vals, f_meta, f_pan, f_resolver)) if (!file.exists(f)) stop("Missing input: ", f, call.=FALSE)

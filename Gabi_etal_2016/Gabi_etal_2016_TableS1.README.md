@@ -1,6 +1,6 @@
 # Gabi et al. 2016 — SI Table S1 (prefrontal share of cortical volume, WM cells and neurons)
 
-**Built 2026-08-06**, once the SI Appendix (`pnas.201610178si.pdf`) was added to the folder.
+**Built 2026-08-06**, once the SI Appendix (`pnas.201610178si.pdf`) was added to the paper folder (now held in the private source repository: `Gabi_etal_2016/pnas.201610178si.pdf`).
 
 ## Source
 

@@ -117,7 +117,7 @@ Three layers, all exact:
   C.n and p.C.N; whole-brain C.n, O.p.N, N.p.mg, O.p.mg) recompute exactly from
   the built tables.
 
-Spot-verification against the published PDF itself (held in this folder) for
+Spot-verification against the published PDF itself (held in the private source repository: `HerculanoHouzel_etal_2015/Herculano-Houze-2015-Mammalian Brains Are Made.pdf`) for
 the three new suspect counts below — elephant cortex O, kudu bulb O, shrew
 whole-brain N — confirms the PDF prints the same values as the snapshots and
 CSVs (and the authors' workbook in this folder carries the elephant count

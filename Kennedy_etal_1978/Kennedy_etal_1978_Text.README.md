@@ -8,7 +8,7 @@ Kennedy, C., Sakurada, O., Shinohara, M., Jehle, J., & Sokoloff, L. (1978). Loca
 
 ## Source
 
-PDF in this folder: `kennedy_etal_1978.pdf`, COPIED from the EndNote library (References.Data/PDF/3226382154/).
+PDF held in the private source repository: `Kennedy_etal_1978/kennedy_etal_1978.pdf`, COPIED from the EndNote library (References.Data/PDF/3226382154/).
 
 ## Pipeline
 

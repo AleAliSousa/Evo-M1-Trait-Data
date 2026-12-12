@@ -10,7 +10,9 @@
 ##   SUCCESS  exit status 0
 ##   FAILED   non-zero exit status; stdout+stderr captured in `error`
 ##   TIMEOUT  exceeded TIMEOUT_SEC (exit 124)
-##   SKIPPED  matched SKIP_PATTERNS -- never executed (see `error` for the reason)
+##   SKIPPED  matched SKIP_PATTERNS -- never executed (see `error` for the reason); or the script stopped with
+##            `PRIVATE SOURCE NOT MOUNTED: <paper>/<file>` (a publisher-origin source file that is held in the
+##            private source repository, which is not mounted: _helpers/source_files.R, step 42)
 
 ## Repo paths/filenames contain non-ASCII characters (e.g. "BarbeitoAndr\u00e9s_etal_2019").
 ## Under the C locale (the default for a non-interactive Rscript with no LANG/LC_ALL set, as
@@ -312,6 +314,12 @@ for (k in seq_along(todo)) {
   if (exit_status == 0) {
     run_log$status[i] <- "SUCCESS"
     run_log$error[i] <- ""
+  } else if (exit_status != 124L && any(grepl("PRIVATE SOURCE NOT MOUNTED: ", result, fixed = TRUE, useBytes = TRUE))) {
+    ## step 42: the script needs a publisher-origin source file held in the private source repository
+    ## (Evo-M1-Trait-Data-sources), which is not mounted here: SKIPPED, not FAILED.
+    run_log$status[i] <- "SKIPPED"
+    run_log$error[i] <- paste("skipped: private source not mounted:",
+                              grep("PRIVATE SOURCE NOT MOUNTED: ", result, fixed = TRUE, useBytes = TRUE, value = TRUE)[1])
   } else {
     run_log$status[i] <- if (exit_status == 124L) "TIMEOUT" else "FAILED"
     run_log$error[i] <- paste(result, collapse = "\n")

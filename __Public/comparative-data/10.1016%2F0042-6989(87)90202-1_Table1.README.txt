@@ -2,7 +2,7 @@
 
 Jacobs, G. H., & Neitz, J. (1987). Polymorphism of the middle wavelength cone in two species of south american monkey: Cebus apella and callicebus moloch. Vision Research, 27(8), 1263–1268. https://doi.org/10.1016/0042-6989(87)90202-1
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Jacobs_Neitz_1987/Jacobs-1987-Polymorphism of the middle wavelen.pdf. Locus: PDF p.5 / printed p.1267. Source table snapshot: `Jacobs_Neitz_1987_Table1_snapshot.csv` and `Jacobs_Neitz_1987_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 3 snapshot rows; grain: species × pigment class.
+Source: held in the private source repository: Jacobs_Neitz_1987/Jacobs-1987-Polymorphism of the middle wavelen.pdf. Locus: PDF p.5 / printed p.1267. Source table snapshot: `Jacobs_Neitz_1987_Table1_snapshot.csv` and `Jacobs_Neitz_1987_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 3 snapshot rows; grain: species × pigment class.
 
 Saimiri row is explicitly reused from another Jacobs & Neitz 1987 paper; do not count as newly measured here. Empty pigment class is not an absence proof.
 

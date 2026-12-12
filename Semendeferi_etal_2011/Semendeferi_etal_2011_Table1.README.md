@@ -13,7 +13,7 @@ Rscript Semendeferi_etal_2011_Table1_snapshot.R
 Rscript Semendeferi_etal_2011_Table1.R
 ```
 
-The snapshot script captures the table programmatically from the frozen publisher PDF in this folder (snapshot HOWTO method 3: poppler `pdftotext -bbox` word geometry clustered into the printed rows and columns; no value typed by hand) and refuses to overwrite a differing frozen snapshot. It was run once for this build. On subsequent runs, run only `Rscript Semendeferi_etal_2011_Table1.R`. The article is not in PubMed Central or Europe PMC, so the PDF is the capture source (the Azevedo_etal_2009 pattern). The R script reads only its item snapshot and writes `Semendeferi_etal_2011_Table1.csv` and the DOI-coded public TSV. The item definitions are in `reference_tables/`.
+The snapshot script captures the table programmatically from the frozen publisher PDF held in the private source repository: `Semendeferi_etal_2011/` (snapshot HOWTO method 3: poppler `pdftotext -bbox` word geometry clustered into the printed rows and columns; no value typed by hand) and refuses to overwrite a differing frozen snapshot. It was run once for this build. On subsequent runs, run only `Rscript Semendeferi_etal_2011_Table1.R`. The article is not in PubMed Central or Europe PMC, so the PDF is the capture source (the Azevedo_etal_2009 pattern). The R script reads only its item snapshot and writes `Semendeferi_etal_2011_Table1.csv` and the DOI-coded public TSV. The item definitions are in `reference_tables/`.
 
 ## Interpretation and checks
 

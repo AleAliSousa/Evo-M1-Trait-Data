@@ -4,7 +4,7 @@ Gatome, C. W., Slomianka, L., Mwangi, D. K., Lipp, H.-P., & Amrein, I. (2010). T
 
 **Sequence letter _a** (owner decision, 3 Dec 2026). The Neuroscience rat/mouse MEC paper in folder `Gatome_etal_2010` takes _b later. The third 2010 Gatome paper (Brain Behav Evol 76:116–127, fruit-bat hippocampal neurogenesis) is in `Gatome_etal_2010_c`.
 
-**Source:** the Springer PDF in this folder (`Gatome-2010-The entorhinal cortex of the Megac.pdf`, added by the owner on 3 Dec 2026). Tables 1–2 are on printed p. 387. The University of Zurich open postprint (https://www.zora.uzh.ch/id/eprint/34740/15/Gatome1ZORA.pdf) was used first, and its table values are identical.
+**Source:** the Springer PDF (held in the private source repository: `Gatome_etal_2010_a/Gatome-2010-The entorhinal cortex of the Megac.pdf`, added by the owner on 3 Dec 2026). Tables 1–2 are on printed p. 387. The University of Zurich open postprint (https://www.zora.uzh.ch/id/eprint/34740/15/Gatome1ZORA.pdf) was used first, and its table values are identical.
 
 ## Items (built 2026-12-03; primary-data candidate H03)
 | Item | Source | Rows | Content |

@@ -2,7 +2,7 @@
 
 Jacobs, B., Lubs, J., Hannan, M., Anderson, K., Butti, C., Sherwood, C. C., Hof, P. R., & Manger, P. R. (2011). Neuronal morphology in the African elephant (*Loxodonta africana*) neocortex. *Brain Structure and Function*, *215*(3–4), 273–298. https://doi.org/10.1007/s00429-010-0288-3
 
-Primary-data candidate **D04** of `_Evo-M1 primary-data candidates (updated 2026-12-04).xlsx`. The paper PDF in this folder (`Jacobs-2011-Neuronal morphology in the African.pdf`, Springer publisher PDF, 26 pp. = printed pp. 273–298, complete) was verified against the citation from its title page before building; it is the 2011 paper, and Table 2 (printed p. 282) is its per-neuron data table.
+Primary-data candidate **D04** of `_Evo-M1 primary-data candidates (updated 2026-12-04).xlsx`. The paper PDF (held in the private source repository: `Jacobs_etal_2011/Jacobs-2011-Neuronal morphology in the African.pdf`, Springer publisher PDF, 26 pp. = printed pp. 273–298, complete) was verified against the citation from its title page before building; it is the 2011 paper, and Table 2 (printed p. 282) is its per-neuron data table.
 
 ## Items built
 

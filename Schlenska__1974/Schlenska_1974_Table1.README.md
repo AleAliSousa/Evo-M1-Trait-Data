@@ -8,7 +8,7 @@ Frozen source, R reader, analysis CSV, definitions and proposed species key are 
 
 Schlenska, G. (1974). Volumen- und Oberflächenmessungen an Gehirnen verschiedener Säugetiere im Vergleich zu einem errechneten Modell. Journal für Hirnforschung, 15(5–6), 401–408. ISSN 0021-8359. No DOI (pre-DOI journal).
 
-Locus: **Table 1, p. 402**. Source PDF in this folder: `Schlenska-1974-Volumen-und oberflachenmessunge.pdf` (RapidILL scan supplied via the University of Bath library, lender Penn State University). The snapshot retains the printed layout: all 13 specimens with their right (r), left (l) and whole-brain (g) rows, the fixed prosencephalon weights, brain length/height, section direction, section counts, section thickness and evaluations per section, with decimal commas as printed. Reader: Buddy, 2026-12-08; hand transcription from the rendered page image; no OCR layer was used as numerical authority.
+Locus: **Table 1, p. 402**. Source PDF held in the private source repository: `Schlenska__1974/Schlenska-1974-Volumen-und oberflachenmessunge.pdf` (RapidILL scan supplied via the University of Bath library, lender Penn State University). The snapshot retains the printed layout: all 13 specimens with their right (r), left (l) and whole-brain (g) rows, the fixed prosencephalon weights, brain length/height, section direction, section counts, section thickness and evaluations per section, with decimal commas as printed. Reader: Buddy, 2026-12-08; hand transcription from the rendered page image; no OCR layer was used as numerical authority.
 
 ## Snapshot → data readable
 

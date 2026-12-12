@@ -19,6 +19,21 @@ the cell's actual value; the README records that the PDF prints it once.
 Nothing else is changed: values, the museum Key, column order and row order are all verbatim.
 No R in this environment, hence Python (same pattern as Jacobs_etal_2018_extract_snapshot.py).
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 
 import bisect
 import collections
@@ -29,7 +44,7 @@ import pdfplumber
 from openpyxl import Workbook
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PDF = os.path.join(HERE, "rspb20161923_si_001.pdf")
+PDF = str(evom1_source_file('Liu_etal_2016', 'rspb20161923_si_001.pdf'))
 OUT = os.path.join(HERE, "Liu_etal_2016_TableS1_snapshot.xlsx")
 PAGES = (6, 7, 8, 9)                      # 0-based: printed pages 7-10
 SPRE = re.compile(r"^(Homo|Pan|Gorilla|Pongo|Hylobates|Macaca|Papio|Presbytis|Sapajus|Cebus|"

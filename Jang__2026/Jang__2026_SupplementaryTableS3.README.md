@@ -11,7 +11,7 @@ Sampling metadata behind Table S1, not trait values.
 
 ## Source and frozen input
 - `429_2026_3243_MOESM1_ESM.pdf`, PDF pages 3–4 (the table continues on page 4 under "Supplementary Table S3 (continued)"):
-  born-digital PDF with a clean text layer. The owner placed the article PDF (`Jang-2026-Dendritic caliber scales with brain.pdf`) and the two supplementary files (`429_2026_3243_MOESM1_ESM.pdf`, `429_2026_3243_MOESM2_ESM.xlsx`) in this folder on 3 Dec 2026; the journal lists them under Supplementary Information on the article page (DOI link above).
+  born-digital PDF with a clean text layer. The owner placed the article PDF (`Jang-2026-Dendritic caliber scales with brain.pdf`) and the two supplementary files (`429_2026_3243_MOESM1_ESM.pdf`, `429_2026_3243_MOESM2_ESM.xlsx`) in this paper's folder on 3 Dec 2026 (now held in the private source repository: `Jang__2026/`); the journal lists them under Supplementary Information on the article page (DOI link above).
 - Snapshot `Jang__2026_SupplementaryTableS3_snapshot.csv`, written by `Jang__2026_SupplementaryTableS3_snapshot.R`. It keeps
   the printed layout: caption; on each page the two header tiers ("Primary dataset" and "Dataset without the 60× oil-immersion
   criterion" over the first of their sub-columns, blank padding to the right) and one row per printed species row; the

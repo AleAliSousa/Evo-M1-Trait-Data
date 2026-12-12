@@ -4,7 +4,7 @@ Gautier, J. P. (1988). Interspecific affinities among guenons as deduced from vo
 
 ## Source and snapshot
 Table 12.1. List of species whose vocal repertoires have been studied
-Source: Gautier-1988-Interspecific affinities among gu.pdf. Printed page 199 (PDF page 8).
+Source: held in the private source repository: Gautier__1988/Gautier-1988-Interspecific affinities among gu.pdf. Printed page 199 (PDF page 8).
 Snapshot transcribed by Codex on 2026-10-23 from the scanned table and checked against rendered PDF pages. Original labels, ordering, meaningful blanks, uncertainty marks and notes are retained. Human visual sign-off remains pending.
 
 ## Build and observation level

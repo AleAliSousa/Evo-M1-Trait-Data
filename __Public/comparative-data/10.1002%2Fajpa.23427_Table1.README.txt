@@ -2,7 +2,7 @@
 
 Nunn, C. L., & Samson, D. R. (2018). Sleep in a comparative context: Investigating how human sleep differs from sleep in other primates. American Journal of Physical Anthropology, 166(3), 601–612. https://doi.org/10.1002/ajpa.23427
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Nunn_Samson_2018/Nunn-2018-Sleep in a comparative context_ Inve.pdf. Locus: PDF p.3 / printed p.603. Source table snapshot: `Nunn_Samson_2018_Table1_snapshot.csv` and `Nunn_Samson_2018_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 30 snapshot rows; grain: species.
+Source: held in the private source repository: Nunn_Samson_2018/Nunn-2018-Sleep in a comparative context_ Inve.pdf. Locus: PDF p.3 / printed p.603. Source table snapshot: `Nunn_Samson_2018_Table1_snapshot.csv` and `Nunn_Samson_2018_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 30 snapshot rows; grain: species.
 
 Keep EEG, actigraphy and videographic estimates distinguishable; blank REM/NREM is missing, not zero. Main-table data overlap the full supplement.
 

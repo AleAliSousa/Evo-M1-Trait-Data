@@ -24,6 +24,6 @@ Table 2 (printed p. 387, PDF p. 13) gives the optical-fractionator estimate of t
 - R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Notes
-- The source is the Springer PDF in this folder. The values were first taken from the ZORA postprint, where the table is transposed (animals as columns). They are identical, and the snapshot was re-laid out on 3 Dec 2026 to match the published table.
+- The source is the Springer PDF held in the private source repository: `Gatome_etal_2010_a/Gatome-2010-The entorhinal cortex of the Megac.pdf`. The values were first taken from the ZORA postprint, where the table is transposed (animals as columns). They are identical, and the snapshot was re-laid out on 3 Dec 2026 to match the published table.
 - Body and brain weights are only means in the Methods: *E. helvum* 267 g and 4.0 g, *E. wahlbergi* 82 g and 1.9 g. They are not built as an item.
 - **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

@@ -5,7 +5,7 @@ anthropoid brain evolution.* Proc. R. Soc. B 280:20130269. doi:10.1098/rspb.2013
 
 ## Decision: documented skip (like Weaver 2005) — no data files produced.
 
-The main PDF in the folder is only an eLetter; the data lives in the three supplements, none of which
+The main PDF (held in the private source repository: `_SOURCE_DISPOSITION/Smaers_Soligo_2013/`) is only an eLetter; the data lives in the three supplements, none of which
 yields a raw, primary trait table:
 
 1. **ESM 1** (`rspb20130269supp1.pdf`) — **principal-component scores** (PC1–PC4) per species plus

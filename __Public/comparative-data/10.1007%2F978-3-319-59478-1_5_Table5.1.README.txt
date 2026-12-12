@@ -2,7 +2,7 @@
 
 Zimmermann, E. (2017). Evolutionary origins of primate vocal communication: Diversity, flexibility, and complexity of vocalizations in basal primates. In Primate hearing and communication (pp. 109-140). Springer, Cham.
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Zimmermann__2017/Zimmermann-2017-Evolutionary Origins of Primat.pdf. Locus: Whole-book PDF pp.121–123 / printed pp.112–114. Source table snapshot: `Zimmermann__2017_Table5.1_snapshot.csv` and `Zimmermann__2017_Table5.1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 22 snapshot rows; grain: species.
+Source: held in the private source repository: Zimmermann__2017/Zimmermann-2017-Evolutionary Origins of Primat.pdf. Locus: Whole-book PDF pp.121–123 / printed pp.112–114. Source table snapshot: `Zimmermann__2017_Table5.1_snapshot.csv` and `Zimmermann__2017_Table5.1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 22 snapshot rows; grain: species.
 
 Rotated three-page table visually inspected. Use numbered references and footnotes; some unpublished data are cited. Repertoire is number of call types, acoustic space in Hz.
 

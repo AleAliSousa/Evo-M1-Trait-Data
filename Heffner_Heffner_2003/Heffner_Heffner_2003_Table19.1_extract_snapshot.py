@@ -1,5 +1,20 @@
 #!/usr/bin/env python3
 """Freeze printed Table 19.1 from the PDF text layer; never replace changed evidence."""
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv
 import io
 import re
@@ -34,7 +49,7 @@ def capture(text):
 def main():
     folder = Path(__file__).resolve().parent
     item_name = Path(__file__).stem.removesuffix("_extract_snapshot")
-    text = subprocess.run(["pdftotext", "-layout", str(folder / "HeffnerHeffner2003.pdf"), "-"], check=True, capture_output=True, text=True, encoding="utf-8").stdout
+    text = subprocess.run(["pdftotext", "-layout", str(evom1_source_file('Heffner_Heffner_2003', 'HeffnerHeffner2003.pdf')), "-"], check=True, capture_output=True, text=True, encoding="utf-8").stdout
     rows = capture(text)
     saved_layer = folder / "HeffnerHeffner2003.source.txt"
     if saved_layer.exists() and capture(saved_layer.read_text(encoding="utf-8")) != rows:

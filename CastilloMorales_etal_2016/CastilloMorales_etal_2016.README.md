@@ -6,7 +6,7 @@ https://doi.org/10.1098/rsob.160132
 2. The trait data are Table 1 of the paper itself (p. 3): brain volume,
 neocortex volume, volume source (refs 84–99), neocortex ratio Nr,
 encephalization index Ei and maximum lifespan for the 28 mammalian species
-analysed. The publisher PDF is kept verbatim in this folder as the frozen
+analysed. The publisher PDF is held in the private source repository: `CastilloMorales_etal_2016/Castillo-Morales-2016-Neocortex_expansion.pdf` as the frozen
 source (Castillo-Morales-2016-Neocortex_expansion.pdf, downloaded from
 rsob.royalsocietypublishing.org).
 

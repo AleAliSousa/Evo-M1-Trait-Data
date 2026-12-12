@@ -19,7 +19,7 @@ the snapshot / public TSV for anyone who wants it):
 - `Body_Mass.g` — kept for reference (already compiled elsewhere; **secondary**, not merged)
 
 ## Source → snapshot → CSV
-- **Source:** the journal supplement `jzo12608-sup-0001-tables1.xlsx` (kept in this folder).
+- **Source:** the journal supplement `jzo12608-sup-0001-tables1.xlsx` (held in the private source repository: `Granatosky__2018/jzo12608-sup-0001-tables1.xlsx`).
 - **Snapshot:** `Granatosky__2018_TableS1_snapshot.xlsx` (sheet `TableS1_snapshot`) — a frozen,
   faithful copy of the supplement (golden rule: freeze before cleaning).
 - **Reformat:** `Granatosky__2018_TableS1.R` reads the snapshot, selects the summary columns,

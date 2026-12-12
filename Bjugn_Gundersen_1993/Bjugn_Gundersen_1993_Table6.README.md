@@ -4,7 +4,7 @@ Bjugn, R., & Gundersen, H. J. G. (1993). Estimate of the total number of neurons
 
 ## Source and scope
 
-The exact source PDF is held as `Bjugn-1993-Estimate of the total number of neu.pdf` in this folder. This item is Table 6 on PDF page 6 (printed page 411). The frozen CSV snapshot was made by manual transcription from the scanned printed table; OCR was used only to locate cells, in source row and column order, and checked against a rendered page by Codex on 2026-11-24. One rat (animal 1), gray matter only, and only cord down to mid-lumbar segments. Ventral horns, middle portion and dorsal horns each have volume and cell counts. Category 1/2 values are percentages of neurons with the morphological criteria in footnotes, not extra cells. Each region’s percentages sum to 100.
+The exact source PDF held in the private source repository: `Bjugn_Gundersen_1993/Bjugn-1993-Estimate of the total number of neu.pdf`. This item is Table 6 on PDF page 6 (printed page 411). The frozen CSV snapshot was made by manual transcription from the scanned printed table; OCR was used only to locate cells, in source row and column order, and checked against a rendered page by Codex on 2026-11-24. One rat (animal 1), gray matter only, and only cord down to mid-lumbar segments. Ventral horns, middle portion and dorsal horns each have volume and cell counts. Category 1/2 values are percentages of neurons with the morphological criteria in footnotes, not extra cells. Each region’s percentages sum to 100.
 
 ## Build and validation
 

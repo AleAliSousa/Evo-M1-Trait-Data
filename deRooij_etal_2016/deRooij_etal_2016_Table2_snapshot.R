@@ -1,4 +1,19 @@
 ## Extract the printed table from the local PDF into a frozen source snapshot.
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 me <- "deRooij_etal_2016_Table2_snapshot.R"
 args <- grep("^--file=", commandArgs(FALSE), value=TRUE)
 if (!length(args) || basename(sub("^--file=", "", args[1])) != me) stop("Run this script with Rscript")
@@ -6,7 +21,7 @@ folder <- dirname(normalizePath(sub("^--file=", "", args[1])))
 item_name <- sub("_snapshot\\.R$", "", me)
 out <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 if (file.exists(out)) stop("Frozen snapshot already exists: ", out)
-pdf <- list.files(folder, pattern="^de Rooij-2016.*\\.pdf$", full.names=TRUE)
+pdf <- evom1_source_list("deRooij_etal_2016", must_exist = TRUE, pattern="^de Rooij-2016.*\\.pdf$", full.names=TRUE)
 if (length(pdf) != 1L) stop("Expected one source PDF")
 lines <- system2("pdftotext", c("-layout", shQuote(pdf), "-"), stdout=TRUE)
 start <- grep("^Table 2 Volumetric head and brain characteristics", lines)

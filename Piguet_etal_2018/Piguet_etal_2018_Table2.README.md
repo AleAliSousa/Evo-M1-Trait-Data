@@ -35,7 +35,7 @@ The analysis table is long: one row per printed mean, 115 rows (89 layer rows, 1
 - **Elc layer II neuron-number SD is printed 593** (CV 1.6%, against 9.9–24.0% in the other layer rows). It is kept as printed and flagged; it may be 5,930.
 
 ## Notes
-- **Source:** the Wiley PDF in this folder (`Piguet-2018-Stereological analysis of the rhes.pdf`, added by the owner on 4 Dec 2026). The snapshot was transcribed from its text layer, and each cell was placed by its printed column position.
+- **Source:** the Wiley PDF (held in the private source repository: `Piguet_etal_2018/Piguet-2018-Stereological analysis of the rhes.pdf`, added by the owner on 4 Dec 2026). The snapshot was transcribed from its text layer, and each cell was placed by its printed column position.
 - **Earlier reading:** the NIH author manuscript (PMC7304525) was read first. It differs from the journal table only in typography and slips: "1" for layer I, "Eel" for Ecl, hyphens for dashes, and a dash in Ec layer I's neuron % (blank in the journal).
 - **Not built here:** Table 1 (sampling parameters per subdivision and layer: sections, grids, counting frame, CE) and Tables 3–4 (rat and human values from other papers: secondary).
 - **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

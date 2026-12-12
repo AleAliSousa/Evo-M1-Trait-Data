@@ -11,7 +11,7 @@ Wong-Riley, M. T. T., Hevner, R. F., Cutlan, R., Earnest, M., Egan, R., Frost, J
 
 ## Source
 
-PDF in this folder: `Wong-Riley-1993-Cytochrome oxidase in the huma.pdf` (Cambridge University Press scan with OCR text layer, 18 pages = journal pp. 41-58). DOI verified against the page-foot stamp and CrossRef on 2026-11-18 (Visual Neuroscience 10: 41-58, 1993; 7 authors).
+PDF held in the private source repository: `WongRiley_etal_1993/Wong-Riley-1993-Cytochrome oxidase in the huma.pdf` (Cambridge University Press scan with OCR text layer, 18 pages = journal pp. 41-58). DOI verified against the page-foot stamp and CrossRef on 2026-11-18 (Visual Neuroscience 10: 41-58, 1993; 7 authors).
 
 ## What quantitative content the paper has
 

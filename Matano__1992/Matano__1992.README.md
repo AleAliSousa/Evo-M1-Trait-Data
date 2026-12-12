@@ -3,7 +3,7 @@
 Matano, S. (1992). *A Comparative Neuroprimatological Study on the Inferior Olivary Nuclei
 (from the Stephan Collection).* J. Anthropol. Soc. Nippon **100**(1), 69–82.
 DOI [10.1537/ase1911.100.69](https://doi.org/10.1537/ase1911.100.69).
-PDF: `Matano-1992-A Comparative Neurop.pdf` (in this folder, 14 pp.).
+PDF: `Matano-1992-A Comparative Neurop.pdf` (held in the private source repository: `Matano__1992/Matano-1992-A Comparative Neurop.pdf`, 14 pp.).
 
 ## Layout — one item per printed table (project convention)
 

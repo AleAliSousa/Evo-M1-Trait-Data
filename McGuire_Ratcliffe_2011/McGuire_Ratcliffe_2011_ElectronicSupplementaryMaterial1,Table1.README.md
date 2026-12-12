@@ -7,7 +7,7 @@ https://doi.org/10.1098/rsbl.2010.0744
 
 Electronic Supplementary Material 1, Table 1 (ESM pp. 1–2): "Body mass (g) and brain, neocortex,
 hippocampus, cerebellum, and medulla oblongata volume data (mm3) for the 64 species considered in
-our study". Sources in this folder: `rsbl20100744supp1.pdf` (the ESM, downloaded 2026-10-31 from
+our study". Sources held in the private source repository: `McGuire_Ratcliffe_2011/rsbl20100744supp1.pdf` (the ESM, downloaded 2026-10-31 from
 royalsocietypublishing.org — the supplement was behind a reCAPTCHA to automated fetch and was
 retrieved by hand) and `McGuire_Ratcliffe_2011.pdf` (the paper, used for the citation of the
 measurement source).

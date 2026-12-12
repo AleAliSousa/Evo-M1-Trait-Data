@@ -9,7 +9,7 @@ Aschoff, J. (1971). Temperaturregulation [section of: Aschoff, J., Günther, B.,
 
 ## Source
 
-PDF in this folder: `aschoff_1971.pdf` (copied from `References.Data/PDF/2480964197/`; 12 scanned pages, no usable text layer for the figure). Values printed in Abb. 1 and in the text are in the sibling item `Aschoff__1971_Text`. Other tables and figures of the excerpt (Tabelle 2 temperature differences, Tabelle 3 conductivities, figures) carry no organ metabolism and were not built.
+PDF held in the private source repository: `Aschoff__1971/aschoff_1971.pdf` (copied from `References.Data/PDF/2480964197/`; 12 scanned pages, no usable text layer for the figure). Values printed in Abb. 1 and in the text are in the sibling item `Aschoff__1971_Text`. Other tables and figures of the excerpt (Tabelle 2 temperature differences, Tabelle 3 conductivities, figures) carry no organ metabolism and were not built.
 
 ## Pipeline
 

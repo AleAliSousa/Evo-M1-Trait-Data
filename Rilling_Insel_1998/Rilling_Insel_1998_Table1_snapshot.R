@@ -1,8 +1,23 @@
 ## Capture printed Table 1, p. 309 (PDF page 2), before analysis parsing.
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 script <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE))
 folder <- dirname(normalizePath(script))
 snapshot <- file.path(folder, sub("\\.R$", ".csv", basename(script)))
-page <- pdftools::pdf_text(file.path(folder, "rilling_insel_1998.pdf"))[2]
+page <- pdftools::pdf_text(evom1_source_file("Rilling_Insel_1998", "rilling_insel_1998.pdf"))[2]
 # The PDF font encodes some spaces as the currency sign in its text layer.
 lines <- trimws(strsplit(gsub("¤", " ", page, fixed = TRUE), "\n", fixed = TRUE)[[1]])
 caption <- grep("^Table 1\\.", lines)

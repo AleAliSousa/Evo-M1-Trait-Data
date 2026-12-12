@@ -5,6 +5,21 @@ Requires pdfplumber. The snapshot is a published-table view, including the
 inherited order/family headings and the printed units. Never cleans taxonomy,
 subtracts the later 0.59 g correction, or converts a weight estimate to volume.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv
 import io
 from pathlib import Path
@@ -14,7 +29,7 @@ folder = Path(__file__).resolve().parent
 item_name = Path(__file__).stem.replace("_extract_snapshot", "")
 records = []
 order, family = "Rodentia", ""
-with pdfplumber.open(folder / "Mace-1981-Brain size and ecolo.pdf") as doc:
+with pdfplumber.open(evom1_source_file('Mace_etal_1981', 'Mace-1981-Brain size and ecolo.pdf')) as doc:
     for page_number in range(5, 12):
         words = doc.pages[page_number-1].extract_words(x_tolerance=1.5, y_tolerance=2)
         anchors = []

@@ -8,6 +8,21 @@ object membership and stable marker IDs live in reference_tables/*_source_marker
 Existing frozen snapshots are never overwritten. No cross-paper values choose
 coordinates or identities. Ordinary item builds use the R reader, not this tool.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv
 import hashlib
 import math
@@ -17,7 +32,7 @@ import pdfplumber
 
 HERE=Path(__file__).resolve().parent
 ITEM=HERE.name+"_Figure3"
-PDF=HERE/"Heffner-2020-Hearing and sound localization in.pdf"
+PDF=evom1_source_file('Heffner_etal_2020', 'Heffner-2020-Hearing and sound localization in.pdf')
 MAP=HERE/"reference_tables"/(ITEM+"_source_marker_audit.csv")
 SNAP=HERE/(ITEM+"_snapshot.csv")
 X_TICKS=[40,50,60,70,80,90,100,200,300,400,500,600,700,800,900,1000,2000,3000,4000]

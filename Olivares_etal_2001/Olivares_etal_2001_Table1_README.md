@@ -4,7 +4,7 @@
 
 **Item.** `Olivares_etal_2001_Table1` — Table 1 (printed p. 100), "Fiber composition of the callosal splenium in different species."
 
-**Source.** The Karger publisher PDF held in this folder (`Olivares-2001-Species Differences and Similari.pdf`, 8 pp. = the complete article, printed pp. 98–105), supplied by the owner 2026-12-09. The snapshot was transcribed by hand from the rendered page image (300 dpi); no OCR/text layer was used as numerical authority.
+**Source.** The Karger publisher PDF (held in the private source repository: `Olivares_etal_2001/Olivares-2001-Species Differences and Similari.pdf`, 8 pp. = the complete article, printed pp. 98–105), supplied by the owner 2026-12-09. The snapshot was transcribed by hand from the rendered page image (300 dpi); no OCR/text layer was used as numerical authority.
 
 ## What was built
 

@@ -2,7 +2,7 @@
 
 Jacobs, G. H. (2009). Evolution of colour vision in mammals. Philosophical Transactions of the Royal Society B, 364(1531), 2957–2967. https://doi.org/10.1098/rstb.2009.0039
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Jacobs__2009/Jacobs-2009-Evolution of colour.pdf. Locus: PDF p.5 / printed p.2961. Source table snapshot: `Jacobs__2009_Table1_snapshot.csv` and `Jacobs__2009_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 34 snapshot rows; grain: genus exemplar.
+Source: held in the private source repository: Jacobs__2009/Jacobs-2009-Evolution of colour.pdf. Locus: PDF p.5 / printed p.2961. Source table snapshot: `Jacobs__2009_Table1_snapshot.csv` and `Jacobs__2009_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 34 snapshot rows; grain: genus exemplar.
 
 Mammal-wide lead. Preserve genus-level exemplars, immunolabelling uncertainty and per-row references. This is not a species-level list; primary sources can resolve species.
 

@@ -13,6 +13,21 @@ EltonTraits Family (Wilman MamFuncDat, ~all mammals) -> Family->Order map (learn
 
 Run from the repo root:  python3 _keys/build_species_taxonomy.py
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import gzip
 import csv, re, glob, os, json, openpyxl, warnings
 from collections import defaultdict
@@ -87,7 +102,7 @@ for f in glob.glob(p('____EvoM1_TraitTable/*.xlsx')):
     for r in rows[1:]:
         if r[si]: add(str(r[si]), r[oi] if oi is not None else '', r[fi] if fi is not None else '')
 # EltonTraits Family for ~all mammals
-elt = p('Wilman_etal_2014/MamFuncDat.txt')
+elt = str(evom1_source_file('Wilman_etal_2014', 'MamFuncDat.txt'))
 if os.path.exists(elt):
     for r in csv.DictReader(open(elt, encoding='latin1'), delimiter='\t'):
         add(r['Scientific'], '', r.get('MSWFamilyLatin', ''))

@@ -3,6 +3,21 @@
 R xml2 can read this DOCX, but the available R openxlsx writer emitted broken
 drawing references in the XLSX. Python is used only for the frozen snapshot.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 from pathlib import Path
 from zipfile import ZipFile
 from lxml import etree
@@ -14,7 +29,7 @@ import re
 folder = Path(__file__).resolve().parent
 item_name = Path(__file__).stem.removesuffix('_snapshot')
 table_no = int(re.search(r'_TableS([3-6])$', item_name).group(1))
-source_file = folder / '1-s2.0-S0149763422003116-mmc1.docx'
+source_file = evom1_source_file('Soto_etal_2022', '1-s2.0-S0149763422003116-mmc1.docx')
 snapshot = folder / f'{item_name}_snapshot.xlsx'
 if snapshot.exists():
     raise SystemExit('Frozen snapshot exists; inspect before replacing')

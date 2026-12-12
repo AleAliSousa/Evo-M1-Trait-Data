@@ -3,7 +3,7 @@
 West, M. J., & Slomianka, L. (1998). Total number of neurons in the layers of the human entorhinal cortex. *Hippocampus*, 8(1), 69–82. https://doi.org/10.1002/(SICI)1098-1063(1998)8:1<69::AID-HIPO7>3.0.CO;2-2
 Corrigendum: *Hippocampus*, 8(4), 426 (1998). https://doi.org/10.1002/(SICI)1098-1063(1998)8:4<426::AID-HIPO11>3.0.CO;2-2
 
-**Source:** the Wiley PDF of the article in this folder (`West-1998-Total number of neurons in the layer.pdf`, added by the owner on 4 Dec 2026). The one-page corrigendum is not in the folder yet. Its table was transcribed from the Wiley PDF text as served online.
+**Source:** the Wiley PDF of the article (held in the private source repository: `West_Slomianka_1998/West-1998-Total number of neurons in the layer.pdf`, added by the owner on 4 Dec 2026). The one-page corrigendum is not in the folder yet. Its table was transcribed from the Wiley PDF text as served online.
 
 ## Items (built 2026-12-04; primary-data candidate H07)
 | Item | Source | Rows | Content |

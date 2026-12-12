@@ -26,6 +26,21 @@
 ##   - ligatures (fi, fl, ffi) expanded.
 
 ## 0. PATHS --------------------------------------------------------------------
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -40,7 +55,7 @@ folder <- dirname(.sp); setwd(folder)
 source(file.path(dirname(folder), "_helpers", "repair_empty_drawing_rels.R"))
 paper  <- "Karlsen_etal_2014"
 item_name <- sub("_snapshot$", "", tools::file_path_sans_ext(basename(.sp)))  # = item name (this script is <Item>_snapshot.R)
-pdf_file <- "Karlsen-2014-A stereological study of the medi.pdf"
+pdf_file <- evom1_source_file("Karlsen_etal_2014", "Karlsen-2014-A stereological study of the medi.pdf")
 if (!file.exists(pdf_file)) stop("Source PDF not found: ", pdf_file, call. = FALSE)
 for (p in c("pdftools", "openxlsx", "readxl"))
   if (!requireNamespace(p, quietly = TRUE)) stop("Install ", p, call. = FALSE)

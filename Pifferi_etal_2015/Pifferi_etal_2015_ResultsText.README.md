@@ -19,7 +19,7 @@ courses) and Fig. 4 (CMRglu box plots).
 
 ## Source
 
-`Pifferi-2015-Long-chain n-3 PUFAs from fish oi.pdf` in this folder, COPIED (not moved) from
+`Pifferi-2015-Long-chain n-3 PUFAs from fish oi.pdf`, held in the private source repository: `Pifferi_etal_2015/Pifferi-2015-Long-chain n-3 PUFAs from fish oi.pdf`, COPIED (not moved) from
 `_other_sources_metab_correlates_candidates/`. Born-digital typeset PDF with a clean text layer.
 **There is no table**: the values are printed only in two sentences of the Results, so the snapshot is
 **constructed** (snapshot HOWTO, *When there is no table*).

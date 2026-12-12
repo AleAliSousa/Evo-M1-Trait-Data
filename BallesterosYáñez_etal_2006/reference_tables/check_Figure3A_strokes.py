@@ -1,4 +1,19 @@
 """Re-read the native Figure 3A strokes. Run with Python 3, Pillow and NumPy."""
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv
 import hashlib
 from pathlib import Path
@@ -7,7 +22,7 @@ import numpy as np
 from PIL import Image
 
 folder = Path(__file__).resolve().parent
-source = folder / "BallesterosYanez_2006_Figure3_publisher_source.jpg"
+source = evom1_source_file('BallesterosYáñez_etal_2006', 'reference_tables/BallesterosYanez_2006_Figure3_publisher_source.jpg')
 if hashlib.sha256(source.read_bytes()).hexdigest() != "ab8d0317986aa48d56cc07ae086bb2e86a1df2ae7a2f953bfe8ecf5596ee8846":
     raise ValueError("Source image differs from the reviewed 969 × 1683 publisher JPEG")
 g = np.asarray(Image.open(source).convert("L"))

@@ -14,7 +14,7 @@ body mass^0.64), slope from the 493-species data of González-Lagos et al.
 
 ## Source → Snapshot → Data readable → Online database
 
-- **Source:** the publisher PDF of the paper, held in this folder
+- **Source:** the publisher PDF of the paper, held in the private source repository: `CastilloMorales_etal_2016/Castillo-Morales-2016-Neocortex_expansion.pdf`
   (`Castillo-Morales-2016-Neocortex_expansion.pdf`); Table 1 is a printed
   table on p. 3. The paper's figshare supplementary file
   (`rsob160132_si_001.csv`, gene-family results only) carries no trait

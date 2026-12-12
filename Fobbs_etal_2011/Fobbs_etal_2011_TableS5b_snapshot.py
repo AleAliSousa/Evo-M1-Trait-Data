@@ -3,6 +3,21 @@
 Usage: python3 Fobbs_etal_2011_TableS5b_snapshot.py
 Requires LibreOffice and python-docx. The source .doc remains authoritative.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 # WHY PYTHON (house rule: R first; Python only for a snapshot that R cannot make):
 #   the source is a legacy Word 97-2003 .doc. Reading it needs a .doc -> .docx conversion by LibreOffice
 #   (`soffice --headless --convert-to docx`), which could not be run or verified in the agent sandbox
@@ -44,7 +59,7 @@ def clean(x):
 def main(stem):
     if stem not in CFG: raise SystemExit('Unknown item: '+stem)
     src_name, header_row, ncol, sheet=CFG[stem]
-    folder=Path(__file__).resolve().parent; src=folder/src_name
+    folder=Path(__file__).resolve().parent; src=evom1_source_file('Fobbs_etal_2011', src_name)
     if not src.exists(): raise SystemExit('Missing source: '+str(src))
     with tempfile.TemporaryDirectory() as td:
         subprocess.run([SOFFICE,'--headless','--convert-to','docx','--outdir',td,str(src)],check=True,stdout=subprocess.DEVNULL)

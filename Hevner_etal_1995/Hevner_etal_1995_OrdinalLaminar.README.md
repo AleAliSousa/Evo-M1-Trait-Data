@@ -11,7 +11,7 @@ Hevner, R. F., Liu, S., & Wong-Riley, M. T. T. (1995). A metabolic map of cytoch
 
 ## Source
 
-PDF in this folder: `Hevner-1995-A metabolic map of cytochrome oxid.pdf` (Elsevier scan with OCR layer, 30 pages = journal pp. 313–342). DOI as registered. Quantified content is in the sibling items `_Figure31` (regional OD / biochemistry), `_Figure32` (perikaryal OD) and `_Text`.
+PDF held in the private source repository: `Hevner_etal_1995/Hevner-1995-A metabolic map of cytochrome oxid.pdf` (Elsevier scan with OCR layer, 30 pages = journal pp. 313–342). DOI as registered. Quantified content is in the sibling items `_Figure31` (regional OD / biochemistry), `_Figure32` (perikaryal OD) and `_Text`.
 
 ## What this item is — and is not
 

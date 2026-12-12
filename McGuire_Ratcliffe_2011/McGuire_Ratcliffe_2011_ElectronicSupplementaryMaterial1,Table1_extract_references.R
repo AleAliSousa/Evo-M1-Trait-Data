@@ -16,6 +16,21 @@
 ## have applied.
 
 ## 0. PATHS --------------------------------------------------------
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   for (fr in rev(sys.frames())) {
     f <- get0("ofile", envir = fr, inherits = FALSE)
@@ -29,7 +44,7 @@
 folder    <- dirname(.sp)
 item_name <- sub("_extract_references$", "", tools::file_path_sans_ext(basename(.sp)))
 setwd(folder)
-source_pdf   <- file.path(folder, "rsbl20100744supp1.pdf")
+source_pdf   <- evom1_source_file("McGuire_Ratcliffe_2011", "rsbl20100744supp1.pdf")
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 refs_dir     <- file.path(folder, "reference_tables")
 refs_csv     <- file.path(refs_dir, paste0(item_name, "_references.csv"))
@@ -128,7 +143,7 @@ refs <- data.frame(
 ## al., 1996") and listed as reference 17 of the Biology Letters paper; the item's
 ## measurement_source column carries that key on every row. Read the entry from the
 ## paper PDF rather than retyping it: it sits in the right-hand column of the last page.
-paper_pdf <- file.path(folder, "McGuire_Ratcliffe_2011.pdf")
+paper_pdf <- evom1_source_file("McGuire_Ratcliffe_2011", "McGuire_Ratcliffe_2011.pdf")
 stopifnot(file.exists(paper_pdf))
 pp <- pdf_data(paper_pdf)[[4]]
 pp <- pp[order(pp$y, pp$x), ]

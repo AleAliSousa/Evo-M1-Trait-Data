@@ -1,4 +1,19 @@
 ## Capture the published Supplementary Table 1 only; no analysis output here.
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep('^--file=',commandArgs(FALSE),value=TRUE)
   if(length(a))return(normalizePath(sub('^--file=','',a[1])))
@@ -7,7 +22,7 @@
 })
 folder <- dirname(.sp)
 item_name <- sub('_snapshot$','',tools::file_path_sans_ext(basename(.sp)))
-pdf <- file.path(folder,'Feix-2015-Estimating-thumb-index-precision-grip.pdf')
+pdf <- evom1_source_file("Feix_etal_2015", "Feix-2015-Estimating-thumb-index-precision-grip.pdf")
 tmp <- tempfile(fileext='.txt');on.exit(unlink(tmp),add=TRUE)
 status <- system2('pdftotext',c('-f','17','-l','17','-layout',shQuote(pdf),shQuote(tmp)))
 stopifnot(status==0L)

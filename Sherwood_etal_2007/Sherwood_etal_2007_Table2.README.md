@@ -13,7 +13,7 @@ Rscript Sherwood_etal_2007_Table2_snapshot.R
 Rscript Sherwood_etal_2007_Table2.R
 ```
 
-The snapshot script captures the table programmatically from the frozen PMC author-manuscript HTML in this folder and refuses to overwrite a differing frozen snapshot. It was run once for this build. On subsequent runs, run only `Rscript Sherwood_etal_2007_Table2.R`. As a documented exception to the one-snapshot rule, the build also reads the sibling `Sherwood_etal_2007_Table1_snapshot.csv`: this table is the group summary of Table 1, and the build recomputes every mean and SD from Table 1's values before writing. The printed table's first column (variable names) carries no heading in the PMC rendering; the snapshot names it "Variable". The R script writes `Sherwood_etal_2007_Table2.csv` and the DOI-coded public TSV. The item definitions are in `reference_tables/`.
+The snapshot script captures the table programmatically from the frozen PMC author-manuscript HTML held in the private source repository: `Sherwood_etal_2007/fulltext.html` and refuses to overwrite a differing frozen snapshot. It was run once for this build. On subsequent runs, run only `Rscript Sherwood_etal_2007_Table2.R`. As a documented exception to the one-snapshot rule, the build also reads the sibling `Sherwood_etal_2007_Table1_snapshot.csv`: this table is the group summary of Table 1, and the build recomputes every mean and SD from Table 1's values before writing. The printed table's first column (variable names) carries no heading in the PMC rendering; the snapshot names it "Variable". The R script writes `Sherwood_etal_2007_Table2.csv` and the DOI-coded public TSV. The item definitions are in `reference_tables/`.
 
 ## Interpretation and checks
 

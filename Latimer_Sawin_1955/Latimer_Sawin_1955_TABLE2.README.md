@@ -18,7 +18,7 @@ and in 50 female rabbits* (p. 518, PDF page 6).
 
 ## Source
 
-PDF in this folder: `Latimer-1955-The weight of the brain, of its p.pdf` (27 pages, pp. 513–539), a 1955 journal scan
+PDF held in the private source repository: `Latimer_Sawin_1955/Latimer-1955-The weight of the brain, of its p.pdf` (27 pages, pp. 513–539), a 1955 journal scan
 (Acrobat Paper Capture OCR over 300-ppi bitonal page images). Every value was read from the page image of PDF page 6.
 The OCR traps on page 5 are in `Latimer_Sawin_1955_TABLE1.README.md`. Since 2026-11-07 the paper-level note on how TABLES 4,
 5 and 7 feed the MacLarnon (1996) and Mink et al. (1981) rabbit rows is in `Latimer_Sawin_1955_TABLE4.README.md` (TABLES 4–7

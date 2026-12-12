@@ -10,7 +10,7 @@ Kamiya, T., & Pirlot, P. (1980). Brain organization in *Platanista gangetica*. *
 
 Locus: **TABLE 1, "Volumes and progression in the brain of P. gangetica"**, printed p. 107 (PDF page 4 of the folder PDF).
 
-The folder PDF is named `kamiya_pirlot_1980_114NeverExisted.pdf` to record that printed p. 114 never existed. The owner reports that the British Library checked this. The scan moves directly from printed p. 113 to p. 115 (PDF pages 10–11), so p. 114 is a publication-pagination gap, not a missing scan page. The PDF contains the correct 1980 article. It holds:
+The PDF (held in the private source repository: `Kamiya_Pirlot_1980/kamiya_pirlot_1980_114NeverExisted.pdf`) is named `kamiya_pirlot_1980_114NeverExisted.pdf` to record that printed p. 114 never existed. The owner reports that the British Library checked this. The scan moves directly from printed p. 113 to p. 115 (PDF pages 10–11), so p. 114 is a publication-pagination gap, not a missing scan page. The PDF contains the correct 1980 article. It holds:
 - a British Library document-supply cover sheet (PDF page 1);
 - the full article as **image-only scans with no usable text layer** (PDF pages 2–13; printed pp. 105–116, including Tables 1–3 and the Abbreviations);
 - section and plate figures (later pages), where OCR picked up only scattered diagram labels.

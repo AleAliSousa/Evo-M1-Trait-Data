@@ -8,7 +8,7 @@
 
 ## Source
 
-The same journal PDF as the TABLE1 item (kept in this folder). Statements: fiber-class shares and sex-group means, Results, journal p. 785; *Inia* fixation change, Materials and Methods, journal p. 782; immature ages, Results, journal p. 785.
+The same journal PDF as the TABLE1 item (held in the private source repository: `Keogh_Ridgway_2008/Keogh-2008-Neuronal fiber composition of the c.pdf`). Statements: fiber-class shares and sex-group means, Results, journal p. 785; *Inia* fixation change, Materials and Methods, journal p. 782; immature ages, Results, journal p. 785.
 
 ## Snapshot
 

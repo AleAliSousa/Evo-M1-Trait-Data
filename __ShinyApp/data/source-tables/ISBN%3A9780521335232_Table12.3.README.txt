@@ -4,7 +4,7 @@ Gautier, J. P. (1988). Interspecific affinities among guenons as deduced from vo
 
 ## Source and snapshot
 Table 12.3. Ancestral states of the different characters
-Source: Gautier-1988-Interspecific affinities among gu.pdf. Printed page 215 (PDF pages 24 and 26 are duplicate scans).
+Source: held in the private source repository: Gautier__1988/Gautier-1988-Interspecific affinities among gu.pdf. Printed page 215 (PDF pages 24 and 26 are duplicate scans).
 Snapshot transcribed by Codex on 2026-10-23 from the scanned table and checked against rendered PDF pages. Original labels, ordering, meaningful blanks, uncertainty marks and notes are retained. Human visual sign-off remains pending.
 
 Layout audit restored the printed three-tier `Ancestral state of characters` / `hypothesis 1, 2` /

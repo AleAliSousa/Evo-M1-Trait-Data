@@ -2,7 +2,7 @@
 
 **Citation.** Olivares, R., Montiel, J., & Aboitiz, F. (2001). Species differences and similarities in the fine structure of the mammalian corpus callosum. *Brain, Behavior and Evolution*, 57(2), 98–105. https://doi.org/10.1159/000047229
 
-**Article PDF.** `Olivares-2001-Species Differences and Similari.pdf` in this folder — the Karger publisher PDF, 8 pp. = the complete article (printed pp. 98–105), supplied by the owner 2026-12-09. Identity verified from the title page image against the candidates sheet (candidate O01).
+**Article PDF.** `Olivares-2001-Species Differences and Similari.pdf`, held in the private source repository: `Olivares_etal_2001/Olivares-2001-Species Differences and Similari.pdf` — the Karger publisher PDF, 8 pp. = the complete article (printed pp. 98–105), supplied by the owner 2026-12-09. Identity verified from the title page image against the candidates sheet (candidate O01).
 
 ## Items in this folder
 

@@ -1,4 +1,19 @@
 """Measure the overlapping Figure 7 discs from native JPEGs. See item README."""
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import argparse
 import csv
 import hashlib
@@ -20,8 +35,8 @@ BEFORE = ROOT / "____TODO/reference_captures/koay_overlap_2026-12-02/before" / P
 # Isolated filled circles spanning the native page. Exclude the target cluster,
 # touching marks, open symbols and points crossed by the regression lines.
 CONTROLS = set("1 2 3 4 7 9 15 21 22 25 26 27 28 33 35 36 37 38 39 40 41 42 43 49 55".split())
-SOURCES = [(PAPER / "koay_etal_1998.pdf", 11),
-           (PAPER / "reference_sources/wayback/Hearing_in_Egyptian_fruit_bat_1998.pdf", 10)]
+SOURCES = [(evom1_source_file('Koay_etal_1998_a', 'koay_etal_1998.pdf'), 11),
+           (evom1_source_file('Koay_etal_1998_a', 'reference_sources/wayback/Hearing_in_Egyptian_fruit_bat_1998.pdf'), 10)]
 
 
 def read_csv(path):

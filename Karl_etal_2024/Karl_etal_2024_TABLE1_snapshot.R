@@ -2,6 +2,21 @@
 ## 0. PATHS (NO setwd) -------------------------------------------------------
 
 ## ---- paths: self-contained (Rscript or RStudio; full repo or lone folder) ----
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)             # Rscript file.R
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -27,7 +42,7 @@ table_name    <- sub("_snapshot$", "", item_name)   # Karl_etal_2024_TABLE1
 # output (this script writes ONLY <item>_snapshot.csv)
 snapshot_csv  <- file.path(paper_dir, paste0(table_name, "_snapshot.csv"))
 # --- YOU SET THIS MANUALLY ---
-pdf_file <- file.path(paper_dir, "Karl-2024-Invariance of Mitochondria and Synap.pdf")
+pdf_file <- evom1_source_file("Karl_etal_2024", "Karl-2024-Invariance of Mitochondria and Synap.pdf")
 ## 1. SOURCE -----------------------------------------------------------------
 library(rJava)
 library(tabulapdf)

@@ -8,7 +8,7 @@
 
 ## Source
 
-Journal PDF (publisher's version; the file Michael added to the repo folder as `Maseko-2012-Elephants Have Relat.pdf`, kept in this folder under the same name). Table 2 is on journal p. 664 (PDF page 4).
+Journal PDF (publisher's version; the file Michael added to the repo folder as `Maseko-2012-Elephants Have Relat.pdf`, kept under the same name (held in the private source repository: `Maseko_etal_2012/Maseko-2012-Elephants Have Relat.pdf`)). Table 2 is on journal p. 664 (PDF page 4).
 
 ## Snapshot
 

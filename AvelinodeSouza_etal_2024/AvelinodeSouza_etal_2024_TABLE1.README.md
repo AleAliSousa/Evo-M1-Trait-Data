@@ -10,7 +10,7 @@
 
 ## Source
 
-Journal PDF (publisher's version; the file the owner added to the repo as `Avelino-de-Souz-2024-Anatomical and volumetric.pdf`, kept in this folder under the same name). Table 1 is on journal p. 1895 (PDF page 7). MRI: 7T ultra-high-field scanner, ex-situ fixed brain; structures delineated manually in OsiriX MD; cortical surfaces by the geometric approximation of Ribeiro et al. (2013).
+Journal PDF (publisher's version; the file the owner added to the repo as `Avelino-de-Souz-2024-Anatomical and volumetric.pdf`, kept under the same name (held in the private source repository: `AvelinodeSouza_etal_2024/Avelino-de-Souz-2024-Anatomical and volumetric.pdf`)). Table 1 is on journal p. 1895 (PDF page 7). MRI: 7T ultra-high-field scanner, ex-situ fixed brain; structures delineated manually in OsiriX MD; cortical surfaces by the geometric approximation of Ribeiro et al. (2013).
 
 ## Snapshot
 

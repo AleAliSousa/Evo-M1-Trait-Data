@@ -130,7 +130,7 @@ Nothing writes these files any more. Copilot cannot delete files.
 ## 4. Kooijmans 2020 follow-ups
 - **Visual checks:** human visual check of the six snapshots against the PDF, using `reference_tables/*_digitization_review.png` (registry AM is "Pending").
 - **Figure tooling:** add the five figure items to `____TODO/figure_snapshot_audit_ledger.csv` and `_keys/figure_matrix_layout.json`, then run `python3 ____TODO/verify_figure_matrix_format.py`.
-- **Page numbers:** the text item can now get page numbers from the PDF (`Kooijmans-2020-A Quantitative Comparison of In.pdf`, in the folder).
+- **Page numbers:** the text item can now get page numbers from the PDF (`Kooijmans-2020-A Quantitative Comparison of In.pdf`, held in the private source repository: `Kooijmans_etal_2020/Kooijmans-2020-A Quantitative Comparison of In.pdf`).
 - **Species key:** adopt the 8 rows in `reference_tables/Kooijmans_etal_2020_species_key_proposed.csv` if wanted.
 - **Cell-count method row:** these are 2-D counts on 4 sections per animal, not stereology. If they are served with histology cell counts, they need a row in `_keys/cell_count_methods/source_methods.csv`.
 

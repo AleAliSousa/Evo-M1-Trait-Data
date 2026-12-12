@@ -12,6 +12,21 @@
 ## Outputs of 2026-12-05 were written by a Python mirror of this script (R run 2026-12-05: outputs byte-identical). The mirror read the
 ## page-4 text layer with pdfplumber (pdfminer) instead of pdftools (poppler).
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -36,7 +51,7 @@ stopifnot(dim(snap) == c(11L, 10L), snap[1, 2] == "Young", snap[1, 6] == "Adult"
 d <- snap[3:8, ]
 
 ## ---- 2. PDF text layer, page 4 (Table 2, printed p. 119) ----
-pdf_file <- file.path(folder, "Gatome-2010-Hippocampal Neurogenesis and Corti.pdf")
+pdf_file <- evom1_source_file("Gatome_etal_2010_c", "Gatome-2010-Hippocampal Neurogenesis and Corti.pdf", must_exist = FALSE)
 tl <- NULL; why <- ""
 if (!requireNamespace("pdftools", quietly = TRUE)) {
   why <- "pdftools not installed: text layer not read"

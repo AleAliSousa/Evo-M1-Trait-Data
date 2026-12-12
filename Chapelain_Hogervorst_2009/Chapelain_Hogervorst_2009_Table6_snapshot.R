@@ -1,11 +1,26 @@
 ## Extract one printed individual table, preserving its rows and total line.
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 a <- grep("^--file=",commandArgs(FALSE),value=TRUE)
 if (!length(a)) stop("Run with Rscript <script>.R",call.=FALSE)
 sp <- normalizePath(sub("^--file=","",a[1]))
 folder <- dirname(sp); item <- sub("_snapshot\\.R$","",basename(sp))
 number <- sub("^.*_Table","",item)
 stopifnot(number %in% c("4","5","6"))
-pdf <- file.path(folder,"Chapelain_Hogervorst_2009.pdf")
+pdf <- evom1_source_file("Chapelain_Hogervorst_2009", "Chapelain_Hogervorst_2009.pdf")
 txt <- tempfile(fileext=".txt")
 status <- system2("pdftotext",c("-layout",shQuote(pdf),shQuote(txt)))
 stopifnot(status==0L)

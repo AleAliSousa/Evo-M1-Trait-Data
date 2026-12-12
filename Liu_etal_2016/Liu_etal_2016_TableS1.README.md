@@ -16,7 +16,7 @@ Institute of Rehabilitation and Medical Robotics, Huazhong University of Science
 Wuhan — a biomechanics/robotics group. Worth noting because the fabricated byline named a French
 primatology team, which made the wrong attribution look plausible.
 
-**Frozen source in this folder:** `rspb20161923_si_001.pdf` (25 pp. Electronic Supplementary
+**Frozen source:** held in the private source repository: `Liu_etal_2016/rspb20161923_si_001.pdf` (25 pp. Electronic Supplementary
 Information). The SI is a **PDF of the tables, not a data file** → **printed source, so a snapshot is
 required** (invariant 1).
 

@@ -23,6 +23,21 @@
 # Run:  Rscript deSousa__2008_Table5.1_snapshot.R
 # Output: deSousa__2008_Table5.1_snapshot.xlsx   (sheet "Table5.1")
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -37,7 +52,7 @@ paper_dir <- dirname(.sp)
 
 suppressPackageStartupMessages({ library(pdftools); library(openxlsx) })
 
-pdf_file   <- file.path(paper_dir, "desousa_2008.pdf")
+pdf_file   <- evom1_source_file("deSousa__2008", "desousa_2008.pdf")
 pdf_page   <- 209L      # printed p. 190
 item_name <- sub("_snapshot$", "", tools::file_path_sans_ext(basename(.sp)))
 out_file   <- paste0(item_name, "_snapshot.xlsx")

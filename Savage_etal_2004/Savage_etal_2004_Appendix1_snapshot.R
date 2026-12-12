@@ -8,6 +8,21 @@
 # wrapped onto a second line) are appended to the row above with a single space.
 # Guard: refuses to overwrite an existing snapshot whose content differs.
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -21,7 +36,7 @@
 })
 item_dir  <- dirname(.sp)
 item_name <- sub("_snapshot\\.R$", "", basename(.sp))     # "Savage_etal_2004_Appendix1"
-pdf_file  <- file.path(item_dir, "Savage-2004-The predominance of quarter-power.pdf")
+pdf_file  <- evom1_source_file("Savage_etal_2004", "Savage-2004-The predominance of quarter-power.pdf")
 snap_file <- file.path(item_dir, paste0(item_name, "_snapshot.csv"))
 
 ## Read word boxes (pdf_data), not the line text: the rotated running footer

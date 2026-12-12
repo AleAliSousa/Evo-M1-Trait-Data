@@ -11,7 +11,7 @@ Heiss, W.-D., Pawlik, G., Herholz, K., Wagner, R., & Wienhard, K. (1985). Region
 
 ## Source
 
-PDF in this folder: `heiss_etal_1985.pdf`, COPIED (bytes identical) from the EndNote library (References.Data/PDF/3615254120/).
+PDF held in the private source repository: `Heiss_etal_1985/heiss_etal_1985.pdf`, COPIED (bytes identical) from the EndNote library (References.Data/PDF/3615254120/).
 
 ## Pipeline
 

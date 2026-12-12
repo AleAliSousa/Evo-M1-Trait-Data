@@ -2,7 +2,7 @@
 
 ## Source
 
-PDF: `frahm_stephan_1982.pdf` (in this folder). Paper: Frahm, H. D., & Stephan, H. (1982), *Comparison of brain structure volumes in Insectivora and Primates. I. Neocortex*, J. Hirnforsch. 23(4), 375-389. PMID 7161477.
+PDF: `frahm_stephan_1982.pdf` (held in the private source repository: `Frahm_etal_1982/frahm_stephan_1982.pdf`). Paper: Frahm, H. D., & Stephan, H. (1982), *Comparison of brain structure volumes in Insectivora and Primates. I. Neocortex*, J. Hirnforsch. 23(4), 375-389. PMID 7161477.
 
 This folder captures **Table 2** — the neocortex **volumes** (total, white matter, grey matter, lamina 1, laminae 2-6) — which is the table that matches `Frahm_1982.csv`. (Table 1 of the paper holds the *relative* measures and the total-neocortex size index; not snapshotted here, by design — see below.)
 

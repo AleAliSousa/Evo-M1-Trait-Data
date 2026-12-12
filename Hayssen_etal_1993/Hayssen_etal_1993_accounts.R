@@ -43,6 +43,21 @@
 ## printed; nothing dropped (parse_status = verbatim_only keeps the line).
 ## =============================================================================
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 options(scipen = 999, stringsAsFactors = FALSE, width = 200)
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value=TRUE)
@@ -135,7 +150,7 @@ source(resolver)
 slice_pdf <- function(section) {
   r <- slice_map[slice_map$section == section, ]
   if(nrow(r) != 1) stop("Slice map must have exactly one row for section ", section, call.=FALSE)
-  f <- file.path(pdf_dir, r$file); if(!file.exists(f)) stop("Missing slice: ", f, call.=FALSE)
+  f <- evom1_source_file("Hayssen_etal_1993", "pdf_by_order", r$file); if(!file.exists(f)) stop("Missing slice: ", f, call.=FALSE)
   sha <- as.character(openssl::sha256(file(f)))
   if(tolower(sha) != tolower(r$sha256)) stop("SHA-256 mismatch for ", basename(f), call.=FALSE)
   cat("slice", basename(f), "SHA-256 verified\n")

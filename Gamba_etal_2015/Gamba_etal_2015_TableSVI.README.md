@@ -2,7 +2,7 @@
 
 Gamba, M., Friard, O., Riondato, I., Righini, R., Colombo, C., Miaretsoa, L., ... & Giacoma, C. (2015). Comparative analysis of the vocal repertoire of Eulemur: a dynamic time warping approach. International Journal of Primatology, 36(5), 894-910. https://doi.org/10.1007/s10764-015-9861-1
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Gamba_etal_2015/source_files/10764_2015_9861_MOESM3_ESM.pdf. Locus: MOESM3 PDF p.8; Appendix S5. Source table snapshot: `Gamba_etal_2015_TableSVI_snapshot.csv` and `Gamba_etal_2015_TableSVI_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 15 snapshot rows; grain: cluster × a priori call type, with flagged margin totals.
+Source: held in the private source repository: Gamba_etal_2015/source_files/10764_2015_9861_MOESM3_ESM.pdf. Locus: MOESM3 PDF p.8; Appendix S5. Source table snapshot: `Gamba_etal_2015_TableSVI_snapshot.csv` and `Gamba_etal_2015_TableSVI_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 15 snapshot rows; grain: cluster × a priori call type, with flagged margin totals.
 
 Detailed counts underlying Table I; related views of the same recordings, not independent samples.
 

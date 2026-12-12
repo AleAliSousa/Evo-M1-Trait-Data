@@ -6,12 +6,27 @@ reviewer can find the number on the page and read it in the paper's own words. P
 printed wording (and the paper's "70 feral cats", not a cleaned "70") is what lets a human catch a
 transcription slip.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv, re
 from pathlib import Path
 import fitz
 
 P = Path(__file__).resolve().parent
-PDF = P / "Devillard-2003-Dispersal pattern of domestic c.pdf"
+PDF = evom1_source_file('Devillard_etal_2003', 'Devillard-2003-Dispersal pattern of domestic c.pdf')
 
 doc = fitz.open(PDF)
 text = " ".join(" ".join(pg.get_text().split()) for pg in doc)

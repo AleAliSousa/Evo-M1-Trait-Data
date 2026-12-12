@@ -519,7 +519,7 @@ registration row, and the exact merge-wiring edits) and a `reference_tables/*_de
 - **Contributes:** modelled manipulative potential for **13 anthropoid species** — SI Table S1 gives
   per-**specimen** rows (museum accession numbers) with thumb and forefinger segment proportions plus
   two derived measures: **`WS`** (workspace) and **`GMI`** (global manipulation index, the headline
-  measure). Column headers confirmed from the SI PDF, held in the folder
+  measure). Column headers confirmed from the SI PDF (held in the private source repository: `Liu_etal_2016/rspb20161923_si_001.pdf`)
   (`rspb20161923_si_001.pdf`).
 - **Specimen count = 137**, per the paper's own Methods (13 species). An earlier sweep of the
   extracted Table S1 found ~133 rows and flagged it as a possible undercount — that was the
@@ -957,7 +957,7 @@ surrounding rows.
   unattended PMC fetch was served a non-article page, so the `section#T1`/`#T2` selectors silently
   failed and produced an empty species column; fixed 2026-09-18 (fetch now goes through
   `curl::curl_fetch_memory` with a status check and retry, and the good fetch is frozen as
-  `Nimchinsky_etal_1999_PMC21853.html`, now in the folder). Verified both output CSVs: `Table1.csv`
+  `Nimchinsky_etal_1999_PMC21853.html`, held in the private source repository: `Nimchinsky_etal_1999/Nimchinsky_etal_1999_PMC21853.html`). Verified both output CSVs: `Table1.csv`
   has 28 populated species rows, `Table2.csv` has 5, matching the frozen snapshot's bolded taxa.
   Also caught and trimmed a genuine trailing space baked into this citation's DOI in column A, which
   had been propagating into the `Item encoded`/TSV filename columns. Both rows corrected to

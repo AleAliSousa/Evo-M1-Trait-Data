@@ -13,7 +13,7 @@ Rscript Phillips_Sherwood_2005_Table1_snapshot.R
 Rscript Phillips_Sherwood_2005_Table1.R
 ```
 
-The snapshot script captures the table programmatically from the frozen publisher PDF in this folder (snapshot HOWTO method 3: poppler `pdftotext -bbox` word geometry clustered into the printed rows and columns; no value typed by hand) and refuses to overwrite a differing frozen snapshot. It was run once for this build. On subsequent runs, run only `Rscript Phillips_Sherwood_2005_Table1.R`. The R script reads only its item snapshot and writes `Phillips_Sherwood_2005_Table1.csv` and the DOI-coded public TSV. The item definitions are in `reference_tables/`.
+The snapshot script captures the table programmatically from the frozen publisher PDF held in the private source repository: `Phillips_Sherwood_2005/Phillips-2005-Primary-motor-cortex-asymmetry-i.pdf` (snapshot HOWTO method 3: poppler `pdftotext -bbox` word geometry clustered into the printed rows and columns; no value typed by hand) and refuses to overwrite a differing frozen snapshot. It was run once for this build. On subsequent runs, run only `Rscript Phillips_Sherwood_2005_Table1.R`. The R script reads only its item snapshot and writes `Phillips_Sherwood_2005_Table1.csv` and the DOI-coded public TSV. The item definitions are in `reference_tables/`.
 
 ## Interpretation and checks
 

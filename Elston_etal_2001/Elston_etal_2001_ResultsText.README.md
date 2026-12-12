@@ -15,7 +15,7 @@ comparative study in human and monkey. *The Journal of Neuroscience*, 21:RC163 (
 
 ## Source
 
-PDF in this folder: `Elston-2001-The pyramidal cell i.pdf` (the same PDF as `Elston_etal_2001_Table1`).
+PDF held in the private source repository: `Elston_etal_2001/Elston-2001-The pyramidal cell i.pdf` (the same PDF as `Elston_etal_2001_Table1`).
 Table 1 of the paper prints branching, field area and spine density, not these totals, so they are a
 separate item.
 

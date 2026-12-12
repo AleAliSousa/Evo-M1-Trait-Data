@@ -12,7 +12,7 @@ reconstructions of neocortical pyramidal neurons from the Jacobs laboratory arch
 
 ## Source and frozen input
 - `429_2026_3243_MOESM1_ESM.pdf` (Electronic Supplementary Material 1), PDF page 2: born-digital PDF (exported from Word)
-  with a clean text layer. The supplementary pages carry no printed page numbers. The owner placed the article PDF (`Jang-2026-Dendritic caliber scales with brain.pdf`) and the two supplementary files (`429_2026_3243_MOESM1_ESM.pdf`, `429_2026_3243_MOESM2_ESM.xlsx`) in this folder on 3 Dec 2026; the journal lists them under Supplementary Information on the article page (DOI link above).
+  with a clean text layer. The supplementary pages carry no printed page numbers. The owner placed the article PDF (`Jang-2026-Dendritic caliber scales with brain.pdf`) and the two supplementary files (`429_2026_3243_MOESM1_ESM.pdf`, `429_2026_3243_MOESM2_ESM.xlsx`) in this paper's folder on 3 Dec 2026 (now held in the private source repository: `Jang__2026/`); the journal lists them under Supplementary Information on the article page (DOI link above).
 - Snapshot `Jang__2026_SupplementaryTableS1_snapshot.csv`, written by `Jang__2026_SupplementaryTableS1_snapshot.R`: the
   caption, the header (wrapped headings joined), the 26 printed rows (25 species + "All species") and the Note, with every
   value as printed ("1.19 ± 0.20", "1,733", "-").

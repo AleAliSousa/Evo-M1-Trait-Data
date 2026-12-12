@@ -8,7 +8,7 @@
 
 ## Source
 
-The same journal PDF as the TABLE1 item (kept in this folder). Statements: body length, Materials and methods/Specimen, journal p. 1891; body mass, fresh brain mass and EQ, Results/Whole brain, journal p. 1893; telencephalon volumes, cortical thickness and GI, Results/Telencephalon, journal p. 1895; the brainstem conflict passage, Results/Brainstem, journal p. 1901. Methods for the EQ (Manger 2006 mammalian regression), GI (Zilles et al. 1989) and cortical thickness (Mota & Herculano-Houzel 2015) are on journal pp. 1892–1893.
+The same journal PDF as the TABLE1 item (held in the private source repository: `AvelinodeSouza_etal_2024/Avelino-de-Souz-2024-Anatomical and volumetric.pdf`). Statements: body length, Materials and methods/Specimen, journal p. 1891; body mass, fresh brain mass and EQ, Results/Whole brain, journal p. 1893; telencephalon volumes, cortical thickness and GI, Results/Telencephalon, journal p. 1895; the brainstem conflict passage, Results/Brainstem, journal p. 1901. Methods for the EQ (Manger 2006 mammalian regression), GI (Zilles et al. 1989) and cortical thickness (Mota & Herculano-Houzel 2015) are on journal pp. 1892–1893.
 
 ## Snapshot
 

@@ -14,7 +14,7 @@ average the translation with its own source.
 
 ## What the data are
 60 rows: Brodmann areas 4, 6, 7, 17, 28, 29 x 10 species. 'Man' prints ranges for some areas (footnote 2); one range also for flying fox area 29, rabbit area 29 and kangaroo area 4. `-` = not given (kangaroo area 6). The `Guenon` column is Table 3's name for the monkey; Table 6 splits it into macaque and marmoset.
-Printed p. 62 of the 2006 Springer edition (the PDF in this folder, `Garey__2006_Brodmann_Localisation_in_the_Cerebral_Cortex.pdf`).
+Printed p. 62 of the 2006 Springer edition (the PDF held in the private source repository: `Garey__2006/Garey__2006_Brodmann_Localisation_in_the_Cerebral_Cortex.pdf`).
 
 ## Source -> Snapshot -> Data
 PDF text layer (born-digital) checked against the page -> `Garey__2006_Table3_snapshot.csv` (as printed, ranges and

@@ -2,7 +2,7 @@
 
 Tan, Y., & Li, W.-H. (1999). Trichromatic vision in prosimians. Nature, 402(6757), 36–36. https://doi.org/10.1038/46947
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Tan_Li_1999/Tan-1999-Trichromatic vision in prosimians.pdf. Locus: Single-page PDF / printed p.36. Source table snapshot: `Tan_Li_1999_Table1_snapshot.csv` and `Tan_Li_1999_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 20 snapshot rows; grain: species.
+Source: held in the private source repository: Tan_Li_1999/Tan-1999-Trichromatic vision in prosimians.pdf. Locus: Single-page PDF / printed p.36. Source table snapshot: `Tan_Li_1999_Table1_snapshot.csv` and `Tan_Li_1999_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 20 snapshot rows; grain: species.
 
 Preserve sex/X-chromosome denominators; polymorphic pigment systems need individual-level interpretation.
 

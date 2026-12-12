@@ -30,6 +30,21 @@ areas are measured on the embedded bitmap at native resolution:
 Run (conda env "python": pymupdf, numpy, scipy, pandas, pillow):
     python Heffner_etal_2007_Figure4_extract.py
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 raise SystemExit("Historical threshold extractor is superseded by the reviewed frozen zone mask. Use Figure4.R to build and reference_tables/Figure4_mask_review.py to check; do not overwrite the capture with the old one-component rule.")
 
 import io, os, sys
@@ -38,7 +53,7 @@ from PIL import Image
 from scipy import ndimage as ndi
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PDF  = os.path.join(HERE, "Heffner_etal_2007.pdf")
+PDF  = str(evom1_source_file('Heffner_etal_2007', 'Heffner_etal_2007.pdf'))
 SNAP = os.path.join(HERE, "Heffner_etal_2007_Figure4_snapshot.csv")
 PAGE, SHAPE, SPLIT = 5, (444, 906), 460
 PANELS = [("Phyllostomus hastatus", "Greater spear-nosed bat", 0, SPLIT),

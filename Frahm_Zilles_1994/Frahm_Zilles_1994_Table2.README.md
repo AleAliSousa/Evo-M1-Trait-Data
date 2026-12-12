@@ -2,7 +2,7 @@
 
 ### Source
 
-PDF: `frahm_zilles_1994.pdf` (in this folder). Paper: Frahm, H. D., & Zilles, K. (1994), *Volumetric comparison of hippocampal regions in 44 primate species*, *J. Hirnforsch.*, 35(3), 343–354. PMID 7983368. Registry Item number **Table 2**.
+PDF: `frahm_zilles_1994.pdf` (held in the private source repository: `Frahm_Zilles_1994/frahm_zilles_1994.pdf`). Paper: Frahm, H. D., & Zilles, K. (1994), *Volumetric comparison of hippocampal regions in 44 primate species*, *J. Hirnforsch.*, 35(3), 343–354. PMID 7983368. Registry Item number **Table 2**.
 
 Printed Table 2 (p. 348) reports retrohippocampal-region volumes for **48 species (4 Insectivora + 44 primates)**. It contains six measurements: subiculum, CA1, CA2, CA3, hilus, and fascia dentata. All volumes are in mm³.
 

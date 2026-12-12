@@ -2,7 +2,7 @@
 
 West, M. J. (1990). Stereological studies of the hippocampus: A comparison of the hippocampal subdivisions of diverse species including hedgehogs, laboratory rodents, wild mice and men. In J. Storm-Mathisen, J. Zimmer, & O. P. Ottersen (Eds.), *Progress in Brain Research* (Vol. 83, pp. 13–36). Elsevier. https://doi.org/10.1016/S0079-6123(08)61238-8
 
-Primary-data candidate **H04** of `_Evo-M1 primary-data candidates (updated 2026-12-04).xlsx`. The chapter PDF in this folder (`West-1990-Stereological studie.pdf`, Elsevier publisher PDF, 24 pp. = printed pp. 13–36, complete) was verified against the citation from its title page before building; it is the 1990 chapter, not West & Slomianka 1998.
+Primary-data candidate **H04** of `_Evo-M1 primary-data candidates (updated 2026-12-04).xlsx`. The chapter PDF (held in the private source repository: `West__1990/West-1990-Stereological studie.pdf`, Elsevier publisher PDF, 24 pp. = printed pp. 13–36, complete) was verified against the citation from its title page before building; it is the 1990 chapter, not West & Slomianka 1998.
 
 ## Items built (owner decision, 2026-12-08)
 

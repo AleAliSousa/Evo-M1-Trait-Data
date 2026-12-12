@@ -8,7 +8,7 @@ Frozen source, R reader, analysis CSV, definitions and proposed species key are 
 
 Wong, P., Peebles, J. K., Asplund, C. L., Collins, C. E., Herculano-Houzel, S., & Kaas, J. H. (2013). Faster scaling of auditory neurons in cortical areas relative to subcortical structures in primate brains. *Brain, Behavior and Evolution*, *81*(4), 209–218. https://doi.org/10.1159/000350709
 
-Locus: **Table 1, printed p. 213** — the paper's only table. Source PDF in this folder: `Wong-2013-Faster scaling of au.pdf` (Karger publisher PDF, 10 pp. = printed pp. 209–218, complete). The snapshot retains the printed layout in full: the caption, the 7 species in printed order, the Individuals n and Hemispheres n columns, all ten value columns (the six auditory columns with each printed SD in its own (+/−) column; the four reference columns as bare values, as printed), the printed Variation row, and the table footnote in full. Reader: Buddy, 2026-12-09; hand transcription from the rendered page image (300 dpi); no OCR layer was used as numerical authority.
+Locus: **Table 1, printed p. 213** — the paper's only table. Source PDF held in the private source repository: `Wong_etal_2013/Wong-2013-Faster scaling of au.pdf` (Karger publisher PDF, 10 pp. = printed pp. 209–218, complete). The snapshot retains the printed layout in full: the caption, the 7 species in printed order, the Individuals n and Hemispheres n columns, all ten value columns (the six auditory columns with each printed SD in its own (+/−) column; the four reference columns as bare values, as printed), the printed Variation row, and the table footnote in full. Reader: Buddy, 2026-12-09; hand transcription from the rendered page image (300 dpi); no OCR layer was used as numerical authority.
 
 ## Whole-table rule
 

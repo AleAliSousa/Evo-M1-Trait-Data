@@ -21,6 +21,21 @@
 ## agreement is never forced and every mismatch is written to the sidecar.
 ## =============================================================================
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 options(stringsAsFactors = FALSE, scipen = 999)
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value=TRUE)
@@ -50,9 +65,9 @@ f_cr <- sort(list.files(out_dir,
 if (!length(f_cr)) stop("Missing cell-reference parts; run Myhrvold_etal_2015_cell_references.R first.")
 expected_parts <- sprintf("Myhrvold_etal_2015_cell_references_part%03d.csv", seq_along(f_cr))
 if (!identical(basename(f_cr), expected_parts)) stop("Cell-reference part numbering has gaps.")
-f_pdf <- file.path(folder, "Supplemental_Materials", "Supplemental_Table_1_Database_Literature_Cited.pdf")
-f_t2  <- file.path(folder, "Supplemental_Materials", "Supplemental_Table_2_Reference_Counts.csv")
-f_sp  <- file.path(folder, "Data_Files", "Amniote_Sparse_Table_Aug_2015.csv")
+f_pdf <- evom1_source_file("Myhrvold_etal_2015", "Supplemental_Materials/Supplemental_Table_1_Database_Literature_Cited.pdf")
+f_t2  <- evom1_source_file("Myhrvold_etal_2015", "Supplemental_Materials/Supplemental_Table_2_Reference_Counts.csv")
+f_sp  <- evom1_source_file("Myhrvold_etal_2015", "Data_Files/Amniote_Sparse_Table_Aug_2015.csv")
 for (f in c(f_cr, f_pdf, f_t2, f_sp)) if (!file.exists(f)) stop("Missing input: ", f, call.=FALSE)
 
 BC_RE <- "^BC (Birds|mammals|Reptiles) - "

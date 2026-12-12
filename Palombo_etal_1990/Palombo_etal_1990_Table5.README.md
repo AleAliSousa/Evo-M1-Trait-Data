@@ -11,7 +11,7 @@ Palombo, E., Porrino, L. J., Bankiewicz, K. S., Crane, A. M., Sokoloff, L., & Ko
 
 ## Source
 
-PDF in this folder: `Palombo-1990-Local cerebral glucose utilizatio.pdf`, MOVED here from `cereb metabol refs/`.
+PDF held in the private source repository: `Palombo_etal_1990/Palombo-1990-Local cerebral glucose utilizatio.pdf`, originally moved into the paper folder from `cereb metabol refs/`.
 
 Page range: the article runs pp. 860-869 (Crossref; the Table 1 page header reads 863). The task brief cited "J Neurosci 10:880"; that page number does not match the print.
 

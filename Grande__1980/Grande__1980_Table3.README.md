@@ -9,7 +9,7 @@ Grande, F. (1980). Energy expenditure of organs and tissues. In *Assessment of e
 
 ## Source
 
-PDF in this folder: `Grande_1980.pdf` (British Library On Demand copy; PDF page 4 = printed p. 90; copied here from `/Users/crossmodal/Documents/References.Data/PDF/0304089163/`).
+PDF held in the private source repository: `Grande__1980/Grande_1980.pdf` (British Library On Demand copy; PDF page 4 = printed p. 90; originally copied into the paper folder from `/Users/crossmodal/Documents/References.Data/PDF/0304089163/`).
 
 ## Pipeline
 

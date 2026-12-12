@@ -9,7 +9,7 @@ Holliday, M. A., Potter, D., Jarrah, A., & Bearg, S. (1967). The relation of met
 
 ## Source
 
-PDF in this folder: `Holliday_etal_1967.pdf` (copied from `References.Data/PDF/0374138644/`; 11 pages, image only). Table I (BMR/kg of 16 species, p. 187), Table IV (rat kidney QO2) and the figures are not built; Table III is the sibling item `Holliday_etal_1967_TableIII`.
+PDF held in the private source repository: `Holliday_etal_1967/Holliday_etal_1967.pdf` (copied from `References.Data/PDF/0374138644/`; 11 pages, image only). Table I (BMR/kg of 16 species, p. 187), Table IV (rat kidney QO2) and the figures are not built; Table III is the sibling item `Holliday_etal_1967_TableIII`.
 
 ## Pipeline
 

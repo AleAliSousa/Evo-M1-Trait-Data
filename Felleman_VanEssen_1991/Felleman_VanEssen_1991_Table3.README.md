@@ -5,7 +5,7 @@ cortical areas. The sending area is on the left and the receiving area is across
 the top. PIT, CIT and STP each have a target column as well as a source row.
 Their target names appear on the header line above their subdivisions. The paper
 summarizes anatomical evidence reported in manuscripts, abstracts and unpublished
-studies. A cell is one directed area pair. [Publisher paper, page 10](<Felleman-1991-Distributed hierarchical process.pdf#page=10>) · [DOI](https://doi.org/10.1093/cercor/1.1.1)
+studies. A cell is one directed area pair. Publisher paper, page 10 (held in the private source repository: `Felleman_VanEssen_1991/Felleman-1991-Distributed hierarchical process.pdf`) · [DOI](https://doi.org/10.1093/cercor/1.1.1)
 
 ## Frozen matrix and analysis
 

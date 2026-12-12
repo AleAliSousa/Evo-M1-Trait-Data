@@ -4,7 +4,7 @@ Gautier, J. P. (1988). Interspecific affinities among guenons as deduced from vo
 
 ## Source and snapshot
 Table 12.2. Matrix of data. Binary coding of the 22 calls characters/15 taxa. Species with the same set of characters are grouped on the same row.
-Source: Gautier-1988-Interspecific affinities among gu.pdf. Printed page 201 (PDF page 10, rotated).
+Source: held in the private source repository: Gautier__1988/Gautier-1988-Interspecific affinities among gu.pdf. Printed page 201 (PDF page 10, rotated).
 Snapshot transcribed by Codex on 2026-10-23 from the scanned table and checked against rendered PDF pages. Original labels, ordering, meaningful blanks, uncertainty marks and notes are retained. Human visual sign-off remains pending.
 
 ## Build and observation level

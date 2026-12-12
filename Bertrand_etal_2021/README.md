@@ -5,7 +5,7 @@ Bertrand, O. C., Püschel, H. P., Schwab, J. A., Silcox, M. T., & Brusatte, S. L
 This is a new folder. There are no other Bertrand 2021 items, so the folder has no sequence letter.
 
 ## Source files
-- **Article PDF:** `Bertrand-2021-The-impact-of-locomotion-on-the-.pdf`, the owner's copy at the repo root, to be moved here. Its Tables 1–3 hold statistics only (permutation tests, PGLS, post-hoc P values).
+- **Article PDF:** `Bertrand-2021-The-impact-of-locomotion-on-the-.pdf`, the owner's copy (held in the private source repository: `Bertrand_etal_2021/Bertrand-2021-The-impact-of-locomotion-on-the-.pdf`). Its Tables 1–3 hold statistics only (permutation tests, PGLS, post-hoc P values).
 - **Supplementary Information PDF:** "Supplementary Figures, Tables and Code", journal file `42003_2021_1887_MOESM2_ESM.pdf`. It has 13 pages of figures and tables followed by the R code with its output. **The species values are here, not in the article.** The file is not in the repo yet; download it into this folder from https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs42003-021-01887-8/MediaObjects/42003_2021_1887_MOESM2_ESM.pdf
 - **Also available, not used:**
   - the endocast meshes, on MorphoSource project 83;

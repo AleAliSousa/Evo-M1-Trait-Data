@@ -1,4 +1,19 @@
 """Check local Wayback source copies and comparisons without changing figure data."""
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 from pathlib import Path
 import csv,json,hashlib,base64,math
 ROOT=Path(__file__).resolve().parent.parent
@@ -25,7 +40,7 @@ def verify(write=True):
     metadata=json.loads((TODO/'figure_wayback_sources_2026-12-01.json').read_text())
     websites=metadata['website_sources'];assert len(websites)==3
     from bs4 import BeautifulSoup
-    ranges=read(TODO/'reference_sources/heffner_wayback_2005/HeffnerLab_2005_website_hearing_ranges.csv')
+    ranges=read(evom1_source_file('____TODO/reference_sources', 'heffner_wayback_2005/HeffnerLab_2005_website_hearing_ranges.csv'))
     assert len(ranges)==15
     for source in websites:
         data=(ROOT/source['saved_path']).read_bytes()

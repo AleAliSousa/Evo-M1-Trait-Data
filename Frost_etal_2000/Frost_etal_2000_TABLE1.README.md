@@ -25,7 +25,7 @@ Representations Within Somatosensory Cortex — p. 36 (PDF page 8).
 
 ## Source
 
-PDF in this folder: `Frost-2000-Somatosensory and motor representat.pdf` (833,297 bytes, 23 pages).
+PDF held in the private source repository: `Frost_etal_2000/Frost-2000-Somatosensory and motor representat.pdf` (833,297 bytes, 23 pages).
 
 * **Born-digital, not a scan.** Typeset by XPP and written by PDFlib in March 2000; the only images are
   the figures (`pdfimages -list`: 17 figure images on pages 5–20, no full-page scans), and

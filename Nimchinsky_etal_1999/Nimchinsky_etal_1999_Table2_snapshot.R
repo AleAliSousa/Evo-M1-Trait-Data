@@ -10,6 +10,21 @@
 ## if the page cannot be read. Table 2 is flat text, so .csv is the faithful
 ## medium (Table 1 needs .xlsx for its bold).
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 options(scipen = 999)
 
 ## ---- paths: self-contained (Rscript or RStudio; full repo or lone folder) ----
@@ -42,7 +57,7 @@ say <- function(...) message("[", item_name, "] ", ...)
 ## =====================================================================
 
 src_url    <- "https://pmc.ncbi.nlm.nih.gov/articles/PMC21853/"
-local_html <- "Nimchinsky_etal_1999_PMC21853.html"   # optional offline copy of the page
+local_html <- evom1_source_file("Nimchinsky_etal_1999", "Nimchinsky_etal_1999_PMC21853.html", must_exist = FALSE)   # optional offline copy of the page
 
 have_pkgs <- all(vapply(c("rvest", "xml2"), requireNamespace, logical(1), quietly = TRUE))
 

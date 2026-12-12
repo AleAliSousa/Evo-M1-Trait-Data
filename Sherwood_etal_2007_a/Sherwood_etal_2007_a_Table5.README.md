@@ -26,7 +26,7 @@ Table 5, printed p. 189 (PDF p. 14). Mean soma volume (µm³) of calretinin (CR)
 - R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Notes
-- Checked on 3 Dec 2026 against the PDF now in this folder: all 12 rows match its text layer.
+- Checked on 3 Dec 2026 against the PDF now (held in the private source repository: `Sherwood_etal_2007_a/Sherwood-2007-Scaling of inhibitory interneuro.pdf`): all 12 rows match its text layer.
 - In the PDF the table sits beside body text, so text-layer lines mix table rows and prose. The transcription was checked with the paired-t reproduction above.
 - The Saimiri individual here is *S. boliviensis*.
 - **R run 2026-12-05** (outputs byte-identical to the Python mirror). **Human visual check of the snapshot: pending.**

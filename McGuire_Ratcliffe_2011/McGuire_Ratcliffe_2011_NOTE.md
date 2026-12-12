@@ -6,7 +6,7 @@ smaller brains, not larger hippocampi").
 
 **Resolved 2026-10-31.** The ESM download that blocked this folder is present:
 `rsbl20100744supp1.pdf` (obtained by hand — the Royal Society and PMC copies sit behind a
-reCAPTCHA to automated fetch), alongside the paper PDF `McGuire_Ratcliffe_2011.pdf`. The earlier
+reCAPTCHA to automated fetch), alongside the paper PDF `McGuire_Ratcliffe_2011.pdf` (held in the private source repository: `McGuire_Ratcliffe_2011/McGuire_Ratcliffe_2011.pdf`). The earlier
 "one click needed" note is superseded.
 
 ESM 1 Table 1 is built to the house convention and `validate_dataset_item()` passes all nine

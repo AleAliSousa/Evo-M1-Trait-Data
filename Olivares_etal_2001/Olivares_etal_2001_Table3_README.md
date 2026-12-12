@@ -4,7 +4,7 @@
 
 **Item.** `Olivares_etal_2001_Table3` — Table 3 (printed p. 104): antidromic average interhemispheric delays between areas 17/18, estimated interhemispheric distances, and conduction velocities for the mouse, rabbit, cat and monkey, all attributed by the caption to Innocenti et al. [1995].
 
-**Source.** The Karger publisher PDF held in this folder (8 pp. = the complete article), supplied by the owner 2026-12-09. The snapshot was transcribed by hand from the rendered page image (300 dpi); no OCR/text layer was used as numerical authority.
+**Source.** The Karger publisher PDF held in the private source repository: `Olivares_etal_2001/Olivares-2001-Species Differences and Similari.pdf` (8 pp. = the complete article), supplied by the owner 2026-12-09. The snapshot was transcribed by hand from the rendered page image (300 dpi); no OCR/text layer was used as numerical authority.
 
 ## What was built
 

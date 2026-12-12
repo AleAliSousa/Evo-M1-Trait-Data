@@ -23,6 +23,21 @@
 ## format). Run it once in R to confirm that its output is unchanged.
 
 ## 0. PATHS (no setwd) ------------------------------------------------------------
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   for (f in rev(sys.frames())) {                                      # source("file.R")
     p <- f$ofile
@@ -39,7 +54,7 @@
 })
 folder    <- dirname(.sp)
 item_name <- sub("_snapshot$", "", tools::file_path_sans_ext(basename(.sp)))
-pdf_file  <- file.path(folder, "429_2026_3243_MOESM1_ESM.pdf")
+pdf_file  <- evom1_source_file("Jang__2026", "429_2026_3243_MOESM1_ESM.pdf")
 if (!file.exists(pdf_file)) stop("Source PDF not found: ", pdf_file, call. = FALSE)
 if (!requireNamespace("pdftools", quietly = TRUE)) stop("Install the pdftools package.", call. = FALSE)
 

@@ -13,7 +13,7 @@ size-regressed values are given.
 ## Source → Snapshot → Data readable → Online database
 
 - **Source:** the publisher's full-text XML of the article (Europe PMC,
-  PMCID PMC1402304), frozen in this folder as `fulltext.xml`, with the
+  PMCID PMC1402304), frozen as `fulltext.xml` (held in the private source repository: `Beatty_Laughlin_2006/fulltext.xml`), with the
   publisher PDF (`1471-2202-7-16.pdf`) held as provenance. The article
   has no supplementary data files; all data are in the main-text tables.
 - **Snapshot:** `Beatty_Laughlin_2006_Table1_snapshot.csv` — Table 1

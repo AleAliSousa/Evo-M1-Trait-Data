@@ -13,7 +13,7 @@ Rscript Phillips_etal_2007_Table1_snapshot.R
 Rscript Phillips_etal_2007_Table1.R
 ```
 
-The source is born-digital: the snapshot script captures the table programmatically from the frozen PMC JATS XML in this folder (the digital-native pattern; no value typed by hand) and refuses to overwrite a differing frozen snapshot. It was run once for this build. On subsequent runs, run only `Rscript Phillips_etal_2007_Table1.R`. The R script reads only its item snapshot and writes `Phillips_etal_2007_Table1.csv` and the DOI-coded public TSV. The item definitions are in `reference_tables/`.
+The source is born-digital: the snapshot script captures the table programmatically from the frozen PMC JATS XML held in the private source repository: `Phillips_etal_2007/fulltext.xml` (the digital-native pattern; no value typed by hand) and refuses to overwrite a differing frozen snapshot. It was run once for this build. On subsequent runs, run only `Rscript Phillips_etal_2007_Table1.R`. The R script reads only its item snapshot and writes `Phillips_etal_2007_Table1.csv` and the DOI-coded public TSV. The item definitions are in `reference_tables/`.
 
 ## Interpretation and checks
 

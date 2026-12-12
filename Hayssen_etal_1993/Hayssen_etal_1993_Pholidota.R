@@ -17,6 +17,21 @@
 ## Conventions (evom1-refs-conventions): an input problem stops; every count is printed.
 ## =============================================================================
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 options(scipen = 999, stringsAsFactors = FALSE, width = 200)
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -106,7 +121,7 @@ for (ord in ord) {
   item_encoded <- item_encoded_of(item_name)
   tsv_path <- file.path(tsv_dir, paste0(item_encoded, ".tsv"))
   write.table(final.dataframe, tsv_path, sep = "\t", row.names = FALSE, na = "", quote = TRUE, qmethod = "double", fileEncoding = "UTF-8")
-  frozen <- file.path(folder, "pdf_by_order", slice_map$file[slice_map$section == ord])
+  frozen <- evom1_source_file("Hayssen_etal_1993", "pdf_by_order", slice_map$file[slice_map$section == ord])
   checks <- validate_dataset_item(csv_file = csv_path, tsv_file = tsv_path, readme_file = readme_file, definitions_file = definitions_file,
                                   frozen_source_file = frozen, registry = filecodes, item_name = item_name, item_encoded = item_encoded)
   if (any(checks$status == "FAIL")) { print(checks, row.names = FALSE); stop("validation failed for ", item_name, call. = FALSE) }

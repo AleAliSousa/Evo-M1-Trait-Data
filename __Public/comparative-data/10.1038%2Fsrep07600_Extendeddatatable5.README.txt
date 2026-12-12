@@ -2,7 +2,7 @@
 
 Pasquaretta, C., et al. (2014). Social networks in primates: smart and tolerant species have more efficient networks. Scientific Reports, 4, 7600. https://doi.org/10.1038/srep07600
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Pasquaretta_etal_2014/source_files/41598_2014_BFsrep07600_MOESM1_ESM.doc. Locus: Supplementary information DOC; after Extended data tables 1–4. Source table snapshot: `Pasquaretta_etal_2014_Extendeddatatable5_snapshot.doc` and `Pasquaretta_etal_2014_Extendeddatatable5_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 78 snapshot rows; grain: social group/network.
+Source: held in the private source repository: Pasquaretta_etal_2014/source_files/41598_2014_BFsrep07600_MOESM1_ESM.doc. Locus: Supplementary information DOC; after Extended data tables 1–4. Source table snapshot: `Pasquaretta_etal_2014_Extendeddatatable5_snapshot.doc` and `Pasquaretta_etal_2014_Extendeddatatable5_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 78 snapshot rows; grain: social group/network.
 
 Keep wild/captive setting and interaction type, group identifiers and original sources. Table spans several column blocks; do not lose later blocks.
 

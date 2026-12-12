@@ -9,7 +9,7 @@ Holliday, M. A. (1971). Metabolic rate and organ size during growth from infancy
 
 ## Source
 
-PDF in this folder: `holliday_1971.pdf` (copied from `References.Data/PDF/3926934886/`; 11 pages). Table II (height, weight, sum of organ weight and BMR by age) carries no organ rate and is not built.
+PDF held in the private source repository: `Holliday__1971/holliday_1971.pdf` (copied from `References.Data/PDF/3926934886/`; 11 pages). Table II (height, weight, sum of organ weight and BMR by age) carries no organ rate and is not built.
 
 ## Pipeline
 

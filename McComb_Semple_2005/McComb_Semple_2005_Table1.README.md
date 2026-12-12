@@ -2,7 +2,7 @@
 
 McComb, K., & Semple, S. (2005). Coevolution of vocal communication and sociality in primates. Biology Letters, 1(4), 381–385. https://doi.org/10.1098/rsbl.2005.0366
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/McComb_Semple_2005/McComb-2005-Coevolution of vocal communication.pdf. Locus: PDF p.2 / printed p.382. Source table snapshot: `McComb_Semple_2005_Table1_snapshot.csv` and `McComb_Semple_2005_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 42 snapshot rows; grain: species.
+Source: held in the private source repository: McComb_Semple_2005/McComb-2005-Coevolution of vocal communication.pdf. Locus: PDF p.2 / printed p.382. Source table snapshot: `McComb_Semple_2005_Table1_snapshot.csv` and `McComb_Semple_2005_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 42 snapshot rows; grain: species.
 
 Keep original repertoire references per species and group/grooming source notes. Repertoire definitions vary among studies.
 

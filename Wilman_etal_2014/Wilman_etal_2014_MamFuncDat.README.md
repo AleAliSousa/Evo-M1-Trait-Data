@@ -30,7 +30,7 @@ Full mammal table (all 5,403 species), with the raw EltonTraits columns retained
 Rows with all-zero diet (6 species, no diet data) get `NA` for the derived diet fields.
 
 ## Source → snapshot → CSV
-- **Source:** `MamFuncDat.txt` and `MamFuncDatSources.txt` (kept in this folder), plus the paper PDF.
+- **Source:** `MamFuncDat.txt` and `MamFuncDatSources.txt` (held in the private source repository: `Wilman_etal_2014/MamFuncDat.txt`, `Wilman_etal_2014/MamFuncDatSources.txt`), plus the paper PDF.
 - **Snapshot:** `Wilman_etal_2014_MamFuncDat_snapshot.xlsx` (sheet `MamFuncDat_snapshot`) — a frozen,
   faithful copy of `MamFuncDat.txt` with the original 26 columns and header names (golden rule:
   freeze before cleaning).

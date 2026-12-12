@@ -2,7 +2,7 @@
 
 ## Source
 
-PDF: `bauernfeind_etal_2013.pdf` (in this folder). Paper: Bauernfeind, A. L., de Sousa, A. A., Avasthi, T., Dobson, S. D., Raghanti, M. A., Lewandowski, A. H., Zilles, K., Semendeferi, K., Allman, J. M., Craig, A. D., Hof, P. R., & Sherwood, C. C. (2013), *A volumetric comparison of the insular cortex and its subregions in primates*, J Hum Evol 64(4), 263–279. https://doi.org/10.1016/j.jhevol.2012.12.003. Registry Item number **Table 1**.
+PDF: `bauernfeind_etal_2013.pdf` (held in the private source repository: `Bauernfeind_etal_2013/bauernfeind_etal_2013.pdf`). Paper: Bauernfeind, A. L., de Sousa, A. A., Avasthi, T., Dobson, S. D., Raghanti, M. A., Lewandowski, A. H., Zilles, K., Semendeferi, K., Allman, J. M., Craig, A. D., Hof, P. R., & Sherwood, C. C. (2013), *A volumetric comparison of the insular cortex and its subregions in primates*, J Hum Evol 64(4), 263–279. https://doi.org/10.1016/j.jhevol.2012.12.003. Registry Item number **Table 1**.
 
 **Table 1 — per-individual, shrinkage-corrected volumes of the LEFT insula and its subdivisions** (granular, dysgranular, agranular, frontoinsular FI, total) for 43 individuals across 30 primate species, with collection, section thickness, age, sex, body mass, social group size, brain mass and brain volume. (Right-hemisphere volumes are the paper's **Table 2**, not snapshotted here.)
 

@@ -2,7 +2,7 @@
 
 ## Source
 
-PDF: `Matano-1985-Volume comparisons i.pdf` (in this folder; scanned image, 11 pp.). Paper: Matano, S., Stephan, H., & Baron, G. (1985), *Volume comparisons in the cerebellar complex of primates. I. Ventral pons*, Folia Primatol. 44(3-4), 171–181. https://doi.org/10.1159/000156211. Registry sequence **b**, Item number **Table 1**.
+PDF: `Matano-1985-Volume comparisons i.pdf` (held in the private source repository: `Matano_etal_1985_b/Matano-1985-Volume comparisons i.pdf`; scanned image, 11 pp.). Paper: Matano, S., Stephan, H., & Baron, G. (1985), *Volume comparisons in the cerebellar complex of primates. I. Ventral pons*, Folia Primatol. 44(3-4), 171–181. https://doi.org/10.1159/000156211. Registry sequence **b**, Item number **Table 1**.
 
 **Table I — body weights and ventral pons (VPo) volumes** for 48 species (Insectivora, Scandentia, Prosimians, Simians). The printed table also carries size indices (VPo, neocortex, cerebellum), VPo:NEO and VPo:CER ratios, and VPo as % of brain stem; those are **derived/relative** and recomputed downstream (and the 1985 scan's index columns are unreliable to OCR), so only the **body-weight and ventral-pons-volume** columns are snapshotted.
 

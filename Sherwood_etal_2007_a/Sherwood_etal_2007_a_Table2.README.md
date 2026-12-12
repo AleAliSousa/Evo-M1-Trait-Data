@@ -31,7 +31,7 @@ The printed table runs across two pages: species, N, brain weight and the V1 blo
 - R run 2026-12-05 (outputs byte-identical to the Python mirror).
 
 ## Notes
-- The snapshot was transcribed on 3 Dec 2026 from the text layer of the Karger publisher PDF (the copy on your academia.edu page). The PDF is now in this folder (`Sherwood-2007-Scaling of inhibitory interneuro.pdf`, added by the owner on 3 Dec 2026), and all 36 row blocks match its text layer.
+- The snapshot was transcribed on 3 Dec 2026 from the text layer of the Karger publisher PDF (the copy on your academia.edu page). The PDF is now held in the private source repository: `Sherwood_etal_2007_a/Sherwood-2007-Scaling of inhibitory interneuro.pdf` (`Sherwood-2007-Scaling of inhibitory interneuro.pdf`, added by the owner on 3 Dec 2026), and all 36 row blocks match its text layer.
 - "Saimiri sp." is the genus mean of one *S. boliviensis* and one *S. sciureus* (Table 1).
 - Sequence letter **_a**: published online 13 Nov 2006, before the J Comp Neurol handedness paper (folder `Sherwood_etal_2007`, which takes _b later). Owner decision, 3 Dec 2026.
 - Specimen overlap: several individuals probably also appear in other Sherwood/Hof datasets (for example the Sherwood 2004 M1 interneuron set). Check before pooling.

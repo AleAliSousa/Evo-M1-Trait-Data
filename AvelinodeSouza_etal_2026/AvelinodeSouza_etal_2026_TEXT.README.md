@@ -8,7 +8,7 @@
 
 ## Source
 
-The same journal PDF as the TABLE2 item (kept in this folder). Statements: superior colliculi, Results/Brainstem, journal p. 11; GI, Results/Telencephalon, journal p. 4; EQs, Results/General Aspects, journal p. 4, with the EQ equations and the GI method in the Methods, journal p. 3.
+The same journal PDF as the TABLE2 item (held in the private source repository: `AvelinodeSouza_etal_2026/`). Statements: superior colliculi, Results/Brainstem, journal p. 11; GI, Results/Telencephalon, journal p. 4; EQs, Results/General Aspects, journal p. 4, with the EQ equations and the GI method in the Methods, journal p. 3.
 
 ## Snapshot
 

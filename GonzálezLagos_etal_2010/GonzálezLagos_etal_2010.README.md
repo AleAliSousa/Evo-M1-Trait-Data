@@ -5,7 +5,7 @@ González-Lagos C, Sol D, Reader SM (2010). Large-brained mammals live
 longer. Journal of Evolutionary Biology 23: 1064–1074.
 https://doi.org/10.1111/j.1420-9101.2010.01976.x
 
-2. Frozen source in this folder: the publisher PDF of the article
+2. Frozen source (held in the private source repository: `GonzálezLagos_etal_2010/González-Lagos-2010-Large-brained mammals live.pdf`): the publisher PDF of the article
 (González-Lagos-2010-Large-brained mammals live.pdf), supplied by
 Michael Proulx on 2026-11-18. The article's 493-species dataset (brain
 mass, body mass and the life-history variables) is NOT in the PDF and

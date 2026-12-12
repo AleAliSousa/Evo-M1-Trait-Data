@@ -24,6 +24,21 @@
 ## Every input problem is a stop() (evom1-refs-conventions C5).
 ## =============================================================================
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 options(scipen = 999, stringsAsFactors = FALSE)
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value=TRUE)
@@ -45,7 +60,7 @@ if(!ctype_ok) stop("No UTF-8 LC_CTYPE locale available.", call.=FALSE)
 for(p in c("xml2", "readr", "dplyr")) if(!requireNamespace(p, quietly=TRUE)) stop("Install package: ", p, call.=FALSE)
 suppressPackageStartupMessages({ library(xml2); library(dplyr); library(readr) })
 
-meta_file <- file.path(folder, "metadata.htm")
+meta_file <- evom1_source_file("Jones_etal_2009", "metadata.htm")
 f05 <- file.path(folder, "PanTHERIA_1-0_WR05_Aug2008.txt")
 f93 <- file.path(folder, "PanTHERIA_1-0_WR93_Aug2008.txt")
 for(f in c(meta_file, f05, f93)) if(!file.exists(f)) stop("Missing input: ", f, call.=FALSE)

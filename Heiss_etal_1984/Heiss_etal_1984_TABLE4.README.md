@@ -11,7 +11,7 @@ Heiss, W.-D., Pawlik, G., Herholz, K., Wagner, R., Goldner, H., & Wienhard, K. (
 
 ## Source
 
-PDF in this folder: `Heiss_etal_1984_article.pdf`, copied from the EndNote library.
+PDF held in the private source repository: `Heiss_etal_1984/Heiss_etal_1984_article.pdf`, copied from the EndNote library.
 
 ## Pipeline
 

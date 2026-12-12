@@ -11,7 +11,7 @@ Hevner, R. F., Liu, S., & Wong-Riley, M. T. T. (1995). A metabolic map of cytoch
 
 ## Source
 
-PDF in this folder: `Hevner-1995-A metabolic map of cytochrome oxid.pdf` (30 pages; journal pp. 313-342; PDF page = journal page − 312). A scanned
+PDF held in the private source repository: `Hevner_etal_1995/Hevner-1995-A metabolic map of cytochrome oxid.pdf` (30 pages; journal pp. 313-342; PDF page = journal page − 312). A scanned
 Elsevier article with an OCR text layer that is legible for words but garbles ± (`___`, `_+`, `-I-`) and some digits; every number used here was
 checked against a 300-dpi (text) or 600-dpi (figures) render of the page image.
 

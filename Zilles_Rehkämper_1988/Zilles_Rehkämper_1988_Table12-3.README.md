@@ -2,7 +2,7 @@
 
 ### Source
 
-PDF: `zilles_rehkamper_1988.pdf` (in this folder). Chapter: Zilles, K., & Rehkämper, G. (1988), *The brain, with special reference to the telencephalon*, in J. H. Schwartz (Ed.), **Orang-Utan Biology** (pp. 157–176), Oxford University Press. ISBN 9780195043716.
+PDF: `zilles_rehkamper_1988.pdf` (held in the private source repository: `Zilles_Rehkämper_1988/zilles_rehkamper_1988.pdf`). Chapter: Zilles, K., & Rehkämper, G. (1988), *The brain, with special reference to the telencephalon*, in J. H. Schwartz (Ed.), **Orang-Utan Biology** (pp. 157–176), Oxford University Press. ISBN 9780195043716.
 
 **Table 12-3, “Indices of Brain Structure Size in Pongo and Other Hominoidea,”** is printed on page 172. It reports progression indices for 12 brain structures across Pongo, Gorilla, Pan, Hylobates, and Homo, together with the slope and y-intercept used for each structure.
 

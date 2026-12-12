@@ -2,7 +2,7 @@
 
 Lange, W. (1975). Cell number and cell density in the cerebellar cortex of man and some other mammals. *Cell and Tissue Research*, *157*(1), 115–124. https://doi.org/10.1007/BF00223234
 
-Primary-data candidate **B08** of `_Evo-M1 primary-data candidates (updated 2026-12-04).xlsx`. The paper PDF in this folder (`Lange-1975-Cell number and cell density in the.pdf`, Springer publisher PDF, 10 pp. = printed pp. 115–124, complete) was verified against the citation from its title page and against PubMed (PMID 804353, DOI 10.1007/BF00223234) before building; it is the 1975 paper, and its Table 1 is exactly what the sheet describes — no mislabel.
+Primary-data candidate **B08** of `_Evo-M1 primary-data candidates (updated 2026-12-04).xlsx`. The paper PDF (held in the private source repository: `Lange__1975/Lange-1975-Cell number and cell density in the.pdf`, Springer publisher PDF, 10 pp. = printed pp. 115–124, complete) was verified against the citation from its title page and against PubMed (PMID 804353, DOI 10.1007/BF00223234) before building; it is the 1975 paper, and its Table 1 is exactly what the sheet describes — no mislabel.
 
 ## Items built
 

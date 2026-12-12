@@ -16,7 +16,7 @@ in the pig by [15O]water injection, [15O]oxygen inhalation and dual injections o
 
 ## Source
 
-`Poulsen-1997-In vivo estimation of cerebral bl.pdf` in this folder (copied from
+`Poulsen-1997-In vivo estimation of cerebral bl.pdf`, held in the private source repository: `Poulsen_etal_1997/Poulsen-1997-In vivo estimation of cerebral bl.pdf` (copied from
 `_other_sources_metab_correlates_candidates/`). The PDF text layer interleaves Table 2's headers with
 its cells and renders "±" as "9"; nothing was taken from it.
 

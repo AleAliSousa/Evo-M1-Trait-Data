@@ -17,7 +17,7 @@ dwarf rabbits* (p. 527, PDF page 15).
 
 ## Source
 
-PDF in this folder: `Latimer-1955-The weight of the brain, of its p.pdf` (27 pages, pp. 513–539), a 1955 journal scan
+PDF held in the private source repository: `Latimer_Sawin_1955/Latimer-1955-The weight of the brain, of its p.pdf` (27 pages, pp. 513–539), a 1955 journal scan
 (Acrobat Paper Capture OCR over 300-ppi bitonal page images). Every value was read from a 300-dpi render of PDF page 15.
 TABLE 7's normal groups are the primary source of the MacLarnon (1996) cord weights and of Mink et al. (1981)'s rabbit cord
 weight: see the paper-level note in `Latimer_Sawin_1955_TABLE4.README.md`.

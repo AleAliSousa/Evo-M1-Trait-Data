@@ -2,7 +2,7 @@
 
 Reviewed 2026-10-21 by Codex (AI source screening). This is an inventory, not a completed extraction or human visual check.
 
-Main source: `/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Kamilar_Cooper_2013/Kamilar-2013-Phylogenetic signal in primate be.pdf`
+Main source: held in the private source repository: `Kamilar_Cooper_2013/Kamilar-2013-Phylogenetic signal in primate be.pdf`
 
 Core items: 0; extended items: 0; retrieval leads: 1. Related items can reuse the same observations; item counts are not counts of independent datasets.
 

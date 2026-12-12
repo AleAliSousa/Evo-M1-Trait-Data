@@ -1,4 +1,19 @@
 """Reproduce the printed page-10 matrix. Requires pdftoppm, NumPy and Pillow."""
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv
 import hashlib
 import subprocess
@@ -10,7 +25,7 @@ import numpy as np
 from PIL import Image
 
 PAPER = Path(__file__).resolve().parent
-PDF = PAPER / "Felleman-1991-Distributed hierarchical process.pdf"
+PDF = evom1_source_file('Felleman_VanEssen_1991', 'Felleman-1991-Distributed hierarchical process.pdf')
 SNAPSHOT = PAPER / "Felleman_VanEssen_1991_Table3_snapshot.csv"
 # Both axes have this order. PIT, CIT and STP are on the higher target-header line.
 AREAS = ("V1 V2 V3 VP V3A V4 VOT V4t MT FST PITd PIT PITv CITd CIT CITv "

@@ -16,7 +16,7 @@ why Figures 2/3 could not be built from a printed data table.
 
 ## Source → snapshot → CSV
 
-- **Source:** `pb050091supp.pdf` (Electronic Appendix A), in this folder — a born-digital PDF; the
+- **Source:** `pb050091supp.pdf` (Electronic Appendix A), held in the private source repository: `Kaskan_etal_2005/pb050091supp.pdf` — a born-digital PDF; the
   table is printed in landscape/rotated orientation. Every cell was cross-checked against a 350 dpi
   page render (page 2 of 3), rotated and cropped to sub-regions for full legibility, including
   small superscript reference letters and multi-line cells.

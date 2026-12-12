@@ -31,6 +31,21 @@
 # refuses to overwrite a differing frozen copy.
 # Requires the pdftools package (poppler).
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   me <- "Isler_vanSchaik_2006_AppendixAReferences_snapshot.R"
   for (k in rev(seq_len(sys.nframe()))) {
@@ -130,7 +145,7 @@ ref_key_of <- function(entry) {
   else paste0(surnames[1], " et al. (", year, ")")
 }
 
-pd <- pdf_data(file.path(folder, "rsbl20060538supp1.pdf"))
+pd <- pdf_data(evom1_source_file("Isler_vanSchaik_2006", "rsbl20060538supp1.pdf"))
 stopifnot(length(pd) >= 1L)
 L <- lines_of(pd[[1]])
 

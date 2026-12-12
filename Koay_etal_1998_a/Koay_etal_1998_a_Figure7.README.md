@@ -26,7 +26,7 @@ comparisons, the mean absolute grayscale residual was 11.8–17.0 for two discs
 and 25.9–42.1 for a single disc. The upper center fell at y = 583.29–584.05
 native pixels and the lower at y = 588.01–588.17. These ranges describe
 sensitivity to those settings. The two similar images offer no independent
-specimen evidence. [Source detail and fitted centers](reference_tables/Koay_etal_1998_a_Figure7_overlap_source.png) · [Model comparisons](reference_tables/Koay_etal_1998_a_Figure7_overlap_audit.csv)
+specimen evidence. Source detail and fitted centers (held in the private source repository: `Koay_etal_1998_a/reference_tables/Koay_etal_1998_a_Figure7_overlap_source.png`) · [Model comparisons](reference_tables/Koay_etal_1998_a_Figure7_overlap_audit.csv)
 
 From the repository root:
 

@@ -4,7 +4,7 @@ Scope: the frontal-lobe-related columns carried into `Stephan_primates` from the
 dataset" — `Prefrontal.Gray`, `Prefrontal.White`, `Frontal.motor.Gray`, `Frontal.motor`
 (=frontal motor white). Reference: Smaers JB, Gómez-Robles A, Parks AN, Sherwood CC (2017),
 *Current Biology* 27:714–720, "Exceptional Evolutionary Expansion of Prefrontal Cortex in Great
-Apes and Humans" (paper PDF + supplement `mmc1.pdf` in this folder).
+Apes and Humans" (paper PDF + supplement `mmc1.pdf`, held in the private source repository: `Smaers_etal_2017/mmc1.pdf`).
 
 ## 1. Where the frontal-lobe data comes from (paper + supplement)
 

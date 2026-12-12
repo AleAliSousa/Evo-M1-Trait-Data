@@ -11,7 +11,7 @@ Sokoloff, L., Reivich, M., Kennedy, C., Des Rosiers, M. H., Patlak, C. S., Petti
 
 ## Source
 
-PDF in this folder: `Sokoloff-1977-The [14C]deoxyglucose method for.pdf` (Wiley Online Library download; DOI verified against the PDF margin stamp and CrossRef on 2026-11-17: J Neurochem 28: 897-916, 1977).
+PDF held in the private source repository: `Sokoloff_etal_1977/Sokoloff-1977-The [14C]deoxyglucose method for.pdf` (Wiley Online Library download; DOI verified against the PDF margin stamp and CrossRef on 2026-11-17: J Neurochem 28: 897-916, 1977).
 
 **Other tables in the paper (not built):** TABLE 1 (p. 911) prints the rate constants k1*, k2*, k3* (min^-1, estimate ± S.E. from a non-linear least-squares fit to data from 15 conscious animals), the distribution volume k1*/(k2*+k3*) (ml/g) and the precursor-pool half-life log_e2/(k2*+k3*) (min) for 15 gray and 3 white structures with gray/white means ± S.E.M. TABLE 2 (p. 912) prints the lumped constant (mean ± S.D., S.E.M.) in conscious (n = 15: 0.464 ± 0.099), anesthetized (n = 9: 0.512 ± 0.118) and combined (n = 24: 0.483 ± 0.107, S.E.M. ± 0.022) rats; 0.483 is the value used to compute the Table 3 and 4 rates. Both are method-parameter tables, recorded here for context only.
 

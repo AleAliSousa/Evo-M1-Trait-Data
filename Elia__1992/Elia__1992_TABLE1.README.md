@@ -9,7 +9,7 @@ Elia, M. (1992). Organ and tissue contribution to metabolic rate. In J. M. Kinne
 
 ## Source
 
-PDF in this folder: `Elia_1992_Organ and Tissue - Energy Metabolism pp61-77.pdf`, COPIED (bytes identical) from the EndNote library (References.Data/PDF/2590466287/). A British Library photocopy of pp. 61-77 (the chapter runs to p. 79/80 in other citations; the copy ends in the discussion on p. 77). TABLE 2 (Korenchevsky % body weight by age) and TABLE 4-5 are not built; TABLE 3 is built as `Elia__1992_TABLE3`.
+PDF held in the private source repository: `Elia__1992/Elia_1992_Organ and Tissue - Energy Metabolism pp61-77.pdf`, COPIED (bytes identical) from the EndNote library (References.Data/PDF/2590466287/). A British Library photocopy of pp. 61-77 (the chapter runs to p. 79/80 in other citations; the copy ends in the discussion on p. 77). TABLE 2 (Korenchevsky % body weight by age) and TABLE 4-5 are not built; TABLE 3 is built as `Elia__1992_TABLE3`.
 
 ## Pipeline
 

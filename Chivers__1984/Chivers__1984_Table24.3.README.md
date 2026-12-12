@@ -4,7 +4,7 @@ Chivers, D. J. (1984). Feeding and Ranging in Gibbons: A Summary. In Preuschroft
 
 ## Source and snapshot
 Table 24.3. Asynchronous fruit production by sets of tree species with morphologically similar fruits, Kuala Lompat 1976-77.
-Source: Chivers-1984-Feeding and ranging in gibbons_ a.pdf. Printed page 278–279 (PDF pages 17–18).
+Source: held in the private source repository: Chivers__1984/Chivers-1984-Feeding and ranging in gibbons_ a.pdf. Printed page 278–279 (PDF pages 17–18).
 Snapshot transcribed by Codex on 2026-10-23 from the scanned table and checked against rendered PDF pages. Original labels, ordering, meaningful blanks, uncertainty marks and notes are retained. Human visual sign-off remains pending.
 
 ## Build and observation level

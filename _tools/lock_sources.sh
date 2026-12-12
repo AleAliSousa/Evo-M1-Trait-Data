@@ -7,7 +7,7 @@
 #   _tools/lock_sources.sh unlock     # chmod u+w  (do this before re-running an extract/snapshot script on purpose)
 #   _tools/lock_sources.sh list       # print the in-scope files
 #
-# SCOPE (spreadsheets only: .xlsx .xlsm .xls .ods):
+# SCOPE (spreadsheets only: .xlsx .xlsm .xls .ods; this tree and, if mounted, the private source repository):
 #   * frozen evidence:  <Item>_snapshot.*  and  <Item>_<word>_snapshot.*
 #   * raw downloads:    any other spreadsheet inside a paper folder (journal supplements, author files)
 # NOT locked (working files that people edit on purpose or that tools rewrite):
@@ -18,7 +18,27 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 mode="${1:-status}"
+# Step 42: publisher-origin spreadsheets (journal supplements, author files) are held in the private source
+# repository. When it is mounted (EVOM1_SOURCES, else the sibling Evo-M1-Trait-Data-sources) the same
+# spreadsheets there are in scope too; their paths are listed in full.
+sources_root() {
+  local c
+  for c in "${EVOM1_SOURCES:-}" "$(cd ../.. && pwd)/Evo-M1-Trait-Data-sources" "$(cd .. && pwd)/Evo-M1-Trait-Data-sources"; do
+    if [ -n "$c" ] && [ -f "$c/_SOURCES_ROOT.md" ]; then (cd "$c" && pwd); return; fi
+  done
+}
+scope_sources() {
+  local s; s="$(sources_root)"
+  if [ -n "$s" ]; then
+    find "$s" -path "$s/.git" -prune -o -type f \( -iname '*.xlsx' -o -iname '*.xlsm' -o -iname '*.xls' -o -iname '*.ods' \) \
+         ! -name '~$*' -print
+  fi
+}
 scope() {
+  scope_public
+  scope_sources
+}
+scope_public() {
   find . \( -path ./.git -o -path ./.claude -o -path ./_checks -o -path ./_tools -o -path ./_keys \
             -o -path ./_archive -o -path ./__Public -o -path ./__ShinyApp -o -path './____*' -o -path './__merging_*' \) -prune -o \
        -type f ! -regex '\./[^/]*' \( -iname '*.xlsx' -o -iname '*.xlsm' -o -iname '*.xls' -o -iname '*.ods' \) \

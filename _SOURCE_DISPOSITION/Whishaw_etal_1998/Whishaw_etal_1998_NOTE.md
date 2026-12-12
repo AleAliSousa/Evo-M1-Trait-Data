@@ -14,7 +14,7 @@ a builder-designed prose-coding scheme, which the candidates sheet reserved to
 the owner ("code carefully before use").
 
 **Preferred source / action:** Leave unbuilt; record the decision so the paper
-is not re-proposed as a table build. The source PDF is retained in this folder
+is not re-proposed as a table build. The source PDF is retained in the private source repository: `_SOURCE_DISPOSITION/Whishaw_etal_1998/Whishaw-1998-Evidence for rodent-common and sp.pdf`
 under register maintenance rule 4.
 
 **Reconsider only if:** the owner approves a named coding scheme (draft

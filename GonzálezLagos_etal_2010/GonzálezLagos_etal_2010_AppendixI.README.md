@@ -1,6 +1,6 @@
 # González-Lagos, Sol & Reader 2010 — Appendix I references
 
-The publisher PDF in this folder prints 43 brain/body source citations in Appendix I, but does not publish the 493-species measurement table or a species-to-source map. This item is a bibliography and local coverage audit, **not** 493 brain or body observations.
+The publisher PDF held in the private source repository: `GonzálezLagos_etal_2010/González-Lagos-2010-Large-brained mammals live.pdf` prints 43 brain/body source citations in Appendix I, but does not publish the 493-species measurement table or a species-to-source map. This item is a bibliography and local coverage audit, **not** 493 brain or body observations.
 
 `GonzálezLagos_etal_2010_AppendixI_snapshot.csv` freezes the citations in source order with line wraps normalized. The source citation column was checked against the PDF; page-footer text from the two-page appendix was removed. `_checks/gonzalez_lagos_appendixI_source_audit_2026-11-26.csv` classifies exact local source coverage: 14 exact cited publications with brain items, three false author/year candidates, and 26 without a verified exact brain item. These statuses do not establish the original authors' per-species input values.
 

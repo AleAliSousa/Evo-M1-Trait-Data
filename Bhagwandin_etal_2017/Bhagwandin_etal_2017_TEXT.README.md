@@ -10,7 +10,7 @@
 
 ## Source
 
-Journal PDF (publisher's version, open access, Frontiers in Neuroanatomy; kept in this folder as `Bhagwandin-2017-The Brain of the Black (Dicero.pdf`, the filename it has on main). **The paper has no data table** — every measurement is printed in the running text: brain mass, EQs and hemisphere dimensions in the Results opening (journal p. 3), olfactory tract width on p. 4, and the Volumetric Analyses on pp. 7–8. This TEXT item therefore carries the paper's complete primary morphometric data.
+Journal PDF (publisher's version, open access, Frontiers in Neuroanatomy; kept as `Bhagwandin-2017-The Brain of the Black (Dicero.pdf`, held in the private source repository: `Bhagwandin_etal_2017/Bhagwandin-2017-The Brain of the Black (Dicero.pdf`, the filename it has on main). **The paper has no data table** — every measurement is printed in the running text: brain mass, EQs and hemisphere dimensions in the Results opening (journal p. 3), olfactory tract width on p. 4, and the Volumetric Analyses on pp. 7–8. This TEXT item therefore carries the paper's complete primary morphometric data.
 
 ## Snapshot
 

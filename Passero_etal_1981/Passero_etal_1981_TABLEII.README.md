@@ -11,7 +11,7 @@ Passero, S., Carli, G., & Battistini, N. (1981). Depression of cerebral glucose 
 
 ## Source
 
-PDF in this folder: `Passero-1981-Depression of cerebral glucose ut.pdf`, MOVED here from `cereb metabol refs/`.
+PDF held in the private source repository: `Passero_etal_1981/Passero-1981-Depression of cerebral glucose ut.pdf`, originally moved into the paper folder from `cereb metabol refs/`.
 
 ## Pipeline
 

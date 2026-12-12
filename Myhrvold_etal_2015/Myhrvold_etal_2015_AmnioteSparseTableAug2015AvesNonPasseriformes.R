@@ -37,6 +37,21 @@
 ## anything is removed.
 ## =============================================================================
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 options(stringsAsFactors = FALSE, scipen = 999)
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value=TRUE)
@@ -100,8 +115,7 @@ TRAIT <- setdiff(names(x), c(TAX, "dataset"))
 ## Supplemental Table 9 names the traits as they appear in Amniote_Database_Aug_2015.csv.
 ## This file matches those names except for one: the sparse table writes
 ## `litters_or_clutches_n_or_y` where the database writes `litters_or_clutches_per_y`.
-field_info <- read.csv(file.path(folder, "Supplemental_Materials",
-                                  "Supplemental_Table_9_Dataset_Field_Information.csv"),
+field_info <- read.csv(evom1_source_file("Myhrvold_etal_2015", "Supplemental_Materials/Supplemental_Table_9_Dataset_Field_Information.csv"),
                         skip = 1, stringsAsFactors = FALSE)
 names(field_info) <- c("field_number","field_name","units","taxon_group","description")
 field_info <- field_info[nzchar(field_info$field_name), ]

@@ -4,13 +4,41 @@
    2) lacks the frozen source data in the folder (any format; URL in registry excuses it)
    3) lacks a row in __ReadMe.xlsx Sheet1
 """
-import os, re, zipfile, csv, unicodedata
+import os, re, sys, zipfile, csv, unicodedata
 from xml.etree import ElementTree as ET
 
 # Derived from this script's own location (_tools/ lives at the dataset root), so the audit
 # runs on any machine. It used to hardcode a sandbox path that no longer existed.
 ROOT = os.environ.get("EVOM1_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NS = '{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'
+
+# Step 42: publisher-origin files (paper PDFs, publisher supplements) are held in the private source repository.
+# They are counted here from the public register (_SOURCE_DISPOSITION/private_source_register.csv) or, when the
+# register is not in this tree, from the sources root (EVOM1_SOURCES), so the audit gives the same answer
+# wherever those files are held.
+sys.path.insert(0, os.path.join(ROOT, "_helpers"))
+from sources_root import evom1_register, evom1_sources  # noqa: E402
+
+def _held_private():
+    held, how, rels = {}, 'none (no register in this tree, sources root not mounted)', []
+    reg_rows = evom1_register(ROOT)
+    if reg_rows:
+        how, rels = 'register', [r['path'] for r in reg_rows]
+    else:
+        src = evom1_sources(quiet=True)
+        if src is not None:
+            how = 'sources root ' + str(src)
+            for dp, dn, fn in os.walk(src):
+                dn[:] = [x for x in dn if not x.startswith('.')]
+                rels += [unicodedata.normalize('NFC', os.path.relpath(os.path.join(dp, f), src).replace(os.sep, '/'))
+                         for f in fn]
+    for rel in rels:
+        top, _, rest = rel.partition('/')
+        if rest and not top.startswith(('_', '.')) and not os.path.basename(rest).startswith('.'):
+            held.setdefault(unicodedata.normalize('NFC', top), []).append(rest.replace('/', os.sep))
+    return held, how
+
+HELD, HELD_HOW = _held_private()
 
 # ---------------------------------------------------------------- registry
 z = zipfile.ZipFile(os.path.join(ROOT, "__ReadMe.xlsx"))
@@ -38,13 +66,16 @@ COL = {v: k for k, v in hdr.items() if v}
 def cell(r, name): return (r.get(COL.get(name, '~')) or '').strip()
 reg = g[1:]
 print("registry data rows: %d" % len(reg))
+print("private source files counted: %d (%s)" % (sum(len(v) for v in HELD.values()), HELD_HOW))
 
 # ---------------------------------------------------------------- folders
 SKIP_PREFIX = ('_', '.')
 NON_PAPER = set()   # thematic folders that are not one publication (none at present:
                     # Corticospinal_terminations was renamed to Bortoff_Strick_1993 on 2026-08-15)
-folders = sorted(d for d in os.listdir(ROOT)
-                 if os.path.isdir(os.path.join(ROOT, d)) and not d.startswith(SKIP_PREFIX))
+_disk = {unicodedata.normalize('NFC', d): d for d in os.listdir(ROOT)
+         if os.path.isdir(os.path.join(ROOT, d)) and not d.startswith(SKIP_PREFIX)}
+# a folder whose only files left for the private source repository still counts (Step 42)
+folders = sorted(set(_disk.values()) | {h for h in HELD if h not in _disk})
 
 DATA_EXT = {'.csv', '.tsv', '.xlsx', '.xls', '.xlsm', '.txt', '.json', '.dta', '.dat', '.docx', '.doc', '.rtf', '.zip'}
 SUPP_PAT = re.compile(r'MOESM|_ESM|suppl|supp[0-9]|_si_|Supplement|TableS|Table_S|Data_S|DataS|sd[0-9]|appendix',
@@ -62,6 +93,9 @@ for d in folders:
         for f in fn:
             if f.startswith('.'): continue
             files.append(os.path.relpath(os.path.join(dp, f), p))
+    _have = {unicodedata.normalize('NFC', x) for x in files}   # Step 42: add the files held privately
+    files += [x for x in HELD.get(unicodedata.normalize('NFC', d), []) if unicodedata.normalize('NFC', x) not in _have]
+    files.sort()
 
     pdfs = [f for f in files if f.lower().endswith('.pdf')]
     # a PDF is "the paper" if its name does not look like a supplement

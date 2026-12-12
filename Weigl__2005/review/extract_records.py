@@ -3,6 +3,21 @@
 The output is deliberately a draft: every row requires comparison with the scan.
 Run with the bundled Codex Python containing pdfplumber.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 
 import csv
 import re
@@ -13,7 +28,7 @@ import pdfplumber
 
 
 ROOT = Path(__file__).resolve().parent.parent
-PDF = ROOT / "Weigl_2005_LongevityOfMammalsInCaptivity_pp21-210.pdf"
+PDF = evom1_source_file('Weigl__2005', 'Weigl_2005_LongevityOfMammalsInCaptivity_pp21-210.pdf')
 OUT = ROOT / "review/Weigl_2005_records_OCR_draft.csv"
 AUDIT = ROOT / "review/Weigl_2005_extraction_audit.csv"
 SEX = re.compile(r"^([0-9Il]{1,2}\s*\.\s*[0-9Il]{1,2}(?:\s*\.\s*[0-9Il]{1,2})?)")

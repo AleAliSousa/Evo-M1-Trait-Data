@@ -13,11 +13,26 @@ Writes Haug__1987_TABLE2_snapshot.xlsx (sheet "TABLE2"): row 1 = printed caption
 two header tiers, rows 4+ = the 42 printed rows in printed order, last row = the printed footnote.
 Refuses to overwrite an existing snapshot whose cells differ (the frozen copy must not drift).
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import os, re, sys
 import pymupdf, openpyxl
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PDF = os.path.join(HERE, "Haug-1987-Brain sizes, surface.pdf")
+PDF = str(evom1_source_file('Haug__1987', 'Haug-1987-Brain sizes, surface.pdf'))
 OUT = os.path.join(HERE, "Haug__1987_TABLE2_snapshot.xlsx")
 PAGE = 2                                    # 0-based -> PDF page 3
 

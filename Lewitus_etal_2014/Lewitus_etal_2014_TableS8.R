@@ -16,6 +16,21 @@
 # QA     : private restricted_checks/Lewitus_etal_2014/comparison/
 #          audits this output against the founder public TSV (0 mismatches).
 
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 library(readxl)
 
 ## ---- paths: self-contained (Rscript or RStudio; full repo or lone folder) ----
@@ -38,7 +53,7 @@ base      <- local({                                           # repo root; NA i
 })
 setwd(folder)
 
-source_file <- "pbio.1002000.s020.xlsx"    # digital-native journal supplement (kept in-folder)
+source_file <- evom1_source_file("Lewitus_etal_2014", "pbio.1002000.s020.xlsx")    # digital-native journal supplement (kept in-folder)
 
 ## ---- species resolver (single source of truth = _keys) ----------------------
 resolve <- local({

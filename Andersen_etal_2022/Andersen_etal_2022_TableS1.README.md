@@ -40,7 +40,7 @@ paper or supplement**; they are read as substantia nigra and amygdala, which is 
 ## Frozen source (digital-native)
 
 `Andersen_etal_2022_TableS1_snapshot.docx` is a **copy-rename of the journal-supplied supplement**
-`1-s2.0-S0969805122020662-mmc1.docx` (Elsevier "mmc1", already in this folder and kept). It was copied
+`1-s2.0-S0969805122020662-mmc1.docx` (Elsevier "mmc1", kept as the frozen supplement; held in the private source repository: `Andersen_etal_2022/1-s2.0-S0969805122020662-mmc1.docx`). It was copied
 with `shutil.copy2` and never opened or re-saved. The house regex for snapshots (csv/xlsx/xls/tsv)
 does not cover `.docx`; the precedent is `Jacobs_etal_2019`, which does the same.
 

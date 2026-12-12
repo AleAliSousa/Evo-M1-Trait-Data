@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the existing R sweep followed by four allowlisted Python checks.
+"""Run the existing R sweep followed by five allowlisted Python checks.
 
 Usage from the Evo-M1-Trait-Data root:
     python3 run_all_scripts_v3.py
@@ -7,7 +7,8 @@ Usage from the Evo-M1-Trait-Data root:
     python3 run_all_scripts_v3.py --dry-run
 
 The R sweep may rebuild project data. Python checks are limited to the local
-folder audit, naming check, taxon-clarity check, and source-statement verifier.
+folder audit, naming check, taxon-clarity check, source-statement verifier, and
+the publisher-file check (_checks/check_no_publisher_files.py, step 42).
 The taxon check uses the existing observed CSV; regenerating it with
 _keys/build_taxon_clarity_observed.py is a separate, opt-in build step.
 Other builders/extractors, EndNote-DB checks (gap_scan.py, score_gaps.py,
@@ -59,6 +60,7 @@ PYTHON_CHECKS = (
           ("_keys/taxon_clarity.csv", "_keys/taxon_clarity_observed.csv")),
     Check("_keys/verify_source_statements.py",
           ("_keys/build_brain_size_basis.py",), needs_pdfium=True),
+    Check("_checks/check_no_publisher_files.py"),
 )
 
 
@@ -266,11 +268,11 @@ def positive_seconds(value):
 
 def parse_args(argv=None):
     parser = argparse.ArgumentParser(
-        description="Run the R sweep and four safe, local Python checks (or Python only).",
+        description="Run the R sweep and five safe, local Python checks (or Python only).",
         epilog="Builders, machine-specific EndNote checks and the online PDF finder are not included. "
                "The taxon check uses the existing observed snapshot; refresh it separately if needed.")
     parser.add_argument("--python-only", action="store_true",
-                        help="run only the four Python checks; do not inspect an older R log")
+                        help="run only the five Python checks; do not inspect an older R log")
     parser.add_argument("--dry-run", action="store_true",
                         help="show the planned commands and skips; run nothing and write nothing")
     parser.add_argument("--r-timeout", type=positive_seconds, default=43200,

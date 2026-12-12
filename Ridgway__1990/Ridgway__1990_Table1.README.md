@@ -5,7 +5,7 @@ S. Leatherwood & R. R. Reeves (Eds.), *The Bottlenose Dolphin* (pp. 69–97). Ac
 Press. https://doi.org/10.1016/B978-0-12-440280-5.50008-1
 
 Registry item: **Table 1**, "Brain and Body Size of Adult Bottlenose Dolphins" —
-printed p. 72 (PDF page 4 of the chapter reprint held in this folder,
+printed p. 72 (PDF page 4 of the chapter reprint held in the private source repository: `Ridgway__1990/`,
 `ridgway_1990.PDF`).
 
 ## What this covers

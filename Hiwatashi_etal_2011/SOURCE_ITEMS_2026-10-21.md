@@ -4,7 +4,7 @@ Build status update, 2026-10-21 (supersedes earlier pending inventory below): al
 
 Reviewed 2026-10-21 by Codex (AI source screening). This is an inventory, not a completed extraction or human visual check.
 
-Main source: `/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Hiwatashi_etal_2011/Hiwatashi-2011-Gene conversion and purifying s.pdf`
+Main source: held in the private source repository: `Hiwatashi_etal_2011/Hiwatashi-2011-Gene conversion and purifying s.pdf`
 
 Core items: 1; extended items: 0; retrieval leads: 0. Related items can reuse the same observations; item counts are not counts of independent datasets.
 

@@ -2,7 +2,7 @@
 
 Jacobs, G. H., & Deegan, J. F. (1993). Photopigments underlying color vision in ringtail lemurs (Lemur catta) and brown lemurs (Eulemur fulvus). American Journal of Primatology, 30(3), 243–256. https://doi.org/10.1002/ajp.1350300307
 
-The nine snapshot records come from Results, Discussion and the associated figure captions on printed pp. 248–252 (PDF pp. 6–10 of `jacobs_deegan_1993.pdf`). Each record identifies a reported pigment estimate or model parameter and its source location. The snapshot notes pair the source passages with physical rows in the frozen CSV. [Frozen CSV](Jacobs_Deegan_1993_TextResults_snapshot.csv) · [Snapshot notes](Jacobs_Deegan_1993_TextResults_snapshot_notes.txt)
+The nine snapshot records come from Results, Discussion and the associated figure captions on printed pp. 248–252 (PDF pp. 6–10 of `jacobs_deegan_1993.pdf`, held in the private source repository: `Jacobs_Deegan_1993/jacobs_deegan_1993.pdf`). Each record identifies a reported pigment estimate or model parameter and its source location. The snapshot notes pair the source passages with physical rows in the frozen CSV. [Frozen CSV](Jacobs_Deegan_1993_TextResults_snapshot.csv) · [Snapshot notes](Jacobs_Deegan_1993_TextResults_snapshot_notes.txt)
 
 The ERG estimates include species-specific curves and one pooled SWS result. The two black-lemur observations are secondary measurements attributed to Bowmaker’s 1991 chapter, *Visual pigments and colour vision in primates*.
 

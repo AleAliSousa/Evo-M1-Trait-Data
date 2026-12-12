@@ -2,7 +2,7 @@
 
 Source: Baizer, J. S., Sherwood, C. C., Noonan, M., & Hof, P. R. (2014). Comparative organization of the claustrum: what does structure tell us about function? *Frontiers in Systems Neuroscience*, 8, 117. https://doi.org/10.3389/fnsys.2014.00117
 
-Local source: [`baizer_etal_2014.pdf`](baizer_etal_2014.pdf). Companion table: `Baizer_etal_2014_claustrum_islands_snapshot.csv`.
+Local source: `baizer_etal_2014.pdf` (held in the private source repository: `_SOURCE_DISPOSITION/Baizer_etal_2014/baizer_etal_2014.pdf`). Companion table: `Baizer_etal_2014_claustrum_islands_snapshot.csv`.
 
 ## Scope
 

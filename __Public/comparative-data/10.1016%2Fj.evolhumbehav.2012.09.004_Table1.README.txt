@@ -2,7 +2,7 @@
 
 Grueter, C. C., Bissonnette, A., Isler, K., & van Schaik, C. P. (2013). Grooming and group cohesion in primates: implications for the evolution of language. Evolution and Human Behavior, 34(1), 61-68. https://doi.org/10.1016/j.evolhumbehav.2012.09.004
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Grueter_etal_2013/Grueter-2013-Grooming and group cohesion in pr.pdf. Locus: PDF p.2 / printed p.52. Source table snapshot: `Grueter_etal_2013_Table1_snapshot.csv` and `Grueter_etal_2013_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 74 snapshot rows; grain: species.
+Source: held in the private source repository: Grueter_etal_2013/Grueter-2013-Grooming and group cohesion in pr.pdf. Locus: PDF p.2 / printed p.52. Source table snapshot: `Grueter_etal_2013_Table1_snapshot.csv` and `Grueter_etal_2013_Table1_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 74 snapshot rows; grain: species.
 
 Separate unit/party size from bracketed band/community size. Most values compiled; mountain-gorilla observations have a distinct origin. Preserve per-variable sources.
 

@@ -13,7 +13,7 @@ single female specimen, as described under Materials and methods on printed p. 1
 
 ## Source → snapshot → CSV
 
-- **Source:** `pirlot_kamiya_1985.pdf`, in this folder. The PDF's OCR text layer is essentially
+- **Source:** `pirlot_kamiya_1985.pdf`, held in the private source repository: `Pirlot_Kamiya_1985/pirlot_kamiya_1985.pdf`. The PDF's OCR text layer is essentially
   unusable (garbled to the point of no recognizable words in most paragraphs), so **the entire
   table was transcribed from a 200 dpi page-image render** (page 4 of 9, printed page 150).
 - **Snapshot:** `Pirlot_Kamiya_1985_Table1_snapshot.csv` — journal-faithful layout, preserving the

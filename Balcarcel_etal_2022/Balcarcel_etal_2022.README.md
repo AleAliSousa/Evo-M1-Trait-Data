@@ -3,7 +3,7 @@ Source
 1. Go to Source: Article and supporting information (Wiley)
 https://doi.org/10.1002/jez.b.23105
 
-2. Frozen sources kept verbatim in this folder: the publisher PDF of
+2. Frozen sources kept verbatim (held in the private source repository: `Balcarcel_etal_2022/Balcarcel-2022-The mammalian brain under domes.pdf`): the publisher PDF of
 the article (Balcarcel-2022-The mammalian brain under domes.pdf) and
 the three supporting-information files as downloaded:
 jezb23105-sup-0001-sd1_data_for_cams_pigs_goats.xlsx (SD1, the data),

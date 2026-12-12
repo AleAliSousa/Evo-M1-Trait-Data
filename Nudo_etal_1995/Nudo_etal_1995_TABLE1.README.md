@@ -15,7 +15,7 @@ Registry: `Item name = Nudo_etal_1995_TABLE1`, `Item encoded = 10.1002%2Fcne.903
 
 Nudo, R. J., Sutherland, D. P., & Masterton, R. B. (1995). *Variation and evolution of mammalian
 corticospinal somata with special reference to primates.* **J Comp Neurol 358(2):181–205.**
-DOI **10.1002/cne.903580203**. PDF in this folder.
+DOI **10.1002/cne.903580203**. PDF held in the private source repository: `Nudo_etal_1995/Nudo-1995-Variation and evolution of mammalian.pdf`.
 
 TABLE 1 is printed on **journal p. 183 = PDF p. 3**, left column.
 

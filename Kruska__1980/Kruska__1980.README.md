@@ -6,7 +6,7 @@ Säugetieren. Zeitschrift für Zoologische Systematik und
 Evolutionsforschung 18(3): 161–195.
 https://doi.org/10.1111/j.1439-0469.1980.tb00738.x
 
-2. Frozen source in this folder: the publisher PDF scan
+2. Frozen source (held in the private source repository: `Kruska__1980/Kruska-1980-Domestikationsbeding.pdf`): the publisher PDF scan
 (Kruska-1980-Domestikationsbeding.pdf), supplied by Michael Proulx on
 2026-11-18. (The paper is paywalled at Wiley with no open copy; this
 scan is the project member's own copy.) The paper is Kruska's

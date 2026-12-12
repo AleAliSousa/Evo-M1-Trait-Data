@@ -1,6 +1,6 @@
 # Kochiyama et al. (2018) — Figure 3 family + supplementary extractions
 
-Scientific Reports 8:6296, DOI 10.1038/s41598-018-24331-0. Source PDFs in this folder:
+Scientific Reports 8:6296, DOI 10.1038/s41598-018-24331-0. Source PDFs (held in the private source repository: `Kochiyama_etal_2018/`):
 `Kochiyama-2018-Reconstructing the Neanderthal.pdf` (main) and
 `41598_2018_24331_MOESM1_ESM.pdf` (supplementary). NT = Neanderthal (n=4),
 EH = early *Homo sapiens* (n=4), MH = modern *Homo sapiens* (n=1185).

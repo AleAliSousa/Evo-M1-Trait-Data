@@ -3,6 +3,21 @@
 ## 1. SOURCE
 
 ## ---- paths: self-contained (Rscript or RStudio; full repo or lone folder) ----
+## step 42: publisher sources are read through ONE helper (_helpers/source_files.R); see _REPO_BOUNDARY.md
+if (!exists("evom1_source_file", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "source_files.R"))) d <- dirname(d)
+  h <- file.path(d, "_helpers", "source_files.R")
+  if (file.exists(h)) source(h, local = FALSE) else {   # a lone folder without the repository: the file must sit beside the script
+    nm <- function(paper, name) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/", name, call. = FALSE)
+    assign("evom1_source_file", function(paper, name, ..., must_exist = TRUE) {
+      p <- file.path(getwd(), name, ...); if (file.exists(p) || !must_exist) p else nm(paper, name) }, envir = globalenv())
+    assign("evom1_source_dir", function(paper, ..., must_exist = TRUE) nm(paper, file.path(...)), envir = globalenv())
+    assign("evom1_source_list", function(paper, ..., pattern = NULL, full.names = FALSE, ignore.case = FALSE)
+      list.files(getwd(), pattern = pattern, full.names = full.names, ignore.case = ignore.case), envir = globalenv())
+  }
+})
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)             # Rscript file.R
   if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
@@ -30,7 +45,7 @@ library(docxtractr)
 # The publisher's supplement is already in this folder as the untouched download; read that and
 # fall back to the URL only if it is missing, so the build no longer needs the network (2026-10-31).
 docx_url   <- "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-018-26062-8/MediaObjects/41598_2018_26062_MOESM1_ESM.docx"
-docx_local <- file.path(folder, "41598_2018_26062_MOESM1_ESM.docx")
+docx_local <- evom1_source_file("Kverkova_etal_2018", "41598_2018_26062_MOESM1_ESM.docx", must_exist = FALSE)
 docx <- read_docx(if (file.exists(docx_local)) docx_local else docx_url)
 # Use docx_extract_all_tbls
 tables5 <- docx_extract_all_tbls(docx,guess_header=TRUE,preserve=FALSE,trim=TRUE)

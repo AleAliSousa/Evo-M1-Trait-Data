@@ -3,7 +3,7 @@ Munger EL, Edler MK, Hopkins WD, Hof PR, Sherwood CC, Raghanti MA (2022). *Compa
 Full title (`__ReadMe.xlsx`): **"TABLE 4 Descriptive statistics for all variables with the mean and standard deviation for each species"**
 
 ## Source -> Snapshot -> Data readable
-- **Snapshot: `Munger_etal_2022_TABLE4_snapshot.csv`**, written by step 1 of `Munger_etal_2022_TABLE4.R` from p. 11 of the publisher PDF in this folder (born-digital; `pdftools::pdf_text`) **before any cleaning**. Owner decision, 04 Nov 2026, as for TABLE 1: the conversion lives in the build script and the snapshot is saved here.
+- **Snapshot: `Munger_etal_2022_TABLE4_snapshot.csv`**, written by step 1 of `Munger_etal_2022_TABLE4.R` from p. 11 of the publisher PDF held in the private source repository: `Munger_etal_2022/Munger-2022-Comparative analysis of astrocytes.pdf` (born-digital; `pdftools::pdf_text`) **before any cleaning**. Owner decision, 04 Nov 2026, as for TABLE 1: the conversion lives in the build script and the snapshot is saved here.
 - Laid out as printed: the caption row; the header row (`Variable` and the four species as printed); the 12 variable rows in printed order (label, then the four `mean ± SD (n)` cells exactly as printed); and the two table-note rows (`Note: ...`, `Abbreviation: WM, white matter.`).
 - Everything is read from the text layer: caption, header cells, labels, cells and notes. Nothing is typed into the script. Anchors: the caption `TABLE 4 Descriptive statistics`, the header cell `Variable` and the note `Note: The number of individuals`.
 - A printed cell that wraps onto two lines is still one cell, so the snapshot holds it in one cell:

@@ -10,7 +10,7 @@ see N.B. below). Public copy: `Gillette_etal_1973/Gillette-2005-The auditory
 sensitivity of the.pdf`.
 
 ## *** N.B.: folder-name vs. PDF-filename year discrepancy (flagged, not silently resolved) ***
-The source PDF supplied in this folder is named
+The source PDF held in the private source repository: `Gillette_etal_1973/Gillette-1973-The auditory sensitivity of the.pdf` is named
 `Gillette-2005-The auditory sensitivity of the.pdf` -- its filename implies
 publication year 2005. **This is wrong.** The PDF's own title page, running
 head ("AM. J. PHYS. ANTHROP., 38: 365-370"), and every in-text citation

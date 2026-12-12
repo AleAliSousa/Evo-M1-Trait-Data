@@ -13,7 +13,7 @@ Rscript Sherwood_etal_2010_Table1_snapshot.R
 Rscript Sherwood_etal_2010_Table1.R
 ```
 
-The snapshot script captures the table programmatically from the frozen PMC author-manuscript HTML in this folder (Europe PMC's full-text XML endpoint returns an error for this article, so the PMC HTML rendering is the capture source) and refuses to overwrite a differing frozen snapshot. It was run once for this build. On subsequent runs, run only `Rscript Sherwood_etal_2010_Table1.R`. The R script reads only its item snapshot and writes `Sherwood_etal_2010_Table1.csv` and the DOI-coded public TSV. The item definitions are in `reference_tables/`.
+The snapshot script captures the table programmatically from the frozen PMC author-manuscript HTML held in the private source repository: `Sherwood_etal_2010/fulltext.html` (Europe PMC's full-text XML endpoint returns an error for this article, so the PMC HTML rendering is the capture source) and refuses to overwrite a differing frozen snapshot. It was run once for this build. On subsequent runs, run only `Rscript Sherwood_etal_2010_Table1.R`. The R script reads only its item snapshot and writes `Sherwood_etal_2010_Table1.csv` and the DOI-coded public TSV. The item definitions are in `reference_tables/`.
 
 ## Interpretation and checks
 

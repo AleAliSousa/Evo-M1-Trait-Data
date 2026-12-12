@@ -4,7 +4,7 @@ Chivers, D. J. (1984). Feeding and Ranging in Gibbons: A Summary. In Preuschroft
 
 ## Source and snapshot
 Table 24.4. Territory sizes of Hylobates lar in Khao Yai National Park, Thailand.
-Source: Chivers-1984-Feeding and ranging in gibbons_ a.pdf. Printed page 281 (PDF page 20).
+Source: held in the private source repository: Chivers__1984/Chivers-1984-Feeding and ranging in gibbons_ a.pdf. Printed page 281 (PDF page 20).
 Snapshot transcribed by Codex on 2026-10-23 from the scanned table and checked against rendered PDF pages. Original labels, ordering, meaningful blanks, uncertainty marks and notes are retained. Human visual sign-off remains pending.
 
 ## Build and observation level

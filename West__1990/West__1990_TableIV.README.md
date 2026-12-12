@@ -8,7 +8,7 @@ Frozen source, R reader, analysis CSV, definitions and proposed species key are 
 
 West, M. J. (1990). Stereological studies of the hippocampus: A comparison of the hippocampal subdivisions of diverse species including hedgehogs, laboratory rodents, wild mice and men. In J. Storm-Mathisen, J. Zimmer, & O. P. Ottersen (Eds.), *Progress in Brain Research* (Vol. 83, pp. 13–36). Elsevier. https://doi.org/10.1016/S0079-6123(08)61238-8
 
-Locus: **Table IV, printed p. 28**. Source PDF in this folder: `West-1990-Stereological studie.pdf` (Elsevier publisher PDF). The snapshot retains the printed layout: the five subdivision blocks (FD, Hilus, RI, RS, Subic.) in printed order, each with its N, V and T rows, the Humans and Wistar estimates in the printed scientific notation, the coefficient of variation beside each N and V estimate (T carries none in print), the printed Humans/Wistar ratio column, and the table note in full. Reader: Buddy, 2026-12-08; hand transcription from the rendered page image (300 dpi); no OCR layer was used as numerical authority.
+Locus: **Table IV, printed p. 28**. Source PDF held in the private source repository: `West__1990/West-1990-Stereological studie.pdf` (Elsevier publisher PDF). The snapshot retains the printed layout: the five subdivision blocks (FD, Hilus, RI, RS, Subic.) in printed order, each with its N, V and T rows, the Humans and Wistar estimates in the printed scientific notation, the coefficient of variation beside each N and V estimate (T carries none in print), the printed Humans/Wistar ratio column, and the table note in full. Reader: Buddy, 2026-12-08; hand transcription from the rendered page image (300 dpi); no OCR layer was used as numerical authority.
 
 ## Snapshot → data readable
 

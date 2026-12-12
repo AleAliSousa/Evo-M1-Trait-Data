@@ -15,7 +15,7 @@ The paper was present in the repo as **PDF only** and registered in `__ReadMe.xl
 values were not usable in the merge. This build adds the full house pipeline.
 
 ## Source → snapshot → CSV
-- **Source:** `Zilles-2013-Development of cortical folding du.pdf` (Table 1), in this folder.
+- **Source:** `Zilles-2013-Development of cortical folding du.pdf` (Table 1), held in the private source repository: `Zilles_etal_2013/Zilles-2013-Development of cortical folding du.pdf`.
 - **Snapshot:** `Zilles_etal_2013_Table1_snapshot.xlsx` (sheet `Table1`) — a **faithful** copy of
   the printed table: row 1 = caption, row 2 = header, then data verbatim. The print **leaves
   Order/Family blank on continuation rows** and lists **multiple GI values per species** (each a

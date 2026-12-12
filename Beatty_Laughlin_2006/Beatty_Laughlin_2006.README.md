@@ -5,7 +5,7 @@ https://doi.org/10.1186/1471-2202-7-16
 
 2. All data are in the article's Table 1 (the article has no supplementary
 data files; the publisher's additional files are figure originals only).
-Frozen sources kept verbatim in this folder: the publisher PDF
+Frozen sources kept verbatim (held in the private source repository: `Beatty_Laughlin_2006/Beatty-2006-Genomic regulation o.pdf`): the publisher PDF
 (1471-2202-7-16.pdf), the Europe PMC full-text XML (fulltext.xml),
 supplementaryFiles.zip (Europe PMC bundle: article figures) and the two
 figure originals (12868_2005_221_MOESM1_ESM.png, MOESM2).

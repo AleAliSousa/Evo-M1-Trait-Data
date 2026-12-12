@@ -2,7 +2,7 @@
 
 Hohmann, G. (1991). Comparative analyses of age-and sex-specific patterns of vocal behaviour in four species of old world monkeys. Folia Primatologica, 56(3), 133-156.
 
-Source: /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Hohmann__1991/Hohmann-1991-Comparative analyses of age- and.pdf. Locus: PDF p.8 / printed p.140. Source table snapshot: `Hohmann__1991_Table5_snapshot.csv` and `Hohmann__1991_Table5_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 29 snapshot rows; grain: species × vocal pattern.
+Source: held in the private source repository: Hohmann__1991/Hohmann-1991-Comparative analyses of age- and.pdf. Locus: PDF p.8 / printed p.140. Source table snapshot: `Hohmann__1991_Table5_snapshot.csv` and `Hohmann__1991_Table5_snapshot_notes.txt`. Caption/footnotes, original table order, labels and empty cells are retained. Extraction and machine visual check: Codex, 2026-10-21; this is not an owner/RA check. Owner visual check remains pending for transcribed sources. 29 snapshot rows; grain: species × vocal pattern.
 
 Scanned table visually inspected. Preserve original species labels and age-sex codes; normalized rates, percentages and diversity indices are distinct measures. Several tables describe the same observations.
 

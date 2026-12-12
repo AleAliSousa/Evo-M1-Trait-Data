@@ -10,7 +10,7 @@ Meguro, K., Blaizot, X., Kondoh, Y., Le Mestric, C., Baron, J.-C., & Chavoix, C.
 
 ## Source
 
-PDF in this folder: `Meguro-1999-Neocortical and hippocampal glucos.pdf`, MOVED here from `cereb metabol refs/`.
+PDF held in the private source repository: `Meguro_etal_1999/Meguro-1999-Neocortical and hippocampal glucos.pdf`, originally moved into the paper folder from `cereb metabol refs/`.
 
 Not built: Table 1 (lesion-damage scores, no metabolic value). "Analysis I" (all 8 baboons, baseline and day 30) is shown only in figures and was **not digitised**: the compilations use the Table 2 values.
 

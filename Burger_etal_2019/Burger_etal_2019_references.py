@@ -6,6 +6,21 @@ and citation-separating commas; retain spelling and punctuation of each token.
 Only exact author/year matches are resolved, with explicit aliases for two
 unambiguous abbreviated labels. Other citations remain blank for review.
 """
+# step 42: publisher sources are read through ONE helper (_helpers/sources_root.py); see _REPO_BOUNDARY.md
+import sys as _sys42
+from pathlib import Path as _Path42
+for _d42 in _Path42(__file__).resolve().parents:
+    if (_d42 / "_helpers" / "sources_root.py").is_file():
+        _sys42.path.insert(0, str(_d42 / "_helpers"))
+        break
+try:
+    from sources_root import evom1_source_file
+except ImportError:   # a lone folder without the repository: the file must sit beside this script
+    def evom1_source_file(paper, name, *more, must_exist=True):
+        p = _Path42(__file__).resolve().parent.joinpath(name, *more)
+        if p.exists() or not must_exist:
+            return p
+        raise SystemExit("PRIVATE SOURCE NOT MOUNTED: %s/%s" % (paper, name))
 import csv
 from pathlib import Path
 import re
@@ -16,7 +31,7 @@ from zipfile import ZipFile
 folder = Path(__file__).resolve().parent
 item = 'Burger_etal_2019_SupplementaryDataSD1'
 source = folder / 'gyz043_suppl_Supplement_Data.csv'
-doc = folder / 'gyz043_suppl_supplement_material.docx'
+doc = evom1_source_file('Burger_etal_2019', 'gyz043_suppl_supplement_material.docx')
 out = folder / 'reference_tables' / (item + '_references.csv')
 ns = {'w': 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'}
 with ZipFile(doc) as z:

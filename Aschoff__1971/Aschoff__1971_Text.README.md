@@ -9,7 +9,7 @@ Aschoff, J. (1971). Temperaturregulation [section of: Aschoff, J., Günther, B.,
 
 ## Source
 
-PDF in this folder: `aschoff_1971.pdf`. Constructed item (there is no printed table): one row per printed value, with page, location, the label line or sentence it comes from, quantity, state and organ group. Abb. 1 prints, per organ group, the percentage of heat production at rest and at work and of body weight, a shading legend in cal/100 g/min and surface/volume ratios on leader lines.
+PDF held in the private source repository: `Aschoff__1971/aschoff_1971.pdf`. Constructed item (there is no printed table): one row per printed value, with page, location, the label line or sentence it comes from, quantity, state and organ group. Abb. 1 prints, per organ group, the percentage of heat production at rest and at work and of body weight, a shading legend in cal/100 g/min and surface/volume ratios on leader lines.
 
 ## Pipeline
 

@@ -11,7 +11,7 @@ Wong-Riley, M. T. T., Hevner, R. F., Cutlan, R., Earnest, M., Egan, R., Frost, J
 
 ## Source
 
-PDF in this folder: `Wong-Riley-1993-Cytochrome oxidase in the huma.pdf` (Cambridge UP scan with OCR layer, 18 pages = journal pp. 41–58). DOI verified for the sibling Text item on 2026-11-18. No table, no densitometric plot; the only CO numbers are percent differences (Text item).
+PDF held in the private source repository: `WongRiley_etal_1993/Wong-Riley-1993-Cytochrome oxidase in the huma.pdf` (Cambridge UP scan with OCR layer, 18 pages = journal pp. 41–58). DOI verified for the sibling Text item on 2026-11-18. No table, no densitometric plot; the only CO numbers are percent differences (Text item).
 
 ## What this item is — and is not
 

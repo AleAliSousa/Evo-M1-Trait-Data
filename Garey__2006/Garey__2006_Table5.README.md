@@ -14,7 +14,7 @@ average the translation with its own source.
 
 ## What the data are
 10 rows: maximum and average cell-body width x length. Averages print as ranges. Footnote 5 (elephant 35 x 60 um, poor preservation) is not tabulated. The translation text lists other authors' human maxima (Bevan Lewis, Betz, Hammarberg) beside Brodmann's 53 x 106 um.
-Printed p. 70 of the 2006 Springer edition (the PDF in this folder, `Garey__2006_Brodmann_Localisation_in_the_Cerebral_Cortex.pdf`).
+Printed p. 70 of the 2006 Springer edition (the PDF held in the private source repository: `Garey__2006/Garey__2006_Brodmann_Localisation_in_the_Cerebral_Cortex.pdf`).
 
 ## Source -> Snapshot -> Data
 PDF text layer (born-digital) checked against the page -> `Garey__2006_Table5_snapshot.csv` (as printed, ranges and

@@ -22,7 +22,7 @@ this form, and no 2006 dataset exists in Evo-M1.
 ## Build
 
 1. `HerculanoHouzel_etal_2011_Table1_snapshot.R` captures Table 1 from
-   the frozen PMC full text (`fulltext.html` in this folder) into
+   the frozen PMC full text (`fulltext.html`, held in the private source repository: `HerculanoHouzel_etal_2011/fulltext.html`) into
    `HerculanoHouzel_etal_2011_Table1_snapshot.csv` — printed row
    labels, printed species order and verbatim cell strings
    ("23.3 ± 5.9", "26.88 ± 3.34 × 106", "ca. 500", "n.a."). It refuses

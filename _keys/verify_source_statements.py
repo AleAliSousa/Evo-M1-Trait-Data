@@ -21,6 +21,10 @@ import unicodedata
 MIN_RUN = 8          # consecutive words that must match verbatim
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.dirname(HERE)
+# Step 42: the paper PDFs are publisher-origin files held in the private source repository (sources root);
+# look in this tree first and then in the sources root.
+sys.path.insert(0, os.path.join(BASE, "_helpers"))
+from sources_root import evom1_source_glob, evom1_sources  # noqa: E402
 
 try:
     import pypdfium2 as pdfium
@@ -43,8 +47,8 @@ def normalise(x):
 
 
 def paper_text(folder):
-    pdfs = [p for p in glob.glob(os.path.join(BASE, folder, "*.pdf"))
-            if "-s1" not in os.path.basename(p).lower()]
+    pdfs = [str(p) for p in evom1_source_glob(folder, "*.pdf")
+            if "-s1" not in os.path.basename(str(p)).lower()]
     if not pdfs:
         return None
     doc = pdfium.PdfDocument(max(pdfs, key=os.path.getsize))
@@ -66,7 +70,7 @@ ns = {}
 exec(src[src.index("PAPER_PROSE = "):src.index("\n}\n", i) + 3], ns)
 STATEMENTS, FOLDER_NOTE = ns["SOURCE_STATEMENTS"], ns["FOLDER_NOTE"]
 
-fails, checked = [], 0
+fails, checked, skipped = [], 0, 0
 print(f"{'paper':28s} {'verdict':9s} run  source")
 for folder, (text, where) in sorted(STATEMENTS.items()):
     if where == FOLDER_NOTE:
@@ -81,7 +85,8 @@ for folder, (text, where) in sorted(STATEMENTS.items()):
         continue
     body = paper_text(folder)
     if body is None:
-        print(f"{folder:28s} {'SKIP':9s}  --  no PDF in folder")
+        print(f"{folder:28s} {'SKIP':9s}  --  no PDF in folder (WARNING: not verified; mount the private source repository)")
+        skipped += 1
         continue
     run = longest_run(text, body)
     n = len(normalise(text).split())
@@ -91,7 +96,11 @@ for folder, (text, where) in sorted(STATEMENTS.items()):
     if not ok:
         fails.append((folder, f"longest verbatim run {run} words, need {min(MIN_RUN, n)}"))
 
-print(f"\n{checked} statements checked, {len(fails)} failed")
+print(f"\n{checked} statements checked, {len(fails)} failed, {skipped} skipped")
 for folder, why in fails:
     print(f"  {folder}: {why}")
-sys.exit(1 if fails else 0)
+if skipped:
+    print(f"WARNING: {skipped} statement(s) NOT verified: no paper PDF in the public tree or in the sources root "
+          f"({evom1_sources(quiet=True) or 'sources root not mounted; set EVOM1_SOURCES'}). "
+          "Exit status stays 0 unless --strict is given; the sweep logs the check as SKIPPED/PARTIAL.", file=sys.stderr)
+sys.exit(1 if fails else (3 if skipped and "--strict" in sys.argv else 0))

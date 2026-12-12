@@ -4,7 +4,7 @@ Build status update, 2026-10-21 (supersedes earlier pending inventory below): al
 
 Reviewed 2026-10-21 by Codex (AI source screening). This is an inventory, not a completed extraction or human visual check.
 
-Main source: `/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/Gamba_etal_2015/Gamba-2015-Comparative Analysis of the Vocal R.pdf`
+Main source: held in the private source repository: `Gamba_etal_2015/Gamba-2015-Comparative Analysis of the Vocal R.pdf`
 
 Core items: 1; extended items: 7; retrieval leads: 0. Related items can reuse the same observations; item counts are not counts of independent datasets.
 

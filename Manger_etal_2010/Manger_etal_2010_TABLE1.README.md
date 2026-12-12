@@ -8,7 +8,7 @@
 
 ## Source
 
-Journal PDF (publisher's version; the file the owner added to the repo as `Manger-2010-Cross-sectional area of the elepha.pdf`, kept in this folder under the same name). Table 1 begins on journal p. 816 and continues on p. 817 (two "Table 1. continued" blocks).
+Journal PDF (publisher's version; the file the owner added to the repo as `Manger-2010-Cross-sectional area of the elepha.pdf`, kept under the same name (held in the private source repository: `Manger_etal_2010/Manger-2010-Cross-sectional area of the elepha.pdf`)). Table 1 begins on journal p. 816 and continues on p. 817 (two "Table 1. continued" blocks).
 
 ## Snapshot
 

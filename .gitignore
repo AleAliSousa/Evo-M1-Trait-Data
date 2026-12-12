@@ -29,3 +29,32 @@ Hawrylycz_etal_2012/abagen_julich_v31/abagen_julich_v31_expression.csv
 # outputs (ignored until then by the folders' own .gitignore files) stay ignored.
 /__measurements/
 /__metadata/
+
+# step 42: publisher-origin files (owner, 11 December 2026). PDFs, supplements and raw downloads of the papers are held in the private
+# repository Evo-M1-Trait-Data-sources (same <paper>/<file> paths); the public register is _SOURCE_DISPOSITION/private_source_register.csv;
+# _checks/check_no_publisher_files.py fails when one comes back. The two PDFs below are deposit metadata that stay public.
+*.pdf
+*.PDF
+!Faurby_etal_2018/PHYLACINE_1.2_Metadata.pdf
+!GonzalezVoyer_etal_2016/README_for_Gonzalez-Voyer_et_al_Evolution_Brain_Data.pdf
+# Download folders of which every file moved. Rooted, one folder per line, only where the whole folder is in the register; a new folder
+# of downloads is caught by the register check, not by a guess here (generic names such as source/ or inputs/ are deliberately not listed).
+/Chen_Wiens_2020/41467_2020_14356_MOESM6_ESM/
+/Dickscheid_etal_2021/ebrains_downloads/*/v1.0/*/
+/Dickscheid_etal_2021/ebrains_downloads/kg_records/
+/Hansen_etal_2022/github_hansen_receptors/data/PET_parcellated/
+/Hansen_etal_2022/github_hansen_receptors/data/autoradiography/
+/Hodel_etal_2015/ScienceDirect_files_*/
+/Myhrvold_etal_2015/Data_Files/
+/PalomeroGallagher_etal_2018/ebrains_downloads/
+/Smaers_etal_2017/ScienceDirect_files_*/
+/Todorov_etal_2019/rspb20191712_si_001/
+/Wagstyl_etal_2020/12080526/
+/Zilles_PalomeroGallagher_2017/ebrains_downloads/
+
+# Editor and R working state (19 + 7 + 4 + 1 + 1 files of these kinds are tracked today; ignoring does not untrack them: git rm --cached)
+.Rproj.user/
+.idea/
+*.pper
+.Rapp.history
+*.Rproj
